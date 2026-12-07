@@ -2628,3 +2628,4427 @@ LEARN.drafting['drafting-04'].cases = {
   'cl-04': { title: 'Gomtibai v. Mattula', citation: '', text: 'The donor had expressed an intention to give away immovable property, but no registered gift deed had been executed.\n\nIt was held that a mere intention to give away property does not effect the transfer. There must be a registered gift deed for the gift to be complete in the eyes of law.\n\nPrinciple: under section 123 of the Transfer of Property Act a gift of immovable property can be made only by a registered instrument signed by or on behalf of the donor and attested by at least two witnesses. Oral declarations, letters or unregistered writings do not suffice.\n\nDrafting lesson: a gift of land, a house or a flat must always be reduced to a deed, attested by two witnesses and presented for registration.' },
   'cl-05': { title: 'Meenakshi v. State of Haryana', citation: 'Punjab and Haryana High Court, per Inderjit Singh J.', text: 'A complaint had been filed against the petitioner under section 340 of the Code of Criminal Procedure, which deals with offences affecting the administration of justice. Before the complaint was made, she had been issued a show cause notice and had filed a reply seeking forgiveness.\n\nConsidering the chain of facts and the reply filed to the notice, the Court held that there was nothing illegal in the proceedings and no miscarriage of justice. The petitioner had been given an opportunity of being heard by being allowed to reply to the show cause notice. The complaint followed only because the forgiveness she sought was not accepted. The petition was dismissed as without merit.\n\nPrinciple: the opportunity to reply to a show cause notice satisfies the requirement of a hearing; the reply is the party’s chance to be heard, and its contents may decide what follows.\n\nDrafting lesson: a reply to a show cause notice must carry a genuine explanation, not only an apology, because an apology alone may not be accepted.' }
 };
+
+/* ───────────── Chapter 5 · Drafting of Commercial Contracts ───────────── */
+LEARN.drafting['drafting-05'] = [
+  {
+    id: 'drafting-05-t01', title: 'What a commercial contract must achieve',
+    key: 'A commercial contract records a business bargain so that it can be enforced; it must advance and protect each party’s interests and, just as important, must not unsettle the commercial arrangement the parties have struck.',
+    body: [
+      { type: 'p', text: 'Once a business begins to buy and sell goods and services with other businesses, every significant bargain needs a proper commercial contract. A commercial contract is a legally enforceable agreement between two or more parties that governs a commercial activity. It records the transaction, the payment terms, the goods or services exchanged, the dates and the price, and it gives each party something to hold the other to if the deal goes wrong. Commercial contracts keep parties to their word and make transactions flow smoothly.' },
+      { type: 'p', text: 'The terms of a commercial agreement are usually formal and vary with every organisation and transaction, so no two contracts are identical. What they share is a set of drafting principles and a core of standard clauses. Every well-drawn commercial contract identifies the parties, defines the deliverables, sets out a clear plan for what happens if either side fails to perform, and names the law that applies.' },
+      { type: 'h', text: 'Two objectives' },
+      { type: 'list', items: [
+        'It must simultaneously advance and protect the business interests of the parties.',
+        'It should not unduly disturb or endanger the commercial arrangement that the two contracting parties have struck. This second objective is the one most often overlooked: a draftsman who loads the contract with one-sided protections can wreck the very deal the client wanted.'
+      ] },
+      { type: 'h', text: 'Common commercial contracts' },
+      { type: 'list', items: [
+        'Joint venture agreement',
+        'Shareholders’ agreement',
+        'Business purchase agreement',
+        'Purchase and supply agreement',
+        'Franchise agreement',
+        'Non-disclosure agreement',
+        'Employment contracts',
+        'Intellectual property licence and assignment',
+        'Partnership agreement',
+        'Loan and finance agreement'
+      ] },
+      { type: 'p', text: 'The statutes that frame the agreements in this chapter are the Limited Liability Partnership Act, 2008, the Companies Act, 2013, the Arbitration and Conciliation Act, 1996, the Transfer of Property Act, 1882 and the Indian Contract Act, 1872. Electronic contracts bring in the Information Technology Act, 2000 and the Indian Evidence Act, 1872 as well.' },
+      { type: 'example', text: 'A manufacturer appoints a distributor for Western India. A draft that lets the manufacturer terminate at will, change prices without notice and reject any order gives the distributor no reason to invest in warehouses and sales staff, and the arrangement collapses within a year. A balanced draft protects the manufacturer’s brand and receivables while giving the distributor a defined territory, a notice period and a fair exit, and so keeps the commercial arrangement alive.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t02', title: 'Seven clauses every commercial contract needs',
+    key: 'Confidentiality, dispute resolution, jurisdiction and governing law, termination, indemnity, liquidated damages and force majeure are the core protective clauses of any commercial contract.',
+    body: [
+      { type: 'p', text: 'Whatever the transaction, certain clauses decide how well a commercial contract protects its parties when something goes wrong. The draftsman should check every commercial agreement for each of them before it is finalised.' },
+      { type: 'list', items: [
+        'Confidentiality clause: prevents unauthorised disclosure of confidential information exchanged under the contract.',
+        'Dispute resolution clause: states how disputes arising from the transaction will be handled, for example negotiation first and arbitration thereafter.',
+        'Jurisdiction and governing law: names the court that will have jurisdiction over matters arising from the transaction and the law that governs the contract. This is especially important in cross-border transactions, where two legal systems could otherwise apply.',
+        'Termination clause: details how either party can opt out of the arrangement and the conditions on which the contract will end.',
+        'Indemnity clause: protects a party from liabilities caused by a breach of contract by the other party or by negligent acts of third parties.',
+        'Liquidated damages clause: specifies in advance the damages payable on breach.',
+        'Force majeure clause: removes liability for failure to perform a contractual obligation caused by unforeseen and unavoidable circumstances.'
+      ] },
+      { type: 'p', text: 'These clauses travel across every agreement in this chapter. The LLP agreement carries an arbitration clause and indemnities; the joint venture agreement adds an exit mechanism; the outsourcing specimen contains a full force majeure clause with a 21-day notice and a 180-day consultation trigger; the NDA carries injunctive relief and survival terms. A draftsman who knows the seven core clauses can assemble any commercial contract around the commercial terms the client has negotiated.' },
+      { type: 'example', text: 'A supply contract between an Indian buyer and a Singapore seller says nothing about governing law or the forum. When a shipment is rejected, the seller sues in Singapore under Singapore law and the buyer sues in Mumbai. Two sets of proceedings, two sets of lawyers and the risk of conflicting judgments all follow from one missing clause.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t03', title: 'The LLP agreement: what it is and when it is filed',
+    key: 'An LLP agreement is the written contract among the partners, or between the LLP and its partners, fixing their mutual rights and duties; it must be filed with the MCA within 30 days of incorporation, and where it is silent the First Schedule to the LLP Act applies.',
+    body: [
+      { type: 'p', text: 'A limited liability partnership is governed by the Limited Liability Partnership Act, 2008, which was brought into force in 2009 (the module prints 2008). The LLP agreement is a written contract between the partners of the LLP, or between the LLP and its designated partners. It establishes the rights and duties of the partners towards each other and towards the LLP.' },
+      { type: 'p', text: 'The agreement must be executed and filed with the Ministry of Corporate Affairs within 30 days of the incorporation of the LLP. It is the foundation for the smooth running of the LLP: it settles how decisions are taken, how a new partner is admitted, how an existing partner leaves and how roles change. A well-structured LLP agreement is the backbone of the firm.' },
+      { type: 'section', act: 'Limited Liability Partnership Act, 2008', sec: '23(4)', name: 'Default rules where the agreement is silent', text: 'In the absence of agreement as to any matter, the mutual rights and duties of the partners and the mutual rights and duties of the limited liability partnership and the partners shall be determined by the provisions relating to that matter as are set out in the First Schedule.' },
+      { type: 'p', text: 'This is why the drafting matters. Anything the partners do not write down is decided for them by the First Schedule, whose defaults may not suit the business: equal sharing of capital and profits regardless of contribution, no remuneration for working partners, and so on. A careful draft either deals with each matter expressly or states that the First Schedule will not apply.' },
+      { type: 'example', text: 'Three partners contribute ₹50 lakh, ₹30 lakh and ₹20 lakh to an LLP but never sign an LLP agreement. Under the First Schedule they share profits equally, one-third each, and the partner who manages the business full-time cannot claim a salary. A signed agreement fixing a 50:30:20 ratio and remuneration for the working partner would have avoided both results.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t04', title: 'Contents of an LLP agreement',
+    key: 'An LLP agreement sets out the name, date and parties, definitions, place of business, business activity, duration, accounts and audit, contributions, records and banking, profit allocation, dissociation, partners’ rights to records, management and fiduciary duty, arbitration and other provisions.',
+    body: [
+      { type: 'p', text: 'The LLP agreement is the internal constitution of the firm. Fifteen heads of content are expected in it.' },
+      { type: 'list', items: [
+        'Name of the LLP: it must end with “LLP” or “Limited Liability Partnership” as required by the LLP Act, 2008.',
+        'Date of the agreement and parties: executed within 30 days of incorporation, between all the partners and the designated partners, stating the date on which it is entered into.',
+        'Introductory provisions: the definitions of terms used in the agreement.',
+        'Place of business: the registered office of the LLP.',
+        'Business activity: the activities to be carried on, of the same nature as approved by the MCA at the time of incorporation.',
+        'Duration: if the LLP is formed for a specific period or object, that period or object, after which it is dissolved or closed; otherwise, until it is terminated with the consent of the partners.',
+        'Accounting and auditing: cash or accrual basis, when a partner may access the books, and whether an audit is mandatory or follows the rules in the Act.',
+        'Partners’ contribution and method of contribution: the capital ratio, interest on contribution, profit sharing ratio and the period after which capital may be withdrawn.',
+        'Record keeping and bank arrangements: maintenance, storage and recording of books and documents.',
+        'Allocation and distribution: profit sharing and interim or final distribution in the agreed ratio.',
+        'Dissociation of a partner: when a partner may withdraw, and the partner’s rights, including rights in assets, after dissociation. This is one of the vital clauses.',
+        'Partners’ rights to records: each partner may inspect the records, which guards against misappropriation.',
+        'Management and fiduciary duty: liability of management and the person responsible for confidential information.',
+        'Arbitration and general provisions: reference of disputes to an arbitrator whose award binds both sides.',
+        'Other provisions: admission of new partners and their rights, changes in designation, the right to take part in the business, title and interest in assets, the right to carry on an independent business, recovery of debts, transfer of a partner’s rights, meetings, decision-making, agenda, voting, readmission, cross purchase and redemption of a partner’s rights.'
+      ] },
+      { type: 'example', text: 'Exam answer plan for “What should an LLP agreement contain?”: list the fifteen heads, then single out three that most often cause disputes (contribution and profit sharing, dissociation of a partner, and meetings and voting) and explain why each must be drafted expressly rather than left to the First Schedule.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t05', title: 'The First Schedule: defaults when the LLP agreement is silent',
+    key: 'Without agreement, partners share capital, profits and losses equally, may all take part in management, get no remuneration, cannot admit a partner without unanimous consent, decide by majority (one partner one vote) except a change of business, and cannot expel a partner without an express power.',
+    body: [
+      { type: 'p', text: 'The First Schedule to the LLP Act, 2008 is the fall-back rule book. It applies, matter by matter, wherever the LLP agreement says nothing. Knowing it tells the draftsman what will happen if a clause is left out, and which defaults the partners will usually want to change.' },
+      { type: 'list', items: [
+        'Mutual rights and duties are governed by the LLP agreement and, in its absence on any matter, by the Schedule.',
+        'All partners are entitled to share equally in the capital, profits and losses of the LLP.',
+        'The LLP shall indemnify each partner for payments made and personal liabilities incurred in the ordinary and proper conduct of its business, or in anything necessarily done to preserve its business or property.',
+        'Every partner shall indemnify the LLP for any loss caused by his fraud in the conduct of its business.',
+        'Every partner may take part in the management of the LLP.',
+        'No partner is entitled to remuneration for acting in the business or management of the LLP.',
+        'No person may be introduced as a partner without the consent of all the existing partners.',
+        'Matters are decided by a resolution passed by a majority in number of the partners, each partner having one vote; but no change may be made in the nature of business without the consent of all partners.',
+        'Decisions must be recorded in the minutes within thirty days and kept at the registered office.',
+        'Each partner shall render true accounts and full information of all things affecting the LLP to any partner or his legal representatives.',
+        'A partner who, without consent, carries on a competing business of the same nature must account for and pay over to the LLP all profits made in it.',
+        'Every partner shall account to the LLP for any benefit derived without its consent from any transaction concerning the LLP, or from any use of its property, name or business connection.',
+        'No majority of partners can expel a partner unless a power to do so has been conferred by express agreement.',
+        'Disputes arising out of the LLP agreement which cannot be resolved under it are referred to arbitration under the Arbitration and Conciliation Act, 1996.'
+      ] },
+      { type: 'p', text: 'The specimen LLP agreement therefore contains a clause excluding the First Schedule altogether, and then deals expressly with each matter the Schedule would otherwise govern: profit sharing in the ratio of capital, remuneration and interest for partners, admission of new partners and an express power of expulsion for fraud.' },
+      { type: 'example', text: 'Two of three partners in an LLP want to remove the third for persistent absence. If the agreement contains no power of expulsion, the Schedule bars them: no majority can expel a partner without an express power in the agreement. The clause must be drafted at the outset, when relations are good.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t06', title: 'Specimen LLP agreement: formation, capital and partners’ rights',
+    key: 'The specimen opens with the date, three parties and recitals, then fixes the name, registered office, capital contribution and profit sharing ratio, objects, common seal, admission of partners, exclusion of the First Schedule, remuneration and interest, and the partners’ rights, including perpetual succession.',
+    body: [
+      { type: 'p', text: 'The first half of the specimen settles how the LLP is constituted and what each partner puts in and takes out. Note the clause excluding the First Schedule: once it is in, every matter must be dealt with in the agreement itself.' },
+      { type: 'draft', title: 'Limited Liability Partnership Agreement (Part 1)', lines: [
+        "^LIMITED LIABILITY PARTNERSHIP AGREEMENT",
+        "[[THIS AGREEMENT of Limited Liability Partnership is made at {{place}} on this {{day}} day of {{month}}, {{year}}]]",
+        "^BETWEEN",
+        "(1) {{Name of company}}, [[a company registered under the Companies Act, 2013, having its Registered Office at {{address}}, through its authorised representative {{name}}, which expression shall, unless repugnant to the subject or context, include its successors, nominees and permitted assignees]], hereinafter called the FIRST PARTY;",
+        "(2) {{Name}}, s/o, d/o, w/o {{name}}, r/o {{address}}, [[which expression shall, unless repugnant to the subject or context, include his/her legal heirs, successors, nominees and permitted assignees]], hereinafter called the SECOND PARTY; and",
+        "(3) {{Name}}, s/o, d/o, w/o {{name}}, r/o {{address}}, [[which expression shall, unless repugnant to the subject or context, include his/her legal heirs, successors, nominees and permitted assignees]], hereinafter called the THIRD PARTY.",
+        "(The First Party, the Second Party and the Third Party are collectively referred to as the PARTNERS.)",
+        "WHEREAS the First Party is {{description}};",
+        "WHEREAS the Second Party is {{description}};",
+        "WHEREAS the Third Party is {{description}};",
+        "[[NOW the Parties are interested in forming a Limited Liability Partnership under the Limited Liability Partnership Act, 2008 and intend to record the terms and conditions of the said LLP as below.]]",
+        "IT IS HEREBY AGREED BY AND BETWEEN THE PARTIES AS FOLLOWS:",
+        "Name of the LLP",
+        "~1. [[The Limited Liability Partnership shall be carried on in the name and style of M/s {{name}} LLP, hereinafter called the LLP.]]",
+        "Registered Office",
+        "~2. [[The LLP shall have its Registered Office at {{address}} and/or at such other place or places as shall be agreed to by the majority of the Partners from time to time.]]",
+        "Capital Contribution",
+        "~3. [[The Capital Contribution of the LLP shall be ₹{{amount}} (Rupees {{in words}} only), contributed by the Partners in the following proportions:]]",
+        "| Partner | Share | Amount (₹)",
+        "| First Party | {{ }}% | {{amount}}",
+        "| Second Party | {{ }}% | {{amount}}",
+        "| Third Party | {{ }}% | {{amount}}",
+        "~[[Any further contribution required by the LLP shall be brought in by the Partners in their profit sharing ratio.]]",
+        "Profit Sharing Ratio",
+        "~4. [[The Partners shall share the profits and losses of the LLP in the ratio of their respective Capital Contribution. The net profits and losses shall be arrived at after providing for remuneration to the Designated and working Partners and interest on Partners’ contribution or on loans given by them to the LLP.]]",
+        "Business and Objects",
+        "~5. [[The business of the LLP shall be: (a) {{object}}; (b) {{object}}; and other incidental and ancillary business more particularly described in Schedule A, or any other business as may be decided by the majority of the Partners.]]",
+        "Common Seal",
+        "~6. The LLP shall have a common seal, to be affixed on documents as decided by the Partners under the signature of any of the Designated Partners.",
+        "~7. [[Immovable properties purchased by the LLP shall be clear, marketable and free from all encumbrances.]]",
+        "Admission of New Partner",
+        "~8. [[No person shall be introduced as a new partner without the consent of all the existing Partners. The incoming partner shall give prior consent to act as a Partner of the LLP.]]",
+        "~9. [[The contribution of a new partner may be tangible, intangible, movable or immovable property, subject to a minimum contribution of ₹{{amount}}.]]",
+        "~10. The profit sharing ratio of the incoming partner shall be in proportion to his capital contribution.",
+        "First Schedule not to apply",
+        "~11. [[The provisions of the First Schedule to the Limited Liability Partnership Act, 2008 shall not apply to the LLP, which shall be governed by the terms of this Agreement.]]",
+        "Remuneration and Interest",
+        "~12. [[The LLP shall pay such remuneration to the Designated Partners and working Partners for their services as may be decided by the majority of the Partners.]]",
+        "~13. The LLP shall pay such interest on capital contribution as may be decided by the majority of the Partners.",
+        "~14. [[Any sum advanced by a Partner over and above his capital contribution shall be a debt due from the LLP to that Partner and shall carry simple interest at {{rate}}% per annum or such other rate as the Partners may decide.]]",
+        "Rights of the Partners",
+        "~15. All Partners shall have rights, title and interest in all the assets and properties of the LLP in the proportion of their capital contribution.",
+        "~16. All Partners shall be working Partners and shall give such time and attention as may be required for the business of the LLP.",
+        "~17. Every Partner shall have access to, and may inspect and take copies of, any of the books of the LLP.",
+        "~18. [[Each Partner may carry on a separate and independent business, provided that he intimates the LLP before commencing it, obtains the written consent of the LLP where the business directly or indirectly competes with that of the LLP, and does not use the name of the LLP in it.]]",
+        "~19. [[The LLP shall have perpetual succession, and the death, retirement or insolvency of any Partner shall not dissolve the LLP.]]",
+        "~20. On retirement, a Partner shall be entitled to full payment in respect of all his rights, title and interest in the LLP; on insolvency, his rights, title and interest shall come to an end.",
+        "~21. [[On the death of a Partner, any one of his heirs shall be admitted as a Partner in his place, and his heirs, executors and administrators shall be paid in full for the right, title and interest of the deceased Partner.]]",
+        "~22. If the heirs of a deceased Partner opt not to become Partners, the surviving Partners shall have the option to purchase the contribution of the deceased Partner."
+      ] },
+      { type: 'p', text: 'Clauses 19 to 22 reflect the corporate character of an LLP. Unlike a firm under the Indian Partnership Act, 1932, an LLP is a body corporate with perpetual succession, so a partner’s death, retirement or insolvency affects only that partner’s interest; the agreement must say what happens to that interest.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t07', title: 'Specimen LLP agreement: duties, meetings and exit',
+    key: 'The second half binds partners to account for benefits, act faithfully and indemnify for fraud; offers a partner’s share first to the others on 15 days’ notice; lists acts needing written consent; fixes meetings on 15 days’ notice with minutes in 30 days; and provides for designated partners, accounts, banking, indemnity, arbitration, 30 days’ resignation notice, expulsion only for fraud, and winding up by consent.',
+    body: [
+      { type: 'p', text: 'The second half of the specimen governs conduct: what partners owe the LLP, how decisions are taken, who answers for compliance, and how a partner leaves.' },
+      { type: 'draft', title: 'Limited Liability Partnership Agreement (Part 2)', lines: [
+        "Duties of the Partners",
+        "~23. [[Every Partner shall account to the LLP for any benefit derived by him without the consent of the LLP from any transaction concerning the LLP, or from any use by him of the property, name or any business connection of the LLP.]]",
+        "~24. Each Partner shall be just and faithful to the other Partners in the conduct of the business and all transactions of the LLP.",
+        "~25. [[Every Partner shall indemnify the LLP and the other Partners for any loss caused to it by his fraud in the conduct of the business of the LLP.]]",
+        "~26. Each Partner shall render true accounts and full information of all things affecting the LLP to any Partner or his legal representatives.",
+        "~27. [[A Partner desiring to transfer or assign his interest in the LLP shall first offer it to the remaining Partners by giving 15 days’ notice; in the absence of any response, he may transfer or assign it in the market.]]",
+        "~28. [[No Partner shall, without the written consent of the LLP:]]",
+        "~(a) engage or dismiss any employee of the LLP, except for gross misconduct;",
+        "~(b) employ any money, goods or effects of the LLP or pledge its credit, except in the ordinary course of business and for the benefit of the LLP;",
+        "~(c) lend money or give credit on behalf of the LLP, or deal with any person whom the LLP has in writing forbidden it to deal with, any loss so incurred to be made good by that Partner;",
+        "~(d) enter into any bond, become bail, guarantor or surety, or do anything whereby the property of the LLP may be seized or endangered;",
+        "~(e) assign, mortgage or charge his share in the LLP or any of its assets, or make any other person a partner or sub-partner;",
+        "~(f) compromise, compound, release or discharge any debt due to the LLP, except upon payment in full;",
+        "~(g) engage directly or indirectly in any business competing with that of the LLP.",
+        "Meetings of Partners",
+        "~29. [[Matters listed in Schedule B shall be decided by a resolution passed by a majority in number of the Partners, each Partner having one vote.]]",
+        "~30. [[A meeting of the Partners may be called by 15 days’ prior notice to every Partner at his residential address or e-mail ID; a meeting may be called at shorter notice if a majority of the Partners agree in writing, before or after the meeting.]]",
+        "~31. Meetings shall ordinarily be held at the Registered Office or at any other convenient place.",
+        "~32. With the written consent of all Partners, a meeting may be conducted through tele-conferencing or video-conferencing.",
+        "~33. [[The LLP shall record its decisions in the minutes within thirty days of taking them and keep them at its Registered Office.]]",
+        "Designated Partners",
+        "~34. [[The authorised representatives of the First Party and the Second Party shall act as the Designated Partners of the LLP in terms of the Limited Liability Partnership Act, 2008.]]",
+        "~35. [[The Designated Partners shall be responsible for all acts required to be done by the LLP for compliance with the Act, including filing every document, return and statement.]]",
+        "~36. The Designated Partners shall be responsible for all acts and deeds arising out of this Agreement.",
+        "~37. Each Partner shall pay his separate debts and indemnify the other Partners and the LLP against any loss arising from them.",
+        "Books of Account and Bank Accounts",
+        "~38. The books of account shall be kept at the Registered Office for access, inspection and copying by all Partners.",
+        "~39. [[The accounting year shall be the financial year from 1st April to 31st March; the first accounting year shall run from the date of commencement of the LLP till 31st March of the subsequent year.]]",
+        "~40. The bankers of the LLP shall be {{Bank}}, {{Branch}}, or such other bank as the Partners may agree.",
+        "~41. [[Bank accounts, loans and credit limits of the LLP may be opened and operated by the Designated Partners and other Partners singly or jointly as the Partners may agree.]]",
+        "Extent of Liability of the LLP",
+        "~42. [[The LLP is not bound by anything done by a Partner in dealing with a person if the Partner has no authority to act for the LLP in that act, and the person knows that he has no authority or does not know or believe him to be a Partner.]]",
+        "Indemnity",
+        "~43. The LLP shall indemnify each Partner for payments made and personal liabilities incurred in the ordinary and proper conduct of its business, or in anything necessarily done to preserve its business or property.",
+        "~44. [[The LLP shall indemnify and defend its Partners and officers against all liability arising out of their performance as Partners and officers, except for gross negligence or wilful misconduct of the person seeking indemnity.]]",
+        "Arbitration",
+        "~45. [[All disputes between the Partners, or between the Partners and the LLP, arising out of this Agreement which cannot be resolved under it shall be referred to arbitration under the Arbitration and Conciliation Act, 1996.]]",
+        "Cessation of Partners",
+        "~46. [[A Partner may cease to be a Partner by giving not less than 30 days’ notice in writing to the other Partners of his intention to resign.]]",
+        "~47. [[No majority of Partners may expel a Partner except where he has been found guilty of carrying on the business of the LLP with a fraudulent purpose.]]",
+        "Winding up",
+        "~48. The LLP may be wound up with the consent of all the Partners, subject to the Limited Liability Partnership Act, 2008.",
+        "[[IN WITNESS WHEREOF the Parties have set and subscribed their respective hands and seals on the day and year first above written.]]",
+        "| First Party | Second Party | Third Party",
+        "| {{Name, signature and details}} | {{Name, signature and details}} | {{Name, signature and details}}",
+        "Witnesses:",
+        "~1. {{Name, signature and details}}",
+        "~2. {{Name, signature and details}}",
+        "^SCHEDULE A",
+        "^Incidental, ancillary or other business of the LLP",
+        "^SCHEDULE B",
+        "^Matters to be decided by a resolution passed by a majority in number of the Partners"
+      ] },
+      { type: 'p', text: 'Three clauses carry most marks in an exam draft: the restrictive list in clause 28, the meetings and minutes clauses (15 days’ notice, minutes within 30 days), and the exit clauses (30 days’ resignation notice; expulsion only for fraud, which supplies the express power the First Schedule would otherwise require).' }
+    ]
+  },
+  {
+    id: 'drafting-05-t08', title: 'Joint ventures: meaning, structures and key clauses',
+    key: 'A joint venture pools the resources of two or more businesses for a project or an ongoing purpose; it may be contractual, a de facto partnership, or a new company (SPV), and its agreement must cover parties, purpose, structure, contributions, shares, management, finance, confidentiality, warranties, indemnity, non-compete, dispute resolution, force majeure and exit.',
+    body: [
+      { type: 'p', text: 'A joint venture (JV) is a strategic arrangement between two or more businesses in which resources are pooled to work together on a specific project or on an ongoing basis. It lets businesses combine different areas of expertise. Each participant shares in the profits, losses and costs, yet the venture is its own undertaking, separate from the participants’ other business interests.' },
+      { type: 'p', text: 'The parties must define their roles and responsibilities early, and decide how they will work together to reach the venture’s targets. Before going far, they should settle four questions: is the deal short-term or long-term; should a separate company be set up; is it only a loose collaboration; and is a merger or acquisition contemplated later?' },
+      { type: 'h', text: 'Three structures' },
+      { type: 'list', items: [
+        'Contractual joint venture: two or more parties collaborate on a specific project, share the costs of research and development, or share knowledge and expertise on an ongoing basis, without forming a new entity.',
+        'Partnership: where two or more parties work together and carry on a business in common with a view to profit, they form a de facto partnership, even if they are unaware of it.',
+        'Limited liability company: for a high-cost project, such as developing a new product or service, where both parties put in capital, they may form a new company for the purpose, sometimes called a special purpose vehicle (SPV).'
+      ] },
+      { type: 'h', text: 'Important clauses of a JV agreement' },
+      { type: 'list', items: [
+        'Parties to the joint venture',
+        'Business object and purpose of the joint venture',
+        'Structure of the joint venture',
+        'Contribution and obligations of the parties',
+        'Distribution of shares',
+        'Management',
+        'Financial arrangements',
+        'Rights and confidentiality',
+        'Representations and warranties',
+        'Indemnity clause',
+        'Non-compete clause',
+        'Dispute resolution',
+        'Force majeure',
+        'Exit mechanism and termination'
+      ] },
+      { type: 'p', text: 'Compatibility of the parties is essential to any JV in India. The venture should have a distinct objective, and its conditions should be spelled out in the JV agreement.' },
+      { type: 'example', text: 'A Japanese electronics maker and an Indian component manufacturer want to make inverters in Pune. Because the project needs a new plant and both will invest capital, they incorporate an SPV, hold 50:50, and sign a JV agreement covering board seats, technology contribution, a five-year lock-in on shares, a right of first refusal and an exit by valuation if either wants out.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t09', title: 'Specimen joint venture agreement with a foreign company',
+    key: 'The specimen forms a new Indian private company owned equally by the foreign and Indian parties, records each side’s contribution (cash, plant and IP from the foreign party; technical assistance and property from the Indian party), locks in shares for five years with a right of first offer at a valued price, and makes the agreement subject to Government approvals.',
+    body: [
+      { type: 'p', text: 'The specimen is a JV through a new company: a US computer maker and an Indian software company set up an Indian private company in equal shares. Note how contributions in kind are converted into shares, how share transfers are restricted, and how Government approval is made a condition.' },
+      { type: 'draft', title: 'Joint Venture Agreement (with a foreign company)', lines: [
+        "^JOINT VENTURE AGREEMENT",
+        "[[THIS JOINT VENTURE AGREEMENT is made on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "^BETWEEN",
+        "[[AMCO INC., incorporated under the laws of the United States of America, having its office at {{address}}]] (hereinafter referred to as “AMCO”) of the ONE PART;",
+        "^AND",
+        "[[INCO LTD., a company registered under the Companies Act, 2013, having its registered office at {{address}}]] (hereinafter referred to as “INCO”) of the OTHER PART.",
+        "WHEREAS AMCO carries on business as manufacturer of, dealer in and exporter of computers, computer hardware and software, has a worldwide market and intends to extend its market in India and elsewhere;",
+        "AND WHEREAS INCO carries on business as manufacturer of, dealer in and exporter of computer software and intends to expand its business in India and abroad;",
+        "[[AND WHEREAS AMCO and INCO intend to co-operate in manufacturing, dealing in and exporting computers, hardware and software in India and abroad for mutual benefit by setting up a new company.]]",
+        "NOW THESE PRESENTS WITNESS and the parties hereby agree as follows:",
+        "~1. [[A company shall be incorporated under the Companies Act, 2013 under the name and style of Indo-American Company Private Limited, having its Registered Office at {{address}}.]]",
+        "~2. AMCO and three of its nominees and INCO and three of its nominees shall be the subscribers to the Memorandum and Articles of Association of the new company.",
+        "~3. [[The share capital of the new company shall be held by AMCO and INCO in equal proportions.]]",
+        "~4. The Memorandum and Articles of Association of the new company shall be settled in mutual consultation and shall govern the rights and obligations of AMCO and INCO in relation to it.",
+        "~5. [[AMCO shall be allotted shares partly for cash and partly in consideration of the plant, machinery and equipment supplied by it, the assignment of its patent rights, trade marks, trade names and licences to the new company, and the transfer of technical formulae, inventions, secret processes and technical information for the manufacture, development, servicing and improvement of the products.]]",
+        "~6. INCO shall furnish technical assistance and expertise to the new company for assembly, installation, start-up and the smooth running of manufacturing and selling.",
+        "~7. INCO shall furnish all other technical assistance and advice on the operation and repair of plant and machinery, testing, training and research and development facilities.",
+        "~8. [[Neither AMCO nor INCO shall transfer the shares allotted to it within five years from the date of allotment; thereafter a party intending to transfer any share shall first offer it to the other party at a price determined by a valuer appointed by mutual agreement or, failing agreement, on application to the Indian Chamber of Commerce.]]",
+        "~9. The new company shall manufacture computers, hardware, software and allied products, market them in India and export them under the trade or brand name made available by AMCO or any other name, and shall obtain new trade marks and patents.",
+        "~10. [[AMCO shall buy 75% of the products of the new company for export through its own organisations or outlets at a remunerative price not below the price at which the products are sold in India.]]",
+        "~11. Neither party shall carry on its own business in a manner that directly and adversely affects the business and profitability of the new company.",
+        "~12. The expenses of setting up and promoting the new company shall be shared equally by AMCO and INCO.",
+        "~13. [[INCO shall pay for its shares in cash and in kind, including by transfer of immovable property for the factory and office accommodation, valued by mutual agreement.]]",
+        "~14. [[Any dispute arising in relation to this Agreement, its construction, validity, performance or breach shall be referred to the Indian Chamber of Commerce for settlement by arbitration or conciliation at Kolkata, and the decision shall be final and binding on both parties.]]",
+        "~15. [[This Agreement is subject to the approval of the Government of India and other concerned authorities.]]",
+        "~16. [[Any additions or alterations required by conditions imposed by the Government of India or any approving authority shall be incorporated by a supplemental agreement, and the Memorandum and Articles of the new company shall be brought into conformity with them.]]",
+        "[[IN WITNESS WHEREOF the parties have signed, sealed and delivered these presents on the day, month and year first above written.]]",
+        "| For AMCO INC. | For INCO LTD.",
+        "| {{Name}}, pursuant to the Board resolution dated {{date}} | {{Name}}, pursuant to the Board resolution dated {{date}}",
+        "Signed in the presence of:",
+        "~1. {{Name and details of witness}}",
+        "~2. {{Name and details of witness}}"
+      ] },
+      { type: 'p', text: 'Note the authority line under each signature: a company executes through a person authorised by a Board resolution, and the date of that resolution is recorded in the execution block.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t10', title: 'Foreign collaboration agreements and the Government guidelines',
+    key: 'A foreign collaboration is co-operation between an Indian and a foreign party for technical know-how, training or services; the guidelines require equity in cash, lump sums in three instalments, royalty of about 3–5% on net ex-factory price with no minimum guarantee, a normal term of 8 (maximum 10) years, free exports and sub-licensing, Indian consultants first, no compulsory foreign brand, Indian law and Central Government approval.',
+    body: [
+      { type: 'p', text: 'When two parties join hands to exchange technical know-how, designs and drawings, to train one party’s technical personnel in the other’s manufacturing or research divisions, or to provide continuing technical, administrative or managerial services, they are collaborating. In practice “collaboration” means co-operation between a party in India and a party abroad, and the agreements between them are called foreign collaboration agreements. Indian entrepreneurs have used them to obtain know-how in agriculture, mining, oil exploration, power generation and many other fields.' },
+      { type: 'example', text: 'A owns a plot and B is a builder. They agree that B will construct four floors on the plot at his own cost; A will take two floors and B will keep the other two in lieu of the construction cost. Neither pays the other; each uses the other’s resource. This is a collaboration contract, the domestic counterpart of the arrangement discussed in this topic.' },
+      { type: 'p', text: 'To ensure quick and uniform processing, the Central Government issued guidelines for prospective collaborators. A collaboration agreement must be drafted to comply with them.' },
+      { type: 'list', items: [
+        'Investment: where equity participation is involved, the value of shares to be acquired should be brought in cash.',
+        'Lump sum payment for technology transfer: one-third after Central Government approval of the agreement, one-third on transfer of the technical documents, and one-third on commencement of commercial production.',
+        'Royalty: calculated on the net ex-factory selling price less excise duties and the cost of imported components; normally 3% to 5%, depending on the technology. A fixed royalty is preferred in certain cases. There should be no minimum guaranteed royalty regardless of production.',
+        'Duration: normally eight years, subject to a maximum of ten. Approval is usually for five years from the agreement or from commencement of commercial production, the total not exceeding eight years from the agreement.',
+        'Renewal or extension: the Central Government may consider it on merit.',
+        'Remittances: allowed only at prevailing exchange rates.',
+        'Sub-licensing: no restriction should normally be imposed on sub-licensing the know-how to other Indian parties, on mutually agreed terms and subject to Central Government approval.',
+        'Exports: no restriction on free export to all countries, except where the foreign collaborator has licensing arrangements in specified countries.',
+        'Procurement: no restriction on the Indian party’s procurement of capital goods, components, spares and raw materials; the Indian party must control pricing and selling arrangements.',
+        'Technicians: the number, terms and remuneration of technicians deputed either way are subject to Reserve Bank of India approval.',
+        'Training: adequate facilities must be provided for training Indian technicians in research and development.',
+        'Indian patents: the royalty or lump sum should compensate for use of a patent until its expiry, and the Indian company should be free to manufacture the item after the agreement expires without further payment.',
+        'Consultancy: consultancy should be obtained from an Indian company; if foreign consultancy is essential, the prime consultant should still be Indian.',
+        'Brand name: no insistence on foreign brand names for products sold in India; foreign brands may be used on exports.',
+        'Indian laws: every collaboration agreement shall be subject to Indian law.',
+        'Approval: every foreign collaboration agreement shall be approved by the Central Government.'
+      ] },
+      { type: 'p', text: 'Two clauses must therefore appear in every foreign collaboration agreement: “The agreement shall be subject to Indian laws” and “The agreement shall be subject to the approval of the Government of India.” These guidelines belong to the approval-based regime under which collaborations were cleared case by case; today most technology transfer and royalty payments fall under the automatic route of the foreign exchange framework, but the guidelines remain the reference for drafting answers.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t11', title: 'Specimen foreign collaboration agreement',
+    key: 'The UK party supplies know-how, drawings, advice, technicians and training; the Indian company pays a lump sum in thirds (on approval, on supply of drawings within 15 days, and the rest in three annual instalments after production); the term is 5 years extendable by 5 with approval; exports and procurement are free; secrecy, return of data, patent compensation, Indian law and Government approval close it.',
+    body: [
+      { type: 'p', text: 'The specimen shows how the guidelines are turned into covenants: phased lump sum, freedom to export and buy inputs, no compulsory foreign brand, patent compensation, and the two mandatory clauses at the end.' },
+      { type: 'draft', title: 'Foreign Collaboration Agreement', lines: [
+        "^FOREIGN COLLABORATION AGREEMENT",
+        "[[This Foreign Collaboration Agreement is executed on this {{day}} day of {{month}}, {{year}}]]",
+        "^BETWEEN",
+        "[[M/s {{name}}, a foreign company incorporated in the United Kingdom and having its registered office at {{address}}]] (hereinafter called the “U.K. company”) of the ONE PART;",
+        "^AND",
+        "[[M/s {{name}}, a company incorporated in India under the Companies Act, 2013 and having its registered office at {{address}}]] (hereinafter called the “Indian company”) of the OTHER PART.",
+        "WHEREAS the Indian company has been incorporated with the object of manufacturing {{products}} and has constructed factory buildings, installed plant and machinery and commenced production;",
+        "AND WHEREAS the Indian company, to improve quality and increase production, desires to procure the latest technique and know-how and has requested the U.K. company, which is engaged in the same line of manufacture, to extend technical assistance;",
+        "[[AND WHEREAS the U.K. company has agreed to furnish know-how in the form of designs, plans, engineering drawings and technical advice, to supply technicians, and to train Indian personnel, on the terms set out below.]]",
+        "NOW THIS AGREEMENT WITNESSES AS FOLLOWS:",
+        "~1. [[In consideration of the remuneration hereinafter provided, the U.K. company shall:]]",
+        "~(a) supply technical advice and know-how for improving the existing factories and installing additional plant and machinery for the manufacture of {{products}};",
+        "~(b) supply plans, factory designs and layouts, charts, drawings, documentation and other technical know-how for that purpose;",
+        "~(c) advise on the purchase of further plant and machinery;",
+        "~(d) lend the services of its technicians for improving the factories and installing additional plant;",
+        "~(e) provide technicians from its own staff at the Indian factory whenever necessary;",
+        "~(f) impart technical training to selected Indian personnel at its works in England or in associated companies; and",
+        "~(g) advise the Indian company promptly on any technical or manufacturing problem referred to it during the continuance of this Agreement.",
+        "~2. [[For the know-how and data so supplied, the Indian company shall pay the U.K. company a lump sum of ₹{{amount}}, payable: (a) one-third on approval of this Agreement by the Central Government; (b) one-third on the U.K. company supplying the charts, plans, drawings, documentation and know-how, which shall be done within 15 days of such approval; and (c) the balance one-third in three equal annual instalments after commencement of production.]]",
+        "~3. [[This Agreement shall be in force for five years in the first instance, extendable by a further five years by mutual agreement and subject to the approval of the Central Government.]]",
+        "~4. The Indian company may, but shall not be bound to, use foreign brand names on its products for internal sale or export.",
+        "~5. [[There shall be no restriction on the Indian company exporting its products to foreign countries.]]",
+        "~6. The Indian company shall not pledge, mortgage, assign or sub-license the know-how, data, designs or layouts to any other party without the written consent of the U.K. company.",
+        "~7. There shall be no restraint on the Indian company’s own arrangements for procurement of raw materials, spares and components, or for pricing and selling its products.",
+        "~8. Technicians deputed by the U.K. company shall be paid their salary, travelling expenses and boarding and lodging by the Indian company.",
+        "~9. The Indian company shall likewise bear all expenses of its personnel sent to the U.K. company for training.",
+        "~10. Each party shall inform the other of any new development in design or methods of manufacture applicable to the products of the Indian company.",
+        "~11. [[The Indian company shall maintain the utmost secrecy about the technical data supplied and shall keep all data on manufacturing processes under lock and key.]]",
+        "~12. [[The payment to the U.K. company includes compensation for use of the patent rights for their duration, and the Indian company shall have the right to manufacture the products even after the expiry of this Agreement.]]",
+        "~13. During the continuance of this Agreement, the Indian company shall refer technical problems only to the U.K. company, as its sole technical consultant.",
+        "~14. [[On expiry or termination of this Agreement, the Indian company shall return all information, data and material received from the U.K. company and shall not communicate any of it to any person.]]",
+        "~15. [[This Agreement shall be subject to Indian laws.]]",
+        "~16. [[This Agreement shall be subject to the approval of the Government of India.]]",
+        "[[IN WITNESS WHEREOF the parties have signed this Agreement on the day and year first above written in the presence of the following witnesses.]]",
+        "| For the Indian company | For the U.K. company",
+        "| {{Name}}, pursuant to the Board resolution dated {{date}} | {{Name}}, pursuant to the Board resolution dated {{date}}",
+        "Signed in the presence of:",
+        "~1. {{Name and details of witness}}",
+        "~2. {{Name and details of witness}}"
+      ] },
+      { type: 'p', text: 'Compare clause 2 with the guideline: the specimen pays the last third in three annual instalments after production begins, which keeps the collaborator interested in the success of the plant, while the guideline pays it on commencement of production. Clause 13, making the U.K. company the sole technical consultant, sits uneasily with the guideline preferring Indian consultants; in a live draft, the client’s freedom on consultancy should be preserved.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t12', title: 'Joint development agreements',
+    key: 'In a JDA the landowner contributes land and the developer builds, obtains approvals and markets the project, paying the owner a lump sum, a share of revenue or a share of the built area; the developer avoids the land cost and the owner gets a better price than an outright sale.',
+    body: [
+      { type: 'p', text: 'Real estate has developed its own form of collaboration: the joint development arrangement, in which the landowner and the developer combine their resources and efforts. In a Joint Development Agreement (JDA), the landowner contributes the land for a real estate project and the developer undertakes the development of the property, obtaining approvals, launching and marketing the project. In return the developer pays a lump sum, a percentage of the sales revenue, or a share of the newly constructed area, as the parties agree.' },
+      { type: 'p', text: 'Land is a substantial part of the total cost of a real estate project. Under a JDA the developer need not invest in buying land at the outset and can apply its expertise with limited resources. The landowner, who may lack the experience to develop the land, gets a better price than an outright sale would fetch. It is a commercial arrangement of convenience, a win-win in which both sides exploit their resources without much financial investment.' },
+      { type: 'p', text: 'A JDA that hands the developer possession in part performance of a contract for transfer of the land should be registered: section 53A of the Transfer of Property Act, 1882 protects a transferee in possession under such a contract, and section 17(1A) of the Registration Act, 1908 requires the contract to be registered for that protection to be available. (The module says the JDA is to be registered “under Section 53A”; registration itself is under the Registration Act.)' },
+      { type: 'p', text: 'Joint development is not confined to real estate. With the expansion of technology, two businesses may enter into a JDA for a new product or technology, where the emphasis is on research and development and on the intellectual property it produces. Such an agreement is also called a strategic alliance agreement.' },
+      { type: 'example', text: 'An owner of a 1,000 sq. yd. plot in Delhi signs a JDA with a builder. The builder pays a refundable security of ₹50 lakh, bears the entire cost of construction and approvals, and builds basement plus three floors. The owner keeps the basement and ground floor with 50% undivided land rights; the builder keeps the first and second floors with the other 50% and sells them. Neither pays the other for land or construction beyond the agreed consideration.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t13', title: 'Twelve points to watch when drafting a JDA',
+    key: 'A JDA must settle when ownership passes (capital gains), what possession the developer gets, who sells the units, how and when the owner is paid, whether the land can be mortgaged, when buyers get title, what other documents go with it, whether an AOP, agency or partnership arises, indirect tax and stamp duty, conversion of land into business asset, and dispute resolution and exit.',
+    body: [
+      { type: 'p', text: 'Drafting a JDA is a specialised job. Each side must build in safeguards for its interests, and the document must offer clarity of terms, protection for both parties, legal enforceability, and a fair exit route in case of dispute, with an eye on the tax consequences. The following points have legal and tax implications of wide ramifications:' },
+      { type: 'list', items: [
+        'In what manner and at what point of time ownership rights in the land pass from the owner to the developer, which decides the owner’s capital gains liability.',
+        'Whether possession is handed over only as a licence to enter and develop, or whether the developer enjoys possession beyond that; and whether ownership or beneficial rights are transferred within the meaning of the Transfer of Property Act, 1882.',
+        'Whether the developer gets exclusive rights to sell the developed units and to sign buyers’ agreements, under the JDA or under a separate document.',
+        'How the consideration for the land is fixed and paid: in money, in kind (built-up area) or both, and when.',
+        'Whether the developer may mortgage the land to raise bank finance.',
+        'In what manner and when buyers acquire legal title to the developed units.',
+        'What other documents, such as a power of attorney, supplementary agreement or memorandum of understanding, are executed alongside the JDA and how they alter rights, obligations and tax liability.',
+        'Whether the terms create a separate entity or joint venture, such as an Association of Persons (AOP).',
+        'Whether a principal-agent or partnership relationship arises, so that one party’s acts bind the other.',
+        'Liability under other tax laws: GST, stamp duty and the like.',
+        'Whether the terms convert the land in the owner’s hands from a capital asset into a business asset, altering the tax treatment altogether.',
+        'Whether there is an adequate dispute resolution mechanism and exit route if the project does not take off.'
+      ] },
+      { type: 'p', text: 'Two of these points are answered expressly in the specimen JDA: the developer gets only a licence, personal to it, to enter and develop the land, and the agreement declares that it does not constitute a partnership or an agreement to sell the plot to the developer. Both are drafted to keep the owner’s tax position and title secure.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t14', title: 'Specimen joint development agreement',
+    key: 'The developer pays security adjustable against consideration in stages, bears all construction and approval costs, builds to annexed specifications using full FAR, receives only a personal licence to develop, and shares the building floor-wise with 50% undivided land rights each; default allows termination and forfeiture after written demand; delay attracts monthly compensation; the deed is not a partnership or sale.',
+    body: [
+      { type: 'p', text: 'The specimen is a collaboration for construction of a residential building on a leasehold plot. Notice the protections on each side: the owner’s right to terminate for non-payment after a written demand, the developer’s licence rather than ownership, the floor-wise sharing, and the allocation of construction risk to the developer.' },
+      { type: 'draft', title: 'Joint Development Agreement', lines: [
+        "^JOINT DEVELOPMENT AGREEMENT",
+        "[[This Joint Development Agreement is made on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "^BETWEEN",
+        "{{Name}} s/o {{name}} r/o {{address}}, hereinafter called the OWNER, the First Party;",
+        "^AND",
+        "M/s {{name}}, acting through its Director {{name}} s/o {{name}} r/o {{address}}, hereinafter called the DEVELOPER, the Second Party.",
+        "(The expressions Owner and Developer shall include their respective heirs, executors, administrators and assigns unless repugnant to the context.)",
+        "[[WHEREAS the Owner is the recorded owner and in possession of the leasehold Plot No. {{number}}, admeasuring {{area}} sq. yards, registered as Document No. {{no.}}, Book No. {{no.}}, Vol. No. {{no.}}, pages {{from–to}}, dated {{date}}, bounded on the East by {{ }}, West by {{ }}, South by {{ }} and North by {{ }};]]",
+        "[[AND WHEREAS the Owner desires to erect a structure of basement, ground, first and second floors and terrace according to plans to be sanctioned, is not equipped to do so, and has approached the Developer, which, on the Owner’s assurance that the property is self-acquired and free from all encumbrances, charges, attachments, claims and disputes, has agreed to construct on the terms below.]]",
+        "NOW THIS DEED WITNESSETH AS FOLLOWS:",
+        "~1. [[The Developer shall pay ₹{{amount}} as security for due performance and completion, adjustable against the consideration on completion of the building, as follows: (a) ₹{{amount}} on signing, by cheque no. {{no.}} dated {{date}} drawn on {{bank}}; (b) ₹{{amount}} on handing over physical possession for the limited purpose of development, after sanction of plans or before {{date}}, whichever is earlier; and (c) ₹{{amount}} on completion and on signing the sale documents for the Developer’s floors, making a total consideration of ₹{{amount}}.]]",
+        "~2. [[If the Developer defaults in any payment, the Owner may, after a written demand, terminate this Agreement and forfeit all moneys paid; the licence shall stand revoked and the Developer shall remove its structures and materials within one month, failing which they shall vest in the Owner without compensation. The Owner may instead extend time on payment of interest at {{rate}}% per annum, and shall not terminate if the Developer pays with interest within {{number}} days of the demand.]]",
+        "~3. The Owner shall sign all documents needed by the Developer to obtain permissions and sanctions.",
+        "~4. [[The Owner has executed powers of attorney by separate documents in favour of the Developer for applications, sanctions and allotments; the Developer undertakes not to misuse those powers or contravene any law.]]",
+        "~5. The Developer shall prepare plans at its cost and obtain the Owner’s concurrence before final submission.",
+        "~6. [[The entire cost of construction, including materials, labour, time-extension charges, clearances and the architect’s fees, shall be borne by the Developer.]]",
+        "~7. [[The construction shall conform to the specifications in Annexure 1, and the Developer shall use the full F.A.R. available for the property.]]",
+        "~8. Property tax up to the date of this deed shall be paid by the Owner, and thereafter by the Developer until the flats are ready.",
+        "~9. [[The Owner grants the Developer a licence to enter upon the property and carry out its development. The licence is personal to the Developer, who shall not assign it without the Owner’s prior written consent, but may contract in its own name with builders, architects and others at its own risk and cost.]]",
+        "~10. [[The built-up property shall be owned as follows: (a) the Owner: basement, ground floor, two car parks, two servant quarters, the rear terrace, the right to construct on the terrace and all future FAR, with 50% undivided rights in the land; (b) the Developer: first and second floors, two car parks, two servant quarters and the front terrace, with 50% undivided rights in the land; (c) each party may sell, mortgage or otherwise deal with its own portion at its own risk.]]",
+        "~11. The Owner shall join as confirming party in conveying the Developer’s floors to its purchasers after completion and full payment, without remuneration, at the cost of the Developer or purchaser.",
+        "~12. [[The building shall be completed within {{number}} months and the Owner’s share handed over within {{number}} months of sanction of plans or handing over of the plot, except for reasons beyond the Developer’s control such as strikes, war, riots, natural calamities or changes in law.]]",
+        "~13. [[If the Developer fails to deliver the Owner’s portion within the stipulated period, it shall pay ₹{{amount}} per month as compensation.]]",
+        "~14. The Owner shall not obstruct the construction, but shall have access at all reasonable times and may point out defects, which the Developer shall rectify.",
+        "~15. [[This Agreement shall not constitute a partnership between the parties or an agreement for sale of the plot to the Developer.]] The Developer alone shall be liable for the construction, and each party shall bear the outgoings of its own portion from possession.",
+        "~16. [[The Developer shall be fully responsible for any accident during construction, including under the Employees’ Compensation Act, and shall compensate the Owner for any order passed against him.]]",
+        "~17. All costs of stamping, engrossing and registration shall be borne by the Developer.",
+        "~18. Building materials and equipment shall remain at the Developer’s risk.",
+        "~19. The Developer shall be responsible for any damage to adjoining properties until completion.",
+        "~20. [[The Owner declares that the property is free from all encumbrances and shall keep it so until completion and registration of the respective portions, and shall make good all losses to the Developer if it is proved otherwise.]]",
+        "~21. No change in this Agreement shall be made without the written consent of both parties.",
+        "~22. The Developer shall be responsible for structural defects and shall obtain completion forms and electricity, water and sewer connections at its cost.",
+        "~23. On assessment of house tax, each party shall pay for its own portion.",
+        "~24. The Owner shall hand over the original title documents to the Developer on execution, to be returned on completion and possession of the Developer’s portion.",
+        "[[IN WITNESS WHEREOF the parties have set their hands on the date first above written in the presence of the following witnesses.]]",
+        "| Owner | Developer",
+        "| {{Name, signature and details}} | {{Name, signature and details}}",
+        "Witnesses:",
+        "~1. {{Name, signature and details}}",
+        "~2. {{Name, signature and details}}",
+        "^ANNEXURE 1",
+        "^Specifications"
+      ] },
+      { type: 'p', text: 'In clause 23 the module’s specimen says the Developer pays for “his share, that is the basement and ground floor”, which is the Owner’s portion; read with clause 15, each party pays tax on its own portion, and the clause is drafted that way here.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t15', title: 'Service agreements: what they must contain',
+    key: 'A service contract should be a complete, plain-language code covering the period of service, remuneration and perquisites, duties and powers, leave, grounds and modes of termination, and restrictive covenants, without contracting out of labour laws or restraining trade after employment (s.27).',
+    body: [
+      { type: 'p', text: 'Service contracts are drafted like other agreements, but the terms of employment should be fixed definitely and expressed clearly, with nothing left to presumption. They are both affirmative, describing the acts and duties to be performed, and negative, restricting what the employee may do during and after employment.' },
+      { type: 'p', text: 'Because employer and employee may not know the law, a service contract should be as explicit as possible and intelligible to a layman. Unlike other legal documents, which need not repeat what the law implies, a service agreement should state even those matters, so that it becomes a complete code of the rights and duties of each party. In Government service no formal contract is usually executed: an appointment order issues and statutory rules govern the service. The same is true of statutory corporations.' },
+      { type: 'h', text: 'Necessary provisions' },
+      { type: 'list', items: [
+        'Period of service: definite or indefinite. If no period is fixed, or the period is “so long as the parties please”, the contract is terminable by reasonable notice, which varies from 15 days to six months with the employment and custom. Always fix the notice period in the agreement.',
+        'Remuneration: fixed monthly salary, fees or commission, or a combination, sometimes with a share of profits, and perquisites such as allowances, a rent-free house and conveyance.',
+        'Duties and powers of the employee.',
+        'Leave: the grounds, the period and the allowance payable during leave. For Government servants on contract, the applicable leave rules should be referred to clearly or embodied in the agreement.',
+        'Determination of employment: the grounds, usually misconduct, negligence or want of medical fitness, and termination by notice without ground. For misconduct no notice is needed, but provision may be made for charges and a defence. Since wrongful dismissal attracts damages, this clause needs careful wording.',
+        'Restrictive covenants: for example, not to undertake other work, not to divulge the employer’s secrets or misuse trade secrets.'
+      ] },
+      { type: 'section', act: 'Indian Contract Act, 1872', sec: '27', name: 'Agreement in restraint of trade void', text: 'Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void. A restrictive covenant that operates after the employment ends must therefore be confined to protecting confidential information and trade secrets; a bare post-employment ban on working elsewhere is void and should not be inserted.' },
+      { type: 'p', text: 'Labour laws also limit the draftsman. The Factories Act, the Industrial Employment (Standing Orders) Act, the Payment of Wages Act, the Employees’ Compensation Act and the State laws governing teachers and employees of schools, colleges and universities must be kept in view. A term contrary to these statutes is void, because an employee cannot contract out of protections that the legislature has provided for him.' },
+      { type: 'example', text: 'A clause stating that a sales manager “shall not, for three years after leaving, work for any company dealing in pharmaceuticals anywhere in India” is void under section 27. A clause stating that he “shall not, during or after his employment, disclose or use the Company’s customer lists, pricing or formulations” is enforceable.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t16', title: 'Specimen manager’s employment agreement and renewal',
+    key: 'The manager serves for a fixed term with whole-time attention, keeps books and pays over moneys, earns monthly salary plus 5% of gross sales (or net profits) with pro-rata payment on early exit, gets a rent-free furnished house, tour expenses and leave (1/11th of service on full pay plus 15 days’ half-pay sick leave), may be terminated on three months’ notice or pay in lieu, or without notice for neglect, and must furnish two sureties within three months.',
+    body: [
+      { type: 'p', text: 'The specimen for a manager of a business concern shows a complete code of employment terms. A short renewal agreement follows, which either restates new terms or incorporates the old agreement by reference.' },
+      { type: 'draft', title: 'Agreement of Employment of a Manager of a Business Concern', lines: [
+        "^AGREEMENT OF EMPLOYMENT",
+        "[[THIS AGREEMENT is made on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "^BETWEEN",
+        "{{Name of employer}}, acting through its Managing Director {{name}}, hereinafter called the EMPLOYER, the First Party;",
+        "^AND",
+        "{{Name}} s/o {{name}} r/o {{address}}, hereinafter called the MANAGER, the Second Party.",
+        "WHEREAS the Employer wishes to appoint a suitable person as manager of its business, and the Manager has agreed to serve as such;",
+        "NOW THIS AGREEMENT WITNESSES as follows:",
+        "~1. [[The Manager shall serve for a term of {{number}} years from {{date}} at {{place}} or any other place as the Employer may direct.]]",
+        "~2. [[The Manager shall give his whole time and attention to the business, use his best endeavours to improve and expand it, obey all lawful orders of the Employer, and shall not without consent divulge any secret or dealing of the business.]]",
+        "~3. [[The Manager shall keep at the place of business proper books of account of all goods and moneys received, delivered and disbursed, account for all moneys of the Employer coming into his hands, and pay them forthwith to the Employer or its bankers, except such sums as he is authorised to retain for immediate requirements.]]",
+        "~4. [[The Employer shall pay the Manager a salary of ₹{{amount}} per month on the first day of every calendar month, subject only to deductions required under the Income-tax law, and at the end of each year a further sum equal to 5 per cent of the gross sales (or of the net profits) of the business for that year. If the engagement ends by death or termination before the term expires, the Employer shall pay a due proportion of the salary for the current month and a proportionate part of the percentage, calculated on the average of the past three years.]]",
+        "~5. The Employer shall provide the Manager with a suitable furnished house, free of rent, rates and taxes (except his own electricity and extra water charges), in which the Manager shall reside.",
+        "~6. [[The Manager shall make such tours as the business requires or the Employer directs, and the Employer shall pay all reasonable expenses actually incurred (or a travelling allowance and a halting allowance of ₹{{amount}} per day for a halt of not less than 8 hours).]]",
+        "~7. [[The Manager shall be entitled to leave on full pay equal to one-eleventh of the period of service rendered, and to a further 15 days’ leave on half pay in a year in case of illness or incapacity proved to the satisfaction of the Employer.]]",
+        "~8. [[Either party may terminate the engagement before the term expires by three calendar months’ notice in writing, given personally or by registered post; the Employer may instead terminate at any time on payment of three months’ salary in lieu of notice.]]",
+        "~9. [[If the Manager wilfully neglects or refuses, or from illness or other cause becomes unable, to perform his duties, the Employer may suspend his salary and percentage during such period and may terminate the engagement forthwith without notice or payment in lieu.]]",
+        "~10. [[The Manager shall at his own expense provide two respectable sureties of ₹{{amount}} each for his good conduct and due performance; if he fails to do so within three months, the Employer may terminate his services forthwith.]]",
+        "[[IN WITNESS WHEREOF the parties have set their hands on the date first above written in the presence of the following witnesses.]]",
+        "| Employer | Manager",
+        "| {{Name, signature and details}} | {{Name, signature and details}}",
+        "Witnesses:",
+        "~1. {{Name, signature and details}}",
+        "~2. {{Name, signature and details}}"
+      ] },
+      { type: 'draft', title: 'Service Renewal Agreement (on old or new terms)', lines: [
+        "^SERVICE RENEWAL AGREEMENT",
+        "[[THIS SERVICE RENEWAL AGREEMENT is made on this {{day}} day of {{month}}, {{year}} at {{place}}]] BETWEEN {{Employer}}, acting through its Managing Director {{name}}, the EMPLOYER, AND {{name}} s/o {{name}} r/o {{address}}, the MANAGER.",
+        "[[WHEREAS the Manager has served the Employer under an agreement dated {{date}}, the term of which expired on {{date}}, and it has been agreed that the Employer shall re-engage the Manager upon the terms hereinafter appearing (or upon the terms of the said agreement).]]",
+        "NOW THESE PRESENTS WITNESS as follows:",
+        "~1. [[The Manager shall serve the Employer as Manager for one year from {{date}}.]]",
+        "~2. [[The terms and conditions of the agreement dated {{date}} shall, so far as applicable, govern the employment under this Agreement and shall be deemed to be incorporated in it.]] (Or set out the new terms.)",
+        "[[IN WITNESS WHEREOF the parties have set their hands on the date first above written.]]",
+        "| Employer | Manager",
+        "| {{Name, signature and details}} | {{Name, signature and details}}",
+        "Witnesses:",
+        "~1. {{Name, signature and details}}",
+        "~2. {{Name, signature and details}}"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-05-t17', title: 'Dealership agreements and a specimen',
+    key: 'A dealership agreement governs the relationship between a supplier or distributor and a dealer who resells locally; it covers purpose, tenure, obligations, supply and return of goods, promotion and training, invoices and payment, restrictions and termination.',
+    body: [
+      { type: 'p', text: 'A dealership agreement sets out the terms between a distributor or vendor and a dealer, or between a general dealer and a vendor. In law a dealership agreement may be oral or written, express or implied, under which a dealer is granted the right to sell, distribute or service a supplier’s goods, whether or not they carry the supplier’s trade mark, and which evidences a continuing commercial relationship. With a large manufacturer the agreement may run long, covering the dealer’s facilities, the dealer’s sales staff, and statements and sales reporting.' },
+      { type: 'h', text: 'Common sections' },
+      { type: 'list', items: [
+        'Purpose of the agreement',
+        'Tenure of the agreement',
+        'Obligations of the parties',
+        'Procedure for supply and return of goods',
+        'Promotion and training',
+        'Invoices and mode of payment',
+        'Restrictions on the parties',
+        'Termination of the dealership'
+      ] },
+      { type: 'draft', title: 'Dealership Agreement', lines: [
+        "^DEALERSHIP AGREEMENT",
+        "[[THIS AGREEMENT is made on the {{day}} day of {{month}}, {{year}}]]",
+        "^BETWEEN",
+        "[[ABC Ltd., a company incorporated under the Companies Act, 2013, having its Registered Office at {{address}} and its manufacturing unit at {{address}}, acting through its Company Secretary]] (hereinafter called “the Company”) of the one part;",
+        "^AND",
+        "[[M/s {{name}}, a partnership firm comprising {{names of partners}}, having its main place of business at {{address}} and branches at {{places}}]] (hereinafter called “the Firm”, which includes its partners, their heirs, executors, administrators and assigns) of the other part.",
+        "WHEREAS the Company manufactures {{products}};",
+        "AND WHEREAS the Firm has its own marketing network, sells goods of various brands, and wishes to sell the Company’s goods at a new sales outlet recently taken on rent by it;",
+        "AND WHEREAS the Company has agreed to appoint the Firm as its dealer on the terms below.",
+        "NOW THIS AGREEMENT WITNESSETH as under:",
+        "~1. [[The Company appoints the Firm as its dealer to sell the products specified in the Schedule in the areas defined in the Schedule.]]",
+        "~2. [[This Agreement shall remain in force for one year from {{date}} and shall be renewable for similar periods on agreed terms.]]",
+        "~3. [[The Firm shall keep a minimum stock of {{number}} pieces of each product, to be reviewed every quarter in the light of sales and market trends.]]",
+        "~4. [[The Company shall supply its products on fifteen days’ credit from the date of invoice, and shall charge interest at {{rate}}% per annum from the sixteenth day till payment.]]",
+        "~5. The Company shall supply sufficient publicity and advertisement material for display and distribution.",
+        "~6. [[The Company shall bear 50% of the cost of maintaining the Firm’s sales outlet, including rent, subject to a maximum of 5% of the invoice value of the Company’s products sold by the Firm, credited quarterly to the Firm’s running account.]]",
+        "~7. The parties shall settle their accounts every six months.",
+        "~8. [[If the Company forms the opinion on the basis of sale records that the Firm is not properly performing as dealer, it may terminate this Agreement by one month’s notice in writing, and accounts shall be settled within seven days of termination.]]",
+        "~9. [[If the Company fails to supply ordered goods within fifteen days of receipt of a purchase order, the Firm may terminate this Agreement by one month’s notice in writing, and accounts shall be settled within seven days of termination.]]",
+        "~10. [[The Firm shall not sell any product at a price higher than that indicated by the Company from time to time.]]",
+        "~11. The Firm may appoint sub-dealers, salesmen and commission agents, so long as they act in accordance with this Agreement and do nothing detrimental to the interests of the Company or the Firm.",
+        "[[IN WITNESS WHEREOF the parties have signed this Agreement in the presence of the witnesses.]]",
+        "^SCHEDULE OF PRODUCTS",
+        "~1. {{product}}  2. {{product}}  3. {{product}}  4. {{product}}",
+        "| For ABC Ltd. | For M/s {{name}}",
+        "| {{Name}}, Company Secretary | {{Names}}, Partners",
+        "Witnesses:",
+        "~1. {{Name, father’s name, address and signature}}",
+        "~2. {{Name, father’s name, address and signature}}"
+      ] },
+      { type: 'p', text: 'Note the balance in clauses 8 and 9: each side has a termination right tied to the other’s performance (poor sales on one side, failure to supply on the other), each on one month’s notice with settlement of accounts in seven days.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t18', title: 'Distributorship agreements and how they differ from dealership',
+    key: 'A distributor buys from the manufacturer and resells to dealers or consumers in a territory, exclusively or non-exclusively; it is a wholesaler with wider territory and larger investment, while a dealer buys from the distributor and sells locally to the public.',
+    body: [
+      { type: 'p', text: 'A distributorship agreement is a binding contract between a supplier and a distributor under which the distributor buys the supplier’s goods and resells them to retailers or directly to consumers. The distributor holds no stake in the supplier’s business. The agreement describes the parties’ rights, expenses, area and obligations in distributing the products, and confers on the distributor the right to supply the manufacturer’s goods within one or more regions.' },
+      { type: 'p', text: 'Its basic elements are the term, the conditions of supply and the sales territories, together with remuneration, insurance, transportation and risk, duration and legal matters. The manufacturer must also decide whether the distributorship will be exclusive, making the distributor the sole seller in a region, or non-exclusive, leaving the manufacturer free to supply other distributors, sometimes competing in the same market.' },
+      { type: 'h', text: 'Checklist for a distribution contract' },
+      { type: 'list', items: [
+        'Exclusive distributor or distributors',
+        'Terms and conditions of sale',
+        'Term for which the contract is in effect, and its duration',
+        'Marketing rights',
+        'Trade mark licensing',
+        'Geographical territory covered',
+        'Performance',
+        'Reporting',
+        'Returned goods credits and costs',
+        'Defects and returns provisions',
+        'Circumstances in which the contract may be terminated'
+      ] },
+      { type: 'h', text: 'Distributor versus dealer' },
+      { type: 'list', items: [
+        'Parties: a distributorship agreement is between the manufacturer and a distributor; a dealership agreement is between a distributor or vendor and a dealer.',
+        'Position in the chain: dealers, such as retailers or value-added resellers, buy from distributors and resell to consumers; the distributor is the intermediary between supplier and dealers.',
+        'Territory: distributors are often given territorial rights over one or several States; dealers usually operate within a city or local community.',
+        'Investment: a distributorship needs considerably more investment than a dealership.',
+        'Content: a dealership agreement typically sets out the conditions of sale for items bought from the distributor, the dealer’s obligations, and when the agreement may be cancelled.'
+      ] },
+      { type: 'example', text: 'A paint manufacturer appoints one distributor for Gujarat on an exclusive basis. The distributor stocks paint in Ahmedabad and supplies 300 hardware shops across the State; each shop that signs up as an authorised outlet is a dealer, buying from the distributor and selling to homeowners in its own town.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t19', title: 'Specimen distributorship agreement: the key clauses',
+    key: 'The specimen makes the relationship principal-to-principal, keeps the supplier free to appoint other distributors, makes every order subject to acceptance at the price ruling on dispatch, caps resale at MRP, requires payment against dispatch with a 6.5% interest-bearing security deposit, gives the supplier a lien and trust over unpaid goods, limits quality claims to 7 days, and allows termination on 30 days’ notice.',
+    body: [
+      { type: 'p', text: 'The specimen protects a supplier selling through wholesale distributors. Its most important clause is the one declaring that the relationship is buyer and seller, not principal and agent: the supplier is not liable for the distributor’s acts, and the distributor cannot hold itself out as the supplier’s agent.' },
+      { type: 'draft', title: 'Distributorship Agreement (principal clauses)', lines: [
+        "^MEMORANDUM OF AGREEMENT",
+        "[[This MEMORANDUM OF AGREEMENT is entered into on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "^BETWEEN",
+        "[[{{Name}}, a company incorporated under the Companies Act, 2013, having its registered office at {{address}}]] (hereinafter referred to as “A”, which expression shall include its successors and permitted assigns);",
+        "^AND",
+        "[[M/s {{name}}, represented by its Sole Proprietor / authorised Managing Partner {{name}}, s/o, d/o, w/o {{name}}, aged {{age}} years, having permanent address at {{address}}]] (hereinafter called the “DISTRIBUTOR”, which includes the heirs, executors, administrators and legal representatives of the sole proprietor) of the Other Part.",
+        "WHEREAS A is engaged in the business of {{business}} and appoints distributors for sale of its products through wholesale outlets; the Distributor is a trader with experience and a sound financial background, registered with the tax authority under certificate no. {{number}}, and has approached A for appointment; and A has agreed to appoint it on the terms below.",
+        "NOW THIS AGREEMENT WITNESSETH AS FOLLOWS:",
+        "~1. Appointment. [[A appoints the Distributor for the products listed in the Schedule; A may add products to or remove products from the Schedule.]]",
+        "~2. Basis of the Agreement. [[The relationship between the parties shall be that of seller and buyer and not of principal and agent, on a principal-to-principal basis. The Distributor shall not hold himself out as an agent of A, and A shall not be responsible for any act or omission of the Distributor.]]",
+        "~3. Other distributors. A may appoint other distributors for all or any of the products in the Distributor’s town and may sell the products to any other person there.",
+        "~4. Orders. [[All orders shall be subject to acceptance by A. Receipt of remittance shall not imply acceptance or a price other than that ruling on the date of dispatch. Each lot dispatched shall be a separate contract, and an order is accepted only on dispatch and only for the goods actually dispatched.]]",
+        "~5. Terms. Sales shall be subject to this Agreement and to the conditions on A’s official order forms.",
+        "~6. Price. [[Products shall be invoiced at A’s prices ruling on the date of dispatch, which shall bind the Distributor without notice; A may vary prices up to the date of dispatch.]]",
+        "~7. Maximum retail price. [[The Distributor shall not charge more than the MRP suggested by A, but may charge less.]]",
+        "~8. Payment. [[Goods shall be sold against payment by RTGS, demand draft or cheque as A may require; payment against dispatch is of the essence. The Distributor shall keep a continuing security deposit of ₹{{amount}}, carrying interest at 6.50% per annum paid yearly and refundable on termination.]]",
+        "~9. Goods in trust. [[Where the price is paid by cheque, the Distributor shall hold the goods or their value in trust for A until the cheque is realised.]]",
+        "~10. Lien. A shall have a lien over the goods, their value and other stocks in the Distributor’s possession until payment.",
+        "~11. Unpaid cheque. [[A cheque returned unpaid shall be replaced by RTGS or demand draft within seven days of intimation, failing which A may initiate legal action and terminate this Agreement.]]",
+        "~12–14. Dispatch and delivery. Goods shall be dispatched by rail, road or water at A’s discretion; delivery is complete on sending the railway receipt, lorry receipt, bill of lading or delivery order; if the Distributor fails to take delivery and pay, A may sell the goods at the Distributor’s risk by auction or private sale without notice.",
+        "~15. Quality claims. [[No claim regarding quality shall be entertained unless written notice is given within seven days after the goods arrive at destination; otherwise the goods shall be deemed to conform to the contract.]]",
+        "~16–19. Service, promotion, stock and records. The Distributor shall serve its territory promptly, support A’s promotions and schemes, follow A’s norms on stock rotation and damaged stock, and furnish sales and market data in specified formats.",
+        "~20. Statutory obligations. The Distributor shall discharge all statutory obligations, including indirect tax, and A may recover any consequential liability from it.",
+        "~21. Confidentiality. All information arising under this Agreement shall be kept confidential by the Distributor and its employees.",
+        "~22–23. Term and termination. [[This Agreement shall continue until terminated by either party without reason on 30 days’ written notice, on breach, or by mutual consent. A may also terminate on the death of the proprietor, a change in ownership or constitution, or, for a firm, a change in partners or management without notice to A.]]",
+        "~24. Trade marks. The Distributor shall not use A’s trade name, logo, trade mark, design or copyright except as authorised in writing, nor in any manner injurious to A.",
+        "~25. Staff. All staff employed by the Distributor shall remain its own employees.",
+        "~26. Return of property. On termination the Distributor shall return all books, documents, software and other property of A.",
+        "~27. No waiver. [[Any indulgence shown or failure by A to enforce any provision shall not be a waiver of it or affect A’s right to enforce it later.]]",
+        "~28. Jurisdiction. [[The place of sale is {{place}}, and suits under this Agreement shall be tried only by a competent court in the city of {{city}}, to whose jurisdiction the Distributor submits.]]",
+        "~29. Disputes. Disputes shall first be resolved by mutual discussion and, failing that, referred to a mutually appointed sole arbitrator.",
+        "~31–33. Entire agreement, duplicate and headings. This Agreement supersedes all previous communications; it is executed in duplicate, the original with A and the duplicate with the Distributor; headings are for convenience and shall not affect interpretation.",
+        "[[IN WITNESS WHEREOF the parties have executed these presents on the day, month and year first above written.]]",
+        "| Signed, sealed and delivered by A, through its authorised representative | Signed, sealed and delivered by the Distributor, through its Sole Proprietor / Managing Partner",
+        "| {{Name and signature}} | {{Name and signature}}",
+        "Witnesses:",
+        "~1. {{Name, address and signature}}",
+        "~2. {{Name, address and signature}}"
+      ] },
+      { type: 'p', text: 'Clauses 9 and 10 give the supplier real security when it accepts cheques: the goods are held in trust until the cheque clears, and the supplier has a lien over the distributor’s stock. The no-waiver clause preserves rights the supplier chooses not to enforce on a particular occasion, such as a late payment it lets pass.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t20', title: 'Franchise agreements and how they differ from distributorship',
+    key: 'A franchise agreement licenses the franchisee to run a site under the franchisor’s brand, methods and supply sources, in return for an initial fee and continuing royalty, under the franchisor’s close control; a distributor buys and resells under its own identity with far less supplier control.',
+    body: [
+      { type: 'p', text: 'A franchise agreement is a legally enforceable contract between a franchisor and a franchisee. It authorises the franchisee to open a franchise site and to use franchise-specific resources such as the brand, business methods and supplier sources. It defines the limits within which the franchisee may operate and the financial commitments owed to the franchisor. Franchise agreements usually protect the franchisor more than the franchisee and are often one-sided in form, because a primary aim is to protect the franchise system as a whole: the brand, the integrity of the operating system and the conduct of the franchisees in it.' },
+      { type: 'h', text: 'What a standard franchise agreement includes' },
+      { type: 'list', items: [
+        'Basis of the agreement',
+        'Grant of the franchise',
+        'Duration',
+        'Franchise fee',
+        'Operations management',
+        'Services provided by the franchisor',
+        'Protection of intellectual property',
+        'Training',
+        'Advertising',
+        'Limitations relating to defaults and damages',
+        'Obligations on expiry',
+        'Royalties',
+        'Quality assurance',
+        'Indemnification',
+        'Geographic restrictions',
+        'Insurance',
+        'Restrictions and non-compete covenants'
+      ] },
+      { type: 'h', text: 'Franchise versus distributorship' },
+      { type: 'list', items: [
+        'Method of operation: the franchisee is allowed and encouraged to use the franchisor’s trade marks, brand name and business procedures, and must follow precise standards in promoting and selling; the franchisor also gives advertising and training support. A distributor may not use the company’s trade mark as its own business name; it trades under its own identity as a reseller and does not do business on the manufacturer’s behalf.',
+        'Degree of control: the franchisor has far more influence over the franchisee and its management, for example through continuous quality control by operations manuals, marketing strategies and inspections to keep brand standards uniform across the network. A supplier has much less influence over a distributor’s operations.',
+        'Payments: a franchisee pays an initial fee and a continuing royalty for the right to operate under the franchisor’s name. A distributor simply pays for the goods it buys from the supplier.'
+      ] },
+      { type: 'example', text: 'A café chain lets an entrepreneur in Indore open an outlet under its name. The entrepreneur pays a ₹15 lakh franchise fee and 6% of monthly sales as royalty, fits out the outlet to the chain’s design, buys coffee only from approved roasters and follows the chain’s operations manual, with surprise audits. That is a franchise. If the same entrepreneur merely bought the chain’s packaged coffee in bulk and resold it to grocers under his own trade name, he would be a distributor.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t21', title: 'Specimen franchise agreement: the key clauses',
+    key: 'The specimen appoints a brand franchisee for one showroom selling only the franchisor’s garments, pays a sales margin with turnover incentives, requires daily deposit of sale proceeds (24% interest after 3 days, default after 7), keeps ownership of stock with the franchisor, demands a ₹7 lakh security deposit and post-dated cheques, locks the franchisee in for 3 years, and fixes MRP, insurance, stock audits, arbitration and jurisdiction.',
+    body: [
+      { type: 'p', text: 'The specimen is a garment brand’s franchise for a single showroom, worked on a consignment model: the franchisor owns the stock until it is sold, and the franchisee earns a margin. It shows how much control a franchisor keeps over premises, staff, cash and stock.' },
+      { type: 'draft', title: 'Franchise Agreement (principal clauses)', lines: [
+        "^FRANCHISE AGREEMENT",
+        "[[This Agreement is made on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "^BETWEEN",
+        "[[M/s ABC Pvt. Ltd., through its Director {{name}}, having its registered office at {{address}} and corporate office at {{address}}]] (hereinafter called the Company, or the party of the First Part);",
+        "^AND",
+        "[[M/s {{name}}, through its proprietor {{name}}, residing at {{address}}]] (hereinafter called the party of the Second Part).",
+        "WHEREAS the Company manufactures and markets readymade garments under the brand “{{brand}}” and other brands, and the Second Part wishes to open a showroom for them;",
+        "NOW THIS AGREEMENT WITNESSETH AS FOLLOWS:",
+        "~1. Appointment. [[The Company appoints the Second Part as its Operational Brand Franchisee to retail all “{{brand}}” and other brand products through its showroom at {{address}}.]]",
+        "~2. Exclusivity. [[The Second Part shall not sell products of any other brand in the showroom.]]",
+        "~3. Supply. Goods shall be supplied from {{date}} on F.O.R. basis by road transport at the Company’s cost; air freight, if chosen, shall be borne by the Second Part less the road freight.",
+        "~4–5. Margin and incentives. [[The Second Part shall receive a net sales margin of 10% of net realisation, calculated monthly, with additional incentives on annual net sales above ₹{{amount}}, determined at the end of the year.]]",
+        "~5(a). Daily deposit. [[The Second Part shall deposit the total net realisation value of goods sold with the Company daily. Delay beyond 3 working days shall attract interest at 24% per annum, and delay beyond 7 days shall make the Second Part a defaulter.]] A monthly statement of sales and deposits showing a nil balance shall reach the Company before the 5th of the following month; the Company may withhold the margin until all dues are deposited.",
+        "~6–7. Premises. The store shall have a minimum covered area of 500 sq. ft., furnished by the Second Part at its own cost to the Company’s design.",
+        "~8. Operating expenses and staff. [[The Second Part shall bear all rates, taxes, rent, wages, running and computer expenses, and shall employ at least one salesperson per 300 sq. ft., who shall never be employees of the Company.]] It shall use only stationery and signage approved by the Company and shall advertise only in the form the Company approves in writing.",
+        "~10. Insurance of stock. Stock shall be insured against all risks (earthquake, fire, riots) with the Company as beneficiary, at the Company’s cost.",
+        "~14. Ownership of goods. [[The Company shall at all times remain the sole and exclusive owner of the products supplied, whether in the showroom or in transit. The Second Part shall have no right, title, interest or lien in them, shall not pledge, hypothecate, gift or otherwise deal with them, and shall keep them in safe custody. The Company may verify stock and books at any time, and any shortage shall be made good at MRP less margin with interest at 2% per month.]]",
+        "~15. Loss. The Second Part shall bear loss from pilferage, theft, burglary or robbery, but not from fire, riots or natural calamities covered by insurance.",
+        "~16. Security deposit. [[The Second Part shall give a refundable, interest-free security deposit of ₹7,00,000, refundable on termination by the Company if no dues are outstanding.]]",
+        "~17. Security cheques. [[The Second Part shall keep four undated cheques of ₹2,50,000 each (₹10 lakh in all) as security, which the Company may present in accordance with law on default.]]",
+        "~19. Records. The Second Part shall maintain books and stock records and send a monthly sales and stock statement with a trial balance by the 7th of the following month.",
+        "~20–21. Term, lock-in and exit. [[This Agreement is valid for 3 years from {{date}}, with a lock-in of 3 years. If the Second Part terminates earlier, it shall bear the cost of in-store branding, signage, software, 50% of advertising, transport and a re-shelving fee of 10% of goods returned. On termination by the Company, it shall buy back non-saleable stock at invoice price.]] The Company may terminate and forfeit the deposit if daily sales data and deposits are not sent for more than one month.",
+        "~25–26. Pricing. [[The Second Part shall not sell above the maximum retail price, may offer discounts only under the Company’s policies, and shall make no sales to dealers or wholesalers.]]",
+        "~29. Termination for breach. Any violation of these terms gives the Company the right to terminate; the Second Part shall then hand over all stock and render full accounts.",
+        "~30. Arbitration. [[Disputes shall be settled amicably or referred to arbitration by {{name}}, the pre-approved arbitrator, under the Arbitration and Conciliation Act, 1996, with proceedings at Delhi; the competent court at Delhi alone shall have jurisdiction.]]",
+        "~32. Counterparts. [[Two identical copies are executed on non-judicial stamp papers nos. {{no.}} and {{no.}}; if they differ, the copy on stamp paper no. {{no.}} shall prevail.]]",
+        "[[IN WITNESS WHEREOF the parties have caused their respective seals to be affixed on this Agreement on the date first above written.]]",
+        "| For ABC Pvt. Ltd. (Franchisor) | For M/s {{name}} (Franchisee)",
+        "| (Authorised Signatory) | (Authorised Signatory)",
+        "In the presence of:",
+        "~1. {{Witness}}",
+        "~2. {{Witness}}"
+      ] },
+      { type: 'p', text: 'The module’s specimen prints the incentive slabs inconsistently (“exceeds ₹50 lacs but is less than ₹50 lacs … 2% (one percent)”); in a draft, express each slab once, in figures and words that agree, for example: 1% of annual net sales between ₹50 lakh and ₹80 lakh, and a further 1% above ₹80 lakh.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t22', title: 'Outsourcing agreements',
+    key: 'Outsourcing contracts out a company’s non-core activities to specialists (IT, BPO, KPO); the agreement must map both parties’ duties and cover security and confidentiality, compliance, fees, proprietary and audit rights, governing law, term, defaults, dispute resolution, non-compete and survival after termination.',
+    body: [
+      { type: 'p', text: 'Outsourcing is the contracting out of a company’s activities to specialists. It differs from ordinary contracting because it is a strategic management tool: the organisation restructures itself around what it does best, its core competencies, and hands the rest to providers.' },
+      { type: 'list', items: [
+        'Information Technology (IT) outsourcing.',
+        'Business Process Outsourcing (BPO): accounting, human resources, benefits, payroll and finance functions.',
+        'Knowledge Process Outsourcing (KPO): legal, paralegal and other highly skilled activities.'
+      ] },
+      { type: 'p', text: 'A good outsourcing agreement is a comprehensive road map of the duties and obligations of the outsourcer and the service provider. It reduces complications when a dispute arises. Terms should be discussed and negotiated thoroughly before signing, preferably with professional advice, because outsourcing agreements are often drafted with too little care.' },
+      { type: 'h', text: 'Factors to address before signing' },
+      { type: 'list', items: [
+        'Duties and obligations of the outsourcer and of the service receiver',
+        'Security and confidentiality',
+        'Legal compliance',
+        'Fees and payment terms',
+        'Proprietary rights',
+        'Auditing rights',
+        'Applicable law',
+        'Term of the agreement',
+        'Events of default and how they are addressed',
+        'Dispute resolution: time limits, location and number of arbitrators, interim measures, rules applicable, appeal and enforcement',
+        'Privacy, non-compete and confidentiality agreements',
+        'Local peculiarities',
+        'Survival of terms after termination'
+      ] },
+      { type: 'p', text: 'Typical outsourcing contracts also deal with pricing, transfer of assets, information security, intellectual property, monitoring, service levels and termination. Every outsourcing agreement should be adapted to its circumstances; no single form fits all.' },
+      { type: 'example', text: 'A bank outsources its credit-card call centre. The agreement fixes service levels (calls answered within 20 seconds, 95% of the time), data-security standards with the bank’s right to audit, ownership of customer data by the bank, penalties for missed service levels, a transition-out obligation on termination, and confidentiality that survives the contract.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t23', title: 'Specimen outsourcing agreement: converting a book to CD',
+    key: 'A publisher awards digitisation of its book to a web services company after a tender: the vendor digitises at 99.9% accuracy, builds a search engine licensed perpetually to the publisher, completes in 100 days, trains the publisher’s staff, gets no advance but 25% on the master CD, indemnifies the publisher, and is subject to termination on three months’ notice, force majeure (21-day notice, 180-day consultation), arbitration and exclusive jurisdiction.',
+    body: [
+      { type: 'p', text: 'The specimen outsources a single project after a tender. Note that the outsourcer keeps all the intellectual property in the output, controls payment by milestones and retains the option of doing future updates itself.' },
+      { type: 'draft', title: 'Outsourcing Agreement for converting hard copies of a book into a CD', lines: [
+        "^OUTSOURCING AGREEMENT",
+        "[[This Agreement for the conversion of the book titled “{{title}}” is executed on the {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "^BY AND BETWEEN",
+        "[[The Silvername Law Publishing Co. Pvt. Ltd., having its office at {{address}}, represented by {{name}}, Manager]] (hereinafter “SLP”);",
+        "^AND",
+        "[[M/s Redwell Web Services Pvt. Ltd., a company registered under the Companies Act, having its office at {{address}}, represented by {{name}}, Director]] (hereinafter “Redwell”).",
+        "[[WHEREAS SLP has published the said book and has decided to convert it into a soft-copy version on a CD with a search engine, floated a tender closing on {{date}}, and after evaluating the bids has awarded the project to Redwell on the following terms:]]",
+        "~1. [[Redwell shall digitise the portions marked for digitisation, including data punching or scanning, OCR validation, proof-reading at an accuracy level of 99.9%, tagging by search parameters, linking and indexing.]]",
+        "~2. [[Redwell shall develop a search engine to SLP’s requirements and license it to SLP for perpetual use, which SLP may use for any purpose without additional payment.]]",
+        "~3. [[The copyright in the contents of the CD, the marketing rights and all other rights in the CD shall vest solely in SLP.]]",
+        "~4. [[Redwell shall complete the assignment within 100 days of the execution of this Agreement.]]",
+        "~5. Redwell shall train SLP’s staff, including on the technical features of the search engine, to SLP’s satisfaction.",
+        "~6. Redwell shall hand over the digitised contents to SLP on completion.",
+        "~7. [[The project cost shall be: (a) development of the search engine ₹{{amount}}; (b) digitisation ₹{{amount}} per page of hard copy; (c) conversion ₹{{amount}} per page of soft copy; (d) each CD with manual, jewel case, packing, printing and security features ₹{{amount}}. The original lot shall be 750 CDs. A page with 50% or more coverage counts as a full page; less than 50% is ignored.]]",
+        "~8. [[No advance shall be paid. Redwell shall be paid 25% of the total project cost on completion of the master CD, subject to SLP’s satisfaction.]]",
+        "~9. Redwell shall keep the hard copies in good shape, but may mark portions for search tagging.",
+        "~10. SLP may update the CD itself or assign the updating to Redwell or any other agency; if assigned to Redwell, at ₹{{amount}} per annum for content assimilation, upgrades and maintenance, ₹{{amount}} per page for conversion and ₹{{amount}} per CD (minimum lot of 1,000 CDs).",
+        "~11. Both parties shall abide by the remaining terms of SLP’s tender document.",
+        "~12. Notices shall be given to the Director of Redwell and the Manager of SLP at the addresses stated.",
+        "~13. [[Redwell shall indemnify and keep SLP indemnified against all loss, damage, costs, charges and expenses that SLP may suffer from Redwell’s failure or neglect to carry out its obligations.]]",
+        "~14. [[SLP may terminate this Agreement by three months’ notice in writing for failure to adhere to time schedules, unsatisfactory conversion or quality, inadequate training or any other reasonable cause; the project shall continue during the notice period.]]",
+        "~15. Force Majeure. [[If performance by either party is prevented or delayed by war, hostility, civil commotion, sabotage, fire, flood, explosion, epidemic, quarantine, strike, lockout, power failure or act of God, and notice is given within 21 days of its occurrence, neither party may terminate or claim damages for that reason, and performance shall resume as soon as practicable; if the event continues for more than 180 days, the parties shall consult on termination on equitable terms or another course.]]",
+        "~16. [[All disputes shall be referred to a sole arbitrator appointed by the Chief Manager of SLP, under the Arbitration and Conciliation Act, 1996; the award shall be final and binding; the place of arbitration shall be {{place}}.]]",
+        "~17. The courts at {{place}} alone shall have jurisdiction.",
+        "~18. [[Any term may be varied only by a supplementary agreement in writing signed by the authorised representatives of both parties.]]",
+        "[[IN WITNESS WHEREOF the parties have set their hands on the day, month and year mentioned above.]]",
+        "| On behalf of Redwell Web Services Pvt. Ltd. | On behalf of SLP",
+        "| Name: {{ }} · Designation: {{ }} · Place: {{ }} | Name: {{ }} · Designation: {{ }} · Place: {{ }}",
+        "In the presence of:",
+        "~1. {{Witness}}",
+        "~2. {{Witness}}"
+      ] },
+      { type: 'p', text: 'One caution for live drafting: clause 16 lets one party’s officer appoint the sole arbitrator. After the 2015 amendment to the Arbitration and Conciliation Act and the Supreme Court’s decisions in Perkins Eastman Architects v. HSCC (2019) and Central Organisation for Railway Electrification v. ECI-SPIC-SMO-MCML (JV) (2024), unilateral appointment by an interested party is open to challenge; appointment by mutual agreement or by an arbitral institution is safer.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t24', title: 'Non-disclosure agreements',
+    key: 'An NDA (confidentiality agreement) creates a binding confidential relationship; its key elements are the parties, the definition of confidential information, the scope of the receiving party’s obligation, the exclusions, and the term, usually with need-to-know disclosure, return or destruction, injunctive relief and survival after termination.',
+    body: [
+      { type: 'p', text: 'A non-disclosure agreement (NDA), also called a confidentiality agreement, is a legally binding contract that establishes a confidential relationship. The signing party or parties agree that sensitive information they obtain will not be made available to others. NDAs are commonly signed when two companies begin discussing a business deal and want to protect their own interests and the details of the potential deal.' },
+      { type: 'h', text: 'Key elements' },
+      { type: 'list', items: [
+        'Identification of the parties',
+        'Definition of what is deemed confidential',
+        'Scope of the confidentiality obligation of the receiving party',
+        'Exclusions from confidential treatment',
+        'Term of the agreement'
+      ] },
+      { type: 'draft', title: 'Non-Disclosure Agreement', lines: [
+        "^NON-DISCLOSURE AGREEMENT",
+        "[[THIS NON-DISCLOSURE AGREEMENT (“Agreement”) is made and entered into on this {{day}} day of {{month}}, {{year}}]]",
+        "^BY AND BETWEEN",
+        "(1) [[{{Name}}, a company incorporated under the Companies Act, 2013, with CIN {{CIN}}, having its registered office at {{address}}]] (“Company”); and",
+        "(2) [[{{Name}}, a company incorporated under the Companies Act, 2013, with CIN {{CIN}}, having its registered office at {{address}}]] (“Corporation”).",
+        "(Company and Corporation are referred to collectively as the “Parties” and individually as a “Party”.)",
+        "[[WHEREAS the Parties wish to pursue discussions for a potential business arrangement in relation to {{subject}} (“Proposed Transaction”), and may exchange information about each other’s business, assets, financial condition, operations, plans and prospects which each regards as proprietary and confidential, solely to determine their mutual interest in the Proposed Transaction.]]",
+        "NOW THE PARTIES AGREE AS FOLLOWS:",
+        "~1. [[“Confidential Information” means any information disclosed by one Party (the Disclosing Party) to the other (the Receiving Party), directly or indirectly, in writing, orally or by inspection of tangible objects, including trade secrets, know-how, network information, trade marks, business and marketing plans, financial and operational information and all other non-public information, and any analyses, compilations or summaries of it; it includes information disclosed by third parties on behalf of the Disclosing Party.]]",
+        "~2. [[The Receiving Party shall not disclose, reproduce, summarise or distribute Confidential Information except in connection with the Proposed Transaction.]]",
+        "~3. Each Party shall protect the other’s Confidential Information as it protects its own information of a similar nature, and shall take reasonable measures at its own expense to restrain its representatives from unauthorised disclosure or use.",
+        "~4. Confidential Information shall remain the property of the Disclosing Party and shall not be copied without its prior written consent.",
+        "~5. [[Within seven days of a written request, or on expiry or termination, the Receiving Party shall return or destroy all originals, copies and summaries of Confidential Information and certify in writing that it has done so.]]",
+        "~6. [[The Receiving Party may disclose Confidential Information only to its employees and consultants on a need-to-know basis, who shall be bound by written agreements sufficient to enforce this Agreement.]]",
+        "~7. [[Confidential Information does not include information which the Receiving Party can show: (i) is or comes into the public domain otherwise than by its breach; (ii) was already in its possession free of restriction; (iii) was independently developed without use of the Confidential Information; or (iv) has been approved for release by the Disclosing Party in writing.]]",
+        "~8. [[If the Receiving Party is required by law, regulation or legal process to disclose Confidential Information, it shall promptly notify the Disclosing Party, disclose only what is required, and co-operate, at the Disclosing Party’s expense, in challenging or limiting the request.]]",
+        "~9. Neither Party shall use the other’s name or trade marks in any publication or marketing material without prior written approval.",
+        "~10. [[Each Party acknowledges that a breach would cause irreparable injury for which damages are not an adequate remedy, and that the other Party shall be entitled to injunctive relief in addition to its other remedies.]]",
+        "~11. The Receiving Party shall indemnify the Disclosing Party for all costs, expenses and damages, including reasonable legal fees, resulting from a breach, and the non-breaching Party may seek specific performance or injunctive relief.",
+        "~12. Neither Party shall be liable for special, consequential, incidental or exemplary damages or lost profits.",
+        "~13. Neither Party is obliged to disclose any particular Confidential Information.",
+        "~14. [[This Agreement is effective from execution and continues until either Party terminates the Proposed Transaction by thirty days’ notice. Its provisions shall survive for five years after expiry or termination. If a binding agreement is executed for the Proposed Transaction, these terms shall form part of it and continue for {{number}} years after its termination or expiry, whichever is earlier.]]",
+        "~15. Each Party warrants that it has authority to enter into this Agreement.",
+        "~16. [[If any provision is held invalid or unenforceable, the remainder shall not be affected, and the invalid provision shall be replaced by a valid one that most nearly reflects its intent.]]",
+        "~17. This Agreement may be executed in two counterparts, each an original, together constituting one agreement.",
+        "~18. The relationship is principal-to-principal; nothing creates an agency or partnership, and neither Party’s employees shall be treated as the other’s.",
+        "~19. [[This Agreement is governed by the laws of India, and the courts at {{city}} shall have exclusive jurisdiction. Disputes shall be settled by arbitration under the Arbitration and Conciliation Act, 1996 before a sole arbitrator appointed mutually, seated at {{city}}, in English.]]",
+        "~20. There are no oral agreements; modifications shall be in writing.",
+        "~21. This Agreement and the rights under it may not be assigned without the written consent of the other Party.",
+        "[[IN WITNESS WHEREOF the Parties have executed this Agreement in duplicate through their authorised representatives as of the date first above written.]]",
+        "| Disclosing Party | Receiving Party",
+        "| Signature: {{ }} · Name: {{ }} · Designation: {{ }} | Signature: {{ }} · Name: {{ }} · Designation: {{ }}",
+        "| Place: {{ }} · Date: {{ }} | Place: {{ }} · Date: {{ }}",
+        "Witness: {{Name, address and signature}}"
+      ] },
+      { type: 'p', text: 'In an exam draft (“Draft a specimen of a non-disclosure agreement”), the marks lie in the definition of Confidential Information, the four exclusions, need-to-know disclosure, return or destruction on request, compelled disclosure, injunctive relief, and the survival period.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t25', title: 'Electronic contracts: meaning, law and essentials',
+    key: 'An e-contract is formed and executed electronically, between people, a person and an electronic agent, or two electronic agents; the Contract Act governs its formation, the IT Act (ss.4, 11, 12, 13, 15) covers electronic records, attribution, acknowledgement, dispatch and secure signatures, and the Evidence Act (ss.85A, 85B, 85C, 88A) supplies presumptions.',
+    body: [
+      { type: 'p', text: 'E-commerce, the buying and selling of goods and services using technology, has become part of daily life, and with it the electronic contract. An e-contract is any contract formed in the course of e-commerce by the interaction of two or more individuals using electronic means such as e-mail, by the interaction of an individual with an electronic agent such as a computer program, or by the interaction of at least two electronic agents programmed to recognise the existence of a contract. Traditional contract principles and remedies apply to it.' },
+      { type: 'p', text: 'E-contracts grew out of the need for speed, convenience and efficiency. An Indian exporter and an American importer could exchange signed paper copies by courier, or meet to sign. Electronically, the whole transaction is completed in seconds, both parties affixing digital signatures to an electronic copy, with no courier delays or travel costs.' },
+      { type: 'h', text: 'Legal framework' },
+      { type: 'list', items: [
+        'Indian Contract Act, 1872: contracts formed through electronic media are treated as ordinary contracts, and their formation and acceptance are governed by this Act. Within its framework, parties are free to contract on any terms they choose, subject to its limiting factors.',
+        'Information Technology Act, 2000: addresses the peculiar issues of formation and authentication that the Contract Act does not, including legal recognition of electronic records (s.4), attribution (s.11), acknowledgement of receipt (s.12), time and place of dispatch and receipt (s.13), and secure electronic signatures (s.15).',
+        'Indian Evidence Act, 1872: presumptions as to electronic records, so that they can be proved in a dispute (ss.85A, 85B, 85C and 88A). These provisions are now carried into the Bharatiya Sakshya Adhiniyam, 2023.'
+      ] },
+      { type: 'h', text: 'Essentials of an e-contract' },
+      { type: 'list', items: [
+        'An offer by one party and its acceptance by another, resulting in agreement (consensus ad idem).',
+        'An intention to create legal relations.',
+        'Lawful consideration.',
+        'Parties legally capable of contracting.',
+        'Genuine consent.',
+        'A lawful object and consideration not opposed to public policy.',
+        'Certainty of terms.',
+        'Possibility of performance.'
+      ] },
+      { type: 'p', text: 'In short, a valid contract needs an agreement, based on the genuine consent of competent parties, supported by consideration and made for a lawful object. The bargaining process must produce mutual assent, expressing the parties’ intent to contract, and sufficiently definite terms; offer and acceptance are the mechanics by which both are reached.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t26', title: 'Types of e-contracts',
+    key: 'The four basic forms are click-wrap (type-and-click or icon-clicking “I agree”, a take-it-or-leave-it contract), shrink-wrap (terms read only after opening the product, with a right to return), electronic data interchange between computers, and online shopping agreements.',
+    body: [
+      { type: 'h', text: 'Click-wrap or web-wrap agreements' },
+      { type: 'p', text: 'These are the “I agree” and “I disagree” screens met while browsing, and most often during installation of software. They are also called click-through agreements or click-wrap licences. Two forms are common:' },
+      { type: 'list', items: [
+        'Type and click: the user must type “I accept” or other specified words in a box and then click “Submit” or a similar button. The user cannot download or view the target information without doing so.',
+        'Icon clicking: the user must click “OK” or “I agree” on a dialog box or pop-up window, and rejects by clicking “Cancel” or closing the window, after which the product or service cannot be used or bought.'
+      ] },
+      { type: 'p', text: 'A click-wrap contract is a take-it-or-leave-it contract: the user has no bargaining power over its terms.' },
+      { type: 'h', text: 'Shrink-wrap agreements' },
+      { type: 'p', text: 'Shrink-wrap contracts are licence agreements or terms that the consumer can read and accept only after opening the product, such as a software CD-ROM whose terms are printed on the cover. Further terms may appear on screen when the software is installed. The user has the right to return the product if the terms are not acceptable.' },
+      { type: 'h', text: 'Electronic data interchange (EDI)' },
+      { type: 'p', text: 'EDI contracts are used in trade, where data passes from one computer to another so that each step of the trading cycle, from receipt of an order from an overseas buyer through the preparation and lodging of export documents to shipment, is processed with virtually no paperwork. Unlike the other forms, the contract is formed between two computers, not between an individual and a computer.' },
+      { type: 'h', text: 'Online shopping agreements' },
+      { type: 'p', text: 'An online marketplace must contract with every customer before an order is placed. The agreement outlines the platform’s scope of services, restricts its liability for defects in products sold through it, sets out the customer’s duties, grants the customer a licence to use the website, and restricts the liability of the product suppliers for loss caused through the website.' },
+      { type: 'example', text: 'Installing a tax-filing app, a user ticks “I have read and accept the Terms” before the Install button activates: a click-wrap (icon clicking). A boxed antivirus disc whose licence is printed inside the sealed pack, with a refund if the buyer rejects it on opening: a shrink-wrap. A car maker’s system placing purchase orders automatically on a tyre supplier’s system when stock falls below a level: EDI.' }
+    ]
+  },
+  {
+    id: 'drafting-05-t27', title: 'What an online shopping agreement must say',
+    key: 'The terms must bind the customer on use and require “I accept”, assert the site’s copyright, list the customer’s duties and prohibitions, grant only a limited revocable licence, police reviews and take a licence of user content, shift risk on handing to the courier, explain pricing, fix governing law and jurisdiction, limit liability, exclude warranties (“as is”), and set out termination.',
+    body: [
+      { type: 'p', text: 'Suppose X Ltd. runs a marketplace selling books, toys and clothes from many manufacturers, some stocked in its warehouses and some with the manufacturers, and lets visitors post reviews and photos. Its online agreement should address the following points.' },
+      { type: 'list', items: [
+        'Relationship: by using the website the customer becomes subject to a legal agreement with X, and must be of legal age to contract.',
+        'Acceptance: the customer cannot use the website without agreeing to the terms, indicated by clicking an “I Accept” link or checking an “I Accept” box.',
+        'Copyright: all content on the website, including text, graphics, logos, icons, images, audio, downloads, data compilations and software, is the property of X.',
+        'Customer’s duties: not to overload X’s systems, not to download or modify the website, not to collect product listings, descriptions or prices, not to copy account information with data-extraction tools, not to frame X’s marks or pages, and not to use meta tags or hidden text containing X’s name or marks.',
+        'Licence: a limited, revocable, non-exclusive right to link to X’s home page without portraying X falsely or offensively; and a personal, worldwide, royalty-free, non-assignable, non-exclusive licence to use X’s software solely to use the website, with no copying, modifying, creating derivative works, reverse engineering or decompiling, and no assignment or sub-licensing.',
+        'Reviews and comments: posted content must not be illegal, obscene, threatening, defamatory, invasive of privacy, infringing or otherwise injurious, nor carry viruses, political campaigning, commercial solicitation, chain letters, mass mailings or spam; the customer grants X a non-exclusive, royalty-free, perpetual, irrevocable, fully sub-licensable right to use it worldwide, and indemnifies X against claims arising from it.',
+        'Risk of loss: X’s liability ends once the products are handed to the courier company.',
+        'Pricing: how listed prices are computed, whether the full retail price on the product, the manufacturer’s suggested price, a price estimated by industry practice, or the estimated retail value of comparable items.',
+        'Prohibitions: deep-linking, page-scraping, robots or spiders; reproducing or circumventing the site’s navigation or presentation; unauthorised access; harvesting user identities; probing or testing vulnerabilities; tracing other users; interfering with the service; and any unlawful use.',
+        'Applicable law: the city, State and country whose law governs, the courts with exclusive jurisdiction, and any arbitration terms.',
+        'Limitation of liability: no liability for access delays, loss of registration or orders, unauthorised use of accounts, mishandled e-mails, errors in processing orders, any direct, indirect, incidental, special, consequential or exemplary damages, loss of profit, goodwill or data, dealings with advertisers, changes in or cessation of services, or the customer’s failure to keep passwords secure.',
+        'Exclusion of warranties: use is at the customer’s sole risk and the services are provided “as is” and “as available”, with no warranty that they will meet the customer’s requirements, be uninterrupted, timely, secure or error-free, provide accurate information, or that defects will be corrected.',
+        'Termination: the customer may terminate by closing the account; X may terminate on breach, on conduct showing an intention to breach, where required by law, or where providing the service is no longer commercially viable.'
+      ] },
+      { type: 'p', text: 'Two later statutes now cut into the widest of these exclusions: the Consumer Protection Act, 2019 and its E-Commerce Rules, 2020 impose duties on marketplaces towards consumers, and the Digital Personal Data Protection Act, 2023 governs the personal data collected. A modern online agreement must be drafted within their limits.' }
+    ]
+  }
+];
+LEARN.drafting['drafting-05'].cases = {};
+
+/* ───────────── Chapter 6 · Documents under Companies Act, 2013 ───────────── */
+LEARN.drafting['drafting-06'] = [
+  {
+    id: 'drafting-06-t01', title: 'Arrangement, reconstruction and amalgamation',
+    key: 'Sections 230 to 240 provide for company reorganisation; “arrangement” is the widest term and includes reorganising share capital, reconstruction transfers an undertaking to a company with substantially the same shareholders, and amalgamation blends two or more undertakings into one so that each company’s shareholders become shareholders of the company carrying it on.',
+    body: [
+      { type: 'p', text: 'Sections 230 to 240 of the Companies Act, 2013 provide several methods of reorganising or reconstructing a company. The terms used, arrangement, reconstruction, amalgamation, merger and take-over, are distinct but overlap to a great extent.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '230(1) Explanation', name: '“Arrangement”', text: 'For the purposes of this sub-section, arrangement includes a reorganisation of the company’s share capital by the consolidation of shares of different classes or by the division of shares into shares of different classes, or by both of those methods.' },
+      { type: 'p', text: '“Arrangement” is of wide import and includes reconstruction and amalgamation. “Reconstruction” is not defined in the Act. It normally means transferring an undertaking to another company, consisting substantially of the same shareholders, so that the transferee continues the business. It is used:' },
+      { type: 'list', items: [
+        'to raise fresh capital, by issuing partly paid shares in the new company in exchange for fully paid shares in the old and calling up the balance when needed;',
+        'to extend the company’s objects;',
+        'to reorganise the capital structure and the rights of members among themselves; and',
+        'to effect a compromise with creditors, or allot them shares or debentures in settlement of their claims.'
+      ] },
+      { type: 'p', text: 'A reconstruction may also happen without a new company, by a compromise with members altering the rights of each class, usually with a writing down of share capital (a reduction of capital is a special form of reconstruction), and by a compromise with creditors, including debenture holders.' },
+      { type: 'p', text: 'Amalgamation covers the case where two or more companies join forces, either under the name of one of them or in a new company formed for the purpose. It is a blending of two or more existing undertakings into one, the shareholders of each blending company becoming substantially the shareholders of the company that carries on the blended undertakings. It may take place by transfer of two or more undertakings to a new company, or by transfer of one or more undertakings to an existing company. The successor inherits the assets and liabilities of its constituents.' },
+      { type: 'caselaw', text: 'Speedline Agencies v. T. Stanes & Co. Ltd.: from the effective date, proceedings by or against the transferor company continue by or against the transferee as if the scheme had not been made; a transferor’s right under an eviction decree devolves on the transferee.', ref: 'cl-01' },
+      { type: 'example', text: 'A Ltd. and B Ltd., two cement companies, transfer their undertakings to a newly formed C Ltd.; their shareholders receive C Ltd.’s shares and both companies are dissolved without winding up. That is amalgamation by a new company. If instead B Ltd. transfers its undertaking to A Ltd. and B’s shareholders receive A’s shares, it is amalgamation into an existing company, commonly called a merger.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t02', title: 'Deed of amalgamation and transfer of undertaking',
+    key: 'The deed recites the scheme under ss.230–232 and its rationale, makes it effective on filing the NCLT order with the RoC but operative from the Appointed Date, vests the whole undertaking in the transferee without further deed, transfers all debts and liabilities, fixes consideration in cash and shares, values property for stamp duty, and treats the transferor as holding assets in trust in the interim.',
+    body: [
+      { type: 'p', text: 'An amalgamation takes effect through a scheme sanctioned by the National Company Law Tribunal (NCLT) under sections 230 to 232, read with the Companies (Compromises, Arrangements and Amalgamations) Rules, 2016. The deed between the companies records the scheme’s rationale and its operative terms. Two dates must be kept apart: the Effective Date, when the certified copy of the NCLT order is filed with the Registrar of Companies, and the Appointed Date, from which the scheme operates.' },
+      { type: 'draft', title: 'Deed of Amalgamation and Transfer of Undertaking', lines: [
+        "^DEED OF AMALGAMATION AND TRANSFER OF UNDERTAKING",
+        "[[THIS DEED is made on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "^BETWEEN",
+        "[[ABS NGA COMPANY LIMITED, a company incorporated under the Companies Act, 2013, with CIN {{CIN}}, having its registered office at {{address}}]] (hereinafter the “Transferor Company”, which expression includes its successors and permitted assigns);",
+        "^AND",
+        "[[MST SERVICES LIMITED, a company incorporated under the Companies Act, 2013, with CIN {{CIN}}, having its registered office at {{address}}]] (hereinafter the “Transferee Company”, which expression includes its successors and substitutes).",
+        "WHEREAS:",
+        "~a. [[This Scheme of Arrangement provides for the amalgamation of the Transferor Company with the Transferee Company under sections 230 to 232 of the Companies Act, 2013, read with the Companies (Compromises, Arrangements and Amalgamations) Rules, 2016.]]",
+        "~b. The Transferor Company, CIN {{CIN}}, with its registered office at {{address}}, is engaged in the business of {{business}}.",
+        "~c. The Transferee Company, CIN {{CIN}}, with its registered office at {{address}}, carries on the business of {{business}}.",
+        "~d. [[The Scheme envisages consolidation of companies with a similar business profile, simplification of structure and strengthening of the Transferee Company’s financial position, and will: consolidate operations and give impetus to growth; reduce overheads and administrative expenditure; secure more efficient and economical control; eliminate duplication of functions and records; reduce the multiplicity of legal and regulatory compliances; and yield synergy benefits.]]",
+        "NOW IT IS HEREBY AGREED AS FOLLOWS:",
+        "~1. [[The Scheme shall be effective from the latest date on which certified copies of the order of the NCLT under sections 230 to 232 of the Companies Act, 2013 are filed with the Registrar of Companies (the “Effective Date”).]]",
+        "~2. [[Though effective from the Effective Date, the Scheme shall operate from the Appointed Date, namely {{date}}.]]",
+        "~3. [[With effect from the Appointed Date, the whole of the undertaking of the Transferor Company, including all movable and immovable property, tangible and intangible assets, investments, deposits, receivables, cash and bank balances, licences, permits, approvals, leases and tenancy rights, patents, trade marks, know-how and other intellectual property, contracts, rights and powers of every kind, shall, under sections 230 to 232 and the order of the NCLT, without any further act, instrument or deed, but subject to the charges affecting them on the Effective Date, be transferred to and vested in the Transferee Company.]]",
+        "~4. [[From the Appointed Date, the Transferee Company shall be liable for all debts and liabilities of the Transferor Company and shall perform all its engagements, shall indemnify the Transferor Company against all claims and demands, and shall defend all proceedings against it.]]",
+        "~5. All transactions between the Transferor and the Transferee Company from the Appointed Date shall be treated as intra-company transactions.",
+        "~6. [[The Transferee Company shall pay ₹{{amount}} as consideration, of which ₹{{amount}} shall be paid by bank transfer and the balance of ₹{{amount}} by allotment of {{number}} equity shares of ₹{{face value}} each, credited as fully paid.]]",
+        "~7. The Transferee Company shall create and issue the said shares and pass the necessary resolution under its Articles and the Companies Act, 2013.",
+        "~8. [[For stamp duty, the immovable properties of the Transferor Company are valued at ₹{{amount}}, and the goodwill, contracts, securities, debts, stock, fittings and all other property at ₹{{amount}}.]]",
+        "~9. [[From the Appointed Date until the Effective Date, the Transferor Company shall hold all its properties and assets for and on account of, and in trust for, the Transferee Company, with utmost prudence.]]",
+        "~10. On completion, the Transferor Company shall execute all documents and give all assurances necessary to vest the property in the Transferee Company.",
+        "[[IN WITNESS WHEREOF the parties have set their hands on the day and year first above written.]]",
+        "| For the Transferor Company | For the Transferee Company",
+        "| {{Authorised signatory}} | {{Authorised signatory}}",
+        "Witnesses:",
+        "~1. {{Name, address and signature}}",
+        "~2. {{Name, address and signature}}"
+      ] },
+      { type: 'p', text: 'Clause 3 is the heart of the deed: property vests “without further act, instrument or deed” because the NCLT order itself operates as the transfer. Clause 9 protects the transferee during the gap between the Appointed Date and the Effective Date, which may be many months while sanction is awaited.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t03', title: 'Mortgage: definition and the six kinds',
+    key: 'Section 58 TPA defines a mortgage as the transfer of an interest in specific immovable property to secure money advanced or to be advanced, an existing or future debt, or an engagement giving rise to pecuniary liability; it recognises simple, conditional sale, usufructuary, English, deposit of title deeds and anomalous mortgages.',
+    body: [
+      { type: 'p', text: 'Companies borrow against their property constantly, so the company secretary must be able to draft each kind of mortgage. In simple words a mortgage is a transaction between a borrower and a lender in which the borrower’s property stands as security.' },
+      { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(a)', name: '“Mortgage”, “mortgagor”, “mortgagee”, “mortgage-money” and “mortgage-deed” defined', text: 'A mortgage is the transfer of an interest in specific immovable property for the purpose of securing the payment of money advanced or to be advanced by way of loan, an existing or future debt, or the performance of an engagement which may give rise to a pecuniary liability. The transferor is called a mortgagor, the transferee a mortgagee; the principal money and interest of which payment is secured for the time being are called the mortgage-money, and the instrument (if any) by which the transfer is effected is called a mortgage-deed.' },
+      { type: 'list', items: [
+        'Simple mortgage (s.58(b)): no possession; personal covenant to pay; right to have the property sold.',
+        'Mortgage by conditional sale (s.58(c)): ostensible sale that becomes absolute on default or void on payment; condition in the same document.',
+        'Usufructuary mortgage (s.58(d)): possession and rents and profits to the mortgagee in lieu of interest or principal; no personal liability.',
+        'English mortgage (s.58(e)): personal covenant to repay on a fixed date and absolute transfer, with a proviso for re-transfer on payment.',
+        'Mortgage by deposit of title deeds (s.58(f)): delivery of documents of title, in notified towns, with intent to create security; the equitable mortgage.',
+        'Anomalous mortgage (s.58(g)): any mortgage that is not one of the above.'
+      ] },
+      { type: 'p', text: 'Every mortgage except a mortgage by deposit of title deeds, where the principal money secured is ₹100 or more, can be effected only by a registered instrument signed by the mortgagor and attested by at least two witnesses (s.59). A company mortgaging the whole or substantially the whole of an undertaking also needs a special resolution under section 180(1)(a) of the Companies Act, 2013, and every charge must be registered with the Registrar under section 77.' },
+      { type: 'example', text: 'Exam tip on “Distinguish simple mortgage and English mortgage”: in both the mortgagor is personally liable, but in a simple mortgage no interest beyond the right of sale passes and possession stays with the mortgagor, while in an English mortgage the property is transferred absolutely, subject only to re-transfer on repayment.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t04', title: 'Simple mortgage and its deed',
+    key: 'In a simple mortgage the mortgagor keeps possession, binds himself personally to pay, and agrees that on default the property may be sold; the security is two-fold: the personal covenant and the property.',
+    body: [
+      { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(b)', name: 'Simple mortgage', text: 'Where, without delivering possession of the mortgaged property, the mortgagor binds himself personally to pay the mortgage-money, and agrees, expressly or impliedly, that, in the event of his failing to pay according to his contract, the mortgagee shall have a right to cause the mortgaged property to be sold and the proceeds of sale to be applied, so far as may be necessary, in payment of the mortgage-money, the transaction is called a simple mortgage and the mortgagee a simple mortgagee.' },
+      { type: 'list', items: [
+        'The mortgagor binds himself personally to repay the loan.',
+        'To secure it, he transfers to the mortgagee the right to have the specific property sold on default.',
+        'Possession is not delivered to the lender.',
+        'The security is two-fold: the personal obligation and the property.'
+      ] },
+      { type: 'caselaw', text: 'Ram Narayan Singh v. Adhindra Nath (PC, 1916): mentioning immovable property as security does not displace the mortgagor’s personal liability to repay with interest.', ref: 'cl-02' },
+      { type: 'draft', title: 'Deed of Simple Mortgage', lines: [
+        "^DEED OF SIMPLE MORTGAGE",
+        "[[THIS DEED OF MORTGAGE is made on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "^BETWEEN",
+        "[[ABS NGA COMPANY LIMITED, a company incorporated under the Companies Act, 2013, with CIN {{CIN}}, having its registered office at {{address}}]] (hereinafter the “Mortgagor”, which expression includes its successors and permitted assigns);",
+        "^AND",
+        "[[MST SERVICES LIMITED, a company incorporated under the Companies Act, 2013, with CIN {{CIN}}, having its registered office at {{address}}]] (hereinafter the “Mortgagee”, which expression includes its successors and substitutes).",
+        "[[WHEREAS the Mortgagor is absolutely seized and possessed of the property described in the Schedule, free from all encumbrances and attachments;]]",
+        "[[AND WHEREAS the Mortgagee has agreed to lend ₹{{amount}} to the Mortgagor on repayment being secured as hereinafter expressed.]]",
+        "[[NOW THIS DEED WITNESSES that in consideration of ₹{{amount}} paid by the Mortgagee to the Mortgagor on the execution of these presents (the receipt whereof the Mortgagor acknowledges), the Mortgagor covenants to pay the Mortgagee on or before {{date}} the said sum with interest at {{rate}}% per annum, payable monthly on the 10th day of each following month.]]",
+        "AND THIS DEED FURTHER WITNESSES AS FOLLOWS:",
+        "~1. The Mortgagor is the sole owner of the property in the Schedule and in absolute possession of it, and no one else has any right, title or interest in it.",
+        "~2. [[The Mortgagor binds itself personally to repay the loan with interest at the rate and within the period aforesaid.]]",
+        "~3. [[By way of simple mortgage, the Mortgagor transfers to the Mortgagee the right to cause the property described in the Schedule to be sold in the event of default, as security for repayment of the said sum with interest. On payment in full, the Mortgagee shall at the request and cost of the Mortgagor release the property from this mortgage.]]",
+        "~4. [[On default in repayment of the principal or interest, the Mortgagee may, after notice to the Mortgagor, sue for sale of the mortgaged property and apply the proceeds towards the mortgage-money, and recover any balance from the Mortgagor personally.]]",
+        "~5. The Mortgagor shall not part with possession of, or create any further charge on, the mortgaged property during the continuance of this security without the Mortgagee’s written consent.",
+        "~6. The Mortgagor shall bear the stamp duty, registration charges and other expenses of this deed and of its release.",
+        "[[IN WITNESS WHEREOF the parties have set their hands on the day and year first above written.]]",
+        "| Mortgagor | Mortgagee",
+        "| {{Authorised signatory}} | {{Authorised signatory}}",
+        "Witnesses:",
+        "~1. {{Name, address and signature}}",
+        "~2. {{Name, address and signature}}",
+        "^SCHEDULE",
+        "^(Description of the mortgaged property)"
+      ] },
+      { type: 'p', text: 'Clause 4 corrects the module’s specimen, which lets a simple mortgagee sell “without intervention of the Court, under section 69”. The statutory power of sale out of court under section 69 is confined to English mortgages between specified persons, mortgages to Government, and mortgages of property in notified towns where the deed confers the power; a simple mortgagee realises the security by a suit for sale.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t05', title: 'Mortgage by conditional sale and its deed',
+    key: 'The mortgagor ostensibly sells the property on condition that the sale becomes absolute on default, or void (or reconveyable) on payment; the condition must be in the same document, there is no personal liability, and the mortgagee’s remedy is foreclosure.',
+    body: [
+      { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(c)', name: 'Mortgage by conditional sale', text: 'Where the mortgagor ostensibly sells the mortgaged property on condition that on default of payment of the mortgage-money on a certain date the sale shall become absolute, or on condition that on such payment being made the sale shall become void, or on condition that on such payment being made the buyer shall transfer the property to the seller, the transaction is called a mortgage by conditional sale and the mortgagee a mortgagee by conditional sale. Provided that no such transaction shall be deemed to be a mortgage, unless the condition is embodied in the document which effects or purports to effect the sale.' },
+      { type: 'list', items: [
+        'There is an ostensible sale of immovable property: one that appears to be a sale but is not really so.',
+        'The sale is conditional: on non-payment it becomes absolute; on payment it becomes void, or the buyer must re-transfer.',
+        'The condition must be embodied in the same document. A separate agreement to reconvey makes the transaction a sale with a repurchase option, not a mortgage.'
+      ] },
+      { type: 'caselaw', text: 'Rama v. Samiyappa (Madras, 1881): on default the transaction closes and the security becomes the mortgagee’s property; there is no personal liability, and the right of redemption is lost only by a decree for foreclosure.', ref: 'cl-03' },
+      { type: 'draft', title: 'Deed of Mortgage by Conditional Sale', lines: [
+        "^DEED OF MORTGAGE BY CONDITIONAL SALE",
+        "[[THIS DEED OF MORTGAGE is made on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "BETWEEN {{Mortgagor company, CIN and registered office}} (the “Mortgagor”) AND {{Mortgagee company, CIN and registered office}} (the “Mortgagee”).",
+        "WHEREAS:",
+        "~1. The Mortgagor is the owner of, and fully seized of, the plot of land at {{location}} described in the Schedule.",
+        "~2. [[The Mortgagor, carrying on the business of {{business}}, wishes to borrow ₹{{amount}}, which the Mortgagee has agreed to lend with interest at {{rate}}% per annum on the security of a mortgage of the said property.]]",
+        "NOW THIS DEED WITNESSETH AS FOLLOWS:",
+        "~1. [[In consideration of ₹{{amount}} borrowed (the receipt whereof the Mortgagor acknowledges), the Mortgagor shall pay the Mortgagee the said sum in {{number}} half-yearly / quarterly / monthly instalments, the first falling due on {{date}}, with interest at {{rate}}% per annum from the date of this deed until repayment (the “mortgage-money”).]]",
+        "~2. [[As security, the Mortgagor hereby sells and delivers vacant possession of the property in the Schedule (the “mortgaged property”) to the Mortgagee on condition that if the mortgage-money is not paid on {{date}} the sale shall become absolute, and that if it is so paid the sale shall become void and the Mortgagee shall reconvey the mortgaged property to the Mortgagor free from all encumbrances.]]",
+        "~3. The Mortgagor declares that it is the absolute owner of the mortgaged property and that it is free from all encumbrances and charges.",
+        "~4. [[If the Mortgagor defaults in payment of the mortgage-money, the Mortgagee shall be entitled to foreclose the Mortgagor’s equity of redemption.]]",
+        "~5. The cost of stamp duty, registration and other expenses of this deed shall be borne by the Mortgagor.",
+        "[[IN WITNESS WHEREOF the parties have set their hands on the day and year first above written.]]",
+        "| Mortgagor | Mortgagee",
+        "| {{Authorised signatory}} | {{Authorised signatory}}",
+        "Witnesses:",
+        "~1. {{Name, address and signature}}",
+        "~2. {{Name, address and signature}}",
+        "^SCHEDULE",
+        "^(Description of the mortgaged property)"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-06-t06', title: 'Usufructuary mortgage and its deed',
+    key: 'The mortgagee takes possession and keeps the rents and profits in lieu of interest or principal until the debt is paid; there is no personal liability, no fixed time for payment, and the mortgagee can neither foreclose nor sue for sale; “once a mortgage, always a mortgage” keeps redemption open.',
+    body: [
+      { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(d)', name: 'Usufructuary mortgage', text: 'Where the mortgagor delivers possession or expressly or by implication binds himself to deliver possession of the mortgaged property to the mortgagee, and authorises him to retain such possession until payment of the mortgage-money, and to receive the rents and profits accruing from the property or any part of such rents and profits and to appropriate the same in lieu of interest, or in payment of the mortgage-money, or partly in lieu of interest or partly in payment of the mortgage-money, the transaction is called an usufructuary mortgage and the mortgagee an usufructuary mortgagee.' },
+      { type: 'list', items: [
+        'Possession is delivered, or the mortgagor binds himself to deliver it.',
+        'The mortgagee enjoys the property until his dues are paid off.',
+        'One incident of ownership passes to the mortgagee: the right to possession and to the usufruct (rents and profits).',
+        'There is no personal liability of the mortgagor.',
+        'The mortgagee cannot foreclose or sue for sale.',
+        'No time limit is fixed for payment.'
+      ] },
+      { type: 'caselaw', text: 'Harminder Singh v. Surjit Kaur (SC, 2022): a 1921 usufructuary mortgage remained redeemable after more than 30 years; once a mortgage, always a mortgage, and the mortgagor may redeem at any time (following Singh Ram v. Sheo Ram).', ref: 'cl-04' },
+      { type: 'draft', title: 'Deed of Usufructuary Mortgage', lines: [
+        "^DEED OF USUFRUCTUARY MORTGAGE",
+        "[[THIS DEED OF MORTGAGE is made on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "BETWEEN {{Mortgagor company, CIN and registered office}} (the “Mortgagor”) AND {{Mortgagee company, CIN and registered office}} (the “Mortgagee”).",
+        "WHEREAS:",
+        "~1. The Mortgagor is the owner of, and fully seized of, the plot of land at {{location}} more specifically described in the Schedule.",
+        "~2. [[The Mortgagor wishes to borrow ₹{{amount}} for its business, and the Mortgagee has agreed to lend it with interest at {{rate}}% per annum on a mortgage of the said property.]]",
+        "NOW THIS DEED WITNESSETH AS FOLLOWS:",
+        "~1. [[In consideration of ₹{{amount}} borrowed (the receipt whereof the Mortgagor acknowledges), the Mortgagor delivers possession of the mortgaged property to the Mortgagee, who shall retain possession and receive the rents and profits, appropriating them first towards interest and then towards the principal, until the principal and interest are paid off; whereupon the Mortgagee shall execute and register a release of the mortgaged property in favour of the Mortgagor and restore possession.]]",
+        "~2. [[The Mortgagee shall not do or suffer anything whereby the value of the property in its possession may be diminished or its title prejudiced, and shall keep true accounts of the rents and profits received.]]",
+        "~3. [[The Mortgagor shall pay the Government revenue and municipal taxes on the property; if it fails, the Mortgagee may pay them, and the sums so paid shall be added to the principal and carry interest at the agreed rate.]]",
+        "~4. [[The Mortgagor may redeem the property at any time by paying the balance of the mortgage-money remaining after the appropriation of rents and profits; the Mortgagor shall not be personally liable for the mortgage-money.]]",
+        "[[IN WITNESS WHEREOF the parties have set their hands on the day and year first above written in the presence of the witnesses.]]",
+        "| Mortgagor | Mortgagee",
+        "| {{Authorised signatory}} | {{Authorised signatory}}",
+        "Witnesses:",
+        "~1. {{Name, address and signature}}",
+        "~2. {{Name, address and signature}}",
+        "^SCHEDULE",
+        "^(Description of the mortgaged property)"
+      ] },
+      { type: 'p', text: 'Clause 4 departs from the module’s specimen, which makes the conveyance “absolute” on default and lets the mortgagee foreclose. That clause would turn the deed into something other than a usufructuary mortgage: section 67 of the Transfer of Property Act bars a usufructuary mortgagee from suing for foreclosure or sale, and a clog on the equity of redemption is void. When asked to note “conditions to be kept in mind while drafting a usufructuary mortgage deed”, list: possession delivered, appropriation of rents and profits, no personal covenant, no fixed date, mortgagee’s duty to manage and account, and the mortgagor’s unfettered right to redeem.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t07', title: 'English mortgage and its deed',
+    key: 'The mortgagor covenants to repay on a fixed date and transfers the property absolutely to the mortgagee, subject to a proviso to re-transfer on payment; both sides know exactly when redemption or enforcement can happen.',
+    body: [
+      { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(e)', name: 'English mortgage', text: 'Where the mortgagor binds himself to repay the mortgage-money on a certain date, and transfers the mortgaged property absolutely to the mortgagee, but subject to a proviso that he will re-transfer it to the mortgagor upon payment of the mortgage-money as agreed, the transaction is called an English mortgage.' },
+      { type: 'list', items: [
+        'The mortgagor binds himself to repay the debt on a certain date.',
+        'The property is transferred absolutely to the mortgagee.',
+        'The transfer is subject to a proviso that the mortgagee will re-transfer the property on payment on that date.',
+        'The mortgagee knows with certainty when the mortgagor is to redeem, or when he may proceed to enforce the security.'
+      ] },
+      { type: 'caselaw', text: 'Narayana v. Venkataramana (Madras FB, 1902): an English mortgage has three ingredients: a personal covenant to repay on a fixed day, an absolute transfer, and a proviso for reconveyance on payment on that day.', ref: 'cl-05' },
+      { type: 'p', text: 'The statutory power of sale without the intervention of the court (s.69) is available to an English mortgagee only where neither the mortgagor nor the mortgagee is a Hindu, Muslim or Buddhist or a member of a class notified by the State Government. Most Indian parties may create an English mortgage but cannot rely on that power, so the deed provides for a suit for sale and a receiver.' },
+      { type: 'draft', title: 'Deed of English Mortgage', lines: [
+        "^DEED OF ENGLISH MORTGAGE",
+        "[[THIS DEED OF MORTGAGE is made on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "BETWEEN {{Mortgagor company, CIN and registered office}} (the “Mortgagor”) AND {{Mortgagee company, CIN and registered office}} (the “Mortgagee”).",
+        "WHEREAS the Mortgagor, the owner of the plot of land at {{location}}, wishes to borrow ₹{{amount}} for its business of {{business}}, and the Mortgagee has agreed to lend it with interest at {{rate}}% per annum on the security of a mortgage of the property.",
+        "NOW THIS DEED WITNESSETH AS FOLLOWS:",
+        "~1. [[In consideration of ₹{{amount}} paid this day by the Mortgagee to the Mortgagor (the receipt whereof the Mortgagor acknowledges), the Mortgagor covenants to pay the Mortgagee on the {{day}} day of {{month}}, {{year}} the said sum with interest at {{rate}}% per annum from the date of this deed, interest being paid monthly on the 15th of every month.]]",
+        "~2. [[As security for the loan, the Mortgagor hereby transfers absolutely to the Mortgagee the property described in the Schedule (the “mortgaged property”), to hold the same unto the Mortgagee.]]",
+        "~3. [[Provided that on payment of the mortgage-money with interest on the day and in the manner stated above, the Mortgagee shall re-transfer the mortgaged property to the Mortgagor and hand over this deed and all other title documents in its possession.]]",
+        "~4. The Mortgagor declares that it is the absolute owner of the mortgaged property and that it is free from all encumbrances and charges.",
+        "~5. [[The Mortgagor covenants that it has good right, full power and indefeasible title to transfer the mortgaged property to the Mortgagee, and that it and all persons claiming under it shall execute all further assurances reasonably required for perfecting the security.]]",
+        "~6. [[If the Mortgagor defaults in payment of the principal on the due date, or of any three instalments of interest, whether demanded or not, the Mortgagee may institute a suit for sale of the mortgaged property and have a Receiver appointed over it.]]",
+        "~7. The cost of stamp duty, registration and other expenses shall be borne by the Mortgagor.",
+        "[[IN WITNESS WHEREOF the parties have set their hands on the day and year first above written in the presence of the witnesses.]]",
+        "| Mortgagor | Mortgagee",
+        "| {{Authorised signatory}} | {{Authorised signatory}}",
+        "Witnesses:",
+        "~1. {{Name, address and signature}}",
+        "~2. {{Name, address and signature}}",
+        "^SCHEDULE",
+        "^(Description of the mortgaged property)"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-06-t08', title: 'Mortgage by deposit of title deeds (equitable mortgage)',
+    key: 'An equitable mortgage is created by delivering title deeds in a notified town with intent to create security; no deed is needed, it covers present and future advances, neither ownership nor possession passes, and banks prefer it because it saves time, stamp duty and keeps the debt confidential; a memorandum records it.',
+    body: [
+      { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(f)', name: 'Mortgage by deposit of title-deeds', text: 'Where a person in any of the following towns, namely, the towns of Calcutta, Madras and Bombay, and in any other town which the State Government concerned may, by notification in the Official Gazette, specify in this behalf, delivers to a creditor or his agent documents of title to immovable property, with intent to create a security thereon, the transaction is called a mortgage by deposit of title-deeds.' },
+      { type: 'p', text: 'English law calls this an equitable mortgage. It is essentially an oral transaction: no mortgage deed is executed and no written acknowledgement is required. It is prudent, however, to record the transaction, so the mortgagee usually prepares a memorandum of deposit of title deeds stating the money secured.' },
+      { type: 'list', items: [
+        'Present and future advances are covered; other kinds of mortgage do not ordinarily cover future advances.',
+        'The deeds must be delivered in Kolkata, Chennai, Mumbai or another town notified by the State Government; the property need not be in that town, nor the company’s registered office.',
+        'A company may make the deposit through a duly authorised nominee or agent.',
+        'The intent to create security must exist at the time of the deposit.',
+        'Neither ownership nor possession passes to the mortgagee.'
+      ] },
+      { type: 'h', text: 'Why lenders and companies prefer it' },
+      { type: 'list', items: [
+        'It saves the time and inconvenience of documentation and registration.',
+        'It minimises the cost of creating the mortgage, and so the cost of borrowing, by saving stamp duty.',
+        'It keeps the debt transaction confidential.',
+        'For a company, it is still a charge requiring registration with the Registrar under section 77, and a special resolution under section 180(1)(a) where the whole or substantially the whole undertaking is encumbered.'
+      ] },
+      { type: 'caselaw', text: 'K.J. Nathan v. S.V. Maruthi Rao (SC, 1965): deeds delivered outside a notified town, but the intention to hold them as security formed later inside one, created a valid equitable mortgage; intention is a question of fact.', ref: 'cl-06' },
+      { type: 'draft', title: 'Memorandum of Deposit of Title Deeds', lines: [
+        "^MEMORANDUM OF DEPOSIT OF TITLE DEEDS",
+        "[[THIS MEMORANDUM is executed on this {{day}} day of {{month}}, {{year}}]]",
+        "BY [[ABS NGA COMPANY LIMITED, a company incorporated under the Companies Act, 2013, with CIN {{CIN}}, having its registered office at {{address}}]] (the “Mortgagor”)",
+        "IN FAVOUR OF [[{{Name}} Bank, a banking company having its registered office at {{address}} and a branch at {{address}}]] (the “Mortgagee”, which includes its successors and assigns),",
+        "[[in respect of the property described in the Schedule, to secure the loan borrowed by M/s {{borrower}} on {{date}}.]]",
+        "[[The Mortgagor has on {{date}} deposited the documents of title listed below with the Mortgagee at its {{branch}} Branch, with intent to create an EQUITABLE MORTGAGE over the property to which they relate, to secure repayment of all amounts owing under advances made and to be made by the Mortgagee to M/s {{borrower}}, of ₹{{amount}} and above, with interest and other charges.]]",
+        "| Sr. No. | Date | Description of the document of title",
+        "| 1 | {{date}} | {{document}}",
+        "| 2 | {{date}} | {{document}}",
+        "[[The Mortgagor declares that the documents deposited were in its possession and control, and that the property is not charged or encumbered in any way.]]",
+        "[[IN WITNESS WHEREOF the Mortgagor has subscribed its signature at {{place}} on the day, month and year first above written.]]",
+        "Witnesses:",
+        "~1. {{Name, address and signature}}",
+        "~2. {{Name, address and signature}}",
+        ">For ABS NGA Company Limited",
+        ">{{Authorised signatory}}",
+        ">(Mortgagor)",
+        "^SCHEDULE",
+        "^(Description of the property)"
+      ] },
+      { type: 'p', text: 'Keep the memorandum a record of a completed deposit, in the past tense. If it is drafted as the operative instrument that creates the mortgage, it becomes compulsorily registrable and the stamp-duty saving is lost.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t09', title: 'Anomalous mortgage and the deed of reconveyance',
+    key: 'Any mortgage that is not one of the five named kinds is anomalous, and the parties’ intention is read from the instrument as controlled by the Act; when the debt is repaid, the mortgagee executes a deed of redemption or reconveyance releasing the property to the mortgagor.',
+    body: [
+      { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(g)', name: 'Anomalous mortgage', text: 'A mortgage which is not a simple mortgage, a mortgage by conditional sale, an usufructuary mortgage, an English mortgage or a mortgage by deposit of title-deeds within the meaning of this section is called an anomalous mortgage.' },
+      { type: 'p', text: 'Anomalous mortgages usually combine features of two kinds, for example a usufructuary mortgage with a personal covenant to pay, or a simple mortgage with possession given later on default. Their rights and remedies depend on the terms of the deed.' },
+      { type: 'caselaw', text: 'Madho Rao v. Gulam Mohiuddin (PC, 1919): in an anomalous mortgage, the parties’ intention is gathered from the terms of the instrument as controlled by the provisions of the Act.', ref: 'cl-07' },
+      { type: 'h', text: 'Redemption and reconveyance' },
+      { type: 'p', text: 'When the mortgage-money is repaid, the mortgagor is entitled to have the property released (s.60). Where the mortgagee holds title, as in an English mortgage or a mortgage by conditional sale, a deed of reconveyance re-vests it; in other cases a deed of release or redemption records the discharge. Exam questions ask for this deed directly.' },
+      { type: 'draft', title: 'Deed of Redemption or Reconveyance of Mortgaged Property', lines: [
+        "^DEED OF RECONVEYANCE",
+        "[[THIS DEED OF RECONVEYANCE is made on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "BETWEEN [[{{Mortgagee company}}, a company incorporated under the Companies Act, 2013, with CIN {{CIN}}, having its registered office at {{address}}]] (hereinafter “A”, the Mortgagee) of the one part;",
+        "AND [[{{Mortgagor company}}, a company incorporated under the Companies Act, 2013, with CIN {{CIN}}, having its registered office at {{address}}]] (hereinafter “B”, the Mortgagor) of the other part.",
+        "[[WHEREAS by a mortgage deed dated {{date}}, registered as document no. {{no.}} in the office of the Sub-Registrar, {{place}}, the property described in the Schedule was mortgaged by B in favour of A to secure ₹{{amount}} with interest at {{rate}}% per annum;]]",
+        "[[AND WHEREAS all principal money and interest secured by the said mortgage deed have been paid to A, the receipt whereof A hereby acknowledges.]]",
+        "NOW THIS DEED OF RECONVEYANCE WITNESSETH:",
+        "[[In consideration of the premises, A as mortgagee hereby reconveys and releases unto B all the property comprised in the said mortgage deed, to hold the same unto B as absolute owner, discharged from all principal money and interest secured by, and from all claims and demands under, the said mortgage deed.]]",
+        "[[A shall forthwith hand over to B the said mortgage deed and all title documents relating to the property, and shall file the satisfaction of charge with the Registrar of Companies where required.]]",
+        "[[IN WITNESS WHEREOF the parties have set their hands on the day and year first above written.]]",
+        "| For A (Mortgagee) | For B (Mortgagor)",
+        "| {{Authorised signatory}} | {{Authorised signatory}}",
+        "Witnesses:",
+        "~1. {{Name, address and signature}}",
+        "~2. {{Name, address and signature}}",
+        "^SCHEDULE",
+        "^(Description of the property)"
+      ] },
+      { type: 'p', text: 'The satisfaction of charge is filed in Form CHG-4 within 30 days of payment under section 82 of the Companies Act, 2013; the reconveyance deed is the evidence that supports it.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t10', title: 'Debentures and debenture trustees',
+    key: 'A debenture is the company’s acknowledgement of debt with interest, part of loan capital and not share capital; a debenture trustee protects the holders, is appointed before the offer document is issued, and the trust deed in Form SH-12 is executed within 60 days of allotment and open to inspection like the register of members.',
+    body: [
+      { type: 'p', text: 'A debenture is an instrument of debt executed by a company acknowledging its obligation to repay a sum at a specified time with interest. It is one of the methods of raising loan capital. A debenture is like a certificate of loan or a loan bond: the money raised becomes part of the company’s capital structure but never part of its share capital.' },
+      { type: 'p', text: 'A debenture trustee is the trustee of a trust deed securing an issue of debentures. It must take steps to protect the interests of the debenture holders and redress their grievances under the prescribed rules.' },
+      { type: 'list', items: [
+        'Appointment: the company appoints the debenture trustee before issuing the prospectus or letter of offer for the debentures (s.71(5)).',
+        'Trust deed: the company executes a debenture trust deed in Form SH-12, or as near to it as possible, in favour of the trustee within sixty days of allotment (rule 18(5) of the Companies (Share Capital and Debentures) Rules, 2014; earlier, three months from closure of the issue).',
+        'Inspection: the trust deed is open to inspection by any member or debenture holder in the same manner and on the same fees as the register of members.',
+        'Copies: a copy is sent to any member or debenture holder on request, on payment of the fee, within seven days.'
+      ] },
+      { type: 'p', text: 'The debenture trust deed is a written instrument conveying or charging property to a trustee to secure the loan. It names the trustees, identifies the beneficiaries and the trust property, and sets out the trustees’ powers and duties, constituting them guardians of the rights and interests of the debenture holders.' },
+      { type: 'example', text: 'A company allots secured non-convertible debentures of ₹200 crore on 1 July. The debenture trustee must have been appointed before the information memorandum was issued; the trust deed must be executed by 30 August (60 days); the charge must be registered with the Registrar within 30 days of its creation; and any debenture holder may inspect the deed and obtain a copy within seven days of asking.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t11', title: 'Form SH-12: describing the issue, the charge and the trustee',
+    key: 'The trust deed must describe the issue (purpose, amount, tenure, coupon, redemption, conversion), the charge (nature, rank, security cover, assets, valuation, inspection, future assets, enforceability, negative pledge), and the trustee’s appointment, resignation, removal by holders of three-fourths in value, fees, rights and duties.',
+    body: [
+      { type: 'p', text: 'Form SH-12, prescribed under section 71(13) of the Companies Act, 2013, lists the contents of a debenture trust deed under six heads. The first three are set out here.' },
+      { type: 'h', text: '1. Description of the debenture issue' },
+      { type: 'list', items: [
+        'Purpose of raising finance through the issue.',
+        'Amount, tenure, interest or coupon rate, periodicity and mode of payment, and period of redemption.',
+        'An undertaking by the company to pay interest and principal to the holders as and when due under the terms of the offer.',
+        'Terms of conversion or redemption, options available, and debt-equity and debt service coverage ratios where applicable.'
+      ] },
+      { type: 'h', text: '2. Details of the charge (secured debentures)' },
+      { type: 'list', items: [
+        'Nature of the charge and examination of title.',
+        'Rank of the charge: first, second, pari passu, residual and so on.',
+        'Minimum security cover required.',
+        'Complete details of the charged assets: description, nature, title, location, value and basis of valuation.',
+        'Methods of preserving the charged assets.',
+        'Other particulars: period of the charge, rate of interest, name of the charge holder.',
+        'Provision for subsequent valuation.',
+        'Procedure for inspection of charged assets and books by the trustee or its nominee.',
+        'Charging of future assets, and the time within which future security will be created.',
+        'Circumstances in which the security may be disposed of or leased with the trustee’s approval.',
+        'Enforceability of the security and the events in which it becomes enforceable.',
+        'The company’s obligation not to create a further charge on the trust property without the trustee’s prior approval.'
+      ] },
+      { type: 'h', text: '3. Appointment of the debenture trustee' },
+      { type: 'list', items: [
+        'Conditions and procedure for appointment.',
+        'Procedure for resignation and appointment of a new trustee.',
+        'A provision that the trustee shall not relinquish office until another trustee has been appointed.',
+        'Removal by the debenture holders on a resolution passed by holders of not less than three-fourths in value of the debentures.',
+        'Fees, commission and expenses payable to the trustee.',
+        'Rights of the trustee, including the right to inspect and copy the company’s registers and to appoint a nominee director.',
+        'Duties of the trustee.'
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-06-t12', title: 'Form SH-12: events of default, company’s obligations and miscellaneous',
+    key: 'Security becomes enforceable on two consecutive interest defaults, cessation of business, a winding-up order or resolution, breach of the prospectus or deed, an unauthorised charge, or jeopardy in the trustee’s opinion; the company must keep registers and books, allow inspection, insure, pay taxes, not pay dividends while instalments are unpaid, create DRR, inform the trustee of changes and report periodically.',
+    body: [
+      { type: 'h', text: '4. Events of default' },
+      { type: 'p', text: 'The events in which the security becomes enforceable must include:' },
+      { type: 'list', items: [
+        'two consecutive defaults in the payment of interest due under the terms of the issue;',
+        'the company ceasing, or giving notice of its intention to cease, to carry on business without the consent of the debenture holders;',
+        'an order of the Tribunal, or a special resolution of the members, for winding up the company;',
+        'any breach of the terms of the prospectus or of the covenants of the deed;',
+        'the company creating, or attempting to create, a charge on the mortgaged premises without the prior approval of the trustees or debenture holders; and',
+        'the trustees forming the opinion that the security of the debenture holders is in jeopardy.'
+      ] },
+      { type: 'p', text: 'The deed must also state the steps the trustee will take on default, when the security may be disposed of or leased with the trustee’s approval, and a covenant that the company may hold and enjoy the mortgaged premises and carry on its business until the security becomes enforceable.' },
+      { type: 'h', text: '5. Obligations of the company' },
+      { type: 'list', items: [
+        'Maintain a register of debenture holders with addresses, transfers and changes of ownership.',
+        'Keep proper books open to inspection by the trustee.',
+        'Permit the trustee to enter the premises and inspect the charged assets.',
+        'Furnish information, reports, balance sheets and profit and loss accounts that the trustee needs.',
+        'Keep the charged property insured and in proper condition, and pay taxes, cesses and premiums on time.',
+        'Declare no dividend in any year until instalments of principal and interest due on the debentures are paid or provided for.',
+        'Create the debenture redemption reserve, and convert debentures into equity under the terms of issue where applicable.',
+        'Inform the trustee before any change in the nature of business, of significant changes in the Board, and of any proposed amalgamation, merger or reconstruction, and keep it informed of orders affecting the charged assets.',
+        'Create no further charge on the trust property without the trustee’s approval.',
+        'Send periodical reports to the trustee: an updated list of holders, interest due but unpaid with reasons, grievances received, resolved and unresolved, and a statement that the secured assets are sufficient to discharge the holders’ claims.',
+        'Comply with regulatory directions on the issue and submit information the trustee requires.'
+      ] },
+      { type: 'h', text: '6. Miscellaneous' },
+      { type: 'list', items: [
+        'Conditions on which the deed or the terms of the debentures may be modified.',
+        'Mode of service of notices on the company, the trustee and the holders.',
+        'The company’s responsibility for stamp duty on the deed and the debentures.',
+        'Meetings of debenture holders.',
+        'Redressal of debenture holders’ grievances.'
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-06-t13', title: 'Specimen debenture trust deed',
+    key: 'The specimen recites Board (s.179(3)(c)) and member (s.180(1)(c)) approvals, defines the terms, creates a pari passu series secured by a specific charge on plant and a floating charge convertible by notice, lets the company enjoy the premises until default, lists events of default with 30 days’ cure for interest, sets the order of applying sale proceeds, and binds the company to covenants including no dividend while dues are unpaid and a nominee director.',
+    body: [
+      { type: 'draft', title: 'Debenture Trust Deed (principal clauses)', lines: [
+        "^DEBENTURE TRUST DEED",
+        "[[This DEBENTURE TRUST DEED is executed on this {{day}} day of {{month}}, {{year}} at {{place}}]]",
+        "BETWEEN [[ABS COMPANY LIMITED, a company incorporated under the Companies Act, 2013, with CIN {{CIN}}, having its registered office at {{address}}]] (the “Company”) AND [[MST SERVICES LIMITED, with CIN {{CIN}}, having its registered office at {{address}}]] (the “Trustee”).",
+        "WHEREAS:",
+        "~A. The Company is engaged in the business of {{business}}, and its authorised and paid-up capital as on 31 March {{year}} is as stated in the Annexure.",
+        "~B. [[The Company has, pursuant to the resolution of its Board under section 179(3)(c) of the Companies Act, 2013 dated {{date}}, the resolution of its committee of directors dated {{date}}, and the special resolution of its members under section 180(1)(c) dated {{date}}, issued and allotted Debentures of an aggregate nominal amount of up to ₹{{amount}} under the Offer Letter and Information Memorandum.]]",
+        "~C. [[The Company has appointed the Trustee as debenture trustee, which has consented to act for the Debenture Holders under the Debenture Trustee Agreement.]]",
+        "~D. [[The Debentures are secured debentures under the Companies (Share Capital and Debentures) Rules, 2014, and the Company is required to execute this Deed within 60 days from the date of allotment.]]",
+        "NOW THE PARTIES AGREE AS FOLLOWS:",
+        "~1. Definitions. [[“Debentures” means the debentures of the Company in the form in the First Schedule for the time being outstanding; “Debenture Holders” means the holders for the time being entered in the register of debenture holders; “Mortgaged Premises” means the property described in the Second Schedule; “Act” means the Companies Act, 2013.]]",
+        "~2. [[The Debentures shall consist of a series of {{number}} debentures of ₹{{amount}} each, aggregating ₹{{amount}}, ranking pari passu without preference by reason of date of issue or otherwise, and secured by the mortgage hereby created.]]",
+        "~3. [[The Company covenants to pay the Debenture Holders the amounts secured on {{date}}, or earlier if they become payable under clause 7, and meanwhile to pay interest on {{date}} in each year.]]",
+        "~4. Payments shall be made by cheque or warrant encashable without deduction at the Company’s bankers in {{city}} or elsewhere in India as the Trustee may require.",
+        "~5. [[The Company, as beneficial owner, mortgages to the Trustee its fixed plant, machinery and fixtures, present and future, at its factory described in Part A of the Second Schedule, by way of specific charge, and the property in Part B by way of floating charge, as security for the principal, interest and all other dues. The Trustee may by written notice convert the floating charge into a specific charge on any asset that it considers in danger of being seized or sold.]]",
+        "~6. [[The Company may hold and enjoy the Mortgaged Premises and carry on its business until the security becomes enforceable; thereafter the Trustee may, and on the written request of holders of {{fraction}} of the Debentures shall, enter upon and take possession of, and sell, the Mortgaged Premises by public auction or private contract.]]",
+        "~7. [[The principal shall become immediately payable and the security enforceable if: (a) the Company defaults in paying any interest; (b) it ceases, or gives notice to cease, its business without the Debenture Holders’ consent; (c) a winding-up order is made or a special resolution for winding up is passed; (d) it contravenes clause {{no.}} of its Articles; (e) a chartered accountant qualified to be its auditor certifies that its liabilities exceed its assets; (f) it creates or attempts to create a charge on the Mortgaged Premises without approval; or (g) in the Trustee’s opinion the security is in jeopardy. On an interest default, the Company’s right to enjoy the premises shall not end until it has failed for 30 days to comply with the Trustee’s notice to pay the arrears.]]",
+        "~8–10. On enforcement, the Trustee shall take possession and consult the Debenture Holders whether the business shall continue or the premises be realised; until an event of default it shall not interfere in management; if the holders resolve to realise the security, the Trustee shall do so after 30 days’ written notice to the Company.",
+        "~11. [[Proceeds shall be applied: first, in the costs of sale and of the trust, including the Trustee’s remuneration; secondly, in interest due on the Debentures; thirdly, in principal due; and lastly, the surplus to the Company. If insufficient, the moneys shall be paid rateably, without preference, according to the face value of the Debentures, all interest being paid before any principal.]]",
+        "~12. On payment of all moneys secured, the Trustee shall at the Company’s request and cost reconvey and release the Mortgaged Premises.",
+        "~13. The Trustee may consent to a sale or other dealing with any part of the Mortgaged Premises, outside the ordinary course of business, if satisfied that the security is not prejudiced.",
+        "~14. [[The moneys secured shall be a first charge on the Mortgaged Premises ranking ahead of all later borrowings, and the Company shall keep the premises in repair and insured against fire, riot, civil commotion and war risks.]]",
+        "~15. The Company shall pay the Trustee remuneration of ₹{{amount}} per annum and all its costs and expenses, and indemnify it for anything done without wilful default.",
+        "~16–17. [[The Debenture Holders may remove the Trustee by resolution; a Trustee may retire with the consent of the directors and of a majority of the holders. A new Trustee appointed by the directors shall take office only after approval by the Debenture Holders.]]",
+        "~18–19. The Trustee and the directors may modify this Deed where the Trustee is satisfied it is in the holders’ interest; a lost Debenture may be replaced on payment of a fee and indemnity.",
+        "~21. [[The Company covenants, while the security continues: to conduct its business efficiently and keep the premises insured; to keep proper books open to the Trustee’s inspection; to give the Trustee such information as it requires; not to effect any amalgamation, merger or reconstruction while Debentures are outstanding; not to use the proceeds for any other purpose; not to make material changes in management; not to declare any dividend until instalments of principal and interest due are paid or provided for; and to allow the Debenture Holders to appoint a nominee director, not liable to retire by rotation, amending its Articles if necessary.]]",
+        "[[IN WITNESS WHEREOF the Company has caused its common seal (if any) to be affixed and the Trustee has set its hand on the day and year first above written.]]",
+        "| For ABS Company Limited | For MST Services Limited (Trustee)",
+        "| {{Authorised signatory}} | {{Authorised signatory}}",
+        "Witnesses:",
+        "~1. {{Name, address and signature}}",
+        "~2. {{Name, address and signature}}",
+        "Annexures: First Schedule (form of Debenture); Second Schedule (Mortgaged Premises, Parts A and B)"
+      ] },
+      { type: 'p', text: 'Two points to align with Form SH-12 in a live draft: SH-12 makes two consecutive interest defaults an event of default (the specimen’s single default is softened by the 30-day cure in clause 7), and it requires removal of the trustee by holders of not less than three-fourths in value of the debentures, which clause 16 should state in place of an ordinary resolution.' }
+    ]
+  }
+,
+  {
+    id: 'drafting-06-t14', title: 'Share purchase agreements',
+    key: 'An SPA is the contract between the seller and buyer of a target company’s shares fixing the number, kind and price of shares, approvals, rights, warranties, dispute resolution and governing law; it usually follows a term sheet and, since the buyer takes over liabilities too, due diligence.',
+    body: [
+      { type: 'p', text: 'A share purchase agreement (SPA) is a contract between the seller (vendor) and the buyer (purchaser) of shares of a target company, stating the specific number of shares and the price. It proves that the sale and its terms were mutually agreed. SPAs are typically used in mergers and acquisitions, where the buyer acquires about 50% or more of the target’s share capital, often the whole or substantially the whole of the undertaking. The buyer then takes over not only the company’s assets but also its liabilities, so it must take proper stock of the company, by due diligence, before signing.' },
+      { type: 'p', text: 'Before drafting the SPA, the parties should negotiate a term sheet setting out its key terms. With the material terms already agreed, drafting and negotiation of the SPA become far easier.' },
+      { type: 'h', text: 'Advantages' },
+      { type: 'list', items: [
+        'Shares specified: a specific proportion of shares is allocated to the buyer.',
+        'Rights and liabilities: the parties’ rights and liabilities are drawn specifically, and the SPA is the first point of reference on any breach.',
+        'Warranties: the parties are covered by specific warranties that none can escape.',
+        'No third-party involvement: only the named parties are bound.'
+      ] },
+      { type: 'h', text: 'Key contents' },
+      { type: 'list', items: [
+        'Details of the buyer, the seller and the company.',
+        'Liabilities and obligations of the parties.',
+        'Permissions and authorisations needed before the transfer.',
+        'Number and kind of shares purchased.',
+        'Price at which the shares are sold.',
+        'Rights given to the buyer as shareholder.',
+        'Dispute resolution and arbitration.',
+        'Jurisdiction and applicable law.'
+      ] },
+      { type: 'example', text: 'A listed FMCG company agrees to buy 76% of a family-owned snacks company. A term sheet fixes the price at ₹380 crore, subject to due diligence. The diligence finds an unpaid GST demand of ₹6 crore, so the SPA adds a specific indemnity for it, a condition precedent that the founders’ guarantee to the bank is released, and a closing date three months out.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t15', title: 'Specimen share purchase agreement: structure and key clauses',
+    key: 'The SPA is built in sections: definitions; sale of shares free of encumbrances against the purchase price with execution-date deliverables; conditions precedent for each side; interim-period covenants; closing deliverables (SH-4, Board approval, register entries); representations and warranties repeated at closing; indemnity; and confidentiality, amendments, governing law, arbitration and supremacy over the charter documents.',
+    body: [
+      { type: 'draft', title: 'Share Purchase Agreement (structure and principal clauses)', lines: [
+        "^SHARE PURCHASE AGREEMENT",
+        "[[This SHARE PURCHASE AGREEMENT (“Agreement”) is entered into on this {{day}} day of {{month}}, {{year}}]]",
+        "^BETWEEN",
+        "(1) [[{{Name}}, a company incorporated under the Companies Act, 2013, having its registered office at {{address}}]] (the “Company”) of the FIRST PART;",
+        "(2) {{Name}} s/o {{name}} r/o {{address}} (the “Acquirer”) of the SECOND PART; and",
+        "(3) {{Name}} d/o {{name}} r/o {{address}} (the “Seller”) of the THIRD PART.",
+        "RECITALS",
+        "~A. The Company is a private limited company engaged in the business of {{business}}.",
+        "~B. Its authorised share capital is ₹{{amount}} divided into {{number}} equity shares of ₹{{amount}} each, and its paid-up capital is ₹{{amount}}.",
+        "~C. [[The Seller holds {{number}} equity shares constituting {{ }}% of the share capital, and has agreed to sell and the Acquirer to buy them, free from all encumbrances, for the Purchase Price, representing {{ }}% of the share capital on a Fully Diluted Basis.]]",
+        "SECTION 1. DEFINITIONS",
+        "~[[Key terms: “Closing Date” (on or before {{date}}); “Conditions Precedent”; “Effective Date” (date of execution); “Fully Diluted Basis” (all shares, options, warrants and convertibles on an as-if-converted basis); “Purchase Price” (₹{{amount}}); “Sale Shares”; “Transaction Documents” (this Agreement and the Shareholders’ Agreement); and “Transfer” (any sale, pledge, encumbrance or other disposal).]]",
+        "SECTION 2. PURCHASE AND SALE OF SHARES",
+        "~2.1 [[Subject to the satisfaction or waiver of the Conditions Precedent, on the Closing Date the Seller shall sell, as legal and beneficial owner, and the Acquirer shall buy, the Sale Shares free from all encumbrances with all rights attaching, for the Purchase Price.]]",
+        "~2.2 Title to the Sale Shares shall pass to the Acquirer on receipt of the Purchase Price.",
+        "~2.3 On execution, the Company shall deliver a certified copy of the Board resolution approving the Transaction Documents, and the share transfer form (SH-4), duly stamped, shall be executed.",
+        "SECTION 3. CONDITIONS PRECEDENT",
+        "~3.1 [[The Acquirer’s obligation to buy is subject to: the Seller and the Company having performed all pre-closing obligations and obtained all approvals; no change in capital structure or shareholding; no Material Adverse Effect; Board approval; and execution of all other Transaction Documents.]]",
+        "~3.2 The Seller’s obligation to sell is subject to the Acquirer having performed its obligations, obtained all consents and executed the Transaction Documents.",
+        "~3.3 The parties shall co-operate in good faith, and each shall notify the others promptly of anything that may prevent a Condition Precedent being satisfied before the Long Stop Date.",
+        "SECTION 4. PRE-CLOSING ACTIONS",
+        "~4.1 [[Between the Effective Date and Closing, the Company and the Seller shall not, without the Acquirer’s written consent: negotiate with any other person for the shares or assets; do anything that may dilute the Acquirer’s shareholding; pass any inconsistent resolution; carry on business otherwise than in the ordinary course; breach any law; or amend the Memorandum or Articles.]]",
+        "~4.2–4.3 They shall report any event likely to have a Material Adverse Effect, and give the Acquirer reasonable access to properties, books and records.",
+        "SECTION 5. CLOSING",
+        "~5.1–5.2 [[At Closing, the Acquirer shall pay the Purchase Price by banking channel, and the Seller shall deliver the share certificates with duly stamped and executed Form SH-4; the Board shall take the transfer on record and approve it; the Company shall make the filings and enter the transfer in its register of members.]]",
+        "~5.3 The Company shall deliver certified Board resolutions, extracts of the register of members and transfer register, certificates that the warranties are true at Closing, and the share certificates endorsed in the Acquirer’s name.",
+        "SECTION 6. REPRESENTATIONS AND WARRANTIES",
+        "~[[The Seller and the Company represent and warrant that each statement in this Section is true at the Effective Date and will be true at Closing, including that this Agreement has been duly authorised and creates valid and binding obligations.]]",
+        "SECTION 7. INDEMNIFICATION",
+        "~[[Each defaulting party shall indemnify and hold harmless the non-defaulting party and its affiliates, officers and employees against all losses, liabilities, penalties, claims, taxes and costs, including reasonable legal fees, suffered by reason of the default.]]",
+        "SECTION 8. MISCELLANEOUS",
+        "~8.1 Confidentiality: no disclosure without the others’ approval, except as required by law on 10 Business Days’ prior notice.",
+        "~8.2–8.4 Amendments only in writing signed by all parties; rights cumulative; time of the essence unless extended in writing.",
+        "~8.5 Governing law: the laws of India; the courts at {{place}} shall have jurisdiction.",
+        "~8.6 [[Disputes shall first be settled amicably and, failing that, finally resolved by arbitration under the Arbitration and Conciliation Act, 1996.]]",
+        "~8.7 [[In case of inconsistency between this Agreement and the charter documents, this Agreement shall prevail between the parties, who shall amend the charter documents accordingly.]]",
+        "[[IN WITNESS WHEREOF the parties have executed this Agreement as of the date first written above.]]",
+        "| ACQUIRER | SELLER | COMPANY",
+        "| {{signature}} | {{signature}} | {{Authorised signatory}}",
+        "Witnesses:",
+        "~1. {{Name, address and signature}}",
+        "~2. {{Name, address and signature}}"
+      ] },
+      { type: 'p', text: 'The conditions precedent and the interim-period covenants protect the buyer between signing and closing; the warranties “repeated at Closing” make the seller answerable for the company as it stands on the day the money changes hands, not only on the day of signing.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t16', title: 'Shareholders’ agreements and the Articles',
+    key: 'A shareholders’ agreement is a private, flexible contract among shareholders and the company on rights, share ownership, management, voting and protective provisions; the Articles are the mandatory public constitution, so the two must be complementary, and an SHA may carry a supremacy clause with an obligation to amend the Articles.',
+    body: [
+      { type: 'p', text: 'A shareholders’ agreement (SHA) is a contract between the shareholders of a company and the company itself. It binds the shareholders to rules agreed in advance on matters likely to become contentious: their rights and obligations, ownership of shares, privileges, management of the company, voting and other protective provisions.' },
+      { type: 'h', text: 'SHA and Articles of Association compared' },
+      { type: 'list', items: [
+        'Nature: the Articles are the company’s constitution, mandatory and standard in form; an SHA has no fixed format and can be as flexible and extensive as the shareholders need.',
+        'Focus: the Articles bind the company and its members as members, set out directors’ responsibilities, how members control the Board and the kind of business; an SHA gives priority to protecting the shareholders.',
+        'Publicity: the Articles are a public document filed with the Registrar; an SHA is private because it contains confidential internal information.',
+        'Disputes: an SHA is an inexpensive way to reduce the risk of disputes, because it specifies how decisions are taken and sets a framework for resolving disagreements.'
+      ] },
+      { type: 'p', text: 'The Articles and the SHA must be complementary. An SHA may contain a supremacy clause so that it prevails over the Articles in case of inconsistency, coupled with the shareholders’ obligation to amend the Articles. That obligation matters: Indian courts have generally held that restrictions in an SHA bind the company only when they are carried into its Articles, so the draftsman should provide for the Articles to be amended to mirror the SHA.' },
+      { type: 'example', text: 'Three founders sign an SHA giving each a right of first refusal and requiring 90% approval for issuing new shares. If the company’s Articles say nothing about either, a share transfer registered in breach of the SHA may still be valid as against the company. The SHA should therefore oblige the founders to vote to amend the Articles to include both provisions immediately after signing.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t17', title: 'Specimen shareholders’ agreement: the protective clauses',
+    key: 'The specimen binds partners to vote as a bloc with a two-thirds majority, requires 90% for capital changes, new issues, convertibles and sale of the business, imposes non-compete during and 12 months after an active role with a 10%-of-value forced sale as sanction, locks in shares for 36 months, gives a 12-month buy-back, tag-along and drag-along rights, a market-value mechanism, and an order of interpretation putting the SHA above the Articles.',
+    body: [
+      { type: 'p', text: 'The specimen is a founders’ agreement for a start-up (based on a Startup India template). Its clauses are the ones examiners expect in any SHA: voting, reserved matters, non-compete, lock-in, exit, tag-along and drag-along.' },
+      { type: 'draft', title: 'Shareholders’ Agreement (principal clauses)', lines: [
+        "^SHAREHOLDERS’ AGREEMENT",
+        "[[THIS SHAREHOLDERS’ AGREEMENT (“Agreement”) is entered into on this {{day}} day of {{month}}, {{year}}]] among AB Private Limited, a private limited company incorporated under the Companies Act, 2013, having its registered office at {{address}} (the “Company”), and the following Partners: (a) {{name, address, ID}}; (b) {{name, address, ID}}; (c) {{name, address, ID}}.",
+        "~1. Ownership of shares.",
+        "| Shareholder | Number of shares | %",
+        "| {{Partner}} | {{number}} | {{ }}",
+        "| {{Partner}} | {{number}} | {{ }}",
+        "| {{Partner}} | {{number}} | {{ }}",
+        "~2. Background and spirit. [[This Agreement sets out the principles of co-operation among the Partners to develop the Company into {{target}}. Its purpose is to protect the Partners’ interests, not to punish a Partner who unintentionally breaches it and stops after notice; in that spirit, the Partners shall not sell shares to outsiders where this Agreement restricts it.]]",
+        "~3. General commitments. All intellectual and other property created in the course of the Company’s business shall belong to the Company unless all Partners agree otherwise in writing. Roles: {{Partner}} – {{role and responsibilities}}.",
+        "~4. Proceedings. [[Each Partner may vote freely, except that: (a) where Partners holding more than two-thirds of the Partners’ shares support a course, all Partners shall vote with that majority; and (b) the following require Partners holding at least 90% of the Partners’ shares, failing which all shall vote against: increase or reduction of share capital; issue of new shares; issue of convertible loans or options; sale of all or a major part of the business; and authorising the Board to do any of these.]] Any Partner may call a Partners’ meeting on two weeks’ notice to settle a common voting position, and all shall attend shareholders’ meetings in person or by instructed proxy.",
+        "~5. Competition restriction. [[Partners with an active role (employee, director, adviser or consultant) shall not compete, directly or indirectly, with the Company’s business; a Partner ceasing to have such a role shall not compete for {{12}} months thereafter; and every Partner shall not compete for the first {{6}} months after signing.]] A change in the Company’s strategy that creates competition is not a breach. [[A Partner who materially breaches this clause and does not cure within {{30}} days of notice shall sell his shares to the other Partners pro rata at 10% of fair market value and pay ₹{{amount}} to the Company, the breach being documented by the Board and shown to be harmful.]] Existing interests listed in Exhibit B are consented to.",
+        "~6. Lock-in and buy-back. [[No Partner shall transfer shares to a third party within {{36}} months of first signing, unless Partners holding at least 90% of the shares agree in writing.]] A Partner intending to transfer shall inform the others. The Partners may buy back the shares of a resigning Partner for {{12}} months from resignation.",
+        "~7. Exit. On a Liquidation Event, the net consideration shall be distributed pro rata among the shareholders.",
+        "~8. Share disposal. [[Tag-along: a Selling Partner negotiating a transfer shall give a Tag-Along Notice, and each other Partner may require that all, or the same proportion, of its shares be bought on the same terms, by notice within {{30}} days. Drag-along: where holders of a majority of the shares receive a bona fide offer for all the shares, they may require the other Partners to sell on the same terms, by notice at least {{30}} days before completion.]] A transferee must simultaneously accede to this Agreement.",
+        "~9. Market value. [[Where the Partners cannot agree, market value shall be fixed by an arm’s-length third-party offer or, failing that, by a reputable financial adviser or investment bank appointed by the Board.]]",
+        "~10. Order of interpretation. [[If this Agreement, other agreements among the Partners and the Articles of Association are inconsistent, they shall be interpreted in this order: (1) this Agreement; (2) other agreements among the Partners; (3) the Articles.]] Modifications shall be in writing signed by all.",
+        "~11–15. Other shareholder agreements of Partners; confidentiality of this Agreement and of the Company’s affairs (save public information or disclosure required by law, regulation, stock exchange rules or court order); written notices in English; each party bears its own costs; no assignment without the others’ written consent.",
+        "~16. Governing law and disputes. This Agreement is governed by the laws of {{country}}, and disputes shall be resolved by {{court or arbitration}} at {{city}}.",
+        "~17. Term. [[This Agreement binds each Partner while he holds shares and terminates on a trade sale or IPO; the competition restriction, lock-in, share-disposal and dispute clauses survive a Partner’s exit.]]",
+        "~18. Ancillary. Amendments and waivers only in writing; no waiver by delay; remedies cumulative; severability; entire agreement; counterparts; executed in {{number}} identical originals, every page initialled.",
+        "| {{Partner, title/role}} | {{Partner, title/role}} | {{Partner, title/role}}",
+        "| {{signature}} | {{signature}} | {{signature}}",
+        "For AB Private Limited: By {{name}}, {{title}}, Authorised Signatory"
+      ] },
+      { type: 'p', text: 'The specimen’s 10%-of-value forced sale is a deliberately sharp sanction. In a live draft check it against section 74 of the Indian Contract Act, 1872: a sum stipulated as a penalty is reduced to reasonable compensation, and a post-exit non-compete is tested against section 27.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t18', title: 'Underwriting and brokerage agreements',
+    key: 'Underwriting is taking on the risk of a venture, investment, loan or insurance for a premium; in a securities issue the underwriters commit to take up any unsubscribed portion so that the issuer raises the full amount, and the underwriting agreement fixes the terms on which they buy and distribute the securities.',
+    body: [
+      { type: 'p', text: 'Underwriting is a central function of finance in which a person or institution takes on the risk of a venture, an investment or a loan in return for a premium. The word comes from the early practice of risk-takers writing their names under the total risk they accepted. Underwriters work in banking, insurance and the securities market.' },
+      { type: 'list', items: [
+        'Securities market: underwriting involves assessing the risk and price of a security, most visibly in initial public offerings, where investment banks underwrite the issue and sell the securities on. The issuer is assured of raising the full amount; the underwriter earns a commission. An underwriter holding a large block, or acting as market maker, provides liquidity and price stability.',
+        'Banking: underwriters appraise the creditworthiness of a prospective borrower, from its financial record, statements and the value of collateral, and decide whether to lend.',
+        'Insurance: underwriters decide whether to insure a client, how much cover to give and at what premium.'
+      ] },
+      { type: 'p', text: 'The underwriting agreement sets out the terms on which the underwriters will purchase the offered securities and distribute them to the public. Both the issuer’s and the underwriters’ counsel negotiate its key provisions, which significantly affect the offering. A brokerage agreement, by contrast, engages brokers only to procure subscriptions for a commission, without any obligation to take up a shortfall.' },
+      { type: 'p', text: 'The essential terms of an underwriting agreement are the number and value of securities underwritten; the date by which the prospectus is filed; the right to sub-underwrite; the mechanism for notifying and taking up the shortfall; how applications procured by underwriters reduce their liability; how a shortfall is shared among several underwriters; the commission; and the validity of the offer.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t19', title: 'Specimen underwriting agreement (letter form)',
+    key: 'The underwriters’ letter to the Board records the shares underwritten, prospectus filing, the right to sub-underwrite, notice of shortfall within 14 days and take-up within 21 days in proportion to the amounts underwritten, liability capped at the amount underwritten and reduced by applications they procure, allotment and certificates, and commission of 2.5% payable within 14 days.',
+    body: [
+      { type: 'draft', title: 'Underwriting Agreement (letter form)', lines: [
+        ">{{Name and address of the firm of brokers acting as underwriters}}",
+        "Ref. No. {{ }}",
+        ">Date: {{date}}",
+        "The Board of Directors",
+        "{{Name and address of the issuer company}}",
+        "Dear Sirs,",
+        "^Re: Proposed Public Issue of Equity Shares",
+        "[[We record below the terms on which we (the “Underwriters”) have agreed to underwrite {{number}} equity shares of an aggregate nominal value of ₹{{amount}} out of the total issue of {{number}} equity shares to be offered to the public at ₹{{price}} each for cash at par.]]",
+        "~1. [[The prospectus, as approved by the Underwriters, will be delivered to the Registrar of Companies, {{state}}, on or before {{date}} for registration under the Companies Act, 2013.]]",
+        "~2. Sufficient copies of the prospectus and application forms shall be printed and made available to the Underwriters, brokers and the public as soon as possible thereafter.",
+        "~3. [[The Underwriters may arrange sub-underwriting of their commitments, for their own account, on terms at their discretion.]]",
+        "~4. [[If by the closing date of the subscription list the shares offered are not fully subscribed and paid for, you will within 14 days, or such extended time as the Underwriters agree, notify the Underwriters in writing of the number of shares not subscribed; the Underwriters shall within 21 days of receipt of that intimation apply for and subscribe, or procure subscription for, the unsubscribed shares and pay the application money, in the proportion that the amount underwritten by each bears to the total.]]",
+        "~5. [[In determining the shares to be taken up: (a) no Underwriter shall be liable for more than the amount underwritten by it; (b) applications made before closing by the Underwriters, or on forms bearing their stamp, and not withdrawn, shall reduce their liability pro tanto; (c) the total shortfall shall first be allocated among underwriters who have not fulfilled their quota, in proportion to the amounts underwritten; and (d) credit for applications from the public shall be given to such underwriters proportionately, any excess over a commitment being shared by the others.]]",
+        "~6. Subject to the prospectus, you will allot shares against applications received as soon as possible and dispatch share certificates within six months of allotment.",
+        "~7. [[In consideration of the underwriting, you will pay the Underwriters, within 14 days of their fulfilling their obligation, a commission of two and a half per cent on the issue price of the shares underwritten.]]",
+        "~8. Our offer is valid subject to your subscription list opening on or before {{date}}.",
+        "Please acknowledge receipt of this letter and convey your acceptance of the above terms.",
+        "Thanking you,",
+        "Yours faithfully,",
+        ">For {{Name of the firm}}",
+        ">{{Partner / Authorised signatory}}"
+      ] },
+      { type: 'p', text: 'Note for live drafting: underwriting commission is regulated by section 40(6) of the Companies Act, 2013 and rule 13 of the Companies (Prospectus and Allotment of Securities) Rules, 2014 (up to 5% of the issue price for shares, or the rate authorised by the Articles, whichever is less); allotments today are in dematerialised form, so “share certificates within six months” is replaced by credit to demat accounts within the timelines SEBI prescribes.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t20', title: 'Resolutions: how a company decides',
+    key: 'A company, though a separate legal person, acts only through resolutions of its Board and of its members; ordinary resolutions need more votes for than against (s.114(1)), special resolutions need votes for at least three times those against with the intention stated in the notice (s.114(2)), and Board resolutions may be passed by circulation under s.175.',
+    body: [
+      { type: 'p', text: 'A resolution is an official decision made after a group or organisation has voted. When a resolution is proposed it is called a motion; once passed, the company is bound to act on it. A company is an artificial juridical person: it can contract, own property, sue and be sued in its own name, but it cannot think for itself. It expresses its will through natural persons acting collectively, its directors or its members, and the instrument of that collective will is the resolution.' },
+      { type: 'list', items: [
+        'Board of Directors: manages, controls and directs the business. A written record of a binding corporate action taken by the Board is a Board resolution, a formal legal document binding on the company.',
+        'General body of members: the ultimate owners of the company, who decide by ordinary or special resolution.'
+      ] },
+      { type: 'section', act: 'Companies Act, 2013', sec: '114(1)', name: 'Ordinary resolution', text: 'A resolution is an ordinary resolution if the notice required under the Act has been duly given and it is passed by the votes cast, whether on a show of hands, electronically or on a poll, in favour of the resolution, including the casting vote, if any, of the Chairman, by members entitled to vote in person or, where proxies are allowed, by proxy or by postal ballot, exceeding the votes, if any, cast against it.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '114(2)', name: 'Special resolution', text: 'A resolution is a special resolution when (a) the intention to propose it as a special resolution has been duly specified in the notice calling the general meeting or other intimation to members; (b) the notice required under the Act has been duly given; and (c) the votes cast in favour by members entitled to vote, in person, by proxy or by postal ballot, are not less than three times the number of votes, if any, cast against it.' },
+      { type: 'list', items: [
+        'Ordinary resolution: simple majority of votes cast.',
+        'Special resolution: three-fourths majority of votes cast, and the notice must say it is a special resolution.',
+        'Unanimous resolution: approval of all members present and voting, without a single vote against.',
+        'Resolution by circulation (s.175): a draft, with the necessary papers, is circulated to all directors or committee members at their registered addresses in India by hand, courier, post, e-mail or fax, and is passed when approved by a majority of the directors entitled to vote. It must be noted at the next Board meeting and recorded in its minutes. If not less than one-third of the directors require it, the chairperson must put the resolution to a Board meeting instead.'
+      ] },
+      { type: 'p', text: 'Some powers can be exercised only at a meeting of the Board, never by circulation: the powers in section 179(3), such as making calls, authorising buy-back, issuing securities, borrowing, investing funds, granting loans, approving financial statements and the Board’s report, approving amalgamation or takeover, and diversifying the business.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t21', title: 'Drafting a resolution: rules and form',
+    key: 'A resolution must state all essential facts, cite the sections and rules, identify documents approved, state any approval needed from Government or the Tribunal, say when it takes effect, deal with one subject, be crisp and logically paragraphed, and be understandable on its own; it begins “RESOLVED THAT pursuant to…” and ends by authorising someone to act.',
+    body: [
+      { type: 'p', text: 'Resolutions embody the decisions of meetings, so however simple, they must be drafted in clear and distinct terms. The following rules apply to Board and general meeting resolutions alike.' },
+      { type: 'list', items: [
+        'Include all essential facts.',
+        'Leave out surplus and meaningless words.',
+        'Identify clearly any document approved, e.g. the re-appointment of a managing director “on the terms and conditions in the draft agreement placed before the meeting and initialled by the Chairman for identification”.',
+        'Cite the sections of the Act and the Rules under which the resolution is passed.',
+        'State any approval of the Central Government or confirmation of the NCLT that is required.',
+        'State when the resolution will take effect.',
+        'Confine each resolution to one subject; two distinct matters should not be combined.',
+        'Keep it crisp, concise and precise, yet flexible enough to cover eventualities.',
+        'Divide a lengthy resolution into paragraphs arranged in logical order.',
+        'Draft it so that anyone not present, or reading it later, knows exactly what was decided without referring to any other document.'
+      ] },
+      { type: 'h', text: 'Form' },
+      { type: 'list', items: [
+        'Resolutions are written within quotation marks.',
+        'They begin “RESOLVED THAT …”.',
+        'They cite the authority: “RESOLVED THAT pursuant to the provisions of section 161 of the Companies Act, 2013 and the rules made thereunder, and other applicable provisions of law for the time being in force, …”.',
+        'Where further approval is needed, they say so: “RESOLVED THAT subject to the approval of the Central Government under section … , …”.',
+        'For a general meeting, the notice must state whether the resolution is ordinary or special.',
+        'They end by authorising a person to file forms and act: “RESOLVED FURTHER THAT Mr. {{name}}, Director (DIN {{DIN}}), be and is hereby authorised to sign and file the necessary forms with the Registrar of Companies and to do all acts, deeds and things necessary to give effect to this resolution.”'
+      ] },
+      { type: 'example', text: 'Weak: “Resolved that Mr. Rao be made a director.” Sound: “RESOLVED THAT pursuant to section 161(1) of the Companies Act, 2013 and Article 92 of the Articles of Association, Mr. K. Rao (DIN 01234567) be and is hereby appointed as an Additional Director of the Company with effect from 1 April 2027, to hold office up to the date of the next Annual General Meeting. RESOLVED FURTHER THAT the Company Secretary be and is hereby authorised to file Form DIR-12 with the Registrar of Companies.”' }
+    ]
+  },
+  {
+    id: 'drafting-06-t22', title: 'Resolutions appointing key managerial personnel',
+    key: 'Board resolutions appoint a Managing Director/CEO (ss.196, 197, 203, Schedule V, for up to five years, remuneration revisable by the Board or committee), a CFO and a whole-time Company Secretary (s.203, with ICSI membership number), each authorising a director to file the forms with the RoC.',
+    body: [
+      { type: 'p', text: 'Every listed company and every public company with paid-up capital of ₹10 crore or more must appoint whole-time key managerial personnel (KMP): a managing director, CEO or manager (or a whole-time director), a company secretary and a chief financial officer (s.203 with rule 8 of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014). Appointments are made by Board resolution, and an MD’s appointment and remuneration also need the members’ approval at the next general meeting (s.196(4)).' },
+      { type: 'draft', title: 'Board resolution: appointment of Managing Director / CEO', lines: [
+        "[[“RESOLVED THAT pursuant to the provisions of sections 196, 197 and 203 read with Schedule V and other applicable provisions of the Companies Act, 2013 and the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014, as amended from time to time, Mr. {{name}} (DIN {{DIN}}) be and is hereby appointed as Managing Director / Chief Executive Officer (whole-time Key Managerial Personnel) of the Company with effect from {{date}}, for a period not exceeding five years from that date, at a monthly remuneration of ₹{{amount}}, to perform such duties as the Board may assign from time to time, subject to the approval of the members at the next general meeting;]]",
+        "[[RESOLVED FURTHER THAT the remuneration payable to Mr. {{name}} may be revised from time to time by the Board or the Nomination and Remuneration Committee, within the limits of Schedule V;]]",
+        "[[RESOLVED FURTHER THAT any Director of the Company be and is hereby authorised to sign the letter of appointment and other documents, file the necessary e-forms with the Registrar of Companies, and do all acts, deeds and things necessary in this regard.”]]"
+      ] },
+      { type: 'draft', title: 'Board resolution: appointment of Chief Financial Officer', lines: [
+        "[[“RESOLVED THAT pursuant to section 203 of the Companies Act, 2013 read with the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014 and other applicable provisions, Mr. {{name}} be and is hereby appointed as Chief Financial Officer and designated as whole-time Key Managerial Personnel of the Company with effect from {{date}}, on such remuneration and terms as may be finalised by the Board;]]",
+        "[[RESOLVED FURTHER THAT Mr. {{name}} and Mr. {{name}}, Directors, be and are hereby authorised to file the necessary forms and returns with the Registrar of Companies and to take all further action in this regard.”]]"
+      ] },
+      { type: 'draft', title: 'Board resolution: appointment of whole-time Company Secretary', lines: [
+        "[[“RESOLVED THAT pursuant to section 203 of the Companies Act, 2013 read with the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014 and other applicable provisions, Mr. {{name}}, an Associate / Fellow Member of the Institute of Company Secretaries of India holding Membership No. {{number}}, who possesses the requisite qualification and is eligible, be and is hereby appointed as Company Secretary of the Company with effect from {{date}}, on such remuneration and terms as may be finalised by the Board;]]",
+        "[[RESOLVED FURTHER THAT the Company Secretary be and is hereby authorised to sign documents on behalf of the Company and do all acts incidental to the position, under proper instructions from the management;]]",
+        "[[RESOLVED FURTHER THAT Mr. {{name}} and Mr. {{name}}, Directors, be and are hereby authorised to file the necessary forms and returns with the Registrar of Companies and to take all further action in this regard.”]]"
+      ] },
+      { type: 'p', text: 'The appointment is filed in Form DIR-12 within 30 days. Exam questions such as “Draft a resolution appointing Mr. D as Company Secretary under section 203” or “Draft a Board resolution appointing Mr. S as Managing Director of RST Ltd.” reward the citation, the effective date, the ICSI membership number for a CS, the five-year cap for an MD, and the authorisation to file.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t23', title: 'Approving and adopting the financial statements',
+    key: 'The Board approves the balance sheet, profit and loss statement, cash flow statement and notes under Schedule III and authorises signatories before sending them to the auditors; the members adopt the audited (and consolidated) statements with the auditor’s and Board’s reports by ordinary resolution at the AGM.',
+    body: [
+      { type: 'p', text: 'Financial statements pass through two bodies. The Board approves them at a meeting (s.134(1); this power cannot be exercised by circulation) and authorises who will sign them; after the audit, the members adopt them at the annual general meeting as ordinary business.' },
+      { type: 'draft', title: 'Board resolution: approval of annual financial statements', lines: [
+        "[[“RESOLVED THAT the Annual Financial Statements of the Company for the financial year ended 31st March {{year}}, comprising the Balance Sheet as at 31st March {{year}}, the Statement of Profit and Loss and the Cash Flow Statement for the year ended on that date, together with the schedules and notes as required by Schedule III to the Companies Act, 2013, be and are hereby approved;]]",
+        "[[RESOLVED FURTHER THAT Mr. {{name}} and Mr. {{name}}, Directors, and Mr. {{name}}, Company Secretary, be and are hereby authorised on behalf of the Board to sign the financial statements for the financial year ended 31st March {{year}}, and that the same be forwarded to the Statutory Auditors for their report.”]]"
+      ] },
+      { type: 'draft', title: 'Ordinary resolution: adoption of financial statements and reports at the AGM', lines: [
+        "[[“RESOLVED THAT the audited Financial Statements for the year ended 31st March {{year}}, comprising the Balance Sheet as at that date, the Statement of Profit and Loss and the Cash Flow Statement for the year ended on that date, including the Consolidated Financial Statements of the Company and its subsidiaries, with the notes thereto and the Auditors’ Reports thereon, and the Board’s Report with its annexures, including the CSR report, the Management Discussion and Analysis Report and the Corporate Governance Report, as circulated and laid before this meeting, be and are hereby received, considered, approved and adopted.”]]"
+      ] },
+      { type: 'p', text: 'Section 134(1) requires the financial statements to be signed by the chairperson where authorised by the Board, or by two directors one of whom is the managing director, and by the CEO, the CFO and the company secretary where appointed. The Board’s authorisation should name signatories who satisfy that rule.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t24', title: 'Dividend resolutions: recommend, declare and interim',
+    key: 'The Board recommends a final dividend under s.123 with a record date and authorises a bank account and joint signatories; the members declare it by ordinary resolution at the AGM (not exceeding the recommendation); the Board itself declares an interim dividend, deposits it in a separate account within five days and pays it within thirty days.',
+    body: [
+      { type: 'p', text: 'Dividend is paid out of profits under section 123. A final dividend is recommended by the Board and declared by the members; an interim dividend is declared by the Board. In both cases the amount is deposited in a separate bank account within five days of declaration (s.123(4)) and paid within thirty days (s.127).' },
+      { type: 'draft', title: 'Board resolution recommending final dividend', lines: [
+        "[[“RESOLVED THAT in accordance with section 123 and other applicable provisions of the Companies Act, 2013 and the rules made thereunder, the Board hereby recommends a dividend of ₹{{amount}} ({{rate}} per cent) per equity share out of the profits of the Company for the year ended 31st March {{year}} on the {{number}} fully paid-up equity shares, absorbing ₹{{amount}};]]",
+        "[[RESOLVED FURTHER THAT, subject to declaration by the members at the ensuing Annual General Meeting, the dividend be paid to the holders whose names appear on the Register of Members on {{date}}, being the Record Date;]]",
+        "[[RESOLVED FURTHER THAT, subject to such declaration, Mr. {{name}}, Director, and Mr. {{name}}, Company Secretary, be and are hereby jointly authorised to open a dividend account with {{bank}}, {{branch}}, complete all formalities, and arrange payment of the dividend at par within thirty days of declaration;]]",
+        "[[RESOLVED FURTHER THAT the said Director and Company Secretary be and are hereby authorised to sign the dividend warrants jointly, and the bank be authorised to honour warrants so signed.”]]"
+      ] },
+      { type: 'draft', title: 'Ordinary resolution declaring dividend at the AGM', lines: [
+        "[[“RESOLVED THAT a dividend of ₹{{amount}} ({{rate}} per cent) per equity share of ₹{{face value}} each fully paid up be and is hereby declared for the financial year ended 31st March {{year}}, and that the same be paid, as recommended by the Board of Directors, out of the profits of the Company for that year.”]]"
+      ] },
+      { type: 'draft', title: 'Board resolution declaring interim dividend', lines: [
+        "[[“RESOLVED THAT an interim dividend of ₹{{amount}} ({{rate}} per cent) on each fully paid-up equity share of ₹{{face value}}, amounting to ₹{{amount}}, be paid out of the profits of the Company for the half-year ended {{date}} to the members whose names appear on the Register of Members on {{date}}, being the Record Date;]]",
+        "[[RESOLVED FURTHER THAT a separate bank account be opened in the name of the Company with {{bank}}, {{branch}}, and ₹{{amount}}, being the total interim dividend, be deposited in it within five days from the date of declaration;]]",
+        "[[RESOLVED FURTHER THAT Mr. {{name}}, Director, and Mr. {{name}}, Company Secretary, be and are hereby jointly authorised to open the said account and arrange payment of the interim dividend at par within thirty days of declaration, and to sign the dividend warrants jointly, which the bank is authorised to honour.”]]"
+      ] },
+      { type: 'p', text: 'Members may declare a dividend equal to or lower than the Board’s recommendation, never higher. Today dividends are mostly paid by electronic transfer; warrant language is kept for members whose bank details are not registered.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t25', title: 'CSR resolutions I: registration, policy, agencies and action plan',
+    key: 'Implementing agencies register through Form CSR-1 under rule 4(2) on a Board (or trustees’) resolution taking on record their 12A and 80G registrations; the Board adopts the CSR policy on the CSR Committee’s recommendation, identifies implementing agencies with allocations, and approves the annual action plan under rule 5(2).',
+    body: [
+      { type: 'p', text: 'Section 135 and the Companies (Corporate Social Responsibility Policy) Rules, 2014 generate a steady stream of resolutions. Before a company can route CSR funds through an implementing agency, the agency must register with the Ministry of Corporate Affairs in Form CSR-1.' },
+      { type: 'draft', title: 'Board resolution of a section 8 company for filing Form CSR-1', lines: [
+        "[[“RESOLVED THAT pursuant to section 135 of the Companies Act, 2013 read with rule 4(2) of the Companies (Corporate Social Responsibility Policy) Rules, 2014, as amended, the approval of the Board of Directors of {{name of section 8 company}} be and is hereby accorded for filing e-form CSR-1 on the portal of the Ministry of Corporate Affairs;]]",
+        "[[RESOLVED FURTHER THAT the Board hereby takes on record the valid registration certificates granted under sections 12A and 80G of the Income-tax Act, 1961 for receiving CSR funds and filing e-form CSR-1;]]",
+        "RESOLVED FURTHER THAT the Directors be and are hereby severally authorised to do all acts, deeds and things necessary to file e-form CSR-1.”"
+      ] },
+      { type: 'p', text: 'Where the implementing agency is a trust or society (a non-corporate entity), the resolution is passed by its trustees or governing body, authorising any one trustee to finalise and file the CSR-1 application and taking on record the 12A and 80G registrations in the same way.' },
+      { type: 'draft', title: 'Board resolution approving and adopting the CSR Policy', lines: [
+        "[[“RESOLVED THAT pursuant to section 135 of the Companies Act, 2013 and on the recommendation of the CSR Committee, the Board of Directors hereby approves and adopts the CSR Policy of the Company;]]",
+        "RESOLVED FURTHER THAT the CSR Policy be signed by Mr./Ms. {{name}}, Director;",
+        "[[RESOLVED FURTHER THAT the Directors be and are hereby severally authorised to do all acts necessary to ensure compliance with the CSR Policy, including disclosing its contents on the website of the Company.”]]"
+      ] },
+      { type: 'draft', title: 'Board resolution identifying implementing agencies and allocating CSR amount', lines: [
+        "[[“RESOLVED THAT pursuant to section 135 of the Companies Act, 2013 read with the Companies (Corporate Social Responsibility Policy) Rules, 2014 and on the recommendation of the CSR Committee, the Board hereby identifies and approves the following implementing agencies for the CSR projects of the Company, with an allocation of ₹{{amount}} as CSR expenditure for the financial year {{year}}:]]",
+        "| Sl. No. | Implementing agency | Purpose | Nature of project (one-time / multi-year) | CSR spend allocated (₹)",
+        "| 1 | {{agency}} | {{purpose}} | {{nature}} | {{amount}}",
+        "| | Total | | | {{amount}}",
+        "RESOLVED FURTHER THAT Mr./Ms. {{name}} ({{Director / KMP / CSR Head}}) be and is hereby authorised to convey the approval to the agencies and to do all acts incidental thereto.”"
+      ] },
+      { type: 'draft', title: 'Board resolution approving the annual action plan', lines: [
+        "[[“RESOLVED THAT pursuant to section 135 of the Companies Act, 2013 read with rule 5(2) of the Companies (Corporate Social Responsibility Policy) Rules, 2014 and on the recommendation of the CSR Committee, the Board hereby approves the annual action plan of the Company for the financial year {{year}}, to be signed by Mr./Ms. {{name}}, Director;]]",
+        "[[RESOLVED FURTHER THAT the Board takes note of the matters included in the plan: (a) the list of approved CSR projects or programmes; (b) the manner of their execution; (c) the modalities of utilisation of funds and implementation schedules; (d) the monitoring and reporting mechanism; and (e) details of need and impact assessment, if any;]]",
+        "[[RESOLVED FURTHER THAT the plan shall remain valid until altered by the Board during the year on reasonable grounds on the recommendation of the CSR Committee, and the Directors be severally authorised to ensure its implementation.”]]"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-06-t26', title: 'CSR resolutions II: unspent amounts and impact assessment',
+    key: 'Unspent CSR money for ongoing projects goes to an “Unspent CSR Account” within 30 days of year-end and is spent within three years; other unspent amounts go to a Schedule VII fund within six months of year-end; projects of ₹1 crore or more completed at least a year earlier need an independent impact assessment, whose cost may be booked within the prescribed cap.',
+    body: [
+      { type: 'p', text: 'Section 135(5) and (6) deal with CSR money not spent in the year. Ongoing projects (multi-year projects of up to three years, or projects extended beyond a year) carry their unspent allocation into a special bank account; all other unspent money is surrendered to a fund named in Schedule VII.' },
+      { type: 'draft', title: 'Board resolution opening the Unspent CSR Account', lines: [
+        "[[“RESOLVED THAT a bank account in the name and style of “Unspent CSR Account of M/s {{company}}” be opened with {{bank}}, {{branch}}, and the signatories named below be authorised to open and operate it, within the limits stated:]]",
+        "| Limit | Signatories",
+        "| {{limit}} | {{names}}",
+        "[[RESOLVED FURTHER THAT the bank be authorised to honour all cheques and instruments drawn, and instructions given, by the said signatories in that manner, including through internet banking, and the signatories be authorised to apply for and operate the internet banking facility;]]",
+        "RESOLVED FURTHER THAT this resolution shall remain in force until superseded by a resolution of the Board, and the Directors be severally authorised to issue extracts of it to the bank.”"
+      ] },
+      { type: 'draft', title: 'Board resolution approving ongoing projects and transfer to the Unspent CSR Account', lines: [
+        "[[“RESOLVED THAT pursuant to section 135 of the Companies Act, 2013 read with the Companies (Corporate Social Responsibility Policy) Rules, 2014 and the approved annual action plan for {{year}}, the Board hereby takes on record and approves the following CSR projects, not originally approved as multi-year projects but whose duration now exceeds one year and is less than three years on account of extension of scope, as ongoing projects:]]",
+        "| Sl. No. | Project | Implementing agency | Duration | Justification | Amount allocated (₹)",
+        "| 1 | {{project}} | {{agency}} | {{duration}} | {{reason}} | {{amount}}",
+        "[[RESOLVED FURTHER THAT ₹{{amount}}, remaining unspent for {{year}} in respect of these ongoing projects, be transferred to the Unspent CSR Account of the Company with {{bank}} within thirty days from the end of the financial year, and be spent over three financial years from the end of that year as the Board may determine.”]]"
+      ] },
+      { type: 'draft', title: 'Board resolution transferring unspent CSR amount to a Schedule VII fund', lines: [
+        "[[“RESOLVED THAT pursuant to section 135(5) of the Companies Act, 2013 read with rule 10 of the Companies (Corporate Social Responsibility Policy) Rules, 2014, the CSR Policy and the recommendation of the CSR Committee, the Board hereby approves the transfer of ₹{{amount}}, being the unspent CSR amount for {{year}} not relating to any ongoing project, to the following fund specified in Schedule VII to the Act within six months of the expiry of the financial year:]]",
+        "| Fund specified in Schedule VII | Amount (₹)",
+        "| {{fund}} | {{amount}}",
+        "RESOLVED FURTHER THAT the Directors be severally authorised to give effect to this resolution.”"
+      ] },
+      { type: 'draft', title: 'Board resolution appointing an independent agency for impact assessment', lines: [
+        "[[“RESOLVED THAT pursuant to section 135 of the Companies Act, 2013 read with rule 8(3) of the Companies (Corporate Social Responsibility Policy) Rules, 2014 and on the recommendation of the CSR Committee, M/s {{agency}} be and is hereby appointed as an independent agency to conduct an impact assessment of the following CSR projects undertaken in {{year}}, each having an outlay of ₹1 crore or more and completed not less than one year before the assessment:]]",
+        "| Sl. No. | Implementing agency | Purpose | Project outlay (₹) | Date of completion",
+        "| 1 | {{agency}} | {{purpose}} | {{amount}} | {{date}}",
+        "[[RESOLVED FURTHER THAT Mr./Ms. {{name}} be authorised to finalise the terms of appointment, including fees and expenses, which shall not exceed two per cent of the total CSR expenditure for the year or ₹50 lakh, whichever is higher, and to do all acts necessary to give effect to this resolution.”]]"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-06-t27', title: 'Special resolutions for borrowing, inter-corporate loans and investments, and creating security',
+    key: 'Members authorise the Board by special resolution to borrow beyond paid-up capital, free reserves and securities premium (s.180(1)(c)), to make loans, guarantees, securities and investments beyond the s.186 limits, and to create charges over the whole or substantially the whole undertaking (s.180(1)(a)), each subject to a stated ceiling.',
+    body: [
+      { type: 'p', text: 'The Board’s powers to borrow, lend and encumber the undertaking are capped by the Act. Beyond those caps the members must approve by special resolution, and the resolution fixes a ceiling within which the Board may act.' },
+      { type: 'draft', title: 'Special resolution: borrowing under section 180(1)(c)', lines: [
+        "[[“RESOLVED THAT pursuant to section 180(1)(c) and other applicable provisions of the Companies Act, 2013 and the rules made thereunder, consent of the members be and is hereby accorded to the Board of Directors to borrow from time to time any sum or sums of money, notwithstanding that the money to be borrowed together with the money already borrowed (apart from temporary loans obtained from the Company’s bankers in the ordinary course of business) may exceed the aggregate of the paid-up share capital, free reserves and securities premium of the Company, provided that the total amount so borrowed shall not exceed ₹{{1,000}} crore (Rupees {{One Thousand}} crore only);]]",
+        "RESOLVED FURTHER THAT the Board be and is hereby authorised to do all acts, deeds and things necessary to give effect to this resolution.”"
+      ] },
+      { type: 'draft', title: 'Special resolution: loans, guarantees, security and investments under section 186', lines: [
+        "[[“RESOLVED THAT pursuant to section 186 and other applicable provisions of the Companies Act, 2013 and the Companies (Meetings of Board and its Powers) Rules, 2014, consent of the members be and is hereby accorded to the Board (including any committee or person authorised by it) to make loans, give guarantees or provide security in connection with loans to, and acquire by subscription, purchase or otherwise the securities of, any subsidiary or other body corporate in India or abroad, in one or more tranches, in excess of the limits prescribed in section 186, subject to a maximum of ₹{{1,000}} crore (Rupees {{One Thousand}} crore only);]]",
+        "[[RESOLVED FURTHER THAT the Board be and is hereby authorised to negotiate and finalise the terms of such loans, guarantees, security and investments, execute all documents, and do all things necessary to give effect to this resolution.”]]"
+      ] },
+      { type: 'draft', title: 'Special resolution: creating security under section 180(1)(a)', lines: [
+        "[[“RESOLVED THAT pursuant to section 180(1)(a) and other applicable provisions of the Companies Act, 2013 and the Articles of Association, consent of the members be and is hereby accorded to the Board to create mortgages, charges, hypothecations or other security, in such form and manner as the Board thinks fit, on the movable or immovable properties of the Company, present and future, comprising the whole or substantially the whole of the undertaking(s) of the Company, in favour of lenders, to secure borrowings made within the limit approved under section 180(1)(c), together with interest, compound interest, liquidated damages, costs and other charges;]]",
+        "[[RESOLVED FURTHER THAT the Board be and is hereby authorised to settle the terms of the security, execute all deeds and documents, resolve any difficulty, and delegate these powers to any committee, the Managing Director, a whole-time director or any officer of the Company.”]]"
+      ] },
+      { type: 'p', text: 'Section 186 limits a company’s loans, guarantees, security and investments to 60% of paid-up capital, free reserves and securities premium, or 100% of free reserves and securities premium, whichever is more; beyond that a special resolution is needed. The section 180(1)(c) limit is the aggregate of paid-up capital, free reserves and securities premium, excluding temporary loans from bankers in the ordinary course of business.' }
+    ]
+  },
+  {
+    id: 'drafting-06-t28', title: 'Related party transactions: member approval and omnibus approval',
+    key: 'Transactions with a related party (s.2(76)) above the rule 15 thresholds need members’ approval under s.188, stating the party, nature, ceiling and arm’s-length basis; the Audit Committee may give an omnibus approval for repetitive transactions under s.177 within annual limits per party.',
+    body: [
+      { type: 'p', text: 'Section 188 requires the Board’s consent at a meeting for specified contracts with related parties, and the members’ approval where the transaction exceeds the thresholds in rule 15 of the Companies (Meetings of Board and its Powers) Rules, 2014. Transactions in the ordinary course of business and at arm’s length are exempt. A member who is a related party cannot vote on the resolution.' },
+      { type: 'draft', title: 'Ordinary resolution: approval of related party transactions under section 188', lines: [
+        "[[“RESOLVED THAT pursuant to section 188 and other applicable provisions of the Companies Act, 2013 read with rule 15 of the Companies (Meetings of Board and its Powers) Rules, 2014 and the Company’s policy on related party transactions, approval of the members be and is hereby accorded to the Board of Directors to enter into contracts, arrangements or transactions with M/s ABC Ltd., a related party within the meaning of section 2(76) of the Act, for the purchase of {{goods}}, on such terms as the Board may deem fit, up to a maximum aggregate value of ₹{{500}} crore (being {{15}}% of the turnover of the Company) for the financial year {{year}}, provided that such transactions shall be carried out at arm’s length;]]",
+        "[[RESOLVED FURTHER THAT the Board be and is hereby authorised to delegate all or any of its powers under this resolution to any committee of directors and to do all acts necessary to give effect to it.”]]"
+      ] },
+      { type: 'draft', title: 'Audit Committee resolution: omnibus approval of related party transactions', lines: [
+        "[[“RESOLVED THAT pursuant to sections 2(76), 177 and 188 of the Companies Act, 2013 read with the rules made thereunder, and subject to the approval of the Board and the members wherever applicable, the omnibus approval of the Audit Committee be and is hereby accorded for the following transactions relating to purchase, sale, loans, interest, remuneration, professional charges, rent and reimbursement of expenses proposed to be entered into with related parties during the financial year {{year}}, as per the respective agreements:]]",
+        "| Name of the related party | Maximum amount per transaction | Overall limit in the year (₹)",
+        "| {{party}} | {{amount}} | {{amount}}",
+        "[[RESOLVED FURTHER THAT the Board be authorised to approve such transactions case by case within the approved limits and do all acts necessary to give effect to this resolution.”]]"
+      ] },
+      { type: 'p', text: 'For a listed company, Regulation 23 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 adds its own tests: material related party transactions (above ₹1,000 crore or 10% of consolidated turnover, whichever is lower) need prior approval of the shareholders, and related parties may not vote to approve them.' }
+    ]
+  }
+];
+LEARN.drafting['drafting-06'].cases = {
+  'cl-01': { title: 'Speedline Agencies v. T. Stanes & Co. Ltd.', citation: 'Supreme Court of India', text: 'The question was what happens to litigation and decrees in favour of a company that is dissolved on amalgamation. The transferor company held a decree for eviction, and on amalgamation it ceased to exist.\n\nThe Supreme Court held that from the effective date all proceedings to which the transferor company was a party are continued, prosecuted and enforced by or against the transferee company in the same manner and to the same extent as they would have been by or against the transferor, as if the scheme had not been made. Where the transferor stands dissolved, with or without winding up, its right under the eviction decree devolves on the transferee.\n\nPrinciple: on amalgamation the transferee steps into the shoes of the transferor for all pending proceedings and decrees.\n\nDrafting lesson: a scheme and the deed of amalgamation should expressly provide that legal proceedings by or against the transferor shall be continued by or against the transferee.' },
+  'cl-02': { title: 'Ram Narayan Singh v. Adhindra Nath', citation: 'AIR 1916 PC 119', text: 'A borrower had mentioned certain immovable property as security for the repayment of a loan. The question was whether, by pointing to the property, the borrower had limited the lender to the property alone.\n\nThe Privy Council held that the mention of immovable property as security for repayment does not displace the personal liability of the mortgagor to repay the loan with interest.\n\nPrinciple: in a simple mortgage the security is two-fold, the personal covenant and the property; the lender may look to both.\n\nDrafting lesson: a simple mortgage deed should contain an express personal covenant to pay on a fixed date, separate from the clause charging the property.' },
+  'cl-03': { title: 'Rama v. Samiyappa', citation: 'ILR (1881) 4 Mad 179', text: 'The Madras High Court considered the nature of a mortgage by conditional sale.\n\nIt held that the essence of this form of mortgage is that on default of payment the transaction is closed and the mortgaged property becomes the absolute property of the mortgagee. There is no personal liability on the mortgagor to repay the debt. The mortgagor’s right of redemption is lost only by a decree for foreclosure.\n\nPrinciple: a mortgagee by conditional sale looks only to the property, and must sue for foreclosure to extinguish the equity of redemption.\n\nDrafting lesson: the condition (sale absolute on default, void or reconveyable on payment) must appear in the same document, and the deed should provide for foreclosure, not a personal claim, as the remedy.' },
+  'cl-04': { title: 'Harminder Singh v. Surjit Kaur', citation: 'Supreme Court of India, 27 April 2022', text: 'In 1921 Gulab Singh mortgaged his share of land with possession to Rajinder Singh. The mortgagee’s rights passed to his widow, who in 1979 sold them to the plaintiff. Since the mortgage had not been redeemed for more than 30 years, the plaintiff sued for a declaration that she had become owner on extinguishment of the mortgagor’s rights. The High Court, in second appeal, held that the mortgagor’s heirs could still redeem.\n\nThe Supreme Court dismissed the plaintiff’s appeal. Once a usufructuary mortgage is created, the mortgagor has a right to redeem at any time, on the principle “once a mortgage, always a mortgage”. It followed its earlier judgment in Singh Ram v. Sheo Ram.\n\nPrinciple: lapse of time does not convert a usufructuary mortgagee into an owner; the right of redemption continues until the mortgage-money is paid.\n\nDrafting lesson: a usufructuary mortgage deed should not fix a date after which redemption is barred or the mortgagee becomes owner; such a term is a clog on redemption.' },
+  'cl-05': { title: 'Narayana v. Venkataramana', citation: 'ILR (1902) 25 Mad 220 (FB)', text: 'A Full Bench of the Madras High Court set out the essentials of an English mortgage.\n\nIt held that an English mortgage has three ingredients: first, the mortgagor binds himself to repay the mortgage-money on a certain day; secondly, the property is transferred absolutely to the mortgagee; and thirdly, the transfer is subject to a proviso that the mortgagee will reconvey the property to the mortgagor on payment of the mortgage-money on the date fixed.\n\nPrinciple: absent any one of the three ingredients, the transaction is not an English mortgage.\n\nDrafting lesson: an English mortgage deed must contain a dated personal covenant, words of absolute transfer, and an express proviso for reconveyance.' },
+  'cl-06': { title: 'K.J. Nathan v. S.V. Maruthi Rao', citation: 'AIR 1965 SC 430', text: 'Title deeds had been physically delivered outside the towns notified under section 58(f) of the Transfer of Property Act. Later, inside a notified town, the parties formed the intention that the deeds would be held as security for the money advanced.\n\nThe Supreme Court held that an equitable mortgage by deposit of title deeds had been created. There must be a bona fide intention that the creditor holds the title deeds by way of security for the money advanced, and that intention may arise after delivery. Whether such an intention existed is a question of fact, not of law.\n\nPrinciple: what creates the mortgage is delivery coupled with intent to create security, within a notified town.\n\nDrafting lesson: the memorandum of deposit should record the date and place of deposit and the intention to create security, because these facts decide whether a mortgage exists.' },
+  'cl-07': { title: 'Madho Rao v. Gulam Mohiuddin', citation: 'AIR 1919 PC 121', text: 'The Privy Council considered how to construe a mortgage that did not fall within any of the named forms in section 58.\n\nIt held that in an anomalous mortgage the intention of the parties must be gathered from the terms of the instrument, as controlled by the provisions of the Transfer of Property Act.\n\nPrinciple: the rights and remedies under an anomalous mortgage depend on its terms, read subject to the Act.\n\nDrafting lesson: where parties combine features of different mortgages, the deed must spell out possession, personal liability and remedies expressly, since the court will look to its words.' }
+};
+
+/* ───────────── Chapter 7 · Art of Opinion Writing ───────────── */
+LEARN.drafting['drafting-07'] = [
+  {
+    id: 'drafting-07-t01', title: 'What a legal opinion is',
+    key: 'A legal opinion is an expert’s written professional judgment on how the law applies to given facts, in business usually an opinion letter predicting how the highest court of the relevant jurisdiction would decide the issue on that date; it is never a guarantee of outcome.',
+    body: [
+      { type: 'p', text: 'A professional opinion on any subject, issue or matter is a written statement by an expert based on that expert’s professional understanding of the matter. A person may want to know the correct legal position on a matter of interest, or the likelihood of winning a case if he starts proceedings on the information he has supplied. A client (the querist) may, for example, ask its counsel for a tax opinion to provide a basis for avoiding penalties if the tax treatment of a transaction is later challenged.' },
+      { type: 'p', text: 'The word “opinion” takes its meaning from context. In business transactions, a legal opinion on a particular issue is customarily presented in an opinion letter and is widely understood to express the opinion giver’s professional understanding of the legal principles generally applicable to the transaction, or to a particular aspect of it. Many commentators describe an opinion letter as giving the recipient the opinion giver’s professional judgment about how the highest court of the jurisdiction whose law is addressed would resolve the issues covered, on the date of the opinion.' },
+      { type: 'p', text: 'It is widely recognised that neither an opinion letter nor any opinion expressed in it is a guarantee of a particular outcome. The opinion predicts; it does not insure. That distinction runs through the whole chapter: it explains why opinion givers qualify their conclusions, decline open-ended requests and refuse to confirm facts.' },
+      { type: 'h', text: 'Beyond pure law' },
+      { type: 'list', items: [
+        'Companies may seek opinions from evaluation and monitoring experts on the effectiveness of projects funded from their CSR obligations under the Companies Act, 2013.',
+        'ESG is a growing area in which companies seek the written opinion of outside experts.',
+        'Company Secretaries form and express opinions in secretarial and other audits, governed by the Company Secretaries Auditing Standard on forming an opinion (CSAS-3).'
+      ] },
+      { type: 'p', text: 'Terms used throughout: the querist is the person who seeks the opinion; the opinion giver is the professional who renders it; the opinion recipient is the person to whom it is addressed and who may rely on it. In a transaction the querist and the recipient may differ, for instance where the borrower’s counsel gives an opinion to the lender.' },
+      { type: 'example', text: 'Before investing ₹200 crore, a foreign fund asks the Indian company’s counsel for an opinion that the company is duly incorporated, that the share issue has been validly authorised, and that the investment agreement is enforceable under Indian law. The fund is the recipient; the company is the client; counsel’s letter tells the fund how an Indian court would likely treat each point, without promising that no one will ever challenge them.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t02', title: 'Why opinions are sought',
+    key: 'Opinions are sought to test the lawfulness or consequences of an action, answer a confused client or another professional, meet a regulatory or contractual requirement, plan compliance, show absence of mens rea, complete due diligence, and sometimes, improperly, to collect a favourable view that misleads.',
+    body: [
+      { type: 'p', text: 'A sound legal opinion shows where a party stands on a given set of facts when viewed through the law, and can save the time and money spent on futile litigation. Business-savvy clients do not litigate, defend or enter into transactions without a written opinion from at least one legal expert. The common purposes are these:' },
+      { type: 'list', items: [
+        'Lawfulness of an action: whether a proposed act is lawful.',
+        'Legal consequences: whether a transaction will produce the legal consequences the party wants.',
+        'Answering questions: guidance for a confused client, or an authoritative basis for other professionals who lack the competence to judge a legal point, such as an opinion on Indian law given to foreign counsel.',
+        'Regulatory requirements: the law sometimes mandates the opinion of an outside legal expert.',
+        'Compliance: assessing what a regulatory regime requires so that the querist can comply.',
+        'Protective shield: an expert’s opinion used as evidence of lack of mens rea in later proceedings.',
+        'Designed to mislead: promoters of unscrupulous schemes sometimes collect opinions from many experts and use the one that favours them.',
+        'Contractual requirements: a commercial contract may require an expert’s opinion, such as issuer’s counsel’s opinion to investors on a sale of securities, or borrower’s counsel’s opinion to the lender under a loan agreement.',
+        'Due diligence: the reason most often given for requesting opinion letters in business transactions.'
+      ] },
+      { type: 'p', text: 'The “designed to mislead” purpose is a warning, not a service. A professional must not render an opinion that he knows would mislead, or one built on factual assumptions he knows to be false; where the querist is shopping for a favourable view, the opinion should say plainly what the law is and set out the assumptions on which it rests, so that it cannot be quoted out of context.' },
+      { type: 'example', text: 'A director facing a show-cause notice for a delayed filing obtains, before replying, an opinion that the delay arose from a bona fide reading of an ambiguous rule. The opinion does not change the law, but it is evidence that the director acted on professional advice: the protective-shield purpose.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t03', title: 'Types of legal opinions',
+    key: 'Opinions are of four kinds: advice on a transaction (part of due diligence, not a substitute for it), advice on law (reason up from the cases, not down from a preferred conclusion), opinions on facts (prospects depend on whose witnesses are believed), and advice on evidence; avoid over-certainty and give damages as a range.',
+    body: [
+      { type: 'list', items: [
+        'Advice on a transaction: due diligence is the principal reason for opinion letters in business transactions. An opinion letter may be one component of a party’s due diligence, but it is not normally a substitute for the diligence performed by the recipient and its own counsel.',
+        'Advice on law: the client wants to know how the law applies to a given situation. This needs in-depth knowledge and research.',
+        'Opinion on facts: the opinion turns mainly on facts. The giver receives statements and documents and is asked whether, on that material, there are reasonable prospects of prosecuting or defending a claim.',
+        'Advice on evidence: a special brief advising what evidence is needed and how it should be marshalled.'
+      ] },
+      { type: 'h', text: 'Reasoning on law' },
+      { type: 'p', text: 'The proper method is to start with the cases and work through to a deduction about the principle that covers the situation. Quite often, however, one forms a value judgment about what the conclusion ought to be, from first principles and moral feeling, and then searches for authorities to support it. This top-down reasoning should be avoided, because it selects the authorities to fit the answer rather than letting the authorities produce it.' },
+      { type: 'h', text: 'Opinions on facts' },
+      { type: 'p', text: 'In a simple personal-injury case the law may be well settled; the real question is whether one’s witnesses will be believed. The difficulty is that one seldom knows what the other side’s witnesses will say, often knows little of the quality of one’s own witnesses and nothing of the opposition’s. The opinion giver must search the material supplied for what is relevant and then estimate the probabilities of success or failure.' },
+      { type: 'h', text: 'Caution' },
+      { type: 'list', items: [
+        'When advising on fact or law, do not be too positive.',
+        'On the quantum of damages one can never be sure, so give a range rather than a precise figure.',
+        'Where the law is in a state of flux or doubtful, draw attention to it and explain why one cannot be more positive.'
+      ] },
+      { type: 'example', text: 'Asked what a client may recover for a breach of supply contract, an opinion giver writes: “On the material supplied, the client is likely to recover damages in the range of ₹18 lakh to ₹26 lakh. The lower figure assumes the court accepts only the invoiced loss; the higher includes the cost of substitute procurement, which depends on proof that the client mitigated reasonably.”' }
+    ]
+  },
+  {
+    id: 'drafting-07-t04', title: 'Quality of writing',
+    key: 'An opinion exists to communicate advice, so it must be in plain, precise English without archaic legalese, planned into a logical structure, concise but never at the cost of completeness, with technical terms used only where they carry the exact meaning, and with the client’s questions reframed clearly.',
+    body: [
+      { type: 'p', text: 'The primary purpose of a legal opinion is to communicate advice to a lay or professional client. It must therefore be clear and in plain, understandable English. Every word should be chosen because it communicates precisely the advice the writer intends to convey.' },
+      { type: 'list', items: [
+        'Plain English: avoid archaic language and legalese. Plain English means saying what needs to be said in the clearest way and avoiding verbosity; it does not mean leaving out detail the advice requires.',
+        'Technical terms: use them where they carry the precise meaning of the advice; do not shy away from them.',
+        'Accuracy of language: perfect grammar, punctuation and precision are essential.',
+        'Clarity: an opinion often has to sort a complicated set of facts into specific legal issues defined in legal terms. Clarity comes only from thorough planning and thought.',
+        'Structure: a thorough plan produces a logical structure. Any opinion conveys a particular point, but that point will usually need to be broken into sections.',
+        'Conciseness: once a point has been made, nothing more need be said. Conciseness is not brevity, and it never ranks above full, precise and accurate advice.'
+      ] },
+      { type: 'h', text: 'Framing the questions' },
+      { type: 'p', text: 'Clients often approach the expert with an unclear question. When drafting the questions in the opinion, the expert must make them sensible, phrasing them so that they communicate the client’s real issues more clearly while still being recognisably the client’s questions.' },
+      { type: 'example', text: 'A client writes: “Can the bank just take my flat because the company did not pay?” The opinion frames it as: “Question 1: Whether the bank may enforce the mortgage over the querist’s flat, given as security for the company’s term loan, under the SARFAESI Act, 2002 without first proceeding against the company. Question 2: Whether the querist, as guarantor, is personally liable for the shortfall, if any.” The client’s worry survives; the legal issues are now answerable.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t05', title: 'Form of the opinion letter: coverage and introductory matters',
+    key: 'No form is prescribed, but opinion letters customarily cover introductory matters, references to documents and assumptions, legal conclusions with qualifications, matters peculiar to the opinion, and the signature; the introduction gives title, date (the opinion speaks as of that date) and a clearly identified addressee, who alone may rely on it.',
+    body: [
+      { type: 'p', text: 'No law or rule prescribes the form of a legal opinion, but repeated use has given opinion letters a certain uniformity. In general an opinion covers:' },
+      { type: 'list', items: [
+        'Introductory matters: the date, the identity of the recipient, the role of the opinion giver and the purpose of the opinion.',
+        'References: a general or specific recital of the documents and other factual and legal matters reviewed, sometimes with a statement of reliance on factual assumptions.',
+        'Legal conclusions and qualifications: the conclusions expressed and any qualifications to them.',
+        'Peculiar matters: matters special to the opinion, such as opinions of local counsel in other jurisdictions and specific limits on its use.',
+        'Signature of the opinion giver.'
+      ] },
+      { type: 'p', text: 'Clients resist a high fee for a short opinion, and the expert’s work may not be obvious, so very short opinions are rare. The essential elements are set out in this and the following topics.' },
+      { type: 'h', text: 'Introductory matters' },
+      { type: 'list', items: [
+        'Title: the document should be headed OPINION or ADVICE and carry the title of the case in the heading.',
+        'Date: the opinion speaks as of the date on the letter and need not state an effective date separately. If a conclusion is reached as of an earlier date, the giver may say so.',
+        'Addressee: the opinion is addressed to a specified party in an individual capacity, to a party representing a larger group, or to an identified class of persons. Customary practice is that the recipient is clearly identified.'
+      ] },
+      { type: 'h', text: 'Who may rely' },
+      { type: 'p', text: 'Generally only the persons to whom the letter is addressed may rely on it, and no further limitation need be stated. As a matter of prudence many professionals add a closing sentence:' },
+      { type: 'draft', title: 'Reliance limitation', lines: [
+        "[[The opinions set forth herein are rendered solely for your use in connection with the above transaction and may not be relied upon, delivered to or quoted by any other person or for any other purpose without our prior written consent.]]"
+      ] },
+      { type: 'p', text: 'Sometimes an opinion is meant to be relied on by persons other than the addressee: an opinion to an underwriter on the validity of a share issue that the issuer’s transfer agent will also rely on, or a local counsel’s opinion on which the principal opinion giver relies. The letter then names specifically who, besides the addressee, may rely on it.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t06', title: 'Introduction, framing the questions and definitions',
+    key: 'The first paragraph sets out the salient facts and the questions; the expert must untangle a confused querist’s thinking into material questions that still resemble the originals and confirm them with the querist before proceeding; principal terms are defined, statutory terms used as in the statute and agreement terms adopted by reference.',
+    body: [
+      { type: 'p', text: 'The first paragraph introduces the opinion: it lays out the salient facts and what the expert has been asked to advise on. The questions must be set out clearly and unambiguously.' },
+      { type: 'p', text: 'If the querist is confused, his questions will be equally confused. It is the expert’s duty to unravel that tangled thinking, identify the material issues on which the relief he wants depends, and frame them as questions. They must still resemble the original questions; otherwise the querist will feel he has not been answered.' },
+      { type: 'p', text: 'Where the querist is unclear about the subject matter, the expert should, once the queries are framed from the briefing, check with the querist that they are correctly framed and proceed only after receiving his go-ahead. Otherwise, after delivery, the querist may say the questions were not framed according to his briefing. Such confused briefings are rare; most querists bring specific, precise questions.' },
+      { type: 'h', text: 'Definitions' },
+      { type: 'p', text: 'For brevity and clarity, define the principal terms. Where a term derives from statute, the opinion customarily uses the statutory term or gives an express definition. Terms defined in the underlying agreement are usually given the same meaning, either term by term or by reference:' },
+      { type: 'draft', title: 'Definitions by reference', lines: [
+        "[[The terms used in this opinion letter that are defined in the Agreement have the same definitions when used herein, unless otherwise defined herein.]]"
+      ] },
+      { type: 'example', text: 'A querist asks: “My partner left; can I keep the firm’s name and stop him using our client list?” After a call, the expert frames and e-mails the questions for confirmation: (1) whether the continuing partner may carry on business under the firm name after the retirement of a partner; (2) whether the retiring partner may be restrained from soliciting the firm’s clients, and for how long. The querist confirms both in writing before the opinion is drafted.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t07', title: 'Stating the facts and the documents examined',
+    key: 'Begin by setting out the facts supplied or presumed, never facts not supplied, and flag inferences as one’s own; the giver must have reviewed or assumed enough facts to support every conclusion, and either lists the documents examined (a long-form opinion, preferred by lenders and underwriters) or uses a general statement of examination.',
+    body: [
+      { type: 'p', text: 'The duty to exercise diligence in determining the factual and legal bases of an opinion is implicit in every opinion letter. The first rule is to begin by setting out the facts given, or presumed from the instructions.' },
+      { type: 'list', items: [
+        'Setting out the facts crystallises them in the giver’s mind, shows gaps on which further instructions or assumptions are needed and, where facts are in issue, points to areas needing attention.',
+        'A fact not supplied should not be included. Any inference or presumption drawn from the facts must be included and stated to be the giver’s own.',
+        'Facts should be stated so that they bring out the material that will answer the questions, whether yes or no.',
+        'If the conclusion proves wrong because the facts were wrong, the fault lies with the client who supplied them, and the recital shows it.'
+      ] },
+      { type: 'p', text: 'The giver must be satisfied that he has reviewed or assumed, expressly or implicitly, sufficient facts to support each conclusion. In business transactions, most opinions can be supported by examining documents (originals, or copies identified to the giver’s satisfaction) or certificates of public officials or of the company’s officers on factual matters.' },
+      { type: 'h', text: 'Long form or general statement' },
+      { type: 'p', text: 'Some givers list in detail the documents and certificates examined, with either a statement that they made such further legal and factual investigation as they considered necessary, or a disclaimer that they made no other examination. Others prefer a general statement:' },
+      { type: 'draft', title: 'General statement of documents examined', lines: [
+        "[[We have been furnished with and have examined originals or copies, certified or otherwise identified to our satisfaction, of all such records of the Company, agreements and other instruments, certificates of officers and representatives of the Company, certificates of public officials and other documents as we have considered necessary to provide a basis for the opinions hereinafter expressed. We have not independently established the facts stated therein.]]"
+      ] },
+      { type: 'p', text: 'The choice is sometimes dictated by the recipient: lending institutions and securities underwriters often want the long-form letter with a list, for comfort that the giver reviewed those documents. Otherwise it is the giver’s preference. If the giver means to limit the opinion to the listed documents, the letter must say so expressly.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t08', title: 'Certificates and documentary assumptions',
+    key: 'Opinions on incorporation, existence and good standing rest on certificates of public officials of reasonably recent date; officers’ certificates verify documents (e.g. a secretary’s certificate of the articles and resolutions) or certify facts not readily verifiable; and the giver customarily assumes genuine signatures, conforming copies and authentic public certificates.',
+    body: [
+      { type: 'h', text: 'Certificates of public officials' },
+      { type: 'p', text: 'Opinions usually include conclusions on the corporate nature and existence of the company, its capacity to do business and its standing in other jurisdictions. These customarily rest on certificates of public officials. The principal one is the certified copy of the incorporation document with amendments, which is conclusive evidence of formation and prima facie evidence of existence for all purposes.' },
+      { type: 'p', text: 'Other certificates may be needed from government agencies; in a loan secured by a mortgage of immovable property, for instance, certificates of title to the property. Many agencies publish such information online, and it can be relied on as current only to the extent the agency specifies. Because public certificates bear a date before the opinion is delivered, the giver must decide what further verification, if any, is needed. Customary practice does not require every certificate to be updated; recipients accept opinions based partly on certificates of reasonably recent date.' },
+      { type: 'h', text: 'Officers’ certificates' },
+      { type: 'list', items: [
+        'Certificates verifying the authenticity of documents: for example, a certificate of the company secretary that the attached copies of the Articles, bye-laws and minutes or resolutions relating to the transaction are true copies.',
+        'Certificates of factual matters that the giver cannot verify, or can verify only at considerable cost: for example, where the giver opines that the transaction will not breach any loan agreement of the client, he can review loan agreements but needs an officers’ certificate identifying which agreements the client is party to.'
+      ] },
+      { type: 'p', text: 'The giver must use his own judgment on when, and how far, reliance on factual matters in certificates is justified, and which matters should reasonably be supported by an officers’ certificate.' },
+      { type: 'h', text: 'Documentary assumptions' },
+      { type: 'p', text: 'Opinion givers customarily assume that signatures are genuine, that copies conform to the originals and that the documents bind the other parties. By customary usage these assumptions are implicit, but they are often stated:' },
+      { type: 'draft', title: 'Documentary assumptions', lines: [
+        "[[In rendering this opinion, we have assumed the authenticity of all documents submitted to us as originals; the conformity to originals of all documents submitted to us as copies; and the accuracy, completeness and authenticity of all certificates of public officers.]]"
+      ] },
+      { type: 'example', text: 'In an Indian loan transaction, counsel opines that the borrower is a company duly incorporated and validly existing, relying on its certificate of incorporation and a master-data printout from the MCA portal dated three days earlier, and that the borrowing is duly authorised, relying on a certificate of the Company Secretary attaching the Board resolution under section 179(3) and the members’ special resolution under section 180(1)(c).' }
+    ]
+  },
+  {
+    id: 'drafting-07-t09', title: 'Research: statutes and case law',
+    key: 'After the facts comes the analysis: set out the applicable provisions (checking they are in force), then the binding precedents with full citations in order of importance, apply each authority back to the facts, never cite an overruled judgment, and confine a transaction opinion to law a diligent lawyer would recognise as applicable.',
+    body: [
+      { type: 'p', text: 'Once the facts are set out, the giver begins the analysis on which the opinion depends. There is no need to set out basic principles the recipient knows. Otherwise, authorities should be cited for propositions of law, with full citations.' },
+      { type: 'list', items: [
+        'Prioritise the authorities in order of importance to the point.',
+        'If a case is central to the reasoning, set out fully the basis on which it was decided. A direct quotation may be appropriate, though paraphrasing its effect usually suffices.',
+        'Always relate the case back to the facts in the opinion.',
+        'Cite the most authoritative case on the point. There is no point citing a High Court judgment overruled by the Supreme Court.'
+      ] },
+      { type: 'p', text: 'An easy method is to set out first the law and the provisions applicable, then summarise the binding precedents (judgments of the Supreme Court and of the High Court with jurisdiction over the subject matter) with full citations. If the extracts are chosen precisely enough, the opinion almost writes itself from them.' },
+      { type: 'h', text: 'Statutes' },
+      { type: 'p', text: 'The same applies to statute. If a provision deals directly with the subject, state it clearly and explain its effect fully. Check that every provision cited is in force on the date of the opinion: amendments, substitutions, new codes and notifications that bring provisions into force must all be checked.' },
+      { type: 'p', text: 'In business transactions, an opinion letter covers only the law that a lawyer exercising customary professional diligence would reasonably be expected to recognise as applicable to the client, the transaction or the agreement.' },
+      { type: 'example', text: 'An opinion on unilateral appointment of arbitrators that relied only on a 2016 High Court judgment upholding such a clause would be defective: the Supreme Court later held otherwise in TRF Ltd. (2017) and Perkins Eastman (2019), and a Constitution Bench addressed the issue in CORE v. ECI-SPIC-SMO-MCML (2024). The most authoritative and latest decision must lead.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t10', title: 'Expressing the opinion and its qualifications',
+    key: 'Build a legal framework into which the facts slot (e.g. duty, breach, causation and damages in negligence), open with “Based on the foregoing and upon such further investigation as we have considered necessary, it is our opinion that”, answer each question shortly with cross-references to numbered paragraphs, and confine qualifications to the opinion they affect or set them out separately.',
+    body: [
+      { type: 'p', text: 'Once the facts are organised, a legal framework must be constructed into which they slot logically. A personal-injury opinion, for example, rests on negligence and is structured around duty, breach, damages, causation, foreseeability and contributory negligence. In such an opinion, the level of damages the client can expect to receive or pay is at the forefront of the client’s mind and must be assessed.' },
+      { type: 'p', text: 'The substantive portion usually begins with an introductory statement referring to the matters relied on, phrased so as not to limit the giver’s investigation to those matters:' },
+      { type: 'draft', title: 'Operative introduction', lines: [
+        "[[Based on the foregoing and upon such further investigation as we have considered necessary, it is our opinion that:]]"
+      ] },
+      { type: 'p', text: 'The opinion may be a summary of conclusions or, where discrete questions were asked, precise answers to each. If the argument has been properly conducted, the answers may well be monosyllabic: “Yes”, “No” or “Does not arise”. Where that is not possible, keep the answers short and to the point. To “Is the transaction a valid mortgage?” the answer may be “Yes” or “No”, followed by “in view of paragraphs … of the facts and paragraphs … of the analysis”. To “Why is this not a valid mortgage?” the giver must explain, still by reference to the analysis.' },
+      { type: 'h', text: 'Qualifications' },
+      { type: 'p', text: 'Opinions are frequently qualified by assumptions or exceptions, or as to scope, particularly in specialised areas of law. A short qualification that affects only one opinion is usually placed within its operative words: “subject to …” or “except …”. A long one, or one that affects several opinions, is set out separately, introduced by phrases such as:' },
+      { type: 'list', items: [
+        '“Our opinion in paragraph … is subject to …”',
+        '“We express no opinion on the effect of …”',
+        '“In rendering our opinion in paragraph … we have assumed that …”'
+      ] },
+      { type: 'p', text: 'Number every paragraph. Cross-references then replace repetition, and the answers can point precisely to the facts and analysis on which they rest.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t11', title: 'Special matters, signature and disclaimers',
+    key: 'For foreign law the principal giver relies expressly on local counsel (and is then responsible only for choosing them with reasonable care, unless he “concurs”), a non-specialist refers specialised points to special counsel, the letter is signed in the firm’s name, and disclaimers tie the opinion to the law and the documents as at its date.',
+    body: [
+      { type: 'h', text: 'Foreign law and local counsel' },
+      { type: 'p', text: 'The principal opinion giver in a business transaction usually covers the laws of the State and applicable Central laws, and states that limitation. If asked to opine on the law of another country, the giver would likely be held to the standard of a lawyer competent in that jurisdiction, unless the opinion describes the limited nature of the review, so in most cases he obtains the opinion of local counsel. Opining on foreign law exposes the giver to liability for a negligent interpretation of it.' },
+      { type: 'p', text: 'Where the principal giver opines on the same matters as the local lawyer, he customarily states his reliance rather than restating the local opinion:' },
+      { type: 'draft', title: 'Reliance on local counsel', lines: [
+        "[[In rendering the opinions expressed in paragraphs {{ }} and {{ }}, we have relied [solely] on the opinion of {{local counsel}}, in so far as such opinions relate to the laws of {{jurisdiction}}, and we have made no independent examination of the laws of that jurisdiction.]]"
+      ] },
+      { type: 'list', items: [
+        'With express reliance, the principal giver’s sole responsibility is reasonable care in selecting local counsel (if he selected them). He need not verify the foreign law.',
+        'If he states that he “concurs” with local counsel’s opinion, or that it is satisfactory in substance, he assumes a broader responsibility to examine the foreign statute and case law.',
+        'The preferred modern practice is for local counsel to address its letter directly to the recipient of the principal opinion, and for the principal giver not to opine on that subject at all.'
+      ] },
+      { type: 'h', text: 'Special counsel' },
+      { type: 'p', text: 'The same considerations apply to special counsel. A lawyer without expertise in a specialised matter should not opine on it but refer it to a qualified specialist. The principal giver normally does not opine on the same matters as the specialist, even in reliance on him, because the specialist was engaged precisely because the principal lacked the expertise.' },
+      { type: 'h', text: 'Signature' },
+      { type: 'p', text: 'Most firms sign the opinion letter manually in the firm’s name. Some use forms such as “XY&Z, by A, a partner” or “A on behalf of XY&Z”.' },
+      { type: 'h', text: 'Disclaimers' },
+      { type: 'p', text: 'Disclaimers can protect the giver from a malpractice claim if the opinion proves wrong. They state that the opinion is based on the law as at the date of drafting and on the documents and facts provided, which may be listed.' },
+      { type: 'draft', title: 'Standard disclaimer', lines: [
+        "[[Disclaimer: The opinions expressed herein are given to you solely for your use and may not be relied upon by any other person or entity or for any purpose whatsoever without our prior written consent. The opinions herein are provided as legal opinions only, and not as representations of fact. The opinions expressed herein are as of the date of this letter and we have no obligation to update these opinions for any period following the date of this letter.]]"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-07-t12', title: 'Where givers and recipients disagree',
+    key: 'Friction arises over cost, scope, factual matters, legal uncertainty and “negative assurance”: a giver may refuse open-ended opinions that seek insurance rather than assurance, should decline to confirm facts or predict litigation, must qualify or give a “reasoned” opinion on uncertain law, must never mislead or stray beyond competence, and should qualify an urgent opinion rather than give one by telephone.',
+    body: [
+      { type: 'p', text: 'Differences between opinion givers and recipients generally arise over: (1) the time and expense of opining on a matter peripheral to the recipient’s concerns; (2) the appropriate scope of an opinion; (3) whether it will cover essentially factual matters; (4) whether it will cover matters of recognised legal uncertainty; and (5) requests for “comfort opinions”, more properly called negative assurances.' },
+      { type: 'list', items: [
+        'Cost-effectiveness: givers are held to standards of skill and care and must not mislead recipients about the scope and depth of their investigation, so even a straightforward opinion is costly. The giver weighs the cost of the opinion against its benefit to the client.',
+        'Inappropriate scope: some requests are beyond the giver’s competence or not cost-justified, typically open-ended ones such as that the client is qualified to do business in every jurisdiction where it needs to be, that it is not in material violation of any Central, State or local law, or that it is not in material violation of any contract. Such requests seek legal insurance rather than legal assurance, and the giver may refuse them.',
+        'Confirmations of fact and negative assurance: the letter must distinguish clearly between opinions on law and factual confirmations. Givers generally decline to confirm purely factual matters, which the parties are better placed to verify, and should not be asked to state a lack of knowledge of facts or to predict the outcome of pending or threatened litigation.',
+        'Legal uncertainty: an unqualified opinion must not be given on a significantly uncertain issue. Uncertainty confined to one opinion is usually met by a qualification. Where the parties disagree about the uncertainty, a compromise is a “reasoned” opinion that discusses the statutes and cases, often states that the matter is “not free from doubt”, and predicts the likely judicial outcome. Such opinions take much more time, and the giver should discuss the uncertainty with the client first, because it may affect the form or viability of the transaction.',
+        'Misleading opinions and competence: a professional must not render an opinion he knows would mislead, or rely on assumptions he knows are false or unreasonable to rely on, and should not be asked to opine outside his competence, for example on financial statement analysis or valuation. Where an opinion is appropriate but beyond his competence, he should associate a competent professional.',
+        'Time: when an urgent opinion leaves no time for the research one would wish, qualify it with a disclaimer. Never give a half-thought opinion over the telephone with written advice promised later: if it is wrong and the client acted on it, there is no defence to a damages claim, and the wish to make the final opinion match the interim one destroys objectivity.'
+      ] },
+      { type: 'example', text: 'Mr. A asks for an opinion today that he will use in a return to be filed tomorrow. The urgency does not dilute the duty: proper due diligence must be done before any opinion is given, and if the time available does not allow full research, the written opinion must say so in a qualification.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t13', title: 'Standards of care for opinion givers',
+    key: 'An opinion giver must show the skill, prudence and diligence of an ordinarily skilled professional and accept only work within his competence; he does not guarantee his opinions but must know elementary principles and find what standard research reveals; he is liable for fraudulent or knowingly misleading opinions, even to non-clients, and must not breach client confidences in opining to non-clients.',
+    body: [
+      { type: 'list', items: [
+        'Generally: a professional is expected to be well informed and to exercise the skill, prudence and diligence that professionals of ordinary skill and capacity commonly possess and exercise in the tasks they undertake. Where a matter falls within a recognised specialty, such as tax or securities law, accept the assignment only if it is within one’s competence.',
+        'Customary practice: an advocate does not ordinarily guarantee the soundness of his opinions and is not liable for every mistake. He is expected, however, to know the plain and elementary principles commonly known to well-informed advocates, and to discover rules that, though not commonly known, can readily be found by standard research.',
+        'Diligence: givers should spend the time needed to interpret and apply the relevant legal principles, ascertain the underlying facts (by appropriate inquiry and officers’ certificates), and identify areas of significant uncertainty. Sometimes research into particular principles or investigation of the facts will be needed.',
+        'Fraudulent or misleading opinions: a giver may be liable for an opinion amounting to fraudulent misrepresentation, and owes non-clients a duty to refrain from it. Regardless of compliance with other standards, and even if an opinion is technically correct, he should not render an opinion he recognises would mislead the recipient.',
+        'Ethics towards non-clients: rendering an opinion to a non-client may conflict with the duty to keep the client’s confidences; in such a case the professional should decline to give the opinion.'
+      ] },
+      { type: 'example', text: 'A borrower’s counsel is asked to give the lender an opinion that the borrower has no pending litigation affecting the security. Counsel knows, from privileged discussions with the borrower, of a threatened claim not yet filed. He cannot disclose the confidence, and he cannot give an opinion that would mislead the lender; he should decline that part of the opinion, rather than give a technically correct but misleading statement.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t14', title: 'CSAS-3: forming an opinion (materiality, precedence, third-party reports)',
+    key: 'The Company Secretaries Auditing Standard CSAS-3 governs how an auditor forms and expresses an opinion: consider materiality and follow the principles of completeness, objectivity, timeliness and a contradictory process; follow accepted precedence and practice; and when relying on a third-party report, disclose its use and source, consider its findings and test it if necessary.',
+    body: [
+      { type: 'p', text: 'The Company Secretaries Auditing Standard on forming of opinion (CSAS-3) applies to an auditor undertaking an audit under any statute. It deals with the basis and manner in which the auditor forms an opinion on the subject matter of the audit. Its objective is to enable the auditor to lay down the basis and manner of evaluating the conclusions drawn from the audit evidence and to express the opinion in a written report. The process runs in six steps.' },
+      { type: 'h', text: 'Step 1: Materiality' },
+      { type: 'p', text: 'The auditor shall consider materiality while forming his opinion and shall adhere to:' },
+      { type: 'list', items: [
+        'The principle of completeness: consider all relevant audit evidence before issuing a report.',
+        'The principle of objectivity: apply professional judgment and scepticism so that reports are factually correct and findings are presented relevantly and appropriately.',
+        'The principle of timeliness: prepare the report in due time.',
+        'The principle of a contradictory process: check the accuracy of facts and incorporate the responses of the persons concerned.'
+      ] },
+      { type: 'p', text: 'The auditor may consider judgments, clarifications, opinions and conflicting interpretations while framing the opinion, to the best of his professional acumen.' },
+      { type: 'h', text: 'Step 2: Precedence and practices' },
+      { type: 'p', text: 'The auditor shall adhere to generally accepted precedence and practices on forming an opinion, as available from the history of audits of that kind.' },
+      { type: 'h', text: 'Step 3: Third-party report or opinion' },
+      { type: 'list', items: [
+        'Indicate that a third-party report or opinion was used, and record the circumstances that made it necessary.',
+        'Indicate whether the third-party report or opinion was provided by the auditee.',
+        'Consider the important findings and observations of the third party.',
+        'Where necessary and feasible, carry out a supplemental test to check the veracity of the third-party report or opinion.'
+      ] },
+      { type: 'example', text: 'In a secretarial audit, the auditee hands over a law firm’s opinion that a related-party transaction was at arm’s length. The auditor’s report records that he used a third-party opinion, that the auditee provided it, and why it was needed; he considers its findings and, since it is feasible, checks the pricing against two comparable invoices before relying on it.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t15', title: 'CSAS-3: form of opinion, limitation, responsibility and the report',
+    key: 'The auditor gives an unmodified opinion on due compliance and records free from misstatement, otherwise a modified opinion (in italics or bold); if a scope limitation is not removed and evidence cannot be obtained, he modifies the opinion where the effects could be non-material and disclaims where they could be material; the report states the auditor’s responsibility and inherent limitations and carries a prescribed signature block.',
+    body: [
+      { type: 'h', text: 'Step 4: Form of the opinion' },
+      { type: 'p', text: 'Unmodified opinion: given when, on the audit evidence, the auditor concludes that (a) there is due compliance with the applicable laws in terms of timelines and process, and (b) the records relevant to the audit, verified by him as a whole, are free from misstatement and maintained according to the applicable laws.' },
+      { type: 'p', text: 'Modified opinion: given when the auditor concludes that, on the evidence, there is non-compliance in timelines or process; or the records as a whole are not free from misstatement or not maintained according to law; or he cannot obtain sufficient and appropriate evidence to conclude on compliance, or on the records. Whenever the auditor modifies or disclaims an opinion, its text must be in italics or bold.' },
+      { type: 'h', text: 'Limitation on scope' },
+      { type: 'list', items: [
+        'If, after the engagement is accepted, the appointing authority imposes a limitation likely to lead to a modified opinion or a disclaimer, the auditor shall ask it to remove the limitation.',
+        'If it refuses or fails, the auditor communicates the matter to management and considers whether alternative procedures can yield sufficient and appropriate evidence.',
+        'If evidence still cannot be obtained: where the possible effects could be non-material, the auditor modifies the opinion; where they could be material, he expresses a disclaimer of opinion.'
+      ] },
+      { type: 'h', text: 'Step 5: Auditor’s responsibility' },
+      { type: 'p', text: 'The report must have a section headed “Auditor’s Responsibility” stating that his responsibility is to express an opinion on compliance with the applicable laws and maintenance of records based on the audit; that the audit was conducted according to the applicable Standards, which require compliance with statutory and regulatory requirements and planning and performance to obtain reasonable assurance; and that, because of the inherent limitations of an audit, including internal, financial and operating controls, there is an unavoidable risk that some misstatements or material non-compliances may not be detected, even when the audit is properly planned and performed.' },
+      { type: 'h', text: 'Step 6: Format of the report' },
+      { type: 'list', items: [
+        'Addressed to the appointing authority, unless the engagement letter or the law provides otherwise.',
+        'Detailed enough to serve its purpose; prescribed formats followed; information that does not fit in the paragraphs given in annexures.',
+        'Signature block: name of the audit firm and its registration number (if any), name of the auditor, certificate of practice number, and membership number stating associate or fellow.',
+        'Date and place of signing clearly stated; if signed by two persons on different dates or at different places, that too is stated.'
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-07-t16', title: 'Specimen opinion: unilateral appointment of a sole arbitrator',
+    key: 'A one-party appointment of a sole arbitrator is open to challenge for justifiable doubts as to independence and impartiality (s.12(3)); under TRF and Perkins Eastman a person ineligible to arbitrate cannot appoint, and a party with an interest cannot unilaterally appoint, the sole arbitrator; the ineligibility can be waived only by an express written agreement after the dispute arises.',
+    body: [
+      { type: 'p', text: 'The module’s first sample shows the structure: heading, date, addressee, the question framed from the reference, numbered paragraphs moving from statute to precedent to conclusion, a disclaimer and the sign-off. Focus on the structure; the law in the module’s sample has been brought up to date below.' },
+      { type: 'draft', title: 'Opinion: appointment of a sole arbitrator by one party', lines: [
+        "^OPINION",
+        ">Date: {{date}}",
+        "To,",
+        "{{Name and address of the querist}}",
+        "[[On the basis of the reference received from {{querist}}, the following question has been framed for legal opinion:]]",
+        "Question: [[Is the appointment of a person as sole arbitrator by one party barred in law, even if the arbitration agreement between the parties provides for it?]]",
+        "~1. [[The Arbitration and Conciliation Act, 1996 does not in terms bar one party from appointing a sole arbitrator. It places fetters on such appointments, which the Supreme Court and the High Courts have elaborated in a number of judgments.]]",
+        "~2. Section 12(3) of the Act provides that an arbitrator may be challenged only if (a) circumstances exist that give rise to justifiable doubts as to his independence or impartiality, or (b) he does not possess the qualifications agreed to by the parties.",
+        "~3. [[Appointment of a sole arbitrator by one party alone gives rise to justifiable doubts as to the arbitrator’s independence and impartiality. The other party may challenge the appointment, and it is likely to be set aside.]]",
+        "~4. [[In TRF Ltd. v. Energo Engineering Projects Ltd., (2017) 8 SCC 377, the Supreme Court held that a person who is ineligible under section 12(5) to act as arbitrator cannot nominate another as arbitrator. In Perkins Eastman Architects DPC v. HSCC (India) Ltd., 2019 SCC OnLine SC 1517, it held that a party to the agreement can neither appoint itself nor unilaterally appoint any other person as sole arbitrator. In both cases the clause allowed only an officer of a specified rank, or his nominee, to act as sole arbitrator.]]",
+        "~5. [[The reason is that a person with an interest in the dispute or its outcome must not only be ineligible to act as arbitrator but also ineligible to appoint one; where only one party may appoint the sole arbitrator, its choice will always carry an element of exclusivity in charting the course of the dispute resolution. A Constitution Bench in Central Organisation for Railway Electrification v. ECI-SPIC-SMO-MCML (JV), decided on 8 November 2024, affirmed that a clause allowing one party to unilaterally appoint a sole arbitrator offends the principle of equal treatment of parties.]]",
+        "~6. [[If the arbitration clause provides for appointment of the sole arbitrator by one party, the appointment should be made with the consent of the other party. Under the proviso to section 12(5), the parties may waive the ineligibility only by an express agreement in writing after the dispute has arisen; mere participation or failure to object is not such a waiver (Bharat Broadband Network Ltd. v. United Telecoms Ltd., (2019) 5 SCC 755). In any case, the appointment must not be made by a person who is himself disentitled to act as arbitrator under the Act.]]",
+        "[[Disclaimer: The opinions expressed herein are given to you solely for your use and may not be relied upon by any other person or entity or for any purpose whatsoever without our prior written consent. The opinions herein are provided as legal opinions only, and not as representations of fact. The opinions expressed herein are as of the date of this letter and we have no obligation to update these opinions for any period following the date of this letter.]]",
+        "I advise accordingly.",
+        "Sincerely yours,",
+        ">{{Name}}",
+        ">{{Signature}}"
+      ] },
+      { type: 'p', text: 'Correction to the module’s sample: it says that if the other party does not object to a one-sided appointment, this is a waiver and the appointment is valid. That is not the law for an ineligible arbitrator: section 12(5) requires an express written agreement made after the dispute arises, and the Supreme Court in Bharat Broadband held that conduct alone does not satisfy it. The paragraph above states the corrected position.' },
+      { type: 'caselaw', text: 'TRF Ltd. v. Energo Engineering Projects Ltd., (2017) 8 SCC 377: a person who is himself ineligible to be an arbitrator under section 12(5) cannot nominate another person as arbitrator.', ref: 'cl-01' },
+      { type: 'caselaw', text: 'Perkins Eastman Architects DPC v. HSCC (India) Ltd., 2019 SCC OnLine SC 1517: a party to the arbitration agreement can neither appoint itself nor unilaterally appoint any other person as sole arbitrator.', ref: 'cl-02' }
+    ]
+  },
+  {
+    id: 'drafting-07-t17', title: 'Case study: attachment of a former director’s bank account under the CGST Act',
+    key: 'Provisional attachment under s.83 CGST Act is a draconian power, available during specified proceedings to protect revenue and lapsing after one year; following Roshni Sana Jaiswal (Delhi HC), it cannot reach the bank account of a person other than the taxable person without material linking that person to the fake invoices.',
+    body: [
+      { type: 'casestudy', text: 'Mr. X was a director of CSCM Private Ltd. from 2006 to 2008 and holds about 25.66% of its equity. GST authorities investigating the company under section 67 for availing input tax credit on fake invoices attached his bank accounts. He says that since 2008 he has only been a mentor and adviser, and received ₹18 lakh in 2019-20 for “strategic guidance”. He asks for an opinion.', ref: 'cs-01' },
+      { type: 'draft', title: 'Opinion: attachment of a director’s bank account', lines: [
+        "^OPINION",
+        ">Date: {{date}}",
+        "To,",
+        "Mr. X",
+        "{{Address}}",
+        "[[On the basis of the reference received from Mr. X, the following question has been framed for legal opinion:]]",
+        "Question: [[Whether the attachment of the bank accounts of a director (or former director) is sustainable merely on the ground of an allegation against the company.]]",
+        "Facts",
+        "~1. [[Mr. X was a director of CSCM Private Ltd. (the “Company”) between 2006 and 2008 and holds about 25.66% of its equity shares. Since 2008 he has acted as a mentor and adviser, and received ₹18 lakh from the Company in 2019-20 for strategic guidance.]]",
+        "~2. [[The Commissioner of Central Tax has started an investigation under section 67 of the Central Goods and Services Tax Act, 2017 against the Company for availing input tax credit on fake or ineligible invoices, and has provisionally attached Mr. X’s bank accounts.]]",
+        "Law",
+        "~3. Section 83(1) of the Act provides that where, during the pendency of proceedings under section 62, 63, 64, 67, 73 or 74, the Commissioner is of the opinion that it is necessary to protect the interest of the Government revenue, he may by order in writing provisionally attach any property, including a bank account, belonging to the taxable person in the prescribed manner. Under section 83(2), every such attachment ceases to have effect on the expiry of one year from the date of the order.",
+        "~4. [[In Roshni Sana Jaiswal v. Commissioner of Central Taxes GST Delhi (East), W.P.(C) No. 2348 of 2021, the Delhi High Court held that, even assuming proceedings under section 67 were pending against the taxable person, nothing on record showed material linking the petitioner, who had received ₹1.50 crore as mentor and adviser, to the purported fake invoices. Provisional attachment of her bank accounts, a draconian step, was unsustainable: in its zeal to protect revenue, the department cannot attach any and every property, including bank accounts, of persons other than the taxable person.]]",
+        "Analysis",
+        "~5. [[Mr. X is not the taxable person. His position, a shareholder and paid adviser who ceased to be a director in 2008, is materially the same as the petitioner’s in Roshni Sana Jaiswal. Unless the department has material linking him to the fake invoices, the attachment of his bank accounts is open to challenge.]]",
+        "~6. [[Since 1 January 2022, section 83 also extends to a person specified in section 122(1A), that is, a person who retains the benefit of, and at whose instance, a transaction involving fake invoices or wrongful credit is conducted. The department would therefore have to show material bringing Mr. X within section 122(1A); a bare allegation against the Company does not do so.]]",
+        "Opinion",
+        "~7. [[No. On the facts stated, the attachment of Mr. X’s bank accounts merely on the ground of allegations against the Company is not sustainable, and may be challenged by a representation under rule 159(5) of the CGST Rules, 2017 and, if necessary, by a writ petition before the High Court.]]",
+        "[[Disclaimer: The opinions expressed herein are given to you solely for your use and may not be relied upon by any other person or entity or for any purpose whatsoever without our prior written consent. The opinions herein are provided as legal opinions only, and not as representations of fact. The opinions expressed herein are as of the date of this letter and we have no obligation to update these opinions for any period following the date of this letter.]]",
+        "I advise accordingly.",
+        "Sincerely yours,",
+        ">{{Name}}",
+        ">{{Signature}}"
+      ] },
+      { type: 'caselaw', text: 'Roshni Sana Jaiswal v. Commissioner of Central Taxes GST Delhi (East) (Delhi HC, 2021): without material linking a person other than the taxable person to the fake invoices, provisional attachment of her bank accounts under section 83 was unsustainable.', ref: 'cl-03' },
+      { type: 'p', text: 'Updates to the module’s sample: paragraph 6 adds the 2022 amendment to section 83, and paragraph 7 names the remedies. The module’s sample also mixes “he” and “she” for Mr. X; it is normalised here.' }
+    ]
+  },
+  {
+    id: 'drafting-07-t18', title: 'Case study: why factories resist a brand-funded “living wage allowance”',
+    key: 'Factories resist an extra allowance, even when the brand funds it, because it may raise their PF, ESI, gratuity and bonus costs; each statute defines wages differently, so the allowance can be structured (e.g. paid at intervals over two months for ESI), but after Vivekananda Vidyamandir any payment made universally to all workers is “basic wages” for PF.',
+    body: [
+      { type: 'casestudy', text: 'A foreign garment brand that subscribes to a “living wage” wants its Indian supplier factories to pay workers an extra allowance above minimum wages. The brand will fund the full amount but wants all of it to reach the workers. The factories hesitate. The brand asks why, and how to proceed.', ref: 'cs-02' },
+      { type: 'p', text: 'The opinion shows how to answer a commercial “why” question with law: name the hidden cost, then test it statute by statute against each definition of wages.' },
+      { type: 'draft', title: 'Opinion: living wage allowance (summary of the reasoning)', lines: [
+        "^OPINION",
+        ">Date: {{date}}",
+        "Dear {{name}},",
+        "[[On the basis of the reference received from {{brand}}, the following question has been framed for legal opinion:]]",
+        "Question: [[What could be the reason for the factories’ reluctance to pay the “living wage allowance” to their workers when the Querist will pay that amount to them?]]",
+        "~1. [[The reluctance stems from the increase in the factories’ own financial liability, which the Querist did not factor into its allocation.]]",
+        "~2. [[The employer’s burden can increase in at least four ways: (a) its contribution to the Provident Fund, currently 12% of basic wages, dearness allowance and retaining allowance; (b) its contribution to ESI, currently 3.25% of wages; (c) gratuity, based on last drawn wages; and (d) bonus, a percentage of annual salary or wage.]]",
+        "~3. [[Unless the employer is willing to bear the extra cost, the Brand must keep the employer’s contributions unchanged. This is complicated because each statute defines wages differently. In States levying professional tax, the payment should also be structured so that workers are not brought within it.]]",
+        "~4. Provident Fund: [[under section 6 of the EPF and MP Act, 1952, contributions are a percentage of basic wages, dearness allowance (including the cash value of any food concession) and retaining allowance. Section 2(b) excludes from basic wages the cash value of food concessions, dearness allowance, house rent allowance, overtime allowance, bonus, commission or any other similar allowance, and presents from the employer.]]",
+        "~5. ESI: [[section 2(22) of the ESI Act defines wages widely but includes additional remuneration only if paid at intervals not exceeding two months. An allowance paid quarterly would fall outside wages, and no ESI contribution would be payable on it.]]",
+        "~6. Gratuity: [[under section 4(2) of the Payment of Gratuity Act, 1972, gratuity is fifteen days’ wages for every completed year of service. Section 2(s) includes dearness allowance but excludes bonus, commission, house rent allowance, overtime and any other allowance, so a separate allowance would not raise gratuity.]]",
+        "~7. Bonus: [[the minimum bonus is 8.33% of salary or wage or ₹100, whichever is higher. Section 2(21) of the Payment of Bonus Act, 1965 excludes any other allowance, amenities, travelling concession, bonus, PF contributions, retirement benefits and commission, so the allowance would not raise bonus.]]",
+        "~8–10. [[The difficulty is the Provident Fund. Employers had paid workers a range of allowances (canteen, leave, dress and so on) outside basic wages. In Regional Provident Fund Commissioner (II), West Bengal v. Vivekananda Vidyamandir (2019), the Supreme Court held that wages universally, necessarily and ordinarily paid to all employees across the board are basic wages, while payments available only to those who avail an opportunity more than others (overtime, leave encashment) are not.]]",
+        "~11–12. [[Since that ruling, factories expect that a living wage allowance paid across the board will be treated as basic wages and raise PF contributions. It may be possible to pay it non-universally, for instance only to workers on the Brand’s production, or ex gratia, but if the PF authorities treat it as basic wages the employer must pay both shares of contribution with interest and damages, or litigate. Either course costs the employer money, which explains its reluctance; the Brand should fund or indemnify the resulting PF cost.]]",
+        "[[Disclaimer: The opinions expressed herein are given to you solely for your use and may not be relied upon by any other person or entity or for any purpose whatsoever without our prior written consent. The opinions herein are provided as legal opinions only, and not as representations of fact. The opinions expressed herein are as of the date of this letter and we have no obligation to update these opinions for any period following the date of this letter.]]",
+        "I advise accordingly.",
+        "Sincerely yours,",
+        ">{{Name}}",
+        ">{{Signature}}"
+      ] },
+      { type: 'caselaw', text: 'Regional Provident Fund Commissioner (II), West Bengal v. Vivekananda Vidyamandir (SC, 2019): allowances paid universally, necessarily and ordinarily to all employees form part of basic wages for PF contributions.', ref: 'cl-04' },
+      { type: 'p', text: 'Note for current law: the four Labour Codes, in force from 21 November 2025, replace these Acts with a single definition of “wages” under which excluded allowances above 50% of total remuneration are added back. An opinion given today would apply the Code on Social Security, 2020; the reasoning method (test each payment against the definition that drives each contribution) is unchanged. The module, written under the old Acts, puts the statutory PF rate at 10% with a power to raise it to 12%; 12% applies to most establishments.' }
+    ]
+  }
+];
+LEARN.drafting['drafting-07'].cases = {
+  'cl-01': { title: 'TRF Ltd. v. Energo Engineering Projects Ltd.', citation: '(2017) 8 SCC 377', text: 'The arbitration clause provided that disputes would be referred to the sole arbitration of the buyer’s Managing Director or his nominee. After the 2015 amendment, the Managing Director became ineligible to act as arbitrator under section 12(5) read with the Seventh Schedule, but he nominated a retired judge.\n\nThe Supreme Court held that once the Managing Director was statutorily ineligible to act as arbitrator, he could not nominate another person as arbitrator. What cannot be done directly cannot be done indirectly; the nomination was void.\n\nPrinciple: a person disqualified from being an arbitrator is equally disqualified from appointing one.\n\nDrafting lesson: a clause naming an officer of one party as arbitrator, or his nominee, is unsafe; the appointing mechanism should be neutral or by agreement.' },
+  'cl-02': { title: 'Perkins Eastman Architects DPC v. HSCC (India) Ltd.', citation: '2019 SCC OnLine SC 1517', text: 'The clause allowed the Chief General Manager of the respondent to appoint the sole arbitrator. Unlike in TRF, the officer was not himself named as arbitrator.\n\nThe Supreme Court extended TRF: a person who has an interest in the outcome of the dispute must not have the power to appoint a sole arbitrator. Where only one party can appoint the sole arbitrator, its choice will always have an element of exclusivity in determining the course of the dispute resolution. The Court appointed an independent arbitrator.\n\nPrinciple: a party to the agreement can neither appoint itself nor unilaterally appoint any other person as sole arbitrator.\n\nDrafting lesson: provide for the sole arbitrator to be appointed by agreement, by an institution, or by the court under section 11.' },
+  'cl-03': { title: 'Roshni Sana Jaiswal v. Commissioner of Central Taxes GST Delhi (East)', citation: 'W.P.(C) No. 2348 of 2021 (Delhi HC)', text: 'The department was investigating Milkfood Ltd. under section 67 of the CGST Act for availing input tax credit on fake invoices. It provisionally attached the bank accounts of the petitioner, who had received ₹1.50 crore in 2019-20 as mentor and adviser to the company.\n\nThe Delhi High Court held that, even assuming proceedings under section 67 were pending against the taxable person, nothing on record linked the petitioner to the purported fake invoices. Provisional attachment of bank accounts is a draconian step; in its zeal to protect revenue, the department cannot attach any and every property, including bank accounts, of persons other than the taxable person. The attachment was set aside.\n\nPrinciple: section 83 power must be exercised on material linking the person whose property is attached to the tax liability.\n\nNote: from 1 January 2022, section 83 also extends to persons specified in section 122(1A), but the department must still show material bringing the person within that provision.' },
+  'cl-04': { title: 'Regional Provident Fund Commissioner (II), West Bengal v. Vivekananda Vidyamandir', citation: 'Supreme Court of India, 2019', text: 'Establishments had split wages into basic wages and a number of special allowances, paying PF contributions only on the basic portion. The PF authorities treated the allowances as part of basic wages.\n\nThe Supreme Court upheld the authorities. Wages universally, necessarily and ordinarily paid to all employees across the board are basic wages. Where a payment is available only to those who avail an opportunity more than others, such as overtime, it is not basic wages. Allowances paid to all employees were basic wages disguised as allowances.\n\nPrinciple: the test is universality of payment, not the label given to it.\n\nDrafting lesson: a compensation structure cannot reduce PF liability by renaming universal payments as allowances.' },
+  'cs-01': { title: 'Attachment of a former director’s bank account', citation: 'Case study', text: 'Mr. X was a director of CSCM Private Ltd. from 2006 to 2008 and holds about 25.66% of its equity. He then acted as mentor and adviser, receiving ₹18 lakh in 2019-20 for strategic guidance. The GST authorities, investigating the company under section 67 of the CGST Act for availing input tax credit on fake invoices, provisionally attached his bank accounts.\n\nQuestion framed: whether the attachment of the bank account of a director is sustainable merely on the ground of an allegation against the company.\n\nAnswer: no. Section 83 permits provisional attachment of property of the taxable person (and, since 2022, of a person specified in section 122(1A)) during pending proceedings, for one year. Following Roshni Sana Jaiswal, without material linking Mr. X to the fake invoices, attachment of his accounts is unsustainable. He may object under rule 159(5) of the CGST Rules and, if needed, file a writ petition.' },
+  'cs-02': { title: 'Living wage allowance', citation: 'Case study', text: 'A foreign garment brand wants supplier factories in India to pay workers a living wage allowance above minimum wages, funded entirely by the brand. The factories are reluctant.\n\nQuestion framed: what could be the reason for the factories’ reluctance when the brand will pay the amount?\n\nAnswer: the allowance may increase the employer’s own costs under four laws, each with a different definition of wages. ESI can be avoided by paying at intervals exceeding two months; gratuity and bonus definitions exclude other allowances. The real obstacle is PF: after Vivekananda Vidyamandir (2019), payments made universally to all workers are basic wages, so a living wage allowance paid across the board would attract employer and employee PF contributions, with interest and damages if not paid. Non-universal or ex gratia structures carry the risk of challenge. The brand should therefore fund or indemnify the PF cost. Under the Labour Codes in force from 21 November 2025, the analysis applies to the single Code definition of wages.' }
+};
+
+/* ───────────── Chapter 8 · Commercial Contract Management ───────────── */
+LEARN.drafting['drafting-08'] = [
+  {
+    id: 'drafting-08-t01', title: 'What a contract is',
+    key: 'A contract is an agreement enforceable by law (s.2(h)); an agreement is every promise and set of promises forming consideration for each other (s.2(e)); and a proposal becomes a promise only when the person to whom it is made signifies assent (s.2(b)).',
+    body: [
+      { type: 'p', text: 'Contracts are deeply rooted in civilised society. From buying milk and bread in the morning to ordering food online at night, each is a contract of one form or another. In personal life we enter into them instinctively; in commerce they are central to the success of a business. Because the law enforces the conditions of a contract, it is essential to understand what makes a good contract and which general and special conditions a commercial contract should carry.' },
+      { type: 'p', text: 'In its simplest definition a contract is a promise enforceable by law, the promise being to do or to refrain from doing something. It requires the mutual assent of two or more persons, one ordinarily making an offer and the other accepting. If one fails to keep the promise, the other is entitled to legal redress. The law of contract asks whether a contract exists, what it means, whether it has been broken, and what compensation is due.' },
+      { type: 'section', act: 'Indian Contract Act, 1872', sec: '2(h)', name: 'Contract', text: 'An agreement enforceable by law is a contract.' },
+      { type: 'section', act: 'Indian Contract Act, 1872', sec: '2(e)', name: 'Agreement', text: 'Every promise and every set of promises, forming the consideration for each other, is an agreement.' },
+      { type: 'section', act: 'Indian Contract Act, 1872', sec: '2(b)', name: 'Promise', text: 'When the person to whom the proposal is made signifies his assent thereto, the proposal is said to be accepted. A proposal, when accepted, becomes a promise.' },
+      { type: 'h', text: 'From proposal to contract' },
+      { type: 'list', items: [
+        'The person to whom the proposal is made must be in a position to understand all its aspects.',
+        '“Signifies his assent thereto”: he accepts the proposal after fully understanding it.',
+        'Once accepted, the proposal becomes an “accepted proposal”, which is a promise. A proposal is not a promise until it is accepted.',
+        'Accepted promises forming consideration for each other make an agreement; an agreement that the law will enforce is a contract.'
+      ] },
+      { type: 'p', text: 'The definition thus has two pivots: “agreement” and “enforceable by law”. Every agreement is not a contract: a social promise to dine together is an agreement but not a contract, because the parties do not intend legal consequences and the law will not enforce it.' },
+      { type: 'example', text: 'A supplier e-mails a quotation for 10,000 cartons at ₹18 each. The buyer replies, “We accept your quotation of today; please deliver by 15 March.” The quotation was a proposal; the reply signifies assent, making it a promise; the supplier’s promise to deliver and the buyer’s promise to pay are consideration for each other, so there is an agreement, and since it meets the other conditions of section 10, it is a contract.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t02', title: 'Purpose and significance of contracts',
+    key: 'A contract formalises a relationship and records each party’s obligations; it avoids misunderstanding, serves as a business record and as evidence in court, improves operational efficiency, proves the agreed details, gives security, protects confidential information, prevents conflict and limits liability.',
+    body: [
+      { type: 'p', text: 'The main purpose of a contract is to formalise a new relationship and set out the legal obligations each party owes the other. Individuals sign contracts occasionally, to sell a house or accept a job; businesses sign them in large numbers, with partners, customers and suppliers. Contracts are the backbone of every commercial relationship.' },
+      { type: 'list', items: [
+        'Avoids misunderstanding and disputes: both parties read the agreed terms and abide by them; a breach leads to conflict and affects the business.',
+        'Record of the business: a written record of mutual consent, with delivery timelines, tenure and termination terms, for future reference.',
+        'Evidence in court: if one party sues the other for breach, the contract is the evidence.',
+        'Operational efficiency: a blockage in a contract is a blockage in revenue; a well-drafted contract keeps operations and revenue flowing.',
+        'Proof of details: the precise services or monetary expectations agreed serve as legitimate proof.',
+        'Security: the contract fixes tenure and responsibilities; an employer must pay the agreed salary on time and the employee must perform his duties, and any deviation is a breach giving the other party a right to act.',
+        'Confidentiality: through an NDA or a confidentiality clause, parties are bound not to reveal their business and financial dealings to third persons.',
+        'Prevents conflict and minimises risk: clarity of each party’s responsibility prevents disputes that waste resources.',
+        'Record of commitment: a visible record of the relationship, rights and responsibilities, which can also limit a party’s liability, for example so that personal property is not liquidated to pay business debts.'
+      ] },
+      { type: 'example', text: 'A logistics start-up agrees orally with a retailer to deliver within 24 hours at ₹60 a parcel. When deliveries slip to 36 hours in the festive rush, the retailer withholds payment and the start-up has no record of what was promised about peak seasons. A written contract with a service-level schedule, a festive-season exception and a payment clause would have prevented the dispute and served as evidence if it arose.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t03', title: 'Commercial contracts and the law that governs them',
+    key: 'A commercial contract is a legally binding, usually written, agreement that defines and regulates a business relationship, its rights, obligations, commercial terms and remedies; it is governed mainly by the Indian Contract Act, 1872 (formation, damages, indemnity) and the Specific Relief Act, 1963 (specific performance, injunction, rescission, rectification).',
+    body: [
+      { type: 'p', text: 'A commercial contract is an integral and critical part of any business venture. It details the rights and obligations of the parties, the commercial terms agreed, and the recourse in case of dispute. It combines legal and commercial factors, and ranges from a standard employment agreement to a complex merger or acquisition agreement. It spells out exactly what each party must do and the consequences of failing to do it, so it must be drafted to protect the interests of the parties.' },
+      { type: 'h', text: 'Governing statutes' },
+      { type: 'list', items: [
+        'Indian Contract Act, 1872: what a contract is, how it is formed, when it is valid, void or voidable, and the grounds for claiming damages and indemnity from a defaulting party.',
+        'Specific Relief Act, 1963: remedies for persons whose contractual rights are violated, such as recovery of possession of property, specific performance, rescission of contracts, rectification of instruments, declarations and injunctions.'
+      ] },
+      { type: 'p', text: 'Other statutes apply depending on the subject: the Sale of Goods Act, 1930 for sale of goods, the Arbitration and Conciliation Act, 1996 for arbitration clauses, the Indian Stamp Act, 1899 and State stamp laws for stamp duty, the Registration Act, 1908 for documents affecting immovable property, the Information Technology Act, 2000 for electronic contracts and signatures, and the Digital Personal Data Protection Act, 2023 for personal data shared under the contract.' },
+      { type: 'p', text: 'Contract management is the discipline of handling a contract through its whole life: negotiation, drafting and execution, documentation, compliance, tracking, renewal or closure, relationships, changes in scope and action on breach. The rest of this chapter follows that lifecycle.' },
+      { type: 'example', text: 'A manufacturer’s supply contract with a distributor is formed and interpreted under the Contract Act and the Sale of Goods Act; its arbitration clause is governed by the Arbitration Act; if the distributor refuses to return demonstration equipment, the manufacturer may sue for recovery of specific movable property under the Specific Relief Act; and the agreement must be duly stamped to be admissible in evidence.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t04', title: 'Negotiating with vendors: preparation and leverage',
+    key: 'Good vendor negotiation starts with a plan (what you can afford, your rights, cancellation and late-payment terms), clear and proactive communication through a single point of contact, research on prices and the vendor’s cost of losing a customer, learning from the vendor, selling your business to it, and competing quotes.',
+    body: [
+      { type: 'p', text: 'Negotiation helps a business every day, with vendors, landlords, employees and clients. With vendors it helps each side understand the other’s needs and produce a contract that benefits both. Interest, length of contract and payment terms are all negotiable, with new suppliers and existing ones.' },
+      { type: 'list', items: [
+        'Make a plan: before approaching the vendor, decide what you will ask. Know what you can afford now. Review your rights under the existing contract, including cancellation clauses, penalties and late-payment fees, and take legal advice before seeking renegotiation.',
+        'Build a foundation of communication: commit to the conversation, meet in person where possible, respond in time and keep a single point of contact. A vendor that sends mass e-mails about prices is unlikely to negotiate; look for vendors with a personal touch.',
+        'Be proactive: early communication is welcome; an emergency call is not. Explore renegotiation and deadline extensions before stopping payment or cancelling.',
+        'Research pricing: understand market prices, fluctuations and variations in quality, since vendors justify higher prices by better quality. Keeping a customer is cheaper for a vendor than finding a new one, which is leverage.',
+        'Learn from them: treat vendors as the industry experts they are; understanding their issues earns their respect and shows you are a long-term partner.',
+        'Sell the vendor: show how you can help the vendor meet its goals and sales, through your reach, your sales team or promotion in your operations.',
+        'Get quotes: even with a preferred vendor, obtain competing offers, including for different quantities or tiers, and consider doing steps such as transport or packaging yourself.'
+      ] },
+      { type: 'example', text: 'A hospital chain renewing its linen-laundry contract first checks the current contract (90-day termination notice, 2% monthly late fee), benchmarks three competitors at ₹14–₹16 a kilogram against its current ₹18, and shows the incumbent that adding its two new hospitals would raise volume by 40%. It opens negotiations three months before renewal, not after a missed payment.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t05', title: 'Negotiating with vendors: tactics and relationship',
+    key: 'If price will not move, negotiate other terms; check the vendor’s references and what others pay; offer a deposit for a better price; be patient with a Plan B and never take the first offer; treat the vendor as a long-term partner; build trust by paying on time; and frame proposals as win-win.',
+    body: [
+      { type: 'list', items: [
+        'Try a different angle: a vendor unable to cut price may move on down payment, interest, repayment terms and length, bulk discounts or other factors.',
+        'Talk to customers: ask for client references and speak to them, both to test reliability and to learn what prices and payment terms they get.',
+        'Lead with a deposit: the vendor carries the risk and above all wants to be paid. A large deposit or down payment gives it confidence and can secure a better price.',
+        'Be patient: the party who wants the deal least usually wins, because the one who wants it most bends. Have a Plan B and Plan C, remember you can walk away, do not take the first offer, and leave time for negotiation.',
+        'Be partners: a successful vendor relationship is a partnership, not order fulfilment. Find ways to save the vendor time or money, offer mutual benefits, and know when to let the vendor “win” for now.',
+        'Start strong: vendors will not negotiate with a client who misses deadlines or pays late. Pay in full and on time, communicate promptly and be the client they want to keep.',
+        'Find a win-win: show how better terms benefit the vendor too, for instance that more cash flexibility lets you increase order volume, or that you will refer peers to an easy-to-work-with vendor.'
+      ] },
+      { type: 'p', text: 'Whatever is agreed must then be written into the contract precisely. A concession that exists only in a meeting or an e-mail thread is hard to enforce; the price schedule, payment terms, discounts, deposit and any most-favoured-customer promise should appear in the signed document or a signed addendum.' },
+      { type: 'example', text: 'A packaging supplier refuses to cut its ₹22 per unit price. The buyer instead negotiates 60-day credit in place of 30, a 3% discount above 50,000 units a quarter and free delivery, offering a 20% advance on the first order. The net cost falls by about 6%, and each term is recorded in the price schedule annexed to the supply agreement.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t06', title: 'Essentials of a valid contract',
+    key: 'A valid contract needs two parties, an offer and acceptance on the same thing in the same sense, intention to create legal relations, free consent, parties competent to contract (major, of sound mind, not disqualified), lawful consideration and object, certainty of meaning, possibility of performance, required legal formalities, and must not be expressly declared void.',
+    body: [
+      { type: 'p', text: 'Section 10 of the Indian Contract Act, 1872 provides that all agreements are contracts if they are made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object, and are not expressly declared to be void. Drafting begins by making sure each essential is present.' },
+      { type: 'list', items: [
+        'Two parties: an offeror and an offeree; a person cannot contract with himself.',
+        'Agreement: offer and acceptance, the parties agreeing on the same thing in the same sense (consensus ad idem).',
+        'Intention to create legal relations: the parties must intend the agreement to be legally binding.',
+        'Free consent: not caused by coercion, undue influence, fraud, misrepresentation or mistake (ss.13–22).',
+        'Competency of parties: age of majority (18 years), sound mind and not disqualified by law (s.11).',
+        'Lawful consideration and lawful object: not forbidden by law, not defeating any law, not fraudulent, not injurious to person or property, not immoral or against public policy (s.23).',
+        'Certainty of meaning: the terms must be clear and specific, not vague (s.29).',
+        'Possibility of performance: an agreement to do an impossible act is void (s.56).',
+        'Legal formalities: writing, stamping, registration or attestation where the law requires them.',
+        'Not expressly declared void: for example agreements in restraint of marriage, trade or legal proceedings, and wagering agreements (ss.26–30).'
+      ] },
+      { type: 'example', text: 'A 17-year-old signs a two-year influencer agreement with a brand. Under section 11 a minor is not competent to contract, and the Privy Council held in Mohori Bibee v. Dharmodas Ghose (1903) that a minor’s agreement is void. The brand should contract with the parent or guardian on the minor’s behalf, within the limits of guardianship law, and not with the minor.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t07', title: 'What a good contract contains',
+    key: 'A good contract is understandable and unambiguous, captures each party’s obligations clearly and so reduces breach, and states the objectives, scope of work, any specific purpose, consideration and payment terms, indemnities, limits of liability and grounds of termination, together with jurisdiction, governing law and arbitration.',
+    body: [
+      { type: 'p', text: 'Contracts matter because they bind the parties legally: any breach can be redressed and the damages quantified. Beyond that basic feature, a good contract strengthens the relationship. It is understandable and unambiguous; contracts that state their terms clearly are preferred over those that do not.' },
+      { type: 'p', text: 'Contracts are collaborative and relational by nature. Stating the important clauses clearly creates transparency and better communication. Convoluted language and imprecise terms cause confusion. A well-drafted contract captures each party’s obligations clearly, so a party that tries to back out is plainly in breach, which itself reduces the likelihood of breach. It states every detail and the extent to which the parties are bound; if a party breaches, the other can go to court.' },
+      { type: 'h', text: 'A contract states' },
+      { type: 'list', items: [
+        'The goals or objectives the parties intend to achieve through the transaction.',
+        'The scope of work each party is to perform.',
+        'For a specific purpose, a description of that purpose.',
+        'The consideration and the terms of payment.',
+        'The indemnities each party gives the other.',
+        'The limit of each party’s liability to the other and to third parties.',
+        'The grounds on which the contract may be terminated.'
+      ] },
+      { type: 'p', text: 'In addition, a good contract captures the legal essentials, such as jurisdiction, governing law and arbitration, so that it is enforceable according to its object and intent.' },
+      { type: 'example', text: 'Two IT-services contracts each say the vendor will “maintain the client’s systems”. One stops there. The other defines the systems in a schedule, sets 99.5% monthly uptime, a four-hour response time for critical incidents, a service credit of 5% of the monthly fee for each 0.5% shortfall, caps total liability at twelve months’ fees, and allows termination on three consecutive months of shortfall. Only the second tells the parties, and a court, what was agreed.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t08', title: 'General conditions of a commercial contract',
+    key: 'General conditions found in most contracts include parties’ status, definitions, interpretation, scope of work, representations and warranties, term and renewal, fees and taxes, payment method, commencement date, rights and obligations, termination, withdrawal, disclaimer of warranty, indemnity, limitation of liability, confidentiality, force majeure, jurisdiction, dispute resolution, damages, and entire-agreement and precedence clauses.',
+    body: [
+      { type: 'p', text: 'It is the terms and conditions that make a contract a good contract. Capturing the general and specific terms clearly makes the agreement enforceable and minimises the risk of dispute. The general conditions include:' },
+      { type: 'list', items: [
+        'Legal status of the parties: their legal nature and nomenclature (company, LLP, firm, individual).',
+        'Definitions: the meaning of every important capitalised term.',
+        'Interpretation: general rules of reading, such as the masculine including the feminine and the singular the plural.',
+        'Object or scope of work or services: what the contract is for.',
+        'Representations and warranties: facts each party represents, forming the basis on which the others act.',
+        'Contractual period: the term, and conditions for renewal.',
+        'Fees and taxes: the agreed consideration for the scope of work, and who bears taxes.',
+        'Payment method: how and when fees are paid.',
+        'Commencement date: when rights and obligations take effect.',
+        'Rights and obligations of each party.',
+        'Termination: the process for early termination and the events allowing either party to terminate.',
+        'Right of withdrawal: from particular obligations.',
+        'Disclaimer of warranty: warranties the parties expressly exclude.',
+        'Indemnification: each party’s duty to indemnify, hold harmless and defend the other, at its own expense, against suits, claims, demands and liabilities arising from its acts or omissions.',
+        'Limitation of liability: caps on each party’s liability under indemnities and otherwise.',
+        'Confidentiality: a strict prohibition on disclosing information exchanged, especially where valuable intellectual property is involved.',
+        'Force majeure: performance excused for events beyond a party’s control, such as earthquakes, floods, acts of God or terrorist attacks, so that non-performance is not a breach.',
+        'Jurisdiction and governing law: which State’s or country’s courts and laws apply, essential in cross-border dealings.',
+        'Dispute resolution: increasingly arbitration, usually quicker and cheaper than litigation.',
+        'Damages: commonly a liquidated damages clause, a fixed sum payable on failure to perform.',
+        'Entire contract and precedence: the document is the whole agreement, and the order of precedence among its parts in case of inconsistency.'
+      ] },
+      { type: 'draft', title: 'Model general clauses', lines: [
+        "Force Majeure. [[Neither Party shall be liable for any failure or delay in performing its obligations (other than payment obligations) to the extent caused by an event beyond its reasonable control, including flood, earthquake, fire, epidemic, war, terrorism, riot or governmental action (“Force Majeure Event”), provided it notifies the other Party in writing within {{7}} days of the event, uses reasonable efforts to mitigate its effect, and resumes performance as soon as practicable. If a Force Majeure Event continues for more than {{60}} days, either Party may terminate this Agreement by written notice.]]",
+        "Liquidated Damages. [[If the Supplier fails to deliver any Goods by the Delivery Date, it shall pay the Buyer, as liquidated damages and not as a penalty, {{0.5}}% of the price of the delayed Goods for each week of delay, subject to a maximum of {{10}}% of that price. The Parties agree that this sum is a genuine pre-estimate of the loss likely to be suffered.]]",
+        "Entire Agreement and Precedence. [[This Agreement, with its Schedules, constitutes the entire agreement between the Parties and supersedes all prior discussions and understandings. In case of inconsistency, the following order of precedence shall apply: (a) the Special Conditions; (b) the General Conditions; (c) the Scope of Work; (d) the other Schedules.]]",
+        "Documentation and Correspondence. [[All documentation and correspondence to be delivered between the Parties pursuant to this Agreement shall be in the English language.]]"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-08-t09', title: 'Special conditions and execution of contracts',
+    key: 'Special conditions depend on the nature of the contract (sub-contracting, assignment, additional scope, ADR, data deletion, privileges and immunities, tax exemption, choice of law); a contract is executed when all parties sign it, after which it is binding, its language cannot be changed except by a formal amendment, and an unexecuted or ambiguous contract risks being unenforceable.',
+    body: [
+      { type: 'h', text: 'Special conditions' },
+      { type: 'p', text: 'Special conditions are special to the nature of the contract and cannot be common to all contracts. Examples:' },
+      { type: 'list', items: [
+        'Sub-contracting: whether, and with whose consent, work may be sub-contracted, and the main contractor’s continuing liability.',
+        'Assignment: whether rights or obligations may be transferred.',
+        'Additional scope of work: how extra work is ordered and priced.',
+        'Alternative dispute resolution: mediation or conciliation before arbitration.',
+        'Data deletion or purging: return or destruction of data at the end of the contract.',
+        'Privileges and immunities: typically where an international organisation is a party.',
+        'Tax exemption: certificates and conditions for exemption.',
+        'Choice of law.'
+      ] },
+      { type: 'h', text: 'Execution' },
+      { type: 'p', text: 'Contract execution is the event in which all appropriate parties sign the contract and it becomes legally binding. In a contract management system, an internal user records the execution and attaches a scanned signed copy. An executed contract has passed the signature stage and been approved by all parties; each party is now responsible for performing its obligations.' },
+      { type: 'list', items: [
+        'Ambiguity: execution should follow only once the language is clear to all parties. Unclear terms invite litigation, may make the agreement unenforceable, and frustrate business partners or cause costly delay.',
+        'Unenforceability: an unfinalised contract is ineffective and cannot be enforced in court; all the work of negotiation is lost and litigation may follow.',
+        'Finality: after execution, the contract language cannot be changed except by an amendment signed by the parties.'
+      ] },
+      { type: 'p', text: 'Proper execution in India also means: signature by persons duly authorised (a Board resolution or power of attorney for a company); stamping before or at execution according to the State stamp law, since an unstamped instrument is not admissible in evidence until duty and penalty are paid; registration where required; and, for electronic contracts, a valid electronic signature or acceptance under the Information Technology Act, 2000.' },
+      { type: 'example', text: 'A company’s purchase head signs a ₹40 crore equipment contract by e-signature without a Board resolution or delegation covering contracts of that value. The supplier later finds that the company disputes his authority. A clean execution would have attached the authorising resolution, stamped the agreement and recorded the signed copy in the contract repository.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t10', title: 'Contract documents and correspondence',
+    key: 'A contract usually comprises several documents: the contract agreement, scope of work, addendum (part of the original contract, unlike an amendment, which modifies a signed one), general and special conditions, bill of quantities, schedule, budget, drawings and specifications, insurance and bonding requirements, and technical specifications.',
+    body: [
+      { type: 'p', text: 'Most well-drafted contracts contain a clause requiring all documentation and correspondence between the parties to be in English. The clause itself shows how much documentation a contract generates, and every document and letter may be vital to it. A contract document is a legally binding agreement that captures the terms of the relationship and sets out each party’s rights and obligations. The documents needed vary with the project. The common ones are:' },
+      { type: 'list', items: [
+        'Contract agreement: defines the agreement between client and contractor, names the parties and their responsibilities; the core document to which the others attach or refer. A standard form may be used.',
+        'Scope of work: the specific work to be done, how, with timelines and milestones.',
+        'Addendum: attached to and executed with the original contract, so it forms part of it from the start; it contains requirements not fully spelled out in the main contract. It must not be confused with an amendment (modification), which changes an already signed contract.',
+        'General conditions: the general terms and the framework of rights and obligations, answering “how” questions: how change orders are submitted, how payment applications are processed, how disputes are resolved. In construction they also cover utilities, vehicles, organisation, mobilisation and demobilisation, overheads and bonuses.',
+        'Special conditions: specific requirements for the work, usually modifying or adding to the general conditions, for individual tasks or the whole project.',
+        'Bill of quantities: used in tendering; lists all work items so bidders can price them, with quantity and rate for each; after award it is attached to the contract.',
+        'Schedule: site delivery date, start and finish milestones, duration, tasks grouped by work-breakdown structure (civil, electrical, mechanical).',
+        'Budget: estimated costs of materials, labour, overheads and other items.',
+        'Drawings and specifications: materials, dimensions, tolerances and other details, especially in construction.',
+        'Insurance requirements: policies to be in place before work starts, such as general liability or workers’ compensation insurance.',
+        'Bonding or guarantee requirements: performance or payment bonds (in India, usually bank guarantees) protecting the owner if the contractor fails to perform.',
+        'Technical specifications: materials, workmanship and equipment, describing the end product; they should be clear before tendering, with deviation limits fixed for each task.'
+      ] },
+      { type: 'example', text: 'A metro station contract consists of the agreement, General Conditions of Contract, Special Conditions, the employer’s requirements and technical specifications, drawings, a priced bill of quantities, the programme, and forms of performance bank guarantee and insurance. The precedence clause says which prevails when the drawings and the bill of quantities disagree about the number of escalators.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t11', title: 'Maintaining contract documents',
+    key: 'Maintaining contract documents means keeping accurate, organised records of contracts and all communications and amendments, manually or in an electronic document management system; document management only stores and retrieves, while contract management also covers negotiation, risk and compliance, and the two work best together.',
+    body: [
+      { type: 'p', text: 'Anyone who has hunted for a single document in a sea of paperwork knows why document management matters. For contracts it is more complex, and equally important, because well-kept records are what let a party realise and enforce its contractual rights.' },
+      { type: 'p', text: 'Maintenance of contract documents means creating and maintaining accurate records of all communications and correspondence with the contracting parties. It may also involve monitoring compliance with the terms and tracking changes and amendments. Document management itself is the process of sourcing, organising, storing and analysing documents: scanned documents, electronic files or physical paper.' },
+      { type: 'list', items: [
+        'Manual document management system: controlled by people, such as a physical filing system, or an online system into which employees enter data.',
+        'Electronic document management system (EDMS): controlled by computers, such as an online system accessed remotely or an offline system from which files are downloaded.'
+      ] },
+      { type: 'h', text: 'Document management and contract management' },
+      { type: 'list', items: [
+        'Scope: document management arranges and stores documents for tracking and retrieval; contract management also includes negotiation, risk management and compliance.',
+        'Process: document management organises and stores; contract management negotiates, drafts, executes and manages contracts.',
+        'Benefit: document management helps find documents quickly; contract management helps a business meet its contractual obligations.',
+        'Breadth: document management is a narrower solution; contract management is comprehensive.'
+      ] },
+      { type: 'p', text: 'The two are complementary: together they improve the efficiency of the business and its contracts.' },
+      { type: 'example', text: 'A dispute arises over whether a supplier agreed by e-mail to waive a price escalation. The company with an EDMS retrieves the signed contract, the addendum and the e-mail chain in minutes; the company with documents scattered across inboxes and filing cabinets may be unable to prove the waiver at all.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t12', title: 'Compliance with laws',
+    key: 'No contract can oust the application of law, and parties must comply with laws whether or not the contract says so; a compliance-with-laws clause makes that obligation contractual, so a violation of law becomes a breach of contract giving the other party rights to suspend, terminate and claim damages.',
+    body: [
+      { type: 'p', text: 'It is settled that no contract between parties can oust the application of law. Every contract is subject to the applicable laws, and the parties must comply with the laws applicable to them and to the transaction. Almost every contract contains a clause confirming this. In a technology agreement it may read:' },
+      { type: 'draft', title: 'Compliance with laws clause (technology agreement)', lines: [
+        "Compliance with Laws. [[Each Party will comply with all applicable Laws and the Operating Regulations, governmental requirements and industry standards, including those with respect to privacy, data protection, portability or accountability, applicable to such Party or its personnel with respect to the Software, the Services and the performance of its obligations under this Agreement; provided that the Service Provider will have no obligation to comply with any Operating Regulations unless they are disclosed to it.]]",
+        "[[Neither Party will, nor permit any third party to, export, re-export or release, directly or indirectly, any Controlled Technology to any country or jurisdiction to which such export, re-export or release (a) is prohibited by applicable Law, or (b) requires prior undertakings, export licences or other governmental approvals, without first completing them.]]"
+      ] },
+      { type: 'p', text: 'Such clauses require one or more parties to comply with applicable law in performing the agreement; they may cover national, state and local laws. The parties already have a legal duty to comply with the law whether or not the contract says so. The clause adds something important: it makes compliance a contractual obligation, so a violation of law becomes a breach of contract, which can give the non-breaching party the right to suspend or terminate the agreement and to seek damages and equitable relief.' },
+      { type: 'list', items: [
+        'Name the key laws for the transaction where possible: for example the Digital Personal Data Protection Act, 2023, the Prevention of Corruption Act, 1988, FEMA, labour laws for deployed personnel, and sector regulations.',
+        'Add a duty to maintain licences and permits, to notify the other party of any non-compliance, and to indemnify for penalties caused by its breach.',
+        'Make material non-compliance a termination event.'
+      ] },
+      { type: 'example', text: 'A manpower contractor fails to deposit PF contributions for workers deployed at a client’s factory. Under labour law, the principal employer may be liable to pay them. A compliance clause with an indemnity and a right to deduct the dues from the contractor’s invoices lets the client recover what it pays and terminate for breach.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t13', title: 'Tracking contracts: lifecycle, renewal, extension and closure',
+    key: 'Contracts pass through request and draft, review and negotiation, approval and execution, storage, performance, reporting, amendment, and extension, renewal or closure; tracking them well means knowing where every contract is, recording key data (deliverables, end dates, opt-out windows, notice periods, risky clauses, compliance, performance), acting ahead of deadlines, informing stakeholders and using contract management software.',
+    body: [
+      { type: 'p', text: 'Contract tracking lets stakeholders in the contract lifecycle, particularly legal and compliance, know whether a contract is alive without searching several systems. The lifecycle stages are:' },
+      { type: 'list', items: [
+        'Request and draft: the parties decide to contract and one offers the first draft.',
+        'Review and negotiation: a lawyer or business professional identifies risks; the parties negotiate acceptable terms.',
+        'Approval and execution: both approve the wording and sign by their chosen method.',
+        'Storage: each party stores the signed contract securely but accessibly.',
+        'Performance: each performs and monitors the other over months or years, often needing to find and review provisions quickly.',
+        'Reporting and analytics: contract data is collected, filtered and analysed.',
+        'Amendments: addenda are negotiated and joinders add new parties.',
+        'Extension, expiry (closure) and renewal: at the end the parties renew, negotiate a new contract or terminate.'
+      ] },
+      { type: 'h', text: 'Golden rules for tracking' },
+      { type: 'list', items: [
+        'Know where your contracts are: one repository, whether a cabinet, shared drive or software, organised so any agreement can be found quickly.',
+        'Decide what to track: deliverables and obligations, end dates, opt-out or renegotiation windows, termination notice requirements, high-risk clauses, compliance requirements and contract performance.',
+        'Be proactive, not reactive: review critical agreements regularly and know end dates weeks or months ahead, so there is time to decide whether to renew, renegotiate or terminate.',
+        'Keep stakeholders informed: share approaching deadlines and also performance, since every buy-side or sell-side contract has a financial impact.',
+        'Use contract management software: a central repository, custom reports sent automatically, and alerts for upcoming dates.'
+      ] },
+      { type: 'example', text: 'A software licence auto-renews for three years unless notice is given 90 days before expiry on 31 March. Without tracking, the company notices on 15 March and is locked in at a 12% higher fee. With an alert set for 1 December, the business owner, finance and legal review usage, negotiate a lower tier, and serve notice on time.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t14', title: 'Building relationships with vendors and clients',
+    key: 'Business relationships are two-way: choose suppliers whose values match yours, understand and follow their processes, be a good customer who pays on time, keep regular contact, give calm and timely feedback that lets the supplier help solve problems, and reward good service with loyalty.',
+    body: [
+      { type: 'p', text: 'A business relationship is a two-way street in which neither side holds all the power. It needs commitment and maturity from both, an understanding of each other’s perspectives and of how each benefits, open and honest communication, and the ability to hold difficult conversations. A strong supplier relationship improves service to customers and lowers stress.' },
+      { type: 'list', items: [
+        'Choose suppliers that share your values: if service matters to you, choose suppliers for whom it matters too. Their warranties and return policies should match yours. Consider ethics, positioning and reputation.',
+        'Understand suppliers’ needs: respect their processes and timelines, and supply promptly what they need, such as insurance certificates, business information and purchase order numbers.',
+        'Be a great customer: pay on time and keep records in order. Goodwill banked now helps when you need a favour later.',
+        'Maintain regular communication: meet periodically, reflect on what works and what can improve, and invite feedback both ways.',
+        'Give timely feedback: do not shout when something goes wrong; be calm and direct, raise problems quickly and professionally, and let the supplier be part of the solution.',
+        'Reward good service with loyalty: continue doing business with suppliers who do right by you.'
+      ] },
+      { type: 'p', text: 'The contract supports the relationship: governance clauses providing for periodic review meetings, named relationship managers, escalation matrices and a structured process for service credits let problems be raised early and resolved without dispute.' },
+      { type: 'example', text: 'A food-delivery platform holds quarterly reviews with its top restaurant partners under its partner agreement, sharing order data and complaint trends. When packaging leaks rise, it raises the issue in the review, funds a trial of sealed containers, and the partner fixes the problem without any notice of breach.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t15', title: 'Work outside the scope: modifications and quantum meruit',
+    key: 'A change in scope or price is a contract modification; where scope changes without an agreed price (an unpriced change order) the price must be estimated and the contract should provide a mechanism; under s.70 a party who lawfully does work non-gratuitously that the other enjoys may claim quantum meruit, but not where the contract fixes the price for that work.',
+    body: [
+      { type: 'p', text: 'A change to an existing contract is a modification. It may change the scope, the price or both, and exists when the parties approve it in writing, orally or by customary business practice. Where the parties agree a change in scope but not the corresponding price (an unpriced change order), the price change must be estimated, considering all facts, including experience of similar modifications, to judge whether the price will be approved.' },
+      { type: 'example', text: 'A contractor building a warehouse discovers environmental contamination that must be remediated before construction. The customer approves the remediation, the price to be agreed later. The contractor completes it and invoices ₹16 crore, being cost plus a margin consistent with the project. This is an unpriced change order: the scope changed by agreement; the price must now be settled.' },
+      { type: 'h', text: 'Quantum meruit (s.70)' },
+      { type: 'p', text: 'Quantum meruit (“as much as he has earned”) compensation is awarded for services rendered where payment is not fixed by the contract. It arises outside the contract: where there is no contract, or the contract does not cover the situation, and the work was done in circumstances entitling the contractor to reasonable remuneration. Indian courts allow it under section 70 of the Indian Contract Act, 1872, on three conditions:' },
+      { type: 'list', items: [
+        'The claimant lawfully does something for, or delivers something to, another person.',
+        'The claimant does not intend to act gratuitously.',
+        'The other person enjoys the benefit of the thing done or delivered.'
+      ] },
+      { type: 'p', text: 'The compensation rests on equity, often described as restitution for quasi-contract. Where the employer has taken the benefit of construction work, he must compensate the contractor unless it is shown the work was meant to be free. The claimant must prove the facts.' },
+      { type: 'caselaw', text: 'Alopi Parshad & Sons Ltd. v. Union of India (SC, 1960): quantum meruit is awarded for work done where the price is not fixed by contract; it cannot be awarded where the contract provides the consideration, and an express stipulation cannot be displaced by assuming it is unreasonable.', ref: 'cl-01' },
+      { type: 'list', items: [
+        'Satyanarayan Construction Co. v. Union of India: additional payment refused for work already priced in the contract, even though the contractor’s cost almost doubled.',
+        'Mulamchand v. State of M.P.: a claim under section 70 rests not on an existing contract but on a different, quasi-contractual obligation.'
+      ] },
+      { type: 'draft', title: 'Variation (change order) clause', lines: [
+        "Variations. [[No work outside the Scope of Work shall be performed or paid for unless instructed by a written Variation Order signed by the Employer’s authorised representative. Each Variation Order shall state the change in scope, the adjustment to the Contract Price and to the Completion Date. Where the price cannot be agreed before the work is required, the Contractor shall proceed and the price shall be determined on the basis of the rates in the Bill of Quantities, or where none apply, on reasonable cost plus {{10}}% for overheads and profit.]]"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-08-t16', title: 'Breach: compensation under section 73',
+    key: 'Under s.73 the injured party recovers loss that arose naturally in the usual course of things from the breach, or that the parties knew when contracting was likely to result (Hadley v. Baxendale), but not remote or indirect loss; the means of remedying the breach must be considered (mitigation), only a party ready to perform may claim, and interest is payable only by contract, usage or statute.',
+    body: [
+      { type: 'p', text: 'Chapter VI (sections 73 to 75) of the Indian Contract Act, 1872 deals with the consequences of breach. When a contract has been broken, the party who suffers by the breach is entitled to receive, from the party in breach, compensation for any loss or damage caused, which naturally arose in the usual course of things from the breach, or which the parties knew, when they made the contract, to be likely to result from it.' },
+      { type: 'list', items: [
+        'No compensation is given for any remote and indirect loss or damage sustained by reason of the breach.',
+        'Where an obligation resembling those created by contract has been incurred and not discharged, any person affected is entitled to the same compensation as if the defaulter had contracted to discharge it and broken the contract.',
+        'In estimating the loss, the means that existed of remedying the inconvenience caused by the non-performance must be taken into account (mitigation): M. Lachia Setty & Sons Ltd. v. Coffee Board, AIR 1981 SC 162.'
+      ] },
+      { type: 'caselaw', text: 'Hadley v. Baxendale (1854) 9 Ex 341: damages are those arising naturally in the usual course of things from the breach, or such as may reasonably be supposed to have been in the contemplation of both parties when they made the contract as the probable result of breach. Section 73 embodies this rule.', ref: 'cl-02' },
+      { type: 'caselaw', text: 'Madras Railway Co. v. Govinda (1898) 21 Mad 172: a tailor’s goods sent for a festival arrived late, but he had not told the railway of the special purpose; his lost festival profits were too remote to be recovered.', ref: 'cl-03' },
+      { type: 'h', text: 'Who may claim' },
+      { type: 'list', items: [
+        'Only a party who has performed, or is willing to perform, his own obligations. Sections 73 and 74 benefit the party willing to perform, not the defaulter, who cannot be better off because of his own default. A stranger to the contract cannot claim.',
+        'Loss to a third party: where it was contemplated that breach would cause loss to an identified or identifiable stranger rather than to the contracting party, the party not in default may recover substantial damages for that loss (Alfred McAlpine Construction Ltd. v. Panatown Ltd., 2001).',
+        'Interest: refused unless claimed under the contract, by usage or custom, or under substantive law (Mahavir Prasad Rungta v. Durga Datt, AIR 1961 SC 990). Today interest is also commonly awarded by courts under section 34 of the Code of Civil Procedure, 1908 and by arbitral tribunals under section 31(7) of the Arbitration Act.'
+      ] },
+      { type: 'p', text: 'The aim of damages is to put the injured party in the position it would have been in had the contract been performed; damages must be commensurate with the loss. When one party breaks the contract, the primary obligations end and a new obligation to pay damages arises.' },
+      { type: 'example', text: 'A spare part for a factory’s only kiln is delivered ten days late. The buyer had written in the purchase order that the kiln was idle and every day cost about ₹4 lakh in lost production. Because the supplier knew this when contracting, the lost profits are within the second limb of Hadley v. Baxendale and recoverable, less whatever the buyer could reasonably have saved, for instance by hiring a substitute part.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t17', title: 'Liquidated damages, penalties and rescission (sections 74 and 75)',
+    key: 'Where the contract names a sum payable on breach, or any other penalty stipulation, the injured party recovers reasonable compensation not exceeding that sum, whether or not actual loss is proved (s.74); Indian law treats liquidated damages and penalties alike as a ceiling (Fateh Chand), and a party who rightfully rescinds is entitled to compensation for loss from non-fulfilment (s.75).',
+    body: [
+      { type: 'p', text: 'Parties may agree at the time of contracting that on breach the defaulter shall pay a stipulated sum, or that money paid by him shall be forfeited. A sum that is a genuine pre-estimate of the damage likely to flow from breach is called liquidated damages; a sum that is not a genuine pre-estimate but is meant to secure performance, deterrent in nature, is a penalty.' },
+      { type: 'section', act: 'Indian Contract Act, 1872', sec: '74', name: 'Compensation for breach of contract where penalty stipulated for', text: 'When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for.' },
+      { type: 'caselaw', text: 'Fateh Chand v. Balkrishna Das (1964) 1 SCR 515: section 74 covers both a sum named and any other penalty stipulation; Indian law cuts across the English distinction, and the court awards reasonable compensation up to the stipulated sum.', ref: 'cl-04' },
+      { type: 'h', text: 'Must loss be proved?' },
+      { type: 'p', text: 'The module states both that liquidated damages are payable without proof of loss and that loss must be proved. The settled position reconciles the two: under ONGC v. Saw Pipes (2003) and Kailash Nath Associates v. DDA (2015), where the stipulated sum is a genuine pre-estimate and loss is difficult or impossible to prove, it may be awarded as reasonable compensation without proof of actual loss; but where loss is capable of proof, it must be proved, and the court never awards more than the sum named. Where no loss at all results from the breach, nothing is recoverable.' },
+      { type: 'section', act: 'Indian Contract Act, 1872', sec: '75', name: 'Party rightfully rescinding contract entitled to compensation', text: 'A person who rightly rescinds a contract is entitled to compensation for any damage which he has sustained through the non-fulfilment of the contract.' },
+      { type: 'p', text: 'A party may rescind in the circumstances of sections 39 (refusal to perform wholly), 53 (prevention of performance), 55 (failure to perform at a fixed time where time is of the essence), and 64 and 65 (voidable and void agreements). A claim under section 75 lies where the right to repudiate has been exercised under those provisions (Mirza Javed Murtaza v. U.P. Financial Corporation, AIR 1983 All 235).' },
+      { type: 'example', text: 'A construction contract provides liquidated damages of ₹1 lakh a day for delay, capped at ₹1 crore. Completion is 60 days late. If the owner shows lost rent of ₹45 lakh, it recovers ₹45 lakh, not ₹60 lakh. If the loss is genuinely hard to quantify, say loss of reputation from a delayed hospital opening, the court may award the stipulated amount as reasonable compensation, still capped at ₹60 lakh for the 60 days.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t18', title: 'Specific performance',
+    key: 'Since the 2018 amendment, specific performance of a contract is no longer discretionary: courts shall enforce it, subject to ss.11(2), 14 and 16, and the old tests (no standard for ascertaining damage, money not adequate relief) and presumptions have been removed; s.14 now bars only contracts with substituted performance, continuous supervised duties, personal-qualification contracts and determinable contracts.',
+    body: [
+      { type: 'p', text: 'Specific performance compels a party to do what he promised rather than pay damages. The module describes the position before the Specific Relief (Amendment) Act, 2018, which came into force on 1 October 2018. Both are set out here because the old cases still explain why some contracts are specifically enforced.' },
+      { type: 'h', text: 'The position before 2018 (as in the module)' },
+      { type: 'list', items: [
+        'Specific performance could be granted where there was no standard for ascertaining the actual damage, such as art, antiques or a family idol of special value (Duke of Somerset v. Cookson), or ores not being ordinary articles of commerce (Vijaya Minerals v. Bikash, AIR 1996 Cal 67).',
+        'Or where money would not afford adequate relief. It was presumed that breach of a contract to transfer immovable property could not be adequately compensated in money, while breach of a contract to transfer movable property could, unless the property was not an ordinary article of commerce, was of special value or not easily obtainable, or was held by the defendant as agent or trustee.',
+        'Shares freely available in the market would not be specifically enforced; shares not readily available, such as those of a private company, would (Bank of India v. Chinoy).',
+        'Contracts to execute a mortgage or give security for a loan (the lender being willing to advance the whole loan), to buy debentures, to execute a formal partnership deed, to buy a partner’s share, and building contracts meeting three conditions (work precisely described; plaintiff’s substantial interest not compensable in money; defendant in possession of the land).',
+        'Specific performance was an equitable remedy in the court’s discretion.'
+      ] },
+      { type: 'caselaw', text: 'Bank of India v. Chinoy (Privy Council): specific performance of a contract to sell shares is refused where the shares are freely available in the market, and may be granted where they are not, as with shares of a private company.', ref: 'cl-05' },
+      { type: 'h', text: 'The position now' },
+      { type: 'section', act: 'Specific Relief Act, 1963', sec: '10', name: 'Specific performance in respect of contracts', text: 'The specific performance of a contract shall be enforced by the court subject to the provisions contained in sub-section (2) of section 11, section 14 and section 16.' },
+      { type: 'list', items: [
+        'Section 14 (contracts not specifically enforceable): where the party has obtained substituted performance under section 20; a contract involving a continuous duty the court cannot supervise; a contract so dependent on the personal qualifications of the parties that the court cannot enforce its material terms; and a contract which is in its nature determinable.',
+        'Section 16 (personal bars): a person who would not be entitled to compensation, who has become incapable of performing or violates an essential term, or who has not performed or been ready and willing to perform his own essential terms.',
+        'Section 20 (substituted performance): on breach, the injured party may, after 30 days’ written notice, have the contract performed by a third party or his own agency and recover the costs from the defaulter.',
+        'The court’s discretion under the old section 20 and the presumptions in the old section 10 are gone; the inadequacy of damages is no longer a condition.'
+      ] },
+      { type: 'example', text: 'A developer agrees to sell a flat and then refuses because prices have risen. Before 2018 the buyer relied on the presumption that money was inadequate for immovable property and the court’s discretion. Now, if the buyer has been ready and willing to pay and none of the bars in sections 14 or 16 applies, the court shall decree specific performance.' }
+    ]
+  },
+  {
+    id: 'drafting-08-t19', title: 'Injunctions',
+    key: 'An injunction forbids a threatened or continuing wrong or commands restoration of the status quo (mandatory); temporary injunctions are governed by Order XXXIX CPC, perpetual injunctions by ss.38–42 SRA, granted where damages cannot be measured or are inadequate, the defendant is trustee, or to prevent multiplicity of suits; damages may be awarded in addition to or instead of an injunction (s.40) if claimed in the plaint.',
+    body: [
+      { type: 'p', text: 'An injunction is an order of a competent court which: (i) forbids the commission of a threatened wrong; (ii) forbids the continuation of a wrong already begun; or (iii) commands restoration of the status quo. The first two are preventive relief; the third is a mandatory injunction, which rectifies rather than prevents the defendant’s misconduct.' },
+      { type: 'list', items: [
+        'Temporary or interim injunctions (s.37(1) SRA, Order XXXIX CPC): remain in force for a specified time, such as 15 days, or until the next hearing or further orders, and may be granted at any stage of the suit.',
+        'Perpetual or permanent injunctions (ss.37(2), 38–42 SRA): granted by the decree after a full hearing on the merits, permanently restraining the defendant from an act contrary to the plaintiff’s rights.',
+        'Mandatory injunctions (s.39): to prevent breach of an obligation, the court may compel the performance of acts it is capable of enforcing. They may be permanent or temporary, though temporary mandatory injunctions are rare.'
+      ] },
+      { type: 'section', act: 'Specific Relief Act, 1963', sec: '38', name: 'Perpetual injunction when granted', text: 'A perpetual injunction may be granted to prevent the breach of an obligation existing in favour of the plaintiff. Where the defendant invades or threatens to invade the plaintiff’s right to, or enjoyment of, property, the court may grant a perpetual injunction (a) where the defendant is trustee of the property for the plaintiff; (b) where there exists no standard for ascertaining the actual damage caused, or likely to be caused, by the invasion; (c) where the invasion is such that compensation in money would not afford adequate relief; and (d) where the injunction is necessary to prevent a multiplicity of judicial proceedings.' },
+      { type: 'h', text: 'Damages and injunction together' },
+      { type: 'p', text: 'Under section 40, the plaintiff in a suit for a perpetual or mandatory injunction may claim damages either in addition to or in substitution for the injunction, and the court may award them if it thinks fit. The two are not alternatives. But no damages can be awarded unless claimed in the plaint; if they were not, the court shall allow the plaint to be amended at any stage on just terms.' },
+      { type: 'p', text: 'Section 41 lists cases where an injunction cannot be granted, including to restrain the performance of a contract that could not be specifically enforced, where equally efficacious relief is available, and, since 2018, where it would impede or delay an infrastructure project (s.41(ha)). A negative covenant may still be enforced by injunction under section 42 even where the positive part cannot be specifically enforced.' },
+      { type: 'example', text: 'A departing senior employee starts using the employer’s customer database for a rival. The employer sues for a perpetual injunction restraining use of its confidential information, seeks a temporary injunction under Order XXXIX pending trial, asks for a mandatory injunction directing return of all copies, and claims damages under section 40 in the same plaint.' }
+    ]
+  }
+];
+LEARN.drafting['drafting-08'].cases = {
+  'cl-01': { title: 'Alopi Parshad & Sons Ltd. v. Union of India', citation: 'AIR 1960 SC 588', text: 'The appellants were agents of the Government for purchasing ghee for the army during the Second World War, at rates fixed by the agency agreement. When wartime costs rose, they claimed higher rates on the basis of quantum meruit.\n\nThe Supreme Court rejected the claim. Compensation quantum meruit is awarded for work done or services rendered when the price is not fixed by a contract. For work done under a contract that provides the consideration payable, quantum meruit cannot be awarded. Quantum meruit is reasonable compensation awarded on implication of a contract to remunerate; an express stipulation cannot be displaced by assuming it is not reasonable. A contract does not become frustrated merely because performance has become more onerous.\n\nPrinciple: an express price excludes a claim on quantum meruit for the same work.\n\nDrafting lesson: provide expressly for price variation or escalation if the parties want it; the court will not add it.' },
+  'cl-02': { title: 'Hadley v. Baxendale', citation: '(1854) 9 Ex 341', text: 'The plaintiffs’ mill stopped when its crankshaft broke. They engaged the defendant carriers to take the broken shaft to engineers as a pattern for a new one. The carriers delayed delivery, and the mill stayed idle for several more days. The carriers had not been told that the mill could not work without the shaft.\n\nThe Court of Exchequer held that the lost profits were not recoverable. Damages for breach are those that may fairly and reasonably be considered as arising naturally, according to the usual course of things, from the breach, or such as may reasonably be supposed to have been in the contemplation of both parties at the time they made the contract as the probable result of its breach.\n\nPrinciple: the two limbs of remoteness, adopted in section 73 of the Indian Contract Act.\n\nDrafting lesson: a party exposed to special loss should disclose it in the contract; a party that wants to exclude such loss should say so in an exclusion of consequential loss clause.' },
+  'cl-03': { title: 'Madras Railway Co. v. Govinda Rau', citation: '(1898) 21 Mad 172', text: 'A tailor delivered a sewing machine and cloth to the railway for carriage to a town where he planned to do business during a festival. Through the railway’s negligence the goods arrived after the festival. He had given no notice that they were needed by a particular date for a special purpose.\n\nThe Madras High Court held that his claim for the profits he expected to earn at the festival was too remote. The loss did not arise in the usual course of things from the delay, and the special circumstances were not known to the railway when it contracted.\n\nPrinciple: profits from a special purpose are recoverable only if that purpose was communicated when contracting.\n\nDrafting lesson: where time matters for a special purpose, state the purpose and make time of the essence.' },
+  'cl-04': { title: 'Fateh Chand v. Balkrishna Das', citation: '(1964) 1 SCR 515', text: 'Under an agreement to sell a house, the buyer paid ₹1,000 as earnest money and ₹24,000 towards the price, both to be forfeited if he failed to complete. He defaulted, and the seller forfeited the whole ₹25,000.\n\nThe Supreme Court held that section 74 applies both to a sum named as payable on breach and to any other stipulation by way of penalty, including forfeiture of money already paid. The section cuts across the English distinction between liquidated damages and penalty: in every case the court awards reasonable compensation not exceeding the amount named. The ₹1,000 earnest money could be forfeited, but the ₹24,000 part-payment was a penalty, and since no loss was proved it had to be refunded.\n\nPrinciple: a stipulated sum is a ceiling, not an automatic entitlement; earnest money may be forfeited, part-price may not without proof of loss.\n\nDrafting lesson: distinguish clearly between a reasonable earnest deposit and part-payment of the price, and record why any liquidated sum is a genuine pre-estimate of loss.' },
+  'cl-05': { title: 'Bank of India Ltd. v. Jamsetji A.H. Chinoy', citation: 'Privy Council (the module cites AIR 1949 PC 90)', text: 'The plaintiff had agreed to buy shares of the Bank of India from the defendants, and sought specific performance when they failed to transfer them.\n\nThe Privy Council considered when specific performance of a contract for the sale of shares is granted. Where shares are freely available in the market, damages are an adequate remedy because the buyer can purchase equivalent shares and recover the difference in price, so specific performance will not be granted. Where shares are not readily available, as with shares of a private company or a controlling block, damages are inadequate and specific performance may be ordered.\n\nPrinciple: availability in the market decides whether damages are adequate for movable property such as shares.\n\nNote: since the 2018 amendment of the Specific Relief Act, adequacy of damages is no longer a condition for specific performance, but the case still explains the commercial logic and remains relevant where substituted performance is available under section 20.' }
+};
+
+/* ───────────── Chapter 9 · Judicial & Administrative Framework ───────────── */
+LEARN.drafting['drafting-09'] = [
+  {
+    id: 'drafting-09-t01', title: 'Delegated legislation',
+    key: 'The legislature cannot provide every detail, so it delegates the working out of details to the executive, which supplements the law through rules, regulations, bye-laws and notifications made under the parent Act; such delegated legislation cannot touch essential legislative policy and is controlled by Parliament, the courts and procedural safeguards.',
+    body: [
+      { type: 'p', text: 'In a welfare State with many activities, the legislature has the primary duty of making laws, but it cannot work out every detail for complex and varying situations. It must delegate the working out of details to the executive or another agency. The growth of the executive’s legislative powers is one of the most significant developments of modern times. The executive has no general power to make law; it only supplements the law under the authority of the legislature. This supplementary law is called delegated or subordinate legislation. The primary function of the executive remains the administration of the law, while the judiciary administers justice.' },
+      { type: 'p', text: 'Articles 245 and 246 of the Constitution vest legislative power in Parliament and the State legislatures. The Constitution does not prohibit delegation, and the courts have upheld it within limits: the legislature must itself lay down the policy and standards, and may not delegate essential legislative functions, such as deciding matters of principle, imposing a tax on its own authority, or amending the parent Act.' },
+      { type: 'h', text: 'Forms' },
+      { type: 'list', items: [
+        'Rules: made by the Government under an Act, such as the Companies (Incorporation) Rules, 2014.',
+        'Regulations: made by statutory authorities, such as the SEBI (LODR) Regulations, 2015 under the SEBI Act.',
+        'Bye-laws: made by local bodies, co-operative societies or stock exchanges.',
+        'Orders, notifications, schemes and directions: for example, a notification bringing provisions into force or granting exemptions.',
+        'Conditional legislation: the legislature makes the law and leaves it to the executive to decide when, or where, it applies.'
+      ] },
+      { type: 'h', text: 'Controls' },
+      { type: 'list', items: [
+        'Parliamentary control: rules are laid before each House, which may modify or annul them; Committees on Subordinate Legislation scrutinise them.',
+        'Judicial control: courts strike down delegated legislation that is ultra vires the parent Act, ultra vires the Constitution (for example, violating fundamental rights), made in excess of delegated power, or manifestly arbitrary.',
+        'Procedural control: prior publication of draft rules for objections, consultation with affected interests, and publication in the Official Gazette.'
+      ] },
+      { type: 'example', text: 'Section 469 of the Companies Act, 2013 empowers the Central Government to make rules, and every rule must be laid before Parliament. If a rule made under it imposed a fee unrelated to any service, or a disqualification the Act never contemplated, a High Court could declare it ultra vires the parent Act.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t02', title: 'An integrated court system, and where tribunals fit',
+    key: 'India has a single integrated hierarchy of courts administering both Union and State laws, with the Supreme Court at the apex, High Courts below and subordinate courts in each district; tribunals are quasi-judicial bodies, midway between a court and an executive body, set up by statute to decide specified disputes, unlike domestic tribunals that discipline members of a profession or body.',
+    body: [
+      { type: 'p', text: 'Although India has a federal system with Central and State Acts in their own spheres, the Constitution provides a single integrated system of courts to administer both Union and State laws. At the apex is the Supreme Court; below it, a High Court for each State or group of States; below them, a hierarchy of subordinate courts. In some States, Panchayat courts (Nyaya Panchayat, Panchayat Adalat, Gram Kachheri) decide petty civil and criminal disputes of a local nature.' },
+      { type: 'p', text: 'Each State is divided into judicial districts presided over by a District and Sessions Judge. The District Court is the principal civil court of original jurisdiction, and the Sessions Court can try all offences, including those punishable with death; the Sessions Judge is the highest judicial authority in the district. Below are civil courts known in different States as Munsifs, Sub-Judges or Civil Judges, and criminal courts of Chief Judicial Magistrates and Judicial Magistrates of the first and second class.' },
+      { type: 'p', text: 'Broadly, courts are civil (matters of a civil nature) or criminal (criminal matters); the Supreme Court and High Courts are also constitutional courts. The framework is laid down by the Constitution, though the system was inherited from British rule. A dispute ordinarily begins in the lowest competent court and may be taken up the hierarchy by appeal.' },
+      { type: 'h', text: 'Tribunals' },
+      { type: 'list', items: [
+        'A tribunal is an administrative body established to discharge quasi-judicial duties. It is neither a court nor an executive body, but stands midway between the two.',
+        'Tribunals were created to enforce new rights arising from expanding State activity, to meet the demands of justice and, as the Law Commission noted, to relieve the pendency of cases in courts.',
+        'A domestic tribunal is different: an agency that regulates the professional conduct of, and enforces discipline among, its members through investigative and adjudicatory powers, such as the disciplinary bodies of professional institutes.',
+        'Statutory tribunals adjudicate disputes on specified matters and exercise only the jurisdiction given by the statute that creates them.'
+      ] },
+      { type: 'example', text: 'A shareholder oppressed by the majority goes to the NCLT, a statutory tribunal, under sections 241–242 of the Companies Act. A Company Secretary charged with professional misconduct appears before the ICSI’s Disciplinary Committee, a domestic tribunal. A tenant’s civil suit for an injunction goes to the Civil Judge, a court.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t03', title: 'The Supreme Court',
+    key: 'The Supreme Court (Art. 124) is the guardian of the Constitution and the highest court, with exclusive original jurisdiction in Centre–State and inter-State disputes (Art. 131), writ jurisdiction for fundamental rights (Art. 32), appellate jurisdiction, special leave against any court or tribunal except armed-forces tribunals (Art. 136), transfer, review and advisory jurisdiction (Art. 143); its law binds all courts (Art. 141).',
+    body: [
+      { type: 'p', text: 'The Constitution constitutes India as a sovereign democratic republic with a federal system, parliamentary government, an independent judiciary, guaranteed fundamental rights, and directive principles that, though not enforceable, are fundamental to governance. Article 124 provides that there shall be a Supreme Court of India consisting of the Chief Justice of India and other judges. Its sanctioned strength is 34, including the Chief Justice. It is the highest court and the guardian of the Constitution.' },
+      { type: 'list', items: [
+        'Original jurisdiction (exclusive), Article 131: disputes between the Government of India and one or more States, or between States.',
+        'Writ jurisdiction, Article 32: enforcement of fundamental rights by writs. This jurisdiction is original but not exclusive, since High Courts also issue writs under Article 226.',
+        'Appellate jurisdiction: appeals in constitutional, civil and criminal matters from High Courts, and statutory appeals (for example from the NCLAT, SAT and NCDRC).',
+        'Special leave, Article 136: an extraordinary discretionary power to grant leave to appeal from any judgment, decree, order or sentence of any court or tribunal in India, except a tribunal constituted under a law relating to the Armed Forces.',
+        'Transfer, Article 139A: power to withdraw cases from High Courts or transfer them between High Courts.',
+        'Review, Article 137: power to review its own judgments.',
+        'Advisory jurisdiction, Article 143: the President may refer a question of public importance, and the Court may report its opinion.',
+        'Binding precedent, Article 141: the law declared by the Supreme Court binds all courts in India.'
+      ] },
+      { type: 'example', text: 'A dispute between two States over sharing a river’s water is raised in the Supreme Court’s original jurisdiction under Article 131 (subject to the separate inter-State river water law). A company aggrieved by an NCLAT order files a statutory appeal under section 423 of the Companies Act. A party who has lost before a High Court with no statutory appeal seeks special leave under Article 136.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t04', title: 'The High Courts',
+    key: 'High Courts issue writs under Art. 226 for fundamental rights and “any other purpose”, including where the cause of action arises within their territory; they hear appeals and revisions from subordinate courts, superintend all courts and tribunals in their territory (Art. 227), punish for contempt, and control the subordinate judiciary.',
+    body: [
+      { type: 'section', act: 'Constitution of India', sec: '226', name: 'Power of High Courts to issue certain writs', text: 'Every High Court shall have power, throughout the territories in relation to which it exercises jurisdiction, to issue to any person or authority, including in appropriate cases any Government, within those territories directions, orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, or any of them, for the enforcement of any of the rights conferred by Part III and for any other purpose.' },
+      { type: 'list', items: [
+        'Cause of action: the power may also be exercised by any High Court within whose territory the cause of action wholly or partly arises, even if the seat of the Government or authority, or the residence of the person, is outside it (Art. 226(2)).',
+        'Wider than Article 32: the words “for any other purpose” let High Courts enforce legal rights beyond fundamental rights.',
+        'Not in derogation: the power under Article 226 does not derogate from the Supreme Court’s power under Article 32(2).',
+        'Appellate and revisional jurisdiction: High Courts hear appeals and revisions from subordinate courts.',
+        'Superintendence, Article 227: over all courts and tribunals within their territories.',
+        'Contempt: every High Court is a court of record with power to punish for contempt of itself (Art. 215).',
+        'Administrative control: High Courts control the subordinate courts, which function under them.'
+      ] },
+      { type: 'h', text: 'The five writs' },
+      { type: 'list', items: [
+        'Habeas corpus: to produce a person detained and test the legality of the detention.',
+        'Mandamus: to command a public authority to perform a public duty.',
+        'Prohibition: to stop an inferior court or tribunal from exceeding its jurisdiction.',
+        'Certiorari: to quash an order of an inferior court or tribunal made without jurisdiction or in breach of natural justice.',
+        'Quo warranto: to ask by what authority a person holds a public office.'
+      ] },
+      { type: 'example', text: 'A GST officer in Delhi attaches the bank account of a Mumbai-based director whose bank branch is in Mumbai. The director may petition the Delhi High Court, where the order was made, or the Bombay High Court, if part of the cause of action, such as the freezing of the account, arose in Mumbai.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t05', title: 'District courts, subordinate courts and revenue courts',
+    key: 'Each district has parallel civil and criminal sides: the District Judge heads the civil courts (Senior and Junior Civil Judges below) and the Sessions Judge the criminal courts (Chief Judicial Magistrate and Judicial Magistrates below), usually the same officer as District and Sessions Judge; family courts rank with the District Judge; revenue courts (Tehsildar, SDO, Collector, Board of Revenue) belong to the State executive, not the judiciary.',
+    body: [
+      { type: 'p', text: 'District courts are established by State Governments for each district, or for more than one district, considering the number of cases and population, and are under the administrative control of the High Court. The district level has a dual structure running in parallel.' },
+      { type: 'list', items: [
+        'Civil side: the District Court, headed by the District Judge, with Additional and Assistant District Judges to share the load. Below are the subordinate civil courts, in ascending order, Civil Judge (Junior Division), and Civil Judge (Senior Division), under names that vary by State. The District Court also hears appeals from them.',
+        'Criminal side: the Sessions Court, headed by the Sessions Judge, with Additional Sessions Judges. Below are the Judicial Magistrate of the second class, Judicial Magistrate of the first class and the Chief Judicial Magistrate (Metropolitan Magistrates and the Chief Metropolitan Magistrate in metropolitan areas).',
+        'Family courts: deal only with matrimonial and family disputes; the Principal Judge ranks with the District Judge.',
+        'Convergence at the top: the head of the district judiciary tries both civil and criminal cases and is designated District and Sessions Judge. The court of the District Judge is the highest civil court in the district, with judicial and administrative powers, including superintendence over the courts under it.'
+      ] },
+      { type: 'h', text: 'Revenue courts' },
+      { type: 'p', text: 'Revenue courts are “courts” but not part of the judiciary, because they are administered by State Governments. They deal with land revenue, mutation, stamp duty, registration and similar matters. The hierarchy runs from the Tehsildar or Assistant Tehsildar, to the Sub-Divisional Officer, to the District Collector, to the Board of Revenue, the highest revenue authority in the State.' },
+      { type: 'example', text: 'A buyer disputes the stamp duty assessed on her sale deed. She appeals to the Collector (Stamps) and then the Board of Revenue, which are revenue courts. A suit by her against the seller for specific performance goes to the Civil Judge (Senior Division) or District Court, depending on value, which are civil courts.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t06', title: 'eCourts',
+    key: 'The eCourts Mission Mode Project, based on the eCommittee’s 2005 national ICT policy and funded by the Department of Justice, computerises district courts; the National Judicial Data Grid (NJDG) gives case status, cause lists and orders, and the project’s success rests on free and open-source software, a core-periphery design and a citizen-centric focus.',
+    body: [
+      { type: 'p', text: 'The eCourts Project grew out of the “National Policy and Action Plan for Implementation of Information and Communication Technology (ICT) in the Indian Judiciary – 2005” submitted by the eCommittee of the Supreme Court, with the vision of transforming the judiciary through ICT. The eCommittee was constituted by the Government of India on a proposal from the Chief Justice of India to help formulate a national policy on computerising the judiciary.' },
+      { type: 'p', text: 'The eCourts Mission Mode Project is a pan-India project, monitored and funded by the Department of Justice, Ministry of Law and Justice, for district courts. Its objectives are:' },
+      { type: 'list', items: [
+        'Efficient, time-bound, citizen-centric services as set out in the eCourts Litigant’s Charter.',
+        'Decision support systems in courts.',
+        'Automated processes for transparency of information to stakeholders.',
+        'Higher judicial productivity, making justice delivery affordable, accessible, cost-effective, predictable, reliable and transparent.'
+      ] },
+      { type: 'p', text: 'The national portal ecourts.gov.in was launched on 7 August 2013. Through the National Judicial Data Grid (NJDG), district and taluka court complexes provide case status and cause lists, and upload orders and judgments; the NJDG is the national data warehouse of case data, analysed for policy and decision-making, with analytics and a judicial management information system.' },
+      { type: 'h', text: 'Why it succeeded (eCommittee report)' },
+      { type: 'list', items: [
+        'Free and open-source software: perhaps the largest FOSS-based project in the world, saving an estimated ₹340 crore plus recurring licence costs.',
+        'Core-periphery model: the core, set by the eCommittee, holds data for national policy; each High Court develops periphery modules under its own rules and manuals.',
+        'Citizen-centric focus, with teamwork among judicial officers, court staff, the Department of Justice and the National Informatics Centre.'
+      ] },
+      { type: 'p', text: 'Applications developed include the Case Information System, e-filing, e-payment, the National Service and Tracking of Electronic Processes (NSTEP), video conferencing, virtual courts, the NJDG and mobile apps. The Supreme Court’s website offers cause lists, judgments, listing notices, e-SCR (reportable judgments), online appearances, live streaming and hybrid hearings. Parties can search case status, caveats and orders online.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t07', title: 'Tribunals: constitutional basis, DRT and NCLT',
+    key: 'Part XIV-A (Arts. 323A and 323B, added in 1976) lets Parliament set up administrative tribunals for service matters and Parliament or State legislatures set up tribunals for other matters; the DRT (s.3, RDB Act, 1993) is a single forum to adjudicate and execute bank debt recovery, and the NCLT (s.408, Companies Act, from 1 June 2016) consolidates the jurisdiction of the CLB, BIFR, AAIFR and the High Courts’ company jurisdiction.',
+    body: [
+      { type: 'p', text: 'Tribunals are part of the executive branch, given powers and duties to act judicially in settling disputes. They are quasi-judicial bodies that are less formal, less expensive and quicker than courts. Examples include the Central Administrative Tribunal (CAT), Income Tax Appellate Tribunal (ITAT), National Company Law Tribunal (NCLT), National Green Tribunal (NGT) and Securities Appellate Tribunal (SAT).' },
+      { type: 'list', items: [
+        'Part XIV-A was inserted by the Constitution (Forty-second Amendment) Act, 1976, with two articles.',
+        'Article 323A: Parliament may by law provide for administrative tribunals for the Union and for each State or two or more States, for disputes on recruitment and conditions of service of public servants.',
+        'Article 323B: Parliament or a State legislature may set up tribunals for other matters, such as tax, industrial and labour disputes, land reforms and elections.'
+      ] },
+      { type: 'h', text: 'Debts Recovery Tribunal (DRT)' },
+      { type: 'p', text: 'DRTs are constituted under section 3 of the Recovery of Debts and Bankruptcy Act, 1993 (formerly the Recovery of Debts Due to Banks and Financial Institutions Act) for expeditious adjudication and recovery of debts due to banks and financial institutions, to reduce their non-performing assets. Earlier, separate proceedings had to be filed for adjudication and for execution in different courts. The DRT is now a single forum for both, and also hears applications under section 17 of the SARFAESI Act, 2002 against enforcement of security interests. Appeals lie to the Debts Recovery Appellate Tribunal (DRAT). The e-DRT project provides e-filing, e-payment, cause lists and case information.' },
+      { type: 'h', text: 'National Company Law Tribunal (NCLT)' },
+      { type: 'p', text: 'The NCLT is a quasi-judicial body exercising equitable jurisdiction previously exercised by the High Courts or the Central Government. It was constituted under section 408 of the Companies Act, 2013 with effect from 1 June 2016 and has power to regulate its own procedure. It consolidates the corporate jurisdiction of:' },
+      { type: 'list', items: [
+        'the Company Law Board;',
+        'the Board for Industrial and Financial Reconstruction (BIFR);',
+        'the Appellate Authority for Industrial and Financial Reconstruction (AAIFR); and',
+        'the High Courts’ jurisdiction over winding up, compromises, arrangements, amalgamations and reduction of capital.'
+      ] },
+      { type: 'p', text: 'The NCLT is also the Adjudicating Authority for companies and LLPs under the Insolvency and Bankruptcy Code, 2016. Appeals lie to the NCLAT and from there to the Supreme Court.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t08', title: 'Consumer commissions, MACT, CAT and NGT',
+    key: 'Consumer disputes go to District (up to ₹50 lakh), State (₹50 lakh–₹2 crore) or National (above ₹2 crore) Commissions, which aim to decide within 3 months (5 if testing is needed) and accept e-filing through e-Daakhil; MACTs award motor-accident compensation; the CAT decides service disputes of government employees; the NGT decides environmental cases, aiming to dispose of them within 6 months.',
+    body: [
+      { type: 'h', text: 'Consumer commissions (Consumer Protection Act, 2019)' },
+      { type: 'list', items: [
+        'Three tiers: District Commission for consideration paid up to ₹50 lakh; State Commission above ₹50 lakh up to ₹2 crore; National Commission above ₹2 crore, for defects in goods or deficiency in services.',
+        'Exclusions: services rendered free of charge or under a contract of personal service are not “services”.',
+        'Time limits: every complaint is to be decided as expeditiously as possible, with an endeavour to decide within 3 months of notice to the opposite party, or 5 months if analysis or testing of commodities is needed.',
+        'E-filing: the e-Daakhil portal allows online complaints, with e-notices, document downloads, video-conference hearings, filing of replies and rejoinders, and SMS and e-mail alerts.',
+        'Mediation: with the consent of both parties, disputes may be referred to mediation.'
+      ] },
+      { type: 'h', text: 'Motor Accident Claims Tribunal (MACT)' },
+      { type: 'p', text: 'MACTs decide claims for compensation for death, injury or damage to property arising from motor accidents. Victims, their legal heirs or advocates may file claims. MACTs are presided over by judicial officers from the State higher judicial service and are under the supervision of the High Court.' },
+      { type: 'h', text: 'Central Administrative Tribunal (CAT)' },
+      { type: 'p', text: 'The CAT, set up under the Administrative Tribunals Act, 1985 pursuant to Article 323A, is a multi-member body that decides cases filed by government employees alleging non-observance of their terms of service and related matters.' },
+      { type: 'h', text: 'National Green Tribunal (NGT)' },
+      { type: 'p', text: 'The NGT, set up under the National Green Tribunal Act, 2010, provides effective and expeditious disposal of cases on environmental protection and conservation of forests and natural resources, including enforcement of legal rights relating to the environment and relief and compensation for damage to persons and property. Its dedicated jurisdiction provides speedy environmental justice and reduces the burden on higher courts. It is mandated to endeavour to dispose of applications or appeals within 6 months of filing.' },
+      { type: 'example', text: 'A buyer paid ₹1.2 crore for a flat that was never delivered. The complaint lies before the State Commission, because the consideration paid is between ₹50 lakh and ₹2 crore. She can file it on e-Daakhil and attend hearings by video conference.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t09', title: 'Jurisdiction of civil courts',
+    key: 'Civil courts try all suits of a civil nature unless cognizance is expressly or impliedly barred (s.9 CPC); jurisdiction is pecuniary, territorial (defendant’s residence, location of the subject matter, or place where the cause of action arose) and by subject matter; inherent lack of jurisdiction cannot be cured by consent; and a suit must be filed in the lowest court competent to try it (s.15).',
+    body: [
+      { type: 'p', text: 'Jurisdiction is the power of a court to hear and determine a cause and to exercise judicial power in relation to it, that is, its authority to decide matters litigated before it (Sukh Lal v. Tara Chand). It may be considered with reference to place, value and nature of the subject matter.' },
+      { type: 'section', act: 'Code of Civil Procedure, 1908', sec: '9', name: 'Courts to try all civil suits unless barred', text: 'The Courts shall (subject to the provisions herein contained) have jurisdiction to try all suits of a civil nature excepting suits of which their cognizance is either expressly or impliedly barred.' },
+      { type: 'list', items: [
+        'Inherent lack of jurisdiction cannot be cured even by consent: if a court has no jurisdiction at all, the parties cannot confer it by agreement.',
+        'The burden of proving that the court lacks jurisdiction lies on the party who disputes it.',
+        'Pecuniary: the maximum value of the claim a forum can entertain, fixed by State civil courts Acts.',
+        'Territorial: to ensure a smooth trial with least inconvenience, a suit cannot be filed anywhere a party chooses. Territorial jurisdiction arises from the residence or place of business of the defendant, the location of the immovable property in suit, or the place where the cause of action wholly or partly arose (ss.16–20).',
+        'Subject matter: some matters go only to special forums, for example motor-accident claims to the MACT under the Motor Vehicles Act, and service disputes of government servants to administrative tribunals.',
+        'Lowest grade: every suit shall be instituted in the court of the lowest grade competent to try it (s.15).'
+      ] },
+      { type: 'caselaw', text: 'Hriday Nath Roy v. Ram Chandra Barna Sarma (Calcutta High Court, Full Bench): jurisdiction must be considered with reference to place, value and nature of the subject matter; the classification into territorial, pecuniary and subject-matter jurisdiction is fundamental.', ref: 'cl-01' },
+      { type: 'p', text: 'Where two or more courts have jurisdiction, the parties may by agreement choose one of them to the exclusion of the others; but they cannot confer jurisdiction on a court that has none. Under section 21, objections to territorial or pecuniary jurisdiction must be raised at the earliest opportunity in the court of first instance, and an appellate or revisional court will not entertain them later unless there has been a consequent failure of justice.' },
+      { type: 'example', text: 'A Pune company and a Chennai supplier agree that “only the courts at Pune shall have jurisdiction”. Part of the cause of action arose in Pune (delivery was due there), so the clause is valid and excludes Chennai. A clause choosing the courts at Kolkata, where no part of the cause of action arose and neither party resides, would be ineffective.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t10', title: 'Stay of suit and res judicata',
+    key: 'To prevent parallel trials of the same matter in issue, a court stays a later suit where a previously instituted suit between the same parties is pending in a competent court in India (s.10), though a foreign suit is no bar; res judicata (s.11) bars a suit or issue directly and substantially in issue in a former suit between the same parties, heard and finally decided by a competent court.',
+    body: [
+      { type: 'h', text: 'Stay of suit (s.10 CPC)' },
+      { type: 'p', text: 'To prevent courts of concurrent jurisdiction from simultaneously trying two parallel suits on the same matter in issue, the Code requires the court to stay the later suit where the matter in issue is directly and substantially in issue in a previously instituted suit between the same parties, pending in the same or another competent court in India. The court also has inherent power to stay proceedings. Key points:' },
+      { type: 'list', items: [
+        'The pendency of a suit in a foreign court does not prevent Indian courts from trying a suit on the same cause of action.',
+        'An application for stay may be made at any stage of the suit.',
+        'The court cannot refuse a stay merely on the ground of delay in applying.'
+      ] },
+      { type: 'h', text: 'Res judicata (s.11 CPC)' },
+      { type: 'p', text: 'Res judicata brings finality to litigation. A final judgment of a court of competent jurisdiction is conclusive on the merits as to the rights of the parties and is an absolute bar to later action on the same claim. It applies where:' },
+      { type: 'list', items: [
+        'the matter directly and substantially in issue in the later suit was directly and substantially in issue in a former suit;',
+        'between the same parties, or parties under whom they claim, litigating under the same title;',
+        'in a court competent to try the later suit (or the suit in which the issue is subsequently raised); and',
+        'the matter has been heard and finally decided.'
+      ] },
+      { type: 'p', text: '“Former suit” means a suit decided earlier, whatever the date of its institution. The matter must have been decided on the merits, that is, alleged by one party and denied by the other. Res judicata rests on convenience and public policy rather than absolute justice, and should not be hedged by technical interpretation.' },
+      { type: 'example', text: 'A landlord sues a tenant for arrears, and the court holds after trial that the rent is ₹20,000, not ₹30,000 as claimed. In a later suit for arrears of a later period, the landlord cannot reopen the rate; the issue was directly and substantially in issue between the same parties and finally decided.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t11', title: 'Plaint and summons',
+    key: 'A suit begins with a plaint, filed with the documents sued on and a list of documents (else they need leave later); a plaint is returned if filed in the wrong court and rejected (O.VII r.11) if it discloses no cause of action, is undervalued or insufficiently stamped and not corrected in time, or appears barred by law; the defendant is then summoned, by substituted service (affixing or newspaper publication) if he evades service.',
+    body: [
+      { type: 'h', text: 'Plaint' },
+      { type: 'p', text: 'Filing a plaint sets the civil legal machinery in motion; it is the starting point of the pleadings. The law prescribes no rigid format, but it prescribes minimum contents (Order VII).' },
+      { type: 'list', items: [
+        'The plaintiff annexes a list of the documents produced with the plaint and files additional copies as required.',
+        'Where he sues on a document in his possession or power, he must produce it with the plaint; if it is not in his possession, he must state in whose possession it is.',
+        'A document that should have been produced with the plaint but was not cannot be received in evidence at the hearing without the court’s leave.',
+        'If the court finds that the plaint should have been presented to another court, it returns the plaint and informs the plaintiff (O.VII r.10).'
+      ] },
+      { type: 'p', text: 'Rejection of plaint (O.VII r.11): the court rejects the plaint (i) where it does not disclose a cause of action; (ii) where the relief is undervalued and the plaintiff fails to correct the valuation within the time fixed; (iii) where the relief is properly valued but the court fee or stamp paid is insufficient and the plaintiff fails to make it good; and (iv) where the suit appears from the plaint to be barred by any law. Rejection on these grounds does not by itself bar presentation of a fresh plaint (O.VII r.13).' },
+      { type: 'h', text: 'Summons' },
+      { type: 'p', text: 'Once a suit is duly instituted, a summons is issued to the defendant to appear and answer the claim (Order V). The summons commences the action against the defendant and is the means by which the court acquires jurisdiction over him: it requires the proper officer to notify him that an action has been begun and that he must appear on a named day and answer.' },
+      { type: 'list', items: [
+        'The defendant may appear in person, by a duly instructed pleader, or by a pleader accompanied by a person able to answer all material questions.',
+        'To speed things up, the court may direct the written statement to be filed on the date of appearance; failure may lead to an ex parte decree.',
+        'Substituted service: where the defendant is keeping out of the way to avoid service, or the summons cannot be served in the ordinary way, the court orders service by affixing a copy on a conspicuous part of his house, or by advertisement in a daily newspaper circulating where he last resided, carried on business or personally worked for gain, and fixes a time for his appearance.',
+        'Summons may today also be served by courier, fax and e-mail as the rules permit.'
+      ] },
+      { type: 'example', text: 'A plaint seeking recovery of ₹8 lakh on a promissory note annexes the original note and a list of documents. The defendant cannot be found at his last address, and his neighbours say he is avoiding the bailiff. The court orders the summons to be affixed on his door and published in a local daily, and fixes a date four weeks later.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t12', title: 'Appearance, adjournments and ex parte decrees',
+    key: 'Non-appearance has consequences under Order IX: if neither party appears or the plaintiff fails to pay process fees the suit may be dismissed, if only the defendant appears the suit is dismissed except as admitted, and if the defendant is absent despite service the suit proceeds ex parte; adjournments are discretionary and limited; an ex parte decree may be challenged by appeal, review or an application to set it aside on sufficient cause.',
+    body: [
+      { type: 'h', text: 'Appearance of parties (Order IX)' },
+      { type: 'list', items: [
+        'On the day fixed in the summons the defendant must appear and answer, and the parties must attend unless the hearing is adjourned.',
+        'If the summons was not served because the plaintiff failed to pay the court fee or postal charges, the court may dismiss the suit.',
+        'If neither party appears, the court may dismiss the suit; this does not bar a fresh suit on the same cause of action.',
+        'If the defendant appears and the plaintiff does not, the court dismisses the suit, unless the defendant admits the claim wholly or partly, in which case a decree is passed to that extent.',
+        'If the plaintiff shows sufficient cause, the court restores the suit; courts construe sufficient cause liberally to advance justice, so restoration is not ordinarily refused.'
+      ] },
+      { type: 'h', text: 'Adjournments (Order XVII)' },
+      { type: 'p', text: 'Courts may adjourn a hearing to a future date, but adjournments sought by parties are a major cause of delay. Granting them is discretionary, and the rules are strict if applied in their true spirit: no more than three adjournments to a party during the hearing of a suit, and costs for each adjournment.' },
+      { type: 'h', text: 'Ex parte decrees' },
+      { type: 'p', text: 'A decree may be passed against a defendant without hearing him:' },
+      { type: 'list', items: [
+        'where a party required to file a written statement fails to do so within the time permitted or fixed, the court pronounces judgment against him or makes such order as it thinks fit, and a decree is drawn up;',
+        'where the defendant has not filed a pleading, the court may pronounce judgment on the facts in the plaint, except against a person with a disability;',
+        'where the plaintiff appears and the defendant, though duly served, does not appear when the suit is called for hearing, the court may hear the suit ex parte.'
+      ] },
+      { type: 'p', text: 'A defendant against whom an ex parte decree is passed may: (i) appeal against the decree; (ii) apply for review; or (iii) apply to the same court to set it aside (O.IX r.13) by showing that summons was not duly served or that he was prevented by sufficient cause from appearing. “Sufficient cause” is not defined and depends on the facts; setting aside is not a matter of right. Until set aside on appeal or by the same court, an ex parte decree is as effective as any other.' },
+      { type: 'example', text: 'A defendant misses the hearing because he was admitted to hospital that morning, and an ex parte decree is passed. Within 30 days he applies under Order IX rule 13 with the hospital’s discharge summary. That is sufficient cause, and the court sets aside the decree, usually on terms as to costs.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t13', title: 'Interim relief, written statement, examination of parties and documents',
+    key: 'Interlocutory orders preserve the status quo pending trial, most commonly by injunction; the written statement must deny each allegation specifically, since an allegation not denied is deemed admitted; at the first hearing the court records admissions and denials and may pass judgment on admissions; and all documents relied on must be produced before settlement of issues, or they are inadmissible later.',
+    body: [
+      { type: 'h', text: 'Interlocutory proceedings' },
+      { type: 'p', text: 'Litigation takes a long time, and the court may need to preserve the position as it stood on the date of the suit, the status quo. Interlocutory orders are provisional, interim or temporary; they do not decide the cause of action but some intervening matter. An application for interim relief is moved with the suit or later; the court either grants relief ex parte or issues an urgent notice for a short reply. The most common interlocutory relief is a temporary injunction (Order XXXIX).' },
+      { type: 'h', text: 'Written statement (Order VIII)' },
+      { type: 'list', items: [
+        'The defendant files a written statement of his defence, with a list of documents relied on, within 30 days of service of summons, extendable by the court to 90 days (120 days, strictly, in commercial suits).',
+        'Pleas that the suit is not maintainable, or that the transaction is void or voidable, must be specifically raised.',
+        'A general denial is not enough; denial must be specific and not evasive, answering the point of substance.',
+        'Every allegation of fact in the plaint not denied specifically or by necessary implication, or stated to be not admitted, is deemed to be admitted, except against a person with a disability.'
+      ] },
+      { type: 'h', text: 'Examination of parties (Order X)' },
+      { type: 'p', text: 'At the first hearing the court ascertains from each party or his pleader whether he admits or denies the allegations of fact in the plaint or written statement, and records the admissions and denials; the examination may be oral. Where facts are admitted in the pleadings or otherwise, orally or in writing, the court may at any stage, on application or of its own motion, make such order or give such judgment as it thinks fit on those admissions (O.XII r.6).' },
+      { type: 'h', text: 'Production of documents (Orders XI–XIII)' },
+      { type: 'list', items: [
+        'Parties must produce, at or before settlement of issues, all documentary evidence in their possession or power on which they intend to rely and which has not already been filed.',
+        'A document that should have been produced but was not is not admissible later, save with the court’s leave.',
+        'Objection to the mode of proof must be taken when the document is tendered in evidence; if it is exhibited without objection, the court should not entertain such an objection at the final stage.',
+        'A document a party is called on to admit, if not specifically denied, is deemed admitted, though the court may for recorded reasons require it to be proved.'
+      ] },
+      { type: 'example', text: 'A plaint alleges that the defendant received ₹10 lakh by RTGS on 3 March. The written statement says only “the contents of para 5 are denied”. That is an evasive denial: it does not say whether the money was received. The court may treat the receipt as admitted and pass a decree on admission for that amount.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t14', title: 'Issues, witnesses, affidavits, arguments, judgment and decree',
+    key: 'The court frames issues on the material propositions of fact or law on which the parties differ, may try jurisdiction or a legal bar first, takes evidence of witnesses (listed within 15 days of issues), may accept proof by affidavit subject to cross-examination, hears final arguments, pronounces judgment ideally within 30 days, draws up the decree within 15 days, and awards costs, including compensatory costs for false or vexatious claims.',
+    body: [
+      { type: 'h', text: 'Framing of issues (Order XIV)' },
+      { type: 'p', text: 'At the first hearing, after reading the plaint and written statement and examining the parties, the court ascertains the material propositions of fact or law on which the parties are at variance and frames issues on them. Issues may be framed from allegations on oath, answers to interrogatories or the contents of documents. The court must pronounce judgment on all issues. But if the case may be disposed of on an issue of law alone relating to (i) the jurisdiction of the court or (ii) a bar to the suit created by law, it may try that issue first. Where no further evidence is needed and no injustice will result, the court may decide the issues forthwith (Order XV).' },
+      { type: 'h', text: 'Witnesses (Orders XVI and XVIII)' },
+      { type: 'list', items: [
+        'Within 15 days of the settlement of issues, or as directed, parties file lists of the witnesses they propose to call to give evidence or produce documents.',
+        'The judge records, or has mechanically recorded, the substance of the evidence; witnesses may be examined on commission. A missing signature on part of a deposition does not invalidate it.',
+        'The court may inspect any property or thing in question, recall and question any witness, and of its own motion summon any person, including a stranger to the suit.',
+        'A witness who fails to attend without lawful excuse, whose evidence is material, may be arrested with or without bail; the order is withdrawn if he appears.'
+      ] },
+      { type: 'h', text: 'Affidavits (Order XIX)' },
+      { type: 'p', text: 'The court may for sufficient reason order any fact to be proved by affidavit, or allow a witness’s affidavit to be read, on reasonable conditions; it may still require the deponent to be produced for cross-examination. An affidavit must contain only facts within the deponent’s own knowledge, except on interlocutory applications, where statements of belief are allowed with their grounds. Affidavits must be properly verified, to test genuineness and fix responsibility; an unverified affidavit is no affidavit, though the court may allow a proper one to be filed instead of rejecting it. Interlocutory applications may be decided on affidavits.' },
+      { type: 'h', text: 'Arguments, judgment, decree and costs' },
+      { type: 'list', items: [
+        'Final arguments: after documents are exhibited and witnesses examined and cross-examined, each side summarises its case in the light of the other side’s evidence.',
+        'Judgment: the judge’s statement of the grounds of a decree, pronounced in open court within 30 days of the end of arguments, or within 60 days for exceptional reasons recorded. Its last paragraph states precisely the relief granted.',
+        'Decree: to be drawn up within 15 days of judgment.',
+        'Costs: the court may award costs, costs for delay where a party fails to take a step or obtains an adjournment, and compensatory costs (s.35A) where a claim or defence is false or vexatious to the knowledge of the party who raised it.',
+        'Execution: the decree is then implemented through the process of the court (Order XXI).'
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-09-t15', title: 'Criminal trials: warrant cases',
+    key: 'A warrant case relates to an offence punishable with death, life imprisonment or imprisonment exceeding two years; charges must be framed in writing, the accused must appear personally and receive copies of the police report and documents, and the trial runs through FIR, investigation, charge, plea, prosecution evidence, the accused’s statement, defence evidence and judgment (now under the BNSS, 2023).',
+    body: [
+      { type: 'p', text: 'The module explains criminal trials under the Code of Criminal Procedure, 1973. From 1 July 2024 the Code has been replaced by the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), which keeps the same three kinds of trial. Corresponding BNSS sections are given in brackets.' },
+      { type: 'p', text: 'A warrant case relates to an offence punishable with death, imprisonment for life or imprisonment for a term exceeding two years (CrPC s.2(x); BNSS s.2(1)). It begins with an FIR at a police station or a complaint before a Magistrate. Offences triable exclusively by the Court of Session are committed to it by the Magistrate.' },
+      { type: 'list', items: [
+        'Charges must be framed in writing.',
+        'The personal appearance of the accused is required, unless exempted.',
+        'A warrant case cannot be converted into a summons case.',
+        'The accused may cross-examine prosecution witnesses at more than one stage in a complaint case.',
+        'The Magistrate must ensure the accused receives copies of the police report, FIR, recorded statements and other documents (CrPC s.207; BNSS s.230).'
+      ] },
+      { type: 'h', text: 'Stages when instituted on a police report (CrPC ss.238–250; BNSS ss.261–273)' },
+      { type: 'list', items: [
+        'First Information Report (CrPC s.154; BNSS s.173): information about a cognizable offence given to the police, which sets the case in motion; BNSS also allows e-FIRs.',
+        'Investigation: the investigating officer examines facts, collects evidence and records statements, then files a police report (charge-sheet) before the Magistrate.',
+        'Charge: if the accused is not discharged on the police report and documents, the court frames a written charge.',
+        'Plea of guilty (CrPC s.241; BNSS s.264): the accused may plead guilty; the judge must be satisfied that the plea is voluntary and may, in his discretion, convict.',
+        'Prosecution evidence: if the accused pleads not guilty, the prosecution examines its witnesses (examination-in-chief), subject to cross-examination; the court may summon witnesses or order documents to be produced.',
+        'Statement of the accused (CrPC s.313; BNSS s.351): the accused is questioned to explain the circumstances against him; the statement is not on oath and may be taken into account.',
+        'Defence evidence: oral and documentary.',
+        'Judgment: acquittal or conviction with reasons; on conviction, the court hears the accused on sentence.'
+      ] },
+      { type: 'h', text: 'Stages when instituted on a private complaint' },
+      { type: 'p', text: 'If the police refuse to register an FIR, the informant may approach the Magistrate, who may direct investigation (CrPC s.156(3); BNSS s.175(3)) or take cognizance of a complaint (CrPC s.200; BNSS s.223). The Magistrate examines the complainant and witnesses on oath and may order an inquiry or police investigation. If there is no sufficient ground, he dismisses the complaint with reasons; if there is, he issues a summons or warrant for the accused, and the trial proceeds with evidence taken before charge.' },
+      { type: 'example', text: 'A company’s director is accused of criminal breach of trust, punishable with imprisonment up to seven years. It is a warrant case: the Magistrate frames a written charge after reading the charge-sheet, and the director must ordinarily attend unless his personal appearance is dispensed with.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t16', title: 'Summons cases and summary trials',
+    key: 'A summons case relates to an offence punishable with imprisonment up to two years; no written charge is framed, the particulars are stated to the accused, who need not always appear, and the Magistrate may convert it into a warrant case; summary trials, for offences up to two years (three years under the BNSS) by specified Magistrates, follow the summons procedure, and imprisonment cannot exceed three months.',
+    body: [
+      { type: 'h', text: 'Summons cases (CrPC ss.251–259; BNSS ss.274–282)' },
+      { type: 'p', text: 'A summons case is one relating to an offence that is not a warrant case, that is, punishable with imprisonment of two years or less, or fine (CrPC s.2(w)). The Magistrate may convert it into a warrant case if, in an offence punishable with more than six months’ imprisonment, he thinks it ought to be tried as one in the interests of justice.' },
+      { type: 'list', items: [
+        'Can be converted into a warrant case; a warrant case cannot be converted into a summons case.',
+        'The accused need not appear personally if exempted; petty offences may even be pleaded guilty by post.',
+        'No written charge: the particulars of the offence are stated orally.',
+        'The accused ordinarily gets one opportunity to cross-examine each witness.'
+      ] },
+      { type: 'list', items: [
+        'Pre-trial: FIR or complaint and investigation, where applicable.',
+        'Particulars: when the accused appears, the Magistrate states the particulars of the offence.',
+        'Plea of guilty: recorded as nearly as possible in the accused’s words; the Magistrate may convict.',
+        'Plea by post: in petty cases the accused may send a letter pleading guilty with the fine specified in the summons.',
+        'Evidence: if he does not plead guilty, the prosecution and defence evidence are taken by a simple procedure.',
+        'Judgment: there is no separate hearing on sentence; acquittal or conviction may be appealed as the law allows.'
+      ] },
+      { type: 'h', text: 'Summary trials (CrPC ss.260–265; BNSS ss.283–288)' },
+      { type: 'p', text: 'Summary trials decide small cases in one or two hearings, to reduce the courts’ burden and save time and money.' },
+      { type: 'list', items: [
+        'Under the CrPC, the Chief Judicial Magistrate, a Metropolitan Magistrate or a specially empowered first-class Magistrate could try summarily offences not punishable with death, life imprisonment or imprisonment exceeding two years, and listed offences such as petty theft (s.260). A second-class Magistrate, if empowered, could try summarily only offences punishable with fine or imprisonment up to six months (s.261).',
+        'Under BNSS s.283, certain offences must be tried summarily, and a Magistrate may, after hearing the accused, try summarily any offence punishable with imprisonment up to three years.',
+        'The procedure is that of a summons case.',
+        'No sentence of imprisonment exceeding three months may be passed on a summary conviction.',
+        'The record and judgment contain the substance of the evidence and a brief statement of the reasons for the finding.'
+      ] },
+      { type: 'p', text: 'Correction: the module says summary trials are for offences punishable with not more than six months; that limit applies only to summary trials by second-class Magistrates. The general limit was two years under the CrPC and is three years under the BNSS.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t17', title: 'Appellate forums',
+    key: 'Appeals correct judicial error: under the CPC, appeals lie from decrees and from the orders listed in s.104 and Order XLIII, within 90 days to the High Court and 30 days to the District Court (delay needs condonation); criminal appeals go to the Sessions Court and High Court; Art. 136 is a residual discretionary power, not a regular appeal; tribunals have their own appellate tribunals; and an appeal is not by itself a stay.',
+    body: [
+      { type: 'p', text: 'Any society that upholds the rule of law provides for appeals, because judges, however eminent, are human and can err, and the errors of men should not operate to the disadvantage of litigants. An appeal is the opportunity to correct judicial orders that would otherwise operate unjustly. The CPC, the criminal procedure code and many special laws provide for appeals.' },
+      { type: 'list', items: [
+        'Civil appeals: an appeal lies from a decree (first appeal under s.96; second appeal to the High Court on a substantial question of law under s.100) or from an appealable order. Not every order is appealable: they are listed in section 104 and Order XLIII.',
+        'Limitation: 90 days for an appeal to the High Court and 30 days for an appeal to any other court, from the date of the decree or order (Limitation Act, 1963, Arts. 116–117). After expiry, an application for condonation of delay with sufficient cause is needed (s.5).',
+        'Criminal appeals: appeals to the Sessions Court and to the High Court follow largely the same rules; the High Court, as the highest court in the State, is the forum for the more serious cases. Thus the District and Sessions Courts and the High Courts are the most common appellate forums.',
+        'Supreme Court: the court of last resort with wide plenary powers. Article 136 is not a regular forum of appeal but a residual provision allowing it to interfere, in its discretion, with any judgment or order of any court or tribunal in India.',
+        'Tribunal appeals: statutes that set up tribunals create appellate forums, such as the NCLAT from the NCLT, the SAT from SEBI, and the DRAT from the DRT. Some, like the Companies Act (s.423) and SEBI Act (s.15Z), send appeals from the appellate tribunal directly to the Supreme Court, not the High Court.'
+      ] },
+      { type: 'p', text: 'An appeal does not operate as a stay of proceedings under the decree or order appealed from, unless the appellate court directs otherwise; execution of the lower court’s decree is not stayed merely because an appeal has been filed (Order XLI rule 5). An appellant who wants a stay must apply for it, and the court may require security.' },
+      { type: 'example', text: 'A company loses before the NCLT on 1 April. It may appeal to the NCLAT within 45 days (extendable by 45 days for sufficient cause), and from the NCLAT to the Supreme Court on a question of law within 60 days. Filing the appeal does not stop the NCLT order operating; the company must ask the NCLAT for an interim stay.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t18', title: 'Reference to the High Court in criminal cases',
+    key: 'A court subordinate to the High Court must refer a pending case to the High Court (CrPC s.395; BNSS s.436) when it involves a real question about the validity of an Act, Ordinance or Regulation which it thinks is invalid but which the High Court or Supreme Court has not so declared, stating its own opinion and reasons; a reference cannot be made merely to resolve conflicting rulings.',
+    body: [
+      { type: 'p', text: 'Section 395(1) of the Code of Criminal Procedure (now section 436 of the BNSS) empowers, and requires, a court subordinate to the High Court to refer a case to the High Court when:' },
+      { type: 'list', items: [
+        'The pending case involves a question as to the validity of an Act, Ordinance or Regulation, or of a provision in one, the determination of which is necessary to dispose of the case. A mere plea by a party challenging validity is not enough; the court itself must be satisfied that a real and substantial question of validity is involved.',
+        'The court is of opinion that the Act, Ordinance or Regulation is invalid or inoperative, but it has not been so declared by the High Court to which it is subordinate or by the Supreme Court.',
+        'The court states the case, setting out its opinion and the reasons for the reference.'
+      ] },
+      { type: 'p', text: 'Under section 395(2), a Court of Session or Metropolitan Magistrate may also refer any other question of law arising in a case pending before it.' },
+      { type: 'list', items: [
+        'No reference merely to resolve a conflict of authority among High Courts: the referring court must follow the law laid down by the High Court to which it is subordinate.',
+        'The referring court must give its own opinion on the point, because the High Court does not answer hypothetical questions of law, however interesting or important.',
+        'Pending the decision, the court may commit the accused to jail or release him on bail.'
+      ] },
+      { type: 'example', text: 'A Magistrate trying a prosecution under a State Act that criminalises a form of trade notices that the provision appears to conflict with a Central Act on the same subject. No court has yet declared it invalid. He states the case, gives his opinion that the provision is repugnant and inoperative, and refers it to the High Court before deciding the prosecution.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t19', title: 'Criminal revision: sections 397 to 399',
+    key: 'The High Court and the Sessions Judge may call for the record of any inferior criminal court within their jurisdiction to check the correctness, legality or propriety of a finding, sentence or order and the regularity of proceedings (s.397; BNSS s.438); revision is barred against interlocutory orders, only one revision lies (to either court), the court may order further inquiry (s.398), and a Sessions Judge in revision has the High Court’s powers (s.399).',
+    body: [
+      { type: 'p', text: 'Sections 397 to 401 of the CrPC (BNSS ss.438–442) confer revisional jurisdiction on the High Court and the Court of Session, in pending and decided cases. Revision gives superior criminal courts a paternal or supervisory jurisdiction to correct miscarriages of justice arising from a misconception of law, irregular procedure, neglect of proper precautions or apparent harshness, whether harming the maintenance of law and order or causing undeserved hardship to individuals.' },
+      { type: 'h', text: 'Conditions (s.397(1))' },
+      { type: 'list', items: [
+        'The proceeding must be of an inferior criminal court. All Magistrates, judicial or executive, original or appellate, are inferior to the Sessions Judge; the Sessions Judge is inferior to the High Court. A civil or revenue court acting under section 340 is not an inferior criminal court.',
+        'The inferior court must be within the local limits of the revisional court’s jurisdiction.',
+        'The purpose must be to satisfy the revisional court as to the correctness, legality or propriety of a finding, sentence or order, or the regularity of the proceedings.',
+        '“Proceeding” is wide: any judicial proceeding before an inferior criminal court, even if not about a specific offence. The test is the nature of the court, not of the proceeding.'
+      ] },
+      { type: 'p', text: 'The revisional court may interfere at any stage and is duty-bound to do so where a person is illegally prosecuted or harassed, or a material error of law or procedure has caused a miscarriage of justice, such as wrong exercise or non-exercise of jurisdiction or improper appreciation of evidence. It may order the release of the accused on bail or bond pending revision. Dismissal of a revision by the High Court without reasons is unsustainable.' },
+      { type: 'h', text: 'Limits' },
+      { type: 'list', items: [
+        'Interlocutory orders (s.397(2)): no revision lies against an interlocutory order, to avoid delay. The test is whether the order finally decides the rights of the parties or leaves the case alive; bail and adjournment orders are interlocutory. The Supreme Court construes the bar liberally in favour of the accused, so “intermediate” or “quasi-final” orders remain revisable.',
+        'No second revision (s.397(3)): a person who has applied to the Sessions Judge cannot apply again to the High Court, and vice versa. He may go directly to the High Court, but ordinarily should first approach the Sessions Judge unless exceptional grounds exist.'
+      ] },
+      { type: 'h', text: 'Further inquiry and Sessions Judge’s powers' },
+      { type: 'list', items: [
+        'Section 398: on examining the record, the revisional court may direct further inquiry, a supplemental inquiry on fresh evidence, for example into a complaint dismissed or an accused discharged.',
+        'Section 399: in a proceeding whose record he has called for, the Sessions Judge may exercise all the High Court’s powers under section 401(1), with sub-sections (2) to (5) applying. His decision on a person’s revision application is final, and no further revision at that person’s instance lies to the High Court or any other court.',
+        'An Additional Sessions Judge has the same powers in any case transferred to him by the Sessions Judge.'
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-09-t20', title: 'The High Court’s revisional powers (section 401)',
+    key: 'In revision the High Court may exercise most appellate powers, suo motu or on petition, but cannot convert an acquittal into a conviction (it may order retrial for gross miscarriage of justice), must hear the accused only before an order prejudicial to him, will not entertain revision by a party who could have appealed, may treat a revision as an appeal, may enhance a grossly inadequate sentence after notice, and does not re-appreciate evidence.',
+    body: [
+      { type: 'p', text: 'Section 401 (BNSS s.442) gives the High Court discretionary revisional jurisdiction, exercised sparingly, to decide questions of legality, propriety, regularity or correctness of a finding, sentence or order of an inferior criminal court. It may act suo motu or on the petition of an aggrieved party or any other person, and may direct a tender of pardon to an accused.' },
+      { type: 'h', text: 'Revision compared with appeal' },
+      { type: 'list', items: [
+        'In appeal the High Court may reverse an acquittal into a conviction; in revision it cannot (s.401(3)), nor can it do so indirectly by ordering a retrial for that purpose.',
+        'In appeal it interferes if satisfied of the accused’s guilt; in revision only where a miscarriage of justice is shown.',
+        'An appeal cannot be dismissed without hearing the accused; in revision the accused must be heard only if the order will prejudice him (s.401(2)).',
+        'Revision is in some ways wider: the High Court can correct procedural irregularities that come to its notice, and a revision does not abate on the death of the accused.'
+      ] },
+      { type: 'h', text: 'Limits and special powers' },
+      { type: 'list', items: [
+        'No revision at the instance of a person whose revision before the Sessions Judge has been decided (s.399(3)).',
+        'No revision by a party who could have appealed but did not (s.401(4)); but the High Court may still act suo motu, including to enhance sentence.',
+        'Revision may be treated as an appeal (s.401(5)) where an appeal lay but the petitioner filed a revision under an erroneous belief that it did not, and it is in the interests of justice.',
+        'No revision against interlocutory orders (s.397(2)).',
+        'An acquittal resting on an invalid compounding of an offence may be set aside in revision.',
+        'Retrial may be ordered only in exceptional cases of patent illegality or gross miscarriage of justice where the interests of public justice require it, not merely because evidence was misappreciated or a provision wrongly read.'
+      ] },
+      { type: 'h', text: 'Sentence' },
+      { type: 'list', items: [
+        'Enhancement: only where the sentence is manifestly and grossly inadequate, and only after giving the accused an opportunity to show cause. The District Magistrate, Sessions Judge or Government pleader may draw the High Court’s attention to it, or the High Court may act suo motu. The High Court may enhance up to the maximum provided by law (now the Bharatiya Nyaya Sanhita, 2023), save in cases tried by Magistrates, where the Magistrate’s limits apply.',
+        'Reduction: after hearing the Government pleader, a sentence that is too severe may be reduced, but not below any statutory minimum.'
+      ] },
+      { type: 'p', text: 'Fact-finding: the High Court’s revisional jurisdiction is confined essentially to questions of law. It does not re-appreciate evidence, normally does not disturb concurrent findings of fact, and does not examine the sufficiency of material before the lower court; but it must ensure that natural justice is observed.' }
+    ]
+  },
+  {
+    id: 'drafting-09-t21', title: 'Reference to the High Court in civil cases',
+    key: 'Under s.113 and Order XLVI a subordinate court may refer a question of law or usage to the High Court when it entertains a reasonable doubt, and must refer when it thinks an Act, Ordinance or Regulation necessary to the case is invalid but undeclared; it states the facts, the point of doubt and its own opinion, hears the parties first, notifies them and forwards the record; under O.XLVI r.7 a District Court refers jurisdictional errors about Small Cause suits.',
+    body: [
+      { type: 'list', items: [
+        'Section 113 and Order XLVI rule 1: a court may state a case and refer it for the opinion of the High Court where, before or on hearing a suit or appeal in which the decree is not appealable, or in execution of such a decree, a question of law or usage having the force of law arises on which it entertains reasonable doubt. A reference should be made only on a genuine doubt of the presiding judge, not on the importunity of pleaders.',
+        'Proviso (added in 1951): where the court is satisfied that a case before it involves a question as to the validity of an Act, Ordinance or Regulation, the determination of which is necessary for the disposal of the case, and is of opinion that it is invalid or inoperative but it has not been so declared by the High Court of that State or the Supreme Court, it shall state a case setting out its opinion and reasons and refer it to the High Court.'
+      ] },
+      { type: 'h', text: 'Reasonable doubt' },
+      { type: 'p', text: 'A subordinate court cannot entertain a reasonable doubt on a point clearly decided by its High Court, unless the Supreme Court has cast doubt on that ruling. An appellate court with no jurisdiction to hear the appeal has no jurisdiction to make a reference.' },
+      { type: 'h', text: 'Mode of reference' },
+      { type: 'list', items: [
+        'Draw up a statement of the facts.',
+        'State the point on which doubt is entertained.',
+        'State the court’s own opinion on the point.',
+        'Each must be precise and clear, or the High Court may return the reference for amendment (O.XLVI r.5).'
+      ] },
+      { type: 'h', text: 'Order XLVI rule 7' },
+      { type: 'p', text: 'A District Court may refer a case to the High Court where it appears that a subordinate court, by erroneously holding a suit to be cognizable, or not cognizable, by a Court of Small Causes, has failed to exercise a jurisdiction vested in it or exercised one not vested in it. The District Court must first itself be of that opinion; it then has a discretion to refer, unless a party requires it, in which case it must. A Subordinate Judge sitting in appeal who thinks such a reference should be made submits the record to the District Judge with reasons. The true character of the suit must be described precisely in the heading.' },
+      { type: 'h', text: 'Procedure under the civil rules of practice' },
+      { type: 'list', items: [
+        'The parties must have an opportunity to show cause against the reference; the order of reference certifies this and records their objections.',
+        'The court notifies the parties present that their attendance in the High Court is not obligatory and that any party wishing to attend must enter appearance at the Deputy Registrar’s office by a specified date, not less than one month after the reference, and certifies that notice was given.',
+        'Under rule 7 the court does not submit its opinion on the merits (Ganga Datt v. Mandir Narayan Deota, AIR 1953 HP 31).',
+        'The record of the suit, any execution or later proceedings, and connected records are forwarded with the order.',
+        'If the High Court has not replied or fixed a date within two months, the Registrar’s attention is drawn to it.'
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-09-t22', title: 'Review under the Code of Civil Procedure',
+    key: 'Review (s.114, O.XLVII) is reconsideration by the same court, available to a person aggrieved by a decree or order not appealed (though appealable), not appealable, or on a Small Causes reference, only for discovery of new and important evidence not available despite due diligence, an error apparent on the face of the record, or any other analogous sufficient reason; it is not an appeal in disguise.',
+    body: [
+      { type: 'p', text: 'Review is re-examination or reconsideration of its own decision by the same court. It rests on two maxims: actus curiae neminem gravabit (an act of the court shall prejudice no one) and lex non cogit ad impossibilia (the law does not compel a person to do the impossible).' },
+      { type: 'section', act: 'Code of Civil Procedure, 1908', sec: '114', name: 'Review', text: 'Subject as aforesaid, any person considering himself aggrieved (a) by a decree or order from which an appeal is allowed by this Code, but from which no appeal has been preferred, (b) by a decree or order from which no appeal is allowed by this Code, or (c) by a decision on a reference from a Court of Small Causes, may apply for a review of judgment to the Court which passed the decree or made the order, and the Court may make such order thereon as it thinks fit.' },
+      { type: 'p', text: 'An aggrieved person is one who has suffered a legal grievance: a decision that wrongfully affects his title or deprives him of something to which he is entitled. Section 114 confers the substantive power; Order XLVII rule 1 sets its limits.' },
+      { type: 'h', text: 'Grounds (Order XLVII rule 1)' },
+      { type: 'list', items: [
+        'Discovery of new and important matter or evidence: the applicant must show that the evidence existed and was of undoubted character, was so material that its absence might cause a miscarriage of justice, and could not with reasonable care and diligence have been produced when the decree was passed; there must be no remissness on his part.',
+        'Mistake or error apparent on the face of the record: so manifest and clear that no court would allow it to stand, visible on a mere perusal of the record without other evidence. It may be of fact or law, for instance overlooking a well-known authority or an existing Supreme Court decision taking a contrary view. An ordinary error of law, or failure to interpret a complicated point correctly, is not such an error; nor is failure to consider a High Court decision. By the 1976 Explanation, a later contrary decision of the Supreme Court or a larger bench is not a ground.',
+        'Any other sufficient reason: a reason at least analogous to the first two (Chhajju Ram v. Neki).'
+      ] },
+      { type: 'caselaw', text: 'Lily Thomas v. Union of India, AIR 2000 SC 1650: review lies only to correct a mistake, not to substitute a view; it cannot be an appeal in disguise, and the mere possibility of two views is no ground for review.', ref: 'cl-02' },
+      { type: 'caselaw', text: 'Chhajju Ram v. Neki (Privy Council, 1922): “any other sufficient reason” in Order XLVII means a reason at least analogous to those specified in the rule.', ref: 'cl-03' },
+      { type: 'h', text: 'Review and appeal' },
+      { type: 'list', items: [
+        'Review is confined to Order XLVII rule 1; a decision cannot be reviewed because it is wrong on the merits, which is for an appellate court.',
+        'Where an appeal has been filed, review does not lie; but review may be sought first and an appeal filed later, the appeal then being stayed. If review succeeds, the appeal becomes infructuous. No court may review an order after it is confirmed in appeal.',
+        'A non-appealing party may seek review while another party’s appeal is pending, unless the ground is common to both or he can present it to the appellate court as respondent.',
+        'No review without notice to the opposite party; new evidence allegedly unknown to the applicant must be strictly proved (r.4).',
+        'If the judges hearing the application are equally divided, it is rejected (r.6).',
+        'An order rejecting review is not appealable; an order granting it may be challenged at once or in the appeal from the final decree (r.7).',
+        'No review of an order on a review application, or of a decree passed on review (r.9); once a review petition is dismissed, no further review lies.'
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-09-t23', title: 'Revision under the Code of Civil Procedure (section 115)',
+    key: 'The High Court may revise a case decided by a subordinate court in which no appeal lies, but only for jurisdictional error: exercising a jurisdiction not vested, failing to exercise a jurisdiction vested, or acting illegally or with material irregularity; interlocutory orders are revisable only if a decision in the applicant’s favour would have finally disposed of the suit, and the power is discretionary.',
+    body: [
+      { type: 'section', act: 'Code of Civil Procedure, 1908', sec: '115', name: 'Revision', text: '(1) The High Court may call for the record of any case which has been decided by any Court subordinate to such High Court and in which no appeal lies thereto, and if such subordinate Court appears (a) to have exercised a jurisdiction not vested in it by law, or (b) to have failed to exercise a jurisdiction so vested, or (c) to have acted in the exercise of its jurisdiction illegally or with material irregularity, the High Court may make such order in the case as it thinks fit: Provided that the High Court shall not, under this section, vary or reverse any order made, or any order deciding an issue, in the course of a suit or other proceeding, except where the order, if it had been made in favour of the party applying for revision, would have finally disposed of the suit or other proceedings. (2) The High Court shall not vary or reverse any decree or order against which an appeal lies either to the High Court or to any Court subordinate thereto. (3) A revision shall not operate as a stay of suit or other proceeding before the Court except where such suit or other proceeding is stayed by the High Court.' },
+      { type: 'h', text: 'Conditions' },
+      { type: 'list', items: [
+        'The order is a “case decided”. The Explanation includes any order, or order deciding an issue, in the course of a suit. A case is decided when rights or obligations of the parties are adjudicated, even if the suit is not finally decided; routine orders that decide no substantial right are not.',
+        'No appeal lies from it to the High Court or any subordinate court.',
+        'It suffers from jurisdictional error under clause (a), (b) or (c).'
+      ] },
+      { type: 'h', text: 'Scope' },
+      { type: 'p', text: 'Section 115 concerns jurisdiction alone: its irregular exercise, non-exercise or illegal assumption. The High Court satisfies itself that the order was within jurisdiction, that the case was one in which the court ought to exercise jurisdiction, and that in exercising it the court did not act illegally (in breach of some provision of law) or with material irregularity (an error of procedure that may have affected the decision). If satisfied on those three points, it cannot interfere merely because it differs, however strongly, on fact or law.' },
+      { type: 'list', items: [
+        'A decision on questions of law or fact not touching jurisdiction is final, however erroneous. A court has as much jurisdiction to decide wrongly as rightly.',
+        'An erroneous decision on a preliminary fact on which jurisdiction depends, leading the court to assume or refuse jurisdiction, is revisable.',
+        '“Illegally” and “material irregularity” refer to the manner of reaching the decision, not to its correctness; wilful disregard or conscious violation of a rule of law or procedure is material irregularity.',
+        'The High Court does not enter into the merits of the evidence.',
+        'It may act suo motu, so even a petition presented by an unauthorised person can lead to revision.'
+      ] },
+      { type: 'caselaw', text: 'Major S.S. Khanna v. Brig. F.J. Dhillon, AIR 1964 SC 497: “case” is a word of comprehensive import and includes part of a proceeding; but jurisdiction under section 115 is discretionary, and the availability of an appeal from the final decree is a relevant reason to decline to interfere.', ref: 'cl-04' }
+    ]
+  },
+  {
+    id: 'drafting-09-t24', title: 'How far the CPC applies to tribunals: NCLT, SEBI and SAT',
+    key: 'The CPC applies to tribunals only to the extent their own statutes and rules adopt it: the NCLT Rules borrow CPC forms for execution (r.57), affidavits (r.126, O.XIX r.3), documents (r.131) and witnesses and commissions (r.135, O.XVI and XXVI); SEBI has civil-court powers for discovery, summons, inspection and commissions (s.11(3)); and SAT is not bound by the CPC but by natural justice, with specified civil-court powers (s.15U).',
+    body: [
+      { type: 'p', text: 'The Code of Civil Procedure applies to tribunals only in a restricted manner. There is no fixed rule for which provisions apply; that depends on the statute and rules (including delegated legislation) governing each tribunal.' },
+      { type: 'h', text: 'NCLT (NCLT Rules, 2016)' },
+      { type: 'list', items: [
+        'Rule 57: on an application under rule 56 for execution of its order, the NCLT issues process in the forms provided in the CPC, considers any objection, and issues attachment or recovery warrants in CPC forms.',
+        'Rule 126: affidavits must conform to Order XIX rule 3 of the CPC.',
+        'Rule 131: unless the Rules provide otherwise, discovery, production and return of documents are governed by the CPC.',
+        'Rule 135: Orders XVI (summoning witnesses) and XXVI (commissions) of the CPC apply mutatis mutandis to summoning and examining persons on oath and issuing commissions.'
+      ] },
+      { type: 'h', text: 'SEBI (s.11(3), SEBI Act, 1992)' },
+      { type: 'p', text: 'While exercising powers under section 11(2)(i), (ia) or 11(2A), SEBI has the powers of a civil court trying a suit in respect of: (i) discovery and production of books of account and documents at a place and time it specifies; (ii) summoning and enforcing attendance of persons and examining them on oath; (iii) inspection of books, registers and documents of intermediaries and associated persons under section 12; (iv) inspection of books, registers and records of a listed or to-be-listed company under section 11(2A); and (v) issuing commissions for examining witnesses or documents.' },
+      { type: 'h', text: 'SAT (s.15U, SEBI Act, 1992)' },
+      { type: 'p', text: 'The Securities Appellate Tribunal is not bound by the procedure in the CPC but is guided by the principles of natural justice and, subject to the Act and rules, regulates its own procedure, including where it sits. For its functions it has the powers of a civil court in respect of: summoning and enforcing attendance and examining on oath; discovery and production of documents; receiving evidence on affidavits; issuing commissions; reviewing its decisions; dismissing an application for default or deciding it ex parte; setting aside such dismissal or ex parte order; and any other prescribed matter.' },
+      { type: 'caselaw', text: 'G.S. Rathore v. Union of India (Bombay HC, 21 June 2007): the legislature did not intend the CPC to apply to a tribunal stricto sensu; the paramount rule is natural justice with the tribunal’s own procedure, and the CPC applies only to the extent the statute specifically vests civil-court powers.', ref: 'cl-05' },
+      { type: 'example', text: 'In an NCLT oppression petition, a party wants the other side to produce board minutes. The NCLT applies the CPC rules on discovery through rule 131. On appeal before SAT in a SEBI matter, a party cannot insist on strict CPC procedure, but SAT can still summon witnesses and receive affidavits under section 15U.' }
+    ]
+  }
+];
+LEARN.drafting['drafting-09'].cases = {
+  'cl-01': { title: 'Hriday Nath Roy v. Ram Chandra Barna Sarma', citation: 'ILR 48 Cal 138 (FB), 1920', text: 'A Full Bench of the Calcutta High Court considered what “jurisdiction” means and how a court’s competence to try a suit is to be tested.\n\nIt held that jurisdiction may have to be considered with reference to place, value and nature of the subject matter, and that the classification into territorial jurisdiction, pecuniary jurisdiction and jurisdiction over the subject matter is of a fundamental character. It referred to the earlier order of reference in Sukh Lal v. Tara Chand, (1905) ILR 33 Cal 68, defining jurisdiction as the power of a court to hear and determine a cause and to adjudicate or exercise any judicial power in relation to it.\n\nPrinciple: a court must have territorial, pecuniary and subject-matter competence; jurisdiction is the authority to decide, not the correctness of the decision.\n\nDrafting lesson: a plaint must plead the facts that give the court each kind of jurisdiction: where the defendant resides or the cause of action arose, the valuation, and why the suit is of a civil nature not barred by any special law.' },
+  'cl-02': { title: 'Lily Thomas v. Union of India', citation: 'AIR 2000 SC 1650', text: 'Following the Supreme Court’s judgment in Sarla Mudgal on bigamous marriages after conversion, review petitions were filed contending that the judgment was wrong and violated fundamental rights.\n\nThe Supreme Court dismissed them. The power of review can be exercised only to correct a mistake, not to substitute a view; it must be exercised within the limits of the statute or rules conferring it. A review cannot be an appeal in disguise, and the mere possibility of two views on a subject is not a ground for review.\n\nPrinciple: review is narrow: error apparent, new evidence, or an analogous reason, never re-argument on the merits.\n\nDrafting lesson: a review petition must identify the specific error apparent on the face of the record or the new evidence, not repeat the arguments already rejected.' },
+  'cl-03': { title: 'Chhajju Ram v. Neki', citation: 'AIR 1922 PC 112', text: 'The Privy Council considered the scope of “any other sufficient reason” as a ground for review under Order XLVII rule 1 of the CPC.\n\nIt held that the words must be read as meaning a reason sufficient on grounds at least analogous to those specified immediately before them in the rule, namely the discovery of new and important matter or evidence and a mistake or error apparent on the face of the record. They do not open review to any reason that might justify a different result.\n\nPrinciple: the residuary ground of review is read ejusdem generis with the specific grounds.\n\nDrafting lesson: when relying on “any other sufficient reason”, show how the reason resembles the two specific grounds.' },
+  'cl-04': { title: 'Major S.S. Khanna v. Brig. F.J. Dhillon', citation: 'AIR 1964 SC 497', text: 'In a suit, the trial court decided certain issues in the course of the proceedings, and a revision was filed in the High Court under section 115. The question was whether an order deciding issues during a suit was a “case which has been decided”.\n\nThe Supreme Court held that the expression “case” is a word of comprehensive import; it includes a civil proceeding and is not restricted to the entirety of the proceeding, so an order deciding part of the controversy can be revised. But the jurisdiction under section 115 is discretionary: the High Court is not bound to interfere merely because the conditions in clauses (a), (b) and (c) are satisfied, and the fact that the aggrieved party has another remedy by appeal from the final decree is a relevant consideration for refusing to interfere.\n\nPrinciple: “case decided” is wide, but revision remains discretionary.\n\nNote: the 1999 amendment added the proviso to section 115(1), so an interlocutory order is now revisable only where a decision in the applicant’s favour would have finally disposed of the suit.' },
+  'cl-05': { title: 'G.S. Rathore v. Union of India', citation: 'Bombay High Court, 21 June 2007', text: 'The question was whether a tribunal was bound to follow the Code of Civil Procedure in its proceedings.\n\nThe Bombay High Court held that it is not the legislative intent that the provisions of the Code should apply to the tribunal stricto sensu. The paramount precept of procedure before the tribunal is the principle of natural justice, together with the tribunal’s own prescribed procedure. The CPC applies only to the limited extent that the statute (section 22(3) of the Administrative Tribunals Act, 1985 in that case) specifically vests the tribunal with the powers of a civil court.\n\nPrinciple: tribunals follow natural justice and their own rules; CPC provisions apply only so far as the statute adopts them.\n\nDrafting lesson: in pleadings before a tribunal, cite the specific rule or statutory provision that confers the procedural power sought, not the CPC generally.' }
+};
+
+/* ───────────── Chapter 10 · Pleadings ───────────── */
+LEARN.drafting['drafting-10'] = [
+  {
+    id: 'drafting-10-t01', title: 'What pleadings are, and how they came about',
+    key: 'Under Order VI Rule 1 CPC “pleading” means a plaint or a written statement: written statements by each party of the case it will make at the trial, so that the court knows what it must decide and each side knows what it must meet; a suit begins with a plaint in duplicate (s.26, O.IV r.3) and the defendant answers within 30 days of summons (O.VIII r.1).',
+    body: [
+      { type: 'p', text: 'When the king was the fountainhead of justice, a petitioner appeared before him in person and stated his case orally. The king then summoned the other side, heard the defence, questioned both parties himself and announced a decision. There were “pleadings” of a sort, but they were oral, and the record was largely a mental one; only a few significant decisions were written down. Pleadings remained oral in the Mughal period too.' },
+      { type: 'p', text: 'Under British rule, with the Diwani courts and later the High Courts, the administration of justice was separated from the executive. Litigation grew, oral hearings became impossible, and scribes began recording proceedings. In time litigants were allowed to bring their claims and contentions in writing and file them in court. Written proceedings made the court’s task easier, and by the end of the nineteenth century the system of pleadings had become elaborate and systematic. When the civil codes were drafted, its principles were given statutory form in the Code of Civil Procedure, 1908, supplemented by High Court rules, Supreme Court rules and special enactments.' },
+      { type: 'h', text: 'Meaning' },
+      { type: 'p', text: 'Order VI Rule 1 says that “pleading” shall mean plaint or written statement. Mogha expands this: pleadings are statements in writing drawn up and filed by each party to a case, stating what his contentions will be at the trial and giving all such details as his opponent needs to know in order to prepare his case in answer.' },
+      { type: 'list', items: [
+        'Plaint: the document stating the cause of action and the other details and particulars in support of the plaintiff’s claim.',
+        'Written statement: the defendant’s statement of defence, containing all material facts and objections on which he admits or denies the claim.',
+        'In civil courts the grievance is called a plaint; in criminal courts, a complaint. Both are statements of grievance asking for a remedy.'
+      ] },
+      { type: 'section', act: 'Code of Civil Procedure, 1908', sec: '26', name: 'Institution of suits', text: 'Every suit shall be instituted by the presentation of a plaint or in such other manner as may be prescribed. In every plaint, facts shall be proved by affidavit.' },
+      { type: 'p', text: 'Order IV Rule 3 requires every suit to be instituted by presenting a plaint in duplicate to the court or to an officer it appoints. Once the suit is instituted, summons issues to the defendant under Order VIII Rule 1 to appear and file a written statement of his defence within thirty days from service of the summons. The court may extend this for reasons recorded in writing, but not beyond ninety days from service; in a commercial suit the outer limit of 120 days is strict and the right to file is forfeited after it.' },
+      { type: 'h', text: 'Pleadings are construed liberally' },
+      { type: 'p', text: 'Because the object of pleadings is to identify the facts in issue for the parties and the court, they are not read narrowly or pedantically. Where a document is referred to and relied on in a pleading, its contents may be treated as part of the pleading. This applies all the more where the document is, say, a landlord’s notice to the tenant on the very subject of the dispute: the opposite party is fixed with knowledge of what it says.' },
+      { type: 'p', text: 'Pleadings are the foundation of any litigation and must be drafted with great care. At the evidence and argument stages, a party may not depart from the points raised in its pleadings, or raise a new ground of claim or a fact inconsistent with them, except by amendment under Order VI Rule 17. Another permitted departure is the defendant’s plea of set-off or counter-claim under Order VIII.' },
+      { type: 'example', text: 'A supplier files a plaint claiming ₹8,40,000 for goods sold. The buyer’s written statement admits delivery but pleads that ₹2,00,000 was paid in cash and claims a set-off of ₹1,10,000 for defective goods. Those two documents fix the battle lines: the court will frame issues only on the cash payment and the set-off, and neither side may later argue, for instance, that the contract was void, unless the pleading is amended.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t02', title: 'Object, function and importance of pleadings',
+    key: 'Pleadings give each party fair notice of the other’s case, define the issues of fact and law, prevent surprise, spare proof of admitted facts and form a permanent record; they also fix for the court the area beyond which the dispute may not go, so no relief can be granted on a ground not pleaded.',
+    body: [
+      { type: 'p', text: 'The paramount object of all procedural rules is to regulate the business of the courts so that justice is done between the parties according to their rights. The whole object of pleading is to give each party fair notice of the opponent’s case and to bring out the real matters in dispute. Each side must know what is admitted and what is denied, so that it comes to trial prepared. Facts admitted need not be proved, which saves the expense and trouble of evidence; the parties can then concentrate on the issues the court frames from the facts one side alleges and the other denies.' },
+      { type: 'p', text: 'Odgers, in his Pleading and Practice, explains why: the defendant is entitled to know what the plaintiff alleges against him, and the plaintiff to know what defence will be raised. Unless both know exactly what they are fighting about before the trial, they may spend heavily on proving facts the other side would at once concede. Long experience has shown that the best method is to make each party state his own case and answer his opponent’s before the hearing.' },
+      { type: 'h', text: 'Main objects' },
+      { type: 'list', items: [
+        'To define the issues of fact and the questions of law to be decided between the parties.',
+        'To give fair notice of the case to be met, so that the opposite party may direct its evidence to the issues disclosed.',
+        'To provide a brief summary of each party’s case, readily available for reference, and a permanent record of the questions raised and decided, so as to prevent future litigation on matters already adjudicated.'
+      ] },
+      { type: 'h', text: 'Function' },
+      { type: 'p', text: 'Pleadings serve the court as much as the parties. They define with precision the area beyond which, without the court’s leave and a consequential amendment, the conflict must not be allowed to extend.' },
+      { type: 'h', text: 'Importance' },
+      { type: 'p', text: 'The art of pleading is at least as important as any other part of an advocate’s work, and it demands skill and experience. A party’s case is the case set out in its pleading. No relief can be granted on a ground not pleaded. A purely legal ground may be allowed at a later stage, but a plea on a question of fact, or of mixed law and fact, cannot be raised later. A finding based on no pleading and no evidence cannot be sustained.' },
+      { type: 'h', text: 'Rule of pleading and rule of proof' },
+      { type: 'p', text: 'Keep the two apart. That inconsistent pleas may be raised in the alternative is a well-established rule of pleading. Whether a plea is proved depends on the substantive law and the law of evidence. A party may plead in the alternative, but it will still have to prove whichever plea it relies on.' },
+      { type: 'caselaw', text: 'Om Prabha Jain v. Abnash Chand Jain, AIR 1968 SC 1083: evidence led on a matter not raised in the pleadings cannot be looked at; the rule is “no pleading, no evidence”.', ref: 'cl-01' }
+    ]
+  },
+  {
+    id: 'drafting-10-t03', title: 'Fundamental rule 1: plead facts, not law',
+    key: 'Order VI Rule 2 yields four fundamental rules, the first being that a pleading states facts and not law, because the court knows the law and applies it to the facts; the exceptions are foreign law, custom, mixed questions of law and fact, legal pleas such as limitation or estoppel, and legal inferences that rest on facts also pleaded.',
+    body: [
+      { type: 'p', text: 'Order VI Rule 2(1) provides that every pleading shall contain, and contain only, a statement in a concise form of the material facts on which the party pleading relies for his claim or defence, but not the evidence by which they are to be proved. From this rule four fundamental principles are drawn:' },
+      { type: 'list', items: [
+        'A pleading shall contain only a statement of facts, not law.',
+        'It shall contain all material facts, and material facts only.',
+        'It shall state only the facts relied on, not the evidence by which they are to be proved.',
+        'It shall state those facts concisely, but with precision and certainty.'
+      ] },
+      { type: 'p', text: 'A party complaining of an injury can recover only secundum allegata et probata: according to what is both alleged and proved. That is why the pleading must contain the facts which, if proved, give the right to relief.' },
+      { type: 'h', text: 'Why facts and not law' },
+      { type: 'p', text: 'The court is presumed to know the law of the land. The parties’ job is to state the facts; the court’s job is to apply the law to them. A pleading that says “the defendant is liable to pay damages under section 73 of the Contract Act” states a conclusion of law, not a fact. What should be pleaded are the facts: the contract, its terms, the breach and the loss. The legal consequence follows from those facts, whether or not the section is named.' },
+      { type: 'h', text: 'Exceptions' },
+      { type: 'list', items: [
+        'Foreign law: the courts do not take judicial notice of foreign law, so it is a question of fact and must be pleaded like any other fact.',
+        'Custom and usage: a custom having the force of law, for example a local custom of succession or of marriage, must be pleaded, because the court does not know it.',
+        'Mixed questions of law and fact: where the legal right depends on facts, such as a claim of title by adverse possession, the facts constituting the right must be stated along with the legal character claimed.',
+        'Legal pleas: pleas such as limitation, res judicata, estoppel or want of notice under section 80 CPC must be raised specifically, so the other side is not taken by surprise (Order VIII Rule 2).',
+        'Inferences of law: a party may state a legal inference (that the defendant is a trustee, or that a transfer is benami) provided the facts on which the inference rests are also pleaded.'
+      ] },
+      { type: 'example', text: 'Plaint paragraph, wrongly drafted: “The defendant has committed breach of contract under the Indian Contract Act and is liable to the plaintiff.” Correctly drafted: “By an agreement dated 4 March 2026 the defendant agreed to deliver 500 tonnes of cement at ₹6,200 per tonne at the plaintiff’s site by 30 April 2026. The defendant delivered no cement. The plaintiff bought the same quantity in the market at ₹6,900 per tonne on 5 May 2026.” The second version states facts; the liability follows in law.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t04', title: 'Fundamental rule 2: all material facts, and only material facts',
+    key: 'Material facts are those a plaintiff must prove to establish the cause of action, or a defendant to establish the defence; omitting one can defeat the claim, and immaterial facts must be left out, except that conditions precedent need not be averred (O.VI r.6), facts the law presumes need not be pleaded (r.13) and introductory matters of inducement may be stated.',
+    body: [
+      { type: 'p', text: 'The pleading must contain every material fact. A fact is material if the party pleading must prove it to succeed: without it, the cause of action or defence is incomplete. If a material fact is omitted, the party may not be allowed to lead evidence on it at the trial, and the claim may fail for want of pleading. The test is: if this fact were not proved, would the claim or defence fail? If so, it is material.' },
+      { type: 'p', text: 'Equally, the pleading should contain only material facts. Facts that do not affect the right claimed or the defence merely burden the record, embarrass the opponent and may be struck out under Order VI Rule 16.' },
+      { type: 'h', text: 'Facts that are material: illustrations' },
+      { type: 'list', items: [
+        'In a suit for malicious prosecution: the prosecution by the defendant, its termination in the plaintiff’s favour, the absence of reasonable and probable cause, malice, and the damage suffered.',
+        'In a suit on a contract: the contract, its terms, performance or readiness to perform by the plaintiff, breach by the defendant and the damage.',
+        'In a suit for specific performance: also the plaintiff’s continuous readiness and willingness to perform his part, which must be specifically averred.'
+      ] },
+      { type: 'h', text: 'Facts not material' },
+      { type: 'p', text: 'The history of how the parties came to know one another, the plaintiff’s opinion of the defendant’s character, or the details of earlier unrelated quarrels do not establish any element of the claim and should not appear.' },
+      { type: 'h', text: 'Exceptions' },
+      { type: 'list', items: [
+        'Condition precedent (Order VI Rule 6): a party need not aver performance or occurrence of a condition precedent; it is implied in his pleading. The opposite party who intends to contest it must specifically say so in his pleading. For example, the plaintiff need not plead that a notice was served where a notice was a condition precedent; the defendant must raise non-service.',
+        'Presumptions of law (Order VI Rule 13): neither party need allege a fact which the law presumes in his favour, or as to which the burden of proof lies on the other side, unless the other side has first specifically denied it. In a suit on a promissory note, the plaintiff need not plead consideration, because section 118 of the Negotiable Instruments Act, 1881 presumes it. Nor need he plead that the defendant executed it freely, because the burden of proving force or fraud lies on the defendant.',
+        'Only presumptions that the court “shall presume” fall in this exception. Facts which the court “may presume” must still be pleaded.',
+        'Matters of inducement: introductory facts such as the names of the parties, their relationship and profession, and the circumstances in which the dispute arose may be stated briefly, even though not strictly material, so the court understands the case.'
+      ] },
+      { type: 'caselaw', text: 'Sethani v. Bhana, AIR 1993 SC 956: where an old, illiterate, blind tribal woman executed a sale deed in favour of a relative with whom she lived and on whom she depended, the burden lay on that relative to show that the deed was free of undue influence.', ref: 'cl-02' },
+      { type: 'p', text: 'Sethani shows the other side of the presumption rule: where the law places the burden on the opponent, the pleader need not anticipate and negative it. He should not plead what the law presumes in his favour.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t05', title: 'Fundamental rule 3: facts, not the evidence that proves them',
+    key: 'A pleading states the facta probanda (the facts to be proved) and not the facta probantia (the evidence by which they are proved), as Ratti Lal v. Raghu explains; so condition of mind, notice and implied contracts are alleged as facts (O.VI rr.10–12), and only writ and election petitions must also set out evidence.',
+    body: [
+      { type: 'p', text: 'The third rule is that a pleading states the material facts on which the party relies, but not the evidence by which they are to be proved. Without this rule there would be no limit to the details, and the chief object of pleading, a short statement of each side’s case, would disappear. Yet evidence also consists of facts. How then are the two kinds of facts told apart?' },
+      { type: 'caselaw', text: 'Ratti Lal v. Raghu, AIR 1954 VP 53: material facts are those a plaintiff must allege to show a right to sue or a defendant must allege to constitute his defence; these are facta probanda and are pleaded. The facts by which they are proved are facta probantia and are not pleaded.', ref: 'cl-03' },
+      { type: 'list', items: [
+        'Facta probanda: the facts to be proved, on which the party relies. They must be stated in the pleading.',
+        'Facta probantia: the evidentiary facts through which the facta probanda are established. They are relevant at the trial, but are not stated in the pleading.'
+      ] },
+      { type: 'p', text: 'Sometimes the two merge. If A married B according to a particular custom, the custom is both the fact in issue and the means of proving the marriage. It is enough to plead that the marriage was celebrated according to that custom; at the evidence stage the party may refer to a manual of customary law recording it.' },
+      { type: 'h', text: 'Rules in the CPC that apply the principle' },
+      { type: 'list', items: [
+        'Condition of mind (Order VI Rule 10): where malice, fraudulent intention, knowledge or another condition of mind is material, it is enough to allege it as a fact, without setting out the circumstances from which it is to be inferred. In a malicious prosecution suit, plead that the defendant was actuated by malice; do not narrate past hostility.',
+        'Notice (Order VI Rule 11): where notice to a person is material, allege the notice as a fact, unless the form or precise terms of the notice, or the circumstances from which it is inferred, are material. Where a monthly tenancy is determined by a notice to quit, the date and terms of the notice are material and must be stated.',
+        'Implied contract or relation (Order VI Rule 12): where a contract or relation is to be implied from letters, conversations or circumstances, allege it as a fact and refer to them generally, without setting them out. If inferred from letters, give their dates. Alternatives may be pleaded.',
+        'Presumptions of law (Order VI Rule 13): facts presumed by law need not be pleaded until specifically denied.'
+      ] },
+      { type: 'h', text: 'Exception' },
+      { type: 'p', text: 'The only exception to this rule is in writ petitions and election petitions. There the petitioner must state the matters of evidence in support of the allegations, because the petition is usually decided on affidavits, and in election petitions the law requires full particulars of every corrupt practice alleged.' },
+      { type: 'example', text: 'A plaint in a suit on fraud should not say: “On 3 January 2026, at the Lajpat Nagar office, the defendant showed the plaintiff a forged title search report from M/s K. & Co., and his clerk told the plaintiff that the property was free of encumbrances, as the plaintiff’s witness Mr R. will depose.” It should state the fraudulent representation as a fact with its particulars: that the defendant represented that the property was free from encumbrances, knowing it was mortgaged to the State Bank, with intent to induce the plaintiff to buy it. Who saw the report and who will depose are matters of evidence.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t06', title: 'Fundamental rule 4: concise, but precise and certain',
+    key: 'Material facts must be stated concisely but with precision and certainty, in consecutively numbered paragraphs each holding one allegation, in chronological order, with dates, sums and numbers in figures and words; brevity never at the cost of clarity, consistent names and terms throughout, and the exact words of any statute relied on.',
+    body: [
+      { type: 'p', text: 'Order VI Rule 2 requires the material facts to be stated concisely, but with precision and certainty. The pleading must be divided into paragraphs, numbered consecutively, each allegation so far as convenient in a separate paragraph. Dates, sums and numbers are expressed in figures and words.' },
+      { type: 'p', text: 'A pleading should be brief and to the point, with no obscurity, vagueness or ambiguity. But brevity must not come at the cost of precision. Where every fact stated is material, all of it must be pleaded, even if the pleading becomes long. Prolixity is justified when brevity would cost clarity; what is never justified is surplus matter.' },
+      { type: 'p', text: 'To achieve this, the draftsman needs a good command of language and grammar and must know the exact meaning of words. Long, complex sentences that may become ambiguous should be avoided.' },
+      { type: 'h', text: 'Drafting points' },
+      { type: 'list', items: [
+        'Give names of persons and places accurately and spell them correctly, and keep the same spelling throughout.',
+        'State facts in the active voice, naming who did what. “The notice was served” hides the actor; “The plaintiff served the notice on the defendant” does not.',
+        'Avoid circumlocution and paraphrase.',
+        'Use short, terse sentences. Avoid “ifs” and “buts”, which take away certainty.',
+        'Avoid pronouns like “he”, “she” or “that” where possible. Where used, they must clearly refer to one person or thing.',
+        'Refer to the parties as “the plaintiff” and “the defendant” rather than only by name.',
+        'Call things by their correct names and keep to the same description throughout. If it is “the suit premises” in paragraph 2, it is not “the shop” in paragraph 7.',
+        'Where the action is founded on a statute, use the exact language of the statute.',
+        'Give necessary particulars of every fact. If they are long, put them in a schedule and refer to it clearly. Avoid repetition.',
+        'Each paragraph deals with one fact, but the whole must read as a well-knit narrative, in strict chronological order.',
+        'Express dates, sums and numbers in figures as well as words.'
+      ] },
+      { type: 'example', text: 'Weak: “That the defendant took a loan from the plaintiff some time back which he has not repaid in spite of several reminders and is liable.” Better, in two paragraphs: “2. That on 10 February 2025 the plaintiff advanced to the defendant a loan of ₹5,00,000 (Rupees five lakh only) by cheque No. 004512 drawn on HDFC Bank, Andheri branch, repayable on demand with interest at 12% per annum.” “3. That the plaintiff demanded repayment by letters dated 2 June 2025 and 14 August 2025. The defendant has not repaid the loan or any part of it.”' }
+    ]
+  },
+  {
+    id: 'drafting-10-t07', title: 'Signing, verification and striking out',
+    key: 'Every pleading is signed by the party and his pleader (O.VI r.14), or by a person he authorises if he is absent or for other good cause; it is verified at the foot, paragraph by paragraph, distinguishing personal knowledge from information believed true, with place and date (r.15), supported by an affidavit (r.15(4)); false verification is an offence, and unnecessary, scandalous or vexatious matter may be struck out (r.16).',
+    body: [
+      { type: 'h', text: 'Signature: Order VI Rule 14' },
+      { type: 'p', text: 'Every pleading must be signed by the party and by his pleader, if any. Where the party, because of absence or other good cause, cannot sign, it may be signed by any person duly authorised by him to sign it or to sue or defend on his behalf. The purpose is to prevent a party from later denying that he authorised the proceedings. So even a pleader holding a vakalatnama cannot sign alone: the pleading must bear the party’s signature, thumb impression or other mark, unless the party is absent in a sense that prevents him from being present. The authority of the person signing on his behalf must be produced before the court.' },
+      { type: 'h', text: 'Verification: Order VI Rule 15' },
+      { type: 'list', items: [
+        'Every pleading is verified at the foot by the party, or by one of the parties, or by some other person proved to the court’s satisfaction to be acquainted with the facts.',
+        'The person verifying states, by reference to the numbered paragraphs, what he verifies of his own knowledge and what he verifies on information received and believed to be true.',
+        'The verification is signed by the person making it, and states the date and place of signing.',
+        'Sub-rule (4), added in 2002, requires the person verifying also to furnish an affidavit in support of the pleading.'
+      ] },
+      { type: 'p', text: 'Verification fixes responsibility for the statements in the pleading on some person before the court adjudicates on them. A false verification is itself an offence of giving false evidence, now punishable under the Bharatiya Nyaya Sanhita, 2023 (formerly the Indian Penal Code, 1860), so the responsibility is a serious one. Leave some space after the signature to the pleading, then begin the verification.' },
+      { type: 'p', text: 'In commercial suits, Order VI Rule 15A (inserted by the Commercial Courts Act, 2015) replaces this with a statement of truth in the form in the Appendix to the CPC.' },
+      { type: 'h', text: 'Striking out: Order VI Rule 16' },
+      { type: 'p', text: 'The court may at any stage order to be struck out or amended any matter in a pleading which is unnecessary, scandalous, frivolous or vexatious, which may tend to prejudice, embarrass or delay the fair trial of the suit, or which is otherwise an abuse of the process of the court. Matter that is relevant and pertinent will not be struck out merely because it is scandalous. An application to strike out impertinent matter should not leave the pleading inconsistent, meaningless or insufficient; if so, the pleading should instead be amended.' },
+      { type: 'draft', title: 'Verification of a plaint', lines: [
+        "^VERIFICATION",
+        "I, {{name}}, son of Shri {{father’s name}}, the plaintiff above named, do hereby verify that the contents of paragraphs {{numbers}} of the above plaint are true and correct to my personal knowledge, and the contents of paragraphs {{numbers}} are based on information received, which I believe to be true.",
+        "Signed and verified at {{place}} on this {{day}} day of {{month}}, {{year}}.",
+        ">{{Signature}}",
+        ">Plaintiff"
+      ] },
+      { type: 'example', text: 'A plaint by a company is signed by its General Manager, who has no board resolution in his favour. The verification says only “true to the best of my knowledge” for all 22 paragraphs, though paragraphs 14 to 18 rest on a surveyor’s report. Both are defects: the authority must be produced, and the verification must separate personal knowledge from information, naming the source where it is information.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t08', title: 'Amendment of pleadings and inconsistent defences',
+    key: 'Under Order VI Rule 17 the court may allow amendment at any stage to decide the real controversy, liberally and on terms, unless it introduces a new and time-barred case or causes injustice that costs cannot cure; after trial has begun, only if the party shows that despite due diligence it could not raise the matter earlier; inconsistent defences may be pleaded in the alternative, with an election at the evidence stage.',
+    body: [
+      { type: 'p', text: 'Courts and tribunals exist to do justice between the parties within statutory limits. Undue emphasis on technicalities would cramp their powers and defeat their purpose. So pleadings are not construed too strictly; regard is had to substance, not form. Within the limits laid down by the Supreme Court, a tribunal’s discretion to allow amendment is as wide as a civil court’s, and the same settled principles govern both.' },
+      { type: 'section', act: 'Code of Civil Procedure, 1908', sec: 'O.VI r.17', name: 'Amendment of pleadings', text: 'The Court may at any stage of the proceedings allow either party to alter or amend his pleadings in such manner and on such terms as may be just, and all such amendments shall be made as may be necessary for the purpose of determining the real questions in controversy between the parties: Provided that no application for amendment shall be allowed after the trial has commenced, unless the Court comes to the conclusion that in spite of due diligence, the party could not have raised the matter before the commencement of trial.' },
+      { type: 'h', text: 'Governing principles' },
+      { type: 'list', items: [
+        'The general rule is that a party is not allowed, by amendment, to set up a new case or a new cause of action, particularly where a suit on that new cause of action would be barred by time.',
+        'Where the amendment does not add a new cause of action or raise a different case, but is only a different or additional approach to the same facts, it is allowed even after the limitation period has expired.',
+        '“Cause of action” here does not mean every fact the plaintiff must prove; a “new” case means a new set of ideas. The court will not allow a party to introduce, after the lapse of time, a new case that time has already barred.',
+        'However negligent the original omission and however late the application, an amendment may be allowed if it can be made without injustice to the other side, usually on payment of costs.',
+        'Whether an amendment introduces a new case, a new or alternative relief, a correction of description or a change in the character of the suit is decided on the facts of each case.',
+        'There is no invariable rule that an amendment which takes away the opponent’s plea of limitation must be refused. The court may allow it where the omission was a bona fide mistake.',
+        'The proviso added in 2002 is a real limit: once the trial has commenced, the applicant must show due diligence.'
+      ] },
+      { type: 'p', text: 'The rule of amendment is essentially a rule of justice, equity and good conscience.' },
+      { type: 'h', text: 'Inconsistent defences' },
+      { type: 'p', text: 'A defence is not ruled out merely because it is inconsistent with another defence. A party may raise inconsistent defences in the alternative. But when evidence is led, he must elect which of the alternative defences he will prove. Pleas that depend for proof on flatly contradictory facts (“I never signed the bond” and “I signed it but repaid it”) are risky together: the first, if disbelieved, damages the credibility of the second.' },
+      { type: 'example', text: 'A plaintiff sued for ₹12 lakh as the price of goods, and before issues were framed discovered that the invoice total was ₹13.2 lakh. An amendment to correct the figure and claim interest under section 34 CPC on the same transaction is ordinarily allowed. An amendment two years after the cause of action, adding a claim for a separate consignment sold on a different contract and now time-barred, would ordinarily be refused.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t09', title: 'Special averments: injunction, money and property suits',
+    key: 'Injunctions, temporary under Order XXXIX or perpetual by decree, are equitable and discretionary, so a plaintiff must show clean, fair dealing; a money suit states the precise sum (or an approximate one where accounts are unsettled), an interest claim gives basis, rate, dates, total and daily rate (O.VII r.2A), property is described by boundaries or survey numbers (r.3) and a representative plaintiff shows his interest and authority (r.4).',
+    body: [
+      { type: 'h', text: 'Suits for injunction' },
+      { type: 'p', text: 'Preventive relief is granted at the court’s discretion by injunction, temporary or perpetual. An injunction is equitable relief, and he who seeks equity must do equity. A party asking for an injunction must satisfy the court that its own dealing has been fair, honest and free of fraud or illegality. The discretion is exercised judicially, not arbitrarily.' },
+      { type: 'list', items: [
+        'Prohibitory injunction: restrains the defendant from doing an act.',
+        'Mandatory injunction: compels the defendant to do an act, for example to remove an obstruction.',
+        'Temporary injunction: interim relief during the suit, regulated by Order XXXIX CPC.',
+        'Perpetual injunction: granted only by the decree at the hearing, on the merits of the suit.'
+      ] },
+      { type: 'h', text: 'Courts and filing' },
+      { type: 'p', text: 'The CPC is adjectival law: it does not create or take away rights. Below the Supreme Court and High Courts, the highest civil court in a district is the District Judge, followed by Additional District Judges. Lower civil courts are divided territorially and by pecuniary limits into Civil Judge (Senior Division), Civil Judge (Junior Division) and Small Cause Courts. A civil suit is presented, in most districts, at a computerised filing centre.' },
+      { type: 'h', text: 'Money suits: Order VII Rule 2' },
+      { type: 'p', text: 'Where the plaintiff seeks recovery of money, the plaint must state the precise amount claimed. But where he sues for mesne profits, for an amount due on unsettled accounts, for movables in the defendant’s possession, or for debts whose value he cannot estimate with reasonable diligence, he states the amount or value approximately.' },
+      { type: 'h', text: 'Interest claims: Order VII Rule 2A' },
+      { type: 'list', items: [
+        'Whether interest is claimed in relation to a commercial transaction within section 34 CPC.',
+        'Whether it is claimed under a contract, under a named Act, or on some other basis, which must be stated.',
+        'The rate claimed, the date from which and the date to which it is calculated.',
+        'The total interest claimed to the date of calculation, and the daily rate at which it accrues after that date.'
+      ] },
+      { type: 'h', text: 'Immovable property: Order VII Rule 3' },
+      { type: 'p', text: 'The plaint must describe the property sufficiently to identify it. Where it can be identified by boundaries or by numbers in a settlement or survey record, those boundaries or numbers must be given. A vague description can make the decree inexecutable.' },
+      { type: 'h', text: 'Representative suits: Order VII Rule 4' },
+      { type: 'p', text: 'Where the plaintiff sues in a representative character (as executor, trustee, karta, or on behalf of numerous persons with the court’s permission under Order I Rule 8), the plaint must show not only that he has an actual existing interest in the subject matter, but that he has taken any steps necessary to enable him to sue about it, such as obtaining probate.' },
+      { type: 'example', text: 'Interest paragraph in a commercial money suit: “The plaintiff claims interest under clause 9 of the supply agreement dated 1 April 2025, a commercial transaction within section 34 CPC, at 18% per annum on ₹14,60,000 from 1 October 2025 to 30 November 2026, amounting to ₹3,05,760, and further interest at ₹720 per day from 1 December 2026 until realisation.”' }
+    ]
+  },
+  {
+    id: 'drafting-10-t10', title: 'Dilatory pleas and interlocutory applications',
+    key: 'Dilatory pleas raise only formal objections that delay the trial (insufficient court fee, misjoinder, stay under section 10) and must be taken at the earliest opportunity; interlocutory applications settle intervening matters during the suit under section 94 and the Orders (commission, injunction, receiver, security), and are incidental or supplemental proceedings.',
+    body: [
+      { type: 'h', text: 'Dilatory pleas' },
+      { type: 'p', text: 'Pleas that merely delay the trial on the merits are called dilatory pleas. They raise formal objections to the proceedings and give no substantial answer to the merits: for example, that the court fee paid is insufficient, that the suit should be stayed under section 10 CPC because the same matter is pending in an earlier suit, or that there is a misjoinder or non-joinder of parties. They must be raised at the earliest opportunity. Objections to misjoinder and non-joinder are deemed waived unless taken at the earliest possible opportunity (Order I Rule 13). Some dilatory pleas cannot be taken in the pleading at all and require separate proceedings; others may be taken in the written statement under “Preliminary Objections” or by a separate application.' },
+      { type: 'h', text: 'Interlocutory applications' },
+      { type: 'p', text: '“Interlocutory” means not deciding the cause, but settling some intervening matter relating to it. After the suit is instituted and before it is finally disposed of, the court may make such interlocutory orders as appear just and convenient.' },
+      { type: 'section', act: 'Code of Civil Procedure, 1908', sec: '94', name: 'Supplemental proceedings', text: 'In order to prevent the ends of justice from being defeated the Court may, if it is so prescribed, (a) issue a warrant to arrest the defendant and bring him before the Court to show cause why he should not give security for his appearance; (b) direct the defendant to furnish security to produce any property belonging to him or to place it at the disposal of the Court, or order the attachment of any property; (c) grant a temporary injunction and in case of disobedience commit the person guilty thereof to the civil prison and order that his property be attached and sold; (d) appoint a receiver of any property and enforce the performance of his duties by attaching and selling his property; (e) make such other interlocutory orders as may appear to the Court to be just and convenient.' },
+      { type: 'p', text: 'Section 94 states the general powers; the detailed procedure is in the First Schedule. Typical interlocutory applications are for appointment of a commissioner (Order XXVI), a temporary injunction (Order XXXIX), appointment of a receiver (Order XL), arrest or attachment before judgment (Order XXXVIII), payment into court, and security for costs (Order XXV).' },
+      { type: 'caselaw', text: 'Rashtriya Ispat Nigam Ltd. v. Verma Transport Co., AIR 2006 SC 2800, relying on Vareed Jacob v. Sosamma Geevarghese, AIR 2004 SC 3992: incidental proceedings arise out of the main proceeding, while supplemental proceedings under section 94 are taken to prevent the ends of justice being defeated.', ref: 'cl-04' },
+      { type: 'p', text: 'An interlocutory application is drafted like a short petition: title of the suit, the provision invoked, the facts that make the order necessary, the grounds, and the prayer, supported by an affidavit. Because it is decided on affidavits, unlike the plaint, it must state the facts relied on with their source.' },
+      { type: 'example', text: 'In a suit for permanent injunction to restrain a neighbour from building on a common passage, the plaintiff files, with the plaint, an application under Order XXXIX Rules 1 and 2 read with section 151 CPC. It pleads a prima facie case (the sale deeds show the passage as common), balance of convenience (construction will block the only access) and irreparable injury (a completed structure cannot easily be undone), and prays for an ad interim injunction pending the hearing.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t11', title: 'The plaint: Order VII Rule 1 and the cause-title',
+    key: 'A plaint must contain the court, the parties’ names, descriptions and residences, any minority or unsoundness of mind, the facts of the cause of action and when it arose, facts showing jurisdiction, the relief, any set-off or relinquishment, and valuation for jurisdiction and court fee (O.VII r.1); it opens with the court, a space for court-fee stamps and suit number, and a cause-title describing each party in the right form.',
+    body: [
+      { type: 'h', text: 'Particulars: Order VII Rule 1' },
+      { type: 'list', items: [
+        '(a) the name of the court in which the suit is brought;',
+        '(b) the name, description and place of residence of the plaintiff;',
+        '(c) the name, description and place of residence of the defendant, so far as they can be ascertained;',
+        '(d) where the plaintiff or defendant is a minor or a person of unsound mind, a statement to that effect;',
+        '(e) the facts constituting the cause of action and when it arose;',
+        '(f) the facts showing that the court has jurisdiction;',
+        '(g) the relief which the plaintiff claims;',
+        '(h) where the plaintiff has allowed a set-off or relinquished a portion of his claim, the amount allowed or relinquished;',
+        '(i) a statement of the value of the subject matter for the purposes of jurisdiction and court fees, so far as the case admits.'
+      ] },
+      { type: 'h', text: 'Heading' },
+      { type: 'p', text: 'The name of the court comes at the top of the first page. If a court has several jurisdictions, the jurisdiction invoked is stated below its name (for example, “Original Jurisdiction”). Space is left above for court-fee stamps, and below the court’s name for the suit number, which the registry fills in: “Suit No. ____ of ____”.' },
+      { type: 'h', text: 'Cause-title' },
+      { type: 'p', text: 'Then come the names of the parties, with full particulars, plaintiff first, then defendant. Where there are several, they are numbered as plaintiff No. 1, defendant No. 1, and so on. After the parties comes the title of the suit: “Suit for specific performance and damages”, “Suit for recovery of money”, “Suit for damages for malicious prosecution”, or “Petition for restitution of conjugal rights under section 9 of the Hindu Marriage Act, 1955”. Where a party is a minor or of unsound mind, that fact and the name of the next friend or guardian appear in the cause-title. Form No. 2 in Appendix A to the First Schedule of the CPC helps in difficult cases.' },
+      { type: 'h', text: 'Describing each kind of party' },
+      { type: 'list', items: [
+        'Individual: AB, son of ____, aged ____, resident of ____.',
+        'Proprietary concern: AB, son of ____, aged ____, resident of ____, proprietor of M/s XYZ, carrying on business at ____. A proprietary concern is not a legal person; the proprietor sues or is sued.',
+        'Partnership firm: M/s XYZ, a partnership firm registered under the Indian Partnership Act, 1932, having its principal place of business at ____ (a firm may sue or be sued in the firm name under Order XXX).',
+        'Company: XYZ Private Limited, a company incorporated under the Companies Act, 2013 (or the Companies Act, 1956), having its registered office at ____.',
+        'Company in liquidation: XYZ Limited (in liquidation), through its liquidator Mr ABC, having his office at ____.',
+        'Statutory corporation: Life Insurance Corporation of India, established under the Life Insurance Corporation Act, 1956, having its central office at ____.',
+        'Municipality: the Municipal Corporation of Delhi, through its Commissioner, ____, Delhi.',
+        'Minor: AB, son of ____, aged ____, a minor, through his father and natural guardian CD, son of ____, aged ____, resident of ____.'
+      ] },
+      { type: 'draft', title: 'Heading and cause-title of a plaint', lines: [
+        "^IN THE COURT OF THE CIVIL JUDGE (SENIOR DIVISION), {{place}}",
+        "^Original Suit No. {{number}} of {{year}}",
+        "{{Name of plaintiff}}, son of {{father’s name}}, aged {{age}} years, resident of {{address}}",
+        ">… Plaintiff",
+        "^Versus",
+        "{{Name of defendant}}, a company incorporated under the Companies Act, 2013, having its registered office at {{address}}",
+        ">… Defendant",
+        "^SUIT FOR RECOVERY OF ₹{{amount}} WITH INTEREST",
+        "The plaintiff above named most respectfully states as under:"
+      ] },
+      { type: 'example', text: 'A plaint against “ABC Traders” fails to say whether ABC Traders is a firm or a sole proprietorship. If it is a proprietary concern, the decree against the trade name alone is a problem at the execution stage. The cause-title should read: “Mr Ramesh Gupta, son of Late Shri K. Gupta, aged 52 years, resident of 14, Civil Lines, Kanpur, sole proprietor of M/s ABC Traders, carrying on business at 22, Naveen Market, Kanpur.”' }
+    ]
+  }
+,
+  {
+    id: 'drafting-10-t12', title: 'Body, relief and verification of the plaint',
+    key: 'The body opens “The plaintiff above named states as follows”, then numbered paragraphs: a substantive portion (cause of action and the defendant’s liability, after any matters of inducement) and a formal portion (date of cause of action, jurisdiction, valuation and court fee, representative character, grounds for exemption from limitation); every relief is claimed specifically (O.VII r.7), all reliefs on one cause of action are sued for together (O.II r.2), and the plaint is signed, verified and filed with an affidavit and list of documents.',
+    body: [
+      { type: 'p', text: 'The body of the plaint acquaints the court and the defendant with the plaintiff’s case. It usually begins: “The above-named plaintiff states as follows:” and continues in consecutively numbered paragraphs, each containing, as far as convenient, one allegation. Dates, times and numbers are written in figures as well as words.' },
+      { type: 'p', text: 'Mogha divides the body into a substantive portion and a formal portion.' },
+      { type: 'h', text: 'Substantive portion' },
+      { type: 'list', items: [
+        'All facts constituting the cause of action.',
+        'The facts showing the defendant’s interest and liability.',
+        'Often preceded by brief introductory statements (matters of inducement) explaining who the parties are and how the dispute arose.'
+      ] },
+      { type: 'h', text: 'Formal portion' },
+      { type: 'list', items: [
+        'The date on which the cause of action arose.',
+        'The facts on which the court’s territorial and pecuniary jurisdiction rests.',
+        'The valuation of the suit for jurisdiction and court fee, and a statement that the necessary court fee has been affixed.',
+        'Any minority or unsoundness of mind of a party, or the plaintiff’s representative character.',
+        'Where the suit is filed after the limitation period, the grounds on which exemption or condonation is claimed (Order VII Rule 6).',
+        'The relief, accurately worded.'
+      ] },
+      { type: 'h', text: 'Relief' },
+      { type: 'p', text: 'Order VII Rule 7 requires every plaint to state specifically the relief claimed, either simply or in the alternative. General or other relief need not be asked for, because the court may always give it as it thinks just, as if it had been asked for. The same rule applies to relief claimed by a defendant in his written statement.' },
+      { type: 'p', text: 'A plaintiff may claim several reliefs, and claim them in the alternative. But under Order II Rule 2, a plaintiff entitled to more than one relief on the same cause of action must sue for all of them; if he omits one without the court’s leave, he cannot later sue for it. Relief not prayed for is ordinarily not granted.' },
+      { type: 'caselaw', text: 'R. Tiwary v. B. Prasad, AIR 2002 SC 136: the general principle is that relief not prayed for will not be allowed; so the prayer clause should claim every relief the pleadings and the law permit.' },
+      { type: 'h', text: 'Signature, verification and documents' },
+      { type: 'p', text: 'The plaint is signed by the plaintiff and his advocate. If the plaintiff cannot sign because of absence or other good cause, a person duly authorised by him signs. Verification is done by the plaintiff himself. Under Order VI Rule 15(4), an affidavit in support is filed with the plaint. All documents on which the plaintiff relies are filed with a separate list of documents under Order VII Rule 14(1); a document not produced then may not be received in evidence later without the court’s leave.' },
+      { type: 'draft', title: 'Formal paragraphs and prayer of a plaint', lines: [
+        "{{8}}. [[That the cause of action for the present suit arose on {{date}}, when the defendant failed to pay the amount due despite the plaintiff’s legal notice dated {{date}}, and it continues to subsist.]]",
+        "{{9}}. [[That this Hon’ble Court has territorial jurisdiction because the contract was made and payment was to be made at {{place}}, within the local limits of this Court, and pecuniary jurisdiction because the suit is valued at ₹{{amount}}.]]",
+        "{{10}}. [[That the suit is valued for the purposes of jurisdiction and court fee at ₹{{amount}}, and the requisite court fee of ₹{{amount}} has been affixed on the plaint.]]",
+        "{{11}}. [[That the suit is within the period of limitation, the last payment having been made on {{date}}.]]",
+        "^PRAYER",
+        "It is, therefore, most respectfully prayed that this Hon’ble Court may be pleased to:",
+        "~(a) [[pass a decree for ₹{{amount}} in favour of the plaintiff and against the defendant;]]",
+        "~(b) [[award pendente lite and future interest at {{rate}}% per annum from the date of filing of the suit until realisation;]]",
+        "~(c) award the costs of the suit to the plaintiff; and",
+        "~(d) pass such other order as this Hon’ble Court may deem fit and proper in the facts and circumstances of the case.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Signature}}",
+        ">Plaintiff",
+        ">Through {{name}}, Advocate"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-10-t13', title: 'Specimen plaint: ejectment, arrears of rent and mesne profits',
+    key: 'A landlord’s plaint pleads ownership and identifies the premises by boundaries, the tenancy and rent, non-payment, determination of the tenancy by a valid notice to quit and the tenant’s failure to vacate, the sums due as arrears and as damages for use and occupation, cause of action, jurisdiction and valuation, and prays for ejectment, arrears, past mesne profits and future mesne profits until possession.',
+    body: [
+      { type: 'p', text: 'The module’s specimen is a suit in a Small Cause Court by a landlord against a monthly tenant who has stopped paying rent and has not vacated after a notice to quit. It shows how the four fundamental rules work in a real plaint: each paragraph holds one material fact, in chronological order, and the reliefs follow from those facts.' },
+      { type: 'list', items: [
+        'Paragraph 1 identifies the premises by number, location and boundaries (Order VII Rule 3).',
+        'Paragraph 2 pleads the tenancy: its date, that it is monthly and the rent.',
+        'Paragraphs 3 and 4 plead the default and the notice determining the tenancy, with the date and terms of the notice, because under Order VI Rule 11 these are material.',
+        'Paragraph 5 quantifies the claim: arrears of rent up to the date of termination, and damages for use and occupation (mesne profits) from then until the suit.',
+        'Paragraphs 6 to 8 are the formal portion: cause of action, jurisdiction and valuation.'
+      ] },
+      { type: 'p', text: 'The ground of eviction depends on the State’s rent law. The module’s specimen cites section 20 of the Uttar Pradesh Urban Buildings (Regulation of Letting, Rent and Eviction) Act, 1972 (U.P. Act No. XIII of 1972; the module once prints “1971”). That Act has since been replaced in Uttar Pradesh by the Uttar Pradesh Regulation of Urban Premises Tenancy Act, 2021, so the draft below leaves the statute as a field. Where no rent law applies, the tenancy is determined under section 106 of the Transfer of Property Act, 1882.' },
+      { type: 'draft', title: 'Plaint for ejectment, arrears of rent and mesne profits', lines: [
+        "^IN THE COURT OF THE JUDGE, SMALL CAUSES, {{place}}",
+        "^Suit No. {{number}} of {{year}}",
+        ">(Space for court-fee stamps)",
+        "AB, son of CD, aged {{age}} years, resident of {{address}}",
+        ">… Plaintiff",
+        "^Versus",
+        "PQ, son of RS, aged {{age}} years, resident of {{address}}",
+        ">… Defendant",
+        "^SUIT FOR EJECTMENT, ARREARS OF RENT AND MESNE PROFITS",
+        "The plaintiff above named states as follows:",
+        "1. That the plaintiff is the owner of house No. {{number}}, situated at {{locality}}, {{city}}, bounded as below (hereinafter “the suit house”):",
+        "| Direction | Boundary |",
+        "| North | {{boundary}} |",
+        "| South | {{boundary}} |",
+        "| East | {{boundary}} |",
+        "| West | {{boundary}} |",
+        "2. [[That under an oral agreement made on {{date}}, the defendant became a monthly tenant of the plaintiff in respect of the suit house at a rent of ₹{{amount}} per month, and has been in occupation of it as such tenant since that date.]]",
+        "3. [[That the defendant has not paid the rent from {{date}} or any part of it.]]",
+        "4. [[That the plaintiff determined the tenancy by a notice dated {{date}}, sent by registered post, requiring the defendant to quit the suit house on the expiry of {{period}} from receipt of the notice and to pay the arrears of rent. The notice was served on the defendant on {{date}}. The defendant has neither vacated the suit house nor paid the arrears or any part of them, and is liable to ejectment under {{section and statute}}.]]",
+        "5. [[That a sum of ₹{{amount}} is now due from the defendant to the plaintiff, being ₹{{amount}} as arrears of rent from {{date}} to {{date}}, and ₹{{amount}} as damages for use and occupation from {{date}} to {{date}}, the date of filing of the suit.]]",
+        "6. That the cause of action for the suit arose on {{date}}, when the period stated in the notice expired.",
+        "7. That the defendant resides, and the suit house is situated, within the local limits of the jurisdiction of this Hon’ble Court.",
+        "8. That the suit is valued for the purposes of jurisdiction and court fee at ₹{{amount}}, and court fee of ₹{{amount}} has been paid.",
+        "^PRAYER",
+        "The plaintiff therefore prays that:",
+        "~(a) a decree for ejectment of the defendant from the suit house described in paragraph 1 be passed in favour of the plaintiff;",
+        "~(b) a decree for ₹{{amount}} as arrears of rent from {{date}} to {{date}} be passed in favour of the plaintiff and against the defendant;",
+        "~(c) a decree for ₹{{amount}} as damages for use and occupation at ₹{{amount}} per month from {{date}} to {{date}}, the date of the suit, be passed in favour of the plaintiff and against the defendant;",
+        "~(d) a decree for future damages for use and occupation at the same rate from the date of the suit until delivery of possession be passed, on payment of additional court fee; and",
+        "~(e) the costs of the suit be awarded to the plaintiff.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">AB",
+        ">Plaintiff",
+        ">Through {{name}}, Advocate",
+        "^VERIFICATION",
+        "I, AB, the plaintiff above named, verify that the contents of paragraphs {{numbers}} of the above plaint are true to my personal knowledge and the contents of paragraphs {{numbers}} are true on information received, which I believe to be true.",
+        "Signed and verified at {{place}} on this {{day}} day of {{month}}, {{year}}.",
+        ">AB",
+        ">Plaintiff"
+      ] },
+      { type: 'example', text: 'Future mesne profits under relief (d) are decreed under Order XX Rule 12, and the court may direct an inquiry into them. Claiming them in the plaint matters: if they are omitted, Order II Rule 2 may bar a later suit for damages for use and occupation for the period before the plaint, though not for the period after the suit.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t14', title: 'The written statement: formal portion and forms of defence',
+    key: 'The written statement answers each allegation of the plaint specifically, not evasively, after the pleader has examined the plaint, sought particulars, inspection or discovery as needed and decided on joint or separate defences; it carries the same heading as the plaint, says on whose behalf it is filed, and may take the form of a traverse, a confession and avoidance, an objection in point of law, or dilatory and peremptory pleas.',
+    body: [
+      { type: 'p', text: 'A written statement is the defendant’s answer to the claim in the plaint, which reaches him with the summons. By it he admits the claim or denies the allegations. It must deal specifically with each allegation of fact; a denial must not be evasive but must answer the point of substance.' },
+      { type: 'h', text: 'Before drafting' },
+      { type: 'list', items: [
+        'Examine the plaint carefully. If particulars are missing, apply for the plaintiff to furnish them before the defence is filed.',
+        'If documents referred to in the plaint are needed and the defendant has no usable copies, call on the plaintiff to give inspection and copies, or apply for discovery.',
+        'If allegations are embarrassing or scandalous, apply to have them struck out rather than plead to them.',
+        'Decide whether defendants should file jointly or separately. Defendants with the same defence may file jointly. Different defences call for separate statements, and if the defences conflict, the same pleader should not file them.'
+      ] },
+      { type: 'example', text: 'Two executants sued on a bond who both plead repayment may file a joint written statement. But if the plaintiff relies on an acknowledgement signed by one of them to save limitation against both, they should file separately. In a suit on a mortgage by a Hindu father, where the sons are joined on the ground that the debt was for legal necessity, sons who deny the necessity should file a separate defence and preferably engage a separate pleader.' },
+      { type: 'h', text: 'Formal portion' },
+      { type: 'p', text: 'The written statement carries the same heading and title as the plaint, with the suit number after the court’s name. Where there are several plaintiffs or defendants, the first may be named with “and another” or “and others”. Before the body, a line shows whose statement it is: “Written statement on behalf of all the defendants”, “on behalf of defendant No. 1”, “on behalf of the plaintiff in reply to the defendant’s claim of set-off”, or “filed with the leave of the court”. The body begins: “The defendant states as follows:”.' },
+      { type: 'h', text: 'Forms of defence' },
+      { type: 'list', items: [
+        'Traverse: a total and categorical denial of the plaint allegations.',
+        'Confession and avoidance (special defence): the defendant admits the allegations but destroys their effect with facts of his own, for example that the bond was repaid, or that the claim is time-barred.',
+        'Objection in point of law (formerly called a demurrer): even if the facts alleged are true, they do not give the legal result claimed, for example the plaint discloses no cause of action, or the damage claimed is too remote.',
+        'Dilatory pleas: objections that only delay a decision on the merits, such as a stay under section 10, or defects of joinder that must be cured first.',
+        'Peremptory pleas, or pleas in bar: pleas that go to the root of the case.'
+      ] },
+      { type: 'p', text: 'A defendant may use several forms of defence, even inconsistent ones, jointly or in the alternative, and may plead one defence to one part of the claim and another to another part. In a suit on a bond he may deny execution, plead limitation, object that the plaint discloses no consideration and so no cause of action, and object that one of two obligees cannot sue alone. Pleas that depend on entirely contradictory facts are generally untenable. A ground of defence that arose after the suit was filed but before the written statement may also be raised (Order VIII Rule 8). Every available defence should be taken at the first instance; a plea of fact not taken may be refused later.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t15', title: 'Order of pleas, set-off and counter-claim',
+    key: 'Distinct grounds of defence or set-off go in separate paragraphs, with a plea to only part of the claim prefaced as such (O.VIII r.7); the usual order is admissions and denials, dilatory pleas, objections in law, special defences, then set-off and counter-claim; set-off needs an ascertained, legally recoverable sum owed by the plaintiff to the defendant in the same character and within the court’s jurisdiction (O.VIII r.6), while a counter-claim is treated as a plaint.',
+    body: [
+      { type: 'p', text: 'Under Order VIII Rule 7, where the defendant relies on several distinct grounds of defence or set-off founded on separate facts, they are stated in separate paragraphs. A ground that answers only part of the claim is prefaced so: “As to the mesne profits claimed by the plaintiff, the defendant contends that …” or “As to the price of the cloth said to have been purchased by the defendant, the defendant contends that …”.' },
+      { type: 'h', text: 'A convenient order' },
+      { type: 'list', items: [
+        'Denials (traverse) and admissions, in the opening paragraphs, answering the plaint paragraph by paragraph. Denials must be specific and not evasive. A bare denial is itself a valid defence.',
+        'Dilatory pleas, which must be raised at the earliest opportunity.',
+        'Objections on points of law: even if the plaint facts are true, the legal inference the plaintiff draws does not follow.',
+        'Special defences (confession and avoidance): admitting the allegation but pleading justification, excuse, discharge or release.',
+        'Set-off and counter-claim.'
+      ] },
+      { type: 'p', text: 'All admissions and denials come first, before other pleas. If the defendant wants to add his own version or explain an admission or denial, he should do so in the same paragraph rather than later. Defences that apply to the whole claim go before those that apply only to part of it.' },
+      { type: 'h', text: 'Set-off: Order VIII Rule 6' },
+      { type: 'p', text: 'Black’s Law Dictionary describes set-off as the defendant’s counter-demand against the plaintiff arising out of a transaction independent of the plaintiff’s claim. In a suit for recovery of money, the defendant may claim a set-off of his own claim. A legal set-off under Rule 6 requires that:' },
+      { type: 'list', items: [
+        'the suit is for recovery of money;',
+        'the sum claimed is an ascertained sum of money;',
+        'it is legally recoverable (not, for example, time-barred);',
+        'it is recoverable by the defendant, or all the defendants if more than one;',
+        'it is recoverable from the plaintiff, or all the plaintiffs;',
+        'it does not exceed the pecuniary limits of the court’s jurisdiction; and',
+        'both parties fill the same character as they fill in the plaintiff’s suit.'
+      ] },
+      { type: 'p', text: 'Set-off is either legal (under Rule 6) or equitable, where the cross-demands arise out of the same transaction and the court allows an unascertained sum to be set off as a matter of equity.' },
+      { type: 'h', text: 'Counter-claim: Order VIII Rules 6A to 6G' },
+      { type: 'p', text: 'A counter-claim is the defendant’s own claim for relief against the plaintiff, asserted in opposition to or alongside the plaintiff’s claim, in respect of a cause of action that accrued before he files his defence, whether or not it sounds in damages. It is treated as a plaint and governed by the rules applicable to plaints; it has the effect of a cross-suit, so the court can pronounce a final judgment on both the claim and the counter-claim in the same suit. The plaintiff answers it by a written statement. Unlike set-off, a counter-claim need not be an ascertained sum and need not arise from the same transaction, and it survives even if the plaintiff’s suit is dismissed or withdrawn.' },
+      { type: 'example', text: 'A contractor sues a company for ₹18 lakh as the balance of a construction bill. The company admits ₹18 lakh was billed, pleads a set-off of ₹3.5 lakh retained under clause 14 as liquidated damages for a 70-day delay (an ascertained sum), and counter-claims ₹9 lakh as the cost of rectifying defective waterproofing, with a valuation and court fee on the counter-claim. The set-off reduces the claim; the counter-claim seeks a decree of its own.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t16', title: 'Twelve points to keep in mind when drafting a reply',
+    key: 'Deny every incorrect averment specifically, since what is not denied is admitted (O.VIII rr.3–5); leave the onus on the opponent, annex supporting documents, answer every paragraph, have it signed and verified by a duly authorised person (O.XXIX; partners have no implied authority, s.22 Partnership Act; ratification possible), omit nothing, give full particulars of fraud or undue influence, rely on presumptions and claim every permissible relief.',
+    body: [
+      { type: 'p', text: 'The module sets out the practical points a draftsman must keep in mind when drafting a reply or written statement. They apply equally to replies before tribunals and quasi-judicial bodies.' },
+      { type: 'list', items: [
+        '1. Deny every averment that is incorrect, perverse or false. An allegation not specifically denied is taken to be admitted (Order VIII Rule 5). The denial must be specific, not evasive (Rules 3 and 4). But a general allegation in the plaint is not admitted merely because the written statement answers it with a general denial.',
+        '2. If the plaint raises a point not admitted in the earlier correspondence, it is usually wise to deny it and leave the onus of proof on the plaintiff. Present the defence facts concisely.',
+        '3. Annex the relevant correspondence, invoices, challans, documents and extracts of accounts to the paragraph they answer.',
+        '4. Reply to every paragraph of the plaint, so that none is left unanswered. The pleadings are the foundation of the case.',
+        '5. Have the reply signed by the right person. An individual signs himself or through his constituted attorney. For a firm, a partner duly authorised by the partnership deed must sign, because section 22 of the Indian Partnership Act, 1932 gives a partner no implied authority to sign pleadings. For a company, a director, company secretary or other officer authorised by the board signs (Order XXIX CPC); none of them is entitled to sign by virtue of office alone.',
+        '6. Support the reply with an affidavit of the same authorised person, properly drawn and attested by an oath commissioner or notary. A defective affidavit cannot be read, and the court must see that verification is not a mere formality (Order VI Rule 15).',
+        '7. Page-number the reply and annexures and file the letter of authority if not filed before.',
+        '8. File all supporting papers with it: documentary evidence, annual accounts or extracts, invoices and register extracts.',
+        '9. Omit nothing important. Amendment under Order VI Rule 17 is limited, and a point not pleaded cannot be brought in through the affidavit in evidence.',
+        '10. If fraud, undue influence, misrepresentation or coercion is alleged, give full particulars. General allegations, however strongly worded, are not enough (Order VI Rule 4).',
+        '11. Do not plead what the law presumes in your favour, or what the other side must prove, unless it has first been specifically denied (Order VI Rule 13; presumptions under the Evidence Act, now the Bharatiya Sakshya Adhiniyam, 2023).',
+        '12. State specifically the relief claimed, and claim every relief the pleadings and the law permit (Order VII Rule 7).'
+      ] },
+      { type: 'caselaw', text: 'Union of India v. A. Pandurang, AIR 1962 SC 630: a general allegation in a plaint is not to be treated as admitted merely because it is met with a general denial.' },
+      { type: 'caselaw', text: 'United Bank of India v. Naresh Kumar, AIR 1997 SC 2: a plaint signed and verified by an officer whose authority was not proved is not void; a corporation may ratify the act, and procedural defects should not defeat a just cause.', ref: 'cl-05' },
+      { type: 'p', text: 'Other authorities the module cites for these points: Syed Dastagir v. T.R. Gopalakrishna Setty (1999) 6 SCC 337 (a pleading is read as a whole, for its substance); Vinod Kumar v. Surjit Kumar, AIR 1987 SC 2179 (pleadings are the foundation of a case); Nibro Ltd. v. National Insurance Co. Ltd., AIR 1991 Del 25 (a suit by a company instituted by an unauthorised person is liable to be dismissed); K. Kanakarathnam v. A. Perumal, AIR 1994 Mad 247 (fraud must be pleaded with particulars).' },
+      { type: 'caselaw', text: 'Afsar Shaikh v. Soleman Bibi, AIR 1976 SC 163: general allegations of fraud or undue influence are insufficient; the pleading must give particulars of the relationship of domination and of how it was used to obtain an unfair advantage.', ref: 'cl-06' }
+    ]
+  },
+  {
+    id: 'drafting-10-t17', title: 'Specimen written statement in an ejectment suit',
+    key: 'The tenant’s written statement takes each plaint paragraph in turn, admitting ownership, the tenancy and service of the notice, denying non-payment and valid determination of the tenancy, and then, under “Additional pleas”, sets out payment to the landlord’s agent, refused tender, the true small arrears it is ready to deposit, the invalidity of the notice and a prayer for dismissal, followed by verification.',
+    body: [
+      { type: 'p', text: 'The specimen answers the plaint in topic 13. Its structure follows the order of pleas: paragraph-by-paragraph admissions and denials first, then the defendant’s own facts under “Additional pleas”. Note how each answer is tied to a plaint paragraph, how admissions are confined to what is true (service of the notice is admitted, its validity is not), and how the special defence of payment and tender is pleaded with particulars.' },
+      { type: 'p', text: 'The module’s specimen ties the invalid notice to section 30 of the U.P. Act No. XIII of 1972, but that section deals with deposit of rent in court, not the notice period. The draft below therefore leaves the provision as a field: in a case outside a rent law it would be section 106 of the Transfer of Property Act, 1882.' },
+      { type: 'draft', title: 'Written statement on behalf of the tenant', lines: [
+        "^IN THE COURT OF THE JUDGE, SMALL CAUSES, {{place}}",
+        "^Suit No. {{number}} of {{year}}",
+        "AB",
+        ">… Plaintiff",
+        "^Versus",
+        "PQ",
+        ">… Defendant",
+        "^WRITTEN STATEMENT ON BEHALF OF THE DEFENDANT",
+        "The defendant above named states as follows:",
+        "1. That the defendant admits the facts stated in paragraph 1 of the plaint.",
+        "2. That the defendant admits the agreement mentioned in paragraph 2 of the plaint and his occupation of the suit house as alleged therein.",
+        "3. [[That the defendant denies that he has not paid the rent from {{date}}, as alleged in paragraph 3 of the plaint.]]",
+        "4. [[That the defendant admits service of the notice mentioned in paragraph 4 of the plaint, but denies that the plaintiff validly determined the tenancy thereby. The defendant admits that he continues in occupation of the suit house, but denies that he has not paid any part of the arrears or that he is liable to ejectment under the provision alleged.]]",
+        "5. That the allegations in paragraph 5 of the plaint are denied. No amount as alleged is due from the defendant.",
+        "6. That no cause of action arose to the plaintiff as alleged in paragraph 6 of the plaint.",
+        "7. That paragraph 7 of the plaint is not disputed in so far as it relates to the residence of the defendant.",
+        "8. That paragraph 8 of the plaint, relating to valuation and court fee, is a matter of record and calls for no reply.",
+        "^ADDITIONAL PLEAS",
+        "9. [[That the defendant paid the rent for the months of {{months}} to Shri EF, the plaintiff’s authorised agent, who has been collecting the rent of the suit house on behalf of the plaintiff. No rent receipts were issued for those months despite repeated requests.]]",
+        "10. [[That the rent for {{month}} and the following months was tendered to the said agent and to the plaintiff himself, but both refused to accept it.]]",
+        "11. [[That only ₹{{amount}} is in fact due from the defendant to the plaintiff, being the rent for the months mentioned in paragraph 10, and the defendant is ready and willing to deposit that amount in this Hon’ble Court.]]",
+        "12. [[That the notice mentioned in paragraph 4 of the plaint is invalid, as it did not give the defendant the period required by {{section and statute}}.]]",
+        "13. That there are no grounds for granting the reliefs prayed for, and the suit is liable to be dismissed with costs.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">PQ",
+        ">Defendant",
+        ">Through {{name}}, Advocate",
+        "^VERIFICATION",
+        "I, PQ, the defendant above named, verify that the contents of paragraphs {{numbers}} of the above written statement are true to my personal knowledge and the contents of paragraphs {{numbers}} are true on information received, which I believe to be true.",
+        "Signed and verified at {{place}} on this {{day}} day of {{month}}, {{year}}.",
+        ">PQ",
+        ">Defendant"
+      ] },
+      { type: 'example', text: 'Compare paragraph 4 with a weak version: “Paragraph 4 of the plaint is wrong and denied.” That blanket denial would deny even service of the notice, which the defendant cannot honestly deny, and it gives no hint of the real defence (the notice was too short). Specific admissions and denials narrow the issues to what is truly disputed.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t18', title: 'Notices before suit: section 80 CPC and section 106 TPA',
+    key: 'A suit against the Government or a public officer for an official act needs two months’ prior written notice under section 80 CPC (leave of court excuses it where urgent relief is needed) so that the State can settle the claim; a lease is determined under section 106 TPA, absent contract, local law or usage, by six months’ notice for agricultural or manufacturing leases and fifteen days’ notice for others, in writing, signed and served.',
+    body: [
+      { type: 'p', text: 'There is no general law of notices laying down their contents, who gives them, to whom and how they are served. Many cases turn solely on whether a notice was given or was adequate. Notices fall into two categories: notice by an individual to another before taking action against him (a notice determining a lease, or a partner’s notice of withdrawal), and notice by a court or authority to a person likely to be affected before an order is passed.' },
+      { type: 'h', text: 'Section 80 CPC' },
+      { type: 'section', act: 'Code of Civil Procedure, 1908', sec: '80(1)', name: 'Notice', text: 'No suit shall be instituted against the Government (including the Government of the State of Jammu and Kashmir) or against a public officer in respect of any act purporting to be done by such public officer in his official capacity, until the expiration of two months next after notice in writing has been delivered to, or left at the office of, the Secretary to that Government or the Collector of the district (as the case may be), stating the cause of action, the name, description and place of residence of the plaintiff and the relief which he claims; and the plaint shall contain a statement that such notice has been so delivered or left.' },
+      { type: 'p', text: 'The object is to give the Government or public officer an opportunity to reconsider the legal position and, if justified, make amends or settle the claim without litigation, so that public money and time are not wasted on avoidable suits. Section 80(2) allows a suit for urgent or immediate relief to be filed without notice with the court’s leave; the court will not grant relief without giving the Government a reasonable opportunity to show cause. Under section 80(3), a suit is not dismissed merely for a technical defect in the notice if it substantially gives the name, address and cause of action and was delivered to the right authority.' },
+      { type: 'draft', title: 'Notice under section 80 CPC', lines: [
+        ">Registered Post A.D.",
+        ">Dated: {{date}}",
+        "To,",
+        "{{Secretary to the Government of ____ / Collector of the district}}",
+        "{{Address}}",
+        "Subject: Notice under section 80 of the Code of Civil Procedure, 1908",
+        "Sir,",
+        "Under instructions from and on behalf of my client {{name}}, son of {{father’s name}}, resident of {{address}}, I give you notice that my client intends to institute a suit against {{the Government of ____ / name and designation of the public officer}}, in respect of {{the act done by the officer in his official capacity}}, on the expiry of two months from the delivery of this notice, on the cause of action and for the reliefs set out below.",
+        "^Cause of action",
+        "1. [[That {{facts constituting the cause of action, with dates}}.]]",
+        "2. [[That {{further facts}}.]]",
+        "^Reliefs claimed",
+        "~(a) [[{{relief, for example payment of ₹____ with interest at ____% per annum from ____}}]];",
+        "~(b) costs.",
+        "You are called upon to settle the claim within the said period, failing which my client will institute the suit, at your risk as to costs.",
+        ">Yours faithfully,",
+        ">{{Name}}",
+        ">Advocate for {{client}}"
+      ] },
+      { type: 'h', text: 'Section 106 TPA' },
+      { type: 'p', text: 'A lease of immovable property may be for agricultural, manufacturing or residential purposes. Section 106 of the Transfer of Property Act, 1882 governs the period and manner of the notice determining it, but only in the absence of a contract, local law or usage to the contrary. Since the amendment of 2002:' },
+      { type: 'list', items: [
+        'A lease for agricultural or manufacturing purposes is deemed a lease from year to year, terminable by six months’ notice.',
+        'A lease for any other purpose is deemed from month to month, terminable by fifteen days’ notice. The earlier requirement that the notice expire with the end of a month of the tenancy was removed.',
+        'The period runs from the date of receipt of the notice. A notice is not invalid merely because the period stated falls short, if the suit is filed after the period required by the section has run.',
+        'The notice must be in writing, signed by or on behalf of the person giving it, and sent by post or delivered personally to the party (or a member of his family or servant), or, if that is not practicable, affixed to a conspicuous part of the property.'
+      ] },
+      { type: 'p', text: 'A notice is effective only if it is signed by the person giving it or his authorised agent; merely typing his name is not enough. It must state in unequivocal terms that the tenancy stands terminated from the date specified. The module’s specimen speaks of a thirty-day notice; that suits a contract or rent law that so provides, but under the bare section the period for a monthly tenancy is now fifteen days.' },
+      { type: 'draft', title: 'Notice under section 106 of the Transfer of Property Act, 1882', lines: [
+        "^{{Advocate’s name}}",
+        "^{{Address}} · {{Telephone}}",
+        ">Registered Post A.D. / Speed Post",
+        ">Dated: {{date}}",
+        "To,",
+        "{{Name and address of the tenant}}",
+        "Subject: Notice under section 106 of the Transfer of Property Act, 1882 determining your tenancy",
+        "Sir,",
+        "Under instructions from and on behalf of my client Shri {{name}}, son of {{father’s name}}, resident of {{address}} (“my client”), I serve you with the following notice:",
+        "1. [[That house No. {{number}}, situated at {{address}} (“the said premises”), is owned by my client, and at your request my client let it out to you.]]",
+        "2. [[That you are a monthly tenant of my client in respect of the said premises at a rent of ₹{{amount}} per month.]]",
+        "3. [[That by this notice my client determines your tenancy, and you are required to quit and vacate the said premises and deliver vacant and peaceful possession to my client on the expiry of fifteen days from the receipt of this notice.]]",
+        "4. On the expiry of that period, the tenancy shall stand terminated and all relationship of landlord and tenant between my client and you shall cease.",
+        "5. [[That if you fail to vacate as required, you will be treated as a trespasser, my client will take proceedings for your ejectment, and you will be liable to pay damages for use and occupation at ₹{{amount}} per month until you deliver possession, besides the costs of the proceedings.]]",
+        ">Yours faithfully,",
+        ">{{Name}}",
+        ">Advocate"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-10-t19', title: 'Petitions, and the application for execution',
+    key: '“Original petition” is not a term of the CPC: suits begin in civil courts, while petitions (writ, arbitration, miscellaneous) go mostly to High Courts and special tribunals whose statutes bar civil jurisdiction; a decree is executed on a written, signed and verified application in tabular form with the particulars in Order XXI Rule 11(2), and an injunction decree only in the manner of Order XXI Rule 32.',
+    body: [
+      { type: 'h', text: 'Suits and petitions' },
+      { type: 'p', text: 'There is no legal term “original suit” or “original petition” in the CPC. A suit of a civil nature is ordinarily tried by a civil court, and every person has the right to bring one (section 9). To cope with delay, Parliament and the State legislatures have created special courts and tribunals: rent controllers for landlord-tenant disputes in urban buildings, Railway Claims Tribunals for railway accident claims, authorities under wage and compensation laws for workmen, administrative and service tribunals for public servants, and family courts for matrimonial disputes. Where such a forum exists, the civil court’s jurisdiction is barred and the aggrieved party must go there.' },
+      { type: 'p', text: 'In practice “petition” and “suit” are both used for a formal application for a legal remedy. The suit first filed is called the original suit. Petitions are writ petitions, arbitration petitions, miscellaneous petitions and the like. A challenge to a judgment is by appeal in the higher court, called in some High Courts a Letters Patent Appeal, and in the Supreme Court by a Special Leave Petition.' },
+      { type: 'h', text: 'Execution of a decree' },
+      { type: 'p', text: 'A decree-holder who wants to execute a decree applies to the court that passed it, or to the court to which it has been transferred for execution, or to the officer appointed for the purpose. An injunction decree must be executed under Order XXI Rule 32, which prescribes the mode: detention in civil prison, attachment of property, or both. No other mode is permissible.' },
+      { type: 'list', items: [
+        'Oral application (Order XXI Rule 11(1)): where a decree is for payment of money, the court may, on the decree-holder’s oral application when the decree is passed, order immediate execution by arrest of the judgment-debtor if he is within the precincts of the court.',
+        'Written application (Rule 11(2)): every other application is in writing, signed and verified by the applicant or a person acquainted with the facts, and gives the prescribed particulars in tabular form. The court may require a certified copy of the decree.',
+        'Limitation: twelve years from the date the decree becomes enforceable; but there is no limitation for executing a decree granting a perpetual injunction (Article 136, Limitation Act, 1963).'
+      ] },
+      { type: 'draft', title: 'Application for execution of a decree under Order XXI Rule 11(2)', lines: [
+        "^IN THE COURT OF {{court}}",
+        "^Execution Application No. {{number}} of {{year}}",
+        "^In Suit No. {{number}} of {{year}}",
+        "{{Name of decree-holder}}",
+        ">… Decree-holder",
+        "^Versus",
+        "{{Name of judgment-debtor}}",
+        ">… Judgment-debtor",
+        "The decree-holder applies for execution of the decree, the particulars of which are given below:",
+        "| No. | Particulars | Details |",
+        "| (a) | Number of the suit | {{suit number}} |",
+        "| (b) | Names of the parties | {{names}} |",
+        "| (c) | Date of the decree | {{date}} |",
+        "| (d) | Whether any appeal has been preferred from the decree | {{No / details of appeal and result}} |",
+        "| (e) | Payment or adjustment made after the decree | {{None / details}} |",
+        "| (f) | Previous applications for execution, with dates and results | {{None / details}} |",
+        "| (g) | Amount with interest due under the decree, and any cross-decree | ₹{{amount}} with interest at {{rate}}% from {{date}} |",
+        "| (h) | Amount of costs awarded | ₹{{amount}} |",
+        "| (i) | Person against whom execution is sought | {{name and address}} |",
+        "| (j) | Mode in which the assistance of the court is required | {{attachment and sale of the property described in the Schedule / arrest and detention / delivery of property / appointment of receiver}} |",
+        "The decree-holder therefore prays that the decree be executed in the manner stated at (j).",
+        ">{{Signature}}",
+        ">Decree-holder",
+        "^VERIFICATION",
+        "I, {{name}}, the decree-holder, verify that the contents of this application are true to my knowledge and belief.",
+        "Verified at {{place}} on {{date}}.",
+        ">{{Signature}}",
+        ">Decree-holder"
+      ] },
+      { type: 'example', text: 'Where the mode sought is attachment of immovable property, Order XXI Rule 13 requires the application to describe the property sufficiently to identify it (boundaries or survey numbers) and to specify the judgment-debtor’s share or interest in it, to the best of the applicant’s belief. Where it is attachment of movables not in the judgment-debtor’s possession, Rule 12 requires an inventory annexed to the application.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t20', title: 'Special leave petition under Article 136',
+    key: 'Article 136 gives the Supreme Court a wide discretion to grant special leave to appeal from any judgment of any court or tribunal, used mainly for substantial questions of law and only exceptionally on facts; the petition states the impugned order, questions of law, declarations under Rules 3(2) and 5 of the Supreme Court Rules, grounds, grounds for interim relief and prayers, and is supported by the petitioner’s affidavit.',
+    body: [
+      { type: 'p', text: 'In suitable cases involving arguable questions, mostly of law, Article 136 confers on the Supreme Court a wide discretion to entertain appeals even where no appeal is otherwise provided. On questions of fact, the Court interferes only in rare or exceptional cases, where the finding of the High Court or lower court shocks its conscience.' },
+      { type: 'section', act: 'Constitution of India', sec: '136(1)', name: 'Special leave to appeal by the Supreme Court', text: 'Notwithstanding anything in this Chapter, the Supreme Court may, in its discretion, grant special leave to appeal from any judgment, decree, determination, sentence or order in any cause or matter passed or made by any court or tribunal in the territory of India.' },
+      { type: 'p', text: 'Clause (2) excludes judgments of courts or tribunals constituted under laws relating to the Armed Forces. Under the Supreme Court Rules, 2013, a special leave petition is filed within ninety days from the date of the judgment or order (or sixty days from refusal of a certificate of fitness by the High Court). It begins with a synopsis and list of dates, and states the questions of law, the declarations, the grounds and the prayers.' },
+      { type: 'draft', title: 'Special leave petition (civil)', lines: [
+        "^IN THE SUPREME COURT OF INDIA",
+        "^CIVIL APPELLATE JURISDICTION",
+        "^(Under Article 136 of the Constitution of India)",
+        "^SPECIAL LEAVE PETITION (CIVIL) No. {{number}} OF {{year}}",
+        "^(Arising out of the final judgment and order dated {{date}} passed by the High Court of {{State}} in Writ Petition No. {{number}} of {{year}})",
+        "| Name | Position in the High Court | Position in this Court |",
+        "| {{ABC}} | Petitioner | Petitioner |",
+        "| {{Government of ____}} | Respondent | Respondent |",
+        "To,",
+        "The Hon’ble the Chief Justice of India and His Companion Justices of the Supreme Court of India",
+        "The humble petition of the petitioner above named",
+        "MOST RESPECTFULLY SHOWETH:",
+        "1. [[That the present special leave petition is filed under Article 136 of the Constitution of India against the final judgment and order dated {{date}} passed by the Division Bench of the High Court of {{State}} in Writ Petition No. {{number}} of {{year}}, by which the writ petition filed by the petitioner was dismissed.]]",
+        "2. QUESTIONS OF LAW",
+        "~A. [[Whether the acquisition of the petitioner’s land by the respondent is for a private company or for a public purpose.]]",
+        "~B. [[Whether the acquisition is mala fide, being a colourable exercise of power, a fraud on the statute and an abuse of the power of eminent domain.]]",
+        "3. DECLARATION IN TERMS OF RULE 3(2)",
+        "That the petitioner has not filed any other petition seeking leave to appeal against the impugned judgment and order dated {{date}}.",
+        "4. DECLARATION IN TERMS OF RULE 5",
+        "That the annexures filed with this petition are true copies of the pleadings and documents which formed part of the record before the courts below.",
+        "5. GROUNDS",
+        "Leave to appeal is sought on the following, among other, grounds, each without prejudice to the others:",
+        "~I. [[Because the High Court failed to appreciate that the procedure for acquiring land for a public purpose cannot be adopted for acquiring land for a private company, and the respondent State has made a colourable exercise of power by calling a private acquisition one for a public purpose.]]",
+        "~II. [[{{further ground}}]]",
+        "6. GROUNDS FOR INTERIM RELIEF",
+        "[[That the petitioner has a strong case on merits and fair chances of success. If the operation of the impugned judgment is not stayed, the petitioner will suffer serious and irreparable prejudice.]]",
+        "7. MAIN PRAYER",
+        "It is most humbly prayed that this Hon’ble Court may graciously be pleased to:",
+        "~(i) grant special leave to appeal against the final judgment and order dated {{date}} passed by the High Court of {{State}} in Writ Petition No. {{number}} of {{year}}; and",
+        "~(ii) pass such other or further order as this Hon’ble Court may deem fit in the facts and circumstances of the case.",
+        "8. INTERIM PRAYER",
+        "~(a) stay the operation of the impugned judgment dated {{date}} pending disposal of this petition; and",
+        "~(b) pass such other order as this Hon’ble Court may deem fit in the interests of justice.",
+        "AND FOR THIS ACT OF KINDNESS THE PETITIONER SHALL, AS IN DUTY BOUND, EVER PRAY.",
+        "Drawn by: {{name}}",
+        "Filed on: {{date}}",
+        ">Filed by",
+        ">{{Name}}",
+        ">Advocate-on-Record for the Petitioner",
+        "New Delhi"
+      ] },
+      { type: 'draft', title: 'Affidavit in support of the special leave petition', lines: [
+        "^IN THE SUPREME COURT OF INDIA",
+        "^SPECIAL LEAVE PETITION (CIVIL) No. {{number}} OF {{year}}",
+        "{{ABC}}",
+        ">… Petitioner",
+        "^Versus",
+        "{{Government of ____}}",
+        ">… Respondent",
+        "^AFFIDAVIT",
+        "I, {{name}}, son of {{father’s name}}, aged {{age}} years, resident of {{address}}, the petitioner in the above special leave petition, do hereby solemnly affirm and state as under:",
+        "1. That I am the petitioner and am fully conversant with the facts of the case, and competent to swear this affidavit.",
+        "2. [[That the contents of the accompanying special leave petition, paragraphs {{numbers}}, the synopsis and list of dates at pages {{pages}}, and the applications are true and correct to my knowledge and belief.]]",
+        "3. That the annexures are true copies of their originals.",
+        "4. That no relevant fact has been concealed or kept back.",
+        ">DEPONENT",
+        "^VERIFICATION",
+        "Verified at {{place}} on this {{day}} day of {{month}}, {{year}}, that the contents of the above affidavit are true and correct to my knowledge, no part of it is false and nothing material has been concealed.",
+        ">DEPONENT"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-10-t21', title: 'Civil revision under section 115',
+    key: 'Revision is a separate proceeding (a fresh vakalatnama is needed) in which the High Court may correct a subordinate court’s decision in a case where no appeal lies, if it exercised a jurisdiction it lacked, failed to exercise one it had, or acted illegally or with material irregularity; since 1999 an interlocutory order is revisable only if a decision for the applicant would have finally disposed of the suit.',
+    body: [
+      { type: 'p', text: 'Revision is not a continuation of the suit but a separate proceeding, so a fresh vakalatnama is needed for the advocate to file it. Section 115 CPC gives the High Court, and no other court, revisional jurisdiction over courts subordinate to it. Some orders are not appealable even though they finally decide an important question in the suit or substantially affect a party’s rights; there, the High Court may entertain a revision and set aside or modify the order.' },
+      { type: 'section', act: 'Code of Civil Procedure, 1908', sec: '115', name: 'Revision', text: '(1) The High Court may call for the record of any case which has been decided by any Court subordinate to such High Court and in which no appeal lies thereto, and if such subordinate Court appears (a) to have exercised a jurisdiction not vested in it by law, or (b) to have failed to exercise a jurisdiction so vested, or (c) to have acted in the exercise of its jurisdiction illegally or with material irregularity, the High Court may make such order in the case as it thinks fit: Provided that the High Court shall not, under this section, vary or reverse any order made, or any order deciding an issue, in the course of a suit or other proceeding, except where the order, if it had been made in favour of the party applying for revision, would have finally disposed of the suit or other proceedings. (2) The High Court shall not, under this section, vary or reverse any decree or order against which an appeal lies either to the High Court or to any Court subordinate thereto. (3) A revision shall not operate as a stay of suit or other proceeding before the Court except where such suit or other proceeding is stayed by the High Court.' },
+      { type: 'p', text: 'The module prints the proviso in its pre-1999 form, with a second limb allowing revision where the order “would occasion a failure of justice or cause irreparable injury”. That limb was deleted by the CPC (Amendment) Act, 1999, in force from 1 July 2002, and sub-section (3) was added. Today an interlocutory order is revisable only if a decision in the applicant’s favour would have finally disposed of the suit. The specimen below is the module’s; on its facts (closing a plaintiff’s evidence), counsel today would usually also invoke the High Court’s supervisory jurisdiction under Article 227 of the Constitution, since a decision in the plaintiff’s favour would not have ended the suit.' },
+      { type: 'draft', title: 'Civil revision petition', lines: [
+        "^IN THE HIGH COURT OF {{State}} AT {{place}}",
+        "^(Civil Revisional Jurisdiction)",
+        "^Civil Revision No. {{number}} of {{year}}",
+        "IN THE MATTER OF:",
+        "ABC, son of {{father’s name}}, resident of {{address}}",
+        ">… Petitioner",
+        "^Versus",
+        "XYZ, son of {{father’s name}}, resident of {{address}}",
+        ">… Respondent",
+        "AND IN THE MATTER OF:",
+        "Civil revision under section 115 of the Code of Civil Procedure, 1908 against the order dated {{date}} passed by the learned Civil Judge, {{court}}, in Civil Suit No. {{number}} of {{year}}, ABC v. XYZ",
+        "To,",
+        "The Hon’ble the Chief Justice and His Companion Justices of the High Court of {{State}}",
+        "The petitioner most respectfully showeth:",
+        "A. [[That the petitioner filed a suit against the respondent for recovery of possession of a house situated at {{address}}, fully described in the plaint. The suit is pending before the learned Civil Judge, {{court}}, and is next listed on {{date}}.]]",
+        "B. That the respondent appeared and filed a written statement denying the petitioner’s title to the suit property.",
+        "C. [[That issues were framed on {{date}} and the petitioner was directed to lead evidence. The petitioner promptly filed a list of witnesses, deposited their diet money and prayed that they be summoned through the court.]]",
+        "D. [[That on {{date}} two of the petitioner’s witnesses were examined. The learned trial court then directed the petitioner to produce the remaining witnesses on his own, without the court’s assistance, despite the petitioner’s request that at least the witnesses who are government servants be summoned, as they are to produce and prove official records.]]",
+        "E. [[That on the next date, by the order impugned in this revision, the learned trial court closed the petitioner’s evidence on the ground that the remaining witnesses had not been produced.]]",
+        "F. That the impugned order has caused grave prejudice to the petitioner and, if allowed to stand, the petitioner’s suit is bound to fail.",
+        "G. [[That the learned trial court acted illegally and with material irregularity in refusing the assistance of the court to secure the attendance of witnesses, which the petitioner was entitled to under Order XVI of the Code.]]",
+        "^PRAYER",
+        "The petitioner therefore prays that this Hon’ble Court may be pleased to set aside the order dated {{date}} and direct the trial court to summon the petitioner’s remaining witnesses through the process of the court, and pass such other order as it deems fit.",
+        ">PETITIONER",
+        ">Through {{name}}, Advocate",
+        "[Supported by the petitioner’s affidavit that the contents of the revision petition are true and correct to the best of his knowledge and that nothing has been concealed.]"
+      ] },
+      { type: 'example', text: 'A trial court refuses to reject a plaint under Order VII Rule 11. If it had accepted the defendant’s application, the suit would have ended, so the order meets the proviso and a revision lies. By contrast, an order refusing to adjourn a hearing would not have ended the suit even if decided the other way, so section 115 is unavailable; the remedy, if any, is Article 227.' }
+    ]
+  }
+,
+  {
+    id: 'drafting-10-t22', title: 'Criminal miscellaneous petitions, memos and bail',
+    key: 'A petition seeking interim or incidental relief in a criminal case is registered as a criminal miscellaneous petition, needs notice to the other side and a speaking order; a memo only brings a fact to the court’s notice, seeks no relief and needs no notice; common petitions are for discharge, recall or summoning of witnesses, adding accused, custody of property, production of documents and bail, now under the BNSS, 2023.',
+    body: [
+      { type: 'p', text: 'Miscellaneous petitions are a large part of a criminal court’s daily work; they begin even before a case is registered, with applications for anticipatory bail. “Miscellaneous” means made up of various things not usually connected. A petition seeking interim relief is registered as a miscellaneous petition; in a criminal case, a criminal miscellaneous petition. In short, it is any petition other than the main case.' },
+      { type: 'h', text: 'Memo or petition' },
+      { type: 'list', items: [
+        'A memo only brings a fact to the court’s notice (a change of address, the death of a party, a counsel’s appearance). No relief can be sought in a memo, and no notice to the other side is needed. No order is passed on a memo.',
+        'A petition asks the court for relief. Notice to the opposite party is mandatory in most cases, and after hearing both sides the court must pass a speaking order.'
+      ] },
+      { type: 'caselaw', text: 'Syed Yousuf Ali v. Mohd. Yousuf, 2016 (3) ALD 235: a memo merely informs the court of a fact; relief can be sought only by a petition, and no order is to be passed on a memo.', ref: 'cl-07' },
+      { type: 'p', text: 'When a petition is filed, the court’s first duty is to see whether the Code provides the relief sought. If it does, the petition is called in open court, given a miscellaneous number, and notice is ordered to the other side.' },
+      { type: 'h', text: 'Common petitions' },
+      { type: 'p', text: 'The module lists them under the Code of Criminal Procedure, 1973. That Code was repealed and replaced by the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) with effect from 1 July 2024; the corresponding BNSS sections are given in brackets.' },
+      { type: 'list', items: [
+        'Discharge before a Magistrate in a warrant case: CrPC s.239 (BNSS s.262).',
+        'Discharge before a Court of Session: CrPC s.227 (BNSS s.250).',
+        'Summoning, recalling or re-examining a material witness: CrPC s.311 (BNSS s.348).',
+        'Proceeding against other persons who appear to be guilty: CrPC s.319 (BNSS s.358).',
+        'Interim custody and disposal of property pending trial: CrPC s.451 (BNSS s.497).',
+        'Return of property seized by the police and not produced before a court: CrPC s.457 (BNSS s.503).',
+        'Summons to produce a document or thing: CrPC s.91 (BNSS s.94).',
+        'Enforcement of an order of maintenance: CrPC s.125(3) (BNSS s.144(3)).',
+        'Acquittal or adjournment on non-appearance of the complainant: CrPC s.256 (BNSS s.279).',
+        'Dispensing with the accused’s personal attendance: CrPC s.317 (BNSS s.355).'
+      ] },
+      { type: 'h', text: 'Bail petitions' },
+      { type: 'list', items: [
+        'Bail in bailable offences: CrPC s.436 (BNSS s.478), before the Magistrate.',
+        'Bail in non-bailable offences: CrPC s.437 (BNSS s.480), before the Judicial Magistrate.',
+        'Anticipatory bail: CrPC s.438 (BNSS s.482), before the Court of Session or the High Court.',
+        'Special powers of the High Court and Court of Session regarding bail: CrPC s.439 (BNSS s.483).'
+      ] },
+      { type: 'draft', title: 'Petition for regular bail', lines: [
+        "^IN THE COURT OF THE SESSIONS JUDGE, {{district}}",
+        "^Criminal Miscellaneous Petition No. {{number}} of {{year}}",
+        "^(Arising out of FIR No. {{number}} dated {{date}}, Police Station {{name}}, under sections {{sections}} of the Bharatiya Nyaya Sanhita, 2023)",
+        "{{Name}}, son of {{father’s name}}, aged {{age}} years, resident of {{address}}, presently lodged in {{jail}}",
+        ">… Petitioner / Accused",
+        "^Versus",
+        "State of {{State}}",
+        ">… Respondent",
+        "^PETITION UNDER SECTION 483 OF THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023 FOR GRANT OF BAIL",
+        "The petitioner most respectfully submits:",
+        "1. [[That the petitioner was arrested on {{date}} in the above FIR and has been in judicial custody since {{date}}.]]",
+        "2. [[That the petitioner is innocent and has been falsely implicated. No recovery has been made from him, and the investigation is complete, the charge-sheet having been filed on {{date}}.]]",
+        "3. [[That the petitioner is a permanent resident of {{place}} with deep roots in society, and there is no likelihood of his absconding or tampering with evidence.]]",
+        "4. [[That the petitioner’s application for bail was rejected by the learned Judicial Magistrate on {{date}}; no other bail application is pending before any court.]]",
+        "5. That the petitioner undertakes to abide by any conditions this Hon’ble Court may impose.",
+        "^PRAYER",
+        "It is therefore prayed that the petitioner be released on bail on such terms as this Hon’ble Court deems fit.",
+        ">{{Signature}}",
+        ">Petitioner",
+        ">Through {{name}}, Advocate"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-10-t23', title: 'Appeals: a statutory right, and the four kinds under the CPC',
+    key: 'An appeal is a statutory, substantive right that parties cannot create by consent and the legislature may make conditional (Gujarat Agro); the CPC provides first appeals from original decrees on fact and law (ss.96–99, O.XLI), second appeals to the High Court only on a substantial question of law (ss.100–103, O.XLII), appeals from specified orders (ss.104–106, O.XLIII) and appeals to the Supreme Court (ss.109, 112, O.XLV).',
+    body: [
+      { type: 'p', text: '“Appeal” is not defined in the CPC, but any application by a party to an appellate court to set aside or revise a decision of a subordinate court is an appeal. A right of appeal is not natural or inherent; it is a creature of statute. Only the statute decides whether an appeal lies. Parties cannot create one by agreement. The right is substantive, not procedural, and can be taken away only by a later enactment that says so expressly or by necessary implication. It is for the appellant to show that a statute gives him the right.' },
+      { type: 'p', text: 'An appeal is a continuation of the original proceedings: the suit is, in theory, reheard in the appellate court. A first appeal lies to any appellate court on questions of fact and of law. A second appeal lies only to the High Court, and only on a substantial question of law.' },
+      { type: 'list', items: [
+        'Appeal: a complaint to a superior court of an injustice done or error committed by an inferior court, for its correction or reversal.',
+        'Revision: where no appeal lies against a final order, the aggrieved party may seek revision in the High Court, and no other court.'
+      ] },
+      { type: 'caselaw', text: 'Gujarat Agro Industries Co. Ltd. v. Municipal Corporation of the City of Ahmedabad, (1999) 4 SCC 468: the right of appeal, being statutory, may be made conditional or qualified, for example on deposit of the disputed tax, and such a condition does not violate Article 14.', ref: 'cl-08' },
+      { type: 'p', text: 'So jurisdiction cannot be conferred by acceptance, acquiescence or consent, or by order of a court; conferring jurisdiction is a legislative function. The right of appeal must be exercised in full compliance with the conditions of the provision that creates it.' },
+      { type: 'h', text: 'The four kinds' },
+      { type: 'list', items: [
+        'Appeals from original decrees (sections 96 to 99, Order XLI): from every decree of a court exercising original jurisdiction, to the court authorised to hear appeals from it, on fact and law. An appeal lies even from an ex parte decree. No appeal lies from a decree passed with the consent of the parties (s.96(3)), or, in small money suits up to ₹10,000 cognisable by a Small Cause Court, except on a question of law (s.96(4)).',
+        'Second appeals (sections 100 to 103, Order XLII): to the High Court from a decree passed in appeal by a subordinate court, if the case involves a substantial question of law.',
+        'Appeals from orders (sections 104 to 106, Order XLIII Rules 1 and 2): only from the orders the Code specifies.',
+        'Appeals to the Supreme Court (sections 109 and 112, Order XLV).'
+      ] },
+      { type: 'h', text: 'Second appeal' },
+      { type: 'p', text: 'Under section 100, the memorandum of a second appeal must precisely state the substantial question of law involved. If satisfied that such a question arises, the High Court formulates it; the appeal is heard on that question, and the respondent may argue that the case does not involve it. A second appeal lies even from an appellate decree passed ex parte. Under section 103, if the evidence on record is sufficient, the High Court may decide an issue necessary for disposal that the lower courts did not decide, or decided wrongly because of their decision on the substantial question of law.' },
+      { type: 'caselaw', text: 'Ram Lal Sahu v. Dina Nath, AIR 1942 Oudh 50: an appeal dismissed on the appellant’s own request to withdraw cannot be restored, even if he acted under a misapprehension or a mistake of law.' },
+      { type: 'h', text: 'Appeals from orders' },
+      { type: 'list', items: [
+        'an order under section 35A awarding compensatory costs for false or vexatious claims;',
+        'an order under section 91 or 92 refusing leave to institute a suit concerning a public nuisance or a public charitable trust;',
+        'an order under section 95 awarding compensation for obtaining an arrest, attachment or injunction on insufficient grounds;',
+        'an order imposing a fine or directing arrest or detention, except in execution of a decree; and',
+        'the orders listed in Order XLIII Rule 1 (for example, rejecting an application to set aside an ex parte decree, or granting or refusing a temporary injunction).'
+      ] },
+      { type: 'p', text: 'Limitation for an appeal under the CPC is ninety days to a High Court and thirty days to any other court, from the date of the decree or order (Article 116, Limitation Act, 1963), excluding the time taken to obtain certified copies.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t24', title: 'Appeals to the Supreme Court, additional evidence and the appellate judgment',
+    key: 'Appeals lie to the Supreme Court on a High Court certificate in constitutional cases (Art. 132), civil cases involving a substantial question of law of general importance (Art. 133, s.109 CPC) and certain criminal cases (Art. 134), or by special leave (Art. 136); an appellate court admits additional evidence only on limited grounds with reasons (O.XLI r.27), and its judgment states the points, decision, reasons and relief (r.31).',
+    body: [
+      { type: 'section', act: 'Code of Civil Procedure, 1908', sec: '109', name: 'When appeals lie to the Supreme Court', text: 'Subject to the provisions in Chapter IV of Part V of the Constitution and such rules as may, from time to time, be made by the Supreme Court regarding appeals from the Courts of India, and to the provisions hereinafter contained, an appeal shall lie to the Supreme Court from any judgment, decree or final order in a civil proceeding of a High Court, if the High Court certifies (i) that the case involves a substantial question of law of general importance; and (ii) that in the opinion of the High Court the said question needs to be decided by the Supreme Court.' },
+      { type: 'p', text: 'Order XLV lays down the procedure. The ordinary appeals to the Supreme Court are under Articles 132 to 135 of the Constitution; the certificate is sought from the High Court under Article 134A, orally immediately after judgment or on an application.' },
+      { type: 'list', items: [
+        'Constitutional cases (Article 132): from any judgment, decree or final order of a High Court, civil, criminal or other, if the High Court certifies that the case involves a substantial question of law as to the interpretation of the Constitution.',
+        'Civil cases (Article 133): from a judgment, decree or final order in a civil proceeding of a High Court, if it certifies that the case involves a substantial question of law of general importance that needs to be decided by the Supreme Court.',
+        'Criminal cases (Article 134): a limited jurisdiction, exercised where justice demands it.'
+      ] },
+      { type: 'p', text: 'The module says a criminal appeal from the High Court may come to the Supreme Court in “two modes” and then lists three. Correctly stated:' },
+      { type: 'list', items: [
+        'Without a certificate (Article 134(1)(a) and (b)): where the High Court on appeal reversed an acquittal and sentenced the accused to death, or withdrew a case from a subordinate court, tried it and sentenced the accused to death. The Supreme Court (Enlargement of Criminal Appellate Jurisdiction) Act, 1970 extends this to sentences of life imprisonment or imprisonment for ten years or more in those situations.',
+        'With a certificate (Article 134(1)(c)): where the High Court certifies under Article 134A that the case is fit for appeal.',
+        'By special leave under Article 136, which is a separate, discretionary route rather than a mode under Article 134.'
+      ] },
+      { type: 'h', text: 'Additional evidence in appeal: Order XLI Rule 27' },
+      { type: 'p', text: 'As a rule the parties to an appeal cannot produce additional evidence, oral or documentary. The appellate court may allow it only where:' },
+      { type: 'list', items: [
+        'the lower court refused to admit evidence that ought to have been admitted;',
+        'the party seeking to produce it shows that, despite due diligence, it was not within his knowledge or could not be produced at the trial;',
+        'the appellate court itself requires a document to be produced or a witness examined to enable it to pronounce judgment; or',
+        'for any other substantial cause.'
+      ] },
+      { type: 'p', text: 'In every such case the appellate court records its reasons for admitting the evidence.' },
+      { type: 'h', text: 'Contents of the appellate judgment: Order XLI Rule 31' },
+      { type: 'list', items: [
+        'the points for determination;',
+        'the decision on them;',
+        'the reasons for the decision; and',
+        'where the decree appealed from is reversed or varied, the relief to which the appellant is entitled.'
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-10-t25', title: 'Drafting the memorandum of appeal',
+    key: 'A memorandum of appeal has a formal part (court, appeal number, parties with their positions below, particulars of the decree appealed from), the grounds (distinct, concise, not narrative or argumentative, numbered, raising only material errors arising from the pleadings and evidence) and the relief sought; it is signed by the appellant or his counsel, need not be verified, and carries valuation and limitation statements.',
+    body: [
+      { type: 'p', text: 'A memorandum of appeal is a succinct statement of the grounds on which the appellant proposes to support the appeal. It tells the court which specific grounds will be urged, and tells the respondent to be ready to meet them. It has three parts: the formal part, the grounds of appeal, and the relief sought.' },
+      { type: 'h', text: 'Formal part' },
+      { type: 'list', items: [
+        'The name of the court, then the number and year of the appeal, with a blank for the number, which the court’s officials fill in.',
+        'The names and addresses of the parties, appellant first, each with his character in the lower court: “AB (Plaintiff) … Appellant versus CD (Defendant) … Respondent”, or “(Decree-holder)” and “(Judgment-debtor)”.',
+        'An introductory statement giving the decree or order appealed from: its number and date, the court that passed it and the presiding officer. For example: “The appellant above named appeals to the Court of ____ from the decree of ____, Civil Judge at ____, in Suit No. ____ passed on ____, and sets forth the following grounds of objection to the decree appealed from.” It may also be written as a heading: “Appeal from the decree of ____ in Suit No. ____ passed on ____.”'
+      ] },
+      { type: 'h', text: 'Grounds of appeal' },
+      { type: 'p', text: 'The grounds are the objections to the decree or order. As a general rule they may raise: any error by the lower court in weighing the evidence; any error in its view of the law; any misapplication of law to the facts; any material irregularity in the trial; any substantial error or defect of procedure; and any defect, error or irregularity in an interlocutory order that affected the decision, whether or not that order was appealable (section 105).' },
+      { type: 'p', text: 'This general rule is subject to section 100 (for second appeals) and to two conditions: the error must be material, that is, it must affect the decision; and the objection must arise from the pleadings and evidence in the lower court. A ground taken but not pressed in the first appellate court cannot be revived in second appeal. A defendant may challenge the propriety of ex parte proceedings in an appeal from the decree.' },
+      { type: 'h', text: 'Rules for drafting grounds (Order XLI Rule 1(2))' },
+      { type: 'list', items: [
+        'Write each ground distinctly and specifically.',
+        'Write concisely.',
+        'Do not frame grounds in a narrative or argumentative form.',
+        'State each distinct objection in a separate ground, and number the grounds consecutively.'
+      ] },
+      { type: 'h', text: 'Relief, signature and filing' },
+      { type: 'p', text: 'The Code does not expressly require the relief to be stated, and its absence is not fatal: under section 107 the appellate court may give the appellant whatever relief it thinks proper. But it is established practice to state it. The memorandum may be signed by the appellant or his counsel; if there are several appellants without counsel, all must sign. It need not be verified, although some High Court rules and the module’s specimen include a verification. Under Order XLI Rule 1 it is accompanied by a certified copy of the judgment (and the decree, where the court’s rules require), and in an appeal from a money decree, the court may require the decretal amount to be deposited or secured before granting stay.' },
+      { type: 'draft', title: 'Regular first appeal to the High Court', lines: [
+        "^IN THE HIGH COURT OF {{State}} AT {{place}}",
+        "^CIVIL APPELLATE JURISDICTION",
+        "^REGULAR FIRST APPEAL No. {{number}} OF {{year}}",
+        "IN THE MATTER OF:",
+        "ABC Limited, a company incorporated under the Companies Act, 2013, having its registered office at {{address}} (Plaintiff)",
+        ">… Appellant",
+        "^Versus",
+        "M/s {{name}}, a partnership firm having its principal place of business at {{address}} (Defendant)",
+        ">… Respondent",
+        "^FIRST APPEAL UNDER SECTION 96 READ WITH ORDER XLI OF THE CODE OF CIVIL PROCEDURE, 1908 AGAINST THE JUDGMENT AND DECREE DATED {{date}} PASSED BY THE LEARNED DISTRICT JUDGE, {{district}}, IN CIVIL SUIT No. {{number}} OF {{year}}",
+        "To,",
+        "The Hon’ble the Chief Justice and His Companion Justices of the High Court of {{State}}",
+        "The appellant most respectfully showeth:",
+        "1. [[That the appellant is a company engaged in the business of manufacturing {{product}}, with its registered office at {{address}}.]]",
+        "2. [[That the respondent, which sells goods made by the appellant and other manufacturers, agreed in writing to purchase the appellant’s goods. The appellant supplied goods worth ₹{{amount}} over {{period}}. The statement of account is Annexure A-1.]]",
+        "3. [[That the respondent paid ₹{{amount}} in all on various dates, as shown in Annexure A-2, and has not paid the balance despite repeated demands and a legal notice dated {{date}}.]]",
+        "4. [[That the appellant filed a suit on {{date}} before the learned District Judge for recovery of the balance of ₹{{amount}} with interest at 12% per annum and costs. The respondent filed a written statement and the appellant filed a replication.]]",
+        "5. [[That after evidence and arguments, the learned District Judge, by judgment and decree dated {{date}}, dismissed the suit, holding that the evidence did not establish the appellant’s claim. Copies of the judgment and decree are Annexures A-3 and A-4.]]",
+        "Aggrieved by the said judgment and decree, the appellant prefers this appeal on the following, among other,",
+        "^GROUNDS",
+        "~A. Because the judgment and decree under appeal are contrary to the facts and law.",
+        "~B. [[Because the learned trial court failed to appreciate the evidence and erred in not holding that the preponderance of probability was in favour of the appellant.]]",
+        "~C. [[Because the appellant’s documentary evidence, namely the statement of account and the respondent’s letters admitting the balance, proved the claim, and the respondent led no evidence to rebut it.]]",
+        "~D. [[{{further ground}}]]",
+        "6. That the appeal is valued for court fee and jurisdiction at ₹{{amount}}, and the requisite court fee is affixed.",
+        "7. That the appeal is within the period of limitation, the judgment and decree having been passed on {{date}} and the certified copy obtained on {{date}}.",
+        "^PRAYER",
+        "The appellant therefore prays that this appeal be allowed, the judgment and decree under appeal be set aside, and the suit be decreed as prayed, with interest and costs throughout.",
+        ">APPELLANT",
+        ">Through {{name}}, Advocate"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-10-t26', title: 'Writs: Articles 32 and 226, and the five writs',
+    key: 'The Supreme Court (Art. 32, itself a fundamental right, for fundamental rights only, India-wide) and the High Courts (Art. 226, wider: also legal rights, within their territory, discretionary) issue habeas corpus (unlawful detention), mandamus (performance of a public duty), prohibition (stop an inferior court acting beyond jurisdiction, before decision), certiorari (quash a decision made without or in excess of jurisdiction) and quo warranto (oust a usurper of a public office).',
+    body: [
+      { type: 'p', text: 'The concept of writs comes from England, where the prerogative writs were issued in the exercise of the royal prerogative, the king being the fountain of justice. Before 1950 only the High Courts of Bombay, Madras and Calcutta could issue them. The Constitution empowers the Supreme Court under Article 32 and every High Court under Article 226. Article 32(3) allows Parliament to empower other courts to issue writs within their local limits, but no such law has been made, so only the Supreme Court and the High Courts issue writs.' },
+      { type: 'h', text: 'Article 32 and Article 226 compared' },
+      { type: 'list', items: [
+        'Nature: the right to move the Supreme Court under Article 32 is itself a fundamental right; Article 226 is a constitutional power of the High Court.',
+        'Suspension: the right under Article 32 may be suspended during an emergency by a presidential order under Article 359 (but never for Articles 20 and 21, since the 44th Amendment). Article 226 is not suspended.',
+        'Scope: Article 32 is available only for enforcement of fundamental rights. Article 226 extends to fundamental rights and “for any other purpose”, that is, legal rights generally, so its scope is wider.',
+        'Territory: the Supreme Court may issue writs throughout India. A High Court issues them within its territory, or where the cause of action arises wholly or partly within it (Article 226(2)).',
+        'Discretion: because Article 32 is a fundamental right, the Supreme Court cannot refuse relief merely because another remedy exists, though in practice it often asks petitioners to go to the High Court first. Relief under Article 226 is discretionary.'
+      ] },
+      { type: 'h', text: 'Habeas corpus' },
+      { type: 'p', text: '“Habeas corpus” means “you may have the body”. It is a remedy for a person detained without legal justification: an order to the detaining authority to produce the person before the court, show the ground of detention, and release him if there is no legal justification. The detainee or any person on his behalf may apply. No one may be deprived of personal liberty except in accordance with procedure established by law. Disobedience is punishable as contempt under the Contempt of Courts Act, 1971.' },
+      { type: 'h', text: 'Mandamus' },
+      { type: 'p', text: '“Mandamus” means “we command”. It directs a person, corporation, inferior court or government authority to do a specified thing pertaining to its office that is in the nature of a public duty, for example where a tribunal declines to exercise jurisdiction it has. The applicant must have a legal right to the performance of a legal duty by the respondent. Mandamus does not issue to compel the exercise of a discretion in a particular way. It is discretionary and may be refused where an alternative remedy exists, except where fundamental rights are infringed.' },
+      { type: 'p', text: 'It does not lie against the President or a Governor for the exercise of the powers and duties of their office. The module cites Article 360 for this; the correct provision is Article 361, which grants that personal immunity (Article 360 deals with financial emergency). It does not lie against a purely private person or body, except where the State acts in collusion with it in breaching the Constitution or a statute; but it does lie against a private body performing a public duty (Andi Mukta Sadguru Shree Muktajee Vandas Swami Suvarna Jayanti Mahotsav Smarak Trust v. V.R. Rudani, (1989) 2 SCC 691).' },
+      { type: 'h', text: 'Prohibition' },
+      { type: 'p', text: 'Prohibition is issued by the Supreme Court or a High Court to an inferior court or tribunal to stop it from usurping a jurisdiction it does not have, or acting in excess of jurisdiction or contrary to natural justice. It lies only against judicial or quasi-judicial authorities, not against an officer with no judicial functions. Where the lack of jurisdiction is patent, it issues as of right. The Supreme Court issues it only where a fundamental right is affected by the jurisdictional defect. It is available while the proceedings are pending, before the final order.' },
+      { type: 'h', text: 'Certiorari' },
+      { type: 'p', text: 'Certiorari lies where a body with legal authority to determine questions affecting the rights of persons, and a duty to act judicially, acts in excess of its authority. It removes the proceedings to the superior court so that a decision beyond jurisdiction, contrary to natural justice, or vitiated by an error apparent on the face of the record may be quashed. Prohibition prevents; certiorari cures, after the decision.' },
+      { type: 'h', text: 'Quo warranto' },
+      { type: 'p', text: '“Quo warranto” means “by what authority”. It calls on the holder of an office to show by what authority he holds it, and ousts him if he is a usurper. It issues where the office is public and substantive, created by statute or the Constitution, and the respondent has asserted a claim to it (even before assuming charge). The public has an interest in seeing that no unauthorised person usurps a public office, so any person may apply, whether or not his own right is infringed. It is discretionary.' },
+      { type: 'example', text: 'A municipal commissioner refuses to process a completion certificate although every statutory condition is met: mandamus. A tribunal begins hearing a dispute that the statute assigns to another forum: prohibition while the hearing is pending, certiorari if it has already decided. A person is appointed vice-chancellor of a State university without the qualification the statute prescribes: quo warranto, even at the instance of a member of the public.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t27', title: 'Drafting a writ petition',
+    key: 'A writ petition names the court and jurisdiction, the Article invoked and the writ sought, the parties, and is addressed to the Chief Justice and companion Justices; it sets out the facts, questions of law, grounds, an averment that no other petition has been filed on the same matter, and the prayer, and is filed with a supporting affidavit, annexures, index, synopsis and list of dates, court fee and memo of appearance.',
+    body: [
+      { type: 'p', text: 'Unlike a plaint, a writ petition must set out the evidence in support of its allegations, because it is decided on affidavits. The facts, the documents relied on as annexures, and the legal grounds must all be in the petition itself. The module’s specimen is a Public Interest Litigation under Article 32; the structure is the same for a petition to a High Court under Article 226, the address being to the Chief Justice of the High Court.' },
+      { type: 'draft', title: 'Writ petition under Article 32', lines: [
+        "^IN THE SUPREME COURT OF INDIA",
+        "^ORIGINAL JURISDICTION",
+        "^WRIT PETITION (CIVIL) No. {{number}} OF {{year}}",
+        "^(Petition under Article 32 of the Constitution of India for the issue of a writ in the nature of {{mandamus / certiorari / other}})",
+        "{{Name and address of petitioner}}",
+        ">… Petitioner",
+        "^Versus",
+        "{{Union of India, through the Secretary, Ministry of ____, and others}}",
+        ">… Respondents",
+        "To,",
+        "The Hon’ble the Chief Justice of India and His Companion Justices of the Supreme Court of India",
+        "The humble petition of the petitioner above named",
+        "MOST RESPECTFULLY SHOWETH:",
+        "1. FACTS OF THE CASE",
+        "[[{{facts in numbered sub-paragraphs, with dates and annexure references}}]]",
+        "2. QUESTIONS OF LAW",
+        "[[{{questions of law arising, for example whether the impugned action violates Articles 14 and 21}}]]",
+        "3. GROUNDS",
+        "[[{{grounds, each lettered, without prejudice to one another}}]]",
+        "4. AVERMENT",
+        "That the petitioner has not filed any other petition in any High Court or in this Hon’ble Court on the subject matter of this petition.",
+        "^PRAYER",
+        "In the above premises, it is prayed that this Hon’ble Court may be pleased to:",
+        "~(i) [[issue a writ in the nature of {{writ}} directing the respondents to {{relief}}]];",
+        "~(ii) pass such other orders as may be deemed necessary in the facts and circumstances of the case.",
+        "AND FOR THIS ACT OF KINDNESS THE PETITIONER SHALL, AS IN DUTY BOUND, EVER PRAY.",
+        "Drawn on: {{date}}",
+        "Filed on: {{date}}",
+        ">Filed by",
+        ">{{Name}}",
+        ">Advocate-on-Record / Petitioner-in-person"
+      ] },
+      { type: 'h', text: 'Papers filed with the petition' },
+      { type: 'list', items: [
+        'An affidavit of the petitioner, duly sworn, in support of the petition.',
+        'The annexures referred to in the petition.',
+        'Court fee per petitioner as prescribed (none in criminal matters).',
+        'An index, in the form below, and a cover page.',
+        'Any applications (for interim relief, exemption from filing certified copies), each with its court fee.',
+        'A memo of appearance.',
+        'If the petitioner appears in person, an application for permission to appear and argue in person.'
+      ] },
+      { type: 'draft', title: 'Index to the writ petition', lines: [
+        "^INDEX",
+        "| Sl. No. | Particulars | Pages |",
+        "| 1 | Synopsis and list of dates | {{pages}} |",
+        "| 2 | Writ petition with affidavit in support | {{pages}} |",
+        "| 3 | Annexures P-1 to P-{{n}} | {{pages}} |",
+        "| 4 | Application(s), if any | {{pages}} |"
+      ] },
+      { type: 'h', text: 'Habeas corpus under Article 226' },
+      { type: 'p', text: 'The module’s Test Yourself asks for a petition under Article 226 for a writ of habeas corpus. The core paragraphs are below; the heading, address and filing papers follow the pattern above, with the High Court in place of the Supreme Court.' },
+      { type: 'draft', title: 'Habeas corpus petition (core paragraphs)', lines: [
+        "^IN THE HIGH COURT OF {{State}} AT {{place}}",
+        "^CRIMINAL WRIT PETITION (HABEAS CORPUS) No. {{number}} OF {{year}}",
+        "{{Name}}, son of {{father’s name}}, resident of {{address}}, on behalf of his brother {{detenu}}",
+        ">… Petitioner",
+        "^Versus",
+        "State of {{State}}, through the Secretary, Home Department, and others",
+        ">… Respondents",
+        "^PETITION UNDER ARTICLE 226 OF THE CONSTITUTION OF INDIA FOR A WRIT IN THE NATURE OF HABEAS CORPUS",
+        "1. [[That the detenu, {{name}}, was taken from his house at {{address}} at about {{time}} on {{date}} by officers of Police Station {{name}}, without any warrant or disclosure of the grounds of arrest.]]",
+        "2. [[That the detenu has not been produced before a Magistrate within twenty-four hours, in breach of Article 22(2) of the Constitution, and his whereabouts have not been disclosed to the family despite a representation dated {{date}} to the Superintendent of Police (Annexure P-1).]]",
+        "3. [[That the detention is without authority of law and violates Articles 21 and 22 of the Constitution.]]",
+        "^PRAYER",
+        "~(a) [[issue a writ in the nature of habeas corpus directing the respondents to produce the detenu, {{name}}, before this Hon’ble Court and to set him at liberty forthwith]];",
+        "~(b) pass such other order as this Hon’ble Court deems fit.",
+        ">Petitioner",
+        ">Through {{name}}, Advocate"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-10-t28', title: 'Affidavits',
+    key: 'An affidavit is a sworn written statement of facts made before an authorised officer; under Order XIX the court may order facts proved by affidavit and call the deponent for cross-examination, and affidavits are confined to facts within the deponent’s own knowledge, except on interlocutory applications where belief may be stated with its grounds; it is in the first person, in numbered paragraphs, fully describes persons and places, and its verification separates knowledge from information.',
+    body: [
+      { type: 'p', text: 'An affidavit is a sworn statement in writing made under oath, or on affirmation, before an authorised officer. Because it is evidence, and a false one is an offence, it needs great care.' },
+      { type: 'h', text: 'Order XIX CPC' },
+      { type: 'list', items: [
+        'Rule 1: the court may at any time, for sufficient reason, order that any particular fact be proved by affidavit, or that the affidavit of any witness be read at the hearing, on such conditions as it thinks reasonable.',
+        'Rule 2: the court may order the deponent to appear for cross-examination.',
+        'Rule 3: affidavits are confined to facts the deponent can prove from his own knowledge, except on interlocutory applications, where statements of belief may be admitted if the grounds of belief are stated. The costs of affidavits that unnecessarily set out hearsay, argument or copies of documents are paid by the party filing them.'
+      ] },
+      { type: 'p', text: 'In the verification, the deponent must specify which portions are sworn from personal knowledge and which on information received and believed to be true; for information, the source must be disclosed.' },
+      { type: 'h', text: 'Rules for drawing up an affidavit' },
+      { type: 'list', items: [
+        'Insert no allegation beyond what is absolutely necessary.',
+        'Describe the deponent fully: name, parentage, age, occupation and address.',
+        'Draw it in the first person.',
+        'Divide it into consecutively numbered paragraphs, each confined as far as possible to a distinct part of the subject.',
+        'Describe every person and place referred to correctly and fully, so they can be identified.',
+        'Speak of facts within knowledge directly and positively: “I affirm” or “I make oath and say”.',
+        'Confine it to matters within the deponent’s knowledge. If another person knows a fact and his affidavit can be obtained, file it. In interlocutory proceedings, facts may be verified on information, using “I am informed by ____” before each such allegation and adding “and I believe it to be true”.',
+        'Where facts come from documents, state their source and the deponent’s belief as to their truth.',
+        'End with an oath or affirmation: “I swear that this my declaration is true, that it conceals nothing, and that no part of it is false”, or “I solemnly affirm …”.'
+      ] },
+      { type: 'p', text: 'The module attributes the paragraphing and information rules to Order XIX Rules 5 and 8. The CPC’s own Order XIX has only Rules 1 to 3 for general suits (Rules 4 to 6, on regulating evidence, were added for commercial suits); the more detailed rules on form come from the High Court rules on affidavits, which differ by court and should be checked.' },
+      { type: 'h', text: 'Execution and stamp duty' },
+      { type: 'list', items: [
+        'Alterations must be authenticated by the officer before whom it is sworn.',
+        'It is drawn on non-judicial stamp paper as required in the State, and sworn before an oath commissioner, notary public, magistrate or other authorised officer.',
+        'Affidavits are chargeable under Article 4 of Schedule I to the Indian Stamp Act, 1899 (or the State Act), but affidavits made to be filed or used in court are exempt; those attract court fee instead.'
+      ] },
+      { type: 'draft', title: 'Affidavit of a creditor in proof of debt in winding up', lines: [
+        "^IN THE HIGH COURT OF {{State}} AT {{place}}",
+        "^In the matter of the Companies Act, 2013",
+        "^And",
+        "^In the matter of the winding up of {{name}} Limited",
+        "^AFFIDAVIT OF PROOF OF DEBT",
+        "I, AB, aged {{age}} years, son of Shri {{father’s name}}, resident of {{address}}, do hereby solemnly affirm and state as follows:",
+        "1. [[That the above-named company was, on {{date}}, the date of the winding-up order, and still is, justly and truly indebted to me in the sum of ₹{{amount}} (Rupees {{amount in words}} only) on account of {{nature of debt}}.]]",
+        "2. That in proof of the said debt I annex the documents marked A, B and C.",
+        "3. [[That neither I, nor any person by my order or to my knowledge or belief for my use, has received the said sum or any part of it, or any security or satisfaction for it, except {{state any security held and its value}}.]]",
+        "4. That this my affidavit is true, it conceals nothing and no part of it is false.",
+        "Dated: {{date}}",
+        ">AB",
+        ">Deponent",
+        "^VERIFICATION",
+        "I, the deponent above named, verify that the contents of paragraphs 1 to 4 of this affidavit are true to my personal knowledge. Verified at {{place}} on {{date}}.",
+        ">AB",
+        ">Deponent",
+        "[[I, {{name}}, declare from a perusal of the papers produced by the deponent that I am satisfied that he is Shri AB. Solemnly affirmed before me on {{date}} at {{time}} at {{place}} by the deponent.]]",
+        ">{{Signature}}",
+        ">Oath Commissioner / Notary"
+      ] },
+      { type: 'p', text: 'Court-supervised winding up under the Companies Act, 2013 now applies to a narrow set of cases; most companies are liquidated under the Insolvency and Bankruptcy Code, 2016, where claims are proved to the liquidator in the forms prescribed by the IBBI (Liquidation Process) Regulations, 2016. The drafting principles are the same.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t29', title: 'Indemnity bonds and undertakings',
+    key: 'An indemnity (s.124, Contract Act) is a promise to save another from loss caused by the promisor’s conduct or another person’s, and an indemnity bond records it, often for a duplicate share certificate or release of property; an undertaking is a formal promise to act or refrain, and one given to a court binds like an order, its wilful breach being civil contempt.',
+    body: [
+      { type: 'section', act: 'Indian Contract Act, 1872', sec: '124', name: 'Contract of indemnity defined', text: 'A contract by which one party promises to save the other from loss caused to him by the conduct of the promisor himself, or by the conduct of any other person, is called a contract of indemnity.' },
+      { type: 'p', text: 'An indemnity bond is the instrument by which such a promise is recorded: a financial contract giving the indemnified party security that he can claim compensation if the loss occurs. Under section 125 the indemnity-holder, acting within the scope of his authority, may recover all damages he is compelled to pay in a suit concerning the matter, all costs of defending it if he acted prudently or with the indemnifier’s authority, and all sums paid under a compromise not contrary to the indemnifier’s orders. Indemnity bonds are common in mortgage, accounting, legal, IT and insurance practice, and in company secretarial work.' },
+      { type: 'p', text: 'A company issuing a duplicate share certificate in place of one lost or destroyed (rule 6 of the Companies (Share Capital and Debentures) Rules, 2014) usually requires the shareholder to give an indemnity bond, so that the company is protected if the original surfaces in the hands of a purchaser. Banks and registrars take similar bonds when releasing deposits to legal heirs without a succession certificate.' },
+      { type: 'draft', title: 'Indemnity bond for issue of a duplicate share certificate', lines: [
+        "^INDEMNITY BOND",
+        "^(On non-judicial stamp paper of the value prescribed in the State)",
+        "To,",
+        "{{Name of the company}} Limited",
+        "{{Registered office address}}",
+        "[[I, {{name}}, son of {{father’s name}}, resident of {{address}}, am the registered holder of {{number}} equity shares of ₹{{face value}} each, bearing distinctive numbers {{from}} to {{to}}, comprised in share certificate No. {{number}} (“the original certificate”), under folio No. {{folio}}.]]",
+        "[[The original certificate has been lost and is not traceable despite diligent search. I have reported the loss to the police by complaint dated {{date}}, and the company has published a notice of the loss in {{newspapers}}.]]",
+        "At my request, the company has agreed to issue a duplicate share certificate in my name, on my executing this bond.",
+        "In consideration of the company issuing the duplicate certificate, I hereby undertake and agree:",
+        "~1. to indemnify and keep indemnified the company, its directors and officers against all claims, demands, losses, costs and expenses that may arise by reason of the issue of the duplicate certificate, or of any person claiming under the original certificate;",
+        "~2. that I have not sold, pledged, transferred or otherwise dealt with the shares or the original certificate;",
+        "~3. to return the original certificate to the company for cancellation immediately if it is found; and",
+        "~4. that this bond shall bind my heirs, executors and administrators.",
+        "Executed at {{place}} on {{date}}.",
+        ">{{Signature}}",
+        ">({{Name}})",
+        "Witnesses:",
+        "1. {{Name, address and signature}}",
+        "2. {{Name, address and signature}}"
+      ] },
+      { type: 'h', text: 'Undertakings' },
+      { type: 'p', text: 'An undertaking is a promise to do or not to do something on the happening or non-happening of an event. It is a formal promise or pledge. If given to a court, it is also a promise to the court to act in a particular way, and the court acts on it as it would on an order. Wilful breach of an undertaking given to a court is civil contempt under section 2(b) of the Contempt of Courts Act, 1971.' },
+      { type: 'draft', title: 'Undertaking to the court', lines: [
+        "^IN THE COURT OF {{court}}",
+        "^{{Case title and number}}",
+        "^UNDERTAKING",
+        "[[I, {{name}}, the defendant in the above suit, hereby undertake to this Hon’ble Court that, until the disposal of the suit, I shall not sell, alienate, encumber or part with possession of the property described in the Schedule to the plaint.]]",
+        "I understand that this undertaking is given to the Court, that the Court is acting on it, and that its breach will render me liable to proceedings for contempt of Court.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Signature}}",
+        ">Defendant"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-10-t30', title: 'The affidavit in evidence',
+    key: 'Evidence must keep strictly to the pleadings (Habib Khan v. Valasula Devi); the affidavit in evidence comes from the person who handled the transaction, proves each pleaded fact with documents, never restates law, uses experts for technical questions, may bring other witnesses with leave, and is tendered with originals, since photocopies alone are not proof; the burden-of-proof rules are now in the Bharatiya Sakshya Adhiniyam, 2023.',
+    body: [
+      { type: 'p', text: 'In civil suits, the examination-in-chief of a witness is now given by affidavit (Order XVIII Rule 4), and before many tribunals and forums the whole of a party’s evidence is led that way. Before drafting, the provisions on burden of proof must be studied: the module cites sections 101, 102, 103, 106, 109, 110 and 111 of the Indian Evidence Act, 1872. Since 1 July 2024 that Act has been replaced by the Bharatiya Sakshya Adhiniyam, 2023, where these rules are in sections 104, 105, 106, 109, 112, 113 and 114.' },
+      { type: 'caselaw', text: 'Habib Khan v. Valasula Devi, AIR 1997 AP 52: evidence must be tailored strictly to the pleadings; no evidence can be looked into on a matter for which there is no specific pleading.', ref: 'cl-09' },
+      { type: 'h', text: 'Points to keep in mind' },
+      { type: 'list', items: [
+        'The best evidence is that of the person personally involved in the transaction. If he is not available, the person who took his place deposes.',
+        'If the party himself executed the contract, he should file the affidavit in evidence.',
+        'Reproduce the factual allegations, grounds or charges, supported by documentary evidence. Do not restate the law: settled law need not be proved by any party, and each side may rely on it in argument (section 5 of the Evidence Act; now section 3 of the Sakshya Adhiniyam, which confines evidence to facts in issue and relevant facts).',
+        'For engineering, medical, technical, scientific or other complex questions, file the evidence of an expert by his affidavit; he may have to appear for cross-examination (for example a handwriting or fingerprint expert).',
+        'Besides proving its own points, a party should, where possible, file documents, papers, books or registers that demolish the opponent’s case.',
+        'A party may call an outside witness, other than an expert, if the facts warrant and the court or tribunal permits.',
+        'When tendering the affidavit, bring the originals of the documents relied on, or their carbon copies. A photocopy alone, without the original or a proper foundation for secondary evidence, cannot be relied on.'
+      ] },
+      { type: 'h', text: 'What evidence is' },
+      { type: 'p', text: 'Section 3 of the Evidence Act (now section 2(1)(e) of the Sakshya Adhiniyam) defines evidence as all statements the court permits or requires witnesses to make before it on matters of fact under inquiry (oral evidence), and all documents, including electronic records, produced for its inspection (documentary evidence).' },
+      { type: 'draft', title: 'Affidavit by way of examination-in-chief (opening)', lines: [
+        "^IN THE COURT OF {{court}}",
+        "^{{Case title and number}}",
+        "^AFFIDAVIT OF PW-1 BY WAY OF EXAMINATION-IN-CHIEF UNDER ORDER XVIII RULE 4 CPC",
+        "I, {{name}}, son of {{father’s name}}, aged {{age}} years, {{designation}} of the plaintiff company, resident of {{address}}, do hereby solemnly affirm and state as under:",
+        "1. [[That I am the {{designation}} of the plaintiff and was personally in charge of the supplies to the defendant from {{date}} to {{date}}. I am authorised by the board resolution dated {{date}}, the certified copy of which is Exhibit PW-1/1, and I am competent to depose.]]",
+        "2. [[That the plaintiff supplied the goods under invoices Nos. {{numbers}}, the originals of which are Exhibits PW-1/2 to PW-1/{{n}}, and the defendant’s representative signed the delivery challans, Exhibits PW-1/{{n}} to PW-1/{{m}}, in my presence.]]",
+        "3. [[That the defendant admitted the balance of ₹{{amount}} in its letter dated {{date}}, Exhibit PW-1/{{x}}, signed by its accounts manager, whose signature I identify.]]",
+        ">DEPONENT",
+        "^VERIFICATION",
+        "Verified at {{place}} on {{date}} that the contents of paragraphs 1 to {{n}} are true to my knowledge and based on the records of the plaintiff maintained in the ordinary course of business, and nothing material has been concealed.",
+        ">DEPONENT"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-10-t31', title: 'Arguments: preliminary submissions, merits and legal pleas',
+    key: 'Preliminary submissions set out the true facts the opponent suppressed and the legal objections that defeat the claim at the threshold (limitation, jurisdiction, bar of statute, non-registration under section 17 Registration Act); arguments on merits point to the pleadings and evidence, the opponent’s contradictions and admissions in cross-examination, and the gaps in his proof.',
+    body: [
+      { type: 'h', text: 'Preliminary submissions' },
+      { type: 'p', text: 'Preliminary submissions are confined mainly to the true facts on the issue that the other side has suppressed or not disclosed in its pleadings, together with the legal provisions and objections that show the relief claimed by the opponent cannot be granted, or that the relief claimed by one’s own client should ordinarily be allowed. Before writing them, the lawyer or authorised representative must master the provisions and their interpretation in the leading judgments, so that the submissions are accepted. If the opponent’s claim is clearly barred by limitation, the objection belongs in the preliminary submissions, supported by the law and case law on the point.' },
+      { type: 'h', text: 'Arguments on merits' },
+      { type: 'p', text: 'Arguments on the facts pleaded by the parties are arguments on merits. The advocate points to the pleadings and to the oral and documentary evidence supporting them, and brings out every contradiction between the opponent’s pleadings and his evidence.' },
+      { type: 'list', items: [
+        'Where an agreement or contract of service is pleaded but there is no oral or documentary evidence of it, point out that the opponent has failed to prove that it exists or was ever executed.',
+        'Where a notice is alleged to have been served before the case but no postal or courier receipt is on record, point out that service has not been proved.',
+        'Highlight the facts and contradictions extracted from the opponent or his witnesses in cross-examination on the factual issues.'
+      ] },
+      { type: 'h', text: 'Legal pleas and written submissions' },
+      { type: 'p', text: 'Legal pleas are taken under the heading “Preliminary submissions/objections”, and must be clear and directly applicable to the issues. For example, where an unregistered agreement forms the basis of a claim and the agreement is compulsorily registrable under section 17 of the Registration Act, 1908, plead that, being unregistered, it cannot be received as evidence of the transaction affecting the property (section 49), although the proviso to section 49 allows it to be used in a suit for specific performance or as evidence of a collateral transaction. Every legal objection that goes to the root of the controversy should be taken. Typical ones:' },
+      { type: 'list', items: [
+        'the suit is not maintainable for want of statutory notice (for example under section 80 CPC);',
+        'the plaint discloses no cause of action;',
+        'the plaintiff has no right to sue;',
+        'the suit is barred by res judicata;',
+        'the suit is barred by waiver, estoppel or acquiescence;',
+        'the suit is barred by a special enactment;',
+        'the court has no jurisdiction;',
+        'the suit is barred by limitation;',
+        'the suit is premature.'
+      ] },
+      { type: 'p', text: 'Some of these are known as special defences. In a suit on a contract, the defendant may admit the contract but avoid its effect by pleading performance, fraud, release, limitation and the like. Under Order XVIII Rule 2(3A), a party may also file written arguments, before concluding oral arguments, with the court’s leave; they should be concise, with headings, and copies given to the other side.' },
+      { type: 'casestudy', text: 'A tenant’s case on payment that was never pleaded: the written statement denied arrears in one line, and at the trial the tenant produced bank transfer receipts to the landlord’s son. The receipts were excluded because payment to an agent was nowhere pleaded.', ref: 'cs-01' }
+    ]
+  },
+  {
+    id: 'drafting-10-t32', title: 'Affidavits, notaries and admissions in pleadings',
+    key: 'An affidavit is attested by a notary or oath commissioner (not a CA, CS or CMA), who certifies the deponent’s identity and records the act; admissions may be made by notice (O.XII r.1), documents called on to be admitted within the time allowed, at the cost of a party that refuses (r.2), and judgment may be given on admissions, but only where they are clear, unambiguous and categorical (r.6; Karan Kapoor v. Madhuri Kumar).',
+    body: [
+      { type: 'h', text: 'Witnesses and attestation' },
+      { type: 'p', text: '“Witness” in relation to pleadings is not defined in the CPC; in practice it refers to the affidavit and the notarised document. “Affidavit” is not defined either, but means a written declaration of facts sworn before a person authorised to administer oaths. Order XIX deals with affidavits. It must contain only facts, not conclusions. The person who makes and signs it is the deponent, who swears that its contents are true and correct to his knowledge and that nothing material has been concealed. It must be paragraphed and numbered.' },
+      { type: 'p', text: 'An affidavit is attested by a notary or an oath commissioner appointed by the court. The module notes that under the CPC an affidavit should not be attested by a chartered accountant, company secretary or cost accountant; their certification has no place in swearing. The duty of the notary or oath commissioner is to ensure that the deponent’s signature is not forged. Notarisation certifies the genuineness and due execution of a document, to prevent fraud. A notary public is appointed by the Central or State Government under the Notaries Act, 1952, and may administer oaths and take affidavits. A notarised document is complete when the notary signs it and affixes his seal, registration number and date, and enters the act in his register. He is an impartial witness who verifies that the parties signed knowingly and willingly.' },
+      { type: 'h', text: 'Admissions' },
+      { type: 'p', text: 'The CPC does not use the phrase “improper admissions”, but admission is defined in the law of evidence: a statement, oral, documentary or electronic, made by a party, which suggests an inference about a fact in issue or a relevant fact. Order XII governs admissions in a suit.' },
+      { type: 'list', items: [
+        'Rule 1: a party may, by notice in writing, admit the truth of the whole or any part of the other party’s case.',
+        'Rule 2: a party may by notice call on the other to admit any document, within seven days of service (as the module states). If the other party refuses or neglects, it bears the costs of proving the document, whatever the result of the suit, unless the court directs otherwise.',
+        'Rule 2A: a document is deemed admitted if not denied specifically or by necessary implication, or stated not to be admitted, in the pleading or in reply to the notice; the exception is a person under disability. The court may still require it to be proved.',
+        'Rule 3A: the court may of its own motion call on any party to admit any document and record the admission, denial or refusal.',
+        'Rule 4: a party may call on the other to admit facts. By the proviso, an admission made on such a notice is for the purposes of that suit only and cannot be used against the party in any other proceeding.',
+        'Rule 6: where admissions of fact have been made, in the pleadings or otherwise, orally or in writing, the court may at any stage, on application or of its own motion, give such judgment as it thinks fit on those admissions. The rule is enabling and discretionary, not mandatory.'
+      ] },
+      { type: 'caselaw', text: 'Karan Kapoor v. Madhuri Kumar (Supreme Court, 2022): the power under Order XII Rule 6 is to be exercised only where the admission is clear, unambiguous and categorical; as the admissions relied on were not, the decree on admissions was set aside.', ref: 'cl-10' }
+    ]
+  },
+  {
+    id: 'drafting-10-t33', title: 'Rejection of plaint: Order VII Rule 11',
+    key: 'A plaint is rejected if it discloses no cause of action, is undervalued or insufficiently stamped and not corrected within the time allowed, is barred by any law on its own statements, is not filed in duplicate, or fails to comply with Order VII Rule 9; the court looks only at the plaint and its documents, may act at any stage, and the rejection is a decree that does not bar a fresh plaint.',
+    body: [
+      { type: 'p', text: 'When a plaint is presented, the court’s first duty is to examine it and decide whether it should be admitted, returned for presentation to the proper court (Order VII Rule 10), or rejected. Order VII Rule 11 sets out when a plaint shall be rejected.' },
+      { type: 'section', act: 'Code of Civil Procedure, 1908', sec: 'O.VII r.11', name: 'Rejection of plaint', text: 'The plaint shall be rejected in the following cases: (a) where it does not disclose a cause of action; (b) where the relief claimed is undervalued, and the plaintiff, on being required by the Court to correct the valuation within a time to be fixed by the Court, fails to do so; (c) where the relief claimed is properly valued but the plaint is written upon paper insufficiently stamped, and the plaintiff, on being required by the Court to supply the requisite stamp-paper within a time to be fixed by the Court, fails to do so; (d) where the suit appears from the statement in the plaint to be barred by any law; (e) where it is not filed in duplicate; (f) where the plaintiff fails to comply with the provisions of rule 9.' },
+      { type: 'p', text: 'The module’s list states the grounds loosely (“where relief claimed is undervalued”, “where plaint is insufficiently stamped”, “non-compliance with statutory provisions”). As the text shows, undervaluation and insufficient stamping lead to rejection only if the plaintiff fails to correct them within the time the court fixes, and ground (f) refers to Rule 9, which requires copies of the plaint and the process fee for service on the defendants.' },
+      { type: 'h', text: 'How the court applies it' },
+      { type: 'list', items: [
+        'Only the averments in the plaint, read with the documents filed with it, are considered; the defence in the written statement is irrelevant at this stage (Saleem Bhai v. State of Maharashtra, (2003) 1 SCC 557).',
+        'The power may be exercised at any stage of the suit, before or after the written statement is filed.',
+        'The power is drastic, so the conditions must be strictly satisfied. A clever drafting that creates an illusion of a cause of action can be nipped in the bud, but where the plaint discloses a triable issue, it cannot be rejected.',
+        'The grounds are not exhaustive. A plaint signed by a person not authorised by the plaintiff, where the defect is not cured within the time granted, may be rejected; so may a vexatious and meritless plaint that discloses no clear right to sue.',
+        'Rejection of a plaint is deemed a decree (section 2(2)) and is appealable. Under Order VII Rule 13, it does not by itself bar the plaintiff from presenting a fresh plaint on the same cause of action.'
+      ] },
+      { type: 'example', text: 'A plaint filed in 2026 seeks to set aside a sale deed of 2009, pleading that the plaintiff knew of it all along but “was busy”. On its own statements the suit is barred by the three-year limitation in Article 59 of the Limitation Act, so it may be rejected under clause (d). Had the plaint pleaded that the plaintiff first learned of the deed in 2025, the question of knowledge would be a triable issue, and the plaint could not be rejected at the threshold.' }
+    ]
+  },
+  {
+    id: 'drafting-10-t34', title: 'Legal notice and the reply to it',
+    key: 'A legal notice formally tells the opponent of the grievance and the intended proceedings, giving a chance to settle; it names the parties, states the facts, the demand and a time to comply, is on plain paper or the lawyer’s letterhead, signed by lawyer and sender and sent by registered post or courier with proof; the reply cites the notice, takes preliminary objections and answers paragraph by paragraph, like a written statement.',
+    body: [
+      { type: 'p', text: 'A legal notice is a formal communication to a person or entity, informing it that the sender intends to take legal proceedings if the demand in the notice is not met. It gives the other side a chance to reconsider its position and make amends or restitution without going to court. Many disputes settle at this stage, by negotiation, mediation or arbitration, and the notice is both a warning and a fair chance for an amicable settlement. For some proceedings a notice is mandatory (section 80 CPC; section 138 of the Negotiable Instruments Act, 1881; section 106 TPA); for others it is good practice.' },
+      { type: 'h', text: 'Contents' },
+      { type: 'list', items: [
+        'Names and addresses of the parties.',
+        'The facts and the grievance.',
+        'The demand: compensation, performance or other relief.',
+        'Signature.'
+      ] },
+      { type: 'h', text: 'Procedure' },
+      { type: 'list', items: [
+        'Address it to the person against whom the grievance arises.',
+        'Send it on plain paper or on the lawyer’s letterhead.',
+        'State clearly the period within which the addressee must comply or respond. The module suggests 30 to 60 days; where a statute fixes the period (fifteen days to pay under section 138, two months under section 80 CPC), follow it.',
+        'Have it signed by the lawyer and, preferably, the sender.',
+        'Send it by registered post or courier, and keep the acknowledgement or tracking proof; service may have to be proved later.'
+      ] },
+      { type: 'h', text: 'Replying to a legal notice' },
+      { type: 'p', text: 'A reply combines the techniques of a written statement and a notice. It opens with the particulars of the notice received (date, and on whose behalf it was sent), may state that its claims are false, then takes preliminary objections (for example limitation, want of privity, an arbitration clause), and then replies on merits, paragraph by paragraph, whether or not under that heading. Any point not denied in the reply may be used later as an implied admission, so every incorrect averment should be specifically denied, as in a written statement.' },
+      { type: 'draft', title: 'Legal notice by a vendor calling on the purchaser to complete a sale', lines: [
+        "^{{Advocate’s name}}",
+        "^{{Address}} · {{Telephone}} · {{E-mail}}",
+        "Ref. No. {{reference}}",
+        ">Dated: {{date}}",
+        ">Registered Post A.D.",
+        "To,",
+        "{{Name and address of purchaser}}",
+        "Subject: Legal notice",
+        "Dear Sir/Madam,",
+        "Under instructions from and on behalf of my client, {{name}}, resident of {{address}}, I serve you with the following legal notice:",
+        "~i. [[That my client entered into an agreement of sale dated {{date}} with you for the sale of house No. {{number}}, situated at {{address}}, for a consideration of ₹{{amount}}, of which you paid ₹{{amount}} as earnest money.]]",
+        "~ii. [[That under clause {{number}} of the agreement, the transaction was to be completed within {{period}} from the date of the agreement, that is, by {{date}}.]]",
+        "~iii. [[That my client was and remains ready and willing to execute the sale deed in your favour, or in favour of your nominee, on the terms of the agreement, but the sale could not be completed because you have failed to pay the balance consideration of ₹{{amount}}.]]",
+        "[[I therefore call upon you to pay the balance consideration and have the sale deed executed by my client on or before {{date}}, failing which the agreement shall stand cancelled and the earnest money paid by you shall stand forfeited.]]",
+        "This notice is without prejudice to my client’s right to recover all costs, damages, losses and expenses incurred by reason of your default.",
+        "A copy of this notice is retained in my office for record and further action.",
+        ">Yours faithfully,",
+        ">({{Name}})",
+        ">Advocate"
+      ] },
+      { type: 'example', text: 'Forfeiture of earnest money is permissible where it is a genuine earnest for the performance of the contract; but if the sum is large and in substance a penalty, section 74 of the Contract Act applies and only reasonable compensation may be retained (Satish Batra v. Sudhir Rawal, (2013) 1 SCC 345 explains the line). A careful notice therefore speaks of “earnest money”, as in the agreement, and reserves the right to claim damages.' }
+    ]
+  }
+];
+LEARN.drafting['drafting-10'].cases = {
+  'cl-01': { title: 'Om Prabha Jain v. Abnash Chand Jain', citation: 'AIR 1968 SC 1083', text: 'The case arose from an election petition in which the election of the returned candidate was challenged on allegations of corrupt practices. The question that concerns pleading was whether the court could act on evidence led on matters that had not been pleaded in the petition.\n\nThe Supreme Court held that the case must be decided on the allegations made in the pleadings. Evidence on a matter not pleaded cannot be looked into, and a finding resting on such evidence cannot stand. Election petitions demand full particulars of every corrupt practice, but the principle is general.\n\nPrinciple: no pleading, no evidence. A party cannot lead evidence on a case it has not pleaded, and the court cannot decide on it.\n\nDrafting lesson: everything a client may need to prove at the trial must be in the pleading. A point left out of the written statement cannot be brought in through the affidavit in evidence.' },
+  'cl-02': { title: 'Sethani v. Bhana', citation: 'AIR 1993 SC 956', text: 'An old, illiterate and blind tribal woman executed a sale deed of her land in favour of a relative with whom she was living until her death and on whom she depended. The deed was later challenged.\n\nThe Supreme Court held that in such circumstances it was for the relative, who stood in a position to dominate her will and who took the benefit, to prove that the sale deed was executed without undue influence. The burden did not lie on those challenging it.\n\nPrinciple: where the law casts the burden on the other side, or raises a presumption in a party’s favour, that party need not plead or prove the point in advance (Order VI Rule 13).\n\nDrafting lesson: do not plead what the law presumes in your client’s favour. But plead the facts that raise the presumption: here, the age, illiteracy, blindness and dependence of the executant.' },
+  'cl-03': { title: 'Ratti Lal v. Raghu', citation: 'AIR 1954 VP 53', text: 'The court considered the familiar difficulty in the third fundamental rule of pleading: evidence also consists of facts, so how is a material fact to be distinguished from the evidence of it?\n\nThe court answered that material facts are those which a plaintiff must allege in order to show a right to sue, or which a defendant must allege in order to constitute his defence. These are the facta probanda, the facts to be proved, and they are stated in the pleading. The facts by means of which they are proved are the facta probantia, and they are not stated.\n\nPrinciple: plead facta probanda, not facta probantia.\n\nDrafting lesson: ask of each sentence, “Is this a fact my client must prove to win, or is it how my client will prove it?” Only the first belongs in the plaint.' },
+  'cl-04': { title: 'Rashtriya Ispat Nigam Ltd. v. Verma Transport Co.', citation: 'AIR 2006 SC 2800', text: 'A suit was filed, and the plaintiff applied for an interim injunction. The defendant opposed the injunction application and later applied under section 8 of the Arbitration and Conciliation Act, 1996 for reference of the dispute to arbitration. The question was whether, by opposing the interlocutory application, the defendant had already made its “first statement on the substance of the dispute” and so lost the right to seek reference.\n\nThe Supreme Court, relying on Vareed Jacob v. Sosamma Geevarghese, AIR 2004 SC 3992, explained the difference between incidental proceedings, which arise out of the main proceeding, and supplemental proceedings under section 94 CPC, taken to prevent the ends of justice being defeated. Replying to an injunction application in such a proceeding is not a statement on the substance of the dispute, and the right to seek arbitration survived.\n\nPrinciple: interlocutory proceedings are distinct from the main controversy; what is said in them does not settle the merits.\n\nDrafting lesson: in a reply to an interlocutory application, expressly reserve the client’s objections (such as the arbitration clause) so that no waiver can be argued.' },
+  'cl-05': { title: 'United Bank of India v. Naresh Kumar', citation: 'AIR 1997 SC 2', text: 'A bank sued to recover money. The plaint was signed and verified by a bank officer, but at the trial the bank did not prove a specific authorisation in his favour, and the courts below dismissed the suit on that ground.\n\nThe Supreme Court held that under Order XXIX Rule 1 a pleading of a corporation may be signed and verified by its secretary, a director or other principal officer able to depose to the facts. Even apart from that, a corporation can ratify the act of an officer who signed without express authority, and ratification may be inferred from the circumstances, such as the corporation pursuing the suit through its officers. Procedural rules are handmaids of justice; a substantive claim should not be defeated on a technicality.\n\nPrinciple: a pleading signed by an officer whose authority is not proved is not a nullity; it can be ratified.\n\nDrafting lesson: still file a board resolution with every pleading of a company, so that the question never arises.' },
+  'cl-06': { title: 'Afsar Shaikh v. Soleman Bibi', citation: 'AIR 1976 SC 163', text: 'A transaction was challenged as having been procured by undue influence and fraud. The pleadings contained only general allegations to that effect.\n\nThe Supreme Court held that general allegations of fraud or undue influence, however strong the language, are insufficient to amount to an averment of which the court ought to take notice. The party must plead with particulars that the other person was in a position to dominate the executant’s will, and that he used that position to obtain an unfair advantage. Undue influence and fraud are distinct and must be pleaded separately (Order VI Rule 4).\n\nPrinciple: fraud, undue influence, misrepresentation and coercion must be pleaded with full particulars.\n\nDrafting lesson: state who dominated whom, how (relationship, dependence, confidence), and what unfair advantage resulted.' },
+  'cl-07': { title: 'Syed Yousuf Ali v. Mohd. Yousuf', citation: '2016 (3) ALD 235', text: 'The question was whether a court could grant relief on a memo filed by a party.\n\nThe High Court held that a memo is filed only to bring a fact to the court’s notice. No relief can be sought in a memo, and notice to the other side is not required. Relief can be sought only by a petition, on which notice must ordinarily issue and a speaking order be passed. No order is to be passed on a memo.\n\nPrinciple: relief requires a petition, not a memo.\n\nDrafting lesson: if the client wants the court to do anything, file a petition under the relevant provision, with notice to the other side, even if the point seems formal.' },
+  'cl-08': { title: 'Gujarat Agro Industries Co. Ltd. v. Municipal Corporation of the City of Ahmedabad', citation: '(1999) 4 SCC 468', text: 'The municipal law under which property tax was assessed allowed an appeal against the assessment only if the amount of the disputed tax was deposited. The assessee challenged the condition as arbitrary and violative of Article 14.\n\nThe Supreme Court held that the right of appeal is a creature of statute. When the legislature gives a right of appeal, it may also impose conditions on its exercise, such as a pre-deposit, and such a condition is not violative of Article 14. The appellate authority’s power to waive or reduce the deposit in a fit case was relevant.\n\nPrinciple: an appeal lies only if a statute provides it, and on the conditions the statute imposes.\n\nDrafting lesson: before filing an appeal, check the provision creating it for limitation, pre-deposit and the form required, and plead compliance in the memorandum.' },
+  'cl-09': { title: 'Habib Khan v. Valasula Devi', citation: 'AIR 1997 AP 52', text: 'The question was whether the court could act on evidence that went beyond what the party had pleaded.\n\nThe High Court held that evidence must be tailored strictly according to the pleadings. In the absence of a specific pleading, no extraneous evidence can be looked into.\n\nPrinciple: the affidavit in evidence must stay within the pleadings.\n\nDrafting lesson: draft the affidavit in evidence with the pleadings open, proving each pleaded fact and nothing else; if a new fact emerges, amend the pleading first.' },
+  'cl-10': { title: 'Karan Kapoor v. Madhuri Kumar', citation: 'Supreme Court, 2022', text: 'The trial court decreed a suit under Order XII Rule 6 CPC on the basis of what it treated as admissions by the defendant.\n\nThe Supreme Court held that the power to pass judgment on admissions is discretionary and is to be exercised only where the admission of facts or documents is clear, unambiguous and categorical. The statements relied on were neither clear nor categorical, so the judgment on admissions was set aside and the suit was left to be decided on evidence.\n\nPrinciple: judgment on admissions is a short cut that is available only on unequivocal admissions.\n\nDrafting lesson: when drafting a written statement, avoid loose or qualified statements that can be read as admissions; when seeking judgment on admissions, quote the exact admission.' },
+  'cs-01': { title: 'A defence lost for want of pleading', citation: 'Case study', text: 'A landlord sued a monthly tenant for ejectment and arrears of rent for eleven months. The tenant’s written statement said only: “Paragraph 3 of the plaint is wrong and denied. No rent is due.” At the trial, the tenant produced bank transfer receipts showing payments to the landlord’s son, and claimed the son was the landlord’s agent for collecting rent.\n\nThe landlord objected that payment to an agent was never pleaded. The court upheld the objection: payment to a third person is a special defence (confession and avoidance) and had to be pleaded with particulars: who the agent was, his authority, and the dates and amounts paid. Evidence on an unpleaded defence could not be looked into. The tenant’s application to amend after the trial had begun failed the due-diligence proviso to Order VI Rule 17, because he had the receipts all along.\n\nWhat the reply should have said: an additional plea that the defendant paid rent for named months by bank transfers on stated dates to Shri X, the plaintiff’s son, who had collected rent on the plaintiff’s behalf since a stated date, with the receipts filed under Order VIII Rule 1A, and a specific denial that the amounts claimed were due.\n\nLesson: a bare denial preserves only a denial. Every affirmative defence must be pleaded, with particulars, in the first written statement.' }
+};
