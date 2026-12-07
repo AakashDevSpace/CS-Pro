@@ -3067,3 +3067,1626 @@ LEARN.esg['esg-10'].cases = {
   'cs-04': { title: 'Google: Supplier Code of Conduct', citation: 'Case study', text: 'Google expects suppliers and their own suppliers to treat workers with respect and dignity, ensure safe working conditions, and operate in an environmentally responsible and ethical way. Suppliers must comply with all laws and contracts, follow Google’s policies on its premises, obtain certifications on request, disclose information accurately and cooperate with audits; Google may terminate suppliers that fail.\n\nThe code covers labour and human rights (no forced or child labour, no recruitment fees, fair wages, working hours capped at 60 a week with a day off in seven, non-discrimination, freedom of association), health and safety (hazard control, emergency preparedness, sanitation and housing), environment (permits, resource efficiency and emissions, hazardous substances, waste), ethics (integrity, no bribery, intellectual property, responsible minerals sourcing, privacy, accessibility) and a management system with an anonymous grievance channel for workers.' },
   'cs-05': { title: 'Infosys: supply chain governance', citation: 'Case study', text: 'As a signatory to the UN Global Compact, Infosys uses its principles on human rights, labour, environment and anti-corruption as the foundation of its supply chain practices and seeks to give opportunities to diverse businesses. Its Responsible Supply Chain Policy groups suppliers into people, services and products. All suppliers must sign the Supplier Code of Conduct, and contracts require compliance with local laws and bar child and forced labour.\n\nContract staff are audited quarterly for labour-law compliance and have grievance mechanisms; suppliers have forums to raise concerns. In fiscal 2022 Infosys launched an independent responsible supply chain assessment of its top 100 suppliers covering governance, ethics, fair business practices, labour and human rights, health and safety and environment, producing ESG scorecards, followed by engagement on improvement plans and a capability-building programme for smaller suppliers.' }
 };
+
+/* ───────────── Chapter 11 · Business Ethics, Code of Conduct and Anti-Bribery ───────────── */
+LEARN.esg['esg-11'] = [
+  {
+    id: 'esg-11-t01', title: 'Ethics and business ethics: meaning, scope and features',
+    key: 'Ethics is the system of moral principles that separates right from wrong conduct; business ethics applies those principles to business decisions and conduct, from boardroom strategy to accounting, HR and marketing, and is voluntary, value-based, relative and protective of every stakeholder group.',
+    body: [
+      { type: 'p', text: 'The Oxford Dictionary defines ethics as a “system of moral principles, rules and conduct”; it is also called the science of morals. The word comes from the Latin ethicus and Greek ethikos, both from ethos, meaning character. Character, unlike behaviour, is intrinsic: it comes from within. Ethics refers to well-founded standards of right and wrong that prescribe what people ought to do, usually in terms of rights, obligations, benefits to society, fairness or specific virtues. Because it is a creation of the human mind rather than a natural science, it is not absolute and is influenced by time, place and situation.' },
+      { type: 'p', text: 'Crane describes business ethics as “the study of business situations, activities, and decisions where issues of right and wrong are addressed”; Baumhart calls it “the ethics of responsibility”: the businessman must promise that he will not knowingly harm. It applies to individuals and to the organisation as a whole, and to every aspect of conduct, from boardroom strategy and treatment of employees and suppliers to sales techniques and accounting.' },
+      { type: 'list', items: [
+        'Finance and accounting: creative accounting, earnings management, insider trading, securities fraud, facilitation payments.',
+        'Human resources: executive pay, workplace surveillance, whistle-blowing, health and safety, union busting, sexual harassment, employee raiding.',
+        'Sales and marketing: price fixing, price discrimination, greenwashing, spam, marketing to children, false advertising.'
+      ] },
+      { type: 'p', text: 'Change in the “ESTEMPLE” factors (economic, social, technological, ecological, media, political, legal and ethical) has pushed ethics up the corporate agenda, alongside corporate governance and sustainability. The idea grew from the 1960s, as consumer-based societies showed concern for the environment and social causes. The term is used in three senses: its history (academic study since the early 1970s), scandals (for example goods made with child labour), and integration (building ethics into the core of the business).' },
+      { type: 'h', text: 'Features' },
+      { type: 'list', items: [
+        'a form of code of conduct: what to do and what not to do;',
+        'based on moral and social values;',
+        'protects social groups: consumers, employees, small traders, government, shareholders and creditors;',
+        'offers a basic framework of social, cultural, legal and economic limits;',
+        'voluntary: self-practised rather than enforced by law (though much of it is now backed by law);',
+        'requires education and guidance, through trade associations and chambers of commerce;',
+        'relative: varies between businesses and countries;',
+        'a relatively new concept, better developed in advanced economies.'
+      ] },
+      { type: 'example', text: 'Company A negotiates supply prices with an individual at Company B and, when he visits, puts him up in the best suite of a luxury hotel and meets all his wishes. Nothing is illegal, but it is a grey area close to bribery, because he may now favour Company A at his own employer’s expense. Business ethics is often about such grey areas, not obvious wrongs.' }
+    ]
+  },
+  {
+    id: 'esg-11-t02', title: 'Why ethics matters now: principles and standard practices',
+    key: 'The global financial crisis exposed greed, leverage, conflicts of interest and herd behaviour, and thinkers such as Gary Hamel argue that management must embed ideals like honour, truth and justice; the core principles of business ethics are accountability, care and respect, honesty, avoiding conflicts, compliance, loyalty, full disclosure, lawfulness and keeping commitments.',
+    body: [
+      { type: 'p', text: 'The global crisis raised questions about the legitimacy of capitalism. Ethical failures played a role: greed, excessive leverage, subtle corruption (such as rating agencies with conflicts of interest), complex instruments no one understood, and herd behaviour. Business leaders must use their personal moral compass, and the business’s compass should be oriented to satisfying customers.' },
+      { type: 'p', text: 'At a conference organised by The Management Lab with McKinsey (Harvard Business Review, February 2009), 35 leading scholars and practitioners concluded, as Gary Hamel summarised, that “modern” management has reached the limits of improvement; that management must infuse business with soul-stirring ideals such as honour, truth, love, justice and beauty; that shareholder-wealth maximisation alone cannot fully mobilise human energy; and that tomorrow’s managers need reflective learning, systems thinking, creative problem-solving and values-driven thinking. Professional competence alone does not lead to excellence; enduring excellence comes from values.' },
+      { type: 'h', text: 'Principles of business ethics' },
+      { type: 'list', items: [
+        'Accountability: individuals answer for the firm’s unethical practices if they stay silent, and the firm answers for its employees’ misconduct.',
+        'Care and respect: a safe, harmonious workplace.',
+        'Honesty: transparent communication builds trust.',
+        'Avoiding conflicts of interest, including destructive internal competition.',
+        'Compliance with all laws and regulations.',
+        'Loyalty: employees uphold the organisation and raise grievances internally.',
+        'Relevant information: disclose all material facts, good or bad; no unreasonable terms hidden in fine print.',
+        'Law-abiding and non-discriminatory decisions free of personal bias.',
+        'Fulfilling commitments, without reinterpreting agreements unreasonably to avoid them.'
+      ] },
+      { type: 'h', text: 'Standard ethical practices' },
+      { type: 'list', items: [
+        'Corporate responsibility: the company, a separate legal entity, owes moral obligations to employees, customers and shareholders.',
+        'Social responsibility: profit should not come at society’s cost; hence CSR.',
+        'Personal responsibility: honesty, diligence and punctuality.',
+        'Technology ethics: customer privacy, personal data and intellectual property.',
+        'Fairness: no favouritism in growth and promotion.',
+        'Trustworthiness and transparency in business practices and financial reports.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-11-t03', title: 'How ethics improves the bottom line: the five bottom lines',
+    key: 'Ethical conduct raises productivity, customer loyalty and brand value, avoids negative publicity and opens partnerships; beyond profit, the “five bottom lines” framework adds human, social, environmental and evolutionary bottom lines to the economic one.',
+    body: [
+      { type: 'list', items: [
+        'Increased productivity: employees who feel fairly treated work harder. An owner who pays above-market wages in a weak job market, though he need not, gains productivity and keeps his best people when the market recovers.',
+        'Customer loyalty: selling a reconditioned appliance as new may win one sale but loses the customer and referrals; acquiring new customers costs more than keeping existing ones.',
+        'Positive brand image: a reputation as the industry’s gold standard, “best places to work” recognition, and easier recruitment of talent.',
+        'Avoiding negative publicity: complaints spread quickly online and through consumer media, hurting sales even when prices are lower.',
+        'Opening opportunities: joint ventures and alliances depend on partners trusting each other.'
+      ] },
+      { type: 'h', text: 'Five bottom lines of the future' },
+      { type: 'list', items: [
+        'Economic: wealth creation is the fundamental dharma of business; its drivers are technology, productivity, quality, customer service, innovation and knowledge.',
+        'Human: leadership, teamwork, motivation, creativity, ethics, values and wellness of the workforce.',
+        'Social: the organisation is part of society, so CSR should go beyond isolated charity to integrating the company with the community and sharing capabilities, not only wealth. J.R.D. Tata said every company has a continuing responsibility to the people of its area and should lend its engineers, doctors and managers to help nearby villages.',
+        'Environmental: those who draw energy and resources from nature must use them prudently within nature’s laws, as core strategy, not decorative projects.',
+        'Evolutionary: the moral, psychological and spiritual growth of people. Corporate life, with its problems and temptations, is a field for inner growth, and such growth improves judgment, decision-making and teamwork. Sri Aurobindo wrote that the next stage of human progress must be spiritual, moral and psychical rather than material.'
+      ] },
+      { type: 'example', text: 'Two small textile units face a slump. One cuts wages to the legal minimum because workers have nowhere else to go; the other keeps pay steady and explains the situation openly. When demand returns, the first loses its trained tailors to competitors and misses delivery dates; the second ships on time and wins a large export order. The ethical choice was also the commercial one.' }
+    ]
+  },
+  {
+    id: 'esg-11-t04', title: 'Significance of business ethics and the four fundamental ethical principles',
+    key: 'Ethics boosts profit, transparency, talent, safety, image and consumer protection; the four fundamental ethical principles are respect for autonomy, beneficence, non-maleficence and justice, each with corollaries such as honesty, preventing harm and imposing no unfair burdens.',
+    body: [
+      { type: 'p', text: 'An organisation’s code of conduct helps employees understand their rights, responsibilities and duties. Strict observance of ethics leads to profits through sales, revenue and workforce development; to transparency from manufacturing to retail; to lower recruitment costs and higher productivity; to a safer workplace; to a positive public image; to protection of consumer rights, with full information and fair redress; and to the absence of unfair practices.' },
+      { type: 'h', text: 'Four fundamental ethical principles' },
+      { type: 'list', items: [
+        'Respect for autonomy (“self-rule”), also called the principle of human dignity: respect the decisions competent adults make about their own lives (a negative duty not to interfere), and empower those for whom we are responsible (a positive duty). Corollaries: honesty in dealings and keeping promises.',
+        'Beneficence: an obligation to do good in all our actions. Corollary: take positive steps to prevent harm, which can conflict with respecting others’ autonomy.',
+        'Non-maleficence: “First, do no harm.” Corollaries: where harm cannot be avoided, minimise it; do not increase the risk of harm to others; do not waste resources that could be used for good. Combined with beneficence, every action should produce more good than harm.',
+        'Justice: give others what they are owed or deserve, and in public life treat all people equally, fairly and impartially. Corollary: impose no unfair burdens. Combined with beneficence, we should work for the benefit of those treated unfairly.'
+      ] },
+      { type: 'example', text: 'A pharmaceutical company learns that a widely sold drug may cause rare side-effects. Autonomy requires telling doctors and patients so they can decide; non-maleficence requires minimising harm, perhaps by revising dosage guidance; beneficence asks whether the drug still does more good than harm; justice requires that poorer patients receive the warnings and alternatives as promptly as anyone else.' }
+    ]
+  },
+  {
+    id: 'esg-11-t05', title: 'Ethical dilemmas and common ethical issues in business',
+    key: 'An ethical dilemma is a choice between options neither of which is fully acceptable ethically, often right against right; it may be resolved by refuting the dilemma, choosing the greater good or lesser evil, or finding an alternative; common business issues include unethical accounting, social media conduct, harassment and discrimination, health and safety, and corporate espionage.',
+    body: [
+      { type: 'p', text: 'An ethical dilemma (ethical paradox or moral dilemma) is a decision between two options, neither of which is absolutely acceptable from an ethical perspective. Most moral problems have straightforward answers; dilemmas do not. Examples include taking credit for others’ work, offering a client a worse product for one’s own profit, and using inside knowledge for personal gain. Dilemmas may arise from failure of personal character, conflict between personal values and organisational goals, or between organisational goals and social values. A business dilemma exists when a decision-maker must choose between options with different effects on the company’s profitability and competitiveness and on its stakeholders.' },
+      { type: 'list', items: [
+        'Refute the paradox: careful analysis may show that the dilemma does not really exist.',
+        'Value theory approach: choose the alternative offering the greater good or the lesser evil.',
+        'Find alternative solutions: reframe the problem so new options appear.'
+      ] },
+      { type: 'h', text: 'Common ethical issues' },
+      { type: 'list', items: [
+        'Unethical accounting: Enron misreported its accounts for years and Arthur Andersen signed off; both collapsed, shareholders lost about US$25 billion and some 85,000 Andersen jobs were lost. The Sarbanes-Oxley Act, 2002 followed.',
+        'Social media ethics: can an employer punish off-duty posts? The line is usually drawn at conduct disloyal to the employer, so companies need clear social media policies.',
+        'Harassment and discrimination: the US EEOC secured US$505 million for victims of workplace discrimination in 2019.',
+        'Health and safety: fall protection, hazard communication, scaffolding, respiratory protection, lockout/tag-out, industrial trucks, ladders, electrical wiring and machine guarding, and psychosocial risks such as stress, job insecurity and effort-reward imbalance.',
+        'Corporate espionage: current or former employees stealing client data or intellectual property; non-disclosure agreements help.'
+      ] },
+      { type: 'p', text: 'Ethical dilemmas take us into the grey zone of business, where things are no longer black or white, and call for prudence.' }
+    ]
+  },
+  {
+    id: 'esg-11-t06', title: 'Ethical dilemmas in practice: lessons from Indian thought and the workplace',
+    key: 'Drona’s reluctance to give the brahmastra to Ashwatthama shows that powerful tools in value-weak hands are used destructively; workplace cases (a junior caught between feuding bosses, an MD’s unvouched entertainment bill, ACC standing behind a job it never did, a manager signing an unfair appraisal of a friend, a storekeeper taking a pen) show how dilemmas test character.',
+    body: [
+      { type: 'casestudy', text: 'Drona gave the brahmastra to Arjuna but long refused his own son Ashwatthama, relenting only under pressure; in the war Ashwatthama used it in anger and, unlike Arjuna, could not withdraw it.', ref: 'cs-01' },
+      { type: 'list', items: [
+        'Feuding bosses: in a public sector undertaking, the corporate CFO and a profit-centre head fought for supremacy, using the profit-centre accountant as their shuttlecock. Reporting irregularities angered one boss; not reporting angered the other. Neither would make the first move to resolve the conflict, and the demoralised accountant quit.',
+        'The entertainment bill: a pharmaceutical company’s MD-designate submitted a ₹15,000 entertainment bill without vouchers, spent entertaining officials who held the key to his confirmation, while junior officers were denied even LTC claims without papers. The GM-Finance had to find the courage to question it, and the accounts staff, used to a predecessor of impeccable integrity, were shocked.',
+        'Standing behind the name: a former ACC employee falsely claimed to be from ACC and to use its materials; the job failed. ACC had no legal obligation, but A.K. Chattopadhyay, then a senior vice president, replaced the material at ACC’s cost, accepting audit queries, because the customer had trusted the ACC name. “I am willing to take this loss, because I know there is a much bigger gain.”',
+        'The friend’s appraisal: Surya, newly senior, asks his old friend Arnav, several levels below, to keep office decorum. When Arnav’s appraisal arrives with unjustly poor grades, Surya signs it, fearing that probing would look like favouritism; an honest employee is again denied recognition.',
+        'The marker pen: Ramesh, who runs a stationery store no one cross-checks, records an expensive pen against a project and takes it home for his child, telling himself the loss is negligible to the company.'
+      ] },
+      { type: 'p', text: 'The lessons: values matter as much as skill; even wise people can be swayed by family or friendship; objectivity in management is harder than it looks; strong values let a person rise above provocation without feeling humiliated (as Arjuna did in withdrawing his weapon); and small rationalisations (“the company won’t miss it”) are the beginning of larger wrongs. In Surya’s case, avoiding the appearance of bias produced actual injustice: the right course was to probe the appraisal openly and record his reasons.' }
+    ]
+  },
+  {
+    id: 'esg-11-t07', title: 'Resolving an ethical dilemma: the five steps',
+    key: 'An ethical dilemma is resolved by listing the options, weighing their consequences, analysing the actions against principles such as honesty and fairness, deciding and acting with commitment, and then fixing the system that allowed the dilemma to arise.',
+    body: [
+      { type: 'list', items: [
+        'What are the options? List the alternative courses of action.',
+        'Consider the consequences: who will be helped and who hurt, what benefits and harms, short-term and long-term.',
+        'Analyse the actions themselves, regardless of consequences: how do they measure up against honesty, fairness, equality and regard for social and environmental vulnerability? Is one principle more important here?',
+        'Make the decision and act with commitment, taking responsibility for it.',
+        'Evaluate the system: identify and remove the conditions that allowed the dilemma, in consultation with those concerned.'
+      ] },
+      { type: 'casestudy', text: 'A loss-making investment manager is shortlisted for a major mandate; you discover your team revised its bid after obtaining the rival’s bid book, left by mistake in your waiting room.', ref: 'cs-02' },
+      { type: 'h', text: 'Applying the steps' },
+      { type: 'list', items: [
+        'Options: keep quiet; tell the client and let it decide on a re-bid; tell the competitor; or withdraw the bid.',
+        'Consequences: keeping quiet may win the deal, but if discovered it destroys the firm’s public claim to the highest ethical standards and probably loses the deal anyway. Telling the client may lead to disqualification, a re-bid or no action. Telling the competitor leaves it to them. Withdrawing concedes a deal the competitor would have won but for the incident.',
+        'Decision: act with commitment whatever the cost.',
+        'System: what the team did was wrong; it should have returned the bid book unread. The firm should train employees on its ethical culture so such opportunities are refused instinctively.'
+      ] },
+      { type: 'p', text: 'Competition, however fierce, has rules. Using a rival’s confidential information obtained by accident is still unfair advantage; the minimum ethical step is to disclose and disregard it.' }
+    ]
+  },
+  {
+    id: 'esg-11-t08', title: 'Code of ethics: meaning, values and how to build one',
+    key: 'A code of ethics sets out the core values and moral principles all members of a company must follow, usually built around trustworthiness, respect, responsibility, fairness, caring and citizenship; it must be debated and owned by the board and top management, and section 406 of the Sarbanes-Oxley Act requires US listed companies to disclose whether they have one for senior financial officers.',
+    body: [
+      { type: 'p', text: 'Managers at every level face ethical issues; there is seldom a decision without an ethical dimension. Organisations therefore issue codes of conduct or ethics, a need sharpened by scandals, insider trading and misuse of funds. Professional bodies, including the ICSI, the Bar Council and the All India Management Association, have their own codes.' },
+      { type: 'p', text: 'A corporate code is a document containing the core values and moral principles all who work in the company must follow in their duties and daily activities. It lists dos and don’ts, describes responsible behaviour, makes members aware of ethical dilemmas, and helps win stakeholders’ trust. It should reflect top management’s commitment; the chairman, board and CEO should be involved in developing it, and legal staff should check that key risk areas are covered. Six values are commonly included: trustworthiness, respect, responsibility, fairness, caring and citizenship.' },
+      { type: 'h', text: 'Sarbanes-Oxley section 406' },
+      { type: 'p', text: 'US public companies must disclose whether they have a written code of ethics covering the principal executive officer, principal financial officer, principal accounting officer or controller, any waivers of it for them, and any changes; a company without one must explain why. The code may be filed as an exhibit, posted on the website or provided free on request.' },
+      { type: 'h', text: 'Building a code' },
+      { type: 'p', text: 'Define the guiding values; formulate behavioural standards showing how they apply to each role; review existing procedures; and establish systems to implement and monitor the code. Codes cannot be lifted from boilerplate: the board and senior management should actively debate core values, roles and expectations. The result sets out operational requirements and prohibitions; employees must internalise it and apply it to situations it does not expressly address, and failure may lead to discipline. Codes are now mandatory for directors and senior management of listed companies and CPSEs, so they are partly regulatory ethics.' },
+      { type: 'h', text: 'The ideal ethical organisation' },
+      { type: 'list', items: [
+        'a reasonable code that can actually be complied with;',
+        'top management that always follows ethical practices;',
+        'no discrimination between stakeholders without solid reasons;',
+        'rewards for employees with a record of integrity, honesty and loyalty;',
+        'prompt handling of grievances, since unresolved grievances often lead to unethical acts;',
+        'ethics workshops, ethics counsellors or committees, and a vigil mechanism.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-11-t09', title: 'Code of conduct: contents, legal requirement and difference from a code of ethics',
+    key: 'A code of conduct sets specific required and prohibited behaviour for the board, senior management and employees; LODR requires listed entities to lay down one for directors and senior management, post it on the website and obtain annual affirmations; codes of ethics guide judgment, while codes of conduct govern actions and are enforced by discipline.',
+    body: [
+      { type: 'p', text: 'The code of business conduct contains the standards that must guide the board and senior management, and specifies behaviour required or prohibited as a condition of employment. Corporate codes are generally not directly enforceable at law, but a well-written code clarifies mission and values, defines desired behaviour, becomes a benchmark for performance, supports day-to-day decisions and points employees to ethics resources.' },
+      { type: 'regulation', act: 'SEBI (LODR) Regulations, 2015', sec: '17(5) and 26(3)', name: 'Code of conduct for directors and senior management', text: 'The board shall lay down a code of conduct for all members of the board and senior management, which shall suitably incorporate the duties of independent directors under the Companies Act, 2013, and the code shall be posted on the website. All board members and senior management personnel shall affirm compliance with the code on an annual basis, and the annual report shall contain a declaration to this effect signed by the chief executive officer.' },
+      { type: 'p', text: 'For independent directors, Schedule IV of the Companies Act, 2013 is itself a code for professional conduct.' },
+      { type: 'h', text: 'Typical contents' },
+      { type: 'list', items: [
+        'company values; avoidance of conflicts of interest; accurate and timely disclosure in filings and communications;',
+        'compliance with laws, including insider trading rules; confidentiality of company affairs;',
+        'standards towards customers, communities, suppliers, shareholders, competitors and employees;',
+        'a bar on directors and senior management taking corporate opportunities for themselves or their families;',
+        'annual board review of the code, and no authority for anyone to waive it;',
+        'use of company assets, no unlawful agreements or inducements, information only from legitimate sources, workplace safety, record-keeping, fair competition and disciplinary action.'
+      ] },
+      { type: 'h', text: 'Code of ethics versus code of conduct' },
+      { type: 'p', text: 'Codes of ethics govern decision-making: wide-ranging, non-specific values that equip employees to make independent judgments. Codes of conduct govern actions: little judgment is required; you obey or incur a penalty. Breach of a code of ethics may not lead to action; breach of a code of conduct may lead to discipline. Both aim to narrow the range of acceptable behaviour.' },
+      { type: 'draft', title: 'Annual affirmation of compliance with the Code of Conduct', lines: [
+        '^{{ABC LIMITED}}',
+        '^ANNUAL AFFIRMATION OF COMPLIANCE WITH THE CODE OF CONDUCT',
+        'To',
+        'The Company Secretary and Compliance Officer',
+        '{{ABC Limited}}',
+        'I, {{Name}}, {{Designation}} of the Company, [[affirm that I have complied with the Code of Conduct for Board Members and Senior Management Personnel of the Company]] for the financial year ended {{31 March 2026}}.',
+        'I further confirm that [[I have not entered into any transaction or arrangement that conflicts with the interests of the Company]], [[and that I have disclosed every material financial and commercial interest required to be disclosed under the Code]].',
+        '>Signature: {{ }}',
+        '>Date: {{15 April 2026}}',
+        '^DECLARATION BY THE CHIEF EXECUTIVE OFFICER',
+        '[[I hereby declare that all Board members and senior management personnel have affirmed compliance with the Code of Conduct for the financial year ended 31 March 2026]], as required by regulation 26(3) read with Schedule V of the SEBI (LODR) Regulations, 2015.',
+        '>{{Name}}',
+        '>Managing Director and Chief Executive Officer'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-11-t10', title: 'Advantages of business ethics',
+    key: 'Companies with a clear commitment to ethics outperform: they attract and keep talent, earn investor loyalty, win lasting customer trust that forgives minor mishaps, and are trusted by regulators.',
+    body: [
+      { type: 'list', items: [
+        'Attracting and retaining talent: people want to join organisations with high values; an ethical climate is trustworthy, encourages teamwork, productivity and growth. Talented people commit only to organisations whose values match their own, so culture, pay and career paths should foster shared values.',
+        'Investor loyalty: investors care about ethics, social responsibility and reputation, knowing an ethical climate underpins efficiency and profit; relationships built on trust produce sustained loyalty.',
+        'Customer satisfaction: repeat business depends on trust and respect. Customers forgive an ethical company’s occasional crisis as a minor aberration, and putting customers first builds a strong competitive position and public image.',
+        'Regulators: ethically run companies are seen as responsible citizens and need less monitoring.'
+      ] },
+      { type: 'p', text: 'In short, responsiveness to employees lowers turnover; shareholders expect a return through dividends or growth; customers pay and give loyalty for goods that meet their needs; employees give time, skill and energy for pay, progression and experience. Ethics keeps all these exchanges fair and durable.' },
+      { type: 'casestudy', text: 'Costco is often cited as an ethical company: it pays about 40% more than some rivals, offers fuller benefits, avoids layoffs and trains staff, saving on turnover; critics add that its lean model of about 4,000 SKUs also drives productivity.', ref: 'cs-03' }
+    ]
+  },
+  {
+    id: 'esg-11-t11', title: 'When ethics fails: Enron, Barings, Wells Fargo and a lawyer’s conflict',
+    key: 'Enron gamed California’s power market while proclaiming high ethics; Nick Leeson hid losses until Barings collapsed and was sold for £1; Wells Fargo’s sales pressure produced millions of fake accounts; and lawyer John Gellene went to prison for concealing conflicts in a bankruptcy: culture, incentives and oversight decide conduct.',
+    body: [
+      { type: 'casestudy', text: 'While its CEO proclaimed “the highest ethical standards”, Enron’s traders gamed California’s deregulated electricity market with schemes such as phantom congestion and “Get Shorty”; prices soared and blackouts followed, until its fraud surfaced in October 2001 and it filed for bankruptcy that December.', ref: 'cs-04' },
+      { type: 'casestudy', text: 'Nick Leeson, Barings’ star trader in Singapore, hid losses in an error account and doubled his bets; after the Kobe earthquake his Nikkei position collapsed and the 233-year-old bank failed and was sold to ING for £1.', ref: 'cs-05' },
+      { type: 'casestudy', text: 'Under “Eight is great” cross-selling targets, Wells Fargo staff opened up to 3.5 million unauthorised accounts; whistle-blowers were ignored or fired, the CEO was forced out, and the Federal Reserve capped the bank’s assets.', ref: 'cs-06' },
+      { type: 'casestudy', text: 'John Gellene of Milbank Tweed failed to disclose, in a sworn bankruptcy filing for Bucyrus-Erie, that his firm also acted for its secured creditor South Street and its controller; he was convicted and jailed for 15 months.', ref: 'cs-07' },
+      { type: 'p', text: 'Common threads: a code on paper meant nothing when incentives rewarded rule-breaking (Enron’s “play by your own rules”, Wells Fargo’s sales targets); stars escaped supervision (Leeson was thought infallible); whistle-blowers were silenced; and leaders blamed junior staff for a culture they created. Each failure led to stronger rules, such as Sarbanes-Oxley after Enron. For a board, the lesson is to examine what incentive systems actually reward, insist on segregation of duties and independent oversight of high performers, and protect those who speak up.' }
+    ]
+  },
+  {
+    id: 'esg-11-t12', title: 'Ethics in supply chains and choices: Apple, Cadbury, Arctic drilling and green consumers',
+    key: 'Apple and Cadbury show how hard it is to guarantee ethical sourcing deep in supply chains (tin from Indonesian mines, cocoa from West African farms); Arctic drilling shows a clash between energy security and environmental harm; and research on “moral licensing” shows that buying green can make people behave less ethically elsewhere.',
+    body: [
+      { type: 'casestudy', text: 'About 70% of tin in electronics came from small, dangerous Indonesian mines where children dug by hand; Apple chose to stay engaged and push improvements rather than boycott, publishing annual supplier reports, yet still faced criticism.', ref: 'cs-08' },
+      { type: 'casestudy', text: 'After 2000–01 revelations of child slave labour on Côte d’Ivoire cocoa farms, the chocolate industry agreed a protocol to certify cocoa, but tracing beans from over a million small farms proved extremely difficult, putting Cadbury, which had ended a slave-labour supply link in 1908, in a hard position.', ref: 'cs-09' },
+      { type: 'h', text: 'Arctic offshore drilling' },
+      { type: 'p', text: 'In August 2015 the US authorised Royal Dutch Shell to expand drilling off Alaska. Supporters cited energy security, jobs and huge reserves (about 400 billion barrels of oil equivalent by one estimate); critics cited risks to polar bears, walruses, seals and whales, the near-impossibility of cleaning a spill in ice, and continued fossil-fuel dependence. (Shell abandoned its Arctic programme later in 2015 after disappointing results.) The case shows that an ethical decision often balances legitimate but competing goods.' },
+      { type: 'h', text: 'Buying green' },
+      { type: 'p', text: 'Organic food sales in the US reached nearly US$40 billion in 2014. Psychologists Nina Mazar and Chen-Bo Zhong found that people who bought green products were then less generous, more likely to cheat and more likely to steal money when they thought they would not be caught: “purchasing green products may license indulgence in self-interested and unethical behaviors.” Shoppers who chose to bring reusable bags also bought more indulgent foods, but the effect vanished when the store required cloth bags. The lesson for companies is that a sense of moral virtue can make people (and organisations) complacent: doing good in one area does not excuse lapses in another.' }
+    ]
+  },
+  {
+    id: 'esg-11-t13', title: 'Global anti-bribery laws: the US FCPA and the UK Bribery Act',
+    key: 'The US Foreign Corrupt Practices Act, 1977 bars bribing foreign officials and is enforced by the DOJ and SEC with wide jurisdiction; the UK Bribery Act, 2010 (in force 1 July 2011) creates offences of bribing, being bribed, bribing foreign officials and a corporate offence of failing to prevent bribery, with up to ten years’ imprisonment and unlimited fines.',
+    body: [
+      { type: 'h', text: 'United States: FCPA, 1977' },
+      { type: 'p', text: 'The Foreign Corrupt Practices Act prohibits companies and their officers from influencing foreign officials with payments or rewards. It applies to US businesses and nationals, to foreign companies whose securities trade in the US, and to anyone with a sufficient US connection acting in furtherance of a corrupt payment, wherever they are (the nationality principle); foreign persons are covered for acts done while in the US (the protective principle). The Department of Justice and the SEC enforce it, and individuals face imprisonment. It has been the most robustly enforced anti-bribery law in the world; in 2025 the US administration paused and then narrowed new FCPA enforcement under revised Justice Department guidelines, a shift to watch.' },
+      { type: 'h', text: 'United Kingdom: Bribery Act, 2010' },
+      { type: 'list', items: [
+        'Royal Assent 8 April 2010; in force 1 July 2011. It repealed earlier statutory and common law bribery offences.',
+        'Offences: bribing another person; being bribed; bribing a foreign public official; and failure by a commercial organisation to prevent bribery by persons associated with it (section 7), to which “adequate procedures” is a defence.',
+        'Penalties: up to ten years’ imprisonment and an unlimited fine, confiscation under the Proceeds of Crime Act, 2002 and disqualification of directors.',
+        'Near-universal jurisdiction over individuals and companies with links to the UK, wherever the offence occurs.',
+        'Called “the toughest anti-corruption legislation in the world”; critics said it could disadvantage British business. The UK has since added a parallel corporate offence of failure to prevent fraud under the Economic Crime and Corporate Transparency Act, 2023, in force from 1 September 2025.'
+      ] },
+      { type: 'p', text: 'India drew on the UK model in 2018 when it added a corporate offence and an “adequate procedures” defence to the Prevention of Corruption Act, 1988.' }
+    ]
+  },
+  {
+    id: 'esg-11-t14', title: 'Prevention of Corruption Act, 1988: public servants, undue advantage and bribery offences',
+    key: 'The PCA punishes public servants who take an undue advantage (any gratification other than legal remuneration) to perform a public duty improperly (section 7: three to seven years), those who take it to influence a public servant (section 7A), and, since the 2018 amendment, those who give or promise it (section 8: up to seven years), with protection for a giver who was compelled and reports within seven days.',
+    body: [
+      { type: 'p', text: 'The Prevention of Corruption Act, 1988 combats corruption in government and public sector bodies. It defines public servants, punishes their corruption, and punishes those who help them. (The module says it extends to all of India except Jammu and Kashmir; since the 2019 reorganisation it extends to the whole of India, and it applies to Indian citizens abroad.) It was substantially amended by the Prevention of Corruption (Amendment) Act, 2018, in force from 26 July 2018. It deals with bribery of public servants, not purely private bribery, but a private person who bribes or influences a public servant is liable.' },
+      { type: 'p', text: 'Public servant (section 2(c)) is defined widely: government employees and those paid by fees or commission for a public duty; employees of local authorities and of corporations, bodies and government companies owned, controlled or aided by government; judges and persons exercising adjudicatory functions; court-appointed liquidators, receivers and commissioners; arbitrators on reference by a court or public authority; election officers; anyone authorised to perform a public duty (a duty in which the State, public or community has an interest: section 2(b)); office-bearers of aided co-operative societies; members and employees of service commissions; university staff and examiners; and office-bearers of aided educational, scientific, social and cultural institutions. Courts have held employees of private banks to be public servants for this purpose. (The references to section 617 of the Companies Act, 1956 now correspond to section 2(45) of the 2013 Act.)' },
+      { type: 'p', text: 'Undue advantage (section 2(d)) means any gratification other than legal remuneration; gratification is not limited to money, and legal remuneration includes all remuneration the public servant is permitted to receive.' },
+      { type: 'section', act: 'Prevention of Corruption Act, 1988', sec: '7', name: 'Offence relating to public servant being bribed', text: 'A public servant who obtains, accepts or attempts to obtain an undue advantage with the intention of performing a public duty improperly or dishonestly (or forbearing to perform it), or as a reward for doing so, or who performs a duty improperly in anticipation or consequence of accepting it, is punishable with imprisonment of not less than three years, extendable to seven years, and fine. The obtaining or attempt is itself the offence even if the duty is not performed improperly, and it does not matter whether the advantage is taken directly or through a third party.' },
+      { type: 'p', text: 'Illustration: a public servant asks for ₹5,000 to process a routine ration card application on time; he is guilty under section 7. Section 7A punishes anyone (a middleman) who takes an undue advantage to induce a public servant, by corrupt means or personal influence, to act improperly: three to seven years and fine.' },
+      { type: 'section', act: 'Prevention of Corruption Act, 1988', sec: '8', name: 'Offence relating to bribing of a public servant', text: 'Any person who gives or promises an undue advantage intending to induce or reward improper performance of a public duty is punishable with imprisonment up to seven years, or fine, or both. It does not apply where the person was compelled to give it, provided he reports the matter to a law enforcement authority within seven days; nor to a person who gives it, after informing such authority, to help its investigation. A commercial organisation committing the offence is punishable with fine.' },
+      { type: 'p', text: 'Illustration: a person gives a public servant ₹10,000 to ensure he is granted a licence over other bidders; he is guilty under section 8. It is immaterial whether the advantage is given to the public servant or to someone else, directly or through a third party.' },
+      { type: 'caselaw', text: 'A Constitution Bench held that demand and acceptance of a bribe may be proved by circumstantial evidence, even where the complainant turns hostile or dies, so the presumption under section 20 can be raised.', ref: 'cl-01' }
+    ]
+  },
+  {
+    id: 'esg-11-t15', title: 'PCA: liability of commercial organisations and their officers',
+    key: 'Under section 9, a commercial organisation is punishable with fine if any person associated with it bribes a public servant to obtain or retain business or an advantage, unless it proves it had adequate procedures in line with prescribed guidelines; under section 10, directors and officers who consented or connived face three to seven years’ imprisonment.',
+    body: [
+      { type: 'section', act: 'Prevention of Corruption Act, 1988', sec: '9', name: 'Offence relating to bribing a public servant by a commercial organisation', text: 'Where any person associated with a commercial organisation gives or promises an undue advantage to a public servant intending to obtain or retain business, or an advantage in the conduct of business, for the organisation, the organisation is punishable with fine. It is a defence for the organisation to prove that it had in place adequate procedures, in compliance with guidelines prescribed by the Central Government, to prevent persons associated with it from undertaking such conduct.' },
+      { type: 'list', items: [
+        'Commercial organisation: a body incorporated in India carrying on business anywhere; a foreign body carrying on business in India; a partnership or association formed in India; or one formed abroad carrying on business in India. Business includes a trade, profession or service.',
+        'Associated person: anyone who performs services for or on behalf of the organisation, whether employee, agent or subsidiary, judged on all circumstances; an employee is presumed to be one unless the contrary is proved.',
+        'Liability arises whether or not the associated person has been prosecuted.',
+        'Offences under sections 7A, 8 and 9 are cognizable.',
+        'Section 9(5) requires the Central Government to prescribe guidelines on adequate procedures; at the time of writing none had been notified, so companies look to the UK Ministry of Justice’s six principles (proportionate procedures, top-level commitment, risk assessment, due diligence, communication and training, monitoring and review) and ISO 37001.'
+      ] },
+      { type: 'section', act: 'Prevention of Corruption Act, 1988', sec: '10', name: 'Person in charge of commercial organisation to be guilty of offence', text: 'Where an offence under section 9 is proved to have been committed with the consent or connivance of any director, manager, secretary or other officer, that person is guilty of the offence and punishable with imprisonment of not less than three years, extendable to seven years, and fine. In a firm, a director means a partner.' },
+      { type: 'example', text: 'A construction company’s local agent pays an engineer of a municipal corporation to clear its bills ahead of others. The company is liable under section 9 even if the agent is never prosecuted, unless it shows adequate procedures: an anti-bribery policy, due diligence on agents, contractual anti-bribery clauses, training, a whistle-blower channel and audits. If the company secretary knew of and approved the payments, he faces imprisonment under section 10.' }
+    ]
+  },
+  {
+    id: 'esg-11-t16', title: 'PCA: criminal misconduct, penalties, investigation and sanction',
+    key: 'Criminal misconduct (section 13: misappropriation or illicit enrichment, with disproportionate assets presumed illicit) carries four to ten years; investigations need officers of specified rank, section 17A requires prior government approval to probe decisions taken in official duty, and courts need prior sanction under section 19 to prosecute public servants, with a presumption under section 20 once acceptance is proved.',
+    body: [
+      { type: 'list', items: [
+        'Section 11: a public servant taking an undue advantage without (or for inadequate) consideration from a person concerned in his official business: six months to five years and fine.',
+        'Section 12: abetment of any offence, whether or not committed: three to seven years and fine.',
+        'Section 13: criminal misconduct, meaning dishonest misappropriation of entrusted property, or intentional illicit enrichment during office (presumed where he holds resources disproportionate to known lawful income that he cannot account for): four to ten years and fine.',
+        'Section 14: habitual offenders: five to ten years and fine. Section 15: attempt at section 13(1)(a): two to five years and fine.',
+        'Section 16: fines take account of the property obtained or the unaccounted resources.'
+      ] },
+      { type: 'h', text: 'Investigation' },
+      { type: 'list', items: [
+        'Section 17: investigation only by an officer not below Inspector (CBI), Assistant Commissioner (metropolitan areas) or Deputy Superintendent elsewhere, unless a magistrate orders otherwise; illicit enrichment cases need an order of a Superintendent of Police.',
+        'Section 17A (added 2018): no inquiry or investigation into an offence relatable to a recommendation or decision taken in official duty without prior approval of the government or removing authority, to be given within three months (extendable by one month); not needed for on-the-spot arrest while accepting a bribe.',
+        'Section 18: inspection of bankers’ books by a Superintendent of Police or an authorised officer. Section 18A: attachment and forfeiture of proceeds under the Criminal Law Amendment Ordinance, 1944, subject to the PMLA.'
+      ] },
+      { type: 'h', text: 'Sanction and trial' },
+      { type: 'list', items: [
+        'Section 19: no court may take cognizance of offences under sections 7, 11, 13 and 15 by a public servant (including a former one) without previous sanction of the removing authority, except as provided in the Lokpal and Lokayuktas Act. A private complainant must first file a complaint in court; the public servant must be heard; the decision should come within three months (plus one month for legal consultation). Errors in sanction do not vitiate proceedings unless they cause a failure of justice.',
+        'Section 20: once acceptance of an undue advantage is proved, it is presumed to have been a motive or reward for improper performance, unless the contrary is proved.',
+        'Section 21: the accused is a competent witness for the defence. Section 22 modifies trial procedure to avoid delay; section 27 gives the High Court appellate and revisional powers.'
+      ] },
+      { type: 'p', text: 'References to the Code of Criminal Procedure, 1973 and the Indian Penal Code should now be read with the Bharatiya Nagarik Suraksha Sanhita, 2023 and the Bharatiya Nyaya Sanhita, 2023, in force from 1 July 2024.' }
+    ]
+  },
+  {
+    id: 'esg-11-t17', title: 'Lokpal and Lokayuktas Act, 2013: constitution and jurisdiction',
+    key: 'The Lokpal, set up to implement the UN Convention against Corruption, has a chairperson and up to eight members (half judicial, half from SC, ST, OBC, minorities and women), chosen by a committee led by the Prime Minister; it inquires into PCA allegations against the Prime Minister (with safeguards), ministers, MPs, all groups of central officials and office-bearers of government-funded or foreign-funded bodies, and each State must set up a Lokayukta.',
+    body: [
+      { type: 'p', text: 'The Lokpal and Lokayuktas Act, 2013 establishes a Lokpal for the Union and requires Lokayuktas for the States to inquire into allegations of corruption against public functionaries. Its preamble refers to India’s ratification of the UN Convention against Corruption and the need for prompt, fair investigation and prosecution. The first Lokpal was appointed only in March 2019.' },
+      { type: 'h', text: 'Composition (section 3) and selection (section 4)' },
+      { type: 'list', items: [
+        'Chairperson: a present or former Chief Justice of India or Supreme Court judge, or an eminent person meeting the non-judicial qualifications.',
+        'Members: up to eight, half judicial (present or former Supreme Court judges or High Court Chief Justices); non-judicial members need impeccable integrity and at least 25 years’ expertise in anti-corruption, public administration, vigilance, finance, law or management. At least half the members must be from SCs, STs, OBCs, minorities and women.',
+        'Disqualifications: MPs and MLAs, persons convicted of moral turpitude, those under 45, panchayat or municipal members, and those dismissed from government service; they may hold no office of profit, political affiliation, business or profession.',
+        'Selection Committee: the Prime Minister (chair), the Speaker, the Leader of Opposition in the Lok Sabha, the Chief Justice of India or a nominated judge, and an eminent jurist nominated by the President; assisted by a Search Committee of at least seven experts, half from the reserved categories. A vacancy does not invalidate an appointment.'
+      ] },
+      { type: 'p', text: 'The Lokpal has an Inquiry Wing headed by a Director of Inquiry (section 11) and a Prosecution Wing headed by a Director of Prosecution (section 12), whose case before the Special Court is treated as a police report.' },
+      { type: 'h', text: 'Jurisdiction (section 14)' },
+      { type: 'list', items: [
+        'present or former Prime Ministers, except on international relations, security, public order, atomic energy and space, and only if a full bench approves by at least two-thirds, in camera;',
+        'present or former Union Ministers and Members of Parliament (but not for anything said or any vote in Parliament, protected by Article 105(2));',
+        'Group A, B, C and D officers of the Union (Group C and D through the CVC);',
+        'officers of bodies set up by Act of Parliament or financed or controlled by the Central Government;',
+        'office-bearers of societies, trusts and associations financed by government above a notified income, or receiving foreign contributions over ₹10 lakh a year;',
+        'anyone abetting, giving or taking a bribe, or conspiring, with such persons.'
+      ] },
+      { type: 'caselaw', text: 'A seven-judge bench held that a legislator who takes a bribe to vote or speak in a particular way enjoys no immunity under Articles 105(2) or 194(2), overruling P.V. Narasimha Rao (1998).', ref: 'cl-02' },
+      { type: 'p', text: 'Matters already pending before a court or parliamentary committee continue there (section 15). Benches of two or more members, ordinarily with a judicial member, exercise jurisdiction (section 16). Under section 63 every State must establish a Lokayukta by State law.' }
+    ]
+  },
+  {
+    id: 'esg-11-t18', title: 'Lokpal: inquiry, investigation, powers and safeguards',
+    key: 'The Lokpal may order a preliminary inquiry (ordinarily within 90 days, extendable by 90) or an investigation (within six months, extendable), decides by benches of at least three members, can sanction prosecution, supervise the CBI on referred cases, attach and confiscate corrupt proceeds and recommend transfer or suspension; complaints older than seven years are barred and false complaints are punishable.',
+    body: [
+      { type: 'h', text: 'Procedure (section 20)' },
+      { type: 'list', items: [
+        'On a complaint, the Lokpal may order a preliminary inquiry by its Inquiry Wing or any agency, including the CBI, or an investigation where a prima facie case exists; complaints against Group A–D officials may be referred to the CVC.',
+        'Before ordering investigation it calls for the public servant’s explanation (without hindering search and seizure).',
+        'The inquiry report is due within 60 days of reference; a bench of at least three members, after hearing the public servant, decides whether to order investigation, departmental proceedings, or closure (and action against a false complainant).',
+        'Preliminary inquiry: ordinarily 90 days, extendable by a further 90 days for recorded reasons. Investigation: six months, extendable by six months at a time.',
+        'After investigation, a bench of at least three members may sanction a charge-sheet or closure before the Special Court, or direct departmental action. The website shows the status of complaints.'
+      ] },
+      { type: 'h', text: 'Powers' },
+      { type: 'list', items: [
+        'power to grant sanction for prosecution, overriding section 197 CrPC, section 6A of the DSPE Act and section 19 of the PCA (section 23);',
+        'superintendence and direction over the CBI on referred cases, without dictating how a case is decided; CBI officers on such cases cannot be transferred without its approval (section 25);',
+        'search and seizure (section 26) and civil court powers for the Inquiry Wing: summons, discovery, affidavits, public records, commissions (section 27);',
+        'provisional attachment of proceeds of corruption for up to 90 days, confirmation by the Special Court, and confiscation on conviction (sections 29–31);',
+        'recommending transfer or suspension of a public servant who may hamper the inquiry, which the government ordinarily accepts (section 32), and directions to protect records and assets (section 33).'
+      ] },
+      { type: 'h', text: 'Accountability and limits' },
+      { type: 'list', items: [
+        'The chairperson and members are removable by the President on grounds of misbehaviour after a Supreme Court inquiry on a reference supported by a petition of at least 100 MPs (section 37); complaints against Lokpal officials are inquired into within 30 days (section 38).',
+        'The Special Court may assess loss to the exchequer and recover it from the convicted public servant and, in a conspiracy, from beneficiaries (section 39).',
+        'False, frivolous or vexatious complaints: imprisonment up to one year and fine up to ₹1 lakh, plus compensation to the public servant; good-faith complaints are protected (sections 46–47).',
+        'No inquiry into complaints made more than seven years after the alleged offence (section 53); civil courts are barred (section 54); the accused may receive legal assistance (section 55); the Lokpal reports annually to the President (section 48).'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-11-t19', title: 'The ICSI Corporate Anti-Bribery Code',
+    key: 'The ICSI’s voluntary Corporate Anti-Bribery Code commits a company, its directors, employees, agents and suppliers to follow anti-corruption laws, avoid private-sector bribery, make no facilitation payments, never bribe foreign officials, and maintain a board-approved gifts policy, whistle-blower mechanism, annual training, monitoring and sanctions, with an annual report assertion.',
+    body: [
+      { type: 'p', text: 'Objective: to ensure that neither the company nor its employees, directors or representatives indulge in bribery in any economic, financial or commercial activity on its behalf. Scope: the board; full-time, part-time and contract employees; agents, associates, consultants, advisors, representatives and intermediaries; and contractors, sub-contractors and suppliers.' },
+      { type: 'list', items: [
+        'Bribery includes giving or receiving a bribe and third-party gratification: intentionally promising, offering or giving an undue advantage to anyone working for a commercial entity so that he acts, or refrains from acting, in breach of duty.',
+        'Facilitation payment: a payment to a government or private official to speed up an action or process.',
+        'Foreign public official: anyone holding legislative, executive, administrative or judicial office of a foreign country, or performing a public function for it.'
+      ] },
+      { type: 'h', text: 'The nine clauses' },
+      { type: 'list', items: [
+        '1. Adherence to all anti-corruption laws applicable in India.',
+        '2. No bribery in the private sector.',
+        '3. No facilitation payments, directly or through others.',
+        '4. No undue advantage to foreign public officials to obtain or retain business.',
+        '5. A board-approved policy on gifts, hospitality and expenses.',
+        '6. A board-approved whistle-blower mechanism.',
+        '7. An annual anti-bribery awareness and training programme for employees and all third parties.',
+        '8. A board-approved monitoring mechanism.',
+        '9. Sanctions for non-compliance through a disciplinary mechanism specifying the offence, penalty and competent authority.'
+      ] },
+      { type: 'h', text: 'Implementation' },
+      { type: 'p', text: 'The Code is adopted voluntarily and approved (and amended) by the board; communicated to all; confirmed in writing by existing and new directors and employees; made a condition of engagement for agents, contractors and suppliers; and posted on the website. The board’s annual report asserts that the Code exists and is followed, and reports any incidents and action taken. Model policies on gifts, hospitality and expenses, purchasing through suppliers, and whistle-blowing are annexed. The Code does not override the law. Adopting it also helps a company show “adequate procedures” under section 9 of the PCA.' },
+      { type: 'draft', title: 'Gifts, hospitality and anti-bribery clause for supplier contracts', lines: [
+        '^ANTI-BRIBERY AND ANTI-CORRUPTION',
+        '1. The Supplier shall comply with the Prevention of Corruption Act, 1988 and [[all other anti-corruption laws applicable to the performance of this Agreement]], and with the Company’s Corporate Anti-Bribery Code, a copy of which the Supplier acknowledges having received.',
+        '2. The Supplier shall not, directly or through any person, [[offer, promise, give, request or accept any undue advantage]] to or from any public servant, any employee of the Company or any other person in connection with this Agreement.',
+        '3. The Supplier shall not [[make any facilitation payment]] on behalf of the Company.',
+        '4. No gift or hospitality shall be offered to any employee of the Company [[except items of nominal value not exceeding ₹{{1,000}} given openly and recorded in the Company’s gifts register]].',
+        '5. The Supplier shall [[maintain accurate books and records of all payments made in connection with this Agreement]] and permit the Company to audit them on {{15}} days’ notice.',
+        '6. The Supplier shall promptly report [[any request for, or offer of, an undue advantage]] to the Company’s vigil mechanism at {{ethics@abc.com}}.',
+        '7. [[Any breach of this clause shall entitle the Company to terminate this Agreement forthwith]], without prejudice to its other rights and remedies.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-11-t20', title: 'BRSR Principle 1 in practice: Tata Steel, ACC and NTPC',
+    key: 'BRSR Principle 1 asks businesses to act with integrity, ethically, transparently and accountably, and to disclose training coverage, fines and appeals, and anti-bribery policies; Tata Steel (group-wide ABAC policy, 100% training), ACC (code of conduct and EthicalView whistle-blower system extended to partners) and NTPC (a dozen governance policies) show how companies report it.',
+    body: [
+      { type: 'p', text: 'Principle 1 of the BRSR (from the NGRBC) states: “Businesses should conduct and govern themselves with integrity, and in a manner that is Ethical, Transparent and Accountable.” Its essential indicators include the percentage of the board, KMPs, employees and workers covered by training on the principles; fines, penalties and settlements paid to regulators or courts (on the materiality basis in regulation 30 of LODR); appeals against them; whether the company has an anti-corruption or anti-bribery policy, with a web-link; disciplinary action for bribery or corruption; complaints on conflicts of interest; and corrective action.' },
+      { type: 'casestudy', text: 'Tata Steel trains its board, KMPs, employees and workers on ethics, ABAC, conflicts of interest and POSH with 100% coverage, reported no penalties, and applies a group-wide Anti-Bribery and Anti-Corruption Policy to everyone acting for it, with a Chief Ethics Counsellor.', ref: 'cs-10' },
+      { type: 'casestudy', text: 'ACC has a board-approved Code of Business Conduct with an Anti-Bribery and Corruption Directive and an EthicalView Reporting Policy extended to vendors, service providers and customers; it received 128 complaints in the year, resolving 88.', ref: 'cs-11' },
+      { type: 'casestudy', text: 'NTPC reports a Code of Conduct for board and senior management, core values, fraud prevention, CDA rules, whistle-blower, insider trading, fair disclosure, related party, materiality, document preservation, material subsidiary and director training policies, overseen by its directors and Chief Vigilance Officer.', ref: 'cs-12' },
+      { type: 'h', text: 'Conclusion' },
+      { type: 'p', text: 'Ethics works in an organisation when the vision, mission, core values, business principles and code of ethics are in harmony and are continually reinforced. A right ethical climate needs both spirit and structure: leaders who model values, and systems (codes, training, whistle-blower channels, monitoring and sanctions) that make them real. Ethics reconciles the interests of workers, shareholders, consumers, suppliers, competitors and government, and builds a better relationship between business and society.' }
+    ]
+  }
+];
+LEARN.esg['esg-11'].cases = {
+  'cl-01': { title: 'Neeraj Dutta v. State (Government of NCT of Delhi)', citation: '(2023) 4 SCC 731 (Constitution Bench, decided 15 December 2022)', text: 'In many bribery prosecutions the complainant turns hostile, dies or is unavailable, and the question arose whether demand and acceptance of illegal gratification could then be proved at all. A five-judge Constitution Bench held that proof of demand and acceptance is essential for offences under sections 7 and 13(1)(d) of the Prevention of Corruption Act, but that it may be established by direct evidence or by circumstantial evidence, including oral or documentary evidence of other witnesses. Once the foundational facts are proved, the court may draw the presumption under section 20 that the gratification was a motive or reward, which the accused may rebut. The ruling prevents corruption cases from collapsing merely because the bribe-giver does not support the prosecution.' },
+  'cl-02': { title: 'Sita Soren v. Union of India', citation: 'Supreme Court, seven-judge bench, decided 4 March 2024', text: 'A member of the Jharkhand Legislative Assembly was accused of taking a bribe to vote for a particular candidate in a Rajya Sabha election and claimed immunity under Article 194(2), relying on P.V. Narasimha Rao v. State (1998), which had held that legislators who took bribes and voted accordingly were immune.\n\nA seven-judge bench unanimously overruled Narasimha Rao. It held that the parliamentary privilege in Articles 105(2) and 194(2) protects what is said and votes cast, which are essential to legislative functions, but bribery is not: the offence is complete when the bribe is accepted, whether or not the vote is cast as agreed. Legislators therefore can be prosecuted under the Prevention of Corruption Act for taking bribes. Section 14(2) of the Lokpal and Lokayuktas Act still protects speech and votes themselves from inquiry.' },
+  'cs-01': { title: 'Drona, Ashwatthama and the brahmastra', citation: 'Case study (Mahabharata, via S.K. Chakraborty)', text: 'At the end of the training of the Pandavas and Kauravas, Dronacharya conferred the supreme brahmastra on Arjuna. His own son Ashwatthama, a Kauravite, protested at the injustice and pressed until the father in Drona gave way and gave him the weapon too, with a strict injunction against its use.\n\nIn the closing phase of the Kurukshetra war, Ashwatthama, in impetuous anger, released the brahmastra to destroy the Pandavas; Arjuna released his own in self-defence. The earth was in peril. When the sage Vyasa intervened, Arjuna could withdraw his weapon, but Ashwatthama lacked the capacity, and Vyasa had to devise a compromise to limit the devastation.\n\nThe lessons: Drona judged by values, knowing that a skill-strong but value-weak person will use powerful instruments destructively; even a man of his will and wisdom yielded to family feeling, showing how hard objectivity is in management; and a person of strong values, like Arjuna, can forgo retaliation without feeling humiliated.' },
+  'cs-02': { title: 'The competitor’s bid book', citation: 'Case study', text: 'You are a senior manager in an international investment management firm with a public commitment to the highest ethical standards. The firm is making losses and is bidding for a lucrative mandate that could turn it around. After the initial presentations you are shortlisted against one major rival. You notice that your team’s bid has changed substantially, and discover that the team obtained the rival’s bid book, which the rival had left in your waiting room by mistake.\n\nThe options are to keep quiet, to inform the client, to inform the competitor, or to withdraw. Keeping quiet may win the deal but risks discovery, disqualification and the loss of the firm’s reputation. Informing the client or competitor lets the affected parties decide on a re-bid. Withdrawing concedes a deal that the competitor would rightfully have won.\n\nThe team acted wrongly: it should have returned the bid book. The firm should act on its decision with commitment and train its staff in its ethical culture so that the situation does not recur.' },
+  'cs-03': { title: 'The Costco model', citation: 'Case study', text: 'Costco is often cited as one of the most ethical companies, “a testimony to ethical capitalism”. Its code of ethics tells employees that the company’s success depends on their adherence to high standards and that doing the right thing builds their self-esteem and the company’s success.\n\nCostco pays around 40% more than some competitors such as Walmart and Target and provides fuller health and retirement benefits, which saves large sums in turnover costs. It resists layoffs, invests in training and gives employees autonomy to solve problems. A former US Secretary of Labor said its co-founder Jim Sinegal rejected the “false choice” between shareholders and workers.\n\nSome commentators attribute its success more to its business model: about 4,000 SKUs, mostly stacked on pallets, against about 140,000 in a Walmart store, and an affluent suburban customer base. Fair treatment of employees and an efficient model reinforce each other.' },
+  'cs-04': { title: 'Selling Enron', citation: 'Case study', text: 'In the late 1990s California deregulated its electricity markets, which Enron had long lobbied for. CEO Ken Lay publicly declared that Enron conducted business “in accordance with the highest ethical standards”. Meanwhile, traders such as Tim Belden saw that California’s complex rules were “prone to gaming”. Enron submitted schedules reflecting demand that did not exist, filed imaginary transmission schedules to be paid for relieving congestion that did not exist, and sold reserve power it did not have (“Get Shorty”).\n\nEmployees admitted the schemes were “kind of squirrelly” but profitable; one said, “We took pride in getting around the rules.” Electricity prices rose and rolling blackouts hit California while Enron’s profits quadrupled. In October 2001 its unethical and illegal practices became public; its shares collapsed and it filed for bankruptcy in December 2001, taking its auditor Arthur Andersen down with it. The gap between Enron’s stated values and its incentives is the central lesson.' },
+  'cs-05': { title: 'The collapse of Barings Bank', citation: 'Case study', text: 'Barings, founded in 1762, was a British bank of worldwide reach. Nick Leeson, hired in 1989, rose quickly and became manager in Singapore, trading on SIMEX. By 1993 his profits were almost 10% of the bank’s total; he was thought nearly infallible and London supervised him little.\n\nIn July 1992 a new employee made a small loss on his watch, which Leeson hid in an error account. Trying to recover it through speculation, he lost more, hid more and kept doubling up. He later described a “catastrophic secret” he could not bring himself to reveal. His large leveraged bet on the Nikkei index was destroyed when the Kobe earthquake sent the market plunging. Barings, 233 years old, collapsed and was bought by ING for £1.\n\nLeeson fled, was arrested in Germany and extradited to Singapore, where he pleaded guilty to deceiving auditors and cheating SIMEX and was sentenced to six and a half years, serving about four. The case shows the danger of unsupervised stars and of combining trading and back-office control in one person.' },
+  'cs-06': { title: 'Wells Fargo and moral emotions', citation: 'Case study', text: 'On 8 September 2016 Wells Fargo admitted in a settlement with regulators that it had created as many as two million accounts without customers’ permission, paying US$185 million in fines. Staff had been pushed to cross-sell under the motto “Eight is great”; unable to meet targets, they opened accounts using customers’ PINs without their knowledge, often targeting the elderly and Spanish speakers. Employees felt guilt and shame; some called hotlines or blew the whistle and were ignored or fired.\n\nCEO John Stumpf forfeited US$41 million in pay, was savaged by Congress, blamed low-level staff, and was forced to retire in October 2016. Further abuses emerged: altered mortgage terms, unwanted auto insurance sold to 570,000 customers, overcharging small businesses and veterans, and wrongful fees; fake accounts rose to 3.5 million. In 2018 the Federal Reserve took the unprecedented step of capping the bank’s asset growth (a cap lifted only in 2025). The bank removed its sales incentives and its new CEO apologised for blaming employees for a toxic culture.' },
+  'cs-07': { title: 'Negotiating bankruptcy: John Gellene and Bucyrus-Erie', citation: 'Case study', text: 'John Gellene, a bankruptcy lawyer at Milbank Tweed, represented the mining equipment maker Bucyrus-Erie (BE) in a reorganisation from 1994. Earlier, on the advice of Milbank Tweed and Goldman Sachs, BE had taken US$35 million from the fund South Street in exchange for a lien on its manufacturing equipment, putting South Street ahead of unsecured creditors such as Jackson National Life (JNL), BE’s largest creditor. South Street was controlled by Mikael Salovaara, a former Goldman banker, and was advised by Milbank Tweed’s Larry Lederman.\n\nWhen filing the Chapter 11 petition, Gellene had to disclose under oath any conflicts of interest so the court could approve Milbank Tweed as counsel. He did not disclose that the firm also represented South Street and Salovaara. The reorganisation succeeded, but JNL later discovered the omission and sued. Gellene was convicted on three felony counts of making false statements under oath and imprisoned for 15 months. Whatever his reasons, the case shows that disclosure of conflicts is a duty, not a judgment call.' },
+  'cs-08': { title: 'Apple suppliers and labour practices', citation: 'Case study', text: 'Apple sold 74.5 million iPhones in the 2014 holiday season and was on course for the largest annual profit ever earned by a company. Most of its components and assembly are overseas, in conditions critics say endanger workers and the environment.\n\nTin, a key component, was largely sourced from Indonesia, where about 70% of tin used in electronics came from small, dangerous mines; a BBC investigation found children digging by hand beneath sand cliffs prone to landslides. Apple said it could have simply refused all Indonesian tin, which would shield it from criticism but would be “lazy and cowardly” and change nothing; instead it chose to stay engaged and drive change, publishing annual supplier responsibility reports. Later investigations found some improvements, but criticism continued as demand grew. The case illustrates the limits of control over deep supply chains and the choice between disengagement and engagement.' },
+  'cs-09': { title: 'Cadbury and the integrity of its cocoa supply chain', citation: 'Case study', text: 'In 2000 and 2001 revelations that cocoa in Côte d’Ivoire was produced with child slave labour shocked consumers. The US House of Representatives passed legislation for “slave-labour free” labelling; to forestall it, the industry agreed an international protocol giving producers, governments and farmers four years to curb abuses and set up certification.\n\nThe issue hit Cadbury hard. Although it sourced mainly from Ghana, many UK consumers equated chocolate with Cadbury, and its Quaker heritage made worker welfare central; in 1908 it had ended a supply relationship that depended on slave labour. By the 2005 deadline the industry was not ready and sought more time; many believed certification was unrealistic because cocoa came from over a million small farms deep in the bush and beans were mixed before shipment. By 2008 a confrontation with US officials loomed, leaving Cadbury, which had done much to improve its supply chain, in a difficult position.' },
+  'cs-10': { title: 'Tata Steel: BRSR Principle 1', citation: 'Case study (Integrated Report 2022–23)', text: 'Tata Steel ran training and awareness programmes for its board, KMPs, employees and workers covering safety, health and environment, strategy and industry trends, ethics and governance, legal and regulatory matters, the Code of Conduct, anti-bribery and anti-corruption, conflict of interest and prevention of sexual harassment, with 100% attendance. Its integrated report showed no fines or penalties, so no appeals were reported.\n\nIt has an Anti-Bribery and Anti-Corruption (ABAC) Policy adopted by all Tata Steel companies (overseas subsidiaries may adapt it to local law), aimed at preventing and detecting fraud, bribery and corruption. The policy applies to directors, executives, employees, consultants, contractors, trainees, agents, business partners and anyone acting on its behalf, is disseminated to employees, vendors and supply partners through e-modules, and is overseen by a designated Compliance Officer or Chief Ethics Counsellor.' },
+  'cs-11': { title: 'ACC Limited: BRSR Principle 1', citation: 'Case study (Integrated Report 2021–22)', text: 'ACC treats corporate governance as integral to responsible management. It has a board-approved Code of Business Conduct with an Anti-Bribery and Corruption Directive, and a vigil mechanism called the EthicalView Reporting Policy (EVRP), applicable to all directors and employees of the company and its subsidiaries, with annual affirmations from designated employees. The directive and EVRP extend to business partners, including vendors, service providers and customers, and as part of the then Holcim group’s joint-venture framework it encouraged JV partners to adopt similar practices. (The module heads this section “Ambuja Cement”; the facts relate to ACC. Both companies passed from Holcim to the Adani group in September 2022.)\n\nDuring the year ACC received 128 complaints under EVRP; 88 were addressed and 40 were under investigation. Updates are presented to the audit committee, which briefs the board.' },
+  'cs-12': { title: 'NTPC Limited: BRSR Principle 1', citation: 'Case study (Annual Report 2021–22)', text: 'Under Principle 1, NTPC reports a suite of policies: a Code of Conduct for Board Members and Senior Management Personnel; core values; a Fraud Prevention Policy; Conduct, Discipline and Appeal (CDA) Rules; a Whistle Blower Policy; an internal code to prevent insider trading and a code of fair disclosure practices; a Related Party Transaction Policy; a policy on materiality of events for disclosure; a policy on preservation of documents; a policy for determining material subsidiaries; and a training policy for directors. The directors and the Chief Vigilance Officer are responsible for compliance. As a central public sector enterprise, NTPC also operates under the oversight of the Central Vigilance Commission.' }
+};
+
+/* ───────────── Chapter 12 · Board’s Accountability on ESG ───────────── */
+LEARN.esg['esg-12'] = [
+  {
+    id: 'esg-12-t01', title: 'ESG and the board: meaning and the division of roles',
+    key: 'The IFC defines ESG as the environmental, social and governance factors companies weigh in managing operations and investors weigh in investing, covering risks, impacts and opportunities; the board sets ESG strategy, policy and oversight while management implements, and leading Indian companies such as Bharti Airtel, Vedanta and Infosys have board-level ESG committees.',
+    body: [
+      { type: 'p', text: 'The board and management work together for effective governance and sustainability: the board devises strategy and policy and oversees; management implements. That oversight now extends to environmental, social and governance strategies, policies, risks and opportunities.' },
+      { type: 'p', text: 'The International Finance Corporation (World Bank Group) defines ESG as “a set of environmental, social, and governance factors considered by companies when managing their operations, and investors when making investments, in respect of the risks, impacts, and opportunities” relating to:' },
+      { type: 'list', items: [
+        'Environmental issues: potential or actual changes to the physical or natural environment, such as pollution, biodiversity impacts, carbon emissions, climate change and natural resource use;',
+        'Social issues: potential or actual changes to the surrounding community and workers, such as health and safety, supply chain, and diversity and inclusion;',
+        'Governance: the structures and processes by which companies are directed and controlled, such as board structure and diversity, ethical conduct, risk management, disclosure and transparency, including governance of environmental and social policies.'
+      ] },
+      { type: 'p', text: 'Because ESG drives long-term value creation, the board’s role in strategy, policy, oversight and integration is substantial. Companies such as Bharti Airtel, Vedanta and Infosys have board-level ESG committees whose terms of reference include guiding the ESG vision and values, setting targets, identifying industry-specific material issues, risks, mitigation and opportunities, overseeing ESG strategy and goals, and ensuring compliance and reporting.' },
+      { type: 'h', text: 'What the board must ensure' },
+      { type: 'list', items: [
+        'a culture grounded in ESG commitments, built into strategy and risk management;',
+        'a mechanism to measure progress on ESG strategies;',
+        'a governance model defining the roles of individual directors, committees and the full board;',
+        'linkage of ESG performance to board evaluation;',
+        'an ESG culture extending to the supply chain.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-12-t02', title: 'Integrating ESG into purpose, vision and strategy',
+    key: 'Boards set strategy and vision, so they must integrate ESG into the company’s purpose; the shift is from shareholder value maximisation to enterprise value for all stakeholders (Davos Manifesto 2020), and integration means setting ESG goals, aligning vision, mission and values with them, building them into long- and short-term strategy, creating oversight mechanisms and adopting ESG policies.',
+    body: [
+      { type: 'p', text: 'The IFC ESG Guidebook states that boards are responsible for setting strategy and vision and overseeing their implementation, so they should ensure ESG issues are fully integrated into the company’s purpose and strategy. Purposes should be long-term (beyond short-term financial results) and inspiring, creating value for all stakeholders.' },
+      { type: 'p', text: 'The World Economic Forum’s Davos Manifesto 2020, “The Universal Purpose of a Company in the Fourth Industrial Revolution”, says the purpose of a company is to engage all its stakeholders in shared and sustained value creation, serving employees, customers, suppliers, local communities and society, not only shareholders. The best way to harmonise divergent interests is a shared commitment to policies that strengthen the company’s long-term prosperity.' },
+      { type: 'h', text: 'Steps to integration' },
+      { type: 'list', items: [
+        'identify ESG goals;',
+        'align the vision, mission and values with them;',
+        'build the goals into long-term and short-term strategies;',
+        'establish an ESG oversight mechanism;',
+        'adopt policies such as environmental, anti-corruption and human rights policies.'
+      ] },
+      { type: 'h', text: 'Boards of the future' },
+      { type: 'p', text: 'Deloitte’s “Chair of the future – India perspective” (September 2022), based on conversations with 35 chairpersons, found that board composition will change most: boards will be younger, non-traditional, diverse and agile, chosen on “what you know” rather than “who you know”. Sustainability and social issues are rising on the agenda and shareholders increasingly ask about ESG. Boards must be able to question the company’s transition to lower carbon, removal of waste from supply chains, the climate impact on and of the business, and its social impact across the value chain.' },
+      { type: 'example', text: 'A cement company’s board revises its purpose statement from “to be India’s most profitable cement maker” to “to build India’s infrastructure while cutting the carbon in every tonne we make”. It then sets a 2030 target for emissions intensity, adds it to the five-year plan and annual budgets, makes the risk management committee responsible for oversight, and adopts an environmental policy and a human rights policy covering quarry communities.' }
+    ]
+  },
+  {
+    id: 'esg-12-t03', title: 'What constitutes E, S and G',
+    key: 'Environmental factors include climate change, pollution, biodiversity, water, waste, energy and emissions; social factors include health and safety, human rights, child labour, grievance mechanisms, product impact, employee welfare and attrition; governance factors include board independence and diversity, executive pay, succession, risk governance, ethics, stakeholder engagement, disclosure, anti-corruption, supply-chain governance, board evaluation and data protection.',
+    body: [
+      { type: 'p', text: 'The list of ESG factors is inclusive and varies by industry, but the following are broadly relevant to companies.' },
+      { type: 'h', text: 'Environmental' },
+      { type: 'list', items: ['climate change', 'pollution', 'loss of biodiversity', 'water management', 'waste management', 'energy consumption', 'greenhouse gas emissions', 'environmental policy'] },
+      { type: 'h', text: 'Social' },
+      { type: 'list', items: ['health and safety', 'human rights policy and violations', 'child labour', 'grievance mechanisms', 'social impact of products', 'employee welfare', 'attrition rates'] },
+      { type: 'h', text: 'Governance' },
+      { type: 'list', items: ['board independence and composition', 'board diversity', 'executive pay', 'succession planning', 'risk governance', 'ethics and compliance', 'stakeholder engagement', 'disclosures and reporting', 'anti-corruption', 'supply-chain governance', 'board evaluation', 'IT security and data protection'] },
+      { type: 'p', text: 'Materiality decides which factors matter most: water stress and emissions for a power or cement company, data protection and talent for an IT company, product safety and responsible marketing for a food company. The BRSR’s nine principles map these factors to disclosures, and BRSR Core selects a subset of key indicators for assurance.' }
+    ]
+  },
+  {
+    id: 'esg-12-t04', title: 'Environmental and social management systems (ESMS)',
+    key: 'An ESMS extends quality-management thinking to a company’s environmental, worker and community impacts; the IFC ESMS Implementation Handbook identifies nine elements (policy, risk and impact identification, management programmes, capacity, emergency preparedness, stakeholder engagement, external communication and grievance, reporting to affected communities, and monitoring and review), most of which fall within the board’s accountability.',
+    body: [
+      { type: 'p', text: 'Many companies already use management systems for quality control. An environmental and social management system simply extends that approach to the business’s impact on the environment, workers and external stakeholders. The IFC ESMS Implementation Handbook gives step-by-step guidance for managing common environmental, occupational health and safety, labour and community risks.' },
+      { type: 'h', text: 'Nine elements of an effective ESMS' },
+      { type: 'list', items: [
+        '1. Policy: a statement of commitment to environmental and social performance.',
+        '2. Identification of risks and impacts.',
+        '3. Management programmes: actions and plans to mitigate the risks identified.',
+        '4. Organisational capacity and competency: roles, responsibilities and training.',
+        '5. Emergency preparedness and response.',
+        '6. Stakeholder engagement.',
+        '7. External communication and grievance mechanisms.',
+        '8. Ongoing reporting to affected communities.',
+        '9. Monitoring and review, including corrective action and management review.'
+      ] },
+      { type: 'p', text: 'The board is accountable for most of these: approving the policy, overseeing risk identification, ensuring stakeholder engagement, meeting reporting obligations, and monitoring ESG targets. Management builds and runs the system; the board checks that it works and that its results are reported honestly.' },
+      { type: 'example', text: 'A textile exporter adopts an ESMS after a buyer audit. The board approves an environmental and social policy; management maps risks (effluent discharge, overtime, fire safety), sets up an effluent treatment upgrade and a working-hours plan, trains supervisors, runs fire drills, opens a worker helpline and a community grievance box, publishes a yearly update for nearby villages, and reports progress to the board’s risk committee each quarter.' }
+    ]
+  },
+  {
+    id: 'esg-12-t05', title: 'International codes on board oversight of sustainability',
+    key: 'Corporate governance codes abroad now place sustainability with the board: Malaysia’s 2021 Code requires integrating ESG into strategy and decision-making, Japan’s 2021 Code asks boards to treat climate, human rights, workforce, supplier fairness and disaster management as management issues, and Germany’s 2022 Code requires systematic assessment of social and environmental risks, opportunities and impacts in strategy.',
+    body: [
+      { type: 'regulation', act: 'Malaysian Code on Corporate Governance, 2021', sec: 'Principle A.1', name: 'Board leadership and sustainability', text: 'Effective board leadership and oversight require the integration of sustainability considerations in corporate strategy, governance and decision-making, as ESG issues become increasingly material to companies’ ability to create durable value and maintain stakeholder confidence. Boards need a holistic view of the business and proactive measures to anticipate and address material ESG risks and opportunities.' },
+      { type: 'regulation', act: 'Japan’s Corporate Governance Code, 2021', sec: 'Supplementary Principle 2.3.1', name: 'Sustainability issues', text: 'The board should recognise that sustainability issues, such as climate change and other global environmental issues, respect for human rights, fair treatment of the workforce including health and working environment, fair and reasonable transactions with suppliers, and crisis management for natural disasters, are important management issues that can create earning opportunities as well as mitigate risk, and should address them positively and proactively to increase corporate value over the mid to long term.' },
+      { type: 'regulation', act: 'German Corporate Governance Code, 2022', sec: 'Recommendation A.1', name: 'Sustainability in strategy', text: 'The Management Board shall systematically identify and assess the risks and opportunities associated with social and environmental factors, and the ecological and social impacts of the enterprise’s activities. Besides long-term economic objectives, corporate strategy shall give appropriate consideration to ecological and social objectives, and corporate planning shall include corresponding financial and sustainability-related objectives.' },
+      { type: 'p', text: 'The common thread is that sustainability is a strategic and risk issue for the board, not a CSR side-project. Other codes move the same way: the UK Corporate Governance Code (2024 edition) asks boards to consider stakeholders and to oversee the effectiveness of risk management and internal controls, and the ISSB’s IFRS S1 and S2 standards (June 2023) require disclosure of how the board oversees sustainability- and climate-related risks. India’s LODR and BRSR require similar disclosure of the highest authority responsible for sustainability.' }
+    ]
+  },
+  {
+    id: 'esg-12-t06', title: 'ESG integration in practice: HCLTech, Tata Motors, Asian Paints and Bharti Airtel',
+    key: 'Indian leaders show the board’s ESG role in practice: HCLTech’s board ESG committee approves goals against 100 metrics on 12 material topics; Tata Motors uses a Safety, Health and Sustainability Committee and materiality assessment; Asian Paints’ board adopted an ESG vision and mission, links senior pay to ESG targets and empowers its Stakeholders Relationship Committee; Airtel runs an ESG governance mechanism and engages suppliers.',
+    body: [
+      { type: 'casestudy', text: 'HCLTech identified 12 material ESG topics with 100 performance metrics, set up a board ESG committee that approves strategy, annual goals and targets and reviews performance, hired a Global Head of Sustainability, and publishes a director’s statement in its BRSR.', ref: 'cs-01' },
+      { type: 'casestudy', text: 'Tata Motors’ board-level Safety, Health and Sustainability Committee reviews ESG performance and oversees policies and strategies; the board monitors non-financial as well as financial performance, supported by a detailed materiality assessment.', ref: 'cs-02' },
+      { type: 'casestudy', text: 'Asian Paints’ board adopted ESG vision and mission statements, ties senior management incentives to ESG targets, empowers its Stakeholders Relationship Committee to guide ESG and links it to the Risk Management Committee through a common member.', ref: 'cs-03' },
+      { type: 'casestudy', text: 'Bharti Airtel runs an ESG governance mechanism led by a board ESG committee, sets ESG goals and focus areas, and extends ESG awareness, training and sustainable procurement to its suppliers.', ref: 'cs-04' },
+      { type: 'p', text: 'Different structures can work. Some companies create a dedicated ESG or sustainability committee; others extend the remit of the CSR, risk management or stakeholders relationship committee. What matters is that the board approves goals, links them to strategy and pay, receives regular performance reports, and that someone at board level is clearly accountable.' }
+    ]
+  },
+  {
+    id: 'esg-12-t07', title: 'Identifying ESG risks and opportunities',
+    key: 'Climate-related risks dominate global risk rankings, and many Indian companies still score weakly on ESG (only 14 of 586 assessed by Crisil for FY22 were leaders), so boards must build ESG risks into enterprise risk management and strategy, while recognising the opportunities ESG brings through stakeholder trust, investment and new markets.',
+    body: [
+      { type: 'p', text: 'In the World Economic Forum’s Global Risks Report 2022, climate action failure was the most severe global risk over both short and long terms, followed in the ten-year view by extreme weather, biodiversity loss, erosion of social cohesion, livelihood crises and infectious diseases. In later editions (2024 and 2025) extreme weather events ranked first over ten years, with environmental risks still dominating the list.' },
+      { type: 'p', text: 'Crisil’s ESG risk assessment of 586 Indian companies for fiscal 2022 placed only 14 in the leadership category and 73 in the “below average” and “weak” categories, though the trend was improving. India is among the countries most vulnerable to climate change, so ESG is likely to be among the top risks for many companies. Boards should integrate it into business risk, strategy and enterprise risk management, and monitor implementation. Under LODR, the risk management committee’s role expressly includes ESG-related risks, sustainability risks and cyber-security.' },
+      { type: 'p', text: 'ESG also opens opportunities: extensive stakeholder engagement builds trust and reputation, ESG-focused investors reward strong performers, and low-carbon products and efficient operations create new markets and savings.' },
+      { type: 'casestudy', text: 'Tata Steel identified 450 critical suppliers out of over 6,000 for third-party sustainability assessment, set a decarbonisation roadmap with 2025, 2030 and 2050 horizons, and as a TCFD supporter integrated mitigation plans for climate transition risks into its long-term strategy.', ref: 'cs-05' },
+      { type: 'p', text: 'At Bharti Airtel, the board ESG committee reviews ESG risks and opportunities; climate change is identified as a critical growing risk with a net-zero commitment for 2050 in line with the Science Based Targets initiative; the board annually evaluates the risk framework, the risk management committee monitors the policy, an independent Chief Risk Officer reviews assessments, and an independent third party assessed material existing and emerging economic, governance, social and environmental risks.' }
+    ]
+  },
+  {
+    id: 'esg-12-t08', title: 'ESG reporting: the board’s disclosures in the BRSR',
+    key: 'Section B of the BRSR requires a listed entity to disclose its specific ESG commitments, goals and targets with performance, a statement by the director responsible for the report, the highest authority responsible for implementing and overseeing its business responsibility policies, and whether a board committee or director is responsible for sustainability decisions.',
+    body: [
+      { type: 'p', text: 'SEBI’s BRSR guidance note (Section B: management and process disclosures) covers the board’s accountability on ESG through these questions.' },
+      { type: 'list', items: [
+        'Specific commitments, goals and targets, with performance (questions 5 and 6): baseline and context; entities covered (subsidiaries, associates, joint ventures, value-chain partners); expected outcomes; timelines; and whether each target is mandatory (citing the legislation) or voluntary. Performance against each target, any changed timelines, partial achievement or delay must be stated with reasons.',
+        'Statement by the director responsible for the report (question 7): the relevance of sustainability to the organisation, its vision and strategy for managing significant environmental and social impacts over the short, medium and long term, strategic priorities, broader trends, key events, achievements and failures, performance against targets, and the main challenges ahead. It may be placed at the start of the report.',
+        'Highest authority responsible for implementation and oversight of the business responsibility policies (question 8): a director, board committee, senior manager or employee committee, with names, designations, DIN and category (chair, executive, non-executive or independent); different authorities for different policies may be shown.',
+        'Whether a specified committee of the board or a director is responsible for decision-making on sustainability issues (question 9), with its composition, or a cross-reference to question 8.'
+      ] },
+      { type: 'p', text: 'Listed entities among the top 1,000 by market capitalisation file the BRSR; a phased set of key indicators (BRSR Core) must, for the largest companies, be independently assessed or assured, with value-chain disclosures following later. Forward-looking companies also report under global frameworks such as GRI, TCFD and Integrated Reporting, and unlisted companies may use the voluntary BRSR Lite format.' },
+      { type: 'draft', title: 'Statement by the director responsible for the Business Responsibility and Sustainability Report', lines: [
+        '^{{ABC LIMITED}}',
+        '^STATEMENT BY THE DIRECTOR RESPONSIBLE FOR THE BUSINESS RESPONSIBILITY AND SUSTAINABILITY REPORT',
+        'Dear Stakeholders,',
+        'Sustainability is central to how {{ABC Limited}} creates value. [[Our strategy aims to reduce the environmental footprint of our operations and products while improving the well-being of our people and the communities around our plants]].',
+        'During {{FY 2025-26}}, [[we reduced our Scope 1 and 2 emissions intensity by {{8}}% against the FY 2021-22 baseline]], raised the share of renewable electricity to {{38}}%, and [[recorded zero fatalities across our sites and those of our contractors]].',
+        '[[We did not meet our water-recycling target of {{60}}% at our {{Nashik}} plant because commissioning of the new treatment unit was delayed]]; the unit is now operational and we expect to meet the target in the coming year.',
+        'Our principal challenges are [[the cost of decarbonising high-temperature processes and the need to bring our smaller suppliers up to our standards]]. Our priorities for the medium term are [[achieving 60% renewable electricity by 2030, completing ESG assessments of all critical suppliers, and increasing women in our workforce to 25%]].',
+        'The ESG Committee of the Board, chaired by an Independent Director, [[reviews progress against these targets every quarter and reports to the Board]].',
+        '>{{Name}}',
+        '>Whole-time Director (DIN: {{01234567}})',
+        '>Director responsible for the Business Responsibility and Sustainability Report',
+        '>Place: {{Mumbai}}',
+        '>Date: {{20 May 2026}}'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-12-t09', title: 'Questions a board should ask on ESG, and the way forward',
+    key: 'Board accountability on ESG can be tested by questions on composition (ESG expertise, a dedicated committee), policies and strategy (goals, alignment, supply chain, training, targets for leadership, ERM, investment decisions, stakeholder engagement, ESMS) and reporting (regulatory, voluntary and global standards); there is no one-size-fits-all model, and scrutiny of boards on ESG will only increase.',
+    body: [
+      { type: 'h', text: 'Board composition and committees' },
+      { type: 'list', items: [
+        'Is the board diverse, with an ESG expert among its members?',
+        'Is there a dedicated committee for sector-specific and company-specific ESG risks and opportunities?'
+      ] },
+      { type: 'h', text: 'Policies and strategy' },
+      { type: 'list', items: [
+        'Does the company have ESG goals and targets, and are its vision, mission and values aligned with them?',
+        'Is ESG integrated into the business model, with policies on mandatory and voluntary matters?',
+        'Are ESG practices extended to the supply chain?',
+        'Are the board, senior management and employees sensitised to ESG, and does senior management include an ESG head?',
+        'Are ESG targets set for the board and senior management?',
+        'Does enterprise risk management cover ESG risks, and are ESG issues considered in investment decisions?',
+        'How effectively does the board engage with stakeholders, and is an ESMS in place?'
+      ] },
+      { type: 'h', text: 'Reporting' },
+      { type: 'list', items: [
+        'Does the company disclose ESG matters as regulations require?',
+        'Does it voluntarily disclose critical ESG issues beyond the requirements?',
+        'Does it follow global reporting standards?'
+      ] },
+      { type: 'casestudy', text: 'HCLTech’s goals include net zero by 2040, a 50% absolute cut in Scope 1 and 2 emissions and 80% renewable electricity by 2030, zero waste to landfill by 2025, 40% women in the workforce and 30% in senior leadership by 2030, and integration of ESG into risk management and internal audit.', ref: 'cs-01' },
+      { type: 'h', text: 'Way forward' },
+      { type: 'p', text: 'There is no one-size-fits-all solution: each board must reflect its structure, reach, environmental impact and industry. Because ESG topics rarely fit neatly into one committee, companies increasingly divide responsibilities among several committees and the full board. High-emitting sectors face stringent scrutiny; SEBI has mandated BRSR for the top 1,000 listed companies; global investors apply ESG screens in due diligence and avoid poor performers. Indian companies are still early in optimising transition strategies and financing, so board accountability on ESG will grow, and its decisions will face microscopic analysis by stakeholders.' },
+      { type: 'p', text: 'Glossary terms the module uses: the 4 Ps of board accountability are people, purpose, performance and progression; the three ESG pillars (in an operational sense) are people, process and product; board accountability means the board takes responsibility for the company’s actions and presents them transparently to stakeholders.' }
+    ]
+  }
+];
+LEARN.esg['esg-12'].cases = {
+  'cs-01': { title: 'HCLTech: ESG governance and goals', citation: 'Case study (Annual Report 2021–22)', text: 'HCLTech identified 12 ESG topics as material to its business and created 100 performance metrics aligned with global standards to track them. It has a board-level ESG Committee and hired a Global Head of Sustainability. The committee approves short- and long-term sustainability plans and strategy, satisfies itself that they are integrated into the strategic plan, approves annual ESG goals, metrics and targets, and assesses performance against them. The board approved short-, medium- and long-term ESG goals included in the BRSR, which opens with a statement by the responsible director on challenges, targets and achievements. The company also builds employees’ ESG skills so sustainability features in work with clients and partners.\n\nIts materiality assessment draws on stakeholder inputs, regulation, global trends and peer benchmarks, and its approach aims to maximise contribution to the UN SDGs. Goals: Environment – net zero by 2040; a 50% cut in absolute Scope 1 and 2 emissions by 2030; 80% renewable electricity by 2030; zero waste to landfill at owned facilities by 2025. Social – improve employees’ ESG knowledge; 40% women in the workforce and 30% in senior leadership by 2030; recognition as a best employer in key geographies. Governance – a stronger sustainable supply chain; ESG integrated into risk management and internal audit; recognition as an industry leader in information security and data privacy.' },
+  'cs-02': { title: 'Tata Motors: board oversight of sustainability', citation: 'Case study (Annual Report 2021–22)', text: 'Tata Motors constituted a board-level Safety, Health and Sustainability Committee, which reviews the company’s performance on safety, health and sustainability, including ESG, and oversees the implementation of relevant policies and strategies. The board guides and oversees the value-creation process and closely monitors non-financial (ESG) as well as financial performance.\n\nIn FY21 the company carried out a detailed materiality assessment, engaging internal and external stakeholders to identify the ESG areas that matter most to the business and to stakeholders and that affect its ability to create value. (Tata Motors has since demerged its commercial vehicles business, effective 1 October 2025, so the governance arrangements now sit in two listed companies.)' },
+  'cs-03': { title: 'Asian Paints: ESG vision, incentives and committees', citation: 'Case study (Annual Report 2021–22)', text: 'During the year the board of Asian Paints approved and adopted vision and mission statements for its ESG imperatives. The business strategy aims to maximise returns by propelling ESG strategies and identifies five elements of value creation through ESG. Senior management’s performance incentives include ESG-linked targets, and the company is working to make all supply chain partners ESG compliant.\n\nThe board reviews and monitors progress on its ESG objectives. A common member between the Risk Management Committee and the Stakeholders Relationship Committee ensures that ESG risks and stakeholder impacts are addressed in an integrated way; the Stakeholders Relationship Committee is empowered to guide and monitor ESG initiatives, and an internal “One Link” team implements ESG objectives, including mitigating climate risk to operations. The company focuses on emission reduction and energy conservation and uses materiality to set strategic priorities.' },
+  'cs-04': { title: 'Bharti Airtel: ESG governance mechanism', citation: 'Case study (Integrated Report 2021–22)', text: 'Bharti Airtel follows an ESG governance mechanism to drive its long-term sustainability vision, with a board-level ESG Committee responsible for reviewing ESG risks and opportunities. It has identified ESG-specific targets, goals and focus areas. It has enhanced supplier engagement to promote ESG integration and sustainable procurement, and increased ESG awareness and training for suppliers.\n\nAirtel identifies climate change as one of its most critical growing ESG risks and has committed to net-zero emissions by 2050 in line with the Science Based Targets initiative. The board evaluates the risk management framework annually, the Risk Management Committee formulates and monitors the risk policy, an independent Chief Risk Officer reviews risk assessments and action plans, and the board approves plans for critical risks. An independent third party assessed material existing and emerging risks across economic and governance, social and environmental categories.' },
+  'cs-05': { title: 'Tata Steel: supply chain and decarbonisation', citation: 'Case study (Annual Report 2021–22)', text: 'Tata Steel has a Responsible Supply Chain Policy and identified 450 critical suppliers out of more than 6,000 across raw materials, process consumables, maintenance, repair and operations, services and transport, using a matrix of spend, business criticality and actual or potential ESG risk. It began sustainability assessments of these partners through an independent third party.\n\nOne of its four strategic objectives is leadership in sustainability, with long-term carbon goals and a decarbonisation roadmap set in three horizons: 2025, 2030 and 2050, based on scenarios for technology, policy, consumer behaviour and its asset configuration. As a supporter of the Task Force on Climate-related Financial Disclosures, it identified climate transition risks and opportunities and integrated specific mitigation and contingency plans into its long-term strategy.' }
+};
+
+/* ───────────── Chapter 13 · Environment ───────────── */
+LEARN.esg['esg-13'] = [
+  {
+    id: 'esg-13-t01', title: 'The environment and why conserving it matters',
+    key: 'The environment is everything, living or non-living, that influences human life; it supplies resources, sustains life through biodiversity and absorbs waste, so conserving it protects agriculture, fisheries, climate, water and air quality, biodiversity, wildlife, the planet and human health.',
+    body: [
+      { type: 'p', text: 'Every species existed peacefully long before human settlement; the damage began with civilisation and industrialisation, when humans began to use the environment as a means to an end. The environment provides renewable and non-renewable resources for production; it includes sun, water, air and soil, without which life would not exist; it sustains genetic diversity and biodiversity; it absorbs the waste of production and consumption; and it gives us mountains, lakes, rivers and deserts to enjoy.' },
+      { type: 'h', text: 'Why conservation matters' },
+      { type: 'list', items: [
+        'Agriculture: preventing soil erosion, flooding and desertification keeps land productive; unsustainable farming destroys ecosystems and eventually farming itself.',
+        'Fishing: oceans, lakes and rivers feed communities worldwide; overfishing and pollution threaten them.',
+        'Climate: greenhouse gas emissions cause droughts, floods, rising seas and extreme heat and cold; reforestation can restore rainfall.',
+        'Water quality: conservation reduces water-borne disease and healthcare costs, supports fishing and tourism, and protects aquatic ecosystems.',
+        'Air quality: cleaner air reduces lung and circulatory disease, healthcare costs and erosion of buildings.',
+        'Biodiversity and wildlife: healthy ecosystems preserve food webs and energy flows and prevent extinction and human-animal conflict.',
+        'The planet: if we do not conserve, nature fights back with extreme weather that damages food, homes and lives.',
+        'Human health: destroyed habitats let infectious diseases jump from animals to people and eliminate species that could yield medicines.'
+      ] },
+      { type: 'p', text: 'For a company, the environment is the “E” in ESG: the resources it uses, the emissions, effluents and waste it produces, and the climate and nature-related risks it faces. Environmental performance increasingly affects licences, financing costs, customer choices and investor decisions.' }
+    ]
+  },
+  {
+    id: 'esg-13-t02', title: 'India’s constitutional and institutional framework for the environment',
+    key: 'India’s environmental governance began after the 1972 Stockholm Conference, led to the Ministry of Environment and Forests (1985, now MoEFCC) and the 42nd Amendment’s Articles 48A and 51A(g); the Central Pollution Control Board (1974) enforces the Water and Air Acts and advises under the Environment (Protection) Act, and the Supreme Court reads a right to a clean environment into Article 21.',
+    body: [
+      { type: 'p', text: 'Environmental law in India reflects the Constitution and India’s international obligations. Its origins lie in the 1972 Stockholm Declaration, after which the government set up a National Council for Environmental Policy and Planning in the Department of Science and Technology; this evolved into the Ministry of Environment and Forests in 1985 (renamed the Ministry of Environment, Forest and Climate Change in 2014). The Constitution (Forty-second Amendment) Act, 1976 added Article 48A (the State shall endeavour to protect and improve the environment and safeguard forests and wildlife) and Article 51A(g) (the duty of every citizen to protect and improve the natural environment and have compassion for living creatures).' },
+      { type: 'list', items: [
+        'MoEFCC: the nodal agency for planning, promoting, coordinating and overseeing environmental and forestry programmes, and India’s focal point for the UN Environment Programme. Its work covers conservation and survey of flora, fauna, forests and wildlife, pollution control, afforestation and environmental protection, using surveys, impact assessment, regeneration programmes, research, training and awareness.',
+        'Central Pollution Control Board: a statutory body constituted in September 1974 under the Water (Prevention and Control of Pollution) Act, 1974, later given powers under the Air (Prevention and Control of Pollution) Act, 1981, and providing technical services to the Ministry under the Environment (Protection) Act, 1986. Its functions are to promote cleanliness of streams and wells by preventing and abating water pollution, and to improve air quality. State Pollution Control Boards do the same at state level.'
+      ] },
+      { type: 'p', text: 'Environmental safeguards are policies meant to monitor the environmental risks of development, define measures to manage them, and prevent excessive burdens on people and the environment. They address biodiversity conservation, natural resource management and pollution abatement by integrating environmental concerns into decisions.' },
+      { type: 'caselaw', text: 'The Supreme Court held that the precautionary principle and the polluter pays principle are part of Indian environmental law and that sustainable development is the balancing concept between ecology and development.', ref: 'cl-01' },
+      { type: 'caselaw', text: 'The Supreme Court recognised a right against the adverse effects of climate change, flowing from Articles 14 and 21, while balancing protection of the great Indian bustard with India’s renewable energy commitments.', ref: 'cl-02' }
+    ]
+  },
+  {
+    id: 'esg-13-t03', title: 'Environmental policies and laws in India',
+    key: 'India’s environmental regime rests on five core laws (the Environment (Protection) Act 1986, Forest (Conservation) Act 1980, Wild Life (Protection) Act 1972, Water Act 1974 and Air Act 1981), supported by national policies from the National Water Policy 1987 to the National Environment Policy 2006, waste management rules, the National Action Plan on Climate Change (2008) and the National Green Tribunal (2010).',
+    body: [
+      { type: 'h', text: 'Key environmental policies' },
+      { type: 'list', items: [
+        'National Water Policy, 1987: planning, development and optimum use of water resources.',
+        'National Forest Policy, 1988: ecological balance and the interests of tribal and forest-dependent people.',
+        'National Conservation Strategy and Policy Statement on Environment and Development, 1992: regulating use of natural resources through community participation and traditional knowledge.',
+        'Policy Statement for Abatement of Pollution, 1992: stronger compliance and enforcement through the CPCB and SPCBs.',
+        'National Population Policy, 2000: a stable population by 2045.',
+        'National Environment Policy, 2006: sustainable development by mainstreaming environmental considerations.',
+        'National Agroforestry Policy, 2014: combining trees with agriculture.'
+      ] },
+      { type: 'h', text: 'Core laws' },
+      { type: 'list', items: [
+        'Environment (Protection) Act, 1986: an umbrella law empowering the Centre to set standards, regulate industries and issue directions; the EIA Notification, 2006 under it requires prior environmental clearance for listed projects.',
+        'Forest (Conservation) Act, 1980: since the 2023 amendment renamed the Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980.',
+        'Wild Life (Protection) Act, 1972 (amended 2022).',
+        'Water (Prevention and Control of Pollution) Act, 1974 and Air (Prevention and Control of Pollution) Act, 1981.'
+      ] },
+      { type: 'p', text: 'Under the Jan Vishwas (Amendment of Provisions) Act, 2023 and the Water (Prevention and Control of Pollution) Amendment Act, 2024, many minor offences under these laws were decriminalised and replaced by monetary penalties imposed by adjudicating officers, while serious violations still attract prosecution.' },
+      { type: 'h', text: 'Waste rules and climate institutions' },
+      { type: 'list', items: [
+        'Waste rules: Hazardous and Other Wastes Rules, 2016; Plastic Waste Management Rules (the 2021 amendment banned identified single-use plastics from 1 July 2022, with extended producer responsibility); E-Waste (Management) Rules (the module cites the 2016 rules, replaced by the 2022 rules from 1 April 2023); Battery Waste Management Rules, 2022.',
+        'National Action Plan on Climate Change (2008), with national missions on solar, energy efficiency, sustainable habitat, water, Himalayas, green India, agriculture and strategic knowledge; MoEFCC’s Climate Change Division is the nodal unit for it and for international negotiations.',
+        'National Green Tribunal (2010): a specialised body for speedy disposal of environmental cases, increasingly central to holding industry to account.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-13-t04', title: 'India’s climate commitments: NDCs, Panchamrit and net zero 2070',
+    key: 'India’s 2015 NDC targeted 40% non-fossil power capacity and a 33–35% cut in emissions intensity by 2030; after the COP26 “Panchamrit” the 2022 update raised these to 50% non-fossil capacity and a 45% intensity cut by 2030, with net zero by 2070 and a long-term low-emission strategy filed at COP27; climate-linked extreme weather costs India tens of billions of dollars a year.',
+    body: [
+      { type: 'p', text: 'In 2015 India’s Nationally Determined Contribution under the Paris Agreement set two main targets for 2030: 40% of cumulative installed electricity capacity from non-fossil sources, and a 33–35% reduction in the emissions intensity of GDP from 2005 levels.' },
+      { type: 'h', text: 'Panchamrit (COP26, Glasgow, 2021)' },
+      { type: 'list', items: [
+        'non-fossil energy capacity of 500 GW by 2030;',
+        'meeting 50% of energy requirements from renewable sources by 2030;',
+        'reducing total projected carbon emissions by one billion tonnes between 2021 and 2030;',
+        'reducing the carbon intensity of the economy by more than 45% by 2030;',
+        'net zero by 2070.'
+      ] },
+      { type: 'p', text: 'India’s updated NDC of August 2022 formally committed to a 45% reduction in emissions intensity from 2005 levels and about 50% of cumulative installed power capacity from non-fossil sources by 2030 (the “50% of energy requirements” in the Panchamrit was translated into installed capacity), with the LiFE (Lifestyle for Environment) movement. India reported crossing 50% non-fossil installed capacity in 2025, well ahead of 2030, although coal still supplies most of the electricity actually generated. Domestic schemes such as PM-UJJWALA (clean cooking gas), PM-KUSUM (solar pumps) and UJALA (LED bulbs), and the international “One Sun, One World, One Grid” initiative, support these goals.' },
+      { type: 'p', text: 'At COP27 (2022) India submitted its Long-Term Low Emission Development Strategy, including rapid expansion of green hydrogen, a threefold increase in nuclear capacity by 2032 and 20% ethanol blending in petrol by 2025 (a target India reached in 2025), joining fewer than 60 parties that had done so.' },
+      { type: 'p', text: 'The stakes are high: the World Meteorological Organization estimated that India suffered average annual losses of about US$87 billion from climate-induced extreme weather such as heatwaves, cyclones and floods; climate change has made Indian heatwaves about 30 times more likely; and HSBC has ranked India the country most vulnerable to climate change. These losses harm GDP and worsen food and water insecurity and health risks.' }
+    ]
+  },
+  {
+    id: 'esg-13-t05', title: 'Environmental permits and the colour categorisation of industries',
+    key: 'Since March 2016 industries are classified by a Pollution Index into Red (60 and above), Orange (41–59), Green (21–40) and White (up to 20); White industries only notify the State Pollution Control Board, while others need consent to establish and consent to operate under the Water and Air Acts, increasingly through combined, online applications.',
+    body: [
+      { type: 'p', text: 'From 5 March 2016 the MoEFCC adopted a new classification of industries based on a Pollution Index (PI) score reflecting emissions to air, effluents, hazardous waste generated and resource consumption. A business may need several permits depending on its activity and size.' },
+      { type: 'list', items: [
+        'Red (PI 60 and above): for example asbestos, nuclear power, ship-breaking, oil and gas extraction.',
+        'Orange (PI 41–59): for example food processing, printing ink manufacture, paint blending, pharmaceutical formulations.',
+        'Green (PI 21–40): 63 sectors, for example sawmills, tyre retreading, polythene and plastic products.',
+        'White (PI up to 20): practically non-polluting, such as solar photovoltaic power, wind power and mini-hydel plants under 25 MW; no consent is needed, only intimation to the SPCB. No Red category industry is ordinarily permitted in ecologically fragile or protected areas.'
+      ] },
+      { type: 'p', text: 'India has an integrated permit system: a combined consent application to the SPCB covers the consent to establish (before construction) and the consent to operate (before production) under the Water Act, the Air Act and the Hazardous and Other Wastes Rules, 2016. Consents are renewed periodically, with longer validity for less polluting categories. Large and listed projects may also need prior environmental clearance under the EIA Notification, 2006, and forest clearance if forest land is used. Producers under the e-waste rules register on a single, centralised CPCB portal for extended producer responsibility, rather than with each state board.' },
+      { type: 'example', text: 'A company plans a pharmaceutical formulation unit (Orange category). Before construction it applies online to the State Pollution Control Board for a consent to establish under the Water and Air Acts, with details of effluent treatment and stack emissions. After installing the treatment plant, and before starting production, it obtains a consent to operate, along with authorisation for hazardous waste. Its company secretary tracks renewal dates, conditions and returns in a compliance calendar, because operating without valid consent invites closure directions and penalties.' }
+    ]
+  },
+  {
+    id: 'esg-13-t06', title: 'Environmental impacts and how to model them: IPAT and the Kaya identity',
+    key: 'Environmental impacts are changes to the natural or built environment caused by an activity, affecting air, land, water and living beings, often with health and economic costs that markets ignore; the IPAT equation (impact = population × affluence × technology) and the Kaya identity for carbon emissions show that technology terms such as material, energy and carbon intensity offer the best route to sustainability.',
+    body: [
+      { type: 'p', text: 'Environmental impacts are changes in the natural or built environment resulting directly from an activity that can harm air, land, water, fish, wildlife or people. Pollution, contamination or destruction may have short- or long-term effects, and most adverse impacts are linked to public health and quality of life. Stricter regulation has reduced some pollutants, such as carbon monoxide and fine particulates.' },
+      { type: 'list', items: [
+        'Mass transit: air pollution and greenhouse gases from energy use, noise and vibration, water discharges, waste, and hazardous materials such as lead paint, mercury, PCBs and asbestos.',
+        'Fossil fuels: real costs to society in lost work days and healthcare, acid-rain damage to infrastructure, declining forests and fisheries, and climate change. These externalities are hard to price and investors rarely include them in decisions.',
+        'Synthetic chemicals: their surge since the Second World War has been linked to rising cancers and other diseases.',
+        'Shipping: discharges and spills of oil, chemicals and sewage, addressed by international treaties and industry practice.'
+      ] },
+      { type: 'h', text: 'The IPAT equation' },
+      { type: 'p', text: 'Proposed by Commoner, Ehrlich and Holdren and now the “master equation” of industrial ecology: I = P × A × T, where I is environmental impact, P population, A affluence (GDP per person) and T technology (impact per unit of GDP). Expanding T gives I = P × A × M × D × H, where M is materials intensity (material per unit of GDP), D the dissipation factor (pollution per unit of material) and H the hazard factor (impact per unit of pollution).' },
+      { type: 'h', text: 'The Kaya identity' },
+      { type: 'p', text: 'For energy-related carbon emissions: C = P × (GDP/P) × (E/GDP) × (C/E), where C is emissions, E energy, E/GDP energy intensity and C/E the carbon intensity of energy. Both equations are conceptual rather than precise, but they show where action must come from: population and affluence keep rising, so sustainability depends on cutting materials intensity (M), energy intensity (E/GDP) and carbon intensity (C/E), the central tenet of industrial ecology.' },
+      { type: 'example', text: 'Suppose a country’s GDP doubles while its population is stable. To keep emissions flat, the product of energy intensity and carbon intensity must halve: for instance, energy efficiency could cut energy per unit of GDP by 30% and renewables could cut carbon per unit of energy by about 29% (0.7 × 0.71 ≈ 0.5). The same arithmetic applies to a company’s emissions as its output grows.' }
+    ]
+  },
+  {
+    id: 'esg-13-t07', title: 'Environmental impacts in Indian business, and companies leading the way',
+    key: 'Energy industries cause about 56% of India’s emissions, more than half of India’s GDP may be exposed to physical climate risks by 2050, and most of 586 companies Crisil assessed were weak or average on ESG; leaders such as Infosys (carbon neutral since 2020), Marico (water positive, net zero targets) and Dr. Reddy’s (SBTi targets, water positive) show what ambition looks like.',
+    body: [
+      { type: 'p', text: 'Industrialisation has brought opportunities, but also rising temperatures, natural disasters, extreme weather, biodiversity loss, disease transmission and inequality. By sector, energy industries account for about 56% of India’s emissions, followed by manufacturing and construction, with transport at about 13%. S&P Global estimated that over 52% of India’s GDP could be exposed to physical risks such as wildfire, flood, sea-level rise or storms by 2050.' },
+      { type: 'p', text: 'Of 586 companies in Crisil’s assessment, only about one-fifth published a detailed sustainability report in fiscal 2021. FMCG and hotels disclosed well; auto, lending and cement showed promise (half the cement companies disclosed clinker ratios; two-thirds of auto companies had EVs). Three in five textile companies disclosed use of recycled or sustainable materials, but only one used the Higg Index; all REITs disclosed green building certifications. Only 20% reached “strong” or “leadership”; 80% (464 companies) were “weak”, “below average” or “adequate”.' },
+      { type: 'casestudy', text: 'Infosys began climate action in 2008, became carbon neutral in 2020, 30 years ahead of the Paris timeline, and targets a 75% cut in absolute Scope 1 and 2 emissions, a 30% cut in Scope 3, 100% water recycling and zero waste to landfill by 2030.', ref: 'cs-01' },
+      { type: 'casestudy', text: 'Marico’s “Jalashay” programme created water conservation capacity of 263 crore litres, over three times its own consumption, and its ESG 2.0 framework targets fully recyclable, reusable or compostable packaging by FY25 and net zero operations in India by 2030.', ref: 'cs-02' },
+      { type: 'casestudy', text: 'Dr. Reddy’s set six ESG goals in 2010, was the first Indian pharma company to join the Science Based Targets initiative, and targets 100% renewable power and carbon neutrality in Scope 1 and 2 by 2030, and water positivity by 2025.', ref: 'cs-03' }
+    ]
+  },
+  {
+    id: 'esg-13-t08', title: 'Cutting impacts in heavy and resource-intensive sectors: UltraTech, Mindtree and Welspun, and the environmental policy',
+    key: 'In hard-to-abate and water-intensive sectors, companies cut impacts through renewables, waste-heat recovery and blended products (UltraTech: SBTi target and 3.8 times water positive), zero-discharge campuses and the 3Rs (Mindtree), and recycled inputs and treated sewage for process water (Welspun); a board-approved environmental policy anchors such programmes.',
+    body: [
+      { type: 'casestudy', text: 'UltraTech Cement committed to net zero concrete by 2050 and an SBTi target to cut Scope 1 CO₂ intensity 27% by 2032 from 2017, uses waste-heat recovery, solar, wind and blended cement, is 3.8 times water positive, and integrated ESG into its supply chain through Project Sahyog.', ref: 'cs-04' },
+      { type: 'casestudy', text: 'Mindtree runs zero-discharge campuses, a 3R water strategy, rainwater harvesting and scientific recycling of waste, and targeted carbon neutrality through 100% renewable energy by 2030.', ref: 'cs-05' },
+      { type: 'casestudy', text: 'Welspun, whose textile plants are in water-starved zones, replaced virgin raw materials with recycled ones, reports Scope 1 and 2 emissions, began Scope 3 measurement, and built a 30 MLD sewage treatment plant at Anjar to supply its process water.', ref: 'cs-06' },
+      { type: 'p', text: 'Such programmes work best when anchored in a board-approved environmental policy, which BRSR Principle 6 (“Businesses should respect and make efforts to protect and restore the environment”) asks listed companies to disclose, together with energy, emissions, water and waste data.' },
+      { type: 'draft', title: 'Environmental Policy (board-approved)', lines: [
+        '^{{ABC LIMITED}}',
+        '^ENVIRONMENTAL POLICY',
+        '^(Approved by the Board of Directors on {{10 February 2026}})',
+        '1. Commitment',
+        '{{ABC Limited}} is committed to [[conducting its business in a manner that protects the environment, prevents pollution and conserves natural resources]], and to complying with all applicable environmental laws, consents and conditions.',
+        '2. Objectives',
+        'The Company shall [[reduce its greenhouse gas emissions intensity by {{40}}% by {{2030}} from the FY {{2022-23}} baseline]], increase the share of renewable energy to {{60}}%, [[become water positive at all manufacturing sites]] and achieve zero waste to landfill by {{2028}}.',
+        '3. Approach',
+        'The Company shall [[assess environmental risks and impacts of new projects before approval]], adopt cleaner technologies and energy-efficient practices, and [[apply the principles of reduce, reuse and recycle to materials, water and waste]].',
+        '4. Value chain',
+        'The Company shall [[require its suppliers and contractors to meet environmental standards consistent with this Policy]] and support them in improving performance.',
+        '5. Responsibility',
+        'The {{Sustainability Committee}} of the Board shall [[oversee implementation of this Policy and review performance against targets every quarter]]. The {{Chief Sustainability Officer}} shall be responsible for day-to-day implementation.',
+        '6. Disclosure and review',
+        'The Company shall [[disclose its environmental performance in its Business Responsibility and Sustainability Report]], and the Board shall review this Policy at least once every {{two}} years.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-13-t09', title: 'Energy: its role in development and its classification',
+    key: 'Energy is the enabler of development and a basic need, and lack of clean, reliable energy is a major barrier to well-being; energy is classified as primary or secondary, commercial or non-commercial, and renewable or non-renewable, and SDG 7 commits the world to affordable, reliable, sustainable and modern energy for all.',
+    body: [
+      { type: 'p', text: 'Human evolution rests on the use of energy, from fire and animal power to electricity and cleaner fuels. Energy serves cooking, heating, cooling, lighting, mobility, appliances, communications and machinery in every sector. Lack of reliable, clean energy is a major barrier to human well-being, and for developing countries the energy sector needs huge investment to meet ever-rising demand.' },
+      { type: 'list', items: [
+        'Primary energy: found or stored in nature, such as coal, oil, natural gas and biomass, plus nuclear, geothermal and gravitational potential energy. Secondary energy is derived from primary sources, such as electricity, petrol and steam.',
+        'Commercial energy: available in the market at a price, chiefly electricity, coal, lignite, refined petroleum and natural gas; the basis of modern industry, agriculture, transport and commerce.',
+        'Non-commercial (traditional) energy: not bought at a price, such as firewood, cattle dung and agricultural waste gathered in rural households, and solar, animal and wind power used directly; it is often ignored in energy accounting.',
+        'Renewable energy: from essentially inexhaustible sources such as wind, solar, geothermal, tidal and hydro, harnessed without harmful pollutants. Non-renewable energy: fossil fuels such as coal, oil and gas, which will deplete.'
+      ] },
+      { type: 'p', text: 'Concern over greenhouse gases has made renewable energy central to tackling both poverty and global warming. Sustainable Development Goal 7 seeks access to affordable, reliable, sustainable and modern energy for all, and commits to expanding infrastructure and upgrading technology in developing countries. In India, policy has aimed to raise generating capacity while reducing reliance on fossil fuels. Installed capacity is not the same as generation: plants go offline for maintenance, and solar and wind produce only when the sun shines and the wind blows.' }
+    ]
+  },
+  {
+    id: 'esg-13-t10', title: 'India’s energy scenario',
+    key: 'Coal still dominates India’s energy use (about 46% of energy consumed and over a billion tonnes in 2021–22, 69% of it for power), but renewables are the fastest-growing source, with solar growing about 31% a year; long-term scenarios see India’s energy use more than doubling by 2050, with renewables becoming the largest primary source in transition scenarios.',
+    body: [
+      { type: 'p', text: 'The module’s figures, from the Ministry of Statistics’ Energy Statistics, describe 2021–22 (provisional) and should be read as a snapshot.' },
+      { type: 'list', items: [
+        'Coal washeries: installed capacity of 152.31 million tonnes a year (37.18 coking, 115.13 non-coking) at 31 March 2022.',
+        'Refineries: 23 (19 public sector, 4 private and joint venture); capacity about 251 million tonnes a year; crude throughput rose 9% to about 242 million tonnes in 2021–22, and capacity utilisation rose from 88.76% to 96.99%. Public sector refineries hold over 60% of capacity.',
+        'Electricity capacity: up 4.68% to 4,82,232 MW in 2021–22. Renewable capacity (excluding large hydro) grew 16.4%, against 0.06% for thermal. Of renewable capacity, solar (including rooftop) was about 49%, wind about 37% and bio-power and waste-to-energy about 10%; solar grew about 31% in the year.',
+        'Consumption: coal about 1,028 million tonnes (up 13.4%); in energy terms coal was about 46% of total consumption; about 69% of coal went to electricity generation and about 6% to steel and washeries.',
+        'Petroleum products: about 204 million tonnes consumed, led by high-speed diesel and petrol; natural gas about 64 billion cubic metres, with fertilisers, city gas and power the main users.',
+        'Electricity consumption: about 12.96 lakh GWh, of which industry used about 41%, followed by domestic, agriculture and commercial users.'
+      ] },
+      { type: 'h', text: 'Looking to 2050 (bp Energy Outlook 2023)' },
+      { type: 'list', items: [
+        'GDP growth slows to about 4.7% a year in 2019–2050 from 7.4% over the previous 20 years; primary energy more than doubles, raising India’s share of world energy from about 7% to about 14%.',
+        'Coal’s share falls from about 45% to between 6% and 33%; natural gas rises from 5% to 7–11%.',
+        'Renewables grow 4–6% a year and become the largest primary source in the Accelerated and Net Zero scenarios; electricity generation rises four- to five-fold, with solar and wind supplying 57–95% of the growth (solar 1.3–2.2 TW, wind 0.3–1.2 TW).',
+        'Hydrogen demand grows four- to twelve-fold, with green hydrogen 47–80% of production.',
+        'Emissions rise about 85% by 2050 in New Momentum but fall 30% (Accelerated) or 77% (Net Zero).'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-13-t11', title: 'Energy conservation in Indian companies',
+    key: 'Leading companies cut energy use through efficiency projects, renewables, electrification and digital monitoring: Mahindra targets carbon neutrality by 2040 and doubled energy productivity at a plant; ITC meets over 41% of energy needs from renewables; HDFC Bank targets carbon neutrality by 2031–32; Godrej & Boyce aims to double energy productivity by 2030; TCS cut data-centre PUE and uses IoT energy management.',
+    body: [
+      { type: 'casestudy', text: 'The Mahindra Group targets carbon neutrality by 2040 through energy efficiency, renewables, electric mobility and offsets; Mahindra Heavy Engines doubled its energy productivity in four years, and twenty group companies committed to the Science Based Targets initiative.', ref: 'cs-07' },
+      { type: 'casestudy', text: 'ITC met 41.3% of its energy needs from biomass, wind and solar in 2020–21, aims for 50% renewable energy and 100% renewable grid electricity, and saved 190 TJ through energy conservation equipment.', ref: 'cs-08' },
+      { type: 'casestudy', text: 'HDFC Bank plans carbon neutrality by 2031–32, using LED lighting, switch rooms that cut branch electricity use by 14%, more efficient UPS systems, water purifiers and sensor taps.', ref: 'cs-09' },
+      { type: 'casestudy', text: 'Godrej & Boyce, whose energy conservation cell dates from 1980, aims to double energy productivity by 2030, invested ₹6.7 crore in efficiency projects saving over 21 lakh kWh a year, and earns 23% of revenue from “Good & Green” products.', ref: 'cs-10' },
+      { type: 'casestudy', text: 'TCS cut absolute energy use by 46.6% in a pandemic year, sourced 15.6% of electricity from renewables, reduced data-centre PUE from 2.4 to 1.77, and uses an IoT-based energy management system with AI and ML.', ref: 'cs-11' },
+      { type: 'p', text: 'Common measures include efficient lighting, air-conditioning, motors and compressed air; variable frequency drives; heat recovery; electrification of steam-heated equipment; process re-engineering; rooftop solar and renewable power purchase agreements; and real-time monitoring. Such projects often pay back quickly, so energy efficiency is the cheapest emission reduction available to most companies.' }
+    ]
+  },
+  {
+    id: 'esg-13-t12', title: 'Creating awareness on energy conservation: getting the message right and across',
+    key: 'Behaviour change could save up to 20% of US home energy use and 3.4–10.2 TWh a year in India by 2030; effective campaigns choose a narrative (saving money, environment or social duty) and make it targeted, relatable, actionable and well-toned, then spread it through strong visuals, early industry partners, a dedicated website, social media, data on impact and a credible messenger.',
+    body: [
+      { type: 'p', text: 'Supply uncertainty, high prices and climate targets make demand-side action vital. At the IEA’s 7th Global Conference on Energy Efficiency, ministers agreed that energy efficiency has a particularly important role when prices are high and volatile. Estimates suggest behavioural change could save up to 20% of home energy demand in the US and 3.4–10.2 TWh a year in India by 2030, and IEA modelling shows behaviour matters for net zero.' },
+      { type: 'h', text: 'Getting the message right' },
+      { type: 'p', text: 'Campaigns build their narrative around saving money (the US “save energy, save money” tips), the environment (linking climate change to the threatened polar bear), or social duty (being a good citizen, especially in crises such as the 1973 Danish crisis or recent shortages in Japan and Korea). Messages work best when they are:' },
+      { type: 'list', items: [
+        'Targeted: research the audience. India’s “Save energy, make country” campaign used children to influence adults; Egypt said “You are the solution. Don’t be too lazy to turn off an appliance”; Michigan used a crime-drama theme, “Avoid your energy drama”.',
+        'Relatable: people talk about saving money or the weather, not “energy efficiency”. Lithuania’s “Let’s live warmer” focused on comfort and quadrupled renovation applications in two years.',
+        'Actionable: people must know exactly what to do, as in Germany’s cross-society call to action with clear measures.',
+        'Well-toned: humour can go viral; serious emotion or urgency suits other moments. Test messages in advance.'
+      ] },
+      { type: 'h', text: 'Getting the message across' },
+      { type: 'list', items: [
+        'impactful, shareable visuals (Germany’s “80 million together for energy change”);',
+        'early engagement with industry and NGOs to leverage their resources (the Dutch “Flip the switch” campaign);',
+        'a dedicated website with a catchy name, easy to find and track;',
+        'social media alongside newspapers and radio (Japan used internet, SMS, email and phone);',
+        'baselines, surveys and focus groups to measure impact and improve future campaigns.'
+      ] },
+      { type: 'p', text: 'The messenger matters: a campaign’s impact depends on how far people trust the government or utility behind it, and it fails if citizens feel asked to solve someone else’s problem. Celebrities and influencers can help but carry credibility and reputational risks.' }
+    ]
+  },
+  {
+    id: 'esg-13-t13', title: 'Behavioural insights, nudges and crisis campaigns',
+    key: 'Information alone is not enough; real-time feedback (up to 15% savings), demand response, home energy reports comparing neighbours (about 2%), coordinated nudges (22% in a Swiss shower trial) and smart defaults (India’s 24°C AC default) change behaviour, and crisis campaigns such as Japan’s setsuden and Cape Town’s Day Zero achieved large, sometimes lasting, savings.',
+    body: [
+      { type: 'p', text: 'Simple, well-communicated advice such as the IEA and European Commission’s “Playing My Part” (turn down the thermostat) helps, but facts alone rarely change behaviour. Behavioural science, digital tools, nudges and incentives are needed.' },
+      { type: 'list', items: [
+        'Real-time information: South Africa’s “Power Alert” TV and internet messages during peak hours produced measurable savings; US real-time feedback can save up to 15%; UK homes with smart meters used 1.5% less gas and 2.2% less electricity; India’s dashboard shows energy, cost and emission savings by region.',
+        'Demand response by utilities: apps, SMS and email to cut use at peak times, as in California, Japan and France.',
+        'Home energy reports using social comparison: about 2.2% less electricity and up to 1.6% less gas; in Japan, 300,000 households receiving quarterly reports used about 2% less energy.',
+        'Coordinated nudges: a Swiss smart shower meter showing temperature, consumption and a polar bear animation cut energy and water use by 22% in 620 households.',
+        'Defaults: India mandated a 24°C default setting for new room air conditioners; most users leave it, saving significant energy.',
+        'Emotional appeals: public-health messages cut energy use 19% among families with children, though attention fades after some weeks.',
+        'One-stop information: Ireland’s “Reduce Your Use” and the UK’s “Simple Energy Advice” list all grants and incentives in one place.'
+      ] },
+      { type: 'h', text: 'Campaigns in a crisis' },
+      { type: 'p', text: 'When energy is in the news and saving brings immediate visible benefit, campaigns can ask more of people. After the March 2011 earthquake and tsunami, Japan’s “setsuden” (electricity saving) appeal and “Super Cool Biz” dress code produced savings that persisted for years; after an earthquake in March 2022, demand in the Kanto region fell 6.5% within a day. Cape Town’s 2018 “Day Zero” campaign used inclusive messaging and a public water map comparing neighbours’ use to avert a shut-off. New Zealand saved 3.6–6.9% of electricity in a 2008 drought; Korea cut demand 2% in a 2011 heatwave; Australia’s Powershop paid smart-meter volunteers to curb use before extreme weather.' },
+      { type: 'example', text: 'A company running ten offices wants to cut electricity use. It installs sub-meters and shows each floor’s live consumption on screens; sets air-conditioning defaults at 24°C; sends a monthly report ranking floors against each other; and runs a “switch off at six” campaign led by a respected senior manager. Within six months consumption falls by about 12%, and the savings are reported in the BRSR.' }
+    ]
+  },
+  {
+    id: 'esg-13-t14', title: 'The Energy Conservation Act, 2001 and the 2022 amendment',
+    key: 'The Energy Conservation Act, 2001 lets government set energy standards and mandatory labels for appliances, ban non-compliant products, set norms for energy-intensive designated consumers, prescribe building codes and create conservation funds, implemented by the Bureau of Energy Efficiency; the 2022 amendment added a carbon credit trading scheme, mandatory non-fossil energy shares and the Energy Conservation and Sustainable Building Code.',
+    body: [
+      { type: 'p', text: 'The Energy Conservation Act, 2001 provides the legal framework for energy efficiency in India; it was strengthened in 2010. Its objectives include a framework for national energy conservation policy, guidance to government, industry and consumers, measurement and monitoring of efficiency through the Bureau of Energy Efficiency, support from multilateral and private organisations, and a culture of efficiency through awareness and demand for efficient products.' },
+      { type: 'h', text: 'Main features' },
+      { type: 'list', items: [
+        'energy consumption standards for notified appliances and equipment;',
+        'mandatory display of energy labels (the familiar star ratings);',
+        'prohibition of manufacture, sale and import of equipment that does not meet the standards;',
+        'designated consumers (energy-intensive industries and establishments) must appoint energy managers, follow energy consumption norms, conduct energy audits and report, and are informed of conservation measures;',
+        'energy conservation building codes for new commercial buildings above a threshold load, adaptable by states to local conditions;',
+        'Central and State Energy Conservation Funds for promotion, awareness and research.'
+      ] },
+      { type: 'h', text: 'The Energy Conservation (Amendment) Act, 2022' },
+      { type: 'list', items: [
+        'Carbon credit trading scheme: the Centre may specify a scheme for trading carbon credit certificates; registered entities that beat their targets earn certificates, and others may buy voluntarily. The Carbon Credit Trading Scheme, 2023 was notified in June 2023, and emission-intensity targets for the first energy-intensive sectors followed in 2025.',
+        'Minimum use of non-fossil energy: designated consumers in industry, transport and commercial buildings may be required to meet a minimum share of non-fossil energy or feedstock (such as green hydrogen or biomass), with a penalty of up to ₹10 lakh for each failure plus up to twice the price of each tonne of oil equivalent consumed above the norm.',
+        'Energy Conservation and Sustainable Building Code: replaces the earlier code, adding renewable energy and green building requirements; it applies to buildings with a connected load of 100 kW or more (or contract demand of 120 kVA) and may cover large residential buildings.',
+        'Support for renewable energy and the National Green Hydrogen Mission, and stronger penalties for non-compliance.'
+      ] },
+      { type: 'section', act: 'Energy Conservation Act, 2001', sec: '14', name: 'Carbon credit trading scheme (clause inserted by the 2022 amendment)', text: 'The Central Government may, in consultation with the Bureau, specify the carbon credit trading scheme and issue carbon credit certificates to registered entities compliant with the scheme; any person may purchase such certificates on a voluntary basis.' }
+    ]
+  },
+  {
+    id: 'esg-13-t15', title: 'The Bureau of Energy Efficiency',
+    key: 'The Bureau of Energy Efficiency, set up on 1 March 2002 under the Energy Conservation Act by merging the Energy Management Centre, aims to reduce India’s energy intensity through self-regulation and market mechanisms: it recommends norms, energy savings certificates, standards and labels, designates consumers, promotes ESCOs and financing, raises awareness and requires DISCOMs to conduct quarterly energy accounting and annual energy audits.',
+    body: [
+      { type: 'p', text: 'The BEE is a statutory body under the Energy Conservation Act, 2001, established on 1 March 2002 by merging the Energy Management Centre, a society under the Ministry of Power. It develops policies emphasising self-regulation and market principles, aiming to cut the energy intensity of the economy through accelerated and sustained adoption of efficiency in industry, commercial buildings, homes and transport.' },
+      { type: 'h', text: 'Objectives' },
+      { type: 'list', items: [
+        'leadership and policy support for national efficiency programmes;',
+        'guidance to stakeholders and awareness campaigns;',
+        'frameworks to monitor, verify and measure efficiency at sector and national levels;',
+        'support from government, private and multilateral partners;',
+        'demonstrating delivery mechanisms through public-private partnerships and innovative financing;',
+        'implementing the Act’s standards, labels and building codes.'
+      ] },
+      { type: 'h', text: 'Powers and functions' },
+      { type: 'list', items: [
+        'recommending process norms and energy consumption standards for notification;',
+        'recommending energy savings certificates, the tradable instrument under the Perform, Achieve and Trade (PAT) scheme for designated consumers;',
+        'developing standards and labels for appliances;',
+        'listing designated consumers who must meet norms and report;',
+        'promotional activities with central and state agencies, capacity building and training;',
+        'developing energy service companies (ESCOs);',
+        'market transformation through demand aggregation and bulk procurement (as with LED bulbs under UJALA);',
+        'awareness through information clearing houses, workshops and education;',
+        'promoting innovative financing such as performance contracting and green finance.'
+      ] },
+      { type: 'h', text: 'Energy accounting and audit of DISCOMs' },
+      { type: 'regulation', act: 'BEE (Manner and Intervals for Conduct of Energy Audit in Electricity Distribution Companies) Regulations, 2021', sec: '', name: 'Energy accounting and audit of DISCOMs', text: 'Notified on 6 October 2021 (amended 28 October 2022), the regulations require electricity distribution companies to carry out quarterly energy accounting through a certified energy manager, covering all inflows (including renewable generation and open access) and consumption at consumer, transformer, feeder and system level, reported within 60 days of each quarter, and an annual energy audit by an independent accredited energy auditor, reported within four months of the end of the financial year, with prioritised action plans to reduce losses and pilferage.' }
+    ]
+  },
+  {
+    id: 'esg-13-t16', title: 'Way forward: India’s energy transition, carbon sinks, adaptation and green finance',
+    key: 'India must plan its transition from coal (whose plants and mines are under-used and highly polluting) to renewables, expand forest carbon sinks beyond the slow rise in cover, fund and monitor adaptation (especially in agriculture), and scale climate finance through sovereign green bonds, budget allocations, the Green Hydrogen Mission, battery storage, GOBARdhan and the Green Credit Programme.',
+    body: [
+      { type: 'h', text: 'Energy transition' },
+      { type: 'p', text: 'Coal plant utilisation is falling, and Global Energy Monitor found coal mines operating at two-thirds of capacity, yet India auctioned 141 new coal blocks, some in ecologically fragile and tribal areas. Indian coal is high-ash and inefficient, and new mines risk becoming stranded assets. A 2022 IISD–CEEW study found fossil fuel subsidies in 2021 were about nine times those for renewables and EVs. India’s pledges are based on installed capacity, while coal still dominates actual generation; a costed, time-bound plan to phase out old plants and limit new coal would also strengthen India’s case for international finance such as a Just Energy Transition Partnership. At COP27 India proposed a phase-down of all fossil fuels, not just coal, which was not adopted. Schemes such as FAME and the e-Amrit portal support EVs, but EVs cut emissions only as the grid gets cleaner.' },
+      { type: 'h', text: 'Carbon sinks' },
+      { type: 'p', text: 'Forest and tree cover rose only from 24.16% of land in 2015 to 24.62% in 2021, despite the Green India Mission, green highways and riverside plantations. India has pledged to restore 26 million hectares of degraded land (Bonn Challenge) and create an additional sink of 2.5–3 billion tonnes of CO₂ equivalent by 2030, yet the Green India Mission budget fell from ₹246 crore (2020–21) to ₹235 crore (2021–22).' },
+      { type: 'h', text: 'Adaptation' },
+      { type: 'p', text: 'The National Adaptation Fund for Climate Change, set up in 2015–16 with about ₹350 crore, lacks public information on progress and impact. About 60% of Indians depend on agriculture, which also produces about 14% of India’s emissions; farmers need skills and financial security to shift to agro-ecology, crop diversification, organic inputs and efficient water use.' },
+      { type: 'h', text: 'Climate investment' },
+      { type: 'list', items: [
+        'Sovereign green bonds were announced in the 2022–23 Budget and first issued in early 2023.',
+        'The MoEFCC’s 2023–24 allocation was ₹3,079 crore, 24% above the 2022–23 revised estimate (₹2,934 crore revenue, ₹145 crore capital).',
+        'Budget 2023–24: ₹35,000 crore for energy transition and net zero; ₹20,700 crore for evacuating renewable power from Ladakh; the National Green Hydrogen Mission (₹19,744 crore; 5 million tonnes a year by 2030); 4,000 MWh of battery storage with viability gap funding; GOBARdhan with 500 waste-to-wealth plants and a 5% compressed biogas mandate; customs relief for lithium-ion cell machinery; PM-PRANAM for alternative fertilisers; 10,000 bio-input resource centres for natural farming; MISHTI for mangroves; Amrit Dharohar for wetlands; and mechanical de-sludging of septic tanks and sewers.',
+        'Green Credit Programme under the Environment (Protection) Act (rules notified in October 2023) to reward voluntary actions such as tree plantation and water conservation by individuals, companies and local bodies.'
+      ] }
+    ]
+  }
+];
+LEARN.esg['esg-13'].cases = {
+  'cl-01': { title: 'Vellore Citizens’ Welfare Forum v. Union of India', citation: '(1996) 5 SCC 647', text: 'Tanneries in Tamil Nadu were discharging untreated effluent into the Palar river and agricultural land, polluting the main drinking water source of the area. A public interest petition sought relief.\n\nThe Supreme Court held that the precautionary principle and the polluter pays principle are part of the environmental law of India, flowing from Articles 21, 47, 48A and 51A(g) and from statutes such as the Water, Air and Environment (Protection) Acts. Under the precautionary principle, the State must anticipate and prevent environmental degradation, lack of scientific certainty is no reason to postpone measures, and the burden is on the developer to show that its activity is benign. Under the polluter pays principle, the polluter is liable to compensate victims and to pay for restoring the damaged environment. The Court described sustainable development as the balancing concept between ecology and development, directed the Centre to set up an authority under the 1986 Act, and ordered tanneries to set up treatment plants or close.' },
+  'cl-02': { title: 'M.K. Ranjitsinh v. Union of India', citation: 'Supreme Court, decided 21 March 2024', text: 'In 2021 the Supreme Court had ordered that overhead power lines in a large area of Rajasthan and Gujarat be laid underground to protect the critically endangered great Indian bustard, which dies in collisions with power lines. The government sought modification because the restriction would hamper solar and wind projects essential to India’s climate commitments.\n\nThe three-judge bench modified the order and set up an expert committee to balance conservation with renewable energy. Importantly, it held that people have a right to be free from the adverse effects of climate change, recognised through Article 14 (equality, since climate change affects communities unequally) and Article 21 (life and personal liberty). It noted that India has no single climate law, but that this does not mean people lack a right against climate change. The case treats climate action, including renewable energy, as a constitutional concern.' },
+  'cs-01': { title: 'Infosys: climate action', citation: 'Case study (2021–22)', text: 'Infosys was ranked in Crisil’s ESG leaders for a second year and included in the Dow Jones Sustainability Index. It began its climate action journey in 2008 and became carbon neutral in 2020, 30 years ahead of the timeline in the Paris Agreement, through energy efficiency, renewable energy and high-quality offsets. By 2030 it aims to cut absolute Scope 1 and 2 emissions by 75% and Scope 3 emissions by 30%, recycle 100% of used water and send zero waste to landfill.' },
+  'cs-02': { title: 'Marico: water stewardship and packaging', citation: 'Case study (2021–22)', text: 'Marico has reduced lamination-based paper packaging, worked to eliminate single-use plastic, used recyclable packaging and conserved water. Its water stewardship programme “Jalashay” aims to replenish more water for communities than its operations consume each year; it had created 263 crore litres of water conservation capacity across India, more than three times the water used in its operations in FY22, with a target of 412 crore litres by FY25.\n\nIts ESG 2.0 framework phases out hazardous substances such as PVC, introduces at least 30% recycled post-consumer resin in packaging where applicable, and targets a 100% recyclable, reusable or compostable packaging portfolio by FY25. It set net zero targets for global operations by 2040 and for Indian operations by 2030.' },
+  'cs-03': { title: 'Dr. Reddy’s Laboratories: ESG goals', citation: 'Case study (2021–22)', text: 'Dr. Reddy’s set its first six ESG goals in 2010 for the following decade. By 2020 it fully met three (water consumption, waste reduction and eliminating hazardous waste to landfill) and partly met three (water neutrality, energy consumption and renewable energy). It became the first Indian pharmaceutical company, and the third in Asia, to join the Science Based Targets initiative, and was the only Indian pharma company on the Bloomberg Gender-Equality Index. Its 2030 goals include 100% renewable power, carbon neutrality in direct (Scope 1 and 2) emissions, a 12.5% cut in Scope 3 emissions, and becoming water positive by 2025.' },
+  'cs-04': { title: 'UltraTech Cement: decarbonising cement', citation: 'Case study (2021–22)', text: 'Cement is a major CO₂ emitter because clinker production releases CO₂ from limestone and burns fuel. UltraTech adds solar and wind capacity, maximises waste-heat recovery systems, and promotes blended cements to lower the clinker ratio.\n\nIt committed to net zero concrete by 2050 under the GCCA Climate Ambition 2050 and to a Science Based Target of cutting Scope 1 CO₂ intensity by 27% by 2032 from 2017 levels; it reported a 9.1% reduction against that target. Rainwater harvesting and recharge in mines, plants and colonies, and watershed projects in nearby communities, returned over 73 million cubic metres of water to nature in FY22, making it 3.8 times water positive. In 2019 it launched “Project Sahyog”, a sustainable supply chain programme that integrates ESG criteria into procurement.' },
+  'cs-05': { title: 'Mindtree: resource-efficient campuses', citation: 'Case study (2021–22)', text: 'Mindtree’s campuses are zero-discharge locations. Its “WOW” programme sends recyclable waste for scientific recycling, and its reduce-reuse-recycle strategy minimises freshwater use; rainwater harvesting and recharge pits at its Bengaluru campus cut purchases of private water by about 12,370 kilolitres in FY22. It committed to green new buildings, more electric vehicles and an efficient data command centre, and aimed for carbon neutrality using 100% renewable energy for internal operations by 2030, with a 30% cut in Scope 1 and 2 and a 20% cut in Scope 3 emissions by 2025. (Mindtree merged with Larsen & Toubro Infotech in November 2022 to form LTIMindtree.)' },
+  'cs-06': { title: 'Welspun Group: water and materials in textiles', citation: 'Case study (2021–22)', text: 'Welspun works to restore ecological balance in air, water and land. It reduces its energy and carbon footprint through efficiency, cleaner fuels and replacement of virgin raw materials with recycled ones, monitors and publicly reports Scope 1 and 2 emissions, and began calculating Scope 3 emissions to global standards. Its facilities are in water-starved regions and textile processing is highly water-intensive, so at Anjar, Gujarat it built a 30 MLD sewage treatment plant to treat municipal sewage and meet its process water needs instead of drawing on scarce fresh water.' },
+  'cs-07': { title: 'Mahindra Group: energy productivity and carbon neutrality', citation: 'Case study', text: 'The Mahindra Group committed to carbon neutrality by 2040, driven by energy efficiency, renewable energy, electric mobility and offsetting. Mahindra Heavy Engines became India’s first and the world’s third manufacturing unit to double its energy productivity (against a 2016 baseline), achieving it in four years by 2020. Mahindra & Mahindra deployed more than 100 energy efficiency projects in its auto business, and the energy used to produce a vehicle fell by about 67%. Twenty group companies committed to the Science Based Targets initiative. Group-wide measures include efficient lighting, air-conditioning, motors and appliances, process re-engineering, waste-heat recovery and energy-efficient construction.' },
+  'cs-08': { title: 'ITC: renewable energy and conservation', citation: 'Case study (2020–21)', text: 'Despite a growing manufacturing footprint, ITC met 41.3% of its energy requirement from renewable sources (biomass, wind and solar) in 2020–21, when its units consumed 22,369 TJ, about 6.2% less than the previous year because of the pandemic. It targets a 50% renewable share in its total energy mix and 100% of purchased grid electricity from renewables. Investment in conservation equipment saved 190 TJ, equivalent to 21,468 tonnes of Scope 1 and 2 emissions.\n\nMeasures included energy-efficient electric boilers, vapour absorption machines, optimised compressed air with intelligent flow controllers and zero air-loss traps, automated tube cleaning and dirt separators in HVAC chillers, replacement of cooling towers, chillers, compressors, motors, fans and pumps with efficient models, replacement of steam-heated equipment with efficient electric ones, LED lighting, and process improvements to cut specific energy consumption.' },
+  'cs-09': { title: 'HDFC Bank: energy and water in branches', citation: 'Case study', text: 'HDFC Bank plans to become carbon neutral by 2031–32, reducing emissions, energy and water use, scaling renewable energy, and developing an internal framework to measure its carbon footprint. In branches it uses three-star and above appliances with regular maintenance; replaced tube and CFL lights with LEDs (69% of branches); created switch rooms in 384 branches that cut air-conditioning running hours and settings, reducing electricity units by 14%; replaced UPS units with efficient devices, halving UPS capacity by about 750 kVA; replaced bottled water with purifiers; and installed sensor-based taps in offices.' },
+  'cs-10': { title: 'Godrej & Boyce: energy productivity', citation: 'Case study', text: 'Godrej & Boyce treats energy as a vital lever for a greener future, building an energy-efficient culture through operational efficiency, conservation and more renewables. Its energy work began as an energy conservation cell in 1980 and has grown to include green certification, carbon footprinting and sustainability reporting; its Vikhroli facility has maintained unity power factor for over two decades. It aims to double energy productivity by 2030 and to use 40% renewable energy in its manufacturing facilities, and about 23% of its revenue came from “Good & Green” products. In the reporting period it invested ₹6.7 crore in efficiency projects (HVAC, compressed air, pumps and motors, variable frequency drives and lighting), saving over 21 lakh kWh a year. (After the 2024 Godrej family realignment, Godrej & Boyce sits with the Godrej Enterprises Group.)' },
+  'cs-11': { title: 'Tata Consultancy Services: energy and data centres', citation: 'Case study', text: 'In a year of very low office occupancy, TCS reduced absolute energy use by 46.6% and absolute Scope 1 and 2 emissions by 48.8%; reductions were smaller than occupancy because some utilities had to keep running. Its specific emissions were 0.54 tCO₂e per full-time equivalent per year, 53% lower year on year. Renewable energy from rooftop solar and power purchase agreements supplied 45.5 million units, 15.6% of electricity.\n\nTCS achieved its target power utilisation efficiency (PUE) of 1.65 in 21 of 23 target data centres, extended the programme to 44 more, and cut weighted average PUE from 2.4 in 2017 to 1.77. It temporarily closed offshore development centres and hub rooms under its remote working model, and its IoT-based energy management system uses AI and machine learning to set a new consumption baseline and drive efficiency.' }
+};
+
+/* ───────────── Chapter 14 · Corporate Social Responsibility ───────────── */
+LEARN.esg['esg-14'] = [
+  {
+    id: 'esg-14-t01', title: 'Meaning and significance of CSR',
+    key: 'CSR (corporate citizenship or corporate responsibility) is the way a company integrates social, environmental and economic concerns into its values, strategy and operations transparently and accountably; views range from Friedman’s “the business of business is business” to Hopkins’ ethical treatment of stakeholders, and CSR supports business sustainability through lower costs, reputation, sales, productivity, talent, lighter regulation and access to capital.',
+    body: [
+      { type: 'p', text: 'Corporate social responsibility is also called corporate citizenship, corporate responsibility, corporate conscience, social performance or sustainable responsible business. It is generally understood as the way firms integrate social, environmental and economic concerns into their values, culture, decision-making, strategy and operations in a transparent and accountable manner, thereby establishing better practices, creating wealth and improving society. Business depends for its survival on the long-term prosperity of society.' },
+      { type: 'list', items: [
+        'Michael Hopkins: CSR is concerned with treating the stakeholders of a company ethically or in a responsible manner, that is, in a manner acceptable according to international norms.',
+        'Milton Friedman: “The business of business is business.” The only social responsibility of business is to maximise profits for shareholders within the law; a company that fails at this cannot be expected to assume other responsibilities.'
+      ] },
+      { type: 'p', text: 'India took a middle path. Since 1 April 2014, section 135 of the Companies Act, 2013 has required larger companies to spend on social causes, making India the first country to mandate CSR spending by law. CSR is board-driven: the board plans, approves, executes and monitors CSR on the recommendation of its CSR committee, and the government has no direct role in approving or implementing projects.' },
+      { type: 'h', text: 'Significance to business sustainability' },
+      { type: 'list', items: [
+        'reduction in operating costs (for example through energy and waste programmes);',
+        'a stronger brand image and reputation;',
+        'increased sales and customer loyalty;',
+        'higher productivity and quality;',
+        'attracting and retaining employees;',
+        'reduced regulatory oversight;',
+        'access to capital from investors who value responsible conduct.'
+      ] },
+      { type: 'p', text: 'Mandatory CSR spending is a narrow part of corporate responsibility. Responsible conduct in the core business (fair wages, safe plants, honest products, clean operations) matters more than any donation; CSR spending cannot make up for harm done in operations.' }
+    ]
+  },
+  {
+    id: 'esg-14-t02', title: 'Applicability of section 135',
+    key: 'Section 135 applies to every company (including holding and subsidiary companies and foreign companies with a branch or project office in India) with net worth of ₹500 crore or more, turnover of ₹1,000 crore or more, or net profit of ₹5 crore or more in the immediately preceding financial year, and to any company that has money in an Unspent CSR Account.',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '135(1)', name: 'Corporate social responsibility', text: 'Every company having net worth of rupees five hundred crore or more, or turnover of rupees one thousand crore or more, or a net profit of rupees five crore or more during the immediately preceding financial year shall constitute a Corporate Social Responsibility Committee of the Board consisting of three or more directors, out of which at least one director shall be an independent director. Where a company is not required to appoint an independent director under section 149(4), it shall have two or more directors in the Committee.' },
+      { type: 'list', items: [
+        'The thresholds are tested on the immediately preceding financial year; meeting any one of them is enough.',
+        'Rule 3(1) of the Companies (CSR Policy) Rules, 2014: every company, including its holding or subsidiary, and a foreign company under section 2(42) with a branch or project office in India, that meets a threshold must comply. A foreign company’s net worth, turnover and net profit are computed from the balance sheet and profit and loss account prepared under section 381(1)(a) and section 198.',
+        'A company with any amount in its Unspent CSR Account under section 135(6) must constitute a CSR committee and comply with section 135(2) to (6), even if it no longer meets the thresholds.',
+        'Holding and subsidiary companies are assessed separately on their own financials; a subsidiary’s obligation is not met by its parent’s spending.'
+      ] },
+      { type: 'p', text: 'Independent directors: section 149(4) requires every listed public company to have at least one-third independent directors, and Rule 4 of the Companies (Appointment and Qualification of Directors) Rules, 2014 requires at least two in public companies with paid-up capital of ₹10 crore or more, turnover of ₹100 crore or more, or aggregate outstanding loans, debentures and deposits exceeding ₹50 crore. Other companies need no independent director, which affects the CSR committee’s composition.' },
+      { type: 'example', text: 'A private company had turnover of ₹600 crore, net worth of ₹200 crore and net profit of ₹6 crore in 2025–26. Although it is below the turnover and net worth limits, its net profit exceeds ₹5 crore, so section 135 applies for 2026–27. Its obligation is 2% of its average net profit (computed under section 198) for 2023–24, 2024–25 and 2025–26.' }
+    ]
+  },
+  {
+    id: 'esg-14-t03', title: 'The CSR Committee and the board’s responsibilities',
+    key: 'Listed and other public companies needing independent directors have a CSR committee of three or more directors including an independent director; other public companies and private companies need two or more directors; a foreign company needs two persons; no committee is needed if the obligation is ₹50 lakh or less; the committee recommends the policy, spend and annual action plan and monitors them, while the board approves, discloses and ensures spending.',
+    body: [
+      { type: 'h', text: 'Composition' },
+      { type: 'list', items: [
+        'Listed companies: three or more directors, at least one independent.',
+        'Unlisted public companies: three or more directors with at least one independent; if no independent director is required, two or more directors.',
+        'Private companies: two or more directors, no independent director needed; a private company with only two directors constitutes its committee with those two.',
+        'Foreign companies: at least two persons, one being the person authorised under section 380(1)(d) to accept service on its behalf and the other nominated by the foreign company.',
+        'Where the amount to be spent does not exceed ₹50 lakh, no committee is required and the board discharges its functions (section 135(9)).'
+      ] },
+      { type: 'p', text: 'The board’s report under section 134(3) discloses the committee’s composition, and the website must show it.' },
+      { type: 'h', text: 'Functions of the CSR Committee' },
+      { type: 'list', items: [
+        'formulate and recommend the CSR policy to the board, indicating activities from Schedule VII;',
+        'recommend the amount of expenditure;',
+        'monitor the CSR policy from time to time;',
+        'formulate and recommend an annual action plan.'
+      ] },
+      { type: 'h', text: 'Responsibilities of the board' },
+      { type: 'list', items: [
+        'approve the CSR policy after considering the committee’s recommendations;',
+        'disclose its contents in the board’s report and place it on the website;',
+        'ensure the activities in the policy are undertaken;',
+        'ensure the company spends at least 2% of its average net profits of the three immediately preceding financial years;',
+        'satisfy itself that disbursed funds have been used as approved, with a certificate from the CFO (or person responsible for financial management);',
+        'if the amount is not spent, give reasons in the board’s report under section 134(3)(o) and transfer the unspent amount as section 135(5) and (6) require.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-14-t04', title: 'CSR policy and the annual action plan',
+    key: 'The CSR policy, recommended by the committee and approved by the board, sets out the Schedule VII activities the company will undertake; each year the committee recommends an annual action plan listing approved projects, how they will be executed, fund use and timelines, monitoring and reporting, and any need and impact assessment, which the board may alter during the year with reasonable justification.',
+    body: [
+      { type: 'p', text: 'Under section 135(3) and (4), the CSR committee formulates and recommends a policy indicating the activities to be undertaken in areas specified in Schedule VII, recommends the amount of expenditure, and monitors the policy; the board approves the policy, discloses its contents in the board’s report and on the website, and ensures the activities are undertaken. A company may spend only on activities in its approved policy: spending on a Schedule VII activity not covered by the policy needs the policy to be amended first.' },
+      { type: 'h', text: 'Annual action plan (Rule 5(2))' },
+      { type: 'list', items: [
+        'the list of CSR projects or programmes approved in Schedule VII areas;',
+        'the manner of execution (directly or through implementing agencies under rule 4(1));',
+        'the modalities of utilisation of funds and implementation schedules;',
+        'monitoring and reporting mechanisms;',
+        'details of need and impact assessment, if any.'
+      ] },
+      { type: 'p', text: 'The board may alter the plan at any time during the year on the committee’s recommendation with reasonable justification. In practice the CSR policy is a stable document (focus areas, geography, governance, implementation approach), while the action plan changes yearly with specific projects and budgets.' },
+      { type: 'draft', title: 'Board resolution approving the CSR policy and annual action plan', lines: [
+        '^CERTIFIED TRUE COPY OF THE RESOLUTION PASSED BY THE BOARD OF DIRECTORS OF {{ABC LIMITED}} AT ITS MEETING HELD ON {{12 MAY 2026}} AT {{MUMBAI}}',
+        '“RESOLVED THAT pursuant to section 135 of the Companies Act, 2013 read with the Companies (Corporate Social Responsibility Policy) Rules, 2014, and [[on the recommendation of the Corporate Social Responsibility Committee]], the Corporate Social Responsibility Policy of the Company, as placed before the Board, be and is hereby approved and adopted.',
+        'RESOLVED FURTHER THAT [[the Annual Action Plan for the financial year 2026-27]], providing for expenditure of ₹{{4,20,00,000}} (Rupees {{four crore twenty lakh}} only), being [[not less than two per cent of the average net profits of the Company for the three immediately preceding financial years]], on the projects set out in the Annexure, be and is hereby approved.',
+        'RESOLVED FURTHER THAT [[the projects shall be implemented through {{ABC Foundation}}, a company registered under section 8 of the Act holding CSR Registration Number {{CSR00012345}}]], and that [[administrative overheads shall not exceed five per cent of the total CSR expenditure for the year]].',
+        'RESOLVED FURTHER THAT [[the Chief Financial Officer shall certify that the funds disbursed have been utilised for the purposes and in the manner approved by the Board]].',
+        'RESOLVED FURTHER THAT [[the CSR Policy, the composition of the CSR Committee and the projects approved by the Board be placed on the website of the Company]], and that {{Ms. A. Rao}}, Company Secretary, be and is hereby authorised to do all acts necessary to give effect to this resolution.”',
+        '>For {{ABC Limited}}',
+        '>{{A. Rao}}',
+        '>Company Secretary (Membership No. {{A12345}})'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-14-t05', title: 'How much to spend: the 2% rule, overheads, surplus, set-off and capital assets',
+    key: 'The company must spend at least 2% of its average net profits (computed under section 198) of the three immediately preceding financial years, preferring local areas; administrative overheads are capped at 5% of CSR spend; surplus from CSR activities is not business profit; excess spending may be set off over the next three years by board resolution; and capital assets created must be held by an eligible entity, beneficiaries or a public authority.',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '135(5)', name: 'Spending on CSR', text: 'The board shall ensure that the company spends, in every financial year, at least two per cent of the average net profits of the company made during the three immediately preceding financial years (or, for a newer company, during the immediately preceding financial years), in pursuance of its CSR Policy. The company shall give preference to the local area and areas around it where it operates. If it fails to spend, the board shall give reasons in its report and, unless the unspent amount relates to an ongoing project, transfer it to a fund specified in Schedule VII within six months of the end of the financial year. Excess spending may be set off against the requirement in succeeding years as prescribed. “Net profit” is calculated under section 198 and excludes prescribed sums.' },
+      { type: 'list', items: [
+        'Net profit (Rule 2(1)(h)) is the profit under section 198, excluding profits of overseas branches and dividends received from other Indian companies that themselves comply with section 135.',
+        'Administrative overheads (general management and administration of CSR, not project costs) may not exceed 5% of total CSR expenditure for the year.',
+        'Surplus arising from CSR activities is not business profit; it must be ploughed back into the same project, transferred to the Unspent CSR Account, or transferred to a Schedule VII fund within six months of year-end.',
+        'Set-off: an amount spent in excess of the requirement may be set off over the three immediately succeeding financial years, if the board passes a resolution; surplus from CSR activities cannot be included in the set-off.',
+        'Capital assets created or acquired with CSR money must be held by a section 8 company, registered public trust or society with charitable objects and a CSR Registration Number; or by beneficiaries (self-help groups, collectives); or by a public authority. Assets created earlier had to be brought into line within 180 days (extendable by 90) of the 2021 amendment.'
+      ] },
+      { type: 'h', text: 'Three routes for spending' },
+      { type: 'list', items: [
+        'Activities route: the company undertakes Schedule VII projects itself or through implementing agencies.',
+        'Contribution to funds route: contributions to funds listed in Schedule VII, such as the PM CARES Fund or the Swachh Bharat Kosh.',
+        'Contributions to incubators and R&D projects and to research institutions under item (ix) of Schedule VII.'
+      ] },
+      { type: 'example', text: 'A company’s net profits under section 198 were ₹180 crore, ₹210 crore and ₹240 crore in the last three years; the average is ₹210 crore, so it must spend at least ₹4.2 crore. Last year it spent ₹50 lakh more than required, and its board resolved to carry this forward, so this year’s minimum is ₹3.7 crore. Its overheads may not exceed 5% of total CSR spending (about ₹18.5 lakh on ₹3.7 crore).' }
+    ]
+  },
+  {
+    id: 'esg-14-t06', title: 'Implementing CSR: eligible agencies, CSR-1 registration and monitoring',
+    key: 'A company may implement CSR itself or through a section 8 company, registered trust or society (with tax registrations, and a three-year track record if not set up by the company or government), a government-established entity, or a statutory body; since 1 April 2021 every implementing agency must register in Form CSR-1; companies may engage international organisations for design and evaluation, collaborate with others, and must monitor ongoing projects and certify fund use.',
+    body: [
+      { type: 'h', text: 'Implementing agencies (Rule 4(1))' },
+      { type: 'list', items: [
+        'a section 8 company, registered public trust or registered society, exempt under section 10(23C) or registered under section 12A and approved under section 80G of the Income-tax Act, 1961, established by the company alone or with other companies;',
+        'a section 8 company, registered trust or society established by the Central or a State Government;',
+        'a statutory body constituted under an Act of Parliament or a State legislature to undertake Schedule VII activities;',
+        'a section 8 company, registered public trust or society with those tax registrations and an established track record of at least three years in similar activities.'
+      ] },
+      { type: 'p', text: 'With the Income-tax Act, 2025 in force from 1 April 2026, the references to sections 10(23C), 12A and 80G of the 1961 Act should be read with the corresponding provisions of the new Act until the rules are updated.' },
+      { type: 'h', text: 'Registration (Rule 4(2))' },
+      { type: 'p', text: 'From 1 April 2021 every entity intending to undertake CSR activities must register with the Central Government by filing Form CSR-1 electronically with the Registrar, digitally verified by a practising chartered accountant, company secretary or cost accountant. The portal generates a unique CSR Registration Number. Projects approved before 1 April 2021 were not affected. Company secretaries in practice therefore have a professional role in verifying CSR-1.' },
+      { type: 'h', text: 'Other implementation rules' },
+      { type: 'list', items: [
+        'International organisations may be engaged to design, monitor and evaluate projects and to build the capacity of the company’s CSR staff (Rule 4(3)).',
+        'Companies may collaborate on projects, provided each CSR committee can report separately (Rule 4(4)).',
+        'The board must satisfy itself that funds were used as approved, and the CFO must certify this (Rule 4(5)).',
+        'For ongoing projects, the board monitors implementation against approved timelines and year-wise allocations and may modify the project within the permissible period (Rule 4(6)).'
+      ] },
+      { type: 'example', text: 'A company wants to fund a school-sanitation programme through an NGO set up in 2023. Because the NGO was not established by the company or government, it must have a three-year track record in similar work, the required tax registrations and a CSR Registration Number; an NGO set up in 2023 will not qualify until it completes three years. The company could instead route the project through its own section 8 foundation.' }
+    ]
+  },
+  {
+    id: 'esg-14-t07', title: 'Unspent CSR amounts, ongoing projects and penalties',
+    key: 'Money unspent on an ongoing project must go to an Unspent CSR Account in a scheduled bank within 30 days of year-end and be spent within three financial years, failing which it goes to a Schedule VII fund within 30 days; other unspent money goes to a Schedule VII fund within six months; default attracts a penalty on the company of twice the amount or ₹1 crore (whichever is less) and on each officer in default of one-tenth or ₹2 lakh (whichever is less).',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '135(6)', name: 'Unspent Corporate Social Responsibility Account', text: 'Any amount remaining unspent under sub-section (5) pursuant to an ongoing project shall be transferred by the company within thirty days from the end of the financial year to a special account opened for that year in a scheduled bank, called the Unspent Corporate Social Responsibility Account, and shall be spent within three financial years from the date of transfer, failing which it shall be transferred to a Fund specified in Schedule VII within thirty days from the completion of the third financial year.' },
+      { type: 'p', text: 'An ongoing project (Rule 2(1)(i)) is a multi-year project with a timeline of not more than three years, excluding the year of commencement, including one that was not originally ongoing but that the board, with reasonable justification, later extends beyond a year.' },
+      { type: 'list', items: [
+        'Unspent amount not related to an ongoing project: transfer to a Schedule VII fund (such as the PM CARES Fund or PM National Relief Fund) within six months of year-end, with reasons in the board’s report.',
+        'Until a specific fund is notified for this purpose, the amount may be transferred to any fund in Schedule VII (Rule 10).',
+        'Section 135(8): the Central Government may give general or special directions to ensure compliance, which the company must obey.'
+      ] },
+      { type: 'section', act: 'Companies Act, 2013', sec: '135(7)', name: 'Penalty for default', text: 'If a company defaults in complying with sub-section (5) or (6), it shall be liable to a penalty of twice the amount required to be transferred to the Schedule VII Fund or the Unspent CSR Account, or one crore rupees, whichever is less, and every officer in default shall be liable to a penalty of one-tenth of that amount or two lakh rupees, whichever is less.' },
+      { type: 'p', text: 'Since the Companies (Amendment) Act, 2020 (in force from 22 January 2021), CSR default is a civil penalty adjudicated by the Registrar, not a criminal offence.' },
+      { type: 'example', text: 'For 2025–26 a company had to spend ₹5 crore. It spent ₹3 crore, of which ₹1.5 crore was on a three-year rural water project still under way. By 30 April 2026 it must move ₹1.5 crore (the ongoing project balance) to its Unspent CSR Account and spend it by 31 March 2029. The remaining ₹50 lakh shortfall must go to a Schedule VII fund by 30 September 2026. If it fails to transfer the ₹50 lakh, the company faces a penalty of ₹1 crore (twice the amount) and each officer in default ₹2 lakh (one-tenth would be ₹5 lakh, so the ₹2 lakh cap applies).' }
+    ]
+  },
+  {
+    id: 'esg-14-t08', title: 'Schedule VII: activities that qualify as CSR',
+    key: 'Schedule VII lists the permitted areas: hunger, poverty, health and sanitation; education and skills; gender equality and support for the elderly and disadvantaged; environmental sustainability; national heritage and culture; armed forces veterans; sports; specified government funds such as PM CARES; science and technology research; rural development; slum development; and disaster management.',
+    body: [
+      { type: 'list', items: [
+        '(i) Eradicating hunger, poverty and malnutrition, promoting health care including preventive health care, sanitation (including contributions to the Swachh Bharat Kosh) and safe drinking water.',
+        '(ii) Promoting education, including special education and employment-enhancing vocational skills, especially among children, women, the elderly and the differently abled, and livelihood enhancement projects.',
+        '(iii) Promoting gender equality and empowering women; homes and hostels for women and orphans; old age homes, day care centres and facilities for senior citizens; reducing inequalities faced by socially and economically backward groups.',
+        '(iv) Environmental sustainability, ecological balance, protection of flora and fauna, animal welfare, agroforestry, conservation of natural resources, quality of soil, air and water, including contributions to the Clean Ganga Fund.',
+        '(v) Protection of national heritage, art and culture, restoration of historical buildings and sites and works of art, public libraries, traditional arts and handicrafts.',
+        '(vi) Measures for armed forces veterans, war widows and their dependants, and CAPF and CPMF veterans and their dependants including widows.',
+        '(vii) Training to promote rural, nationally recognised, Paralympic and Olympic sports.',
+        '(viii) Contributions to the PM’s National Relief Fund, the PM CARES Fund, or any other central fund for socio-economic development and welfare of SCs, STs, OBCs, minorities and women.',
+        '(ix)(a) Contributions to incubators or R&D projects in science, technology, engineering and medicine funded by the Central or State Government, a PSU or a government agency; (b) contributions to public-funded universities, IITs, national laboratories and autonomous bodies under DAE, DBT, DST, the Department of Pharmaceuticals, AYUSH, MeitY, DRDO, ICAR, ICMR and CSIR, engaged in research aimed at the SDGs.',
+        '(x) Rural development projects.',
+        '(xi) Slum area development (areas declared slums under law).',
+        '(xii) Disaster management, including relief, rehabilitation and reconstruction.'
+      ] },
+      { type: 'p', text: 'Schedule VII items are to be interpreted liberally to capture their essence, and the MCA clarifies coverage by circular. For example, General Circular No. 08/2022 (26 July 2022) clarified that spending on the “Har Ghar Tiranga” campaign under Azadi Ka Amrit Mahotsav (mass production and supply of the national flag, outreach and amplification) qualifies under item (ii) as promotion of education relating to culture. Earlier circulars treated COVID-19 relief as eligible under health care and disaster management.' }
+    ]
+  },
+  {
+    id: 'esg-14-t09', title: 'Activities that do not count as CSR',
+    key: 'Rule 2(1)(d) excludes activities in the normal course of business, activities outside India (except training Indian sports personnel), contributions to political parties, activities benefiting the company’s own employees, sponsorships for marketing benefit, and activities done to meet statutory obligations.',
+    body: [
+      { type: 'list', items: [
+        'Activities undertaken in the normal course of business. (A temporary exception for three years up to 2022–23 allowed companies doing COVID-19 research on vaccines, drugs and medical devices in the normal course of business to count it, if done with institutions in item (ix) and disclosed; that window has lapsed.)',
+        'Activities outside India, except training Indian sports personnel representing a State, Union Territory or India.',
+        'Any contribution, directly or indirectly, to a political party under section 182.',
+        'Activities benefiting employees of the company as defined in section 2(k) of the Code on Wages, 2019.',
+        'Sponsorship activities for deriving marketing benefits for products or services.',
+        'Activities to fulfil statutory obligations under any law in force in India (for example, rehabilitation required by a land acquisition law or environmental clearance conditions).'
+      ] },
+      { type: 'p', text: 'The common thread is that CSR must be for the public good and not for the company’s commercial or legal self-interest. A company may still publicise its CSR, but a project designed mainly to promote its brand (for instance, distributing free samples of its own products, or naming a cricket tournament after a product) is sponsorship, not CSR. A one-off event such as a marathon is also generally not CSR unless it serves a Schedule VII purpose.' },
+      { type: 'example', text: 'A cement company proposes three projects: (a) building a primary health centre in villages near its plant; (b) planting trees on its own mine lease as required by its environmental clearance; (c) paying school fees for its workers’ children. Only (a) qualifies. Plantation required by the clearance is a statutory obligation, and the fee scheme benefits employees (and is better treated as an employee welfare cost).' }
+    ]
+  },
+  {
+    id: 'esg-14-t10', title: 'Need assessment and impact assessment',
+    key: 'Need assessment identifies the gap between a community’s current and desired condition before a project; impact assessment measures whether the project achieved meaningful change; companies with an average CSR obligation of ₹10 crore or more in the preceding three years must commission independent impact assessments of projects of ₹1 crore or more completed at least a year earlier, place them before the board and annex them to the CSR report, spending up to 2% of CSR expenditure or ₹50 lakh, whichever is higher.',
+    body: [
+      { type: 'p', text: 'A need assessment is a systematic process to determine development needs, meaning the gaps between current and desired conditions, so that a project addresses what the community actually lacks. It typically uses baseline surveys, community consultation and secondary data, and shapes project design, targets and indicators.' },
+      { type: 'p', text: 'Impact assessment is not defined in the Act or Rules; it may be described as measuring the effectiveness of activities and judging the significance of the changes they bring about. It is both art and science, closely tied to the organisation’s mission. It shows how CSR money was used, for whom, and with what social, environmental and governance benefits.' },
+      { type: 'regulation', act: 'Companies (CSR Policy) Rules, 2014', sec: '8(3)', name: 'Impact assessment', text: 'Every company having average CSR obligation of ten crore rupees or more under section 135(5) in the three immediately preceding financial years shall undertake impact assessment, through an independent agency, of its CSR projects having outlays of one crore rupees or more, which have been completed not less than one year before undertaking the impact study. The impact assessment reports shall be placed before the Board and annexed to the annual report on CSR. A company may book impact assessment expenditure towards CSR for that financial year, not exceeding two per cent of total CSR expenditure for the year or fifty lakh rupees, whichever is higher.' },
+      { type: 'list', items: [
+        '“Independent agency” is not defined; the board decides eligibility criteria, but the agency should not be a related party under section 2(76).',
+        'The one-year gap lets outcomes (not just outputs) show: for example, not only “500 toilets built” but whether open defecation and diarrhoea cases fell.',
+        'An executive summary and web-link of each impact assessment go into the annual report on CSR.'
+      ] },
+      { type: 'example', text: 'A company with an average CSR obligation of ₹14 crore finished a ₹2.5 crore girls’ hostel project in March 2025. In 2026 it hires an independent research firm (not related to it) to assess impact: enrolment, retention and Class 10 results compared with nearby villages. Its CSR spend for 2026–27 is ₹15 crore, so it may book up to ₹50 lakh (higher of ₹30 lakh and ₹50 lakh) on impact studies as CSR expenditure.' }
+    ]
+  },
+  {
+    id: 'esg-14-t11', title: 'CSR reporting and disclosure',
+    key: 'The board’s report must include an annual report on CSR in the prescribed format (policy, committee, web-links, impact assessments, obligation, amounts spent, unspent and set off, capital assets and reasons for any shortfall), the website must show the committee, policy and approved projects, and errors can be corrected only through a tribunal-approved revision, as in Technicolor India.',
+    body: [
+      { type: 'h', text: 'Annual report on CSR (Annexure II to the Rules, for years from 1 April 2020)' },
+      { type: 'list', items: [
+        '1. Brief outline of the CSR policy.',
+        '2. Composition of the CSR committee, with meetings held and attended.',
+        '3. Web-links to the committee’s composition, the policy and approved projects.',
+        '4. Executive summary and web-links of impact assessments, where applicable.',
+        '5. Average net profit; 2% of it; surplus from earlier CSR activities; set-off claimed; and total obligation for the year.',
+        '6. Amounts spent on ongoing and other projects, administrative overheads and impact assessment; amounts transferred to the Unspent CSR Account or a Schedule VII fund; and excess available for set-off.',
+        '7. Unspent CSR amounts of the preceding three years and their use.',
+        '8. Capital assets created or acquired, with location, amount and owner.',
+        '9. Reasons for failing to spend 2%, if applicable.'
+      ] },
+      { type: 'p', text: 'The report is signed by the CEO, managing director or a director, the chairman of the CSR committee, and, for a foreign company, the person under section 380(1)(d). The earlier format (for years before 1 April 2020) also required a responsibility statement by the committee that implementation and monitoring complied with the policy. Companies also file CSR details with the Registrar in Form CSR-2 along with their financial statements. The board must disclose the CSR committee’s composition, CSR policy and approved projects on the company’s website for public access.' },
+      { type: 'caselaw', text: 'A company that misreported its CSR spending in the annexure to its board’s report, owing to wrong input from a department, was allowed by the NCLT to revise the report under section 131, without prejudice to any action for breach of section 135.', ref: 'cl-01' },
+      { type: 'draft', title: 'Annual report on CSR activities (extract)', lines: [
+        '^ANNEXURE {{III}} TO THE BOARD’S REPORT',
+        '^ANNUAL REPORT ON CSR ACTIVITIES FOR THE FINANCIAL YEAR {{2025-26}}',
+        '1. Brief outline on CSR Policy: [[The Company’s CSR focuses on school education, primary health care and water conservation in the districts around its plants]], implemented mainly through {{ABC Foundation}}.',
+        '2. Composition of CSR Committee:',
+        '|S. No.|Name of Director|Designation / Nature of Directorship|Meetings held|Meetings attended',
+        '|1|{{Ms. K. Menon}}|Chairperson, Independent Director|{{4}}|{{4}}',
+        '|2|{{Mr. R. Shah}}|Managing Director|{{4}}|{{4}}',
+        '|3|{{Mr. P. Iyer}}|Non-Executive Director|{{4}}|{{3}}',
+        '3. Web-link: {{www.abc.com/csr}}',
+        '5. (a) Average net profit under section 135(5): ₹{{210.00}} crore; (b) two per cent: ₹{{4.20}} crore; (d) set-off claimed: ₹{{0.50}} crore; (e) total CSR obligation: ₹{{3.70}} crore.',
+        '6. (a) Amount spent on projects: ₹{{3.40}} crore; (b) administrative overheads: ₹{{0.15}} crore; (c) impact assessment: Nil; (d) total spent: ₹{{3.55}} crore; amount transferred to the Unspent CSR Account for ongoing projects: ₹{{0.15}} crore on {{25 April 2026}}.',
+        '9. Reasons for not spending: [[The unspent amount relates to an ongoing water-conservation project whose second phase is scheduled for 2026-27, and has been transferred to the Unspent CSR Account within thirty days of the end of the year]].',
+        '>{{R. Shah}}',
+        '>Managing Director',
+        '>{{K. Menon}}',
+        '>Chairperson, CSR Committee'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-14-t12', title: 'Sustainable Development Goals, the SDG India Index and mapping CSR',
+    key: 'The 17 SDGs with 169 targets, born of the 2012 Rio+20 conference and adopted in the UN’s 2030 Agenda in 2015, aim to end poverty and achieve a sustainable world; NITI Aayog’s SDG India Index (first in 2018, on 13 goals and 62 indicators) tracks states’ progress, and companies are encouraged to map their CSR projects to the SDGs, which Schedule VII already broadly reflects.',
+    body: [
+      { type: 'p', text: 'The process for the Sustainable Development Goals began at the UN Conference on Sustainable Development (Rio+20) in Rio de Janeiro in 2012, to set global goals for humanity’s environmental, political and economic challenges. The goals were adopted by the UN General Assembly in September 2015 as part of the 2030 Agenda for Sustainable Development: 17 goals and 169 targets.' },
+      { type: 'list', items: [
+        '1 No poverty; 2 Zero hunger; 3 Good health and well-being; 4 Quality education; 5 Gender equality; 6 Clean water and sanitation;',
+        '7 Affordable and clean energy; 8 Decent work and economic growth; 9 Industry, innovation and infrastructure; 10 Reduced inequalities; 11 Sustainable cities and communities; 12 Responsible consumption and production;',
+        '13 Climate action; 14 Life below water; 15 Life on land; 16 Peace, justice and strong institutions; 17 Partnerships for the goals.'
+      ] },
+      { type: 'h', text: 'The SDG India Index' },
+      { type: 'p', text: 'India helped shape the 2030 Agenda, and much of its development agenda mirrors the SDGs; world progress depends heavily on India’s. With 17 goals, 169 targets and 306 national indicators, success is hard to grasp, so NITI Aayog published the SDG India Index – Baseline Report 2018. It covered 13 of the 17 goals (leaving out 12, 13, 14 and 17 for lack of comparable state data) using 62 priority indicators drawn from MoSPI’s National Indicator Framework after consultation with 38 ministries, states and UTs. It helps states benchmark against national targets and peers, identify priority areas, and exposes data gaps (for example, maternal mortality data for north-eastern states). Later editions have widened coverage to more goals and indicators and track change over time.' },
+      { type: 'h', text: 'Mapping CSR to the SDGs' },
+      { type: 'p', text: 'CSR projects should be aligned with the SDGs; Schedule VII already reflects most of them (hunger and health to SDGs 2 and 3, education to SDG 4, gender to SDG 5, environment to SDGs 6, 13, 14 and 15, rural and slum development to SDGs 1, 10 and 11). Mapping each project to specific SDG targets and indicators helps companies choose high-need areas, design measurable outcomes, avoid scattering money across unrelated causes, and report coherently in BRSR (Principle 8 on inclusive growth) and integrated reports.' },
+      { type: 'example', text: 'A company running a skills programme for rural young women maps it to SDG 4.4 (youth with relevant skills), SDG 5.5 (women’s participation) and SDG 8.6 (reducing youth not in employment or education). It tracks enrolment, certification, placement and six-month income, and reports these against its SDG targets in its annual report on CSR and BRSR.' }
+    ]
+  }
+];
+LEARN.esg['esg-14'].cases = {
+  'cl-01': { title: 'Technicolor India (P.) Ltd. v. Registrar of Companies', citation: 'NCLT Bengaluru, C.P. No. 124/BB/2019, order dated 31 January 2020', text: 'In 2017–18 the company spent on CSR under its policy, but less than the threshold in section 135(5). Because of a human lapse, the responsible department gave incorrect figures, and the annexure on CSR to the directors’ report for the year ended 31 March 2018 (approved by the board on 21 September 2018 and adopted at the AGM on 28 September 2018) misstated the amount spent compared with the audited financial statements. The error was found during pre-scrutiny of the filing of the financial statements.\n\nThe board decided on its own to correct the error and applied to the NCLT under section 131(1)(b) for voluntary revision of the board’s report. The Tribunal permitted the company to revise the board’s report as sought, directed it to follow section 135, the CSR Rules and rule 77 of the NCLT Rules, 2016, and made clear that the order was without prejudice to the rights of statutory authorities to proceed against the company for any violation of the Act, including section 135.\n\nThe case shows that once adopted, a board’s report can be revised only with the Tribunal’s approval, that a revision cures the disclosure but not any underlying non-compliance, and that CSR figures in the report must be reconciled with the audited accounts before approval.' }
+};
+
+/* ───────────── Chapter 15 · Green Initiatives ───────────── */
+LEARN.esg['esg-15'] = [
+  {
+    id: 'esg-15-t01', title: 'Why green initiatives: the climate backdrop',
+    key: 'Rising greenhouse gas emissions have already warmed the planet well above pre-industrial levels, threatening water, food, health and livelihoods; India, now the most populous country, must grow fast while meeting climate targets, and green initiatives (including green investment, which modern thinking sees as a source of future prosperity rather than pure cost) are how business and government reconcile the two.',
+    body: [
+      { type: 'p', text: 'Climate change is a global problem. Rising greenhouse gas (GHG) emissions bring melting glaciers, rising seas, floods and droughts that displace people, push them into poverty and hunger, deny them health and education, widen inequality and can even cause conflict. Urgent action is therefore central to the 2030 Agenda and its 17 Sustainable Development Goals.' },
+      { type: 'list', items: [
+        'Warming: the module (2023) puts warming at about 1.1°C above pre-industrial levels and warns the 1.5°C mark may be crossed in at least one of the next five years. That has happened: the WMO confirmed that 2024 was the first calendar year above 1.5°C (a single year, not yet the long-term Paris average).',
+        'Emissions fell 5.2% in 2020 during COVID-19 but energy-related CO₂ rose about 6% in 2021 to a record.',
+        'Finance: developed countries provided about $79.6 billion of climate finance in 2019, while $1.6–3.8 trillion a year may be needed to 2050 to stay near 1.5°C.',
+        'Impacts: a third of land in at least moderate drought by 2100; sea level up 30–60 cm by 2100 even with sharp cuts; 70–90% of warm-water coral reefs lost at 1.5°C; 3.3–3.6 billion people highly vulnerable; 700 million at risk of drought displacement by 2030.'
+      ] },
+      { type: 'h', text: 'India’s position' },
+      { type: 'p', text: 'India was ranked 8th (best in the G20) in the Climate Change Performance Index 2023 by Germanwatch, NewClimate Institute and Climate Action Network, released at COP27, with high ratings for GHG emissions and energy use and medium for climate policy and renewables; later editions have ranked India lower, so check the current index. India overtook China as the most populous country in 2023 (UN estimate). Its challenge is to deliver equitable growth for about 1.4 billion people while meeting national and international climate targets; successful models can then be replicated elsewhere.' },
+      { type: 'p', text: 'The ILO’s Green Initiative (one of its centenary initiatives) focuses on research into the work challenges and opportunities of a green transition, policy responses that ensure decent work and social justice, and strategic partnerships. More than a billion jobs depend directly on a stable environment.' },
+      { type: 'h', text: 'Green investment' },
+      { type: 'p', text: 'The traditional view treats environmental investment as pure cost; the modern view sees it as a source of future prosperity, and it is now part of firms’ environmental strategy. Enablers include green fees, eco-innovation, environmental technologies, waste discharge fees and pollution penalties. Good corporate governance is linked with green innovation: going green needs a shift in R&D culture, new production techniques, investment in green technology and openness to new ideas.' }
+    ]
+  },
+  {
+    id: 'esg-15-t02', title: 'Pollution abatement and the SDGs',
+    key: 'Pollution abatement is any technological, regulatory or behavioural measure to reduce, control or eliminate pollution (scrubbers, filters, catalytic converters, effluent limits, turning down the thermostat); the 2017 UN Environment Assembly committed to a pollution-free planet, and UNEP links pollution action to all 17 SDGs.',
+    body: [
+      { type: 'p', text: 'Pollution abatement means technology applied or measures taken to reduce pollution or its effects. Common technologies are scrubbers, noise mufflers, filters, incinerators, wastewater treatment plants and composting. Abatement can be:' },
+      { type: 'list', items: [
+        'technological: catalytic converters on vehicles, electrostatic precipitators, effluent treatment plants;',
+        'regulatory: laws limiting what a sewage plant may discharge into a river, emission standards, bans;',
+        'behavioural: turning the thermostat down a degree or two, car-pooling, segregating waste.'
+      ] },
+      { type: 'p', text: 'At the 2017 UN Environment Assembly, environment ministers committed to work towards a pollution-free planet and adopted resolutions on air, water and soil pollution, marine litter and microplastics, and chemicals and waste, with an implementation plan to accelerate action. Pollution testing (measuring ambient air and water quality, stack emissions and effluent against standards) is the basis for any abatement programme: you cannot reduce what you do not measure.' },
+      { type: 'h', text: 'How pollution action supports the SDGs (UNEP, “Beat Pollution”)' },
+      { type: 'list', items: [
+        'SDG 1, 8: cleaner environments improve worker health, productivity and days worked; toxin-free workplaces raise growth.',
+        'SDG 2, 15: better soil and uncontaminated land give better harvests and thriving ecosystems.',
+        'SDG 3: fewer deaths and illnesses from hazardous chemicals and air, water and soil pollution.',
+        'SDG 4, 5: a clean environment supports learning; less time fetching clean water and cleaner indoor air help women and girls.',
+        'SDG 6, 14: tackling contamination provides clean water; plastic and chemical pollution harm marine life.',
+        'SDG 7, 11, 13: clean energy, transport, waste management and low-carbon policies clean the air and mitigate climate change.',
+        'SDG 9, 12: green technology and sound management of chemicals and waste foster innovation and sustainable consumption.',
+        'SDG 10, 16, 17: good pollution governance prevents any group bearing a disproportionate burden, and global partnerships multiply impact.'
+      ] },
+      { type: 'p', text: 'Pressures keep rising: industrialisation, pesticides and nitrogen fertilisers, crop-residue burning, urbanisation and poor waste management, with over 100 billion tonnes of raw materials entering the global economy each year and global waste projected to reach about 3.4 billion tonnes by 2050.' }
+    ]
+  },
+  {
+    id: 'esg-15-t03', title: 'India’s pollution initiatives: NCAP, Mission LiFE and the circular economy',
+    key: 'India’s main measures include the National Clean Air Programme (since 10 January 2019, now 131 cities with city action plans, the PRANA portal and Swachh Vayu Survekshan rankings), Mission LiFE (launched 20 October 2022), NITI Aayog’s circular economy action plans for ten waste categories, and Extended Producer Responsibility rules for plastic packaging, batteries, e-waste and tyres.',
+    body: [
+      { type: 'h', text: 'Air' },
+      { type: 'list', items: [
+        'National Green Tribunal, August 2019: all operating diesel generator sets to be retrofitted with devices cutting particulate emissions by at least 70%.',
+        'National Clean Air Programme (NCAP), launched 10 January 2019 by MoEFCC: a national strategy to cut air pollution at city and regional level. It now covers 131 non-attainment and million-plus cities, which prepare city action plans; funds come through NCAP and the Fifteenth Finance Commission. The target was revised to a reduction of up to 40% in PM10 by 2025–26 (from the original 20–30% by 2024, against 2017).',
+        'The PRANA portal (launched 7 September 2021, International Day of Clean Air for Blue Skies) monitors implementation; Swachh Vayu Survekshan ranks cities, with cash awards first given at the VAYU conference in Bhubaneswar on 3 December 2022.',
+        'The module reports air quality improved in 95 cities in 2021–22 compared with 2017.'
+      ] },
+      { type: 'h', text: 'Mission LiFE' },
+      { type: 'p', text: 'Prime Minister Modi called for a global movement for LiFE (Lifestyle for Environment) at COP26, Glasgow (2021), and launched Mission LiFE at Ekta Nagar, Gujarat, on 20 October 2022 with UN Secretary-General António Guterres. It seeks a shift from “mindless and destructive consumption” to “mindful and deliberate utilisation” of resources. India mainstreamed LiFE at COP27 (Sharm el-Sheikh, 2022), where it also presented its Long-Term Low Emission Development Strategy.' },
+      { type: 'h', text: 'Circular economy: waste to wealth' },
+      { type: 'p', text: 'In his Independence Day speech of 15 August 2021 the Prime Minister highlighted “Mission Circular Economy”. NITI Aayog formed 11 committees, and action plans for ten waste categories (lithium-ion batteries; e-waste; toxic and hazardous industrial waste; scrap metal; tyres and rubber; end-of-life vehicles; gypsum; used oil; solar panels; municipal solid waste) were finalised and are implemented by nodal ministries. MoEFCC leads on tyres and rubber.' },
+      { type: 'p', text: 'Extended Producer Responsibility (EPR), which makes producers responsible for collecting and recycling what they put on the market, has been notified for:' },
+      { type: 'list', items: [
+        'plastic packaging: Guidelines on EPR for Plastic Packaging, 16 February 2022 (targets for recycling, recycled content and reuse of rigid packaging);',
+        'waste tyres: EPR notified 21 July 2022;',
+        'batteries: Battery Waste Management Rules, 2022, 22 August 2022;',
+        'e-waste: E-Waste (Management) Rules, 2022, 2 November 2022, in force 1 April 2023.'
+      ] },
+      { type: 'p', text: 'Targets start low and rise over time to let recycling infrastructure develop. EPR for end-of-life vehicles followed through the Environment Protection (End-of-Life Vehicles) Rules, 2025. These rules create business models and jobs and help bring the informal sector into the formal economy.' }
+    ]
+  },
+  {
+    id: 'esg-15-t04', title: 'Single-use plastics, wetlands, the green budget and sovereign green bonds',
+    key: 'India banned identified single-use plastic items from 1 July 2022 (notified 12 August 2021) and raised carrier-bag thickness to 120 microns; it has the largest Ramsar network in Asia (75 sites in August 2022, more than 90 by 2025); the 2023–24 Budget announced MISHTI, Amrit Dharohar and the Green Credit Programme; and sovereign green bonds, first issued in January 2023, fund public green projects.',
+    body: [
+      { type: 'h', text: 'Single-use plastics' },
+      { type: 'p', text: 'The strategy has two pillars: banning single-use items with high littering potential and low utility, and EPR on plastic packaging. The Plastic Waste Management Amendment Rules, notified 12 August 2021, banned from 1 July 2022 items such as ear buds with plastic sticks, balloon and flag sticks, candy and ice-cream sticks, thermocol for decoration, plates, cups, cutlery, straws, stirrers, wrapping film for sweet boxes, invitation cards and cigarette packets, and PVC banners under 100 microns. Carrier bags had to be at least 75 microns from 30 September 2021 and 120 microns from 31 December 2022. India piloted the 2019 UNEA-4 resolution on single-use plastics. Alternatives (paddy-straw “thermocol”, seaweed packaging, bagasse and areca-leaf tableware) have opened opportunities for MSMEs and start-ups.' },
+      { type: 'h', text: 'Wetlands' },
+      { type: 'p', text: 'India ratified the Ramsar Convention in 1982; Keoladeo (Rajasthan) and Chilika (Odisha) were its first sites. On the eve of the 75th Independence Day (August 2022) the total reached 75, the most in Asia, and designations have continued, taking the total past 90 by 2025. Sites range from Vembannur (19.75 ha) to the Sundarbans (about 0.42 million ha). They are protected under the Wetlands (Conservation and Management) Rules, 2017, each needs a management plan for “wise use”, and the 2022 Sahbhagita Guidelines set an “all of society” approach.' },
+      { type: 'h', text: 'Union Budget 2023–24' },
+      { type: 'list', items: [
+        'MISHTI (Mangrove Initiative for Shoreline Habitats and Tangible Incomes): mangrove planting along coasts and salt-pan land through MGNREGS, CAMPA funds and other sources.',
+        'Green Credit Programme under the Environment (Protection) Act to reward voluntary environmental action (rules notified October 2023).',
+        'Amrit Dharohar: optimal use of wetlands, biodiversity, carbon stock, eco-tourism and local incomes over three years.'
+      ] },
+      { type: 'h', text: 'Sovereign green bonds' },
+      { type: 'p', text: 'The Budget 2022–23 announced sovereign green bonds; the Sovereign Green Bonds Framework was approved in November 2022 and the first issues (₹16,000 crore) were made in January–February 2023. Proceeds go to public-sector projects that reduce the carbon intensity of the economy (renewables, clean transport, energy efficiency, climate adaptation, sustainable water and waste management), supporting India’s NDC and the Panchamrit announced at COP26. Exclusions include fossil-fuel projects, nuclear power and large hydro above 25 MW.' }
+    ]
+  },
+  {
+    id: 'esg-15-t05', title: 'Reducing carbon and GHG emissions',
+    key: 'Climate change is change in climate attributable to human activity altering the atmosphere; India’s commitments are net zero by 2070, a 45% cut in emissions intensity of GDP from 2005 levels and 50% of installed power capacity from non-fossil sources by 2030, supported by green hydrogen (5 million tonnes a year by 2030), 100% FDI in renewables and corporate net-zero commitments.',
+    body: [
+      { type: 'p', text: 'Climate change means a change of climate attributed directly or indirectly to human activity that alters the composition of the global atmosphere. Concentrations of carbon dioxide, methane and nitrous oxide have risen rapidly, warming the planet and causing erratic rain, floods and cyclones. The IPCC estimated warming of 0.85°C between 1880 and 2012 and, in August 2021, that 1.5°C may be reached around 2040 or earlier. The UNFCCC (1992) is the framework for cooperation to stabilise GHG concentrations.' },
+      { type: 'h', text: 'Finance' },
+      { type: 'list', items: [
+        'The EU’s Modernisation Fund supports ten lower-income member states, and at least a quarter (later 30%) of the 2021–27 EU budget is for climate action.',
+        'Estimates of India’s need for net zero by 2070 run to over ₹700 lakh crore, most of it for the shift to renewables; NDC actions to 2030 were estimated at USD 2.5 trillion (2014–15 prices). The Economic Survey 2020–21 noted India relies largely on domestic resources.',
+        '100% FDI is allowed under the automatic route in renewable energy.'
+      ] },
+      { type: 'h', text: 'Targets and progress' },
+      { type: 'p', text: 'The module states the target as reducing carbon intensity “by less than 45%”; the updated NDC (August 2022) is to reduce the emissions intensity of GDP by 45% from 2005 levels by 2030, to reach about 50% of cumulative installed electric power capacity from non-fossil sources by 2030, and net zero by 2070. The 50% capacity goal was met in mid-2025, five years early. India’s per capita CO₂ emissions (about 1.8–2 tonnes) are well below the world average, though it is the third-largest emitter in absolute terms (the module says fourth).' },
+      { type: 'p', text: 'The National Green Hydrogen Mission (approved January 2023, outlay ₹19,744 crore) targets 5 million tonnes a year of green hydrogen by 2030, with about 125 GW of associated renewable capacity. Low-carbon technologies could be an $80 billion market in India by 2030.' },
+      { type: 'h', text: 'Business' },
+      { type: 'p', text: 'Many Indian companies (the module mentions 64, including Mahindra & Mahindra, Wipro and HDFC Bank) have net-zero strategies, and companies working with CII have pledged no net biodiversity loss, action on air pollution and circularity, and deforestation-free supply chains. Investors now ask for past emissions and forward carbon-footprint estimates, and greener firms enjoy better access to finance and valuation. BRSR Core requires listed companies to report Scope 1 and 2 emissions and intensity, with reasonable assurance for the top companies.' }
+    ]
+  },
+  {
+    id: 'esg-15-t06', title: 'Resource efficiency in business',
+    key: 'Resource efficiency means using the Earth’s limited resources sustainably to create more with less; businesses improve it by applying the waste hierarchy, assessing and controlling waste, adopting an environmental management system such as ISO 14001, cutting energy use, communicating with staff, reuse-and-refill models, paperless offices and complying with waste law.',
+    body: [
+      { type: 'p', text: 'Resource efficiency is the relationship between the natural or technical materials used and the benefit gained from them, in production or consumption. The aim is to maximise the value of goods and services while minimising inputs and waste; the less energy and material a product needs, the better. With a growing population, society already consumes more than the earth can regenerate.' },
+      { type: 'h', text: 'Ten ways to improve resource efficiency' },
+      { type: 'list', items: [
+        'Apply the waste hierarchy: prevention first, then reuse, recycling and recovery (compost or energy), with disposal last.',
+        'Assess waste to find problem processes and materials that can be substituted.',
+        'Control waste through accuracy, communication, tools and training.',
+        'Implement an environmental management system such as ISO 14001 to improve performance and reduce liability and cost.',
+        'Reduce energy use: switch off lights and equipment, use cold water where possible, enable power-saving modes.',
+        'Improve energy efficiency, for example LED lighting, which uses up to 90% less energy than incandescent bulbs.',
+        'Communicate goals to staff and use a participative style to gather their suggestions.',
+        'Reuse and refill: only about 9% of the 9.9 billion tonnes of plastic made since the 1950s has been recycled (UNEP), and nearly half of plastic pollution is consumer packaging.',
+        'Cut wasteful office practices, especially printing.',
+        'Understand the legislation: minimise waste, sort and store it correctly, keep transfer records, and use registered carriers who dispose of it lawfully.'
+      ] },
+      { type: 'example', text: 'Reuse and refill in practice: Procter & Gamble has used 25% recycled plastic in Tide bottles for over two decades; PepsiCo’s SodaStream lets consumers make sparkling water at home with reusable bottles and returnable CO₂ cylinders; and Mumbai’s 130-year-old dabbawala system delivers up to 200,000 meals a day in metal tiffins that are collected and reused, a reuse model built into everyday life.' }
+    ]
+  },
+  {
+    id: 'esg-15-t07', title: 'Renewable energy intensity and India’s renewable scenario',
+    key: 'Energy intensity is energy used per unit of GDP; renewables are taking a fast-rising share of electricity worldwide, led by solar, and India has moved from power deficit to surplus, now ranks among the top four countries for renewable, wind and solar capacity, targets 500 GW of non-fossil capacity by 2030 and leads the International Solar Alliance.',
+    body: [
+      { type: 'p', text: 'Energy intensity is the amount of energy needed to produce one unit of GDP; a falling intensity and a rising renewable share both signal decarbonisation. The IEA’s Renewables 2019 forecast that renewables would supply about a third of world electricity by 2024, with solar PV providing almost 60% of growth. Lower costs, climate concern, policy and investor ESG pressure are pushing renewables into the mainstream.' },
+      { type: 'list', items: [
+        'Canada: under the Pan-Canadian Framework, 90% of electricity from non-emitting sources by 2030.',
+        'USA: natural gas the largest source of power, with renewables overtaking coal.',
+        'South Africa: private solar investment to ease Eskom’s power crisis and cut coal’s share.',
+        'Portugal: a biomass scheme backed by EU funds to reduce coal and wildfire risk.',
+        'Malaysia: a planned rise in renewable generation from 2% (2018) to a much larger share.'
+      ] },
+      { type: 'h', text: 'India' },
+      { type: 'p', text: 'India began with hydropower, built indigenous nuclear capacity through BARC (it remains the only developing country with indigenously developed, demonstrated and deployed reactors), and started wind work in the 1960s at the National Aeronautical Laboratory. It ranks fourth in the world for total renewable, wind and solar capacity (REN21). The module’s figures (about 160–166 GW of renewables including large hydro in 2022, out of about 409 GW total) are out of date: non-fossil capacity crossed half of installed capacity in mid-2025, and total renewable capacity has grown well beyond 200 GW. The target is 500 GW of non-fossil capacity by 2030, the world’s largest expansion plan.' },
+      { type: 'p', text: 'Short-term goals announced at COP26 (Panchamrit): 500 GW non-fossil capacity, 50% of energy requirements (later framed as capacity) from renewables, a one-billion-tonne cut in projected emissions, and a 45% reduction in emissions intensity, all by 2030, with net zero by 2070.' },
+      { type: 'h', text: 'International Solar Alliance' },
+      { type: 'p', text: 'The ISA was launched by India’s Prime Minister and France’s President on 30 November 2015 at COP21 in Paris. It became a treaty-based organisation on 6 December 2017 after 15 ratifications, the first international intergovernmental organisation headquartered in India (Gurugram). A 2020 amendment opened membership to all UN member states, not just those between the tropics. India and France were re-elected President and Co-President for 2022–24. Over 100 countries have signed the Framework Agreement.' },
+      { type: 'p', text: 'Corporates are major buyers: Amazon, Meta and Google are the largest corporate buyers of wind and solar in the US, and a WWF study found 69% of the top 100 NSE companies procure some renewable energy, with 22% having clean-energy targets. The CEA expects commercial and industrial users to consume about 66% of India’s electricity by 2030, so corporate adoption is key to national goals.' }
+    ]
+  },
+  {
+    id: 'esg-15-t08', title: 'Government schemes for renewable energy',
+    key: 'Key schemes are Solar Parks (40 GW target), PM-KUSUM for farmers (extended to March 2026), rooftop solar (now PM Surya Ghar: Muft Bijli Yojana, 2024), off-grid programmes, the Green Energy Corridor for evacuating renewable power, wind repowering and offshore wind (30 GW by 2030), bioenergy programmes, the ₹19,500 crore PLI for high-efficiency solar modules, and skills programmes such as Suryamitra.',
+    body: [
+      { type: 'list', items: [
+        'Solar Parks and Ultra Mega Solar Power Projects: plug-and-play parks with land, evacuation, roads, water and clearances; 40 GW target (deadline extended). By October 2022, 56 parks of 39.28 GW had been sanctioned in 14 states.',
+        'PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan): energy and water security and extra farm income. Component A: small solar plants on farmland; B: standalone solar pumps; C: solarising grid-connected pumps (individual and feeder-level). Extended to 31 March 2026.',
+        'Rooftop solar: Phase II ran to March 2026; in February 2024 it was succeeded by PM Surya Ghar: Muft Bijli Yojana (outlay about ₹75,021 crore) to give one crore households rooftop solar and up to 300 units of free electricity a month.',
+        'Off-grid: the Off-grid and Decentralised Solar PV Programme Phase III (street lights, study lamps, power packs) closed in March 2021; Atal Jyoti Yojana Phase II (solar street lights with MPLAD funds) stopped when MPLADS was suspended in 2020; a 2022 framework promotes decentralised renewable energy for livelihoods.',
+        'Green Energy Corridor: transmission to evacuate renewable power. Inter-state (3,200 ckm, 17,000 MVA) completed March 2020; intra-state Phase I (9,700 ckm, 22,600 MVA); Phase II (approved January 2022, 10,750 ckm and 27,500 MVA in seven states, ₹12,031 crore with 33% central assistance, about 20 GW).',
+        'Wind: COVID relaxations; hybrid bidding amendments; a draft national repowering policy to get more output per square kilometre; offshore wind strategy for 30 GW by 2030 with bids for 37 GW to 2029–30 and viability gap funding (₹7,453 crore approved in 2024 for the first 1 GW).',
+        'Bioenergy: energy from urban, industrial and agricultural waste; briquettes and pellets; biogas; the New National Biogas and Organic Manure Programme.',
+        'Production Linked Incentive (Tranche II) for high-efficiency solar PV modules: ₹19,500 crore (guidelines 30 September 2022), for about 65 GW of integrated manufacturing.',
+        'Skills: Suryamitra (solar technicians, over 51,000 trained), Jal-Urjamitra (small hydro, coordinated by IIT Roorkee) and Vayumitra (wind, through NIWE Chennai).'
+      ] },
+      { type: 'example', text: 'A dairy cooperative in Gujarat with 300 diesel and grid pumps could use PM-KUSUM Component C (feeder-level solarisation) so that its members’ pumps run on solar power during the day and surplus power is sold to the DISCOM, cutting diesel costs, emissions and the state’s subsidy burden while giving farmers extra income.' }
+    ]
+  },
+  {
+    id: 'esg-15-t09', title: 'Water management and water stewardship',
+    key: 'Water management is planning, developing, distributing and managing the best use of water; because water is a shared resource and a material business risk, companies practise water stewardship (socially equitable, environmentally sustainable and economically beneficial use through site and catchment action), guided by the Alliance for Water Stewardship Standard and a maturity path from fence-line efficiency to collective action.',
+    body: [
+      { type: 'p', text: 'Billions of people will lack safe water, sanitation and hygiene in 2030 unless progress quadruples. Demand is rising with population, urbanisation, agriculture, industry and energy, while over-extraction of groundwater, contamination, climate change, under-investment and poor trans-boundary cooperation worsen stress. Global sustainable supply is estimated at about 4,200 km³ a year; demand in 2030 is projected at 6,900 km³, about 40% above it, and the OECD expects manufacturing water demand to grow 400% between 2000 and 2050.' },
+      { type: 'p', text: 'For business, scarcity, floods and droughts cause operational and supply-chain disruption, higher costs, brand damage and regulatory uncertainty, so water is increasingly reported as a material risk. Because water is shared, each user acting alone diminishes benefits for all; responses must be collective.' },
+      { type: 'h', text: 'Water stewardship maturity (Water Footprint Network)' },
+      { type: 'list', items: [
+        '1. Improve operational efficiency within the fence (direct water footprint).',
+        '2. Address water risk in the supply chain (indirect footprint).',
+        '3. Understand the local watershed context and whether sustainability criteria are violated.',
+        '4. Set a watershed and sustainable water strategy with footprint reduction targets, action plans and collective action.'
+      ] },
+      { type: 'h', text: 'Alliance for Water Stewardship (AWS)' },
+      { type: 'p', text: 'In 2014 AWS, founded by WWF with The Nature Conservancy, Water Stewardship Australia, the Pacific Institute, CDP, UNEP, the UN Global Compact’s CEO Water Mandate, the European Water Partnership, the Water Environment Federation and Water Witness International, launched the International Water Stewardship Standard, the first global standard for freshwater use that is socially beneficial, environmentally responsible and economically sustainable. It followed ISEAL codes, a four-year multi-stakeholder process and pilots in seven countries, and supports independent certification. (The current version is AWS Standard 2.0, 2019.)' },
+      { type: 'h', text: 'Trends in water management' },
+      { type: 'list', items: [
+        'Digital water management: AI, IoT sensors, smart meters, GIS, digital twins and cloud systems for quality, leakage and asset control.',
+        'Wastewater processing: advanced oxidation, adsorption, biological and anaerobic treatment, solar-assisted processes.',
+        'Advanced filtration: nanocomposite membranes, biological filters that generate electricity.',
+        'Flood prevention: better barriers, drones and satellites, LiDAR, radar and catastrophe modelling.',
+        'Water-saving technology: efficient fixtures, reuse, precision irrigation.',
+        'Decentralised infrastructure: modular treatment, off-grid supply, air-to-water devices.',
+        'Innovative materials: adsorbents, electrode reactors, photocatalysts, nanoparticles.',
+        'Desalination: renewable-powered, biomimetic and aquaporin-based methods to cut energy and cost.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-15-t10', title: 'Water conservation in industry',
+    key: 'Industrial water conservation starts with a water audit (measured consumption, effluent quality, benchmarks, action plan) and continues through optimising cooling towers, recovering water in pre-treatment, softening and demineralisation plants, recovering condensate, treating and recycling effluent towards zero liquid discharge, saving water in offices and colonies, and harvesting rainwater; Indian companies such as HUL, ITC, PepsiCo and SAIL show the results.',
+    body: [
+      { type: 'list', items: [
+        'Water audit: measure use at each point with calibrated instruments (ultrasonic meters for pipes, V-notch weirs for channels), assess effluent quality and quantity, benchmark against international practice, and plan reductions. Regular audits prevent shortages that could force closure.',
+        'Cooling: run towers at optimum cycles of concentration (make-up falls as cycles rise); meter make-up and blow-down; evaporation is about 2% of circulation, so consider air cooling where water is scarce; use side-stream filtration and recover backwash.',
+        'Pre-treatment: send clarifier blow-down through thickeners and dewatering, return clear water and filter backwash to the clarifier.',
+        'Softening: recycle salt and rinse water with a second brine measuring tank.',
+        'Demineralisation: recycle mixed-bed rinse water, fix leaks, route sensor water to raw-water tanks, investigate long rinses, consider ultra-filtration for colloidal silica.',
+        'Condensate: stop leaks and polish condensate for reuse, saving both water and treatment cost.',
+        'Effluent treatment: treat, recycle and reuse on site towards zero liquid discharge (ZLD); recover by-products. Tirupur’s textile units used a common effluent plant recovering sodium sulphate and water.',
+        'Offices and colonies: sensor or push taps, gravity supply from roof tanks, timed supply, tertiary treatment of sewage for gardening, flushing and cooling make-up (with separate plumbing).',
+        'Rainwater harvesting: cheap recharge that keeps borewells alive.'
+      ] },
+      { type: 'casestudy', text: 'HUL meters and controls water at every site; over half its units harvest rainwater and more than three-quarters are zero-discharge.', ref: 'cs-04' },
+      { type: 'casestudy', text: 'PepsiCo India promoted direct seeding of paddy, which needs about 30% less water, saving over 11 billion litres in 2014.', ref: 'cs-03' },
+      { type: 'casestudy', text: 'DS Group revives water bodies and builds recharge structures in water-stressed districts of six states, raising irrigated area and farm incomes.', ref: 'cs-01' },
+      { type: 'casestudy', text: 'JK Tyre’s Kankroli plant worked towards zero discharge and won the CII-GBC water award in 2008.', ref: 'cs-02' },
+      { type: 'casestudy', text: 'ITC’s watershed programme made it water positive for over a decade.', ref: 'cs-05' },
+      { type: 'casestudy', text: 'SAIL’s Bhilai plant recirculates about 8,250 m³ an hour of treated effluent on the way to zero liquid discharge.', ref: 'cs-06' },
+      { type: 'draft', title: 'Water stewardship policy (extract)', lines: [
+        '^{{XYZ INDUSTRIES LIMITED}}',
+        '^WATER STEWARDSHIP POLICY',
+        '^(Approved by the Board of Directors on {{14 August 2026}})',
+        '1. Purpose. [[The Company recognises water as a shared resource and a material risk to its operations, its supply chain and the communities around its plants.]]',
+        '2. Scope. This Policy applies to all manufacturing sites, offices and residential colonies of the Company and [[sets expectations for its key suppliers]].',
+        '3. Commitments. The Company shall:',
+        '~(a) [[conduct a water audit at every site at least once in two years and publish site-wise water intensity per tonne of production]];',
+        '~(b) [[reduce freshwater intake per tonne of production by {{30}} per cent by {{2030}} against the {{2024-25}} baseline]];',
+        '~(c) [[achieve zero liquid discharge at all sites in water-stressed districts by {{2028}}]];',
+        '~(d) [[harvest rainwater and replenish more groundwater than it withdraws in each such district]];',
+        '~(e) [[engage with local communities and authorities on catchment-level action]].',
+        '4. Governance. [[The Risk Management Committee shall review performance against this Policy half-yearly]], and the Company shall report it in its Business Responsibility and Sustainability Report under Principle 6.',
+        '>For and on behalf of the Board',
+        '>{{S. Kulkarni}}',
+        '>Chairperson'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-15-t11', title: 'Waste management: sources, types and methods',
+    key: 'Waste management covers collecting, processing, recycling, reusing and safely disposing of waste to protect health and the environment, guided by the 7 Rs (Rethink, Refuse, Reduce, Reuse, Recycle, Regulate, Research); waste comes from homes, industry, agriculture and commerce, and is handled by segregation, composting and landfills (biodegradable) and recycling, incineration and individual action (non-biodegradable).',
+    body: [
+      { type: 'p', text: 'Waste management is the set of schemes to manage and dispose of wastes by discarding, destroying, processing, recycling, reusing or controlling them, so as to reduce unusable material and avert health and environmental hazards. The modern concept covers seven Rs: Rethink, Refuse, Reduce, Reuse, Recycle, Regulate and Research.' },
+      { type: 'h', text: 'Sources' },
+      { type: 'list', items: [
+        'Domestic: kitchen waste, sewage, garbage (paper, rags, dust), plastics, bottles and tins.',
+        'Industrial: ash, building waste, toxic waste, containers, paints and oils; mine tailings, slag and scrap, pulp-mill effluent, refinery hydrocarbons and sulphur compounds, food-processing organics.',
+        'Agricultural: crop residues (husk, straw), animal waste, pesticides, herbicides and fertilisers that run off into water.',
+        'Commercial: restaurants, hotels, markets, offices, printers, workshops and hospitals.'
+      ] },
+      { type: 'h', text: 'Biodegradable waste' },
+      { type: 'list', items: [
+        'Segregation at source: green bins for wet, biodegradable waste (peels, food, tea leaves, leaves); blue bins for dry, recyclable waste (glass, plastic, wrappers). (The Solid Waste Management Rules, 2016 require segregation into wet, dry and domestic hazardous streams.)',
+        'Composting: bacteria and fungi turn organic waste into manure; vermicomposting uses red worms (red wrigglers) to produce nutrient-rich compost.',
+        'Sanitary landfills: engineered sites where waste decomposes slowly; a full landfill can become a park. Only residual, non-recyclable waste should go there.'
+      ] },
+      { type: 'h', text: 'Non-biodegradable waste' },
+      { type: 'p', text: 'Plastics, glass, cans, nails and persistent chemicals such as DDT do not rot. Left untreated they cause unhygienic dumps, blocked drains and contaminated groundwater.' },
+      { type: 'list', items: [
+        'Recycling: plastic, paper, glass, metal and cloth have economic value; recycling saves landfill space, trees and energy.',
+        'Incineration: high-temperature burning of non-recyclable waste to reduce volume, ideally with energy recovery and strict emission control. The module says temperatures “above 5000 degrees Celsius”; incinerators actually work at roughly 850–1,100°C (the Bio-Medical Waste Management Rules, 2016 prescribe about 800°C in the primary chamber and 1,050°C in the secondary chamber).',
+        'Individual action: separate bins and recycling habits at home and work.'
+      ] },
+      { type: 'p', text: 'A waste management system is the strategy an organisation uses to prevent, reduce, reuse and dispose of waste, using recycling, composting, incineration, landfill, bioremediation, waste-to-energy and minimisation. The life cycle runs from generation to collection, transfer station, then recycling facility, compost plant or landfill.' },
+      { type: 'caselaw', text: 'The Supreme Court’s supervision of municipal solid waste led to the first Municipal Solid Wastes Rules, 2000 and continuing directions on segregation and scientific disposal.', ref: 'cl-01' }
+    ]
+  },
+  {
+    id: 'esg-15-t12', title: 'Solid, liquid and bio-medical waste',
+    key: 'The world generated about 2.24 billion tonnes of solid waste in 2020, set to rise 73% by 2050, with over 90% dumped or burned in low-income countries; liquid waste includes household sullage and sewage, commercial, industrial and stormwater; bio-medical waste is infectious or toxic waste from diagnosis, treatment, immunisation and research, treated by autoclaving, incineration, chemical disinfection or microwaving under the Bio-Medical Waste Management Rules, 2016.',
+    body: [
+      { type: 'h', text: 'Solid waste' },
+      { type: 'p', text: 'In 2020 the world generated about 2.24 billion tonnes of solid waste (0.79 kg per person per day), expected to rise 73% to 3.88 billion tonnes by 2050 (World Bank). In low-income countries over 90% is dumped or openly burned, breeding disease vectors, emitting methane and harming the urban poor most. Waste services often take 20–50% of municipal budgets. In India the Solid Waste Management Rules, 2016 govern municipal waste (new rules replacing them were notified in 2026; check the current text).' },
+      { type: 'casestudy', text: 'Bengaluru’s Environment Support Group campaigned since the 1990s on segregation and waste pickers’ wages, using education, posters and public interest litigation.', ref: 'cs-07' },
+      { type: 'casestudy', text: 'Tata Steel turns by-products into 250+ products and reached 100% solid waste utilisation at Jamshedpur and Kalinganagar in 2021–22.', ref: 'cs-08' },
+      { type: 'casestudy', text: 'SAIL follows a 4R policy, researches slag-based fertiliser with ICAR-IARI and runs a solid–liquid resource management centre at Bhilai.', ref: 'cs-09' },
+      { type: 'h', text: 'Liquid waste' },
+      { type: 'list', items: [
+        'Household: sullage (grey water from kitchens and bathrooms) and sewage (sullage plus black water containing excreta).',
+        'Commercial: larger volumes, often with fats, oils and grease from eateries.',
+        'Industrial: hazardous or non-hazardous, acidic or alkaline effluent, spills and toxic runoff.',
+        'Stormwater: runoff from roads and roofs carrying pollutants, usually untreated before reaching rivers and the sea.'
+      ] },
+      { type: 'casestudy', text: 'Indian Oil and Bharat Petroleum segregate wastewater streams and treat them in effluent treatment plants with oil separators, flotation and biological stages, backed by real-time monitoring.', ref: 'cs-10' },
+      { type: 'h', text: 'Bio-medical waste' },
+      { type: 'p', text: 'Bio-medical waste is any solid or liquid waste, including containers and intermediate products, generated during diagnosis, treatment or immunisation of humans or animals, related research, production or testing of biologicals, or health camps. It is hazardous because it is infectious or toxic: anatomical waste, animal research waste, microbiology waste, sharps, discarded and cytotoxic drugs, soiled dressings, infected liquids, and incineration ash. The Bio-Medical Waste Management Rules, 2016 require segregation at source into colour-coded categories (yellow, red, white translucent puncture-proof, and blue) and treatment through common facilities.' },
+      { type: 'list', items: [
+        'Autoclaving: steam sterilisation for a set time; cheaper than incineration and low-risk.',
+        'Incineration: quick and complete, but emissions from burning hazardous material must be controlled.',
+        'Chemical disinfection: usually chlorine for liquid waste (solids shredded first), then discharge to sewer.',
+        'Microwaving: shredding, wetting and internal heating; reduces volume and uses less energy than incineration.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-15-t13', title: 'E-waste management',
+    key: 'E-waste is discarded electrical and electronic equipment containing valuable and hazardous materials; the E-Waste (Management) Rules, 2022 (in force 1 April 2023) replaced the 2016 Rules with registration on a CPCB portal, 106 listed items, tradeable EPR certificates, recycling targets rising from 60% to 80%, solar panels in scope, environmental compensation and limits on hazardous substances.',
+    body: [
+      { type: 'p', text: 'E-waste means old, end-of-life or discarded electrical and electronic equipment: household appliances, IT and telecom equipment, consumer electronics, lighting, tools, toys and leisure equipment. It contains valuable metals and hazardous substances (lead, mercury, cadmium, brominated flame retardants), so it needs specialised collection and recycling; informal burning and acid-stripping harm workers and the environment.' },
+      { type: 'h', text: 'From the 2016 Rules to the 2022 Rules' },
+      { type: 'p', text: 'The E-Waste (Management) Rules, 2016 (from 1 October 2016) covered manufacturers, producers, consumers, bulk consumers, collection centres, dealers, e-retailers, refurbishers, dismantlers and recyclers. Producers needed EPR authorisation from CPCB and had collection targets for 21 types of equipment; dismantlers and recyclers needed SPCB authorisation.' },
+      { type: 'regulation', act: 'E-Waste (Management) Rules, 2022', sec: '', name: 'Salient features', text: 'Notified 2 November 2022 and in force from 1 April 2023, the Rules apply to every manufacturer, producer, refurbisher, dismantler and recycler, each of whom must register on the CPCB portal; no entity may operate without registration or deal with an unregistered entity. Schedule I covers 106 items of electrical and electronic equipment. Producers have annual recycling targets based on past sales: 60% for 2023–24 and 2024–25, 70% for 2025–26 and 2026–27, and 80% from 2027–28. Recycled quantity is computed on end products to prevent false claims, and EPR certificates are generated and traded through the portal. Solar PV modules, panels and cells are covered. The Rules provide for environmental compensation, verification and audit, a steering committee, reduction of hazardous substances (lead, mercury and others within prescribed limits), and the recognition, skilling and safety of e-waste workers.' },
+      { type: 'p', text: 'Later amendments (2024–25) set a floor price for EPR certificates and refined obligations; check the current text. Globally, the StEP (Solving the E-waste Problem) Initiative, founded in 2007 under the UN, brings together companies, researchers, governments and NGOs to give science-based recommendations on e-waste recovery, reuse and prevention.' },
+      { type: 'h', text: 'How organisations can reduce e-waste' },
+      { type: 'list', items: [
+        'Buy less and better: choose durable, repairable and recyclable products and keep an inventory of devices.',
+        'Wipe data properly before disposal, or use recyclers who sanitise devices, to protect personal data (also a DPDP Act concern).',
+        'Use cloud storage instead of buying servers and storage hardware.',
+        'Donate working equipment, use buy-back schemes, and send the rest only to registered recyclers.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-15-t14', title: 'Exemplars of green initiatives by Indian companies',
+    key: 'Indian companies show green initiatives across energy, water, waste and culture: Airtel’s network emission cuts, HDFC’s “Hope Begins at Home” ESG campaign, Tata Chemicals’ zero groundwater dependence at Mithapur, Tech Mahindra’s 31% cut in Scope 1+2 emissions, HUL’s water and plastic neutrality, Syngene’s zero liquid discharge, DLF’s LEED Platinum buildings and Mahindra’s CERO vehicle recycling.',
+    body: [
+      { type: 'list', items: [
+        'Bharti Airtel (FY 2020–21): treats climate, energy efficiency and emissions as a material issue; 49% cut in mobile network emission intensity, 28% lower CO₂ per sq ft in facilities, 24% lower per data-centre rack, about 83,000 MWh of renewable energy used.',
+        'HDFC Ltd (merged into HDFC Bank from 1 July 2023): the “Hope Begins at Home” ESG campaign for employees and families, ESG Champions trained to train others, ESG appraisers who assess environmental and social impact when evaluating projects, and an ESG diagnostic by an external firm.',
+        'Tata Chemicals: Mambattu plant on 100% biomass with zero liquid discharge; Mithapur with zero groundwater dependence and plastic waste used as cement-kiln fuel; full fly-ash use; a biodiversity policy; science-based targets validated.',
+        'Tech Mahindra: Scope 1+2 emissions down 31% and energy intensity down 47% from FY 2019–20; food waste down 93%; paper use down over 85%.',
+        'Hindustan Unilever: about 1.3 trillion litres of water conservation potential created; factory water use per tonne down 54% and CO₂ per tonne down 91% from 2008; collects and processes more plastic than it uses in packaging; all sites on 100% renewable grid electricity.',
+        'AU Small Finance Bank: digital visiting cards and video banking to cut paper and travel.',
+        'Mindtree (now LTIMindtree): 94.6% of waste recycled, 74.8% renewable energy, zero-waste and zero-discharge sites, ISO 14001 across India.',
+        'Rallis India and Syngene: zero liquid discharge; Syngene sources 82% of energy from green sources, cut freshwater use 21%, banned single-use plastic and practises green chemistry.',
+        'Tata Elxsi: rooftop solar, electric two-wheelers, variable-frequency drives, authorised e-waste disposal.',
+        'EPL: target of 100% recyclable-ready tubes by 2025.',
+        'Happiest Minds: a CARBON team to make the company carbon neutral.',
+        'DLF Cyber City Developers: LEED Platinum buildings and GRESB five-star rating.',
+        'Mahindra Intertrade (CERO): India’s first government-authorised vehicle scrapping and recycling centres (Greater Noida, Chennai, Pune), feeding scrap steel and reducing imports.',
+        'Grid-India (formerly POSOCO): LED retrofits and rooftop solar.',
+        'Tata Consulting Engineers: working towards net zero with TERI, CII and IGBC.'
+      ] },
+      { type: 'p', text: 'These are company claims from annual and BRSR reports. A CS reviewing similar disclosures should check that targets have baselines and dates, that figures match BRSR Core metrics and assurance, and that claims such as “carbon neutral” or “100% renewable” are backed by method and evidence, since unsupported claims amount to greenwashing.' }
+    ]
+  },
+  {
+    id: 'esg-15-t15', title: 'The European Green Deal',
+    key: 'The European Green Deal (presented 11 December 2019) is the EU’s roadmap to become climate neutral by 2050, decouple growth from resource use and leave no person or place behind; the European Climate Law (in force July 2021) makes neutrality binding with a 55% net cut by 2030 from 1990, delivered through the Fit for 55 package, circular economy, biodiversity, farm-to-fork, hydrogen and REPowerEU measures.',
+    body: [
+      { type: 'p', text: 'The European Commission treats climate change and environmental degradation as an existential threat and presented the European Green Deal on 11 December 2019 to turn these challenges into opportunities across all policy areas, with a just and inclusive transition. Its aims are:' },
+      { type: 'list', items: [
+        'no net greenhouse gas emissions by 2050;',
+        'economic growth decoupled from resource use;',
+        'no person and no place left behind.'
+      ] },
+      { type: 'h', text: 'Key milestones' },
+      { type: 'list', items: [
+        'January 2020: Green Deal Investment Plan and Just Transition Mechanism.',
+        'March 2020: proposed European Climate Law; Industrial Strategy; Circular Economy Action Plan.',
+        'May 2020: Biodiversity Strategy for 2030 and Farm to Fork Strategy.',
+        'July 2020: energy system integration and hydrogen strategies.',
+        'September 2020: 2030 Climate Target Plan, proposing at least 55% net cut from 1990 (endorsed by leaders December 2020).',
+        'October–December 2020: Renovation Wave, Methane Strategy, Chemicals Strategy, offshore renewables, European Climate Pact, batteries.',
+        '2021: New European Bauhaus, adaptation strategy, Organic Action Plan, Zero Pollution Action Plan, sustainable blue economy; European Climate Law in force June–July 2021; “Fit for 55” package (14 July 2021); deforestation, soil and carbon-removal proposals.',
+        '2022: REPowerEU after Russia’s invasion of Ukraine (energy savings, diversification, renewables); sustainable products and ecodesign; nature protection package; Euro 7; packaging regulation; carbon removal certification; deforestation regulation; stronger emissions trading with a Social Climate Fund.',
+        '2023: renewable hydrogen rules, zero-emission city buses by 2030 and a 90% cut for new trucks by 2040, stronger energy efficiency rules.'
+      ] },
+      { type: 'p', text: 'Since the module: the EU set a 2040 target of a 90% net reduction (with limited use of international credits), and in 2025 an “Omnibus” package simplified and narrowed sustainability reporting and due-diligence duties (CSRD and CSDDD) and the Carbon Border Adjustment Mechanism, whose definitive phase begins in 2026. The CBAM matters for Indian exporters of steel, aluminium, cement and fertilisers.' },
+      { type: 'h', text: 'Benefits claimed' },
+      { type: 'p', text: 'Clean air, water and soil and biodiversity; renovated, efficient buildings; healthy, affordable food; more public transport; cleaner energy and clean technology; longer-lasting, repairable products; future-proof jobs and skills; and a competitive, resilient industry.' }
+    ]
+  },
+  {
+    id: 'esg-15-t16', title: 'GRI Standards: universal, sector and environmental topic standards',
+    key: 'The GRI Standards are a modular reporting system: Universal Standards (GRI 1 Foundation, GRI 2 General Disclosures, GRI 3 Material Topics, all 2021) apply to everyone, Sector Standards must be used where one exists, and Topic Standards cover material topics; the environmental series includes materials, energy, water and effluents, biodiversity, emissions, waste and supplier environmental assessment, several of which have since been revised.',
+    body: [
+      { type: 'p', text: 'The Global Reporting Initiative has for over 25 years set standards for organisations of any size to disclose their impacts on the economy, environment and people, including human rights. Requirements are mandatory instructions; recommendations are encouraged but optional; guidance explains them.' },
+      { type: 'list', items: [
+        'GRI 1: Foundation 2021: purpose, key concepts and reporting principles (accuracy, balance, clarity, comparability, completeness, sustainability context, timeliness, verifiability).',
+        'GRI 2: General Disclosures 2021: organisation profile, structure, governance, strategy, policies, practices and stakeholder engagement.',
+        'GRI 3: Material Topics 2021: how to determine material topics by impact, using Sector Standards, and how to disclose their management.',
+        'Sector Standards: planned for 40 sectors; where one applies, the organisation must use it. Those published so far include oil and gas, coal, agriculture, aquaculture and fishing, and mining.',
+        'Topic Standards: disclosures on specific topics such as waste, occupational health and safety and tax, chosen according to material topics.'
+      ] },
+      { type: 'h', text: 'Environmental topic standards (300 series)' },
+      { type: 'list', items: [
+        'GRI 301 Materials 2016: renewable and non-renewable inputs, recycled inputs, reclaimed products.',
+        'GRI 302 Energy 2016: energy consumed inside and outside the organisation, intensity and reductions.',
+        'GRI 303 Water and Effluents 2018: water as a shared resource and human right (SDG 6), withdrawal, discharge and consumption.',
+        'GRI 304 Biodiversity 2016: impacts on species and ecosystems.',
+        'GRI 305 Emissions 2016: GHG (Scopes 1, 2 and 3, based on the GHG Protocol), ozone-depleting substances, NOx, SOx.',
+        'GRI 306 Effluents and Waste 2016, replaced for waste by GRI 306 Waste 2020 (effluents moved to GRI 303), covering waste across the value chain and its prevention.',
+        'GRI 308 Supplier Environmental Assessment 2016: due diligence on suppliers’ environmental impacts.'
+      ] },
+      { type: 'p', text: 'Updates since the module: GRI 101: Biodiversity 2024 replaces GRI 304 for reports from 1 January 2026, and GRI 102: Climate Change 2025 and GRI 103: Energy 2025 replace the emissions and energy standards, effective from 1 January 2027. In India, BRSR (SEBI) is mandatory for the top 1,000 listed companies and maps closely to GRI, so companies often report under both.' }
+    ]
+  }
+];
+LEARN.esg['esg-15'].cases = {
+  'cl-01': { title: 'Almitra H. Patel v. Union of India', citation: '(2000) 2 SCC 679', text: 'Almitra Patel filed a public interest petition in 1996 complaining that Indian cities were failing to collect, segregate and dispose of municipal solid waste, which was dumped in open low-lying land and burned. The Supreme Court appointed an expert committee (the Asim Burman Committee), whose report led to the Municipal Solid Wastes (Management and Handling) Rules, 2000.\n\nIn its 2000 judgment the Court stressed that keeping a city clean is a statutory and constitutional duty of municipal bodies, criticised open dumping, and directed authorities to ensure proper collection and disposal. The case remained under supervision for years, with later directions on segregation, sanitary landfills and compliance with the 2016 Rules, eventually transferred to the National Green Tribunal.\n\nThe case shows how courts, through public interest litigation, can drive waste regulation, and why civil-society action (as in Bengaluru) matters.' },
+  'cs-01': { title: 'DS Group: water conservation in stressed regions', citation: 'As described in the ICSI module', text: 'The Dharampal Satyapal Group works in water-stressed areas of Rajasthan, Madhya Pradesh, Uttar Pradesh, Himachal Pradesh, Uttarakhand and Gujarat. Its projects build recharge and storage structures, revive defunct water bodies, conserve soil, introduce efficient irrigation and build local institutions.\n\nThe result has been more surface and groundwater, a larger irrigated area, higher crop productivity and better incomes for marginalised communities.' },
+  'cs-02': { title: 'JK Tyre, Kankroli: water recycling', citation: 'CII-GBC National Award for Excellence in Water Management, 2008', text: 'JK Tyre’s Kankroli plant worked towards zero discharge by eliminating open drains, loading cooling towers fully, cutting evaporation and steam flash losses, using radiator and air cooling, treating sewage and harvesting rain.\n\nSpecific and per capita water use fell and water availability improved, earning the CII-GBC national award (within-the-fence category) in 2008.' },
+  'cs-03': { title: 'PepsiCo India: direct seeding of paddy', citation: 'As described in the ICSI module', text: 'PepsiCo India encouraged farmers to replace transplanting of paddy with direct seeding, which cuts water use by about 30%. In 2014 it covered over 16,000 acres in Punjab, Haryana, Uttar Pradesh, Tamil Nadu and Karnataka, saving more than 11.2 billion litres. It also supports drip irrigation for farmers in water-scarce parts of Maharashtra, Gujarat, Karnataka and Haryana.\n\nThe case shows water stewardship beyond the factory fence, in the agricultural supply chain where most of a food company’s water footprint lies.' },
+  'cs-04': { title: 'Hindustan Unilever: water use in manufacturing', citation: 'As described in the ICSI module', text: 'HUL reduced water use through regular metering, monitoring and control at every site. Over half its units harvest rainwater and more than 75% of its manufacturing sites are zero-discharge. Other measures include better run-time strategies to use less cleaning water, identifying dry areas on the shop floor, recovering process condensate and replacing fresh water with recycled water.\n\nHUL reports a 54% cut in water use per tonne of production since 2008 and about 1.3 trillion litres of water conservation potential created through its community programmes.' },
+  'cs-05': { title: 'ITC: water positive', citation: 'As described in the ICSI module', text: 'ITC’s watershed development programme aimed to cover a million acres, bringing soil and moisture conservation to about half a million acres while monitoring water use in its plants. ITC reports being water positive (replenishing more water than it consumes) for over a decade, alongside being carbon and solid-waste-recycling positive.' },
+  'cs-06': { title: 'SAIL: towards zero liquid discharge', citation: 'As described in the ICSI module', text: 'SAIL aims for zero liquid discharge by treating and recycling effluent at plant outfalls. In 2021–22 Bhilai Steel Plant installed wastewater treatment and recycling facilities at outlets B and C, re-circulating about 8,250 m³ an hour of treated effluent.' },
+  'cs-07': { title: 'Environment Support Group: waste management in Bengaluru', citation: 'As described in the ICSI module', text: 'When civic authorities failed to cope with Bengaluru’s growing waste, the Environment Support Group, a civil-society organisation, worked with the Bruhat Bengaluru Mahanagara Palike and other NGOs from the 1990s. It campaigned for segregation at source and better wages for waste pickers, using education, posters, advertisements, school visits and public interest litigation.\n\nPublic awareness rose markedly and waste management became a mainstream civic conversation, showing that civil society can drive both behaviour change and policy.' },
+  'cs-08': { title: 'Tata Steel: towards zero waste', citation: 'As described in the ICSI module', text: 'Tata Steel applies reduce, reuse and recycle to by-products, handling about 15 million tonnes a year across 25+ product categories and 250+ SKUs that feed cement, chemical and construction industries. In 2021–22 Jamshedpur and Kalinganagar achieved 100% solid waste utilisation and Meramandali 97%.\n\nTurning slag and other by-products into products cuts landfill, saves virgin materials and creates revenue: a circular-economy model for heavy industry.' },
+  'cs-09': { title: 'SAIL: solid waste utilisation', citation: 'As described in the ICSI module', text: 'SAIL follows a “4R” policy (reduce, recover, recycle, reuse) to reach full solid waste utilisation. With ICAR’s Indian Agricultural Research Institute, under the Ministry of Steel, it is developing low-cost, eco-friendly fertiliser from steel (BOF) slag. Under the Solid Waste Management Rules, 2016, Bhilai Steel Plant set up a Solid Liquid Resource Management centre that segregates waste, composts green waste and converts plastic into useful products, handling 50 tonnes a day.' },
+  'cs-10': { title: 'Indian Oil and Bharat Petroleum: refinery effluent management', citation: 'As described in the ICSI module', text: 'Refineries generate wastewater, flue gases, fugitive emissions and solid waste and use much water and energy. Indian Oil collects segregated wastewater streams through underground sewers and treats them in effluent treatment plants using tilted plate interceptors, dissolved air flotation, bio-towers, activated sludge, dual-media filters and oxidation of spent caustic, with real-time monitoring. Marketing and pipeline sites route effluent through oil–water separators.\n\nBharat Petroleum runs a modern effluent plant to maximise recycling, uses oil containment booms and skimmers on surface runoff, real-time monitoring of treated water and a fully equipped environmental laboratory.' }
+};
