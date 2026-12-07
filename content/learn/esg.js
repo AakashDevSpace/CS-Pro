@@ -1690,3 +1690,1380 @@ LEARN.esg['esg-05'] = [
     ]
   }
 ];
+
+/* ───────────── Chapter 7 · Governance in Professionally Managed and Promoter-Driven Companies ───────────── */
+LEARN.esg['esg-07'] = [
+  {
+    id: 'esg-07-t01', title: 'Family businesses: what they are and why governance decides their survival',
+    key: 'A family business is any enterprise (company, firm, HUF) owned, controlled and run by members of a family; it dominates the Indian and world economy, but most family businesses do not survive beyond the second or third generation, chiefly because they lack governance mechanisms inside the family and the business.',
+    body: [
+      { type: 'p', text: 'A family business may take any legal form: a company, a partnership firm, a Hindu Undivided Family or another vehicle, provided it is owned, controlled and operated by members of one family. In India most businesses are family controlled. Large groups such as Aditya Birla, Bajaj, Eicher, Emami, GMR, Godrej, GVK, HCL, Hero, Marico, Reliance and Tata are family owned or family controlled, as are global names such as ArcelorMittal, Berkshire Hathaway, BMW, Cargill, Comcast, Ford, Hyundai, Koch, LG, Maersk, Roche, Samsung, Volkswagen and Walmart. Studies consistently show family firms carrying a large share of wealth creation in every economy.' },
+      { type: 'h', text: 'The defining feature' },
+      { type: 'p', text: 'The most visible characteristic is that the key managerial positions are held by family members. Outsiders may be employed, but decision-making power stays with the family. Decisions are taken with the family’s wellbeing in view, an ethos often called “Family First”, and family values pass directly into the organisation’s values. How such firms are run is also shaped by the culture of their country.' },
+      { type: 'h', text: 'Why so many fail' },
+      { type: 'p', text: 'The main reason for the short life of family businesses is the absence of governance mechanisms within the family. Without professionalism the business is weighed down by:' },
+      { type: 'list', items: [
+        'conflicts caused by unclear roles, informal structures and the lack of systematic work processes;',
+        'poor accountability and weak operational control, which damage efficiency;',
+        'an inability to attract and keep good outside talent, who see that advancement and decision-making belong to the family.'
+      ] },
+      { type: 'p', text: 'Strong governance works as a prevention mechanism: written roles, conflict-resolution rules and succession plans defuse tensions before they surface between family members. Corporate governance also matters commercially, because a family firm must compete with global players and raise capital from investors who are wary of controlling families.' },
+      { type: 'h', text: 'The shift to professional management' },
+      { type: 'p', text: 'A visible change is under way in India. Older family houses are becoming “professionally managed” companies. The younger generation has a broader vision and global aspirations; they prefer modern management techniques, competent teams and transparent systems, and they would rather build a professional work culture than be stalled by family disputes. It is possible to balance the family’s philosophy, culture and needs with business performance, profit and transparency, and professionalisation is the route to long-term sustainability.' },
+      { type: 'example', text: 'A third-generation textile family runs three mills with each brother controlling one unit, informal cash pooling and no written roles. When a cousin wants a board seat, the dispute freezes capital spending for a year. Adopting a family constitution, appointing an outside CFO and two independent directors, and creating a family council to handle the cousin’s claim separates family questions from business decisions and restarts investment.' }
+    ]
+  },
+  {
+    id: 'esg-07-t02', title: 'Governance challenges peculiar to family businesses',
+    key: 'Family firms face their own governance problems: reconciling diverse family opinions and disputes, investor distrust of a controlling family, contested and unplanned succession, outside talent who see no future, weak policies on entry and retirement of family members, generational differences in mindset, and the shock of competition after protection ends.',
+    body: [
+      { type: 'p', text: 'The challenges that set family businesses apart are well documented:' },
+      { type: 'list', items: [
+        'Diverse opinions and disputes: managing the views of many family members and settling internal disputes is a constant task.',
+        'Investor distrust: shareholders and creditors may view family-controlled companies warily because the controlling family can abuse the rights of other shareholders, so investors scrutinise such companies before investing.',
+        'Contested leadership: several members may claim the top position. There is often poor communication between the incumbent and incoming generations: the incumbent does not know how to handle succession and the successor does not know how to raise it. The family should choose its most competent member regardless of age, gender or bloodline, but the post-succession role of the incumbent is seldom planned.',
+        'Outside staff: professionals may believe that career advancement, freedom and decision-making are reserved for the family.',
+        'Neglected succession process: although ownership and management succession worry most business families, they give too little attention to the process. Succession is tied to policies on entry of the next generation, retirement of incumbents and conflict resolution, and entry depends on the “space” the business can offer, which depends on its success. The younger generation may struggle to prove itself to the older one.',
+        'Change in mindset: the older and newer generations differ in their views.',
+        'Lack of competitiveness: when India opened its economy in 1991, many family firms that had grown under protection faced competition for the first time; lacking a strategy, they saw it as a threat, and the strain sometimes led to the division of family assets.'
+      ] },
+      { type: 'h', text: 'Agency problems in a promoter company' },
+      { type: 'p', text: 'In a widely held company the classic agency problem lies between managers and dispersed shareholders. In a promoter-controlled company it lies between the controlling shareholder and minority shareholders: the promoter can extract private benefits through related party transactions, unequal access to information, remuneration or the use of group resources. This is why the law’s safeguards for promoter companies (independent directors, the audit committee’s approval of related party transactions, majority-of-minority voting on material RPTs under LODR regulation 23) focus on the minority.' },
+      { type: 'example', text: 'A promoter-run listed company leases its warehouse from the promoter’s private firm at twice the market rent. Minority investors see value moving out of the listed company. The audit committee’s approval of related party transactions, the arm’s-length test and the bar on related parties voting on the material-RPT resolution are the mechanisms that let independent directors and the minority stop it.' }
+    ]
+  },
+  {
+    id: 'esg-07-t03', title: 'Companies Act safeguards that shape promoter-driven companies',
+    key: 'The Companies Act, 2013 builds checks on family control through independent directors (one-third of a listed board; two for larger unlisted public companies), a woman director, the CSR committee, the audit and nomination and remuneration committees, and the Serious Fraud Investigation Office.',
+    body: [
+      { type: 'p', text: 'Several provisions of the Companies Act, 2013 temper promoter control and increase accountability:' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '149', name: 'Independent and women directors', text: 'At least one-third of the directors of a listed public company must be independent, with no material pecuniary relationship with the company or related persons. Rule 4 of the Companies (Appointment and Qualification of Directors) Rules, 2014 requires at least two independent directors in unlisted public companies with paid-up capital of ₹10 crore or more, turnover of ₹100 crore or more, or aggregate outstanding loans, debentures and deposits exceeding ₹50 crore (wholly owned subsidiaries, joint ventures and dormant companies are exempt). Rule 3 requires at least one woman director in every listed company and in every other public company with paid-up capital of ₹100 crore or more or turnover of ₹300 crore or more.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '135', name: 'Corporate Social Responsibility', text: 'A company with net worth of ₹500 crore or more, turnover of ₹1,000 crore or more, or net profit of ₹5 crore or more in the immediately preceding financial year constitutes a CSR committee of three or more directors, at least one of them independent (two directors suffice where an independent director is not required; no committee is needed where the CSR obligation does not exceed ₹50 lakh). The committee formulates the CSR policy and recommends activities under Schedule VII such as education, gender equality, health, poverty eradication and environment.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '177', name: 'Audit Committee', text: 'Listed companies and prescribed public companies constitute an audit committee of at least three directors with independent directors forming a majority; most members, including the chairperson, must be able to read and understand financial statements. It recommends the appointment and remuneration of auditors, reviews their independence and approves related party transactions.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '178', name: 'Nomination and Remuneration Committee', text: 'Three or more non-executive directors, at least half of them independent, identify persons qualified to become directors and senior management and recommend their appointment and removal. Listed companies must also meet LODR regulation 19, which requires at least two-thirds of the committee to be independent.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '211', name: 'Serious Fraud Investigation Office', text: 'Section 211 establishes the SFIO. Under section 212 the Central Government may assign an investigation to it on the Registrar’s or an inspector’s report, on a special resolution of the company, in the public interest, or on request from a Central or State Government department.' },
+      { type: 'p', text: 'The module describes section 211 as providing for the investigation itself; the power to order an SFIO investigation is in section 212, which also makes certain fraud offences cognisable and non-bailable.' },
+      { type: 'p', text: 'Together these provisions put outside directors on the board, give them control of audit and appointments, require the company to account publicly for its social obligations, and create a specialised fraud investigator. For a family company they institutionalise checks that the family would otherwise exercise informally, if at all.' },
+      { type: 'example', text: 'An unlisted family public company has paid-up capital of ₹12 crore and turnover of ₹80 crore. Because its paid-up capital crosses ₹10 crore, it needs two independent directors and, under section 177 and Rule 6, an audit committee and a nomination and remuneration committee. It does not need a woman director, since its paid-up capital is below ₹100 crore and turnover below ₹300 crore.' }
+    ]
+  },
+  {
+    id: 'esg-07-t04', title: 'What the surveys show (1): KPMG 2022 and the EY–St. Gallen Index',
+    key: 'KPMG’s 2022 Family Business Benchmark of 253,552 German family firms found them more cash-rich, better capitalised and more profitable than non-family firms, with concentrated ownership and family management; the 2021 EY–University of St. Gallen Index shows the 500 largest family firms earning US$7.28 trillion and employing 24.1 million people.',
+    body: [
+      { type: 'h', text: 'KPMG, 2022 Family Business Benchmark' },
+      { type: 'p', text: 'KPMG studied 253,552 family businesses across eleven metropolitan regions in Germany, looking at their financial position, cash flow, performance and governance structures. Its findings:' },
+      { type: 'list', items: [
+        'Strategy aims at longevity, independence and security: family firms hold more cash, have higher equity ratios and own more of their fixed assets than non-family firms, yet are keener to invest.',
+        'On average they generate higher turnover and are more profitable relative to capital.',
+        'In 74% of them shares are concentrated in one shareholder or one family; 78% are run by at least one family shareholder.',
+        'They are more often run by women (8.7%) than non-family firms (7.7%), while non-family firms have more mixed management (about 28% against 20%).',
+        'In every region about 90% of businesses are family-owned and they provide up to 80% of jobs.'
+      ] },
+      { type: 'h', text: 'EY and University of St. Gallen, 2021 Family Business Index' },
+      { type: 'p', text: 'The Index ranks the 500 largest family businesses by revenue. Together they earn US$7.28 trillion and employ 24.1 million people, which would make them the third-largest economy in the world by revenue. The oldest on the Index, Japan’s Takenaka Corporation, is more than 400 years old, and more than half of the German businesses on it are over 100 years old.' },
+      { type: 'list', items: [
+        'Boards: 4,418 board seats, of which 1,041 are held by family members; 17% of family board members are women. 31% of the companies have a female family member on the board, on par with global benchmarks.',
+        'Age: the average family board member is 61, but one in five businesses has a next-generation member (40 or younger) on the board or management team, a chance to diversify the talent pool.',
+        'Next generation: brings expertise in technology and digital, and insight into younger consumers and employees, who favour sustainable lifestyles.',
+        'ESG reporting: 53% (264 companies) reported at least once to the GRI Sustainability Disclosure Database; 51% of these are from EMEIA, 30% from the Americas and 19% from Asia-Pacific, and the US has the most (42).'
+      ] },
+      { type: 'p', text: 'The lesson drawn is that privately owned family firms that use ESG metrics internally but do not report them miss an opportunity to attract talent, win customers and grow revenue.' }
+    ]
+  },
+  {
+    id: 'esg-07-t05', title: 'What the surveys show (2): PwC, SPJIMR and Deloitte on trust, succession and structure',
+    key: 'PwC’s 2023 survey finds family firms losing their trust premium because most do not communicate purpose, ESG strategy or DEI commitments; the SPJIMR India report finds succession, written roles, conflict resolution, retirement age and a family constitution lacking; Deloitte’s 2022 India survey stresses family constitutions, succession plans, non-family leaders, next-generation programmes and independent directors.',
+    body: [
+      { type: 'h', text: 'PwC Family Business Survey 2023' },
+      { type: 'p', text: 'PwC surveyed 2,043 family business owners in 82 territories using Sandra Sucher’s trust model, which has four pillars: competence (is the company good at what it does?), motive (whose interests does it serve?), means (does it use fair means?) and impact (what is its real, not claimed, impact?). Trust remains the family firm’s competitive edge, but how trust is built is changing: for millennial and Gen Z customers and employees, ESG and diversity, equity and inclusion (DEI) have become tests of trustworthiness. Family businesses have been slow to respond:' },
+      { type: 'list', items: [
+        '59% do not communicate their purpose externally;',
+        '84% do not take a public stance on important issues;',
+        '85% have no clear, communicated ESG strategy;',
+        '79% have no purpose statement or commitment that advances DEI.'
+      ] },
+      { type: 'p', text: 'PwC’s Global NextGen Survey 2022 found that leaders-in-waiting follow their parents in prioritising growth over ESG as the way to protect the legacy.' },
+      { type: 'h', text: 'SPJIMR, India State of Family Business Report' },
+      { type: 'p', text: 'The Centre for Family Business and Entrepreneurship at S.P. Jain Institute surveyed 350 family businesses in 50 cities (35 large, 70 medium, 140 small, 105 micro). The top family challenges were: no clear successor or succession plan; no written roles for family managers, including women; no conflict-resolution mechanism; no retirement age for seniors or roadmap for the next generation; and no family constitution. The main reason for not “letting go” was the next generation’s lack of interest, followed by its perceived lack of capability, family conflict and no agreed leader.' },
+      { type: 'h', text: 'Deloitte, India Business Survey Report 2022' },
+      { type: 'list', items: [
+        'Effective governance structures within the family, building harmony on values, vision and purpose and balancing tradition with innovation.',
+        'Conflict resolution: over half the respondents rated a formal family constitution (covering wills, entry and exit, and dispute resolution) as most important, followed by regular family meetings.',
+        'Succession planning for both ownership and management, with leadership development to give the chosen successor the best chance.',
+        'Non-family leaders: over half said a non-family leader runs the business while the family keeps ownership; some act as “bridge leaders” preparing young family members. One-fifth preferred handing both ownership and management to the next generation.',
+        'Over two-thirds have a formal leadership development programme for the next generation.',
+        'Most have external professionals on the board; a fifth instead use advisers to the family board.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-07-t06', title: 'Family governance institutions: constitution, council, assembly and family office',
+    key: 'Family governance organises the family itself so it stays aligned across generations: a family constitution records values and rules on entry, exit, succession and disputes; a family assembly gathers the extended family; a family council represents the family and speaks to the board; and a family office manages the family’s wealth.',
+    body: [
+      { type: 'p', text: 'Corporate governance deals with the company; family governance deals with the family that owns it. A family business needs both, because the most common causes of failure (succession fights, unclear roles, disputes over money) arise in the family before they reach the boardroom. The module’s glossary describes the main institutions.' },
+      { type: 'list', items: [
+        'Family constitution: a set of documents recording the family’s values, hopes and goals and a framework for achieving them. It guides the activities of the family, the business, the wider enterprise and the family office, and typically covers who may join the business and on what qualifications, retirement ages, how shares may be transferred, and how disputes are resolved.',
+        'Family assembly: a formal gathering of family members, usually once or twice a year and open to the extended family, to discuss business and family matters.',
+        'Family council: a formal governing body that represents the family, decides issues that overlap family and business, and makes recommendations on the family’s behalf to the board.',
+        'Family enterprise: all the businesses and shared investments, including real estate, that the family owns jointly; families often begin with one legacy business and diversify over generations, sometimes selling the original business.',
+        'Family office: a private wealth-management advisory firm for ultra-high-net-worth families (single-family or multi-family), which may also handle non-financial matters.',
+        'Family values: statements of what the family and its company stand for, documented and shared so they guide decisions, brand and family development.',
+        'Independent board members: directors or advisers who are not family members, employees, paid advisers or close associates of the CEO or other key stakeholders.',
+        'Stewardship: the attitude that the inheritance is held in trust, to be preserved and passed on rather than used up.'
+      ] },
+      { type: 'h', text: 'How the pieces fit' },
+      { type: 'p', text: 'The assembly builds shared understanding; the council turns it into positions and speaks for the family; the board, with independent directors, governs the company; management runs it. Keeping these layers separate means family disagreements are settled in the council, not in board meetings, and that the board can hold family managers to the same standards as professionals.' },
+      { type: 'example', text: 'A family group’s constitution provides that a family member may join the business only after a professional degree and three years’ work outside the group, may not report to a parent, retires from executive roles at 65, and may sell shares only to other family members at a valuation fixed by an independent valuer. Disputes go first to the family council and then to arbitration. When two cousins later disagree about a dividend policy, the council resolves it and the board never has to referee.' }
+    ]
+  },
+  {
+    id: 'esg-07-t07', title: 'Longevity lessons from Germany and Japan, and the Japanese “ie”',
+    key: 'Germany’s oldest family firms date to the 1500s and Japan has firms passed down for over a thousand years; Japan’s “ie” treats the family as a continuing corporate unit whose head chooses the most capable successor, adopting an outsider if needed, so the business survives.',
+    body: [
+      { type: 'h', text: 'Germany' },
+      { type: 'p', text: 'The oldest German family businesses still owned by the founding families and continuously operating include The Coatinc Company Holding GmbH in Siegen (founded 1502), William Prym Holding GmbH in Stolberg (1530) and Freiherr von Poschinger Glasmanufaktur in Frauenau (1568). Research by the Foundation for Family Businesses found nine German family businesses that have been in family hands for more than 400 years. The German Mittelstand culture combines patient family capital, conservative finance and an emphasis on continuity, reflected in the KPMG findings on high equity ratios and cash holdings.' },
+      { type: 'h', text: 'Japan' },
+      { type: 'p', text: 'Nishiyama Onsen Keiunkan, a hot-spring inn founded in 705 AD, has been passed down for 52 generations (including adopted heirs) over some 1,300 years and is regarded as the world’s oldest family business. Sudo Honke, Japan’s oldest sake brewery, was founded in 1141 and is run by the 55th generation of the family.' },
+      { type: 'h', text: 'The concept of “ie”' },
+      { type: 'p', text: '“Ie” means family or home: a group sharing a home and an economic and social life, a continuing clan. In Japanese business culture the ie is more corporation than family. The business comes first and its survival is the overriding aim, because if the ie does not last, the family does not either. The head of the ie chooses the successor and may pass over his own children if they are less capable. The chosen adult, often a son-in-law, is adopted, takes the family name and on succession becomes head with full control; the rest of the family is conditioned to support him.' },
+      { type: 'p', text: 'Suzuki is the best-known example. Osamu Suzuki, who led Suzuki Motor for over four decades, was himself an adopted son-in-law, the fourth in the company’s history. The module says he passed over his own son and named Hirotaka Ono as successor. In fact Hirotaka Ono, Osamu’s son-in-law, was being prepared for the top role but died in 2007, and Osamu’s biological son Toshihiro Suzuki became president in 2015; Osamu retired as chairman in 2021 and died in December 2024. Canon, Kikkoman and Toyota are also cited as using adult adoption or merit-based family succession.' },
+      { type: 'p', text: 'The lesson for Indian family firms is not adoption as such but the principle behind it: succession is decided by capability and the survival of the enterprise, and the family accepts the choice. That is what written succession policies, family constitutions and independent nomination committees try to achieve.' }
+    ]
+  },
+  {
+    id: 'esg-07-t08', title: 'Comparing promoter-driven and professionally managed companies: the six-company study',
+    key: 'The module compares three family businesses (Bharti Airtel, Bajaj Auto, Tata Motors) with three professionally managed ones (ITC, HDFC Bank, L&T) on chairman independence, separation of chair and CEO, promoter holding, succession, business continuity, sustainability and conflict management, using 2021–22 annual-report data.',
+    body: [
+      { type: 'p', text: 'To see how governance differs in practice, the module studies six companies across telecom, automobiles, FMCG, hotels, paperboards, agri-business, banking and construction, on seven parameters: chairman’s independence, separation of ownership and management, promoter holding, succession planning, business continuity plans, sustainability approach and conflict management.' },
+      { type: 'h', text: 'The data, as at 2021–22' },
+      { type: 'list', items: [
+        'Bharti Airtel (incorporated 7 July 1995): executive chairman, roles of chair and MD separate, promoter holding 55.02%. The module classifies the chairman as non-promoter, but Sunil Bharti Mittal is the group’s founder and belongs to the promoter group.',
+        'Bajaj Auto (30 April 2007, the demerged entity): non-executive chairman who is a promoter, roles separate, promoters 54.98%.',
+        'Tata Motors (1 September 1945): non-executive, non-promoter-family chairman, promoters (Tata Sons and group companies) 45.81%; the module had no data on role separation. Tata Motors has since been demerged (effective 1 October 2025) into separate passenger-vehicle and commercial-vehicle companies.',
+        'ITC (24 August 1910): executive Chairman and Managing Director, roles not separate, no promoter, 100% public.',
+        'HDFC Bank (30 August 1994): part-time, independent chairman, roles separate, promoter (HDFC Ltd) 25.63%. After the merger of HDFC Ltd into the bank on 1 July 2023 the bank has no promoter.',
+        'L&T (7 February 1946): non-executive chairman, roles separate, no promoter. Since October 2023 S.N. Subrahmanyan has been Chairman and Managing Director, so the roles are now combined.',
+        'Independent directors: 50% at Bharti Airtel, Bajaj Auto, Tata Motors and ITC, 72% at HDFC Bank and 44% at L&T.'
+      ] },
+      { type: 'h', text: 'Findings on structure' },
+      { type: 'list', items: [
+        'Chairman’s independence: most chairs are reasonably independent; ITC, with an executive chair, is the exception. On this measure the family companies did comparatively well, and HDFC Bank’s independent part-time chair was the best arrangement.',
+        'Separation of chair and management: four of the five with data separate the roles; ITC does not, a concern given its size.',
+        'Promoter holding: ITC and L&T are entirely publicly held, so ITC, though weaker on the first two parameters, scores highest here; family businesses have the higher promoter holdings.'
+      ] },
+      { type: 'p', text: 'The labels “family” and “professional” are not clean. Tata Motors is controlled by Tata Sons, whose majority owners are charitable trusts, and is run by professionals; ITC and L&T have no promoter but long-serving executive leadership. The comparison is best read as a way of applying the governance parameters, not as a ranking.' }
+    ]
+  },
+  {
+    id: 'esg-07-t09', title: 'Promoter holding and financial performance: reading the regression study',
+    key: 'The module regresses each company’s promoter holding (2018–22) against PBDIT, PBIT and net profit margins and finds a strong link for Bharti Airtel’s operating margins but not its net margin, weak links for Bajaj Auto and Tata Motors, and strong links for HDFC Bank; with five data points per company these are illustrations, not proof of cause.',
+    body: [
+      { type: 'p', text: 'The module, marking the analysis “for information only”, tests whether promoter holding explains three financial measures (PBDIT margin, PBIT margin and net profit margin; for HDFC Bank, net interest margin, operating profit margin and net profit margin) over 2018–2022, using correlation (multiple R) and the coefficient of determination (R²).' },
+      { type: 'list', items: [
+        'Bharti Airtel: R = 0.97 and R² = 0.94 for both PBDIT and PBIT margins, read as the promoters steering operating performance well; for net profit margin R = 0.34 and R² = 0.12, read as a failure to carry operating gains through to the bottom line.',
+        'Bajaj Auto: R² of 0.023 (PBDIT), 0.021 (PBIT) and 0.16 (net), read by the module as poor strategic decisions by a family board.',
+        'Tata Motors: R² of 0.34, 0.19 and 0.14, read as suggesting that outside directors with deep sector knowledge might have done better.',
+        'HDFC Bank: R² of 0.85 (net interest margin), 0.55 (operating profit margin) and 0.91 (net profit margin), read as the benefit of professional, non-promoter board members.'
+      ] },
+      { type: 'h', text: 'How to read it critically' },
+      { type: 'p', text: 'An examiner may ask what the study shows, so it helps to know its limits. Each regression uses five annual observations, so a high R² can arise by chance. Correlation does not show that promoter holding causes margins: Bharti Airtel’s promoter stake fell while margins rose, so the “positive impact” the module describes is really a negative correlation, and both moves reflect the telecom tariff cycle and the company’s capital raising. A low R² for Bajaj Auto means only that its very stable margins did not move with a stable holding; it says nothing about the board’s quality, and Bajaj Auto was consistently among the most profitable two-wheeler makers. HDFC Bank’s promoter stake barely moved, so the high R² is close to meaningless.' },
+      { type: 'p', text: 'The fair conclusion is narrower than the module’s language. Ownership structure is one input into governance quality; board composition, independence, incentives and controls matter more, and family and professional companies can both perform well or badly.' },
+      { type: 'example', text: 'Asked in an exam whether “higher promoter holding improves profitability”, a strong answer cites the study’s findings, points out that five years of data cannot establish causation and that the results ran in different directions across companies, and concludes that board quality, not ownership type alone, drives sustained performance.' }
+    ]
+  },
+  {
+    id: 'esg-07-t10', title: 'Succession, continuity, sustainability and conflict management in the six companies',
+    key: 'All six companies have board-overseen succession planning (regulation 17(4)), business continuity and disaster plans, board ESG or sustainability committees, and conflict-of-interest codes with senior-management disclosures under regulation 26(5); on these process measures family and professional companies looked alike.',
+    body: [
+      { type: 'h', text: 'Succession planning' },
+      { type: 'p', text: 'LODR regulation 17(4) requires the board to satisfy itself that plans are in place for orderly succession to the board and senior management. All six companies had robust processes. Bharti Airtel’s board and its HR and Nomination Committee oversee talent and succession; Bajaj Auto places a succession framework before the board; Tata Motors’ NRC and board review leadership succession; ITC assesses high-performing employees against defined competencies and maintains a ready pool two levels below the MD; HDFC Bank’s NRC and board review transitions at board and senior levels; L&T identifies successors before positions fall vacant through individual development plans.' },
+      { type: 'h', text: 'Business continuity' },
+      { type: 'p', text: 'Airtel has business continuity and disaster plans and enabled work from home with secure IT; Bajaj Auto adopted a revised risk management framework; ITC has a business continuity and disaster management plan; HDFC Bank’s internal audit reviews its continuity and disaster recovery plans; L&T has emergency preparedness plans at each project site.' },
+      { type: 'h', text: 'Sustainability' },
+      { type: 'p', text: 'Airtel has a board ESG Committee; Tata Motors a Safety, Health and Sustainability Committee; ITC a CSR and Sustainability Committee; HDFC Bank a CSR and ESG Committee supported by an ESG apex committee and sub-committees on product responsibility, environment and social governance; L&T a CSR and Sustainability Committee. Their targets include Tata Motors’ net-zero plan, HDFC Bank’s reporting to CDP and carbon-neutrality goal, and L&T’s commitment to be water neutral by 2035 and carbon neutral by 2040.' },
+      { type: 'h', text: 'Conflict management' },
+      { type: 'p', text: 'Codes of conduct with conflict-of-interest rules apply across all six. Under regulation 26(5) senior management disclose to the board material financial and commercial transactions in which they have a personal interest that may conflict with the company. Related party transaction policies bar interested directors from discussions, ITC directors recuse themselves from conflicted matters, and HDFC Bank separates risk, control and compliance from business functions.' },
+      { type: 'p', text: 'The study’s conclusion is that, on these process measures, the family companies were as well equipped as the professional ones. The differences that matter lie in ownership concentration and the independence of the chair, which is where regulation focuses.' },
+      { type: 'regulation', act: 'SEBI (LODR) Regulations, 2015', sec: '26(5)', name: 'Disclosures by senior management', text: 'Senior management shall make disclosures to the board of directors relating to all material financial and commercial transactions where they have personal interest that may have a potential conflict with the interest of the listed entity at large.' }
+    ]
+  },
+  {
+    id: 'esg-07-t11', title: 'Marico: a promoter professionalising the board',
+    key: 'Harsh Mariwala built Marico from a family trading business, then in 2014 handed the managing director’s role to professional Saugata Gupta and became non-executive chairman, with his children outside the management and board, showing a promoter aligning the family’s interests with other shareholders’.',
+    body: [
+      { type: 'casestudy', text: 'Harsh Mariwala turned a family commodities-trading business into Marico, a leading FMCG and skin-care company founded in 1990. In 2014 he gave the MD’s role to professional Saugata Gupta, made his own role non-executive and stayed as chairman. His children are not in the management or on the board.', ref: 'cs-01' },
+      { type: 'p', text: 'Harsh Mariwala joined his family’s commodities-trading business and transformed it into a consumer-products company, founding Marico in 1990. The market came to see Marico as a well-managed, professionally run company even though the family remained the controlling shareholder.' },
+      { type: 'h', text: 'The steps' },
+      { type: 'list', items: [
+        'Separation of roles: until 2014 Mariwala was Chairman and Managing Director. He then inducted Saugata Gupta, a professional, as MD and CEO and made his own role non-executive, leaving the day-to-day running of the company to professionals.',
+        'Family members earn their place: his son Rishabh worked for three years at Kaya, the group’s skin-care business, and left in 2011 to start his own venture; his daughter Rajvi left after two years. Neither is in the management or on the board.',
+        'Signalling: Mariwala has said he intends to make himself redundant over time. Investing in professional leadership and stepping back shows the market that the promoter’s interests are aligned with those of other stakeholders.'
+      ] },
+      { type: 'h', text: 'Why it matters' },
+      { type: 'p', text: 'The case shows the main routes by which a promoter company becomes professionally managed without the family giving up ownership: separate the chair from the CEO, appoint a professional CEO with real authority, keep family members out of management unless they are the best candidates, and let the board, not the family, hold management to account. Mariwala’s stake, his chairmanship and his values still shape Marico; what changed is that decisions are made through the board and a professional team.' },
+      { type: 'p', text: 'This is the mirror image of the classic family-business failure: instead of succession being a contest between relatives, it is treated as a question of who can run the business best, decided early and openly.' }
+    ]
+  },
+  {
+    id: 'esg-07-t12', title: 'Godrej: defined roles for the next generation, and the 2024 family realignment',
+    key: 'The Godrej group combined family members in clearly defined roles with professional managing directors and required family entrants to be well qualified; in 2024 the family formally split the group into two branches, showing how a family settlement is used to avoid a long dispute.',
+    body: [
+      { type: 'casestudy', text: 'The Godrej group gave each next-generation member a defined role based on individual strengths (Tanya Dubash in brand, Nisaba Godrej at Godrej Consumer Products, Pirojsha Godrej at Godrej Properties) and paired them with professional MDs, after a facilitator had overseen succession planning.', ref: 'cs-02' },
+      { type: 'p', text: 'The Godrej group operates in consumer products, real estate, consumer durables, agri-business and more. As the module describes it, Adi Godrej, a third-generation promoter, chaired Godrej Industries with his brother Nadir as Managing Director, while their cousin Jamshyd Godrej chaired Godrej & Boyce, the consumer durables arm.' },
+      { type: 'h', text: 'How succession was organised' },
+      { type: 'list', items: [
+        'The companies were run by a mix of family members and professionals, and a facilitator was appointed to oversee succession planning.',
+        'Family members wanting management roles had to be well qualified.',
+        'Each of Adi Godrej’s children received a defined area: Tanya Dubash as Executive Director of Godrej Industries and Chief Brand Officer; Nisaba Godrej as Executive Chairperson of Godrej Consumer Products, with a professional MD; Pirojsha Godrej at Godrej Properties, MD and chair from 2012 and Executive Chairperson from April 2017, handing the MD role to a professional.'
+      ] },
+      { type: 'p', text: 'The module concludes that the plan gave the next generation specific, clearly defined roles based on individual strengths.' },
+      { type: 'h', text: 'Updates' },
+      { type: 'p', text: 'Some details have changed since the module was written. Godrej Nature’s Basket was sold in 2019. The professionals named as MDs have since been succeeded (Godrej Consumer Products appointed Sudhir Sitapati as MD and CEO in 2021). Most importantly, in April 2024 the family signed a settlement dividing the group: Adi and Nadir Godrej’s branch took the listed companies (the Godrej Industries Group, including Godrej Consumer Products, Godrej Properties and Godrej Agrovet), while Jamshyd Godrej and Smita Godrej Crishna’s branch took Godrej & Boyce and its land bank (the Godrej Enterprises Group), with arrangements for the shared brand. Nadir Godrej became chairperson of the Godrej Industries Group, with Pirojsha named as his successor.' },
+      { type: 'p', text: 'The realignment is itself a governance lesson. When branches of a family want different things, a negotiated, documented separation with brand-use and non-compete terms preserves value far better than litigation, as the contrasting history of public family disputes in Indian business shows.' }
+    ]
+  },
+  {
+    id: 'esg-07-t13', title: 'The way forward for family businesses',
+    key: 'Family businesses are a large share of India’s economy and are resilient because of their values and patient capital, but to compete globally they must adopt professional governance: independent boards, written succession and family constitutions, transparent ESG reporting, and a clear line between family and management.',
+    body: [
+      { type: 'p', text: 'Family businesses have real strengths. The module cites estimates that they account for about 79% of India’s GDP and that India, with 111 listed family companies worth about US$839 billion, has the third-largest number of family businesses in the world. They are built on trust, integrity and kinship that extend to employees: one survey found 78% of family businesses went out of their way to retain staff in adversity. Because they rely less on outside capital they are often resilient in volatile conditions.' },
+      { type: 'p', text: 'Those strengths do not remove the need for governance. The studies in this chapter point to the same agenda:' },
+      { type: 'list', items: [
+        'Separate the family from the business: family constitution, family council and assembly for family matters; board and management for business matters.',
+        'Plan succession early, choose on capability, define the outgoing leader’s role, and develop the next generation through outside experience and formal programmes.',
+        'Build an independent board with the skills the business needs, an independent or at least non-executive chair, and strong audit and nomination committees.',
+        'Use professional managers, including non-family CEOs or “bridge leaders”, with real authority.',
+        'Protect minority shareholders through rigorous related party transaction approval and disclosure.',
+        'Report ESG performance transparently and state the company’s purpose, which younger customers, employees and investors expect.'
+      ] },
+      { type: 'p', text: 'Professionally run companies are growing fast, and family companies are also doing well. In a globalised and fiercely competitive market, the module’s conclusion is that family companies should take the path of professionalism to grow, keeping their values while adopting the governance that outside investors and talent require.' },
+      { type: 'example', text: 'A ₹2,000 crore listed family company preparing to raise capital from global investors separates the chair and CEO roles, appoints an outside CEO, adds two independent directors with digital and international experience, adopts a family constitution setting entry and retirement rules, and begins BRSR Core reporting with assurance. Investors who had priced in a “family discount” now value it alongside its professionally managed peers.' }
+    ]
+  }
+];
+LEARN.esg['esg-07'].cases = {
+  'cs-01': { title: 'Marico Limited: professionalising the board', citation: 'Case study', text: 'Harsh Mariwala joined his family’s commodities-trading business and transformed it into a consumer-products company, founding Marico in 1990. Marico grew into one of India’s leading FMCG and skin-care companies and is seen by the market as professionally run.\n\nIn 2014 Mariwala, until then Chairman and Managing Director, inducted Saugata Gupta, a professional, as MD and made his own role non-executive. He no longer looks after day-to-day operations but remains chairman. His son Rishabh spent three years at Kaya and left in 2011 to start his own venture; his daughter Rajvi left after two years. Neither is in the management or on the board.\n\nMariwala has said he intends to make himself redundant over time. By investing in professional leadership and staying out of daily management he has shown that the promoter group’s interests are aligned with other stakeholders’. The case is an example of a promoter handing leadership to a professional and distancing the family from operations.' },
+  'cs-02': { title: 'Godrej Group: clear responsibilities for next-generation promoters', citation: 'Case study (with 2024 update)', text: 'The Godrej group, a large conglomerate in consumer products, real estate, consumer durables and animal feed, was run by a mix of family members and professionals. A facilitator oversaw succession planning, and family members seeking management roles had to be well qualified.\n\nAdi Godrej chaired Godrej Industries, his brother Nadir was its MD, and their cousin Jamshyd chaired Godrej & Boyce. Adi’s daughter Tanya Dubash became Executive Director of Godrej Industries and Chief Brand Officer; his daughter Nisaba became Executive Chairperson of Godrej Consumer Products, with a professional MD; his son Pirojsha led Godrej Properties, becoming Executive Chairperson in 2017 and handing the MD role to a professional. Each member had a defined role based on individual strengths.\n\nUpdate: in April 2024 the family agreed to divide the group. The Adi–Nadir branch took the Godrej Industries Group (including the listed Godrej Consumer Products, Godrej Properties and Godrej Agrovet), and the Jamshyd–Smita branch took Godrej & Boyce and the land bank (the Godrej Enterprises Group), with terms on the use of the brand. A documented family settlement of this kind avoids the long disputes that have damaged other family groups.' }
+};
+
+/* ───────────── Chapter 8 · Board Disclosures and Website Disclosures ───────────── */
+LEARN.esg['esg-08'] = [
+  {
+    id: 'esg-08-t01', title: 'Why disclosure matters and where the obligations come from',
+    key: 'Transparency lets shareholders exercise ownership rights on an informed basis, attracts capital and sustains market confidence; companies disclose under the Companies Act and its Rules, the SEBI (LODR) Regulations, SS-4 (recommendatory), the POSH Act and sector laws, in print and on their websites.',
+    body: [
+      { type: 'p', text: 'Market-based monitoring of companies depends on transparency. Shareholders can only exercise their ownership rights, such as voting on directors, approving transactions or selling, if they know what the company is doing. Good disclosure therefore helps a company attract capital and keeps confidence in the capital markets. It also improves public understanding of a company’s structure, activities, policies and performance, including its environmental and ethical standards and its relationship with the communities in which it operates.' },
+      { type: 'p', text: 'Disclosure is made through print (the annual report, newspaper advertisements, notices) and electronic media (the company’s website, stock exchange filings, MCA filings). The main sources of mandatory disclosure are:' },
+      { type: 'list', items: [
+        'the Companies Act, 2013 and its Rules, especially section 134 and Rule 8 of the Companies (Accounts) Rules, 2014 for the board’s report;',
+        'the SEBI (LODR) Regulations, 2015 and other SEBI regulations for listed entities, including regulation 34 and Schedule V for the annual report and regulation 46 for the website;',
+        'the Secretarial Standard on Report of the Board of Directors (SS-4), which is recommendatory;',
+        'the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 and its Rules;',
+        'sector laws for banks, insurers, NBFCs, housing finance companies and public sector undertakings.'
+      ] },
+      { type: 'h', text: 'Disclosure as a governance tool' },
+      { type: 'p', text: 'Disclosure does more than inform. When a company must explain every audit qualification, state how the board was evaluated, publish its related party transactions policy and report its CSR spending, the obligation to explain disciplines the decision itself. Boards behave differently when they know their reasons will be read by shareholders, regulators and the public. That is why the law often prescribes a “comply or explain” or “state reasons” model rather than a bare rule.' },
+      { type: 'p', text: 'The chapter covers two channels. Board disclosures are made principally through the annual report: the financial statements, the board’s report, management discussion and analysis, the corporate governance report and the business responsibility and sustainability report. Website disclosures make policies and key documents permanently available, in some cases as the only place they appear in full.' },
+      { type: 'example', text: 'A listed company’s board adopts a related party transactions policy. LODR regulation 46 requires it on the website, Schedule V requires the web link in the corporate governance report, and section 188 transactions must be reported in Form AOC-2 annexed to the board’s report. An investor reading the annual report can follow the link, read the policy and check each transaction against it.' }
+    ]
+  },
+  {
+    id: 'esg-08-t02', title: 'The annual report and regulation 34 of LODR',
+    key: 'A listed entity sends its annual report to the exchanges and puts it on its website no later than the day it begins dispatch to shareholders; it contains audited standalone and consolidated statements, an indirect-method cash flow statement, the directors’ report, MD&A, and, for the top 1,000 by market capitalisation, the Business Responsibility and Sustainability Report.',
+    body: [
+      { type: 'p', text: 'The annual report is the comprehensive account of a company’s activities over the year, issued to shareholders and other stakeholders to evaluate operating and financial performance. It usually opens with a message from the chairman or the board on the year’s performance and prospects, followed by an account of corporate activities, financial highlights, the management discussion and analysis, the corporate governance report, and the financial statements with their notes (statement of financial position, income statement and cash flow statement, with comparatives for the previous year).' },
+      { type: 'regulation', act: 'SEBI (LODR) Regulations, 2015', sec: '34', name: 'Annual report', text: 'The listed entity submits to the stock exchange, and publishes on its website, the annual report sent to shareholders with the notice of the AGM not later than the day dispatch begins; any revised copy, with details of and explanation for the changes, within 48 hours after the AGM. The annual report contains: audited financial statements and, where applicable, the statement on impact of audit qualifications; consolidated financial statements audited by the statutory auditors; the cash flow statement under the indirect method (AS 3 or Ind AS 7); the directors’ report; the management discussion and analysis report; and, for the top 1,000 listed entities by market capitalisation (calculated as on 31 March), the business responsibility and sustainability report, together with the other disclosures in the Companies Act and Schedule V.' },
+      { type: 'h', text: 'From BRR to BRSR' },
+      { type: 'p', text: 'The business responsibility report (BRR) was discontinued after 2021–22. From 2022–23 the top 1,000 listed entities file the Business Responsibility and Sustainability Report (BRSR), voluntary for them in 2021–22 and voluntary for other listed entities, including SME-listed ones. SEBI later introduced BRSR Core, a set of key indicators subject to reasonable assurance or assessment, phased in by market-capitalisation band from 2023–24, along with value-chain ESG disclosures; the phasing was revised in 2025, so the current glide path should be checked when advising a particular company.' },
+      { type: 'h', text: 'Sending the annual report: regulation 36' },
+      { type: 'list', items: [
+        'Soft copies of the full annual report go to shareholders who have registered email addresses with the company or a depository.',
+        'The module states that shareholders without registered email receive a hard copy of the salient features under section 136. LODR was amended in December 2024 so that these shareholders now receive a letter giving the web link (and exact path) where the full annual report is available.',
+        'Hard copies of the full report go to any shareholder who asks.',
+        'The annual report must be sent not less than 21 days before the AGM.'
+      ] },
+      { type: 'example', text: 'A listed company begins emailing its annual report on 2 August for an AGM on 28 August. It must file the same report with the exchanges and put it on its website no later than 2 August. If it corrects an error in the remuneration table after the AGM, the revised report and an explanation go to the exchanges within 48 hours of the meeting.' }
+    ]
+  },
+  {
+    id: 'esg-08-t03', title: 'Schedule V (A) and (B): related party disclosures and management discussion and analysis',
+    key: 'Schedule V requires annual-report disclosure of loans and advances to subsidiaries, associates and director-interested firms, transactions with promoter-group holders of 10% or more, and an MD&A covering industry, opportunities and threats, segments, outlook, risks, internal controls, HR, and explanations for changes of 25% or more in key ratios and in return on net worth.',
+    body: [
+      { type: 'h', text: 'A. Related party disclosure' },
+      { type: 'p', text: 'A listed entity discloses related party transactions under the accounting standard on related party disclosures, plus the following year-end amounts and maximum amounts outstanding during the year:' },
+      { type: 'list', items: [
+        'in the holding company’s accounts: loans and advances in the nature of loans to subsidiaries, to associates, and to firms or companies in which directors are interested, by name and amount (“directors’ interest” as in section 184);',
+        'in the subsidiary’s accounts: the same disclosures as for the parent;',
+        'in the holding company’s accounts: investments by the loanee in shares of the parent or a subsidiary, where the company has made a loan or advance in the nature of loan;',
+        'transactions with any person or entity in the promoter or promoter group holding 10% or more of the listed entity, in the accounting-standard format.'
+      ] },
+      { type: 'p', text: 'These disclosures do not apply to listed banks.' },
+      { type: 'h', text: 'B. Management discussion and analysis' },
+      { type: 'p', text: 'Within the limits of its competitive position, the MD&A discusses:' },
+      { type: 'list', items: [
+        'industry structure and developments; opportunities and threats; segment-wise or product-wise performance; outlook; risks and concerns;',
+        'internal control systems and their adequacy;',
+        'financial performance with respect to operational performance;',
+        'material developments in human resources and industrial relations, including the number employed;',
+        'significant changes (25% or more over the previous year) in key ratios with detailed explanations: debtors turnover, inventory turnover, interest coverage, current ratio, debt-equity, operating profit margin and net profit margin, or sector-specific equivalents;',
+        'any change in return on net worth with an explanation.'
+      ] },
+      { type: 'p', text: 'Disclosure of accounting treatment: where a treatment different from an accounting standard has been followed, the fact is disclosed with management’s explanation of why the alternative gives a truer and fairer view.' },
+      { type: 'h', text: 'Why the MD&A matters' },
+      { type: 'p', text: 'The financial statements tell investors what happened; the MD&A tells them why, and what management expects next. The requirement to explain any ratio that moves by a quarter or more stops management from presenting good numbers and silently passing over bad ones. A well-written MD&A is specific to the business and candid about risks; a boilerplate one is a governance warning sign.' },
+      { type: 'example', text: 'A company’s debtors turnover falls from 8 to 5.5 times. Because the change exceeds 25%, the MD&A must explain it, for instance that a large government customer delayed payments and that a provision has been made. Silence on the change would breach Schedule V.' }
+    ]
+  },
+  {
+    id: 'esg-08-t04', title: 'The corporate governance report (1): philosophy, board and committees',
+    key: 'The corporate governance section states the governance philosophy and discloses board composition and categories, attendance, other directorships, meetings, relationships, holdings of non-executives, the skills matrix, the board’s confirmation of independence and reasons for early ID resignations, and the terms, membership and meetings of the audit, nomination, stakeholders’ relationship and risk committees.',
+    body: [
+      { type: 'p', text: 'Part C of Schedule V lists what the corporate governance report must contain. It begins with a brief statement of the company’s philosophy on the code of governance.' },
+      { type: 'h', text: 'Board of directors' },
+      { type: 'list', items: [
+        'composition and category of each director (promoter, executive, non-executive, independent non-executive, nominee, with the institution represented and whether as lender or equity investor);',
+        'attendance of each director at board meetings and the last AGM;',
+        'number of other boards and committees of which each director is a member or chairperson, and, from 2018–19, the names of the listed entities where the person is a director and the category of directorship;',
+        'number and dates of board meetings held;',
+        'relationships between directors inter se;',
+        'shares and convertible instruments held by non-executive directors;',
+        'web link to details of familiarisation programmes for independent directors;',
+        'a chart or matrix of the core skills, expertise and competencies the board has identified as needed for its business and sector and those actually available, and (from 2019–20) the names of directors who have them;',
+        'confirmation that, in the board’s opinion, the independent directors meet the conditions in the regulations and are independent of management;',
+        'detailed reasons for the resignation of an independent director before the end of tenure, with the director’s confirmation that there are no other material reasons.'
+      ] },
+      { type: 'h', text: 'Committees' },
+      { type: 'list', items: [
+        'Audit committee: brief terms of reference; composition, members and chairperson; meetings and attendance.',
+        'Nomination and remuneration committee: the same, plus the performance evaluation criteria for independent directors.',
+        'Stakeholders’ relationship committee: the non-executive director heading it; the compliance officer’s name and designation; complaints received, not solved to shareholders’ satisfaction, and pending.',
+        'Risk management committee: terms of reference; composition; meetings and attendance.'
+      ] },
+      { type: 'p', text: 'These items let shareholders test whether the board is genuinely independent and effective: whether directors attend, whether they are over-committed elsewhere, whether the skills the board says it needs are actually present, and why an independent director left early. The last requirement followed several cases where independent directors resigned citing “personal reasons” shortly before governance problems surfaced.' },
+      { type: 'example', text: 'An independent director resigns eighteen months into a five-year term. The company discloses her letter, which cites concerns over delayed information on a subsidiary’s loans, and her confirmation that there are no other material reasons. The corporate governance report repeats the reasons. Investors and the exchanges can then ask the company the right questions.' }
+    ]
+  },
+  {
+    id: 'esg-08-t05', title: 'The corporate governance report (2): remuneration, meetings, shareholder information and other disclosures',
+    key: 'The report also covers directors’ remuneration in detail, the last three AGMs and postal ballots, means of communication, general shareholder information (including credit ratings), and “other disclosures” such as material RPTs, penalties, the vigil mechanism, auditor fees, POSH complaints and the PCS certificate that no director is debarred; it is accompanied by the CEO’s code-of-conduct declaration, a compliance certificate and suspense-account details.',
+    body: [
+      { type: 'h', text: 'Remuneration of directors' },
+      { type: 'list', items: [
+        'all pecuniary relationships or transactions of non-executive directors with the entity;',
+        'criteria for payments to non-executive directors (or a web link);',
+        'elements of each director’s package (salary, benefits, bonuses, stock options, pension), fixed and performance-linked components with the criteria, service contracts, notice period, severance fees, and stock option details including any discount and vesting and exercise periods.'
+      ] },
+      { type: 'h', text: 'General meetings, communication and shareholder information' },
+      { type: 'list', items: [
+        'location and time of the last three AGMs, special resolutions passed at them, postal ballots in the last year with voting pattern, who conducted them, any proposed postal ballot and the procedure;',
+        'means of communication: quarterly results, newspapers used, website, official news releases, presentations to institutional investors and analysts;',
+        'general shareholder information: AGM details, financial year, dividend payment date, exchanges and listing-fee confirmation, reasons for any suspension, registrar and transfer agent, share transfer system, distribution of shareholding, dematerialisation, outstanding GDRs, ADRs, warrants or convertibles, commodity and forex risk and hedging, plant locations, correspondence address, and all credit ratings with revisions. The December 2024 LODR amendment removed the stock code, monthly high and low prices and comparison with broad indices from this list.'
+      ] },
+      { type: 'h', text: 'Other disclosures' },
+      { type: 'list', items: [
+        'materially significant RPTs with potential conflict; non-compliances, penalties and strictures by exchanges, SEBI or any authority on capital-market matters in the last three years;',
+        'the vigil mechanism and an affirmation that no personnel has been denied access to the audit committee;',
+        'compliance with mandatory requirements and adoption of discretionary ones (Part E of Schedule II);',
+        'web links to the material-subsidiary and RPT policies; commodity price risks and hedging; use of preferential or QIP funds (regulation 32(7A));',
+        'a certificate from a practising company secretary that no director is debarred or disqualified by SEBI, the MCA or any authority;',
+        'any mandatory committee recommendation the board did not accept, with reasons;',
+        'total fees paid by the entity and its subsidiaries to the statutory auditor and its network entities;',
+        'POSH Act complaints filed, disposed of and pending during the year;',
+        'loans and advances to firms or companies in which directors are interested (not for listed banks).'
+      ] },
+      { type: 'p', text: 'Any non-compliance with these items must be disclosed with reasons, as must the extent of adoption of discretionary requirements, and compliance with regulations 17 to 27 and 46(2)(b) to (i).' },
+      { type: 'h', text: 'Accompanying documents' },
+      { type: 'list', items: [
+        'D: a declaration signed by the CEO that board members and senior management have affirmed compliance with the code of conduct;',
+        'E: a compliance certificate from the auditors or a practising company secretary on the conditions of corporate governance, annexed to the directors’ report;',
+        'F: for shares in the demat suspense or unclaimed suspense account, the shareholders and shares at the beginning and end of the year, those who claimed and received shares, and a statement that voting rights stay frozen until the rightful owner claims.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-08-t06', title: 'Statement of deviation or variation in use of issue proceeds (regulation 32)',
+    key: 'A listed entity reports quarterly to the exchanges any deviation from the stated objects of a public, rights, preferential or QIP issue and any category-wise variation between projected and actual use, after review by the audit committee, explains it in the directors’ report, and files monitoring agency reports within 45 days of quarter-end.',
+    body: [
+      { type: 'p', text: 'Investors subscribe to an issue on the strength of the objects stated in the offer document or the explanatory statement. Regulation 32 makes the company account for whether the money is used as promised.' },
+      { type: 'regulation', act: 'SEBI (LODR) Regulations, 2015', sec: '32', name: 'Statement of deviation(s) or variation(s)', text: 'The listed entity submits to the stock exchange quarterly, for a public issue, rights issue, preferential issue, QIP and similar issues: (a) deviations, if any, in the use of proceeds from the objects stated in the offer document or explanatory statement; and (b) category-wise variation (capital expenditure, sales and marketing, working capital and so on) between projected and actual utilisation. The statements continue until the proceeds are fully used or the purpose achieved, are reviewed by the audit committee before submission, and any variation is explained in the directors’ report.' },
+      { type: 'list', items: [
+        'An annual statement of funds used for purposes other than those stated, certified by the statutory auditors, is placed before the audit committee until the money is fully used.',
+        'Where a monitoring agency has been appointed under the ICDR Regulations, its comments or report are submitted to the exchanges within 45 days from the end of each quarter, and placed before the audit committee quarterly, promptly on receipt.',
+        'Where funds were raised by preferential allotment or QIP, the annual report discloses their utilisation every year until they are fully used.',
+        'Under the Companies Act, a company may change the objects of a prospectus issue while money remains unused only by special resolution through postal ballot, with the details and justification published (section 13(8) and section 27).'
+      ] },
+      { type: 'p', text: 'The audit committee’s review is the governance safeguard. It must be satisfied that any diversion was permitted, approved by shareholders where required and fully disclosed; unexplained diversion of issue proceeds is a classic route to minority-shareholder loss and a frequent subject of SEBI enforcement.' },
+      { type: 'example', text: 'A company raises ₹300 crore through a QIP for a new plant (₹220 crore) and working capital (₹80 crore). By the third quarter it has spent ₹40 crore on the plant but ₹120 crore on working capital. The quarterly statement must show the category-wise variation, the audit committee must review it, the monitoring agency’s report goes to the exchanges within 45 days of quarter-end, and the directors’ report must explain the shift.' }
+    ]
+  },
+  {
+    id: 'esg-08-t07', title: 'The board’s report: purpose, preparation and SS-4',
+    key: 'The board’s report is the board’s principal communication with shareholders, attached to the financial statements at every AGM; its contents come from section 134 and Rule 8 of the Companies (Accounts) Rules plus many other sections, and SS-4 (effective 1 October 2018, recommendatory) sets principles for preparing it.',
+    body: [
+      { type: 'p', text: 'The board’s report informs shareholders, and through them lenders, bankers, government, prospective investors and the public, about the company’s performance, its major policies, changes in management, plans for expansion, modernisation and diversification, and the developments that may affect its business. It reflects the level of corporate governance in the company. Every company must present its financial statements with the board’s report at each AGM.' },
+      { type: 'p', text: 'The report is prepared on the standalone financial statements but highlights the performance of subsidiaries, associates and joint ventures and their contribution to the whole. Its contents are prescribed mainly by section 134(3) and Rule 8 of the Companies (Accounts) Rules, 2014, but sections 43, 54, 62, 67, 92, 129, 131, 135, 149, 168, 177, 178, 188, 197 and 204 also require items in it. Listed companies add the LODR requirements. The secretarial audit report under section 204 is annexed.' },
+      { type: 'h', text: 'Practical preparation' },
+      { type: 'p', text: 'The report is prepared by the secretarial department under the company secretary. Good practice is to treat it as a project running all year:' },
+      { type: 'list', items: [
+        'at the start of the financial year, send each business, finance and accounts function a “to do” list of reportable matters;',
+        'require significant events to be reported immediately, so that those covered by LODR regulation 30 can be disclosed to the exchanges within 24 hours;',
+        'collect other inputs in an “AGM folder” for use when the annual report is finalised;',
+        'send reminders as the year closes, so that no reportable event is missed.'
+      ] },
+      { type: 'h', text: 'Secretarial Standard SS-4' },
+      { type: 'p', text: 'SS-4, the Secretarial Standard on Report of the Board of Directors, was formulated by the ICSI’s Secretarial Standards Board and is effective from 1 October 2018. Unlike SS-1 and SS-2, it is recommendatory. It sets principles for disclosures in the board’s report consistent with the Act; if a later amendment of the Act makes it inconsistent, the Act prevails. SS-4 often asks for a nil statement so that the report is complete in one document: for example, it should say so if no amount is transferred to reserves or no dividend is recommended. Sector regulators (for PSUs, insurers, NBFCs, housing finance companies) may require further disclosures.' },
+      { type: 'example', text: 'In June a plant is shut for three weeks after a fire. The plant head reports it the same day under the CS’s annual instructions; the company discloses it to the exchanges within 24 hours under regulation 30, and the CS files a note in the AGM folder. In the board’s report, the event appears under the state of the company’s affairs, and the risk section explains the steps taken to prevent recurrence.' }
+    ]
+  },
+  {
+    id: 'esg-08-t08', title: 'Section 134(3) (a)–(d): annual return, meetings, the Directors’ Responsibility Statement, frauds and ID declarations',
+    key: 'The board’s report gives the web address of the annual return, the number (and under SS-4 the dates) of board meetings, the Directors’ Responsibility Statement under section 134(5), frauds reported by auditors below the reporting threshold, and a statement that independent directors have given their declarations of independence.',
+    body: [
+      { type: 'list', items: [
+        '(a) The web address, if any, where the annual return under section 92(3) has been placed.',
+        '(b) The number of board meetings during the year; SS-4 asks for the number and dates.',
+        '(c) The Directors’ Responsibility Statement under section 134(5).',
+        '(ca) Details of frauds reported by the auditor under section 143(12) other than those reportable to the Central Government: nature and description, approximate amount, parties involved if no remedial action has been taken, and remedial action taken. Frauds of ₹1 crore or more are reported by the auditor directly to the Central Government; smaller ones are reported to the audit committee or board and disclosed here.',
+        '(d) A statement on the declarations of independence given by independent directors under section 149(7), which are given at the first board meeting the director attends, then at the first meeting of every financial year and whenever circumstances change. SS-4 adds a statement that the independent directors have complied with the Code for Independent Directors in Schedule IV.'
+      ] },
+      { type: 'section', act: 'Companies Act, 2013', sec: '134(5)', name: 'Directors’ Responsibility Statement', text: 'The statement shall state that: (a) the applicable accounting standards had been followed in preparing the annual accounts, with proper explanation of material departures; (b) the directors had selected accounting policies, applied them consistently and made reasonable and prudent judgements and estimates so as to give a true and fair view of the state of affairs and of the profit or loss; (c) the directors had taken proper and sufficient care to maintain adequate accounting records for safeguarding the assets and preventing and detecting fraud and other irregularities; (d) the annual accounts were prepared on a going concern basis; (e) in the case of a listed company, the directors had laid down internal financial controls that are adequate and operating effectively; and (f) the directors had devised proper systems to ensure compliance with all applicable laws, adequate and operating effectively.' },
+      { type: 'p', text: '“Internal financial controls” means the policies and procedures for the orderly and efficient conduct of business, adherence to policies, safeguarding of assets, prevention and detection of frauds and errors, accuracy and completeness of accounting records, and timely preparation of reliable financial information.' },
+      { type: 'caselaw', text: 'Where a company did not follow the accounting standards it claimed to have followed in its Directors’ Responsibility Statement, the NCLT allowed compounding of the offence on payment of compounding fees.', ref: 'cl-01' },
+      { type: 'draft', title: 'Directors’ Responsibility Statement (extract from Board’s Report)', lines: [
+        'DIRECTORS’ RESPONSIBILITY STATEMENT',
+        'Pursuant to section 134(5) of the Companies Act, 2013, the Board of Directors, to the best of its knowledge and ability, confirms that:',
+        '(a) in the preparation of the annual accounts for the financial year ended {{31 March 2026}}, [[the applicable accounting standards have been followed and there are no material departures]];',
+        '(b) [[the Directors have selected such accounting policies and applied them consistently and made judgements and estimates that are reasonable and prudent so as to give a true and fair view of the state of affairs of the Company]] at the end of the financial year and of the profit of the Company for that period;',
+        '(c) [[the Directors have taken proper and sufficient care for the maintenance of adequate accounting records]] in accordance with the provisions of the Act for safeguarding the assets of the Company and for preventing and detecting fraud and other irregularities;',
+        '(d) the Directors have prepared the annual accounts [[on a going concern basis]];',
+        '(e) [[the Directors have laid down internal financial controls to be followed by the Company and such internal financial controls are adequate and operating effectively]]; and',
+        '(f) [[the Directors have devised proper systems to ensure compliance with the provisions of all applicable laws and such systems are adequate and operating effectively]].',
+        '>For and on behalf of the Board of Directors',
+        '>{{Name}}',
+        '>Chairperson',
+        '>DIN: {{00000000}}',
+        'Place: {{Mumbai}}',
+        'Date: {{12 May 2026}}'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-08-t09', title: 'Section 134(3) (e)–(l): policies, audit qualifications, loans, related parties, state of affairs, reserves, dividend and material changes',
+    key: 'The board’s report sets out the nomination and remuneration policy, explains every qualification or adverse remark by the statutory, cost and secretarial auditors, gives section 186 particulars, reports section 188 contracts in Form AOC-2, describes the state of affairs, states transfers to reserves and the dividend recommended, and reports material changes between year-end and the report date.',
+    body: [
+      { type: 'list', items: [
+        '(e) For companies that must have a nomination and remuneration committee: the policy on directors’ appointment and remuneration, including criteria for qualifications, positive attributes and independence (section 178(3)), and the remuneration policy for directors, KMP and other employees (section 178(4)). The policy must keep remuneration reasonable and sufficient to attract and retain quality directors, relate it clearly to performance, and balance fixed and incentive pay. Where the policy is on the website, its salient features, changes and web address suffice.',
+        '(f) Explanations or comments on every qualification, reservation, adverse remark or disclaimer by the statutory auditor (section 143(3)(h)), the cost auditor (section 148) and the secretarial auditor (section 204(3)), including the reasons for any material deviation.',
+        '(g) Particulars of loans, guarantees and investments under section 186.',
+        '(h) Particulars of contracts or arrangements with related parties under section 188(1), in Form AOC-2 (Rule 8(2)).',
+        '(i) The state of the company’s affairs: relevant changes since the previous report with a material bearing on performance, and the previous year’s figures for production and sales targets, with reasons for substantial deviations.',
+        '(j) Amounts proposed to be carried to reserves; if none, a statement to that effect (for example: “The Board has decided not to transfer any amount to the reserves for the year under review.”).',
+        '(k) The dividend recommended, per share and as a percentage. SS-4 adds the interim dividend declared, the total dividend for the year, compliance with the dividend distribution policy (with reasons for deviation), and any payment from reserves; if no dividend is recommended, a statement to that effect.',
+        '(l) Material changes and commitments affecting the financial position between the end of the financial year and the date of the report.'
+      ] },
+      { type: 'h', text: 'Exemptions' },
+      { type: 'p', text: 'By notification of 5 June 2015, clause (e) does not apply to government companies, and clause (p) (board evaluation) does not apply where directors are evaluated by the administrative ministry or department under its own methodology. Specified IFSC public and private companies need not repeat in the board’s report information already in the financial statements (notification of 4 January 2017).' },
+      { type: 'p', text: 'Generally, where any section 134(3) disclosure is in the financial statements it may be cross-referenced rather than repeated, and where the policy under clause (e) or (o) is on the website, a summary and the web address are sufficient.' },
+      { type: 'example', text: 'The secretarial auditor notes that the company held its fourth board meeting 128 days after the third. The board’s report must explain the observation in full, for instance that the meeting was rescheduled when two directors were taken ill, that the delay was eight days, and that the calendar has since been fixed a year ahead to prevent recurrence. An unexplained qualification breaches section 204(3) and section 134(3)(f).' }
+    ]
+  },
+  {
+    id: 'esg-08-t10', title: 'Section 134(3) (m)–(p): energy and technology, risk, CSR and board evaluation',
+    key: 'The board’s report covers conservation of energy, technology absorption and foreign exchange (Rule 8(3)), the risk management policy and risks that may threaten the company’s existence, the CSR policy and annual CSR report (with reasons for any unspent amount and impact assessments), and, for listed and larger public companies, how the formal evaluation of the board, committees and directors was done.',
+    body: [
+      { type: 'h', text: '(m) Energy, technology and foreign exchange (Rule 8(3))' },
+      { type: 'list', items: [
+        'Conservation of energy: steps taken and their impact, use of alternate sources of energy, capital investment in energy-conservation equipment.',
+        'Technology absorption: efforts made, benefits (product improvement, cost reduction, product development, import substitution), details of technology imported in the last three years (what, when, whether fully absorbed and if not why), and R&D expenditure.',
+        'Foreign exchange earnings and outgo in terms of actual inflows and outflows.',
+        'A government company producing defence equipment is exempt; a company to which none applies should say so.'
+      ] },
+      { type: 'h', text: '(n) Risk management' },
+      { type: 'p', text: 'A statement on the development and implementation of a risk management policy, including the elements of risk which in the board’s opinion may threaten the company’s existence. In practice the section describes the framework, whether a risk management committee exists, the key risks and mitigation.' },
+      { type: 'h', text: '(o) Corporate Social Responsibility' },
+      { type: 'p', text: 'A company covered by section 135(1) discloses the contents of its CSR policy (also on its website), the composition of the CSR committee, and the initiatives taken. It must spend at least 2% of its average net profits of the three preceding financial years; if it does not, the board’s report must give the reasons. Since 2021, unspent amounts must also be dealt with: an amount relating to an ongoing project goes to an Unspent CSR Account within 30 days of the year-end and is spent within three years; any other unspent amount goes to a Schedule VII fund within six months. An annual report on CSR in the format of Annexure II to the CSR Rules (for financial years from 1 April 2020) is annexed to the board’s report.' },
+      { type: 'list', items: [
+        'Impact assessment: companies with average CSR obligation of ₹10 crore or more over the three preceding years must have an independent agency assess projects of ₹1 crore or more completed at least a year earlier; the reports go to the board and are annexed to the CSR report.',
+        'Expenditure on impact assessment may be counted as CSR up to 5% of the year’s CSR spend or ₹50 lakh, whichever is less.'
+      ] },
+      { type: 'h', text: '(p) Board evaluation' },
+      { type: 'p', text: 'Every listed company and every other public company with paid-up capital of ₹25 crore or more at the end of the preceding financial year includes a statement on how the formal annual evaluation of the board, its committees and individual directors was made (Rule 8(4)).' },
+      { type: 'example', text: 'A company’s CSR obligation is ₹6 crore; it spends ₹4.5 crore, of which ₹1 crore is committed to a three-year school-building project. Within 30 days of year-end it transfers ₹1 crore to its Unspent CSR Account; within six months it transfers the remaining ₹0.5 crore to a Schedule VII fund such as the PM CARES Fund. The board’s report explains the shortfall and the transfers.' }
+    ]
+  },
+  {
+    id: 'esg-08-t11', title: 'Other matters under Rule 8(5) and the abridged report for OPCs and small companies',
+    key: 'Rule 8(5) adds the financial highlights, changes in business, director and KMP changes (with the board’s view on new IDs’ integrity and proficiency), subsidiaries joining or leaving, deposits, significant orders, internal financial controls, cost records, the POSH committee, IBC proceedings and one-time-settlement valuation differences; OPCs and small companies file a shorter report under Rule 8A.',
+    body: [
+      { type: 'p', text: 'Rule 8(5) of the Companies (Accounts) Rules, 2014 requires the board’s report to include:' },
+      { type: 'list', items: [
+        '(i) the financial summary or highlights, set against macro-economic, geopolitical, industry and company-specific factors, and details of any new business or business discontinued, sold or hived off;',
+        '(ii) any change in the nature of business;',
+        '(iii) directors and KMP appointed or resigned during the year, and the board’s opinion on the integrity, expertise and experience (including proficiency in the online self-assessment test) of independent directors appointed; SS-4 adds changes after year-end up to the report date, the mode of appointment or cessation, and directors retiring by rotation and whether they seek reappointment;',
+        '(iv) companies that became or ceased to be subsidiaries, joint ventures or associates;',
+        '(v)–(vi) deposits accepted, unpaid or unclaimed, defaults (number and amount at the beginning, maximum during and end of the year), and deposits not complying with Chapter V;',
+        '(vii) significant and material orders of regulators, courts or tribunals affecting going concern status and future operations;',
+        '(viii) adequacy of internal financial controls with reference to the financial statements;',
+        '(ix) whether cost records under section 148(1) are required and maintained;',
+        '(x) compliance with the provisions on constituting the Internal Complaints Committee under the POSH Act;',
+        '(xi) applications made or proceedings pending under the Insolvency and Bankruptcy Code, 2016, with status;',
+        '(xii) the difference between the valuation at a one-time settlement and the valuation when the loan was taken from banks or financial institutions, with reasons.'
+      ] },
+      { type: 'p', text: 'Update: the Companies (Accounts) Second Amendment Rules, 2025 (notified 30 May 2025, effective 14 July 2025) expanded clause (x) so that the report also gives the number of POSH complaints received, disposed of and pending for more than ninety days, and added clause (xiii), a statement of compliance with the Maternity Benefit Act, 1961.' },
+      { type: 'h', text: 'One Person Companies and small companies (Rule 8A)' },
+      { type: 'p', text: 'Rule 8 does not apply to OPCs and small companies. Their abridged report, prepared on standalone statements, contains: the web address of the annual return; the number of board meetings; the Directors’ Responsibility Statement; frauds reported by auditors (other than to the Central Government); explanations of auditor qualifications; the state of affairs; financial highlights; material changes after year-end in the nature of business and their effect; directors appointed or resigned; significant orders affecting going concern; and related party contracts in Form AOC-2.' },
+      { type: 'example', text: 'A small private company’s board’s report runs to two pages: the web link to its annual return, five board meetings, the responsibility statement, “no frauds reported by the auditors”, “the auditor’s report contains no qualification”, a paragraph on sales growth, a note that a director resigned in October, “no significant orders”, and AOC-2 for its rent paid to a director’s firm. It need not report on energy conservation, CSR, risk policy or board evaluation.' }
+    ]
+  },
+  {
+    id: 'esg-08-t12', title: 'Share-capital and group disclosures: DVRs, sweat equity, ESOPs, section 67 and subsidiaries',
+    key: 'In the year of issue the board’s report discloses the terms of equity shares with differential rights and of sweat equity, every year it gives ESOP details, it reports employee-trust shares voted indirectly under section 67, and the financial statements carry Form AOC-1 on subsidiaries, associates and joint ventures.',
+    body: [
+      { type: 'h', text: 'Equity shares with differential rights (section 43, Rule 4(4))' },
+      { type: 'p', text: 'For the year in which the issue is completed: total shares allotted with differential rights; details of the voting and dividend rights; their percentage of post-issue capital and of total voting rights; issue price; promoters, directors or KMP to whom issued; any change in control; diluted EPS for each class; and pre- and post-issue shareholding with voting rights. The rule refers to clause 35 of the listing agreement, now replaced by regulation 31 of LODR.' },
+      { type: 'h', text: 'Sweat equity (section 54, Rule 8)' },
+      { type: 'p', text: 'Listed companies issue sweat equity under SEBI regulations; unlisted ones under Rule 8. For the year of issue: date of board approval; reasons; class of shares; number; classes of directors or employees; principal terms including basis of valuation; period of association; names and relationship with promoters or KMP; price; consideration including non-cash; any breach of the managerial remuneration ceiling and how it is dealt with; conformity with accounting standards; and diluted EPS.' },
+      { type: 'h', text: 'Employee stock options (section 62(1)(b), Rule 12(9))' },
+      { type: 'p', text: 'Every year: options granted, vested, exercised and lapsed; shares arising on exercise; exercise price; variation of terms; money realised; options in force; and employee-wise grants to KMP, to any employee receiving 5% or more of the year’s grants, and to employees granted 1% or more of issued capital in a year.' },
+      { type: 'h', text: 'Section 67 employee schemes' },
+      { type: 'p', text: 'Where employees do not exercise voting rights directly on shares bought under a scheme funded by the company, the report names the employees, the reasons, who exercises the votes, the shares and their percentage of capital, the meeting, the resolutions, the percentage of voting power and whether votes were for or against.' },
+      { type: 'h', text: 'Subsidiaries, associates and joint ventures' },
+      { type: 'p', text: 'The board’s report highlights their performance and contribution (Rule 8(1)). Under the proviso to section 129(3) and Rule 5, a separate statement of the salient features of their financial statements is attached in Form AOC-1.' },
+      { type: 'example', text: 'In 2025–26 a listed company grants 2,00,000 options, of which 15,000 go to its CFO (a KMP) and 12,000 to a senior engineer, 6% of the year’s grants. The board’s report must list both by name; the engineer appears because his grant exceeds the 5% threshold, not because of his designation.' }
+    ]
+  },
+  {
+    id: 'esg-08-t13', title: 'Website disclosures under LODR (regulations 46 and 62)',
+    key: 'A listed entity must keep a functional website with a separate investor section carrying, among others, its business, ID terms, committees, codes, vigil mechanism, policies, familiarisation details, grievance contacts, financial results and annual report, shareholding, analyst-meet schedules, call recordings and transcripts, credit ratings, subsidiary accounts and the annual return, updated within two working days of any change.',
+    body: [
+      { type: 'p', text: 'The Companies Act does not require a company to have a website, but LODR requires every listed entity to maintain a functional one. Regulation 46(2) lists what it must carry in a separate section:' },
+      { type: 'list', items: [
+        'details of its business; terms and conditions of appointment of independent directors; composition of board committees; code of conduct for directors and senior management; vigil mechanism and whistle-blower policy;',
+        'criteria for payments to non-executive directors (if not in the annual report); RPT policy; material-subsidiary policy;',
+        'familiarisation programmes for independent directors: number attended and hours spent (for the year and cumulatively) and other details;',
+        'the grievance-redressal email address and contact details of officials handling investor grievances;',
+        'financial information: notice of the board meeting on results, the results on conclusion of the meeting, and the complete annual report;',
+        'shareholding pattern; agreements with media companies; the schedule of analyst and institutional investor meets and the presentations made;',
+        'audio or video recordings of earnings calls before the next trading day or within 24 hours, whichever is earlier, and transcripts within five working days (mandatory since 1 April 2022), kept for at least five years;',
+        'the new and old name for a year after a change of name; newspaper publications under regulation 47; all credit ratings, updated on revision;',
+        'audited financial statements of each subsidiary at least 21 days before the AGM (with special rules for foreign subsidiaries);',
+        'the secretarial compliance report (regulation 24A); the materiality policy and the KMP authorised to determine materiality (regulation 30); regulation 30 disclosures; statements of deviation (regulation 32); the dividend distribution policy (regulation 43A); and the annual return under section 92.'
+      ] },
+      { type: 'p', text: 'The entity must ensure the contents are correct and update any change within two working days.' },
+      { type: 'h', text: 'Entities with listed debt (regulation 62)' },
+      { type: 'p', text: 'An entity with listed non-convertible securities hosts its business details, financial information and annual report, grievance contacts and email, the debenture trustee’s name and contact details, all information, notices and reports concerning those securities, compliance reports filed, and information on defaults in interest or redemption, failure to create a charge, and rating revisions.' },
+      { type: 'h', text: 'The listing agreement clauses in the module’s glossary' },
+      { type: 'p', text: 'The glossary refers to clauses of the old equity listing agreement, which LODR replaced on 1 December 2015. Clause 54 (functional website) is now regulation 46; clause 49’s provisions on the code of conduct, whistle-blower policy, material subsidiaries, RPT policy and non-executive director payments are now in regulations 17, 22, 16 and 24, 23 and 46, and Schedule V.' }
+    ]
+  },
+  {
+    id: 'esg-08-t14', title: 'Website disclosures under the Companies Act and Rules',
+    key: 'Where a company has a website, the Companies Act and Rules require it to post, among others, unpaid dividend statements, the CSR policy, listed-company and subsidiary accounts, the vigil mechanism, the remuneration policy, ID appointment terms, notices of general meetings, e-voting and postal ballot notices and results, director candidatures and resignations, deposit circulars, scheme meeting notices and changes of prospectus objects.',
+    body: [
+      { type: 'p', text: 'Most Companies Act website obligations apply “if any”, that is, to companies that have a website; listed companies must have one. The main items:' },
+      { type: 'list', items: [
+        'Section 12(3)(c): name, registered office address, CIN, telephone, fax, email and website on letterheads, bills and official publications; companies doing business online show these on the website.',
+        'Section 13(8) and Rule 32(3) of the Incorporation Rules: details of a special resolution, passed by postal ballot, changing the objects of a prospectus issue with unused money, with the justification.',
+        'Section 124(2): within 90 days of transfer to the Unpaid Dividend Account, a statement of shareholders’ names, last known addresses and unpaid amounts.',
+        'Section 135(4)(a): the CSR policy, and the CSR projects approved by the board.',
+        'Section 136(1): a listed company’s financial statements, consolidated statements, auditor’s report and attachments, and separate audited accounts of each subsidiary.',
+        'Section 177(10): the vigil mechanism; section 178(4): the nomination and remuneration policy; Schedule IV: terms of appointment of independent directors.',
+        'Section 230(3): notice of a Tribunal-convened meeting for a compromise or arrangement.',
+        'Rule 13(2), Appointment Rules: candidature of a person for directorship at least seven days before the general meeting; Rule 15: a director’s resignation within 30 days.',
+        'Rule 4(3), Deposits Rules: the circular inviting deposits; Rule 7(3), Prospectus Rules: notice of variation of terms of contracts or objects.',
+        'Rule 22(1)(b), Incorporation Rules: notice of conversion of a section 8 company.',
+        'Management and Administration Rules: notice of closure of registers (Rule 10), notice of general meetings (Rule 18(3)), e-voting notice and results with the scrutiniser’s report (Rule 20), postal ballot notice until the last date for voting and its results (Rule 22), and a special notice published in newspapers (Rule 23).',
+        'Section 92(3): the annual return.'
+      ] },
+      { type: 'h', text: 'Reading the module’s round-up carefully' },
+      { type: 'p', text: 'The module’s summary sorts these by private, public and listed company. Two points need care. First, nearly all of them apply only if the company has a website. Second, the duty to post separate audited accounts of each subsidiary under section 136 falls on listed companies, not private ones; and the vigil mechanism is mandatory only for listed companies and companies accepting public deposits or borrowing over ₹50 crore from banks and public financial institutions (Rule 7 of the Meetings of Board Rules).' },
+      { type: 'example', text: 'An unlisted public company with a website passes a postal ballot to change the objects of its earlier prospectus issue. It must post the postal ballot notice and keep it up until the last voting date, post the results with the scrutiniser’s report, and post the details of the resolution with the justification under section 13(8) and Rule 32.' }
+    ]
+  }
+];
+LEARN.esg['esg-08'].cases = {
+  'cl-01': { title: 'In re Cambridge Technology Enterprises Ltd.', citation: 'CA No. 59/621A/HDB/2016, NCLT Hyderabad', text: 'The company’s directors stated in the Directors’ Responsibility Statement that the applicable accounting standards had been followed in preparing the annual accounts, when in fact they had not. This breached the requirement for a correct responsibility statement, which the order refers to as section 217 (section 217(2AA) of the Companies Act, 1956, corresponding to section 134(5) of the 2013 Act).\n\nOn the company’s application, the NCLT allowed the offence to be compounded on payment of compounding fees.\n\nThe case shows that the Directors’ Responsibility Statement is not boilerplate: each affirmation is a statement of fact by the board, and a false affirmation is an offence for which the company and officers in default are liable, though it may be compounded.' }
+};
+
+/* ───────────── Chapter 9 · Data Governance ───────────── */
+LEARN.esg['esg-09'] = [
+  {
+    id: 'esg-09-t01', title: 'What data governance is and how it developed',
+    key: 'Data governance is the set of people, processes and technology that keeps an organisation’s data secure, private, accurate, available and usable across its life cycle, based on internal standards and policies; it grew from an IT cataloguing task into a business discipline (“Data Governance 2.0”), accelerated by the major data breaches of 2018.',
+    body: [
+      { type: 'p', text: 'Data governance is everything an organisation does to ensure its data is secure, private, accurate, available and usable. It covers the actions people must take, the processes they must follow and the technology that supports them throughout the data life cycle. Put more formally, it is the process of managing the availability, usability, integrity and security of data in enterprise systems, based on internal data standards and policies that also control how data is used. Effective governance keeps data consistent and trustworthy and prevents its misuse, which matters more as privacy laws multiply and businesses rely on analytics for decisions.' },
+      { type: 'h', text: 'Who does it' },
+      { type: 'p', text: 'A typical programme has a governance team, a steering committee that acts as the governing body, and a group of data stewards. Together they set data standards and policies and the procedures to implement and enforce them, with the stewards doing most of the day-to-day enforcement. Business executives should take part alongside IT and data management teams. Governance is a core part of data management, but it succeeds only if it is tied to clear business benefits.' },
+      { type: 'h', text: 'From IT task to business discipline' },
+      { type: 'list', items: [
+        'First phase: data governance was an IT function focused on cataloguing data, rarely seen or used by the business.',
+        'Data Governance 2.0: digital transformation and big data showed that value could be extracted from the organisation’s data sets. Governance became collaborative, broke down silos and spread accountability across many roles.',
+        '2018: what the Wall Street Journal called a “global reckoning on data governance”. Massive breaches at Equifax, Facebook (Cambridge Analytica), Marriott and Yahoo caused serious reputational damage and falls in market value, and the EU’s GDPR took effect in May 2018.'
+      ] },
+      { type: 'h', text: 'The four activities' },
+      { type: 'list', items: [
+        'Organising: identifying all data sources and bringing the data together.',
+        'Securing: ensuring the data complies with privacy laws and internal policies.',
+        'Managing and presenting: deciding how collated data is presented to the people who need it.',
+        'Using methods and technologies: such as modern data governance platforms.'
+      ] },
+      { type: 'p', text: 'For a board, data governance is now part of corporate governance. Customer data, financial data and ESG data all feed regulatory filings and decisions; a breach can bring penalties under India’s Digital Personal Data Protection Act, 2023, and poor data quality undermines the reliability of the very disclosures the board signs off.' }
+    ]
+  },
+  {
+    id: 'esg-09-t02', title: 'Principles of data governance',
+    key: 'Seven principles are generally accepted: integrity of data and of the people handling it, transparency in how data is used, defined accountability and ownership, auditability of every data decision, standardisation of formats and rules, controlled change management, and stewardship by designated data stewards.',
+    body: [
+      { type: 'list', items: [
+        'Integrity: the most important principle. Everyone making decisions about data, including its use, impact and constraints, must act honestly and ethically, and data must be used only in appropriate ways.',
+        'Transparency: all parties should understand how data is used and whose data it is. Decisions on use or control must be communicated to everyone concerned, which prevents later conflict.',
+        'Accountability and ownership: the owner of each data set is defined and access rights are set by proper procedure. Because data is used across functions, governance defines the decisions, processes and controls for it and who is accountable.',
+        'Auditability: every decision, control and process relating to data can be audited, so each must be documented to prove compliance.',
+        'Standardisation: data used by many teams must follow common formats, definitions and rules on access, security and privacy, or data from one team will not work for another.',
+        'Change management: corrections and changes risk corrupting data, so changes to reference values, metadata, master data and data structures follow proper, proactive or reactive, change procedures.',
+        'Stewardship: accountability goes with responsibility. Data stewards, individuals or groups, are appointed to see that data is stored and used appropriately and in line with best practice.'
+      ] },
+      { type: 'h', text: 'How the principles connect to law' },
+      { type: 'p', text: 'These are management principles, but they map onto legal duties. Transparency corresponds to the notice a data fiduciary must give under the Digital Personal Data Protection Act, 2023 and to GDPR’s transparency principle. Accountability and ownership correspond to the fiduciary’s responsibility for processing by its processors. Auditability is mirrored in the independent data audits required of Significant Data Fiduciaries. Integrity and stewardship underpin the duties to keep personal data accurate, protect it with reasonable security safeguards and erase it when the purpose is served.' },
+      { type: 'example', text: 'A bank’s marketing team wants to use loan-repayment data to target credit-card offers. Under the principles, the data owner (the credit risk head) decides whether the use is appropriate, the decision and its basis are recorded for audit, customers are told how their data will be used, the data steward ensures only the fields needed are shared in the standard format, and the change to the data flow goes through change control. Under the DPDP Act the bank must also check that customers’ consent, or another lawful ground, covers the new purpose.' }
+    ]
+  },
+  {
+    id: 'esg-09-t03', title: 'Why data governance matters: the business value',
+    key: 'Good data governance yields faster and better analysis, clear routes to business goals, consistent regulatory compliance, less duplication, standardised systems and policies, and higher data quality, which in turn builds customer trust and supports confident, data-driven decisions.',
+    body: [
+      { type: 'p', text: 'In the information era, huge volumes of data drive critical processes and decisions every day. Governance sets the rules for managing data, measures its quality and defines how it is interpreted. It is the foundation for sound business planning and accounting and for limiting operational risk. Its main benefits:' },
+      { type: 'list', items: [
+        'Better analysis: higher data quality and findability let analysts find, understand and analyse data more quickly and compliantly.',
+        'Clearly defined goals: governance sets a clear method to achieve business goals.',
+        'Consistent compliance: users stay within regulations, reducing the risk of fines and reputational damage.',
+        'Improved data management: less duplicated effort and higher operational efficiency.',
+        'Standardised systems and policies: common standards build ethics and awareness among users.',
+        'Improved data quality: more accurate business processes and greater customer trust.'
+      ] },
+      { type: 'p', text: 'Without a governance framework, data teams struggle to rely on the integrity of their data, and decisions are slowed or distorted by inaccurate information. With one, the organisation becomes more trustworthy and transparent and can make responsive, data-driven decisions.' },
+      { type: 'h', text: 'A framework in outline' },
+      { type: 'p', text: 'Frameworks such as the one the module reproduces from Imperva typically link: strategy and goals (why data is governed); organisation (the steering committee, data owners and stewards); policies and standards (definitions, quality rules, access, retention, privacy); processes (issue management, change control, monitoring); and technology (catalogues, metadata management, quality tools, security controls), with metrics to measure progress.' },
+      { type: 'h', text: 'The governance angle for the board' },
+      { type: 'p', text: 'Boards increasingly treat data as a strategic asset and a principal risk. LODR requires the risk management committee to cover cyber security and information risks, SEBI requires a cyber security and cyber resilience framework for market intermediaries and infrastructure institutions, and CERT-In directions require cyber incidents to be reported within six hours. A board that cannot rely on the company’s data cannot rely on its financial statements, BRSR disclosures or risk reports.' },
+      { type: 'example', text: 'An NBFC finds that 18% of borrower records have missing or inconsistent PAN numbers across its loan and collections systems. Its quarterly returns to the RBI and its credit-bureau submissions therefore carry errors. A governance programme assigns the operations head as owner of borrower master data, sets a quality threshold, cleans the records against a single master and blocks new records without validated PAN, cutting reporting errors and regulatory risk.' }
+    ]
+  },
+  {
+    id: 'esg-09-t04', title: 'Data governance challenges (1): business value, IT ownership, resources and silos',
+    key: 'Governance programmes stall when managers value speed over well-understood data, when the business assumes IT owns the data, when data owner and steward roles go unfilled or part-time, and when data sits in legacy and new-technology silos; the remedies include a chief data officer, business ownership of data, phased dedicated stewards and metadata management.',
+    body: [
+      { type: 'h', text: '1. Seeing the business value' },
+      { type: 'p', text: 'Managers instinctively value getting data half a day faster but not getting data that is well understood and controlled. The challenge is to show that speed buys nothing without quality and known sources, especially in older organisations adopting digital change slowly. Sharing data with employees, customers and vendors (“data democratisation”) can move the business forward only if governance guardrails exist. The chief data officer (CDO), once a deputy to the CIO and now often a peer, is responsible for a data architecture and platform that enforce governance. The analytics team, which suffers most from poor or misused data, can also champion its value.' },
+      { type: 'h', text: '2. The belief that IT owns the data' },
+      { type: 'p', text: 'Early programmes were handed to IT as a matter of rules and access restrictions, rarely prioritised and cut in IT budget reductions. But IT does not own data: a database administrator owns the database, not the data in it. Decisions about data start with the business; IT enables them. Successful organisations moved governance back to the business, showed stakeholders the risks of not having it, and placed data ownership with business managers: sales owns sales data, marketing owns marketing data. A large EU utility that did this saved 30% on external data management costs, cut data discovery time by 50% and saved €8 million in business impact in 18 months. A data steward working with the DBA can control access sensibly.' },
+      { type: 'h', text: '3. Limited or misallocated resources' },
+      { type: 'p', text: 'Once the C-suite is convinced, someone has to be the data owner (a senior decision-maker, relatively easy) and the data steward (harder, because of a skills shortage). Most organisations start with part-time stewards: business analysts or BI specialists on the business side and data architects or analysts on the IT side. As return on investment is shown, roles should become dedicated; large organisations may have eight to ten stewards across business lines. Specialist data governance consultants can fill gaps for a limited period.' },
+      { type: 'h', text: '4. Siloed data' },
+      { type: 'p', text: 'Silos arise from different technologies and approaches: legacy systems that still work and are too costly to replace, relational databases that handle structured data well, and NoSQL stores for video and social media data that create new silos. The business itself is often siloed. The remedy is to collect metadata about all data types across all technologies with governance tools, map the architecture dynamically rather than in static documents, and show business users how data flows to them, regardless of the underlying platform. Metadata management is fundamental to making governance operational.' }
+    ]
+  },
+  {
+    id: 'esg-09-t05', title: 'Data governance challenges (2): quality, context and control',
+    key: 'Poor data quality destroys trust and use; poor context (unclear meaning) creates distrust even of good data; and too much of the wrong kind of control shuts out the people who could use data best; governance answers with quality metrics, feedback loops, clear definitions and well-understood, targeted controls.',
+    body: [
+      { type: 'h', text: '5. Poor data quality and lack of trust' },
+      { type: 'p', text: 'Poor quality leads to lack of trust, lack of use and lack of strategic results; data becomes an obstacle rather than an aid. Even poor data can produce good results if its limits are understood and adjusted for, so a key task is to find where quality is poor. Typical technical symptoms:' },
+      { type: 'list', items: [
+        '75% of entries in a customer-database field are blank;',
+        'a vendor table accumulates thousands of duplicate rows;',
+        'hundreds of dummy test records are left in a live system.'
+      ] },
+      { type: 'p', text: 'Solutions include data intelligence tools that set and monitor quality metrics and thresholds, and feedback loops through which users report poor data for cleaning. Transparency about available data and its quality lets users decide whether to rely on it.' },
+      { type: 'h', text: '6. Poor data context' },
+      { type: 'p', text: 'Lack of trust does not always mean poor quality; users may simply not know what the data means. Is “Final sales” gross or net? Are records labelled sales opportunities really marketing-qualified leads? These are perception problems, solved by the same feedback loops and by a business glossary that gives every data set full context.' },
+      { type: 'h', text: '7. Lack of (the right) data control' },
+      { type: 'p', text: 'Organisations strong in IT but weak in governance often have too much of the wrong control: fear of attacks or leaks of trade secrets shuts out the very people who could get most value from the data. Governance is not about saying “no” but about being able to say “yes” with confidence. Securing desktops, databases and identities is necessary but cannot be applied well without understanding the data landscape; governance tools map what each data asset is for and what it should and should not be used for, so controls can be targeted.' },
+      { type: 'example', text: 'A manufacturer’s finance and sales teams report different revenue figures to the board because finance uses invoiced revenue net of returns while sales uses booked orders. Neither data set is wrong; the context is missing. The data governance council defines “revenue” in the business glossary, labels each dashboard accordingly, and the board pack uses only the governed definition.' }
+    ]
+  },
+  {
+    id: 'esg-09-t06', title: 'Data governance versus data management, and the key vocabulary',
+    key: 'Data governance sets and enforces the business rules for data (who decides, what standards, which controls); data management is the operational work of capturing, storing, protecting, using and disposing of data under those rules; governance is a subset that steers management.',
+    body: [
+      { type: 'list', items: [
+        'Definition: governance ensures that business rules for data are established and followed; management ensures that all data is captured, managed, used and disposed of properly.',
+        'Scope: governance assures the quality of data and of the management process; management ensures data is collected, stored and managed so authorised users can access it.',
+        'Benefits: governance gives a framework that ensures consistency and reduces errors from out-of-date or incorrect information; management improves efficiency, accuracy and security and reduces human error with large volumes.',
+        'Challenges: for governance, knowing where to start and resistance from staff who dislike new rules; for management, the lack of a single standard for organising data and difficulty retrieving data from scattered sources.',
+        'Best practices: for governance, classifying data with metadata (what it is, who owns it, its purpose) and access control lists; for management, file-naming conventions, quality, labelling, secure storage, backup plans and security.',
+        'Technology: governance uses automation of records management and monitoring of user activity; management uses database management systems, data mining, visualisation and big-data tools.'
+      ] },
+      { type: 'h', text: 'Vocabulary worth knowing' },
+      { type: 'list', items: [
+        'Master data: the single source of truth for critical business entities (customers, products, suppliers); master data management (MDM) is the discipline of tools, processes and rules that maintains it.',
+        'Reference data: a subset of master data used to classify other data (country codes, product categories).',
+        'Metadata: data describing other data; it may be descriptive, structural, administrative, reference, statistical or legal.',
+        'Data steward / stewardship: responsibility for the accessibility, usability and security of data across its life cycle, from creation to deletion.',
+        'Data quality management: rules and validations ensuring accuracy, consistency, timeliness, integrity, validity and completeness.',
+        'Data warehouse: central store of integrated, current and historical data for reporting; data lake: repository for all kinds of raw data regardless of size; data staging: an area where data is validated or corrected before use.',
+        'Data architecture management, data integration and distribution, data migration, DataOps, BI management, document and content management, product information management and workflow automation are the other management areas governance sets strategy for.'
+      ] },
+      { type: 'example', text: 'At a retailer, the data governance council decides that every product must have a unique SKU, a defined category from the reference list and a named data owner, and that price changes need approval. Data management is the work of the master-data team and IT that implements those rules in the ERP, loads data into the warehouse, runs nightly quality checks and backs it up.' }
+    ]
+  },
+  {
+    id: 'esg-09-t07', title: 'Designing a data governance framework: drivers, benefits, pillars and approaches',
+    key: 'A framework is shaped by the organisation’s business drivers and gives a common glossary, assured quality, discoverable data, a single version of the truth and secure, compliant access; its modern pillars are governance of all data assets, a practitioner-led bottom-up model (such as the data mesh) and governance embedded in daily workflows, balancing the control of top-down and the access of bottom-up methods.',
+    body: [
+      { type: 'p', text: 'The most common objective of data governance is to standardise data definitions across the organisation. Beyond that, the organisation’s business drivers determine which data needs control and how much. A healthcare provider, for instance, must keep patient data private and compliant while making it readily available to the patient’s doctors; those requirements become the basis of its framework. A well-planned framework covers strategic, tactical and operational roles and gives:' },
+      { type: 'list', items: [
+        'a consistent view of data and a business glossary, with flexibility for business units;',
+        'a plan for data quality, accuracy, completeness and consistency;',
+        'knowledge of where all data about critical entities is, making it discoverable, usable and linked to business outcomes;',
+        'a “single version of the truth” across the enterprise;',
+        'well-defined methods and best practices applied organisation-wide;',
+        'accessible data kept secure, compliant and confidential.'
+      ] },
+      { type: 'h', text: 'Traditional approaches' },
+      { type: 'list', items: [
+        'Top-down (focus on control): a small central team of data professionals models and governs the data before releasing it for analytics. Data providers (usually IT) control; consumers (the business) cannot. It worked when data and users were few; today it cannot scale with demand.',
+        'Bottom-up (focus on access): starts with raw data, building structure on top later (“schema on read”) and adding quality controls, security and policies afterwards. Popular with big data and more scalable, but control is harder because anyone can add data and governance comes late, increasing regulatory risk, distrust and cost.'
+      ] },
+      { type: 'h', text: 'The three modern pillars' },
+      { type: 'list', items: [
+        'Governance of all data assets: dashboards, code and data-science models are data assets too (data and analytics governance).',
+        'Practitioner-led, bottom-up governance: making a few stewards accountable does not scale, so every data creator shares responsibility. The data mesh is an example: the organisation is a federation of business domains, each owning and managing its data, under a set of global (federated) rules on definitions, standards, processes and discovery.',
+        'Governance embedded in daily workflows: not an afterthought or a compliance overlay, but part of how practitioners work, so that everyone has accurate, relevant, trustworthy data.'
+      ] },
+      { type: 'p', text: 'The aim is a balance: control established early, without taking away the ability of users and subject-matter experts to own and curate data.' }
+    ]
+  },
+  {
+    id: 'esg-09-t08', title: 'Steps to build a data governance framework, and the maturity path',
+    key: 'Build the framework in five steps (revisit what governance should achieve, identify data domains, assign domain owners and map consumers, document definitions, flows and policies, and run regular security and risk assessments per domain), then progress through three maturity levels: data integration, data integrity and data intelligence.',
+    body: [
+      { type: 'h', text: 'Five steps' },
+      { type: 'list', items: [
+        'Revisit the definition: what is governance for, does it cover all data assets, and does it encourage organisation-wide sharing and collaboration?',
+        'Identify and define data domains (finance, marketing, sales and so on): which domains matter, what data each generates, where it sits, and who uses it?',
+        'Identify domain data owners and consumers: who creates data in each domain, who consumes it and how, what their workflows look like, and what dependencies block access? Each domain is responsible for the security, integrity and privacy of its data.',
+        'Validate and document everything: where data originates, what it means, how it flows, whether it helps domains meet goals and supports business outcomes; standardise definitions, flow rules, workflows and access policies.',
+        'Conduct data security and risk assessments for each domain, regularly: what access policies and checks exist, who may access what and why, and do the policies reduce risk without blocking discovery, access and collaboration?'
+      ] },
+      { type: 'h', text: 'The maturity path' },
+      { type: 'p', text: 'Data governance is a journey, not a destination, so progress must be measured. Organisations typically move through three levels:' },
+      { type: 'list', items: [
+        'Data integration: application integration, data integration and data loading.',
+        'Data integrity: data preparation, stewardship and quality.',
+        'Data intelligence: data cataloguing, lineage and metadata management.'
+      ] },
+      { type: 'p', text: 'Quality metrics must be at the core throughout. The more mature the organisation, the more it can use data profiling and machine-learning-based matching to extract value while keeping control and trust.' },
+      { type: 'h', text: 'Governance should enable, not obstruct' },
+      { type: 'p', text: 'Business units should see the governance team as an ally that gives them the data they need when they need it. Governance should not hold innovation hostage: in design and development phases, experienced developers need room to experiment (for example with blockchain for distributed energy data or machine learning in customer service), with governance flexible enough to allow innovation while still protecting data.' },
+      { type: 'example', text: 'An insurer starts with three domains: policy administration, claims and finance. It names the heads of underwriting, claims and accounts as data owners, documents how claims data flows from the call centre to the actuarial models, finds that the actuarial team receives full customer identities it does not need, and replaces them with tokens. A quarterly risk review per domain becomes part of the risk management committee’s agenda.' }
+    ]
+  },
+  {
+    id: 'esg-09-t09', title: 'Data governance in government: India’s journey and the Data Governance Quality Index',
+    key: 'Government data in India grew from the 1881 Census through NSSO (1950) and CSO (1951) to scheme MIS, dashboards, open data (data.gov.in) and platforms such as DISHA, PRAYAS and the Output-Outcome Monitoring Framework; NITI Aayog’s DMEO developed the Data Governance Quality Index to assess ministries’ data preparedness.',
+    body: [
+      { type: 'h', text: 'Genesis' },
+      { type: 'p', text: 'Systematic data collection in India began with the first Census in 1881. After Independence the National Sample Survey Organisation (1950) and the Central Statistical Organisation (1951) were established; their surveys, with administrative data from ministries and states, supported data-driven decisions. Scheme information was collated manually at village, block, district and state levels on scheme-specific formats, and progress was tracked mostly by inputs such as fund releases and budget use.' },
+      { type: 'p', text: 'Over the last two decades MIS and digital storage became pervasive and outputs began to be monitored. The National Data Sharing and Accessibility Policy (2012) and data.gov.in made government data available in one place. Many schemes moved to dashboards with basic analytics, and platforms such as DISHA, PRAYAS (at the Prime Minister’s Office) and the Output-Outcome Monitoring Framework (at DMEO, NITI Aayog) now enable data exchange across ministries.' },
+      { type: 'h', text: 'Current scenario' },
+      { type: 'p', text: 'Most programmes have an MIS, for example HMIS for the National Health Mission, which grades facilities and tracks health indicators from block to national level. MoSPI monitors the Twenty Point Programme and key infrastructure projects. Digital India (2015), run by the National e-Governance Division, supports e-governance across ministries, and states such as Karnataka (Pratibimba) present departmental performance on dashboards. Much remains to be done, especially for programme monitoring.' },
+      { type: 'h', text: 'The Data Governance Quality Index (DGQI)' },
+      { type: 'p', text: 'DMEO developed the DGQI toolkit to let ministries and departments assess their data preparedness on a standard framework, encourage healthy competition and spread best practice, and in the long run support an integrated, API-linked dashboard of all central and centrally sponsored schemes. Its objectives are objective assessment of data systems, a self-diagnostic tool, and comparative assessment to source best practices. Data preparedness has three pillars: data strategy, data systems and data-driven outcomes. DGQI 1.0 covered only data systems; DGQI 2.0 covers all three.' },
+      { type: 'list', items: [
+        'Data generation: digitisation, frequency and granularity, and use of mobile, location tracking and GIS to authenticate data.',
+        'Data quality: profiling, quality assessment, pipeline and schema design, cleaning and use of technology.',
+        'Use of technology: links to PFMS and the JAM trinity (Jan Dhan, Aadhaar, Mobile), use of remote sensing and social media data, and of blockchain, big data, ML, AI and IoT.',
+        'Data analysis, use and dissemination: from cross-sectional to regression and predictive analysis; dashboards; social media; multilingual, GIGW-compliant websites.',
+        'Data security and HR capacity: antivirus updates and internal audit as minimum requirements, and dedicated data quality teams.',
+        'Case studies: best practices and innovations not captured by the structured questions.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-09-t10', title: 'Non-personal data and the National Data Governance Policy',
+    key: 'The Union Budget 2023–24 announced a National Data Governance Policy to give start-ups and academia access to anonymised data; its draft proposes an India Data Management Office under the Digital India Corporation, an India Datasets programme of non-personal government data, and guidelines encouraging private entities to share such data.',
+    body: [
+      { type: 'p', text: 'Personal data protection laws deal with information about identifiable individuals. A separate question is how non-personal and anonymised data, which can drive research and innovation, should be shared. The Union Budget 2023–24 announced a National Data Governance Policy to enable access to anonymised data for start-ups and academia.' },
+      { type: 'h', text: 'The draft policy' },
+      { type: 'list', items: [
+        'An India Data Management Office (IDMO) under the Digital India Corporation (MeitY) to frame, manage and review the policy and its rules, standards and guidelines.',
+        'An India Datasets programme of non-personal and anonymised datasets from government entities that collected data from or about people in India.',
+        'Encouragement for private entities to share non-personal data, under guidelines.',
+        'Standards for anonymisation, data quality and metadata, and for data-sharing between government bodies.'
+      ] },
+      { type: 'p', text: 'The module notes that the draft Digital Personal Data Protection Bill, 2022 did not cover non-personal data and that the policy is distinct from personal privacy legislation. Since then the bill has been enacted as the Digital Personal Data Protection Act, 2023, which also excludes non-personal and anonymised data from its scope; the National Data Governance Policy remains a policy framework rather than a statute, and its final form should be checked.' },
+      { type: 'h', text: 'Telecom: TRAI’s proposed apex body' },
+      { type: 'p', text: 'In its recommendations on a regulatory framework for promoting the data economy through data centres, content delivery networks and interconnect exchanges (2022), TRAI recommended a statutory Data Digitisation and Monetisation Council (DDMC), with representation from DoT and MeitY, to oversee data digitisation, sharing, monetisation and storage and to set an overarching framework for ethical use of data by government and companies, created by amending existing law or by a new law. It is a recommendation, not yet law.' },
+      { type: 'h', text: 'Why it matters to companies' },
+      { type: 'p', text: 'Anonymised data is valuable only if it is truly anonymous. Combining datasets can re-identify individuals, at which point the data becomes personal and the DPDP Act applies. A company sharing “anonymised” customer data with a research partner therefore needs governance over anonymisation standards, contractual bans on re-identification, and audit rights.' },
+      { type: 'example', text: 'A ride-hailing company agrees to give a city’s traffic department aggregated trip data. Its data governance council approves sharing only counts by road segment and 15-minute interval, never individual trips, because start and end points of a single trip can reveal a person’s home and workplace and so become personal data.' }
+    ]
+  },
+  {
+    id: 'esg-09-t11', title: 'The legal framework: SPDI Rules, the DPDP Act 2023 and the GDPR',
+    key: 'India’s privacy law moved from section 43A of the IT Act and the SPDI Rules, 2011 (privacy policy, sensitive personal data, reasonable security) to the Digital Personal Data Protection Act, 2023 and its Rules notified in November 2025 (consent, notice, fiduciary duties, rights, a Data Protection Board and penalties up to ₹250 crore); the EU’s GDPR applies to anyone processing EU residents’ data, with fines up to €20 million or 4% of global turnover.',
+    body: [
+      { type: 'caselaw', text: 'A nine-judge bench held that privacy is a fundamental right under Article 21, protected also by Articles 14 and 19, and called for a data protection regime, the constitutional foundation of the DPDP Act.', ref: 'cl-01' },
+      { type: 'h', text: 'The SPDI Rules, 2011 (as the module describes them)' },
+      { type: 'p', text: 'The Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 under section 43A of the IT Act require a body corporate handling personal information to publish a privacy policy on its website stating its practices, the types of data collected, the purpose, disclosures and its security practices. “Personal information” is information about a natural person capable of identifying them; “sensitive personal data or information” covers passwords, financial details, physical, physiological and mental health, sexual orientation, medical records and biometrics, but not information freely available in the public domain or furnished under the RTI Act.' },
+      { type: 'h', text: 'The Digital Personal Data Protection Act, 2023' },
+      { type: 'p', text: 'The DPDP Act received assent on 11 August 2023, and the DPDP Rules, 2025 were notified on 13 November 2025, with the Data Protection Board provisions in force at once, consent-manager registration after twelve months and most obligations of data fiduciaries (notice, consent, security, breach reporting) after eighteen months, that is from about 13 May 2027. When fully in force, section 43A and the SPDI Rules cease to apply. Key features:' },
+      { type: 'list', items: [
+        'Scope: digital personal data processed in India, and processing outside India in connection with offering goods or services to people in India.',
+        'Lawful processing: free, specific, informed, unconditional and unambiguous consent after a clear notice, or specified “legitimate uses”; consent can be withdrawn as easily as given.',
+        'Data fiduciary duties: accuracy, reasonable security safeguards, notifying the Board and each affected person of a breach, erasing data once the purpose is served, and grievance redressal; responsibility for processors.',
+        'Significant Data Fiduciaries: a Data Protection Officer in India, an independent data auditor and periodic data protection impact assessments.',
+        'Children (under 18): verifiable parental consent; no tracking, behavioural monitoring or targeted advertising.',
+        'Rights of data principals: access to information, correction and erasure, grievance redressal and nomination; and duties not to file false complaints.',
+        'Cross-border transfers are allowed except to countries the government restricts.',
+        'The Data Protection Board of India adjudicates breaches; penalties go up to ₹250 crore for failure to take security safeguards and ₹200 crore for failures on breach notification or children’s data.'
+      ] },
+      { type: 'h', text: 'The EU General Data Protection Regulation' },
+      { type: 'p', text: 'The GDPR took effect on 25 May 2018, replacing the 1995 Data Protection Directive with a single regime. It applies to any organisation processing personal data of people in the EU, wherever it is located and whether or not it is profit-making. “Processing” covers collection, storage, transmission and analysis; “personal data” includes names, emails, IP addresses and political views. It sets seven principles and eight rights, and national authorities can impose fines up to €20 million or 4% of global annual turnover, whichever is higher, as well as bans on processing. Compliance begins with an assessment of what personal data the organisation holds, where and how it is secured, then consent, portability, a data protection officer where required and updated privacy notices.' }
+    ]
+  },
+  {
+    id: 'esg-09-t12', title: 'Sector focus: banking and ESG data',
+    key: 'In banking, data governance serves regulatory compliance (knowing what data is held and where, including in cloud migrations), cost reduction, market insight, a data-driven culture, risk management and customer service; banks must now also build governance for ESG data such as financed emissions and climate risk.',
+    body: [
+      { type: 'p', text: 'Banks need value from data for innovation and modernisation while complying with regulation and handling data ethically. Data governance provides value in several ways:' },
+      { type: 'list', items: [
+        'Regulatory compliance: banks must keep data secure under many regulations, and violations are increasingly costly. Governance tells the bank exactly what data it holds, where it is and what rules apply, so controls follow the data, including through complex projects such as cloud migration, with tagging to apply the right access and security.',
+        'Cost reduction: manual data management is slow and expensive and falls on IT teams; centralised, self-service governance tools reduce the need for multiple third-party systems and large IT teams.',
+        'Market insight: in a saturated, competitive market, well-organised, accessible data lets the whole organisation, not just leadership, derive actionable insights.',
+        'Data-driven culture: improving cost-cutting, innovation and customer-focused decisions.',
+        'Collaboration and risk management: banks work with hundreds of data sources; data catalogues ease discovery and quality assessment for customer acquisition, fraud detection and risk reduction.',
+        'Compliance and customer service: banks such as Fifth Third have made governance less invasive while improving compliance; East Africa’s NCBA, serving 32 million customers with patchy, segmented data, adopted customer-experience platforms to follow the customer journey end to end.'
+      ] },
+      { type: 'h', text: 'ESG data governance' },
+      { type: 'p', text: 'Banks face mounting pressure on ESG: new rules demand transparency and disclosure of ESG data, and investors and customers scrutinise the climate and social effects of lending and investment. Many banks still lack a comprehensive way to integrate ESG data into risk reporting. They need new applications (ESG data capture, financed-emissions models, climate risk models, ESG scorecards, climate stress tests, climate-adjusted ratings), revised data architecture, a data collection strategy and a reorganised governance model. Embedding ESG in core processes means:' },
+      { type: 'list', items: [
+        'integrating new workflows, for example using AI to bring ESG data into credit decisions;',
+        'communicating ESG requirements across the organisation with deliberate change management;',
+        'revising data processes, such as updating ESG data more often;',
+        'planning for new ESG policies, such as adding certificates to investments.'
+      ] },
+      { type: 'p', text: 'In India the RBI has issued a framework for acceptance of green deposits (2023) and proposed climate-related financial risk disclosures, and banks listed on exchanges file BRSR; all of these depend on reliable ESG data from borrowers and operations.' }
+    ]
+  },
+  {
+    id: 'esg-09-t13', title: 'Sector focus: automobiles and connected and automated vehicles',
+    key: 'Connected and automated vehicles generate locational, sensor, diagnostic, driving-behaviour and identity data, largely controlled by manufacturers as “gatekeepers”; the OECD’s case study discusses vehicle-level privacy principles, processing inside the vehicle, third-party access, data-sharing models and mandatory reporting to public authorities.',
+    body: [
+      { type: 'p', text: 'Big data is transforming the auto industry: one estimate valued the market for big data in automotive at US$4.5 billion in 2021, expected to reach US$15.8 billion by 2030. Analytics combines ERP, functional and supply-chain data, and the industry is moving to Industry 4.0 with IoT and machine-to-machine communication. The German Association of the Automotive Industry (VDA) classifies vehicle data into four categories:' },
+      { type: 'list', items: [
+        'Traffic data: released anonymously to public services such as police and fire brigades, enabling real-time alerts.',
+        'Usage data: released anonymously to third parties to develop new products, including telematics data.',
+        'IP data: available only to the manufacturer (OEM) and contractual partners to improve its vehicles.',
+        'Personal data: on the individual driver’s behaviour, used only with consent and subject to the GDPR’s heavy penalties.'
+      ] },
+      { type: 'h', text: 'The OECD case study' },
+      { type: 'p', text: 'Connected vehicles exchange data with other vehicles, infrastructure and service providers; automated vehicles operate with declining driver input, up to fully self-driving. They are part of the Internet of Things and collect: locational data (position, direction, speed), sensor data (radar, LIDAR, cameras), diagnostic data (fuel, emissions, engine, battery), driving-behaviour data (seatbelt use, speeding, frequent stopping) and identity and biometric data. This data is mostly controlled by the OEM after the user consents in the terms of service, putting manufacturers in a “gatekeeper position”. It has value for traffic management, safety, infrastructure planning, predictive maintenance and usage-based insurance.' },
+      { type: 'list', items: [
+        'Vehicle-level principles: industry codes such as the European Automobile Manufacturers Association’s data protection principles and the US Alliance for Automotive Innovation’s consumer privacy principles (its members make 98% of US vehicles) supplement general privacy law.',
+        'Processing in the vehicle: the European Data Protection Board encourages local processing and avoiding external cloud processing, increasing user control.',
+        'Access to in-vehicle data: OEMs cite privacy and security to justify tight control; aftermarket and repair businesses seek access for competition; the owner may not be the only user. Austria, France and Germany already have rules on access by authorities and insurers.',
+        'Data-sharing models: non-rivalry, economies of scale and information asymmetries prevent data markets from forming, so new sharing frameworks are needed.',
+        'Mandatory reporting: the EU’s Data for Road Safety initiative shares hazard data with road authorities; the International Transport Forum has principles for mobility-data reporting; event data recorders are compulsory in some jurisdictions.'
+      ] },
+      { type: 'example', text: 'A carmaker’s connected-car app records location every minute. Under the DPDP Act, location history identifying a driver is personal data: the company needs a clear notice and consent for each purpose (navigation, insurance discounts, marketing), must let the driver withdraw consent for marketing without losing navigation, and must erase trip histories once they are no longer needed.' }
+    ]
+  },
+  {
+    id: 'esg-09-t14', title: 'Sector focus: energy and hospitality',
+    key: 'Energy companies collect vast smart-meter and sensor data but most lack a formal data strategy or CDO, and need governance that balances innovation with privacy and emissions reporting; hospitality firms hold card and personal data across complex franchise structures, face POS malware, staff turnover, insider threats and strict rules such as PCI DSS and GDPR.',
+    body: [
+      { type: 'h', text: 'Energy' },
+      { type: 'p', text: 'From smart meters to equipment sensors, energy companies gather connected-device data at unprecedented rates, and analytics, AI and IoT increase the risk of crossing privacy or regulatory lines, usually unintentionally. Regulators must protect consumers without over-regulating innovation. An EY survey of the electricity sector found:' },
+      { type: 'list', items: [
+        'executives value data as an asset, but none of the respondents had a CDO and fewer than a third had a formal data strategy serving both IT and business;',
+        'senior leaders’ commitment to data governance correlated with digital maturity, data accuracy and reporting;',
+        'a formal oversight body or centre of excellence, a single source of truth and a “data governor” are needed even without a CDO;',
+        'companies must plan for compliance with renewable integration and climate-related requirements, and for data flows with customers who sell back solar power or charge EVs.'
+      ] },
+      { type: 'p', text: 'Questions for an energy company’s data strategy: how is quality measured; are leaders and IT involved; which ESG trends affect the business; do users get the right data at the right time; is self-service analytics supported; what do stakeholders need; how can data be a product; and who reviews data-quality results?' },
+      { type: 'h', text: 'Hospitality' },
+      { type: 'p', text: 'Hotels and restaurants use analytics to improve guest experience, revenue and cost, but they store sensitive data (names, addresses, phone numbers, card details), making them prime targets for identity theft and card fraud. Specific risks:' },
+      { type: 'list', items: [
+        'Complex ownership: franchisor, owners and management company may run different systems with data moving among them.',
+        'Card payments: point-of-sale malware scrapes card data; one 2017 report found 20 of the 21 most high-profile hotel breaches since 2010 resulted from POS malware, often undetected for months.',
+        'High staff turnover (up to 90% in UK hospitality) makes security training hard to sustain.',
+        'Compliance: the GDPR and PCI DSS (the card industry standard, with heavy fines for non-compliance) threaten not just reputation but survival.',
+        'Insider threats: employees selling guest preference data to third parties.'
+      ] },
+      { type: 'caselaw', text: 'Hackers entered one franchised hotel’s system through weak passwords and spread across the corporate network, compromising about 619,000 customers’ data; the court upheld the FTC’s power to treat inadequate cybersecurity as an unfair practice.', ref: 'cl-02' },
+      { type: 'p', text: 'Best practices: encrypt card data; run continuous cybersecurity training; comply with PCI DSS and privacy law; use firewalls, network monitoring, anti-malware and traffic filtering; commission penetration tests that mimic real attackers; know where data is and enforce least-privilege access.' }
+    ]
+  },
+  {
+    id: 'esg-09-t15', title: 'Sector focus: IT, telecom and e-commerce',
+    key: 'IT majors (IBM, SAS, Oracle, Microsoft) offer governance models built on quality, security and life-cycle disciplines; telecom needs governance tied to business goals, since most initiatives fail, and Airtel’s privacy policy shows practice; e-commerce depends on governed customer and product data for consistency, security and insight.',
+    body: [
+      { type: 'h', text: 'Information technology' },
+      { type: 'list', items: [
+        'IBM: core disciplines of data quality management, information security and privacy, and information life-cycle management; supporting disciplines of data architecture, audit information and logging, and classification and metadata; enablers of organisational structure, awareness, policy and stewardship.',
+        'SAS: a long-standing maturity model treating governance as a cultural shift uniting business and IT; it names the main constraints as data seen as an IT issue, a fragmented, siloed culture, and misallocated resources.',
+        'Oracle: enterprise data governance tools that discover, secure and manage sensitive data, with policies on enterprise data strategy, stakeholders and accountabilities, and reporting on data initiatives.',
+        'Microsoft: moved governance from “data management” to “data as a strategic advantage”, a boardroom issue, aligning data strategy with business goals and securing data as it moves to the cloud.'
+      ] },
+      { type: 'h', text: 'Telecom' },
+      { type: 'p', text: 'Telecom generates vast data every second, from 5G networks to streaming, but uses it poorly. The module cites Gartner’s finding that 80% of data governance initiatives fail to deliver expected outcomes, Harvard Business Review’s that over 65% of target users do not understand how such programmes affect their roles, and Forbes’ that over 74% of data leaders struggle to calculate return on investment. Successful telecom governance rests on four pillars: link governance to business goals; prioritise data sets by business value; engage strategic, operational and tactical teams; and use cultural engagement to reinforce value daily.' },
+      { type: 'casestudy', text: 'Airtel builds data protection into product development through security assessments and compliance reviews, escalates third-party privacy breaches up to contract termination, offers “Airtel Secure” cybersecurity services to businesses, and applies its Bharti Airtel Information Privacy Policy to all employees and third parties with access to personal data.', ref: 'cs-01' },
+      { type: 'h', text: 'E-commerce' },
+      { type: 'p', text: 'E-commerce collects data from web analytics, email and marketing tools, transactions and surveys, including sensitive payment and behaviour data. Governed data lets teams spot gaps, retain customers, optimise pricing, inventory and labour, and find new markets. Its significance lies in visibility and consistency across platforms (avoiding silos and stale data), limiting data exposure (two-factor authentication, encryption, tokenisation) and resolving inconsistencies across repositories through validated data pipelines. Benefits include better overall performance, tracked data quality, better insights, faster decisions and clear ownership. A product data governance strategy should make product data easy to use for all stakeholders, keep its life cycle transparent, pre-validate and update descriptions, and control and check delivery to every sales channel.' }
+    ]
+  }
+];
+LEARN.esg['esg-09'].cases = {
+  'cl-01': { title: 'Justice K.S. Puttaswamy (Retd.) v. Union of India', citation: '(2017) 10 SCC 1, Supreme Court (nine-judge bench)', text: 'The question was whether the Constitution guarantees a right to privacy, which earlier larger benches (M.P. Sharma, 1954 and Kharak Singh, 1962) had been read as denying, in the context of challenges to the Aadhaar scheme.\n\nThe nine-judge bench unanimously held that the right to privacy is a fundamental right, intrinsic to life and personal liberty under Article 21 and part of the freedoms in Part III, and overruled M.P. Sharma and Kharak Singh to that extent. Informational privacy is a facet of the right. Any intrusion must satisfy legality (a law), a legitimate aim, and proportionality. The Court noted the government’s committee on data protection and called for a robust data protection regime.\n\nThe judgment is the constitutional basis of the Digital Personal Data Protection Act, 2023, and informs how companies must justify collecting and using personal data.' },
+  'cl-02': { title: 'Federal Trade Commission v. Wyndham Worldwide Corp.', citation: '799 F.3d 236 (3d Cir. 2015)', text: 'Between 2008 and 2010 hackers breached Wyndham’s systems three times. They entered through a franchised hotel’s network, using weak and default passwords, and moved into the corporate network, compromising the payment card data of about 619,000 customers and causing over US$10 million in fraud losses.\n\nThe FTC sued under section 5 of the FTC Act, alleging that Wyndham’s cybersecurity practices were unfair and its privacy policy deceptive. Wyndham argued the FTC had no authority over data security and had given no fair notice of required standards. The Third Circuit held that inadequate cybersecurity can be an unfair practice under section 5 and that Wyndham had fair notice. Wyndham settled in 2015, agreeing to a comprehensive information security programme with annual audits for twenty years.\n\nThe case shows how complex franchise structures spread risk and that regulators can hold companies liable for weak data security even without a specific data security statute.' }
+};
+LEARN.esg['esg-09'].cases['cs-01'] = { title: 'Airtel’s data governance', citation: 'Case study', text: 'Airtel integrates data protection into product development: every product undergoes an application security assessment and a compliance review during development. A third party or partner that fails to follow Airtel’s privacy practices is escalated for disciplinary action, up to termination of the contract. Airtel also offers cybersecurity services to business customers under “Airtel Secure”, with multi-layered monitoring against threats.\n\nBecause Airtel holds very large volumes of personal data that are shared and transferred instantly online, data protection is given top priority. The Bharti Airtel Information Privacy Policy (BIPP) is aligned with the IT (SPDI) Rules, 2011, industry best practice and the GDPR. It directs the collection, processing, retention, dissemination and destruction of personal information according to law and contract, and applies to all employees and third parties, including strategic partners, with access to the personal information of customers, employees and vendors, across all functions and locations in India.\n\nUpdate: the BIPP will need to align with the Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025 as they come into force.' };
+
+/* ───────────── Chapter 10 · Stakeholders Rights ───────────── */
+LEARN.esg['esg-10'] = [
+  {
+    id: 'esg-10-t01', title: 'Business and human rights: the UN Guiding Principles and stakeholders',
+    key: 'Businesses affect the human rights of employees, customers, suppliers’ workers and communities; the UN Guiding Principles (2011) set the global standard through three pillars (the State’s duty to protect, business’s responsibility to respect, and access to remedy), and in India the duty is reflected in section 166(2), the NGRBC and the BRSR.',
+    body: [
+      { type: 'p', text: 'Human rights are the basic rights and freedoms that protect everyone, grounded in dignity, fairness, equality and respect. They belong to every person whatever their nationality, residence, sex, ethnicity, colour, religion, language or other status, and they are interrelated, interdependent and indivisible. Almost all of them are relevant to business: a company affects employees, customers, suppliers and their workers, and the communities where it operates, sometimes in subtle ways, such as an online business’s handling of personal data or a care provider’s treatment of residents.' },
+      { type: 'p', text: 'Respecting human rights is right, and it is also good business: companies that fail can face lawsuits, reputational harm, lost business and investment, and difficulty recruiting. Governments, investors and civil society now expect business to operate responsibly, with respect for human rights at the centre.' },
+      { type: 'h', text: 'The UN Guiding Principles on Business and Human Rights' },
+      { type: 'p', text: 'Endorsed unanimously by the UN Human Rights Council in 2011, the UNGPs are the authoritative global standard. They rest on the “Protect, Respect and Remedy” framework:' },
+      { type: 'list', items: [
+        'Pillar I: the State duty to protect human rights against abuse by third parties, including business;',
+        'Pillar II: the corporate responsibility to respect human rights, by acting with due diligence to avoid infringing others’ rights and addressing adverse impacts linked to the business and its relationships;',
+        'Pillar III: access to effective remedy, judicial and non-judicial, for victims of business-related harm.'
+      ] },
+      { type: 'p', text: 'Beyond the minimum, companies may make voluntary contributions such as diverse and inclusive workplaces, community investment and advocacy, but these do not substitute for or offset the responsibility to respect.' },
+      { type: 'h', text: 'Who the stakeholders are, and the Indian framework' },
+      { type: 'p', text: 'A stakeholder is a party that can affect or be affected by the business. The primary stakeholders are investors, employees, customers and suppliers; the concept now extends to communities, governments and trade associations. Indian law recognises them: section 166(2) of the Companies Act requires directors to act in the best interests of the company, its employees, shareholders, the community and the protection of the environment. The National Guidelines on Responsible Business Conduct (2019) include principles on employee well-being (Principle 3), stakeholder responsiveness (Principle 4) and human rights (Principle 5), and the BRSR that the top 1,000 listed companies file is built on them.' },
+      { type: 'p', text: 'This chapter covers three groups of stakeholder rights: the right to raise concerns safely (whistle-blowing and grievance mechanisms), employees’ rights at work (safety, freedom from harassment, fair treatment and reward), and responsible practices in the supply chain.' }
+    ]
+  },
+  {
+    id: 'esg-10-t02', title: 'Whistle-blowing and the vigil mechanism: meaning and purpose',
+    key: 'Whistle-blowing is a disclosure, usually by an insider, of illegal, unethical or dangerous practices in the public interest; a vigil mechanism (whistle-blower policy) is the company’s channel for directors, employees and others to report misconduct, fraud, leaks of UPSI or code violations, with safeguards against victimisation of those reporting in good faith.',
+    body: [
+      { type: 'p', text: 'The word comes from the referee’s whistle that signals foul play; the term “whistle-blower” was popularised by the civil activist Ralph Nader in the early 1970s to avoid the negative overtones of “informer”. Whistle-blowing is defined as making a disclosure in the public interest: typically an employee tells a public body, such as the police or a regulator, that the employer is acting unlawfully, in order to expose corruption or dangers to the public or the environment. A disclosure about wrongdoing in a business is corporate whistle-blowing.' },
+      { type: 'list', items: [
+        'ILO: “reporting by employees or former employees of illegal, irregular, dangerous or unethical practices by employers.”',
+        'Glenn Greenwald: whistle-blowing exposes secret and wrongful acts by those in power to enable reform.',
+        'Ahern and McDonald (2002): giving the organisation advance warning of corruption or illegal activity within it.'
+      ] },
+      { type: 'h', text: 'Why it is part of corporate governance' },
+      { type: 'p', text: 'Employees are usually the first to know of wrongdoing but often the last to speak, for fear of suspension or dismissal. A whistle-blowing policy that protects their identity, backed by law, lets problems surface early, deters misconduct, and shows shareholders and enforcement authorities that the company has tried to prevent, detect and deal with dishonest behaviour. It is an essential part of internal controls and of the ethics and compliance programme.' },
+      { type: 'h', text: 'The vigil mechanism' },
+      { type: 'p', text: '“Vigil” means watchful observation. A vigil mechanism or whistle-blower policy is the means by which directors and employees (and, in many policies, vendors and other stakeholders) report concerns about unethical behaviour, actual or suspected fraud, or violations of the code of conduct or ethics policy. A typical policy covers complaints of corruption, wilful misuse of power or discretion, leakage or suspected leakage of unpublished price sensitive information, and breaches of the code of business conduct, provides for inquiry into each disclosure, and protects the complainant from victimisation, provided the complaint is made in good faith and in reasonable time.' },
+      { type: 'example', text: 'An accounts executive notices that a regional manager approves invoices from a vendor owned by his wife. She reports it through the company’s ethics hotline. The vigil mechanism routes it to the audit committee’s nominee, keeps her identity confidential, investigates, and finds an undisclosed related party relationship; the manager is dismissed and the vendor delisted. Her protection against any retaliation is written into the policy.' }
+    ]
+  },
+  {
+    id: 'esg-10-t03', title: 'Genesis, need and types of whistle-blowing',
+    key: 'Whistle-blowing has roots in Kautilya’s reward for informers and ancient Athens; modern laws followed corporate and public scandals (US Sarbanes-Oxley 2002, UK PIDA 1998, India’s 2004 PIDPIR Resolution and 2014 Act); it promotes transparency, protects informants, curbs corruption and builds an open culture, and may be internal or external, open or anonymous, personal or impersonal, corporate or governmental.',
+    body: [
+      { type: 'h', text: 'Genesis' },
+      { type: 'list', items: [
+        'Kautilya’s Arthashastra provided that an informer who proved extortion would receive one-sixth of the amount, or one-twelfth if he was a government servant, a precursor of reward-based whistle-blowing.',
+        'In ancient Athens, the orator Lykourgos said in his speech against Leokrates that neither laws nor judges achieve anything unless someone denounces the lawbreakers.',
+        'The UK’s Public Interest Disclosure Act, 1998 protected employees against victimisation for disclosures.',
+        'The US Sarbanes-Oxley Act (30 July 2002), passed after the Enron and WorldCom scandals, required listed companies’ audit committees to set up whistle-blowing procedures.',
+        'In India, the Law Commission’s 179th Report (2001) recommended a whistle-blower law with a draft bill. In 2004 the government issued the Public Interest Disclosure and Protection of Informers Resolution (PIDPIR), designating the Central Vigilance Commission as the agency to receive complaints against central government employees. (The module says the CVC was established in response; in fact the CVC dates from 1964 and became statutory in 2003; the Resolution gave it this additional role.) The Second Administrative Reforms Commission (2007) also urged a law, leading to the Whistle Blowers Protection Act, 2014.'
+      ] },
+      { type: 'h', text: 'Why a whistle-blowing mechanism is needed' },
+      { type: 'list', items: [
+        'to promote transparency among employees;',
+        'to prevent victimisation of those who expose wrongdoing;',
+        'to build an open culture in which employees are confident and know the procedure;',
+        'to reduce corruption and misuse of power;',
+        'to uphold the rule of law and public participation in governance;',
+        'to create a better work environment by correcting even small wrongs early.'
+      ] },
+      { type: 'h', text: 'Types of whistle-blowers' },
+      { type: 'list', items: [
+        'Internal: reports to higher officials within the organisation.',
+        'External: reports to outsiders such as the media, public-interest groups or enforcement agencies.',
+        'Alumni: a former employee blows the whistle.',
+        'Open: the whistle-blower’s identity is disclosed (as against anonymous).',
+        'Personal: the wrongdoing harms only the whistle-blower; impersonal: it harms others.',
+        'Government: disclosure of wrongdoing by government officials; corporate: disclosure of wrongdoing in a business.'
+      ] },
+      { type: 'p', text: 'Most governance frameworks prefer internal reporting first, so the company can investigate and correct, but protect external reporting where internal channels fail or are compromised.' }
+    ]
+  },
+  {
+    id: 'esg-10-t04', title: 'The Whistle Blowers Protection Act, 2014',
+    key: 'The 2014 Act provides a mechanism for public-interest disclosures of corruption or wilful misuse of power by public servants to a competent authority (chiefly the CVC), with confidentiality, protection from victimisation, a seven-year limit, no anonymous complaints and appeal to the High Court; it does not cover private companies and, though enacted, has not been brought into force.',
+    body: [
+      { type: 'p', text: 'The Whistle Blowers Protection Act, 2014 received Presidential assent in May 2014. It establishes a mechanism to receive complaints alleging corruption, wilful misuse of power or wilful misuse of discretion against any public servant, to inquire or cause an inquiry into them, and to protect the complainant against victimisation.' },
+      { type: 'list', items: [
+        'Who may complain: any person, including a public servant or an NGO, may make a public-interest disclosure to the competent authority (the Central Vigilance Commission for most central public servants; other authorities are specified for ministers, MPs, judges and state employees).',
+        'Identity: the complaint must disclose the complainant’s identity; anonymous complaints are not acted upon. The competent authority must keep the identity confidential.',
+        'Limitation: no complaint is entertained after seven years from the date of the action complained of.',
+        'Protection: the government must ensure that the complainant is not victimised; the competent authority may give directions, including protection of witnesses.',
+        'Appeal: a person aggrieved by an order of the competent authority may appeal to the High Court within sixty days.',
+        'Penalties: revealing the complainant’s identity is punishable with imprisonment up to three years and fine; knowingly false or misleading complaints are punishable with imprisonment up to two years and fine.',
+        'Exclusion: it does not apply to the Special Protection Group.'
+      ] },
+      { type: 'h', text: 'Limits of the Act' },
+      { type: 'p', text: 'The Act applies only to disclosures about public servants; whistle-blowers in private companies rely on the Companies Act, LODR and company policies. The Whistle Blowers Protection (Amendment) Bill, 2015, which would have excluded disclosures affecting sovereignty, security, scientific or economic interests and certain other categories, was passed by the Lok Sabha but not by the Rajya Sabha and lapsed. The 2014 Act itself has not been notified into force, so the 2004 PIDPIR Resolution continues to be the operative mechanism for central government employees.' },
+      { type: 'example', text: 'An engineer in a central public sector undertaking learns that a senior official accepted a bribe to approve a substandard supplier. She may complain to the CVC under the PIDPIR Resolution, giving her name, which the CVC must keep confidential. If she worked in a private listed company instead, her route would be the company’s vigil mechanism, with direct access to the audit committee chairperson, and, for securities-law violations, SEBI’s informant mechanism.' }
+    ]
+  },
+  {
+    id: 'esg-10-t05', title: 'The vigil mechanism under the Companies Act, CARO and LODR',
+    key: 'Listed companies, companies accepting public deposits and companies borrowing over ₹50 crore from banks and public financial institutions must establish a vigil mechanism (section 177(9) and Rule 7), run through the audit committee with direct access to its chairperson and safeguards against victimisation; CARO 2020 makes auditors report on whistle-blower complaints, and LODR requires the mechanism, its disclosure and audit committee review.',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '177(9)–(10)', name: 'Vigil mechanism', text: 'Every listed company and such class of companies as may be prescribed shall establish a vigil mechanism for directors and employees to report genuine concerns. The mechanism shall provide adequate safeguards against victimisation of persons who use it and make provision for direct access to the chairperson of the audit committee in appropriate or exceptional cases. The details of its establishment shall be disclosed on the company’s website, if any, and in the board’s report.' },
+      { type: 'list', items: [
+        'Rule 7 of the Companies (Meetings of Board and its Powers) Rules, 2014 extends the duty to companies that accept deposits from the public and companies that have borrowed more than ₹50 crore from banks and public financial institutions.',
+        'Companies required to have an audit committee oversee the vigil mechanism through it; a member with a conflict in a particular case recuses. Other companies nominate a director to play the audit committee’s role.',
+        'In exceptional cases the whistle-blower has direct access to the audit committee chairperson or the nominated director.',
+        'The mechanism must be communicated within the organisation, and repeated frivolous complaints may lead to action, including reprimand, against the complainant.'
+      ] },
+      { type: 'p', text: 'The Registrar and inspectors also have powers to inspect and investigate under sections 206 to 210 (the Registrar reports to the Central Government under section 208, and the Central Government may order an investigation under section 210), which a whistle-blower’s information can trigger.' },
+      { type: 'h', text: 'CARO 2020' },
+      { type: 'p', text: 'The Companies (Auditor’s Report) Order, 2020 requires the auditor of every company to which it applies (not only listed companies, as the module suggests) to state whether it has considered whistle-blower complaints received by the company during the year (clause 3(xi)(c)).' },
+      { type: 'h', text: 'SEBI (LODR) Regulations' },
+      { type: 'list', items: [
+        'Regulation 4(2)(d)(iv): the listed entity devises an effective whistle-blower mechanism enabling stakeholders, including employees and their representative bodies, to communicate concerns about illegal or unethical practices freely.',
+        'Regulation 22: a vigil mechanism for directors and employees, with adequate safeguards against victimisation and direct access to the audit committee chairperson in appropriate or exceptional cases.',
+        'Regulation 46(2)(e): details of the mechanism on the website.',
+        'Schedule V (via regulations 34 and 53): the corporate governance report discloses the mechanism and affirms that no personnel has been denied access to the audit committee.',
+        'Schedule II, Part C: the audit committee reviews the functioning of the whistle-blower mechanism.',
+        'The PIT Regulations (regulation 9A) require the whistle-blower policy to cover leaks of UPSI, and SEBI separately runs an informant mechanism with rewards for insider-trading information.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-10-t06', title: 'Whistle-blower laws around the world',
+    key: 'The US protects whistle-blowers through the Whistleblower Protection Act 1989 and its 2012 enhancement, Sarbanes-Oxley (anonymous audit-committee channels, anti-retaliation), the False Claims Act (15–30% of recoveries) and Dodd-Frank’s SEC award programme; the UK through PIDA 1998; the EU through its 2019 Directive; and Canada and Australia through their own statutes.',
+    body: [
+      { type: 'h', text: 'United States' },
+      { type: 'list', items: [
+        'Whistleblower Protection Act, 1989 and Whistleblower Protection Enhancement Act, 2012 (signed 27 November 2012): protect federal employees who report waste, fraud and abuse. Courts had narrowed the 1989 Act; the WPEA restored protection where the disclosure was made to a supervisor or a participant in the wrongdoing, repeated earlier disclosures, was made off duty, long after the events, or in the normal course of duties, regardless of motive.',
+        'Sarbanes-Oxley Act, 2002: section 301 requires audit committees of listed companies to establish procedures for confidential, anonymous submission by employees of concerns about accounting, internal controls and auditing. Employees may complain to a federal agency, Congress or a supervisor; section 806 gives a civil remedy against retaliation, and retaliating against an informant is a crime punishable with up to ten years’ imprisonment. Its reach is mainly financial.',
+        'False Claims Act (1863, amended 1986): lets private persons sue on the government’s behalf for fraud against it and receive 15–30% of the recovery depending on their contribution, with protection against retaliation. It is regarded as the most successful whistle-blower law and has been copied by many states.',
+        'Dodd-Frank Act, 2010: the SEC pays awards of 10–30% of sanctions over US$1 million to whistle-blowers whose original information leads to successful enforcement, and protects them against retaliation.'
+      ] },
+      { type: 'h', text: 'United Kingdom' },
+      { type: 'p', text: 'The Public Interest Disclosure Act, 1998, in force from 2 July 1999 and inserted into the Employment Rights Act, 1996, followed scandals such as the collapse of BCCI, the Lyme Bay canoeing tragedy and the Clapham rail crash. It covers private and public sector workers and gives them the right not to suffer detriment for a “protected disclosure”. Disclosures are protected most readily when made to the employer or a prescribed regulator; the module says disclosure to the media is forbidden, but the Act protects wider disclosures, including to the media, if stricter conditions are met (for instance that internal routes have failed or the matter is exceptionally serious). Unlike the US, the UK structures protection around prescribed channels.' },
+      { type: 'h', text: 'European Union, Canada and Australia' },
+      { type: 'list', items: [
+        'EU Whistleblower Protection Directive (2019/1937): requires organisations with 50 or more workers to set up internal reporting channels, protects reporting persons in the public and private sectors, and allows public disclosure in defined cases.',
+        'Canada: the Public Servants Disclosure Protection Act (2005, in force 2007) protects most federal public servants but has been criticised for its conditions; provincial laws (New Brunswick’s Employment Standards Act, Ontario’s Environmental Protection Act and Environmental Bill of Rights, Saskatchewan’s labour law) give narrower protection.',
+        'Australia: the Corporations Act protects officers, employees, contractors and their employees, with civil remedies including reinstatement, qualified privilege against defamation and immunity from contractual, civil and criminal liability for the disclosure. The module states that whistle-blowers must give their name; since the 2019 reforms anonymous disclosures are also protected, and the protections extend to disclosures to ASIC, APRA, auditors, directors, company secretaries and senior managers.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-10-t07', title: 'Whistle-blower policies in practice and what makes them effective',
+    key: 'Leading Indian companies extend their policies beyond employees: HCLTech allows vendors and auditors to complain through an ethics committee and ombudsperson, and Tata Power lets any stakeholder report Tata Code breaches to the Chief Ethics Counsellor or the audit committee; effectiveness depends on top-level commitment, a clear policy and channels, embedding, monitoring and a culture of vigilance, credibility and courage.',
+    body: [
+      { type: 'h', text: 'Examples' },
+      { type: 'list', items: [
+        'HCLTech: the whistle-blower policy covers not only internal stakeholders but also third-party vendors and internal or external auditors. Complaints may cover violations of the code of business ethics, breach of any company policy or insider trading. An Ethics Committee and an Ombudsperson investigate; in exceptional cases the complainant may go directly to the audit committee chairman. Complaints are encouraged in writing, by email or post.',
+        'Tata Power: employees, directors and other stakeholders such as customers, vendors and suppliers may make protected disclosures of violations of the Tata Code of Conduct to the Chief Ethics Counsellor or the audit committee. Investigation is supervised by the audit committee chairperson; the whistle-blower’s identity is kept confidential; after hearing the person complained against, management recommends action to the audit committee for approval; frivolous disclosures may lead to action against the complainant.'
+      ] },
+      { type: 'h', text: 'Building an effective mechanism' },
+      { type: 'list', items: [
+        'gain top-level commitment (board and CEO);',
+        'develop a whistle-blowing policy covering scope, who may report, channels, confidentiality, non-retaliation and investigation;',
+        'design reporting channels, including anonymous options such as an independent hotline;',
+        'embed the programme through communication and training;',
+        'run the reporting and investigation process fairly and promptly;',
+        'monitor and evaluate, with regular reports to the audit committee.'
+      ] },
+      { type: 'h', text: 'Culture' },
+      { type: 'p', text: 'Research identifies seven dimensions of organisational culture that shape whether an employee decides to speak up: vigilance, engagement, credibility, accountability, empowerment, courage and options. A policy on paper achieves little if employees believe reports go nowhere or lead to reprisal; credibility comes from visible, fair outcomes and from leaders who thank rather than punish those who raise concerns.' },
+      { type: 'draft', title: 'Vigil Mechanism / Whistle-Blower Policy (extract)', lines: [
+        '^{{ABC LIMITED}}',
+        '^VIGIL MECHANISM AND WHISTLE-BLOWER POLICY',
+        '^(Approved by the Board of Directors on {{12 May 2026}})',
+        '1. Purpose',
+        'This Policy is framed under section 177(9) and (10) of the Companies Act, 2013, Rule 7 of the Companies (Meetings of Board and its Powers) Rules, 2014 and regulation 22 of the SEBI (LODR) Regulations, 2015, [[to enable directors, employees and other stakeholders to report genuine concerns about unethical behaviour, actual or suspected fraud, leakage of unpublished price sensitive information or violation of the Code of Conduct]].',
+        '2. Protected Disclosure',
+        'A Protected Disclosure may be made in writing, by e-mail to {{ethics@abc.com}} or by post to the Ethics Officer, [[as soon as possible and not later than six months after the Whistle-blower becomes aware of the matter]]. Disclosures may be made anonymously through the independent hotline.',
+        '3. Investigation',
+        'The Ethics Officer shall acknowledge each Disclosure within {{7}} days and [[investigate it under the supervision of the Chairperson of the Audit Committee]], giving the person concerned an opportunity to be heard.',
+        '4. Direct access',
+        '[[In appropriate or exceptional cases, the Whistle-blower shall have direct access to the Chairperson of the Audit Committee]] at {{acchair@abc.com}}.',
+        '5. Protection',
+        '[[No Whistle-blower shall be subjected to victimisation, discrimination or any adverse action for a Disclosure made in good faith]], and the identity of the Whistle-blower shall be kept confidential except as required by law.',
+        '6. Frivolous complaints',
+        '[[Where a director or employee repeatedly makes frivolous complaints, the Audit Committee may take suitable action, including reprimand]].',
+        '7. Reporting and disclosure',
+        'The Ethics Officer shall report to the Audit Committee every quarter. [[Details of the mechanism shall be disclosed on the Company’s website and in the Board’s Report]].'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-10-t08', title: 'Whistle-blower cases in India',
+    key: 'India’s best-known whistle-blowers, from Satyendra Dubey (NHAI, 2003) and S. Manjunath (IOC, 2005) to RTI activists such as Lalit Mehta and Satish Shetty and officers such as Narendra Kumar and Yashwant Sonawane, were killed after exposing corruption, which shows why identity protection and witness protection matter.',
+    body: [
+      { type: 'list', items: [
+        'Satyendra Dubey: an Indian Engineering Service officer and project director with NHAI in Koderma, working on the Golden Quadrilateral, found that contracts were being sub-let to incapable contractors and quality norms ignored. He wrote to the Prime Minister’s Office asking that his identity be kept secret, but his letter circulated with his name. He was murdered in Gaya on 27 November 2003. His death led directly to the 2004 PIDPIR Resolution.',
+        'S. Manjunath: an Indian Oil Corporation sales manager in Lakhimpur Kheri, murdered in 2005 after sealing petrol pumps selling adulterated fuel and conducting a surprise check when they reopened. The trial court sentenced the accused to death; the Allahabad High Court commuted the main sentence to life imprisonment and acquitted others. IOC paid ₹26 lakh to his family.',
+        'Narendra Kumar: an IPS officer in Morena, Madhya Pradesh, run over by a tractor carrying illegally mined stone on 8 March 2012 while trying to stop it.',
+        'Lalit Mehta: an engineer turned activist who exposed NREGA scams in Palamau, Jharkhand, using RTI, killed on 14 May 2008; an RTI gallantry award is named after him.',
+        'S.P. Mahantesh: Deputy Director of Cooperative Audit, Karnataka, who audited irregular site allotments by a housing society, attacked in Bengaluru on 15 May 2012 and died days later.',
+        'Satish Shetty: an RTI activist who exposed land scams in the Talegaon–Lonavala area and irregularities in the Mumbai–Pune Expressway, killed on 13 January 2010; the investigation passed to the CBI.',
+        'Rinku Singh Rahi: a Uttar Pradesh civil servant who exposed diversion of scholarship and pension funds in Muzaffarnagar, shot seven times in 2009 and seriously injured; he survived.',
+        'Yashwant Sonawane: Additional Collector of Malegaon, burnt alive in 2011 by the fuel-adulteration mafia he had confronted.',
+        'D.K. Ravi: an IAS officer known for action against sand mining, land encroachment and tax evasion, found dead in Bengaluru in March 2015. The module says the CBI probe is still going on; the CBI concluded in 2016 that it was a suicide.',
+        'V. Saseendran: company secretary of Malabar Cements, a Kerala PSU, who alleged large losses through corruption, found dead with his two sons in 2011.'
+      ] },
+      { type: 'p', text: 'Several of these cases share a pattern: the whistle-blower used official channels, the identity leaked, and there was no effective protection. The Dubey case in particular showed that confidentiality must be built into procedure, not left to the discretion of officials. For companies the lesson is the same: a vigil mechanism must protect identity by design, restrict access to case files, and treat any retaliation as serious misconduct.' }
+    ]
+  },
+  {
+    id: 'esg-10-t09', title: 'Protecting whistle-blowers and witnesses: law and judicial response',
+    key: 'Criminal procedure lets courts withhold witness statements and identities in the public interest, the Law Commission repeatedly urged witness protection, and the Supreme Court upheld identity protection (Gurbachan Singh, Naresh Mirajkar, A.K. Roy, Kartar Singh, PUCL), video-conference evidence (Praful Desai) and the Witness Protection Scheme 2018 (Mahender Chawla); the BNSS now requires every State to notify a witness protection scheme.',
+    body: [
+      { type: 'h', text: 'Statutory safeguards' },
+      { type: 'p', text: 'The Code of Criminal Procedure, 1973 allowed a police officer to ask that parts of a witness statement not be disclosed to the accused where disclosure is not essential to justice or is against the public interest (section 173(6)), and while evidence is normally taken in the accused’s presence (section 273), exceptional procedures could protect witnesses. The CrPC was replaced by the Bharatiya Nagarik Suraksha Sanhita, 2023 from 1 July 2024; it carries these provisions forward and, in section 398, requires every State Government to prepare and notify a Witness Protection Scheme.' },
+      { type: 'list', items: [
+        'Law Commission 14th Report (1958): facilities for witnesses; National Police Commission 4th Report (1980): hardships of witnesses.',
+        '154th Report (1996): witnesses must be confident they will be protected from the wrath of the accused.',
+        '178th Report (2001): recording statements of material witnesses before magistrates in serious offences (a proposed section 164A CrPC), introduced in the Criminal Law (Amendment) Bill, 2003.',
+        '179th Report (2001), Public Interest Disclosures and Protection of Informers: “Good-faith whistle-blowers represent the highest ideals of public service.”',
+        'The Law Commission’s consultation paper and 198th Report (2006) on witness identity protection and witness protection programmes.'
+      ] },
+      { type: 'h', text: 'Judicial response' },
+      { type: 'caselaw', text: 'Upheld a Bombay Police Act provision denying a detenu the right to cross-examine witnesses who feared violence; such laws deal with exceptional cases.', ref: 'cl-01' },
+      { type: 'caselaw', text: 'Recognised the court’s inherent power to hold proceedings in camera, which may be used to protect a witness.', ref: 'cl-02' },
+      { type: 'caselaw', text: 'Upheld TADA provisions allowing courts to keep witnesses’ identity and address secret; the accused’s right to cross-examine is not absolute.', ref: 'cl-03' },
+      { type: 'caselaw', text: 'Evidence may be recorded by video conferencing, in the “presence” of the accused, helping witnesses who cannot attend because of distance or fear.', ref: 'cl-04' },
+      { type: 'caselaw', text: 'Approved the Witness Protection Scheme, 2018 and directed all States and Union Territories to enforce it until a law is made.', ref: 'cl-05' },
+      { type: 'p', text: 'Other decisions point the same way: Maneka Sanjay Gandhi v. Rani Jethmalani (1979) stressed a congenial atmosphere for a fair trial including protection of witnesses; A.K. Roy v. Union of India (1982) accepted that revealing informants’ identities would deter information; PUCL v. Union of India (2004) upheld similar POTA provisions; and Sakshi v. Union of India (2004) laid down safeguards for child victims testifying in sexual abuse trials.' },
+      { type: 'h', text: 'Way forward' },
+      { type: 'p', text: 'In January 2021 the Vice-President urged companies to encourage whistle-blowing and protect whistle-blowers. Suggested reforms include awareness of the law and its benefits, protecting identity unless the person consents or public interest requires disclosure, rewarding whistle-blowers whose evidence proves wrongdoing, and widening the scope of protection to state governments and private bodies.' }
+    ]
+  },
+  {
+    id: 'esg-10-t10', title: 'Health and safety as a governance responsibility',
+    key: 'Occupational health and safety protects workers from accidents, injury and harmful exposure; boards should integrate it into governance structures and committees because it reduces incidents, absence, turnover and insurance costs and builds morale and reputation; in India the Occupational Safety, Health and Working Conditions Code, 2020 (in force from 21 November 2025) now sets the statutory framework.',
+    body: [
+      { type: 'p', text: 'The Constitution’s Directive Principles (Articles 39(e), 42 and 43) and international instruments commit the State to safe and healthy working conditions. Health and safety improves productivity and economic and social development, and prevention is as important as business performance. For companies it is a corporate governance issue: the board should integrate it into its main structures, including the risk, audit and remuneration committees (for instance by linking executive pay to safety metrics), and educate management and employees on compliance.' },
+      { type: 'p', text: 'The ILO estimated (in the figures the module uses) about 2.3 million work-related deaths a year worldwide; its more recent estimates are close to 3 million. Rapid technological change and persistent unsafe conditions demand a coherent safety culture.' },
+      { type: 'h', text: 'Why OHS matters' },
+      { type: 'list', items: [
+        'fewer accidents and injuries, by identifying and mitigating hazards;',
+        'less absenteeism and staff turnover, and higher productivity;',
+        'better employee relations and morale;',
+        'lower costs of accidents (treatment, rehabilitation, lost output) and lower insurance premiums;',
+        'a health and safety culture in which senior leaders own and are accountable for safety;',
+        'a stronger reputation and differentiation from competitors.'
+      ] },
+      { type: 'p', text: 'The core of a good OHS policy is identifying hazards and making sure workers have the training, equipment and resources to work safely. Failure brings injuries, loss of skilled people, compensation claims and penalties (the module refers to the US regulator OSHA; in India, enforcement is under the OSH Code, which consolidated the Factories Act, 1948 and twelve other labour laws). Listed companies report safety data, such as lost-time injury frequency rate and fatalities, in the BRSR under Principle 3.' },
+      { type: 'casestudy', text: 'L&T’s Corporate EHS Policy aims at “Mission Zero Harm”: an EHS Council audits each business, contractors are audited before contracts are awarded, AI, BIM, drones and VR are used to spot hazards, a behaviour-based safety programme with STARRT and HIT cards encourages reporting, the system is certified to ISO 45001:2018, and site Safety Ambassadors let workers raise issues directly.', ref: 'cs-01' },
+      { type: 'example', text: 'After two fatalities at contractors’ sites, a construction company’s board adds safety to the risk management committee’s standing agenda, sets a target to halve the lost-time injury frequency rate, links 15% of the CEO’s variable pay to safety indicators, and requires every contractor to sign a code covering EHS before mobilising.' }
+    ]
+  },
+  {
+    id: 'esg-10-t11', title: 'Bhopal: the cost of failed safety governance',
+    key: 'The 1984 methyl isocyanate leak at Union Carbide India’s Bhopal plant killed thousands and injured hundreds of thousands; it led to the Bhopal Gas Leak Disaster Act 1985, a US$470 million settlement in 1989, the Environment (Protection) Act 1986, the Public Liability Insurance Act 1991 and the doctrine of absolute liability.',
+    body: [
+      { type: 'casestudy', text: 'On the night of 2–3 December 1984 methyl isocyanate escaped from Union Carbide India Ltd’s pesticide plant in Bhopal, killing thousands and injuring hundreds of thousands; India took over the claims by statute and accepted a US$470 million settlement in 1989.', ref: 'cs-02' },
+      { type: 'p', text: 'Union Carbide India Limited (UCIL) was an Indian company in which the American Union Carbide Corporation (UCC) held about 51%, with Indian financial institutions and the public holding the rest. (The module describes UCC as incorporating UCIL “with the Union of India”; the Government did not own UCIL, though state institutions were shareholders.) UCIL made batteries, chemicals and pesticides, and its Bhopal plant, in a densely populated area zoned for light industry, was later expanded to manufacture pesticides using methyl isocyanate (MIC).' },
+      { type: 'p', text: 'On the night of 2–3 December 1984, MIC escaped from a storage tank. The official immediate death toll was about 3,800 (the module cites some 2,600), with estimates of total deaths over the following years running far higher, and over half a million people injured. Safety systems were reportedly inadequate or not working.' },
+      { type: 'h', text: 'Legal aftermath' },
+      { type: 'list', items: [
+        'The Bhopal Gas Leak Disaster (Processing of Claims) Act, 1985 made the Union of India the sole representative of the victims.',
+        'India first sued in the United States; the US courts dismissed the case on forum non conveniens, sending it to India.',
+        'The Bhopal District Court ordered interim compensation of ₹350 crore, reduced by the Madhya Pradesh High Court to ₹250 crore. In February 1989 the Supreme Court recorded a settlement of US$470 million in full and final settlement of all claims (the module describes this as the Court increasing the compensation; it was a court-approved settlement).',
+        'In Union Carbide Corporation v. Union of India (1991) the Supreme Court upheld the settlement but restored criminal proceedings; in 2010 a Bhopal court convicted seven former UCIL officials. In March 2023 the Supreme Court dismissed the government’s curative petition seeking more compensation from UCC’s successors.',
+        'Laws that followed: the Environment (Protection) Act, 1986 and the Public Liability Insurance Act, 1991 (the module calls it the “Public Insurance Liability Act”). In M.C. Mehta v. Union of India (Oleum gas leak, 1987) the Supreme Court laid down absolute liability for hazardous industries, and Article 21 was read to include the right to a pollution-free environment, supported by Articles 39(b), 47, 48A and 51A(g).'
+      ] },
+      { type: 'p', text: 'For governance, Bhopal shows that safety decisions (siting, maintenance, staffing, alarms, emergency planning) are board-level risks that harm not only employees but their families and whole communities for decades, and that legal liability can follow a parent company.' }
+    ]
+  },
+  {
+    id: 'esg-10-t12', title: 'Prevention of sexual harassment: Vishaka and the POSH Act, 2013',
+    key: 'Vishaka v. State of Rajasthan (1997) held workplace sexual harassment a violation of Articles 14, 15, 19 and 21 and laid down binding guidelines; the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, in force from 9 December 2013, replaced them, requiring Internal Committees, a broad definition of workplace and harassment, time-bound inquiry and annual reporting.',
+    body: [
+      { type: 'caselaw', text: 'After Bhanwari Devi, a government social worker, was gang-raped in 1992 for trying to stop a child marriage, women’s groups filed a PIL; the Supreme Court held sexual harassment at work violates Articles 14, 15, 19(1)(g) and 21 and issued the Vishaka Guidelines, binding until legislation.', ref: 'cl-06' },
+      { type: 'p', text: 'The module describes the case as filed to seek punishment for the rapists; in fact Vishaka and other women’s groups filed a public interest petition seeking enforcement of working women’s fundamental rights, and the Court, drawing on CEDAW, framed guidelines: the employer’s duty to prevent and redress harassment, a complaints committee headed by a woman with at least half its members women and a third-party (NGO) member, and a definition of sexual harassment.' },
+      { type: 'h', text: 'The POSH Act, 2013' },
+      { type: 'list', items: [
+        'Sexual harassment includes unwelcome physical contact and advances, a demand or request for sexual favours, sexually coloured remarks, showing pornography, and any other unwelcome physical, verbal or non-verbal conduct of a sexual nature; implied or explicit promises of preferential treatment, threats about employment, interference with work or a hostile environment connected with such acts also amount to harassment.',
+        'Workplace is defined widely: the organisation’s premises and any place visited arising out of employment, including transport provided by the employer and a dwelling place; in practice it is applied to remote work.',
+        'The Act protects women (“aggrieved woman”), in any workplace, whether employees or not; many companies voluntarily extend their policies to all genders.',
+        'Every employer with ten or more workers must constitute an Internal Committee, presided over by a senior woman employee, with at least two employees committed to women’s causes or with legal knowledge, and one external member from an NGO or familiar with the issues; at least half the members must be women. A Local Committee in each district handles complaints from smaller workplaces and against the employer.',
+        'A complaint is made within three months (extendable by three months); conciliation is possible at the woman’s request but not through monetary settlement; the inquiry is completed within 90 days, the report given within 10 days, and the employer acts within 60 days.',
+        'Employers must display the consequences of harassment, conduct awareness programmes, assist complainants and include the number of cases in their annual reports; failure to comply is punishable with a fine up to ₹50,000, doubled for repeat offences, and possible cancellation of licence.'
+      ] },
+      { type: 'caselaw', text: 'Finding serious gaps in compliance, the Supreme Court directed the Union, States and all public authorities and bodies to verify that Internal and Local Committees are constituted and properly composed and to publish their details.', ref: 'cl-07' },
+      { type: 'p', text: 'Companies disclose POSH complaints in the corporate governance report (listed companies) and, since July 2025, in the board’s report with numbers received, disposed of and pending beyond ninety days.' }
+    ]
+  },
+  {
+    id: 'esg-10-t13', title: 'The impact of sexual harassment and the role of POSH training',
+    key: 'Harassment harms the victim professionally (performance, absence, lost promotion, retaliation) and personally (anxiety, depression, trauma), and harms the company through lost productivity, turnover, legal costs and reputational damage; regular POSH training for employees, managers and committee members is the main preventive tool.',
+    body: [
+      { type: 'p', text: 'Sexual harassment injures a woman’s right to equality and has a direct bearing on workplace productivity and on society. The Handbook on Sexual Harassment of Women at Workplace lists its effects.' },
+      { type: 'list', items: [
+        'Professional: decreased performance, absenteeism and loss of pay, lost promotion, retaliation from the respondent or colleagues, gossip and scrutiny, being objectified or publicly sexualised, defamation, ostracism, having to relocate, career consequences and a weakened support network.',
+        'Personal: depression, anxiety and panic attacks, traumatic stress, sleeplessness, shame and self-blame, difficulty concentrating, headaches, fatigue and loss of motivation, eating disorders, feelings of betrayal, anger or powerlessness, loss of confidence and trust, and withdrawal.'
+      ] },
+      { type: 'h', text: 'Consequences for the organisation' },
+      { type: 'list', items: [
+        'Emotional and physical harm: sleep loss, weight change, migraines and lowered immunity, alongside anxiety and low self-esteem; research links harassment to lower job satisfaction and commitment.',
+        'Lower productivity: absenteeism, low morale, gossip and tension across the team.',
+        'Turnover: research by Heather McLaughlin and colleagues found that about 80% of women who were sexually harassed changed jobs within two years; a toxic workplace struggles to attract talent.',
+        'Financial harm to the victim: lost pay, unpaid leave, lost recommendations or credibility.',
+        'Brand and reputation: failure to prevent and respond leads to costly litigation and lost customers, who judge companies by how they treat employees.'
+      ] },
+      { type: 'h', text: 'POSH training' },
+      { type: 'p', text: 'Managers, HR and team leaders are responsible for awareness. Training aims to familiarise all employees with the definitions, forms and consequences of harassment; to equip Internal Committee members to conduct fair, sensitive inquiries following natural justice; and to explain how the company’s policy applies, including where companies have made it gender-neutral so that men and other genders can also seek redress. Industries employing women from economically weaker sections need particular attention to implementation, and under-reporting remains a problem.' },
+      { type: 'example', text: 'A company records zero POSH complaints for three years. Rather than taking this as success, its board asks why: an anonymous survey shows employees do not know who sits on the Internal Committee and fear retaliation. The company publicises the committee, runs mandatory training, adds an external helpline, and in the next year receives four complaints, a sign that the mechanism is now trusted.' }
+    ]
+  },
+  {
+    id: 'esg-10-t14', title: 'Employee turnover and attrition',
+    key: 'Turnover is all departures in a period, while attrition excludes terminations and reductions in force; voluntary turnover (resignation, retirement) and involuntary turnover (controllable dismissals, uncontrollable death or downsizing) both matter, and high turnover disrupts work, lowers morale, costs money, damages reputation and loses talent, with post-pandemic attrition highest in new-economy sectors.',
+    body: [
+      { type: 'p', text: 'How a company hires, onboards, manages and rewards people is fundamental to success, so leading companies benchmark attrition against national and industry data, hold managers accountable for communication with their teams, manage career development actively, and look at total compensation against the cost of replacing top performers.' },
+      { type: 'list', items: [
+        'Employee turnover: employees parting ways with the company; the turnover rate is the number leaving in a period, usually a year, as a share of average headcount.',
+        'Attrition: excludes force reductions and terminations.',
+        'Voluntary turnover: the employee’s own decision (resignation, retirement, joining another firm, relocating); unpredictable and often costly, especially when top talent leaves.',
+        'Involuntary turnover: controllable (dismissal or forced resignation for poor performance or misconduct) or uncontrollable (death, disability, forced downsizing). It can worry remaining staff about security but can also restore productivity.'
+      ] },
+      { type: 'h', text: 'Effects of high turnover' },
+      { type: 'list', items: [
+        'workflow disruption and lower productivity as remaining staff absorb the load;',
+        'low morale and job insecurity, which feed further resignations (one in four employees reportedly quits due to stress);',
+        'financial loss through recruitment, training and lower customer satisfaction;',
+        'a negative employer reputation, since candidates avoid high-turnover firms; engagement can fall by more than 37% among insecure employees;',
+        'loss of experienced, hard-to-replace people.'
+      ] },
+      { type: 'h', text: 'Recent trends' },
+      { type: 'p', text: 'After the pandemic, Indian jobseekers valued work-life balance and flexibility more (the share placing it among top goals rose from 36% to 47% in two years), giving rise to “quiet quitting”. Around 2022, attrition averaged about 25% in IT, 28.7% in e-commerce, 21.5% in hi-tech, 25.7% in professional services and 24.8% in financial services, against 14% in engineering, 12.9% in chemicals, 12.4% in automobiles and 8.6% in metals and mining: churn was far higher in new-economy sectors. These figures move with the business cycle and should be read as a snapshot.' },
+      { type: 'p', text: 'Listed companies now disclose turnover rates for permanent employees and workers, by gender, for three years in the BRSR (Principle 3), so attrition has become a governance and investor metric, not just an HR one.' }
+    ]
+  },
+  {
+    id: 'esg-10-t15', title: 'Gender parity, gender equality and women on boards',
+    key: 'Gender parity measures representation (a 1:1 ratio), while gender equality concerns equal treatment, pay and opportunity; women on boards improve decision-making, risk control and reputation and correlate with financial outperformance, but real progress needs women in senior management, pay equity, intersectional data and investor pressure.',
+    body: [
+      { type: 'p', text: 'Parity means each gender is equally represented; it is an instrument serving equality, ensuring women and men access the same opportunities, rights and material conditions. Gender equality concerns how people of different genders are treated. As Dr. Janvi Patel puts it, parity is essentially the ratio of men to women, and the closer it is to one, the better; but shifting it requires deeper thinking about equality, including the needs of non-binary people.' },
+      { type: 'p', text: 'Workplace gender equality is achieved when people access equal rewards, resources and opportunities regardless of gender. It requires equal pay for work of equal or comparable value, removal of barriers to women’s participation, access to all occupations and leadership roles, and an end to discrimination, especially relating to family and caring responsibilities. It is linked to national productivity, organisational performance, talent attraction and retention, and reputation. In India, equal pay is now required by the Code on Wages, 2019, which subsumed the Equal Remuneration Act, 1976.' },
+      { type: 'h', text: 'Women on the board' },
+      { type: 'p', text: 'The share of women on boards has risen in all regions. It is easily measured and expected to have trickle-down effects: role models, broader “professional imagination” for women, and cultural change. McKinsey’s Diversity Wins (2020) found that companies in the top quartile for board gender diversity were 28% more likely to outperform their peers financially. Research also links diverse boards with better decisions, less excessive risk-taking, less aggressive tax strategies, and better reputation, earnings quality and sustainability performance. In India, section 149(1) requires at least one woman director in listed and larger public companies, and LODR regulation 17(1)(a) requires the top 1,000 listed entities to have at least one independent woman director.' },
+      { type: 'h', text: 'The way forward' },
+      { type: 'list', items: [
+        'Hire and promote more women into senior management, building the pipeline for board roles and reducing regulatory risk.',
+        'Address unequal pay and the gender pay gap ahead of growing disclosure requirements.',
+        'Use shareholder power: investors can set their own expectations faster than governments.',
+        'Collect data on race, caste, religion, disability, sexual orientation and other identities to address intersecting inequalities, and recognise women for their abilities rather than as “diversity trophies”.'
+      ] },
+      { type: 'p', text: 'Globally, women’s labour force participation is about 25 percentage points lower than men’s; McKinsey’s study of over 1,000 companies in 12 countries found gender-diverse companies more likely to outperform on profitability.' },
+      { type: 'casestudy', text: 'HCLTech employs people of 165 nationalities; at the end of FY22 women were 28% of its global workforce, and gender diversity in senior leadership rose 2.5% over four years, supported by programmes on gender, cross-cultural diversity, disability and LGBTQ+ inclusion.', ref: 'cs-03' }
+    ]
+  },
+  {
+    id: 'esg-10-t16', title: 'Monetary and non-monetary benefits',
+    key: 'Monetary incentives (piece rates, pay raises, bonuses, profit sharing, contests) meet basic needs and drive output, but their effect fades once those needs are met; non-monetary incentives (flexible work, physical and experiential rewards, growth opportunities, recognition, time off, fringe benefits) motivate intrinsically, build loyalty and are especially valued by younger employees.',
+    body: [
+      { type: 'p', text: 'An incentive is a reward that stimulates action in a desired direction. Money, as a symbol of power, status and respect, meets social, security and physiological needs, but stops motivating once psychological and safety needs are met.' },
+      { type: 'h', text: 'Monetary incentives' },
+      { type: 'list', items: [
+        'Piece rates: payment per unit produced, common in manufacturing; quality must be watched.',
+        'Pay raises: for length of service, output levels or completed training, or annual increments.',
+        'Bonuses: for meeting sales quotas or completing projects on time, or loyalty bonuses.',
+        'Profit sharing: a portion of profits shared according to position, tenure and contribution, building a sense of ownership.',
+        'Contests: prizes for the highest output or the best suggestions.'
+      ] },
+      { type: 'p', text: 'The effect of money does not last as long as managers hope, and a reward guarantees neither quality nor loyalty, so many companies combine it with non-monetary rewards.' },
+      { type: 'h', text: 'Non-monetary incentives' },
+      { type: 'p', text: 'These are items or experiences, which can be given a monetary value, awarded for performance. They are more memorable, often valued above their cost, separate from pay, attractive to Gen Z and millennial employees, and carry emotional value.' },
+      { type: 'list', items: [
+        'Flexible working: working from home some days or choosing hours, which shows trust and supports work-life balance.',
+        'Physical rewards: from a personalised gift to golf clubs, linking emotional value with the company.',
+        'Experiential rewards: experiences matched to employees’ passions.',
+        'Growth opportunities: career development, training and education, among the most valued benefits.',
+        'Recognition and praise: notes, emails or mentions in meetings, best combined with other rewards.',
+        'Extra time off: an extra leave day, early finish or late start.',
+        'Fringe benefits: health insurance, retirement plans, paid leave, meal subsidies and commuting perks, many of which are now statutory social security benefits.'
+      ] },
+      { type: 'h', text: 'Which works better?' },
+      { type: 'p', text: 'Monetary incentives raise direct satisfaction and output and are designed to reward productivity; non-monetary incentives drive recognition and intrinsic motivation, promote loyalty and cooperation, and increase participation. The evidence suggests non-monetary incentives are often the more effective motivators once pay is fair, so the best schemes combine fair, performance-linked pay with recognition, growth and flexibility. From a governance perspective, the nomination and remuneration committee’s policy under section 178(4) must keep pay reasonable, link it clearly to performance and balance fixed and variable components.' }
+    ]
+  },
+  {
+    id: 'esg-10-t17', title: 'Supplier code of conduct',
+    key: 'A supplier code of conduct sets the ethical, labour, human rights, health and safety, environmental and business-conduct standards suppliers must meet to do business with a company, enforced through certification, audits and the right to terminate; Google’s code is a detailed example.',
+    body: [
+      { type: 'p', text: 'Suppliers provide the materials, services and equipment a company needs and so shape its impacts. A supplier code of conduct establishes a framework for ethical and sustainable practices in the value chain and sets expectations on labour practices, human rights, environmental impact and business conduct. It is a tool of third-party risk management (TPRM): procurement teams audit suppliers, may require certification, and may end relationships for non-compliance. It reduces supply-chain risk, protects reputation and supports the company’s mission. BRSR now asks listed companies about value-chain partners assessed on these issues.' },
+      { type: 'casestudy', text: 'Google expects suppliers and their suppliers to treat workers with dignity, provide safe conditions and operate ethically and responsibly, and may audit them and terminate those that fail.', ref: 'cs-04' },
+      { type: 'h', text: 'What Google’s code requires' },
+      { type: 'list', items: [
+        'Conformance: comply with all laws and contracts; follow Google’s policies on its premises; seek certifications such as ISO 50001, 14001 and OHSAS 18001 (now ISO 45001) on request; disclose accurately; cooperate with audits.',
+        'Labour and human rights: no forced, bonded or indentured labour, no retention of identity documents or recruitment fees, written contracts in a language the worker understands; no child labour (under 15, under compulsory-education age or under the national minimum, whichever is greatest) and no hazardous work for those under 18; legal wages with no disciplinary deductions; working weeks not over 60 hours with a day off in seven; no harassment or discrimination on a long list of grounds; freedom of association and collective bargaining.',
+        'Health and safety: hazard control, protective equipment, injury reporting, emergency preparedness, and clean sanitation, food and housing.',
+        'Environment: permits, resource efficiency, tracking and cutting energy use and emissions, managing hazardous substances, and reducing waste and wastewater.',
+        'Ethics: avoid conflicts of interest, no bribery, accurate books, respect for intellectual property, responsible sourcing of tin, tantalum, tungsten and gold from conflict regions, privacy and accessibility.',
+        'Management system: executive accountability, legal compliance processes, risk management, training, monitoring and corrective action, and an anonymous grievance channel for workers.'
+      ] },
+      { type: 'draft', title: 'Supplier Code of Conduct (outline)', lines: [
+        '^{{ABC LIMITED}}',
+        '^SUPPLIER CODE OF CONDUCT',
+        '1. Application',
+        'This Code applies to every supplier, contractor and service provider of {{ABC Limited}} and [[to their own suppliers and sub-contractors engaged in work for the Company]]. Acceptance of this Code is a condition of every purchase order and contract.',
+        '2. Compliance with law',
+        'The Supplier shall comply with all applicable laws, [[including the Labour Codes, environmental laws, the Prevention of Corruption Act, 1988 and the Digital Personal Data Protection Act, 2023]].',
+        '3. Labour and human rights',
+        'The Supplier shall not use [[child labour, forced, bonded or trafficked labour]], shall pay at least the statutory minimum wage on time, [[shall not require workers to pay recruitment fees]], and shall respect freedom of association.',
+        '4. Health and safety',
+        'The Supplier shall [[provide a safe and healthy workplace, protective equipment and training]], and shall report any fatal or serious accident to the Company within {{24 hours}}.',
+        '5. Environment',
+        'The Supplier shall hold all required consents and [[track and seek to reduce its energy use, greenhouse gas emissions, water consumption and waste]], providing data to the Company on request for its sustainability reporting.',
+        '6. Business integrity',
+        'The Supplier shall not [[offer or accept any bribe, kickback or improper advantage]], and shall disclose any relationship with an employee of the Company who can influence its engagement.',
+        '7. Monitoring',
+        'The Company may [[audit the Supplier’s premises and records on reasonable notice]]. Material non-compliance not remedied within {{30 days}} shall entitle the Company to terminate the contract.',
+        '8. Raising concerns',
+        'Concerns may be reported to the Company’s vigil mechanism at {{ethics@abc.com}}; [[no supplier or worker shall suffer retaliation for a report made in good faith]].',
+        '>Accepted for and on behalf of the Supplier',
+        '>{{Name, Designation}}',
+        '>Date: {{1 June 2026}}'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-10-t18', title: 'Responsible supply chains and local procurement: Infosys, Make in India and purchase preference',
+    key: 'Infosys builds its supply chain on UN Global Compact principles, requires a supplier code from all suppliers and assesses its top 100 for ESG; local procurement develops local SMEs and brings community support, CSR value, speed, lower cost and lower emissions; the Make in India policy and the Public Procurement (Preference to Make in India) Order, 2017 give local suppliers a 20% purchase-preference margin in government buying.',
+    body: [
+      { type: 'casestudy', text: 'Infosys, a UN Global Compact signatory, classifies suppliers as people, services and products, requires all to sign its Supplier Code of Conduct, audits contract staff quarterly for labour-law compliance, bars child and forced labour by contract, and in fiscal 2022 began independent ESG assessments of its top 100 suppliers with scorecards and improvement plans.', ref: 'cs-05' },
+      { type: 'h', text: 'Local procurement' },
+      { type: 'p', text: 'Local procurement is the purchase of goods and services from local businesses, also called business linkages, local supplier development, local content or local sourcing. It is common in emerging markets and where communities expect a share of new opportunities (such as Australia and Canada), especially in extractive industries. It requires genuine commitment to build the capacity of local suppliers, usually SMEs, which often need training to meet the buyer’s operational, safety, environmental and technical standards. A local procurement programme bridges that gap externally (training, mentoring, support) and internally (identifying opportunities, making the business case and incentivising staff).' },
+      { type: 'list', items: [
+        'support for local suppliers and communities, and social value;',
+        'help in meeting CSR and public-procurement local-spend targets;',
+        'shorter lead times amid supply-chain disruption;',
+        'lower transport and logistics costs;',
+        'lower environmental impact from less shipping and storage, plus local jobs and apprenticeships.'
+      ] },
+      { type: 'h', text: 'Make in India and purchase preference' },
+      { type: 'p', text: 'Make in India was launched in September 2014 to make India a global design and manufacturing hub, through simplified processes, investment promotion, skills, IP protection and infrastructure, and opened sectors such as railways, defence, insurance and medical devices to higher FDI. To promote domestic manufacturing, the Public Procurement (Preference to Make in India) Order, 2017 gives purchase preference to local suppliers in procurement by government entities. As the module states, minimum local content was ordinarily 50% and the margin of purchase preference 20%, with nodal ministries able to vary local content for particular items. The Order was revised in 2020 to classify suppliers as Class-I local suppliers (at least 50% local content) and Class-II (more than 20%), with purchase preference for Class-I; the current version should be checked for specific procurements.' },
+      { type: 'example', text: 'A government company tenders for transformers. A Class-I local supplier quotes ₹103 lakh and a foreign supplier ₹100 lakh. The local bid is within the 20% margin of purchase preference, so the local supplier is invited to match the lowest price of ₹100 lakh and, if it does, receives the order (or the share specified in the Order).' }
+    ]
+  }
+];
+LEARN.esg['esg-10'].cases = {
+  'cl-01': { title: 'Gurbachan Singh v. State of Bombay', citation: 'AIR 1952 SC 221', text: 'The Bombay Police Act, 1951 allowed externment of persons on the basis of evidence from witnesses who, for fear of violence, were unwilling to depose publicly, and denied the person the right to cross-examine them. The Supreme Court upheld the provision, holding that the law dealt only with exceptional cases where witnesses feared for their person or property if they deposed openly against bad characters. The decision is an early recognition that protecting witnesses can justify limits on cross-examination.' },
+  'cl-02': { title: 'Naresh Shridhar Mirajkar v. State of Maharashtra', citation: 'AIR 1967 SC 1', text: 'A High Court judge ordered that the evidence of a witness not be published, to protect the witness. Journalists challenged the order as violating free speech. The Supreme Court held that the High Court had inherent power to hold a trial in camera or restrict publication where open proceedings would defeat justice, and that such a judicial order does not violate fundamental rights. In-camera hearings can therefore be used to protect the identity of a witness.' },
+  'cl-03': { title: 'Kartar Singh v. State of Punjab', citation: '(1994) 3 SCC 569', text: 'The Supreme Court upheld sections 16(2) and (3) of the Terrorist and Disruptive Activities (Prevention) Act, 1987, which allowed a Designated Court to keep the identity and address of a witness secret, hold proceedings at a place it decided, and withhold witnesses’ names and addresses from its orders. The accused’s right to cross-examine prosecution witnesses is not absolute and is subject to exceptions. The same reasoning upheld section 30 of POTA in PUCL v. Union of India (2004) 9 SCC 580.' },
+  'cl-04': { title: 'State of Maharashtra v. Dr. Praful B. Desai', citation: '(2003) 4 SCC 601', text: 'The question was whether a witness’s evidence could be recorded by video conferencing. The Supreme Court held that evidence includes electronic records and may be recorded by video conference; as long as the accused or the pleader is present when it is recorded, it is recorded “in the presence” of the accused under section 273 CrPC (now in the BNSS). The ruling helps witnesses who cannot attend because of distance, fear, cost or age.' },
+  'cl-05': { title: 'Mahender Chawla v. Union of India', citation: '(2019) 14 SCC 615', text: 'Witnesses in the Asaram Bapu cases had been attacked and some killed. On a petition seeking witness protection, the Supreme Court approved the Witness Protection Scheme, 2018 prepared by the Central Government, held that it would be “law” under Articles 141 and 142 until Parliament or the States legislate, and directed all States and Union Territories to enforce it, including setting up vulnerable witness deposition complexes. Section 398 of the BNSS, 2023 now requires every State Government to notify a witness protection scheme.' },
+  'cl-06': { title: 'Vishaka v. State of Rajasthan', citation: '(1997) 6 SCC 241', text: 'Bhanwari Devi, a saathin (village-level worker) in a Rajasthan government women’s development programme, was gang-raped in 1992 in retaliation for trying to stop a child marriage. The trial court acquitted the accused. Vishaka and other women’s groups filed a public interest petition seeking enforcement of the fundamental rights of working women.\n\nThe Supreme Court held that sexual harassment at the workplace violates the rights to equality, to practise any profession and to life and liberty under Articles 14, 15, 19(1)(g) and 21. In the absence of legislation, and relying on CEDAW, it laid down guidelines binding on employers in public and private sectors: a duty to prevent and redress harassment; a definition of sexual harassment; a complaints committee headed by a woman, with at least half its members women and a third-party NGO member; disciplinary action; and awareness.\n\nThe guidelines governed until the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 came into force on 9 December 2013 and replaced them.' },
+  'cl-07': { title: 'Aureliano Fernandes v. State of Goa', citation: 'Supreme Court, Civil Appeal No. 2482 of 2014, decided 12 May 2023', text: 'A university professor challenged his dismissal following a sexual harassment inquiry, alleging breach of natural justice. The Supreme Court set aside the inquiry for procedural lapses, holding that inquiries must be fair, but went further: noting serious gaps in implementation of the POSH Act ten years after its enactment, it directed the Union, all States and Union Territories, statutory bodies, public authorities and professional bodies to verify whether Internal Committees, Local Committees and Internal Complaints Committees had been constituted and properly composed, to publish their details on their websites, and to conduct orientation and training. The case underlines that POSH compliance is a continuing duty, not a one-time formality.' },
+  'cs-01': { title: 'L&T: Corporate Environment, Health and Safety Policy', citation: 'Case study', text: 'L&T’s Corporate EHS Policy commits the group to health and safety and “Mission Zero Harm” through a structured EHS framework. An EHS Council monitors compliance, audits each business (independent company) and reviews all accidents and incidents. Major contractors and sub-contractors are audited before contracts are awarded and throughout the contract, and supply-chain partners must sign a supplier code of conduct covering EHS and human rights.\n\nThe company uses AI and vision analytics to identify unsafe acts and conditions, Building Information Modelling and 3D models for scaffold work, virtual-reality modules and drones in remote locations, moving towards a “Connected EHS Manager” and “Connected Workman”. A Behaviour-Based Safety programme, developed with providers such as DuPont, uses STARRT (Safety Task Analysis Risk Reduction Talk) and HIT (Hazard Identification Tool) cards to encourage every employee to report hazards. The management system is certified to ISO 45001:2018. Data on incidents and unsafe behaviour feeds predictive analysis to direct resources, and site Safety Ambassadors let workers raise issues directly.' },
+  'cs-02': { title: 'The Bhopal gas leak and Union Carbide Corporation v. Union of India', citation: '(1989) 1 SCC 674; (1991) 4 SCC 584', text: 'Union Carbide India Ltd, about 51% owned by the US Union Carbide Corporation, ran a pesticide plant in a densely populated part of Bhopal. On the night of 2–3 December 1984, methyl isocyanate leaked from a storage tank. Thousands died within days (the official figure is about 3,800), and over half a million people were injured, many permanently.\n\nThe Bhopal Gas Leak Disaster (Processing of Claims) Act, 1985 made the Union of India the sole representative of victims. India’s suit in New York was dismissed on forum non conveniens. In India, the Bhopal District Court ordered interim relief of ₹350 crore, reduced to ₹250 crore by the High Court. In February 1989 the Supreme Court recorded a full and final settlement of US$470 million. In 1991 it upheld the settlement but revived the criminal cases; seven former UCIL officials were convicted in 2010. In 2023 the Court rejected the government’s curative petition for more compensation.\n\nThe disaster led to the Environment (Protection) Act, 1986, the Public Liability Insurance Act, 1991, the doctrine of absolute liability (M.C. Mehta, 1987) and a wider reading of Article 21. It remains the defining example of how failures in safety governance harm workers, families and communities for generations.' },
+  'cs-03': { title: 'HCLTech: gender diversity and inclusion', citation: 'Case study', text: 'HCLTech treats its diverse workforce, drawn from 165 nationalities, as an asset and a differentiator. It aims to give everyone a fair opportunity to reach their potential in an inclusive environment where they are valued and treated with respect, which it links to creativity, productivity and innovation.\n\nAt the end of FY22 women formed 28% of its global workforce; gender diversity in senior leadership had risen 2.5% and the overall gender ratio 3.1% over four years. The company works deliberately on gender, cross-cultural diversity, persons with disabilities and LGBTQ+ inclusion, with a vision that all employees thrive and contribute their strengths.' },
+  'cs-04': { title: 'Google: Supplier Code of Conduct', citation: 'Case study', text: 'Google expects suppliers and their own suppliers to treat workers with respect and dignity, ensure safe working conditions, and operate in an environmentally responsible and ethical way. Suppliers must comply with all laws and contracts, follow Google’s policies on its premises, obtain certifications on request, disclose information accurately and cooperate with audits; Google may terminate suppliers that fail.\n\nThe code covers labour and human rights (no forced or child labour, no recruitment fees, fair wages, working hours capped at 60 a week with a day off in seven, non-discrimination, freedom of association), health and safety (hazard control, emergency preparedness, sanitation and housing), environment (permits, resource efficiency and emissions, hazardous substances, waste), ethics (integrity, no bribery, intellectual property, responsible minerals sourcing, privacy, accessibility) and a management system with an anonymous grievance channel for workers.' },
+  'cs-05': { title: 'Infosys: supply chain governance', citation: 'Case study', text: 'As a signatory to the UN Global Compact, Infosys uses its principles on human rights, labour, environment and anti-corruption as the foundation of its supply chain practices and seeks to give opportunities to diverse businesses. Its Responsible Supply Chain Policy groups suppliers into people, services and products. All suppliers must sign the Supplier Code of Conduct, and contracts require compliance with local laws and bar child and forced labour.\n\nContract staff are audited quarterly for labour-law compliance and have grievance mechanisms; suppliers have forums to raise concerns. In fiscal 2022 Infosys launched an independent responsible supply chain assessment of its top 100 suppliers covering governance, ethics, fair business practices, labour and human rights, health and safety and environment, producing ESG scorecards, followed by engagement on improvement plans and a capability-building programme for smaller suppliers.' }
+};
