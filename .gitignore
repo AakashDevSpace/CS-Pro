@@ -1,0 +1,10 @@
+# ICSI study material stays on this computer (copyrighted PDFs and their text extracts)
+Study Material/
+# local-only
+_archive/
+.claude/
+.superpowers/
+node_modules/
+*.log
+Thumbs.db
+desktop.ini

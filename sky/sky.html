@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aesthetic Day-to-Night Sky & Shadow Simulation</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: #f0f2f5; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 20px; user-select: none;
+  }
+  .widget-card {
+    width: 100%; max-width: 780px; background: #fff; border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); overflow: hidden; border: 1px solid #e5e7eb;
+  }
+  .canvas-container { position: relative; width: 100%; height: 400px; overflow: hidden; }
+  canvas { display: block; width: 100%; height: 100%; }
+  .pause-btn {
+    position: absolute; top: 16px; right: 16px; width: 40px; height: 40px; border-radius: 50%;
+    background: rgba(255,255,255,0.9); border: none; box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    cursor: pointer; display: flex; align-items: center; justify-content: center; color: #1f2937;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .pause-btn:hover { transform: scale(1.06); background: #fff; }
+  .controls-panel {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 28px; padding: 22px 28px;
+    background: #f8f9fa; border-top: 1px solid #eceef2;
+  }
+  .control-group { display: flex; flex-direction: column; gap: 10px; }
+  .control-label { font-size: 13px; font-weight: 500; color: #4b5563; }
+  .slider-row { display: flex; align-items: center; gap: 16px; }
+  input[type="range"] {
+    -webkit-appearance: none; appearance: none; flex: 1; height: 4px; background: #d1d5db;
+    border-radius: 999px; outline: none; cursor: pointer;
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none; width: 16px; height: 16px; border-radius: 50%;
+    background: #1a73e8; box-shadow: 0 1px 4px rgba(26,115,232,0.4); cursor: pointer;
+    transition: transform 0.15s ease;
+  }
+  input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.15); }
+  input[type="range"]::-moz-range-thumb {
+    width: 16px; height: 16px; border-radius: 50%; border: none; background: #1a73e8; cursor: pointer;
+  }
+  .time-readout {
+    font-size: 14px; font-weight: 500; color: #1f2937; min-width: 68px; text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  select {
+    width: 100%; padding: 10px 14px; border-radius: 10px; border: 1px solid #d1d5db;
+    background: #eceef2; font-size: 14px; color: #1f2937; font-family: inherit; cursor: pointer;
+    outline: none; transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  select:hover, select:focus { border-color: #1a73e8; background: #e5e7eb; }
+  .icon-btn-row { position: absolute; top: 16px; right: 16px; display: flex; gap: 10px; transition: opacity 0.3s ease; }
+  .icon-btn-row .pause-btn { position: static; }
+  .toggle-row { grid-column: 1 / -1; display: flex; gap: 12px; flex-wrap: wrap; }
+  .toggle {
+    flex: 1; min-width: 140px; padding: 10px 14px; border-radius: 10px; border: 1px solid #d1d5db;
+    background: #eceef2; font: 500 14px inherit; font-family: inherit; color: #1f2937; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+  .toggle:hover { border-color: #1a73e8; }
+  .toggle[aria-pressed="true"] { background: #1a73e8; border-color: #1a73e8; color: #fff; }
+  .live-dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; opacity: 0.5; }
+  .toggle[aria-pressed="true"] .live-dot { opacity: 1; animation: pulse 1.6s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.35; } }
+  /* Immersive / wallpaper mode */
+  .widget-card.immersive {
+    position: fixed; inset: 0; max-width: none; border-radius: 0; border: none; z-index: 999;
+  }
+  .widget-card.immersive .canvas-container { height: 100vh; height: 100dvh; }
+  .widget-card.immersive .controls-panel { display: none; }
+  .widget-card.immersive .icon-btn-row { opacity: 0; }
+  .widget-card.immersive.show-ui .icon-btn-row { opacity: 1; }
+  .widget-card.immersive.hide-cursor canvas { cursor: none !important; }
+  @media (max-width: 600px) {
+    .controls-panel { grid-template-columns: 1fr; gap: 18px; }
+  }
+  /* Study Dashboard embed (?embed): scene unchanged, chrome hidden, fills its frame */
+  html.embed body { padding: 0; background: transparent; min-height: 0; display: block; overflow: hidden; }
+  html.embed .widget-card { max-width: none; border-radius: 0; border: none; box-shadow: none; background: transparent; }
+  html.embed .canvas-container { height: 100vh; height: 100dvh; }
+  html.embed .controls-panel, html.embed .icon-btn-row { display: none; }
+</style>
+</head>
+<body>
+<div class="widget-card">
+  <div class="canvas-container">
+    <canvas id="sceneCanvas"></canvas>
+    <div class="icon-btn-row">
+    <button class="pause-btn" id="fullBtn" aria-label="Full screen wallpaper mode">
+      <svg id="expandIcon" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M1.5 5V1.5H5M9 1.5h3.5V5M12.5 9v3.5H9M5 12.5H1.5V9" />
+      </svg>
+      <svg id="shrinkIcon" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="display:none;">
+        <path d="M5 1.5V5H1.5M12.5 5H9V1.5M9 12.5V9h3.5M1.5 9H5v3.5" />
+      </svg>
+    </button>
+    <button class="pause-btn" id="playPauseBtn" aria-label="Pause or play animation">
+      <svg id="pauseIcon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+        <rect x="2" y="1.5" width="3.5" height="11" rx="1" />
+        <rect x="8.5" y="1.5" width="3.5" height="11" rx="1" />
+      </svg>
+      <svg id="playIcon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor" style="display:none;">
+        <path d="M3 1.8a1 1 0 0 1 1.52-.85l8 5.2a1 1 0 0 1 0 1.7l-8 5.2A1 1 0 0 1 3 12.2V1.8z" />
+      </svg>
+    </button>
+    </div>
+  </div>
+  <div class="controls-panel">
+    <div class="control-group">
+      <span class="control-label">Time of Day</span>
+      <div class="slider-row">
+        <input type="range" id="timeSlider" min="0" max="1440" step="1" value="520" />
+        <span class="time-readout" id="timeLabel">8:40 AM</span>
+      </div>
+    </div>
+    <div class="control-group">
+      <label class="control-label" for="atmosphereSelect">Atmosphere</label>
+      <select id="atmosphereSelect">
+        <option value="golden" selected>Golden</option>
+        <option value="pastel">Pastel Twilight</option>
+        <option value="crisp">Crisp Clear</option>
+        <option value="midnight">Deep Midnight</option>
+      </select>
+    </div>
+    <div class="control-group">
+      <label class="control-label" for="weatherSelect">Weather</label>
+      <select id="weatherSelect">
+        <option value="clear" selected>Clear</option>
+        <option value="rain">Rain</option>
+        <option value="snow">Snow</option>
+      </select>
+    </div>
+    <div class="control-group">
+      <label class="control-label" for="seasonSelect">Season</label>
+      <select id="seasonSelect">
+        <option value="spring">Spring</option>
+        <option value="summer" selected>Summer</option>
+        <option value="autumn">Autumn</option>
+        <option value="winter">Winter</option>
+      </select>
+    </div>
+    <div class="toggle-row">
+      <button class="toggle" id="liveBtn" aria-pressed="false"><span class="live-dot"></span>Live time</button>
+      <button class="toggle" id="fullBtn2" aria-pressed="false">Wallpaper mode</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const canvas = document.getElementById("sceneCanvas");
+const ctx = canvas.getContext("2d");
+const timeSlider = document.getElementById("timeSlider");
+const timeLabel = document.getElementById("timeLabel");
+const atmosphereSelect = document.getElementById("atmosphereSelect");
+const playPauseBtn = document.getElementById("playPauseBtn");
+const pauseIcon = document.getElementById("pauseIcon");
+const playIcon = document.getElementById("playIcon");
+
+let width, height;
+let minutes = 520;
+let isPlaying = true;
+let atmosphere = "golden";
+
+const stars = Array.from({ length: 90 }, () => ({
+  x: Math.random(), y: Math.random() * 0.62, r: Math.random() * 1.4 + 0.5,
+  phase: Math.random() * Math.PI * 2, speed: Math.random() * 0.003 + 0.001,
+}));
+
+const rand = (a, b) => a + Math.random() * (b - a);
+const clouds = Array.from({ length: 4 }, (_, i) => {
+  const n = 5 + Math.floor(Math.random() * 3);
+  const puffs = Array.from({ length: n }, (_, j) => {
+    const u = j / (n - 1) - 0.5;
+    const r = 0.55 + (1 - Math.abs(u) * 1.6) * rand(0.35, 0.6);
+    return [u * 0.9, 0.35 - r, r];
+  });
+  return { x: i / 4 + rand(0, 0.12), y: rand(0.14, 0.42), s: rand(0.6, 1.1), speed: rand(4, 9), puffs };
+});
+const flowerCols = [[255, 255, 255], [255, 190, 210], [255, 226, 110], [196, 170, 255], [255, 160, 120]];
+const flowers = Array.from({ length: 22 }, () => ({ x: Math.random(), y: Math.random(), c: flowerCols[Math.floor(Math.random() * flowerCols.length)] }));
+const fireflies = Array.from({ length: 9 }, () => ({ x: Math.random(), y: Math.random(), sp: rand(0.2, 0.6), ph: rand(0, 6.28), bl: rand(1, 3) }));
+const petHits = [], hearts = [], reactions = {};
+const dog2State = { dir: 1, moving: 0 };
+
+// Weather & seasons
+let calmFactor = 1;
+let weather = "clear", season = "summer", live = false;
+let rainLvl = 0, snowLvl = 0, snowCover = 0, frameDt = 0.016, prevPetMove = null, petHeadingIn = true;
+const seasonGrass = {
+  spring: { top: [132, 192, 104], bot: [86, 150, 70], flowers: 1, leaf: 0.15 },
+  summer: { top: [118, 168, 96], bot: [76, 134, 62], flowers: 0.8, leaf: 0 },
+  autumn: { top: [164, 162, 84], bot: [122, 124, 60], flowers: 0.25, leaf: 0.55 },
+  winter: { top: [164, 176, 166], bot: [132, 148, 138], flowers: 0, leaf: 0 },
+};
+let grassTop = seasonGrass.summer.top.slice(), grassBot = seasonGrass.summer.bot.slice();
+let flowerAmt = 0.8, leafTint = 0;
+flowers.forEach((f, i) => { f.rank = i / flowers.length; });
+const rainDrops = Array.from({ length: 170 }, () => ({ x: Math.random(), y: Math.random(), sp: rand(0.9, 1.4), len: rand(8, 15) }));
+const flakes = Array.from({ length: 130 }, () => ({ x: Math.random(), y: Math.random(), r: rand(1, 2.6), sp: rand(0.05, 0.12), ph: rand(0, 6.28) }));
+const drifters = Array.from({ length: 16 }, () => ({ x: Math.random(), y: Math.random(), sp: rand(0.04, 0.08), ph: rand(0, 6.28), rot: rand(0, 6.28) }));
+const approach = (cur, target, rate) => cur + (target - cur) * Math.min(1, frameDt * rate);
+const approachCol = (cur, target, rate) => cur.map((v, i) => approach(v, target[i], rate));
+
+function resize() {
+  const rect = canvas.parentElement.getBoundingClientRect();
+  const dpr = window.devicePixelRatio || 1;
+  width = rect.width; height = rect.height;
+  canvas.width = width * dpr; canvas.height = height * dpr;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+window.addEventListener("resize", resize);
+resize();
+
+function formatTime(mins) {
+  const wrapped = ((Math.round(mins) % 1440) + 1440) % 1440;
+  const h24 = Math.floor(wrapped / 60);
+  const m = wrapped % 60;
+  const period = h24 >= 12 ? "PM" : "AM";
+  const h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+  return `${h12}:${String(m).padStart(2, "0")} ${period}`;
+}
+function updateSliderFill() {
+  const pct = (timeSlider.value / 1440) * 100;
+  timeSlider.style.background = `linear-gradient(to right, #1a73e8 0%, #1a73e8 ${pct}%, #d1d5db ${pct}%, #d1d5db 100%)`;
+}
+const lerp = (a, b, t) => a + (b - a) * t;
+const lerpColor = (c1, c2, t) => [0, 1, 2].map((i) => Math.round(lerp(c1[i], c2[i], t)));
+const rgb = (c, a = 1) => `rgba(${c[0]}, ${c[1]}, ${c[2]}, ${a})`;
+
+const atmospherePalettes = {
+  golden: [
+    { h: 0,    top: [8, 14, 34],    bot: [25, 42, 74] },
+    { h: 5,    top: [32, 34, 72],   bot: [110, 88, 128] },
+    { h: 6,    top: [92, 112, 168], bot: [246, 188, 134] },
+    { h: 8.5,  top: [92, 158, 220], bot: [168, 210, 240] },
+    { h: 12,   top: [62, 138, 222], bot: [152, 206, 246] },
+    { h: 16.5, top: [96, 146, 208], bot: [236, 204, 162] },
+    { h: 18,   top: [82, 96, 156],  bot: [248, 164, 108] },
+    { h: 19.5, top: [24, 30, 66],   bot: [72, 66, 108] },
+    { h: 24,   top: [8, 14, 34],    bot: [25, 42, 74] },
+  ],
+  pastel: [
+    { h: 0,    top: [18, 20, 48],    bot: [42, 46, 82] },
+    { h: 5.5,  top: [148, 150, 204], bot: [244, 198, 206] },
+    { h: 8.5,  top: [162, 194, 238], bot: [212, 226, 246] },
+    { h: 12,   top: [146, 192, 242], bot: [204, 228, 248] },
+    { h: 17.5, top: [176, 164, 220], bot: [248, 194, 198] },
+    { h: 19.5, top: [44, 40, 86],    bot: [108, 92, 138] },
+    { h: 24,   top: [18, 20, 48],    bot: [42, 46, 82] },
+  ],
+  crisp: [
+    { h: 0,    top: [4, 10, 26],    bot: [18, 32, 62] },
+    { h: 6,    top: [76, 112, 178], bot: [232, 196, 158] },
+    { h: 9,    top: [42, 132, 230], bot: [158, 212, 250] },
+    { h: 12,   top: [24, 118, 232], bot: [144, 206, 252] },
+    { h: 17.5, top: [70, 110, 186], bot: [238, 182, 136] },
+    { h: 19.5, top: [16, 24, 56],   bot: [56, 64, 102] },
+    { h: 24,   top: [4, 10, 26],    bot: [18, 32, 62] },
+  ],
+  midnight: [
+    { h: 0,    top: [2, 6, 18],     bot: [16, 26, 52] },
+    { h: 6,    top: [40, 46, 88],   bot: [128, 114, 152] },
+    { h: 9,    top: [48, 86, 150],  bot: [122, 166, 212] },
+    { h: 12,   top: [40, 80, 152],  bot: [112, 162, 214] },
+    { h: 17.5, top: [46, 52, 100],  bot: [146, 116, 148] },
+    { h: 19.5, top: [8, 14, 36],    bot: [36, 46, 82] },
+    { h: 24,   top: [2, 6, 18],     bot: [16, 26, 52] },
+  ],
+};
+
+function getSkyColors(hour) {
+  const frames = atmospherePalettes[atmosphere];
+  for (let i = 0; i < frames.length - 1; i++) {
+    const f1 = frames[i], f2 = frames[i + 1];
+    if (hour >= f1.h && hour <= f2.h) {
+      const t = (hour - f1.h) / (f2.h - f1.h);
+      const s = t * t * (3 - 2 * t);
+      return { top: lerpColor(f1.top, f2.top, s), bot: lerpColor(f1.bot, f2.bot, s) };
+    }
+  }
+  return frames[0];
+}
+
+function drawScene(hour, nowMs) {
+  const horizonY = height * 0.64;
+  const sky = getSkyColors(hour);
+
+  const skyGrad = ctx.createLinearGradient(0, 0, 0, horizonY);
+  skyGrad.addColorStop(0, rgb(sky.top));
+  skyGrad.addColorStop(1, rgb(sky.bot));
+  ctx.fillStyle = skyGrad;
+  ctx.fillRect(0, 0, width, horizonY + 10);
+
+  let starAlpha = 0;
+  if (hour < 5.5) starAlpha = 1;
+  else if (hour < 6.8) starAlpha = 1 - (hour - 5.5) / 1.3;
+  else if (hour > 18.8) starAlpha = 1;
+  else if (hour > 17.5) starAlpha = (hour - 17.5) / 1.3;
+
+  starAlpha *= 1 - Math.min(1, rainLvl + snowLvl * 0.7);
+  if (starAlpha > 0.01) {
+    stars.forEach((s) => {
+      const twinkle = 0.65 + 0.35 * Math.sin(nowMs * s.speed + s.phase);
+      ctx.fillStyle = `rgba(255, 255, 255, ${starAlpha * twinkle * 0.85})`;
+      ctx.beginPath();
+      ctx.arc(s.x * width, s.y * height, s.r, 0, Math.PI * 2);
+      ctx.fill();
+    });
+  }
+
+  const centerX = width * 0.5;
+  const arcRx = width * 0.38;
+  const arcRy = height * 0.44;
+  const arcCenterY = horizonY + 14;
+  ctx.save();
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.25)";
+  ctx.lineWidth = 1.5;
+  ctx.setLineDash([2, 8]);
+  ctx.beginPath();
+  ctx.ellipse(centerX, arcCenterY, arcRx, arcRy, 0, Math.PI, 0);
+  ctx.stroke();
+  ctx.restore();
+
+  // 6 AM left horizon -> noon top -> 6 PM right horizon
+  const sunAngle = Math.PI + ((hour - 6) / 24) * Math.PI * 2;
+  const moonAngle = sunAngle + Math.PI;
+  const sunX = centerX + Math.cos(sunAngle) * arcRx;
+  const sunY = arcCenterY + Math.sin(sunAngle) * arcRy;
+  const moonX = centerX + Math.cos(moonAngle) * arcRx;
+  const moonY = arcCenterY + Math.sin(moonAngle) * arcRy;
+
+  if (sunY < horizonY + 35) {
+    const g = ctx.createRadialGradient(sunX, sunY, 10, sunX, sunY, 55);
+    g.addColorStop(0, "rgba(255, 248, 210, 0.65)");
+    g.addColorStop(0.5, "rgba(255, 232, 165, 0.2)");
+    g.addColorStop(1, "rgba(255, 232, 165, 0)");
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(sunX, sunY, 55, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#fff8dc";
+    ctx.beginPath(); ctx.arc(sunX, sunY, 18, 0, Math.PI * 2); ctx.fill();
+  }
+
+  if (moonY < horizonY + 35) {
+    const g = ctx.createRadialGradient(moonX, moonY, 8, moonX, moonY, 45);
+    g.addColorStop(0, "rgba(220, 235, 255, 0.5)");
+    g.addColorStop(1, "rgba(220, 235, 255, 0)");
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(moonX, moonY, 45, 0, Math.PI * 2); ctx.fill();
+    const R = 15;
+    ctx.save();
+    ctx.beginPath(); ctx.arc(moonX, moonY, R, 0, Math.PI * 2); ctx.clip();
+    // dark (earthshine) side
+    ctx.fillStyle = "rgba(150, 165, 195, 0.35)";
+    ctx.fillRect(moonX - R, moonY - R, R * 2, R * 2);
+    // lit crescent: bright disc minus offset disc
+    ctx.beginPath();
+    ctx.arc(moonX, moonY, R, 0, Math.PI * 2);
+    ctx.arc(moonX - 7, moonY - 2, R, 0, Math.PI * 2, true);
+    ctx.fillStyle = "#f4f7ff";
+    ctx.fill("evenodd");
+    // subtle craters on lit side
+    ctx.fillStyle = "rgba(200, 210, 230, 0.6)";
+    ctx.beginPath(); ctx.arc(moonX + 9, moonY - 4, 2, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(moonX + 10, moonY + 5, 1.4, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+  }
+
+  // Smooth weather/season transitions
+  rainLvl = approach(rainLvl, weather === "rain" ? 1 : 0, 0.8);
+  snowLvl = approach(snowLvl, weather === "snow" ? 1 : 0, 0.8);
+  snowCover = approach(snowCover, weather === "snow" ? 1 : 0, 0.25);
+  const sg = seasonGrass[season];
+  grassTop = approachCol(grassTop, sg.top, 1);
+  grassBot = approachCol(grassBot, sg.bot, 1);
+  flowerAmt = approach(flowerAmt, sg.flowers, 1);
+  leafTint = approach(leafTint, season === "autumn" ? 1 : 0, 1);
+  const gloom = Math.min(1, rainLvl * 0.5 + snowLvl * 0.25);
+  if (gloom > 0.01) {
+    ctx.fillStyle = `rgba(108, 116, 128, ${gloom * 0.8})`;
+    ctx.fillRect(0, 0, width, horizonY + 10);
+  }
+
+  const sunElevation = Math.max(0, (arcCenterY - sunY) / arcRy);
+  const moonElevation = Math.max(0, (arcCenterY - moonY) / arcRy);
+  const dayFactor = Math.min(1, sunElevation * 1.4);
+  const t = nowMs / 1000;
+  const sstep = (v) => { v = Math.max(0, Math.min(1, v)); return v * v * (3 - 2 * v); };
+  const dayAlpha = sstep((sunElevation - 0.08) / 0.25);
+
+  // Drifting clouds, warm-tinted at sunrise/sunset
+  const glow = sstep(1 - Math.abs(sunElevation - 0.12) / 0.15) * (sunY < arcCenterY ? 1 : 0);
+  const cloudCol = lerpColor(lerpColor(lerpColor([70, 80, 110], [255, 255, 255], dayFactor), [255, 178, 170], glow * 0.7 * (1 - gloom)),
+    lerpColor([52, 56, 66], [150, 156, 166], dayFactor), rainLvl * 0.85);
+  clouds.forEach((c) => {
+    const span = width + 260;
+    const cx = (((c.x * span + t * c.speed) % span) + span) % span - 130;
+    const cy = c.y * horizonY;
+    const w = 70 * c.s, h = 26 * c.s;
+    const alpha = Math.min(0.95, 0.3 + dayFactor * 0.6 + gloom * 0.4);
+    // soft underside shadow
+    const baseCol = lerpColor(cloudCol, sky.bot, 0.35);
+    const g = ctx.createLinearGradient(0, cy - h * 1.4, 0, cy + h * 0.4);
+    g.addColorStop(0, rgb(cloudCol, alpha));
+    g.addColorStop(1, rgb(baseCol, alpha));
+    ctx.save();
+    ctx.beginPath(); ctx.rect(cx - w * 1.5, cy - h * 4, w * 3, h * 4 + h * 0.35); ctx.clip();
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    c.puffs.forEach(([ox, oy, r]) => {
+      ctx.moveTo(cx + ox * w + r * h, cy + oy * h);
+      ctx.arc(cx + ox * w, cy + oy * h, r * h, 0, Math.PI * 2);
+    });
+    ctx.fill();
+    ctx.restore();
+  });
+
+  // Flock of birds gliding across during the day
+  if (dayAlpha > 0.01) {
+    const u = (t % 28) / 28;
+    const fx = -60 + u * (width + 120);
+    const fy = horizonY * 0.28 - Math.sin(u * Math.PI) * 18;
+    ctx.save();
+    ctx.globalAlpha = dayAlpha * 0.8 * (1 - rainLvl);
+    ctx.strokeStyle = "#2f3542"; ctx.lineWidth = 1.6; ctx.lineCap = "round";
+    [[0, 0], [-14, 8], [-14, -8], [-28, 15], [-26, -15]].forEach(([ox, oy], i) => {
+      const f = Math.sin(t * 9 + i) * 4;
+      const bx = fx + ox, by = fy + oy;
+      ctx.beginPath();
+      ctx.moveTo(bx - 6, by - f); ctx.quadraticCurveTo(bx - 3, by - 3, bx, by);
+      ctx.quadraticCurveTo(bx + 3, by - 3, bx + 6, by - f);
+      ctx.stroke();
+    });
+    ctx.restore();
+  }
+
+  ctx.fillStyle = rgb(lerpColor(lerpColor([34, 52, 84], [116, 152, 198], dayFactor), lerpColor([66, 78, 104], [214, 224, 238], dayFactor), snowCover * 0.8));
+  ctx.beginPath();
+  ctx.moveTo(0, horizonY);
+  ctx.quadraticCurveTo(width * 0.22, horizonY - 46, width * 0.48, horizonY - 12);
+  ctx.quadraticCurveTo(width * 0.76, horizonY - 34, width, horizonY - 8);
+  ctx.lineTo(width, horizonY + 10);
+  ctx.lineTo(0, horizonY + 10);
+  ctx.closePath();
+  ctx.fill();
+
+  // Cottage on the hill, window glows after dark
+  {
+    const hx = width * 0.8, hy = horizonY - 19;
+    const night = 1 - dayFactor;
+    ctx.fillStyle = rgb(lerpColor([46, 52, 74], [236, 226, 208], dayFactor));
+    ctx.fillRect(hx - 13, hy - 14, 26, 14);
+    ctx.fillStyle = rgb(lerpColor([58, 36, 40], [176, 84, 70], dayFactor));
+    ctx.beginPath(); ctx.moveTo(hx - 17, hy - 13); ctx.lineTo(hx, hy - 27); ctx.lineTo(hx + 17, hy - 13); ctx.closePath(); ctx.fill();
+    ctx.fillRect(hx + 6, hy - 27, 4, 9);
+    if (snowCover > 0.01) {
+      ctx.fillStyle = rgb(lerpColor([90, 100, 124], [250, 252, 255], dayFactor), snowCover);
+      ctx.beginPath(); ctx.moveTo(hx - 17, hy - 13); ctx.lineTo(hx, hy - 27); ctx.lineTo(hx + 17, hy - 13);
+      ctx.lineTo(hx + 13, hy - 15); ctx.lineTo(hx, hy - 24); ctx.lineTo(hx - 13, hy - 15); ctx.closePath(); ctx.fill();
+    }
+    // chimney smoke
+    for (let i = 0; i < 3; i++) {
+      const p = ((t * 0.25) + i / 3) % 1;
+      ctx.fillStyle = `rgba(230, 230, 235, ${0.35 * (1 - p)})`;
+      ctx.beginPath(); ctx.arc(hx + 8 + Math.sin(p * 6 + i) * 3 + p * 8, hy - 30 - p * 22, 2.5 + p * 4, 0, Math.PI * 2); ctx.fill();
+    }
+    if (night > 0.05) {
+      const g = ctx.createRadialGradient(hx - 5, hy - 7, 1, hx - 5, hy - 7, 22);
+      g.addColorStop(0, `rgba(255, 200, 110, ${0.45 * night})`);
+      g.addColorStop(1, "rgba(255, 200, 110, 0)");
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(hx - 5, hy - 7, 22, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.fillStyle = rgb(lerpColor([120, 150, 190], [255, 206, 120], night));
+    ctx.fillRect(hx - 8, hy - 10, 6, 5);
+    ctx.fillStyle = rgb(lerpColor([90, 60, 50], [70, 46, 40], night));
+    ctx.fillRect(hx + 3, hy - 9, 5, 9);
+  }
+
+  const grassGrad = ctx.createLinearGradient(0, horizonY, 0, height);
+  const snowDay = [238, 242, 248], snowNight = [62, 72, 96];
+  const gTop = lerpColor(lerpColor(grassTop.map((v) => v * 0.24), grassTop, dayFactor), lerpColor(snowNight, snowDay, dayFactor), snowCover);
+  const gBot = lerpColor(lerpColor(grassBot.map((v) => v * 0.24), grassBot, dayFactor), lerpColor(snowNight.map((v) => v * 0.85), [212, 220, 232], dayFactor), snowCover);
+  grassGrad.addColorStop(0, rgb(gTop));
+  grassGrad.addColorStop(1, rgb(gBot));
+  ctx.fillStyle = grassGrad;
+  ctx.fillRect(0, horizonY, width, height - horizonY);
+
+  const groundH = height - horizonY;
+  // Little flowers, petals close up at night
+  ctx.save();
+  flowers.forEach((f) => {
+    const vis = sstep((flowerAmt - f.rank) * 6) * (1 - snowCover);
+    if (vis < 0.01) return;
+    ctx.globalAlpha = vis;
+    const fx = f.x * width, fy = horizonY + 10 + f.y * (groundH - 14);
+    const sway = Math.sin(t * 1.6 + f.x * 9) * 2;
+    const open = 0.55 + dayFactor * 0.45;
+    ctx.strokeStyle = rgb(lerpColor([24, 52, 36], [74, 130, 64], dayFactor));
+    ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(fx, fy); ctx.lineTo(fx + sway, fy - 7); ctx.stroke();
+    ctx.fillStyle = rgb(lerpColor(f.c.map((v) => v * 0.35), f.c, dayFactor));
+    for (let i = 0; i < 5; i++) {
+      const a = (i / 5) * Math.PI * 2 + f.x * 10;
+      ctx.beginPath(); ctx.arc(fx + sway + Math.cos(a) * 2.2 * open, fy - 7 + Math.sin(a) * 2.2 * open, 1.7 * open, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.fillStyle = rgb(lerpColor([90, 80, 30], [255, 214, 80], dayFactor));
+    ctx.beginPath(); ctx.arc(fx + sway, fy - 7, 1.2, 0, Math.PI * 2); ctx.fill();
+  });
+  ctx.restore();
+
+  // Both lights contribute; each fades smoothly to zero at its horizon
+  const sunLight = { x: sunX, y: sunY, strength: Math.min(0.32, sunElevation * 0.45) };
+  const moonLight = { x: moonX, y: moonY, strength: Math.min(0.22, moonElevation * 0.3) };
+
+  const treeBaseX = width * 0.26, treeBaseY = horizonY + 56;
+  const obeliskBaseX = width * 0.5, obeliskBaseY = horizonY + 72;
+
+  // Continuous light side: -1 = fully lit from left, +1 = from right
+  const smoothstep = (t) => t * t * (3 - 2 * t);
+  function lightSide(objX) {
+    let sum = 0, w = 0;
+    [sunLight, moonLight].forEach((L) => {
+      if (L.strength <= 0) return;
+      const d = Math.max(-1, Math.min(1, (L.x - objX) / (width * 0.25)));
+      sum += d * L.strength; w += L.strength;
+    });
+    return w > 0 ? sum / w : 0;
+  }
+
+  function drawCastShadow(light, baseX, baseY, objHeight, half) {
+    if (light.strength <= 0.005) return;
+    const dx = baseX - light.x;
+    const lh = Math.max(40, baseY - light.y);
+    const len = Math.max(-260, Math.min(260, (dx / lh) * objHeight * 1.15));
+    const tipX = baseX + len;
+    const tipY = baseY + Math.abs(len) * 0.14 + 6;
+    ctx.fillStyle = `rgba(15, 32, 18, ${light.strength})`;
+    ctx.beginPath();
+    ctx.moveTo(baseX - half, baseY);
+    ctx.lineTo(baseX + half, baseY);
+    ctx.lineTo(tipX, tipY);
+    ctx.closePath();
+    ctx.fill();
+  }
+  [sunLight, moonLight].forEach((L) => {
+    drawCastShadow(L, treeBaseX, treeBaseY, 85, 6);
+    drawCastShadow(L, obeliskBaseX, obeliskBaseY, 105, 8);
+  });
+
+  // Tree sways gently from its base
+  ctx.save();
+  ctx.translate(treeBaseX, treeBaseY);
+  ctx.transform(1, 0, Math.sin(t * 1.1) * 0.035 + Math.sin(t * 2.3) * 0.01, 1, 0, 0);
+  ctx.translate(-treeBaseX, -treeBaseY);
+  ctx.fillStyle = rgb(lerpColor([38, 28, 22], [92, 64, 46], dayFactor));
+  ctx.fillRect(treeBaseX - 3, treeBaseY - 22, 6, 22);
+
+  ctx.fillStyle = rgb(lerpColor(lerpColor([22, 48, 34], [58, 102, 62], dayFactor), lerpColor([52, 40, 22], [150, 112, 50], dayFactor), leafTint * 0.45));
+  ctx.beginPath();
+  ctx.moveTo(treeBaseX, treeBaseY - 82);
+  ctx.bezierCurveTo(treeBaseX + 18, treeBaseY - 46, treeBaseX + 16, treeBaseY - 20, treeBaseX, treeBaseY - 20);
+  ctx.bezierCurveTo(treeBaseX - 16, treeBaseY - 20, treeBaseX - 18, treeBaseY - 46, treeBaseX, treeBaseY - 82);
+  ctx.fill();
+
+  // Highlight sweeps continuously across the tree
+  const treeSide = lightSide(treeBaseX);
+  ctx.fillStyle = rgb(lerpColor(lerpColor([30, 62, 44], [76, 124, 78], dayFactor), lerpColor([70, 50, 26], [196, 140, 60], dayFactor), leafTint * 0.45));
+  ctx.beginPath();
+  ctx.moveTo(treeBaseX, treeBaseY - 82);
+  ctx.bezierCurveTo(treeBaseX + treeSide * 14, treeBaseY - 46, treeBaseX + treeSide * 13, treeBaseY - 20, treeBaseX, treeBaseY - 20);
+  ctx.closePath();
+  ctx.fill();
+  if (snowCover > 0.01) {
+    ctx.fillStyle = rgb(lerpColor([90, 100, 124], [250, 252, 255], dayFactor), snowCover * 0.9);
+    ctx.beginPath();
+    ctx.moveTo(treeBaseX, treeBaseY - 82);
+    ctx.bezierCurveTo(treeBaseX + 10, treeBaseY - 66, treeBaseX + 12, treeBaseY - 58, treeBaseX + 6, treeBaseY - 58);
+    ctx.quadraticCurveTo(treeBaseX, treeBaseY - 62, treeBaseX - 6, treeBaseY - 57);
+    ctx.bezierCurveTo(treeBaseX - 12, treeBaseY - 58, treeBaseX - 10, treeBaseY - 66, treeBaseX, treeBaseY - 82);
+    ctx.fill();
+  }
+  drawBirdFamily(treeBaseX + 9, treeBaseY - 44, t, dayFactor, dayAlpha);
+  ctx.restore();
+
+  const stoneLit = lerpColor([110, 122, 145], [238, 241, 246], dayFactor);
+  const stoneShaded = lerpColor([76, 86, 108], [198, 204, 214], dayFactor);
+  const obSide = lightSide(obeliskBaseX);
+  const leftLit = smoothstep((1 - obSide) / 2); // 1 when light is on the left
+  const leftFace = lerpColor(stoneShaded, stoneLit, leftLit);
+  const rightFace = lerpColor(stoneShaded, stoneLit, 1 - leftLit);
+
+  ctx.fillStyle = rgb(leftFace);
+  ctx.beginPath();
+  ctx.moveTo(obeliskBaseX, obeliskBaseY - 104);
+  ctx.lineTo(obeliskBaseX - 5, obeliskBaseY - 90);
+  ctx.lineTo(obeliskBaseX - 8, obeliskBaseY);
+  ctx.lineTo(obeliskBaseX, obeliskBaseY);
+  ctx.closePath();
+  ctx.fill();
+
+  ctx.fillStyle = rgb(rightFace);
+  ctx.beginPath();
+  ctx.moveTo(obeliskBaseX, obeliskBaseY - 104);
+  ctx.lineTo(obeliskBaseX + 5, obeliskBaseY - 90);
+  ctx.lineTo(obeliskBaseX + 8, obeliskBaseY);
+  ctx.lineTo(obeliskBaseX, obeliskBaseY);
+  ctx.closePath();
+  ctx.fill();
+
+  // 7. Pets, birds, butterflies and fireflies
+  petHits.length = 0;
+  const nightMove = 1 - sstep((sunElevation - 0.02) / 0.4);
+  const petMove = Math.max(nightMove, sstep(rainLvl * 1.4));
+  if (prevPetMove !== null && Math.abs(petMove - prevPetMove) > 1e-5) petHeadingIn = petMove > prevPetMove;
+  prevPetMove = petMove;
+  calmFactor = (1 - rainLvl) * (season === "winter" ? 0 : 1) * (1 - snowLvl);
+  drawPets(t, horizonY, dayFactor, obSide, petMove, petHeadingIn, treeBaseX);
+
+  // Bird that now and then lands on top of the obelisk
+  {
+    const cyc = t % 30;
+    const a = dayAlpha * (1 - rainLvl) * sstep(Math.min((cyc - 8) / 1, (22 - cyc) / 1));
+    if (a > 0.01) {
+      const bx = obeliskBaseX, by = obeliskBaseY - 104;
+      const drop = (1 - sstep((cyc - 8) / 1)) * -30 + (1 - sstep((22 - cyc) / 1)) * -30;
+      const bob = Math.abs(Math.sin(t * 2.5)) > 0.97 ? 1.5 : 0;
+      ctx.save(); ctx.globalAlpha = a;
+      ctx.fillStyle = rgb(lerpColor([60, 50, 50], [120, 84, 64], dayFactor));
+      ctx.beginPath(); ctx.ellipse(bx, by - 4 + drop, 5, 3.6, -0.2, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(bx + 4, by - 7 + drop + bob, 2.6, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(bx - 4, by - 4 + drop); ctx.lineTo(bx - 9, by - 6 + drop); ctx.lineTo(bx - 4, by - 2 + drop); ctx.fill();
+      ctx.fillStyle = rgb(lerpColor([120, 70, 50], [230, 120, 80], dayFactor));
+      ctx.beginPath(); ctx.arc(bx + 2, by - 3 + drop, 2, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#e0a030";
+      ctx.beginPath(); ctx.moveTo(bx + 6.3, by - 7.5 + drop + bob); ctx.lineTo(bx + 9, by - 7 + drop + bob); ctx.lineTo(bx + 6.3, by - 6.2 + drop + bob); ctx.fill();
+      ctx.fillStyle = "#111"; ctx.beginPath(); ctx.arc(bx + 4.8, by - 7.6 + drop + bob, 0.6, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+    }
+  }
+
+  // Fireflies from dusk till dawn
+  const ffAlpha = (1 - sstep(sunElevation / 0.25)) * calmFactor;
+  if (ffAlpha > 0.01) {
+    fireflies.forEach((f) => {
+      const fx = (f.x + Math.sin(t * f.sp + f.ph) * 0.04) * width;
+      const fy = horizonY - 20 + (f.y + Math.cos(t * f.sp * 1.3 + f.ph) * 0.06) * (height - horizonY + 10);
+      const blink = Math.max(0, Math.sin(t * f.bl + f.ph));
+      const a = ffAlpha * blink * 0.8;
+      const g = ctx.createRadialGradient(fx, fy, 0, fx, fy, 9);
+      g.addColorStop(0, `rgba(240, 255, 150, ${a * 0.9})`);
+      g.addColorStop(1, "rgba(240, 255, 150, 0)");
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(fx, fy, 9, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = `rgba(255, 255, 210, ${a})`; ctx.beginPath(); ctx.arc(fx, fy, 1.4, 0, Math.PI * 2); ctx.fill();
+    });
+  }
+
+  // Falling petals (spring) and leaves (autumn)
+  const driftAmt = sg.leaf * (1 - snowLvl) * (1 - rainLvl);
+  if (driftAmt > 0.01) {
+    const leafCol = season === "autumn" ? [[214, 120, 46], [232, 170, 60], [180, 72, 40]] : [[255, 196, 214], [255, 220, 230], [250, 176, 200]];
+    drifters.forEach((d, i) => {
+      if (i / drifters.length > driftAmt * 1.6) return;
+      d.y += d.sp * frameDt; d.x += Math.sin(t * 0.8 + d.ph) * 0.0006 + 0.0004;
+      if (d.y > 1) { d.y = -0.05; d.x = Math.random(); }
+      if (d.x > 1.05) d.x = -0.05;
+      const lx = d.x * width, ly = d.y * height, rot = d.rot + t * (1 + i % 3 * 0.5);
+      ctx.save(); ctx.translate(lx, ly); ctx.rotate(rot); ctx.scale(1, Math.abs(Math.cos(t * 2 + d.ph)) * 0.8 + 0.2);
+      ctx.fillStyle = rgb(lerpColor(leafCol[i % 3].map((v) => v * 0.35), leafCol[i % 3], dayFactor), 0.9);
+      ctx.beginPath(); ctx.ellipse(0, 0, 4, 2, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+    });
+  }
+
+  // Rain
+  if (rainLvl > 0.01) {
+    ctx.strokeStyle = rgb(lerpColor([120, 140, 170], [210, 222, 240], dayFactor), 0.55 * rainLvl);
+    ctx.lineWidth = 1; ctx.lineCap = "round";
+    ctx.beginPath();
+    rainDrops.forEach((d, i) => {
+      if (i / rainDrops.length > rainLvl) return;
+      d.y += d.sp * frameDt * 1.6;
+      if (d.y > 1.05) { d.y = -0.05; d.x = Math.random(); }
+      const x = d.x * (width + 60) - 30, y = d.y * height;
+      ctx.moveTo(x, y); ctx.lineTo(x - d.len * 0.25, y + d.len);
+    });
+    ctx.stroke();
+  }
+
+  // Snow
+  if (snowLvl > 0.01) {
+    ctx.fillStyle = `rgba(255, 255, 255, ${0.85 * snowLvl})`;
+    flakes.forEach((f, i) => {
+      if (i / flakes.length > snowLvl) return;
+      f.y += f.sp * frameDt;
+      if (f.y > 1.02) { f.y = -0.02; f.x = Math.random(); }
+      const x = (f.x + Math.sin(t * 0.6 + f.ph) * 0.015) * width, y = f.y * height;
+      ctx.beginPath(); ctx.arc(x, y, f.r, 0, Math.PI * 2); ctx.fill();
+    });
+  }
+
+  // Hearts floating up from tapped pets
+  for (let i = hearts.length - 1; i >= 0; i--) {
+    const h = hearts[i];
+    const p = (t - h.t0) / 1.6;
+    if (p >= 1) { hearts.splice(i, 1); continue; }
+    const hx = h.x + Math.sin(p * 8) * 4, hy = h.y - p * 40, s = 5 + p * 3;
+    ctx.fillStyle = `rgba(255, 92, 128, ${1 - p})`;
+    ctx.beginPath();
+    ctx.moveTo(hx, hy + s * 0.9);
+    ctx.bezierCurveTo(hx - s * 1.4, hy - s * 0.1, hx - s * 0.6, hy - s * 1.2, hx, hy - s * 0.35);
+    ctx.bezierCurveTo(hx + s * 0.6, hy - s * 1.2, hx + s * 1.4, hy - s * 0.1, hx, hy + s * 0.9);
+    ctx.fill();
+  }
+}
+
+
+// Bird family nesting in the tree: chicks peep, a parent flies off to fetch food
+function drawBirdFamily(nx, ny, t, k, dayA) {
+  const awake = dayA;
+  const cyc = t % 22;
+  const away = awake * (1 - rainLvl) * sm((cyc - 8) / 1.2) * sm((15 - cyc) / 1.2); // 0 home, 1 fully away
+  const fed = cyc > 14.5 && cyc < 18 ? 1 : 0;
+  const body = (c) => rgb(lerpColor(c.map((v) => v * 0.3), c, k));
+
+  // chicks
+  [[-5, 0], [0, -1], [5, 0]].forEach(([ox, oy], i) => {
+    const peep = awake * (fed ? 1 : (Math.sin(t * 3 + i * 2) > 0.7 ? 0.6 : 0));
+    const bob = awake * Math.sin(t * (fed ? 12 : 2) + i) * (fed ? 1.5 : 0.6);
+    const hx = nx + ox, hy = ny - 4 + oy - bob - awake * 1.5;
+    ctx.fillStyle = body([214, 190, 120]);
+    ctx.beginPath(); ctx.arc(hx, hy, 2.6, 0, Math.PI * 2); ctx.fill();
+    // beak opens when peeping
+    ctx.fillStyle = body([250, 170, 60]);
+    ctx.beginPath(); ctx.moveTo(hx, hy - 2.2); ctx.lineTo(hx - 1.3, hy - 4 - peep * 1.5); ctx.lineTo(hx + 1.3, hy - 4 - peep * 1.5); ctx.closePath(); ctx.fill();
+    if (peep > 0) { ctx.fillStyle = body([230, 80, 70]); ctx.beginPath(); ctx.arc(hx, hy - 3.6 - peep * 0.6, 0.7 * peep, 0, Math.PI * 2); ctx.fill(); }
+    ctx.fillStyle = "#1b1b1b";
+    if (awake > 0.4) { ctx.beginPath(); ctx.arc(hx + 1, hy - 0.6, 0.45, 0, Math.PI * 2); ctx.fill(); }
+  });
+
+  // nest
+  ctx.fillStyle = body([132, 92, 52]);
+  ctx.beginPath(); ctx.ellipse(nx, ny, 9, 4, 0, 0, Math.PI); ctx.fill();
+  ctx.beginPath(); ctx.ellipse(nx, ny - 0.5, 9.5, 2, 0, 0, Math.PI * 2); ctx.fill();
+  ctx.strokeStyle = body([96, 64, 36]); ctx.lineWidth = 0.7;
+  for (let i = -2; i <= 2; i++) { ctx.beginPath(); ctx.moveTo(nx + i * 3.5 - 2, ny - 1); ctx.lineTo(nx + i * 3.5 + 2, ny + 2.5); ctx.stroke(); }
+
+  // parent: perched on the rim, or flying out and back along an arc
+  const fly = away;
+  const px = nx + 9 + fly * 70, py = ny - 4 - Math.sin(fly * Math.PI) * 26 - fly * 30;
+  const flap = fly > 0.02 ? Math.sin(t * 22) : 0;
+  ctx.save(); ctx.translate(px, py);
+  const facing = cyc < 11.5 ? 1 : -1;
+  if (fly > 0.02) ctx.scale(facing, 1); else ctx.scale(-1, 1);
+  ctx.fillStyle = body([118, 84, 66]);
+  ctx.beginPath(); ctx.ellipse(0, 0, 5, 3.6, -0.15, 0, Math.PI * 2); ctx.fill();
+  ctx.beginPath(); ctx.arc(4, -3, 2.7, 0, Math.PI * 2); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(-4, 0); ctx.lineTo(-9, -2); ctx.lineTo(-4, 2); ctx.fill();
+  // wing
+  ctx.fillStyle = body([92, 64, 50]);
+  ctx.beginPath(); ctx.ellipse(-1, -1 - flap * 3, 4, 2 + Math.abs(flap) * 1.5, -0.3 - flap * 0.6, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = body([226, 118, 76]);
+  ctx.beginPath(); ctx.arc(2.5, 1, 2, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = "#e0a030";
+  ctx.beginPath(); ctx.moveTo(6.4, -3.5); ctx.lineTo(9, -3); ctx.lineTo(6.4, -2.2); ctx.fill();
+  // little worm when bringing food home
+  if (fly > 0.02 && cyc > 11.5) { ctx.strokeStyle = "#d07a8a"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(8.5, -2.8); ctx.quadraticCurveTo(10, -1, 9, 0.5); ctx.stroke(); }
+  ctx.fillStyle = "#111";
+  if (awake > 0.4) { ctx.beginPath(); ctx.arc(4.8, -3.6, 0.6, 0, Math.PI * 2); ctx.fill(); }
+  else { ctx.strokeStyle = "#111"; ctx.lineWidth = 0.6; ctx.beginPath(); ctx.moveTo(4, -3.5); ctx.lineTo(5.6, -3.5); ctx.stroke(); }
+  ctx.restore();
+}
+
+// ---------- Pets ----------
+const sm = (v) => { v = Math.max(0, Math.min(1, v)); return v * v * (3 - 2 * v); };
+function shade(c, k) { return rgb(lerpColor(c.map((v) => v * 0.45), c, k)); }
+function ell(x, y, rx, ry, rot = 0) { ctx.beginPath(); ctx.ellipse(x, y, rx, ry, rot, 0, Math.PI * 2); ctx.fill(); }
+function petShadow(x, y, rx) { ctx.fillStyle = "rgba(20, 40, 20, 0.18)"; ell(x, y, rx, rx * 0.22); }
+function excite(id, t) { const r = reactions[id]; return r == null ? 0 : Math.max(0, 1 - (t - r) / 1.6); }
+function hit(id, x, y, r) { petHits.push({ id, x, y, r }); }
+
+// Side-view dog. dir: 1 faces right. pose: "run" | "lie" | "sleep"
+function drawDog(x, y, s, dir, pose, t, coat, k, ex = 0) {
+  ctx.save();
+  ctx.translate(x, y); ctx.scale(dir * s, s);
+  const body = shade(coat, k), dark = shade(coat.map((v) => v * 0.7), k);
+  ctx.strokeStyle = body; ctx.lineCap = "round"; ctx.fillStyle = body;
+  if (pose === "run") {
+    const sw = Math.sin(t * 14);
+    ctx.lineWidth = 3.2;
+    [[-9, sw], [-5, -sw], [7, -sw], [11, sw]].forEach(([lx, p]) => {
+      ctx.beginPath(); ctx.moveTo(lx, -10); ctx.lineTo(lx + p * 5, 0); ctx.stroke();
+    });
+    ell(1, -13, 15, 7);
+    ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(-14, -15);
+    ctx.quadraticCurveTo(-20, -22 + Math.sin(t * (20 + ex * 20)) * (3 + ex * 3), -22, -26); ctx.stroke();
+    ell(16, -20, 6.5, 6); ell(21, -18, 4.5, 3);
+    ctx.fillStyle = dark; ell(13, -24, 2.6, 5, 0.5 + Math.sin(t * 14) * 0.3);
+    ctx.fillStyle = "#222"; ell(18.5, -21.5, 1, 1); ell(25, -18.5, 1.2, 1);
+    if (ex > 0) { ctx.fillStyle = "#e06a80"; ell(23, -14.5, 1.6, 2.2); }
+  } else if (pose === "lie") {
+    const rise = Math.sin(ex * Math.PI) * 6;
+    ell(0, -6 - rise * 0.3, 16, 6);
+    ell(-8, -2, 6, 2.5); ell(10, -1.5, 7, 2.2);
+    ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(-15, -5);
+    ctx.quadraticCurveTo(-22, -6, -25 + Math.sin(t * (3 + ex * 25)) * (2 + ex * 3), -2); ctx.stroke();
+    const nod = Math.sin(t * 0.8) * 0.8 - rise;
+    ctx.fillStyle = body; ell(15, -13 + nod, 6.5, 6); ell(20, -11.5 + nod, 4.5, 3);
+    ctx.fillStyle = dark; ell(12, -15 + nod, 2.6, 5.5, 0.3 - ex * 0.6);
+    ctx.fillStyle = "#222";
+    const blink = (t % 4) < 0.15 ? 0.2 : 1;
+    ell(17.5, -14.5 + nod, 1, blink); ell(24, -12 + nod, 1.2, 1);
+  } else {
+    // asleep: head down on paws, slow breathing
+    const br = 1 + Math.sin(t * 1.3) * 0.05 + ex * 0.08;
+    ell(0, -5.5 * br, 16, 5.5 * br);
+    ell(12, -1.5, 8, 2.2);
+    ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(-15, -4);
+    ctx.quadraticCurveTo(-20, 0, -12 + Math.sin(t * 20) * ex * 3, 1); ctx.stroke();
+    ctx.fillStyle = body; ell(16, -5, 6, 5); ell(21, -3.5, 4, 2.6);
+    ctx.fillStyle = dark; ell(13, -6, 2.5, 5, 0.9);
+    ctx.strokeStyle = "rgba(25,25,25,0.75)"; ctx.lineWidth = 0.9;
+    ctx.beginPath(); ctx.arc(18, -6, 1.2, 0.2, Math.PI - 0.2); ctx.stroke();
+    ctx.fillStyle = "#222"; ell(24.5, -3.6, 1.1, 0.9);
+  }
+  ctx.restore();
+}
+
+// Curled sleeping cat; tapping makes it stretch
+function drawSleepingCat(x, y, s, t, coat, k, ex = 0, zzz = true) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s * (1 + Math.sin(ex * Math.PI) * 0.25), s);
+  const breathe = 1 + Math.sin(t * 1.6) * 0.04;
+  ctx.fillStyle = shade(coat, k);
+  ell(0, -6 * breathe, 12, 6.5 * breathe);
+  ell(10, -5, 5.5, 4.8);
+  ctx.beginPath(); ctx.moveTo(7, -8); ctx.lineTo(8.5, -13); ctx.lineTo(11, -9); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(11, -9); ctx.lineTo(14, -12.5); ctx.lineTo(14.5, -7); ctx.fill();
+  ctx.strokeStyle = shade(coat, k); ctx.lineWidth = 3; ctx.lineCap = "round";
+  ctx.beginPath(); ctx.moveTo(-11, -3); ctx.quadraticCurveTo(-4, 3, 8, 0); ctx.stroke();
+  ctx.strokeStyle = "rgba(30,30,30,0.7)"; ctx.lineWidth = 0.9;
+  ctx.beginPath(); ctx.arc(10.5, -5, 1.4, 0.2, Math.PI - 0.2); ctx.stroke();
+  ctx.beginPath(); ctx.arc(14, -5, 1.2, 0.2, Math.PI - 0.2); ctx.stroke();
+  if (zzz) {
+    const zt = (t * 0.5) % 1;
+    ctx.globalAlpha *= 1 - zt;
+    ctx.fillStyle = "rgba(255,255,255,0.9)"; ctx.font = `${7 + zt * 4}px sans-serif`;
+    ctx.fillText("z", 14 + zt * 6, -14 - zt * 14);
+  }
+  ctx.restore();
+}
+
+// Sitting cat; paw swats at the butterfly, stretches up when tapped
+function drawSittingCat(x, y, s, dir, t, coat, k, paw = 0, ex = 0) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(dir * s, s * (1 + Math.sin(ex * Math.PI) * 0.18));
+  const c = shade(coat, k);
+  ctx.strokeStyle = c; ctx.lineWidth = 3; ctx.lineCap = "round";
+  ctx.beginPath(); ctx.moveTo(-6, -2);
+  ctx.quadraticCurveTo(-16, -4, -14 + Math.sin(t * (2.2 + ex * 8)) * 4, -16); ctx.stroke();
+  ctx.fillStyle = c;
+  ell(0, -9, 7, 9.5); ell(1, -21, 6, 5.5);
+  ctx.beginPath(); ctx.moveTo(-4, -24); ctx.lineTo(-3, -31); ctx.lineTo(1, -26); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(2, -26); ctx.lineTo(6, -31); ctx.lineTo(6.5, -23); ctx.fill();
+  // front paw (raises to swat)
+  ctx.strokeStyle = c; ctx.lineWidth = 2.6;
+  ctx.beginPath(); ctx.moveTo(3, -8);
+  ctx.lineTo(4 + paw * 6, -1 - paw * 16); ctx.stroke();
+  ell(4 + paw * 6, -1 - paw * 16, 2.2, 1.6);
+  ctx.fillStyle = "#2a2a2a";
+  const blink = (t % 5) < 0.15 ? 0.2 : 1.2;
+  ell(-0.5, -21.5, 0.9, blink); ell(4, -21.5, 0.9, blink);
+  ctx.restore();
+}
+
+function drawButterfly(x, y, t, k) {
+  const f = Math.abs(Math.sin(t * 18));
+  ctx.save(); ctx.translate(x, y);
+  ctx.fillStyle = rgb(lerpColor([90, 60, 110], [255, 170, 60], k));
+  ell(-3 * f, -2, 3.4 * f + 0.5, 2.6, -0.5); ell(3 * f, -2, 3.4 * f + 0.5, 2.6, 0.5);
+  ctx.fillStyle = rgb(lerpColor([80, 50, 90], [255, 120, 150], k));
+  ell(-2.2 * f, 1.5, 2.3 * f + 0.4, 1.8, 0.4); ell(2.2 * f, 1.5, 2.3 * f + 0.4, 1.8, -0.4);
+  ctx.fillStyle = "#333"; ell(0, 0, 0.8, 3);
+  ctx.restore();
+}
+
+function drawWalkingCat(x, y, s, dir, t, coat, k) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(dir * s, s);
+  const c = shade(coat, k);
+  ctx.strokeStyle = c; ctx.fillStyle = c; ctx.lineCap = "round";
+  const sw = Math.sin(t * 9);
+  ctx.lineWidth = 2.4;
+  [[-7, sw], [-4, -sw], [5, -sw], [8, sw]].forEach(([lx, p]) => {
+    ctx.beginPath(); ctx.moveTo(lx, -8); ctx.lineTo(lx + p * 3, 0); ctx.stroke();
+  });
+  ell(0, -10, 11, 5);
+  ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(-10, -11);
+  ctx.quadraticCurveTo(-18, -14, -16 + Math.sin(t * 3) * 2, -24); ctx.stroke();
+  ell(11, -15, 5, 4.5);
+  ctx.beginPath(); ctx.moveTo(8, -18); ctx.lineTo(9, -24); ctx.lineTo(12, -19); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(12, -19); ctx.lineTo(15, -23.5); ctx.lineTo(15.5, -16); ctx.fill();
+  ctx.fillStyle = "#2a2a2a"; ell(13.5, -15.5, 0.8, 1);
+  ctx.restore();
+}
+
+// Pets play by day, walk over and curl up under the tree at night
+function drawPets(t, gy, k, lightSideVal, m, dusk, treeX) {
+  const scale = Math.max(0.75, Math.min(1.1, width / 700));
+  const shOff = -lightSideVal * 6;
+  const lerpP = (a, b, e) => [lerp(a[0], b[0], e), lerp(a[1], b[1], e)];
+  // per-pet stagger so they don't move in lockstep
+  const prog = (d) => sm((m - d) / 0.7);
+  const walking = (e) => e > 0.01 && e < 0.99;
+  // head toward the tree at dusk, back to their spots at dawn
+  const walkDir = (from, to) => (dusk ? to[0] - from[0] : from[0] - to[0]) >= 0 ? 1 : -1;
+
+  // Golden dog's daytime path (shared so the black dog can join the game)
+  const goldenAt = (tt) => {
+    const range = width * 0.26, cx = width * 0.70;
+    const ph = (tt * 0.12) % 2;
+    const pp = ph < 1 ? ph : 2 - ph;
+    return [cx - range / 2 + sm(pp) * range, gy + 118, ph < 1 ? 1 : -1];
+  };
+  const speedOf = (f, tt) => { const a = f(tt), b = f(tt - 0.05); return [(a[0] - b[0]) / 0.05, (a[1] - b[1]) / 0.05]; };
+
+  // --- playful dog
+  {
+    const g0 = goldenAt(t), runDir = g0[2];
+    const dayP = [g0[0], g0[1]];
+    const nightP = [treeX + 30 * scale, gy + 66];
+    const e = prog(0.0);
+    const [x, y] = lerpP(dayP, nightP, e);
+    const s = scale * lerp(1, 0.85, e);
+    const ex = excite("dog1", t);
+    petShadow(x + shOff, y + 1, 18 * s);
+    if (e <= 0.01) {
+      const hop = Math.abs(Math.sin(t * 7)) * 3 + Math.sin(ex * Math.PI) * 14;
+      const ballX = x + runDir * 34 * scale, ballY = y - Math.abs(Math.sin(t * 5)) * 22 - 4;
+      petShadow(ballX + shOff, y + 1, 5);
+      ctx.fillStyle = rgb(lerpColor([120, 40, 40], [232, 76, 61], k));
+      ell(ballX, ballY, 4.5, 4.5);
+      drawDog(x, y - hop, s, runDir, "run", t, [214, 164, 98], k, ex);
+    } else if (walking(e)) {
+      drawDog(x, y, s, walkDir(dayP, nightP), "run", t * 0.55, [214, 164, 98], k, ex);
+    } else {
+      drawDog(x, y, s, -1, "sleep", t + 1.3, [214, 164, 98], k, ex);
+    }
+    hit("dog1", x, y - 10, 24 * s);
+  }
+
+  // --- black dog: roams with pauses, now and then joins the ball game
+  {
+    const roamAt = (tt) => {
+      const seg = Math.floor(tt / 9), fr = (tt / 9) % 1;
+      const u = seg + sm((fr - 0.45) / 0.55); // rests for the first part of each segment
+      return [width * (0.15 + 0.08 * Math.sin(u * 1.7) + 0.05 * Math.sin(u * 0.9 + 2)), gy + 102 + 14 * Math.sin(u * 1.3)];
+    };
+    const playBlend = (tt) => { const c = tt % 48; return sm((c - 24) / 3) * sm((46 - c) / 3); };
+    const dayAt = (tt) => {
+      const r = roamAt(tt), g = goldenAt(tt), pb = playBlend(tt);
+      const pl = [g[0] - g[2] * 46 * scale, g[1] - 10];
+      return [lerp(r[0], pl[0], pb), lerp(r[1], pl[1], pb)];
+    };
+    const dayP = dayAt(t), nightP = [treeX - 32 * scale, gy + 66];
+    const e = prog(0.15);
+    const [x, y] = lerpP(dayP, nightP, e);
+    const s = scale * lerp(0.95, 0.85, e);
+    const ex = excite("dog2", t);
+    petShadow(x + shOff, y + 1, 20 * s);
+    if (e <= 0.01) {
+      const [vx, vy] = speedOf(dayAt, t);
+      const sp = Math.hypot(vx, vy);
+      const dir = vx >= 0 ? 1 : -1;
+            if (sp > 4) dog2State.dir = dir;
+      dog2State.moving = approach(dog2State.moving, sp > 6 ? 1 : 0, 6);
+      if (dog2State.moving > 0.5) {
+        const playing = playBlend(t) > 0.5;
+        const hop = playing ? Math.abs(Math.sin(t * 7 + 1)) * 3 : 0;
+        drawDog(x, y - hop, s, dog2State.dir, "run", playing ? t : t * Math.min(1, 0.35 + sp / 120), [62, 56, 56], k, ex);
+      } else drawDog(x, y, s, dog2State.dir, "lie", t, [62, 56, 56], k, ex);
+    } else if (walking(e)) drawDog(x, y, s, walkDir(dayP, nightP), "run", t * 0.5, [62, 56, 56], k, ex);
+    else drawDog(x, y, s, 1, "sleep", t, [62, 56, 56], k, ex);
+    hit("dog2", x + 5, y - 8, 22 * s);
+  }
+
+  // --- black cat: chases the butterfly around the field, with the odd pounce
+  {
+    const bfGround = (tt) => [
+      width * (0.70 + 0.15 * Math.sin(tt * 0.21) + 0.05 * Math.sin(tt * 0.67 + 1)),
+      gy + 78 + 16 * Math.sin(tt * 0.33 + 1) + 6 * Math.sin(tt * 0.9),
+    ];
+    const lag = 1.1;
+    const catAt = (tt) => bfGround(tt - lag);
+    const dayP = catAt(t), nightP = [treeX + 6 * scale, gy + 60];
+    const e = prog(0.3);
+    const [x, y] = lerpP(dayP, nightP, e);
+    const s = scale * lerp(0.85, 0.7, e);
+    const ex = excite("cat2", t);
+    petShadow(x + shOff, y + 1, 10 * s);
+    if (e <= 0.01) {
+      const bg = bfGround(t);
+      const bfX = bg[0] + Math.sin(t * 2.3) * 6, bfY = bg[1] - 30 + Math.sin(t * 3.1) * 7;
+      const [vx] = speedOf(catAt, t);
+      const pc = (t % 6.5) / 6.5;                  // pounce once every few seconds
+      const pounce = pc > 0.86 ? Math.sin(((pc - 0.86) / 0.14) * Math.PI) : 0;
+      const dir = Math.abs(vx) > 3 ? (vx > 0 ? 1 : -1) : (bfX > x ? 1 : -1);
+      if (pounce > 0.05) {
+        // leap toward the butterfly with paws up
+        ctx.save(); ctx.translate(0, -pounce * 16);
+        drawSittingCat(x, y, s, dir, t, [52, 52, 60], k, 1, ex);
+        ctx.restore();
+      } else if (Math.abs(vx) > 5) drawWalkingCat(x, y, s, dir, t * Math.min(1.8, 0.6 + Math.abs(vx) / 40), [52, 52, 60], k);
+      else drawSittingCat(x, y, s, dir, t, [52, 52, 60], k, 0.3 + 0.3 * Math.sin(t * 5), ex);
+      if (calmFactor > 0.05) { ctx.save(); ctx.globalAlpha *= calmFactor; drawButterfly(bfX, bfY, t, k); ctx.restore(); }
+    } else if (walking(e)) drawWalkingCat(x, y, s, walkDir(dayP, nightP), t, [52, 52, 60], k);
+    else drawSleepingCat(x, y, s, t + 2.1, [52, 52, 60], k, ex, false);
+    hit("cat2", x, y - 12, 16 * s);
+  }
+
+  // --- orange napping cat
+  {
+    const dayP = [width * 0.42, gy + 92], nightP = [treeX - 4 * scale, gy + 72];
+    const e = prog(0.2);
+    const [x, y] = lerpP(dayP, nightP, e);
+    const s = scale * lerp(0.9, 0.8, e);
+    const ex = excite("cat1", t);
+    petShadow(x + 2 + shOff, y + 1, 14 * s);
+    if (walking(e)) drawWalkingCat(x, y, s, walkDir(dayP, nightP), t + 1, [236, 150, 72], k);
+    else drawSleepingCat(x, y, s, t, [236, 150, 72], k, ex, true);
+    hit("cat1", x + 3, y - 6, 18 * s);
+  }
+}
+
+// Tap a pet: it reacts and a heart floats up
+canvas.style.cursor = "default";
+function canvasPoint(e) {
+  const r = canvas.getBoundingClientRect();
+  return { x: e.clientX - r.left, y: e.clientY - r.top };
+}
+function petAt(pt) {
+  let best = null, bd = Infinity;
+  petHits.forEach((h) => { const d = Math.hypot(pt.x - h.x, pt.y - h.y); if (d < h.r && d < bd) { bd = d; best = h; } });
+  return best;
+}
+canvas.addEventListener("pointerdown", (e) => {
+  const h = petAt(canvasPoint(e));
+  if (!h) return;
+  const t = performance.now() / 1000;
+  reactions[h.id] = t;
+  hearts.push({ x: h.x, y: h.y - 14, t0: t });
+});
+canvas.addEventListener("pointermove", (e) => {
+  canvas.style.cursor = petAt(canvasPoint(e)) ? "pointer" : "default";
+});
+
+const weatherSelect = document.getElementById("weatherSelect");
+const seasonSelect = document.getElementById("seasonSelect");
+const liveBtn = document.getElementById("liveBtn");
+const card = document.querySelector(".widget-card");
+weatherSelect.addEventListener("change", (e) => { weather = e.target.value; });
+seasonSelect.addEventListener("change", (e) => {
+  season = e.target.value;
+  // winter suggests snow, leaving it suggests clearing up
+  if (season === "winter" && weather === "clear") { weather = "snow"; weatherSelect.value = "snow"; }
+  else if (season !== "winter" && weather === "snow") { weather = "clear"; weatherSelect.value = "clear"; }
+});
+function setLive(on) {
+  live = on;
+  liveBtn.setAttribute("aria-pressed", String(on));
+}
+liveBtn.addEventListener("click", () => setLive(!live));
+
+// Wallpaper mode: full screen, controls hidden, cursor hides when idle
+const fullBtn = document.getElementById("fullBtn");
+const fullBtn2 = document.getElementById("fullBtn2");
+let idleTimer = null;
+function pokeUI() {
+  card.classList.add("show-ui"); card.classList.remove("hide-cursor");
+  clearTimeout(idleTimer);
+  idleTimer = setTimeout(() => { card.classList.remove("show-ui"); card.classList.add("hide-cursor"); }, 2500);
+}
+function setImmersive(on) {
+  card.classList.toggle("immersive", on);
+  document.getElementById("expandIcon").style.display = on ? "none" : "block";
+  document.getElementById("shrinkIcon").style.display = on ? "block" : "none";
+  fullBtn2.setAttribute("aria-pressed", String(on));
+  if (on) {
+    const req = card.requestFullscreen || card.webkitRequestFullscreen;
+    if (req) try { const r = req.call(card); if (r && r.catch) r.catch(() => {}); } catch (e) {}
+    pokeUI();
+  } else {
+    const fe = document.fullscreenElement || document.webkitFullscreenElement;
+    const exit = document.exitFullscreen || document.webkitExitFullscreen;
+    if (fe && exit) try { const r = exit.call(document); if (r && r.catch) r.catch(() => {}); } catch (e) {}
+    card.classList.remove("show-ui", "hide-cursor");
+  }
+  requestAnimationFrame(resize);
+}
+fullBtn.addEventListener("click", () => setImmersive(!card.classList.contains("immersive")));
+fullBtn2.addEventListener("click", () => setImmersive(true));
+["fullscreenchange", "webkitfullscreenchange"].forEach((ev) => document.addEventListener(ev, () => {
+  if (!(document.fullscreenElement || document.webkitFullscreenElement) && card.classList.contains("immersive")) setImmersive(false);
+  resize();
+}));
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && card.classList.contains("immersive")) setImmersive(false);
+  if (e.key === "f" && !/input|select/i.test(e.target.tagName)) setImmersive(!card.classList.contains("immersive"));
+});
+card.addEventListener("pointermove", () => { if (card.classList.contains("immersive")) pokeUI(); });
+card.addEventListener("pointerdown", () => { if (card.classList.contains("immersive")) pokeUI(); });
+
+timeSlider.addEventListener("input", (e) => {
+  setLive(false);
+  minutes = parseFloat(e.target.value);
+  timeLabel.textContent = formatTime(minutes);
+  updateSliderFill();
+});
+atmosphereSelect.addEventListener("change", (e) => { atmosphere = e.target.value; });
+playPauseBtn.addEventListener("click", () => {
+  isPlaying = !isPlaying;
+  pauseIcon.style.display = isPlaying ? "block" : "none";
+  playIcon.style.display = isPlaying ? "none" : "block";
+});
+
+let lastTime = performance.now();
+function loop(now) {
+  const dt = Math.min(0.1, (now - lastTime) / 1000);
+  lastTime = now;
+  frameDt = dt;
+  if (live) {
+    const d = new Date();
+    minutes = d.getHours() * 60 + d.getMinutes() + d.getSeconds() / 60;
+    timeSlider.value = Math.round(minutes);
+    timeLabel.textContent = formatTime(minutes);
+    updateSliderFill();
+  } else if (isPlaying) {
+    minutes = (minutes + dt * 36) % 1440;
+    timeSlider.value = Math.round(minutes);
+    timeLabel.textContent = formatTime(minutes);
+    updateSliderFill();
+  }
+  ctx.clearRect(0, 0, width, height);
+  drawScene(minutes / 60, now);
+  requestAnimationFrame(loop);
+}
+// Optional URL settings, e.g. ?live&weather=snow&season=winter
+try {
+  const q = new URLSearchParams(location.search);
+  if (q.has("embed")) { document.documentElement.classList.add("embed"); requestAnimationFrame(resize); }
+  if (atmospherePalettes[q.get("atmosphere")]) { atmosphere = q.get("atmosphere"); atmosphereSelect.value = atmosphere; }
+  if (q.has("live")) setLive(true);
+  if (["clear", "rain", "snow"].includes(q.get("weather"))) { weather = q.get("weather"); weatherSelect.value = weather; }
+  if (seasonGrass[q.get("season")]) {
+    season = q.get("season"); seasonSelect.value = season;
+    grassTop = seasonGrass[season].top.slice(); grassBot = seasonGrass[season].bot.slice(); flowerAmt = seasonGrass[season].flowers;
+  }
+} catch (e) {}
+
+updateSliderFill();
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>

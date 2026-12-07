@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- content/preview.html — read-only content check: topics, Cases, cloze and MCQs for one chapter.
+     Not part of the app. Open directly (file://), pick a chapter. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content preview</title>
+<style>
+  :root { --bg:#f1e9db; --card:#fbf7f0; --card-2:#f6efe3; --line:#e4d8c4; --ink:#2b2118; --muted:#7a6c5d; --accent:#8b4a12;
+    --example:#2fae5b; --study:#0ea5b7; --law:#0b3b6f; --section-a:#6d28d9; --section-b:#c026d3;
+    --font:'Google Sans Flex','Google Sans','Google Sans Text',-apple-system,'Segoe UI',Roboto,sans-serif; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--font); background: var(--bg); color: var(--ink); line-height: 1.55; padding: 24px 16px 80px; }
+  main { max-width: 760px; margin: 0 auto; }
+  header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 20px; }
+  h1 { font-size: 28px; font-weight: 600; letter-spacing: -.01em; flex: 1 1 100%; }
+  select, button { font: inherit; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .tabs button.on { background: var(--ink); color: var(--card); }
+  .stats { color: var(--muted); font-size: 14px; }
+  .card { background: var(--card); border-radius: 22px; padding: 18px 20px; margin-bottom: 12px; }
+  details summary { cursor: pointer; list-style: none; }
+  details summary::-webkit-details-marker { display: none; }
+  .t-title { font-weight: 600; font-size: 17px; }
+  .t-key { color: var(--muted); margin-top: 4px; font-size: 15px; }
+  .t-n { color: var(--muted); font-size: 13px; float: right; }
+  .body { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .body > * { margin-bottom: 12px; }
+  .body h4 { font-size: 15px; margin-top: 18px; }
+  .body ul { padding-left: 20px; } .body li { margin-bottom: 4px; }
+  .bx { border-radius: 14px; padding: 12px 14px; background: var(--card-2); font-size: 15px; }
+  .bx::before { display: block; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 4px; }
+  .bx.example { border: 2px solid var(--example); } .bx.example::before { content: 'Example'; color: var(--example); }
+  .bx.casestudy { border: 2px solid var(--study); } .bx.casestudy::before { content: 'Case Study'; color: var(--study); }
+  .bx.caselaw { border: 2px solid var(--law); } .bx.caselaw::before { content: 'Case Law'; color: var(--law); }
+  .bx.section { border: 2px solid transparent; background: linear-gradient(var(--card-2), var(--card-2)) padding-box, linear-gradient(135deg, var(--section-a), var(--section-b)) border-box; }
+  .bx.section::before { content: 'Section'; color: var(--section-a); }
+  .cite { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+  .q { font-size: 15px; } .q b { color: var(--accent); }
+  .q ol { list-style: upper-alpha; padding-left: 22px; margin-top: 6px; } .q li.ok { font-weight: 600; color: #1d7a3e; }
+  .q .why, .q .meta { color: var(--muted); font-size: 13px; margin-top: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Content preview</h1>
+    <select id="ch"></select>
+    <span class="tabs"><button data-tab="learn" class="on">Topics</button> <button data-tab="cases">Cases</button> <button data-tab="cloze">Cloze</button> <button data-tab="mcq">MCQ</button></span>
+    <span class="stats" id="stats"></span>
+  </header>
+  <div id="out"></div>
+</main>
+<script>window.App = {};</script>
+<script src="../js/syllabus.js"></script>
+<script src="learn/index.js"></script>
+<script src="learn/compliance.js"></script>
+<script src="practice/index.js"></script>
+<script>
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const chapters = SYLLABUS.courses.flatMap(c => c.chapters.filter(ch => LEARN[c.id] && LEARN[c.id][ch.id]).map(ch => ({ c, ch })));
+  const sel = document.getElementById('ch'), out = document.getElementById('out'), stats = document.getElementById('stats');
+  let tab = 'learn';
+  sel.innerHTML = chapters.map(({ c, ch }) => `<option value="${c.id}|${ch.id}">${c.short} · Ch ${ch.n} · ${esc(ch.title)}</option>`).join('');
+  const words = t => t.body.map(b => b.text || (b.items || []).join(' ')).join(' ').split(/\s+/).length;
+  const block = b => b.type === 'p' ? `<p>${esc(b.text)}</p>` : b.type === 'h' ? `<h4>${esc(b.text)}</h4>`
+    : b.type === 'list' ? `<ul>${b.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>` : `<div class="bx ${b.type}">${esc(b.text)}${b.ref ? ' <span class="cite">→ Cases</span>' : ''}</div>`;
+  function render() {
+    const [cid, chid] = sel.value.split('|'), topics = LEARN[cid][chid], items = (window.PRACTICE[cid] || {})[chid] || [];
+    const cloze = items.filter(i => i.type === 'cloze'), mcq = items.filter(i => i.type === 'mcq');
+    const tname = id => (topics.find(t => t.id === id) || {}).title || id;
+    stats.textContent = `${topics.length} topics · ${Object.keys(topics.cases || {}).length} cases · ${cloze.length} cloze · ${mcq.length} MCQ`;
+    document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
+    if (tab === 'learn') out.innerHTML = topics.map((t, i) => `<details class="card"><summary><span class="t-n">${i + 1} · ${words(t)} words</span><div class="t-title">${esc(t.title)}</div><div class="t-key">${esc(t.key)}</div></summary><div class="body">${t.body.map(block).join('')}</div></details>`).join('');
+    if (tab === 'cases') out.innerHTML = Object.entries(topics.cases || {}).map(([k, x]) => `<div class="bx ${k.startsWith('cl') ? 'caselaw' : 'casestudy'} card"><b>${esc(x.title)}</b>${x.citation ? `<div class="cite">${esc(x.citation)}</div>` : ''}<p>${esc(x.text)}</p></div>`).join('');
+    if (tab === 'cloze') out.innerHTML = cloze.map(q => `<div class="card q">${esc(q.text).replace('___', `<b>${esc(q.answer)}</b>`)}<div class="meta">${q.id.split('-').pop()} · ${esc(tname(q.topic))}${q.alt.length ? ' · also accepts: ' + q.alt.map(esc).join(', ') : ''}</div></div>`).join('');
+    if (tab === 'mcq') out.innerHTML = mcq.map(q => `<div class="card q">${esc(q.q)}<ol>${q.options.map((o, i) => `<li class="${i === q.answer ? 'ok' : ''}">${esc(o)}</li>`).join('')}</ol>${q.why ? `<div class="why">${esc(q.why)}</div>` : ''}<div class="meta">${q.id.split('-').pop()} · ${esc(tname(q.topic))}</div></div>`).join('');
+  }
+  sel.onchange = render;
+  document.querySelector('.tabs').onclick = e => { if (e.target.dataset.tab) { tab = e.target.dataset.tab; render(); } };
+  render();
+</script>
+</body>
+</html>

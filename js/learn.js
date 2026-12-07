@@ -1,0 +1,474 @@
+/* learn.js — Learn: subjects → chapters → skeleton topics → topic (reading panel that grows out of the tapped row) with boxes and highlights,
+   a Cases collection per chapter, pull past the end to complete a topic, Learn time (extras), Topic of the day,
+   and the Ctrl K jump palette. Content comes from content/learn/<course>.js (shape in content/learn/index.js). */
+(function () {
+  const { $, esc, icon, hm, modal, chTitle } = App.h;
+  const { today } = Store;
+  const R = Rules;
+  const ON_HOLD = ['ifsca'];                                   // no material yet (Akash, 6 Dec 2026)
+
+  /* ---------- content lookup ---------- */
+  const courseOf = chId => chId.split('-')[0];
+  const topicsOf = chId => ((window.LEARN || {})[courseOf(chId)] || {})[chId] || [];
+  const casesOf = chId => topicsOf(chId).cases || {};
+  const chOfTopic = tid => tid.replace(/-t\d+$/, '');
+  const topic = tid => topicsOf(chOfTopic(tid)).find(t => t.id === tid);
+  const isRead = tid => !!(S.topics[tid] && S.topics[tid].readAt);
+  const readIn = chId => topicsOf(chId).filter(t => isRead(t.id)).length;
+  const course = id => SYLLABUS.courses.find(c => c.id === id);
+  const chapterMeta = chId => R.chapter(chId);
+  function allTopics(filter) {
+    const out = [];
+    SYLLABUS.courses.forEach(c => {
+      if (ON_HOLD.includes(c.id)) return;
+      if (filter && filter.course && c.id !== filter.course) return;
+      c.chapters.forEach(ch => {
+        if (filter && filter.pending && S.chapters[ch.id].done) return;
+        topicsOf(ch.id).forEach(t => out.push(t));
+      });
+    });
+    return out;
+  }
+
+  /* ---------- Learn time (extras): only inside a chapter, topic, Cases page or an open topic peek, while visible ---------- */
+  let peekTid = null;
+  const inChapter = () => { const w = App.where(); return !!peekTid || (w.view === 'learn' && /^(ch|t|cases|refs):/.test(w.arg || '')); };
+  let ticks = 0;
+  setInterval(() => {
+    if (!inChapter() || document.visibilityState !== 'visible') return;
+    const x = S.extras[today()] || (S.extras[today()] = {});
+    x.learn = (x.learn || 0) + 1;
+    if (++ticks % 10 === 0) Store.save();
+    document.querySelectorAll('[data-live="learn"]').forEach(e => e.textContent = hm(x.learn / 60));
+  }, 1000);
+  const learnToday = () => ((S.extras[today()] || {}).learn || 0) / 60;
+  const timePill = () => `<span class="learn-time">${icon('clock')}Learn today <b data-live="learn">${hm(learnToday())}</b></span>`;
+
+  /* ---------- references in notes: "Sec 23", "Secs 23 and 24", "Reg 23" (box headings keep the full word) ---------- */
+  const refs = t => String(t)
+    .replace(/\bss\.\s?(?=\d)/g, 'Secs ').replace(/\bs\.\s?(?=\d)/g, 'Sec ')
+    .replace(/\b[Ss]ections\s(?=\d)/g, 'Secs ').replace(/\b[Ss]ection\s(?=\d)/g, 'Sec ')
+    .replace(/\b[Rr]egulations\s(?=\d)/g, 'Regs ').replace(/\b(?:[Rr]egulation|[Rr]eg\.)\s?(?=\d)/g, 'Reg ');
+  const escR = t => esc(refs(t));
+
+  /* ---------- highlights: the sentences closest to the key point, plus time limits, amounts and ages ----------
+     Generated from the text, so nothing is stored except the ones you remove (S.hl[topicId] = [ids]). */
+  const hlOn = () => prefs().hl !== false;
+  const removed = tid => ((S.hl || {})[tid]) || [];
+  const FACT = /₹\s?[\d,]+(?:\.\d+)?(?:\s?(?:lakh|crore))?|\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|eighteen|twenty-one|thirty|forty-five|sixty|ninety)\s+(?:calendar\s+|working\s+|clear\s+)?(?:days?|months?|years?|weeks?|hours?|witnesses|members|directors)\b|\b\d+(?:\.\d+)?\s?(?:%|per cent)/gi;
+  const splitSent = t => String(t).split(/(?<=[.!?])\s+(?=[A-Z“"(₹])/);
+  function chooseSentences(t) {
+    if (!window.Grade) return new Set();
+    const kw = new Set(Grade.words(t.key)), cands = [];
+    t.body.forEach((b, bi) => {
+      const texts = b.type === 'p' ? [[bi + '', b.text]] : b.type === 'list' ? b.items.map((x, li) => [bi + '.' + li, x]) : [];
+      texts.forEach(([k, tx]) => splitSent(tx).forEach((s, si) => {
+        const w = Grade.words(s); if (w.length < 6) return;
+        const u = [...new Set(w)], hit = u.filter(x => kw.has(x)).length;
+        if (hit >= 3 && hit / u.length >= .2) cands.push({ id: `${k}s${si}`, blk: bi, score: hit + hit / u.length * 4 });
+      }));
+    });
+    const out = new Set(), used = new Set(), max = Math.min(5, 2 + Math.floor(t.body.length / 5));
+    cands.sort((a, b) => b.score - a.score).forEach(c => { if (out.size < max && !used.has(c.blk)) { out.add(c.id); used.add(c.blk); } });
+    return out;
+  }
+  // text → HTML with highlight marks (ctx = { tid, chosen, on, gone })
+  function hl(text, k, ctx) {
+    if (!ctx || !ctx.on) return escR(text);
+    let f = 0;
+    return splitSent(text).map((s, si) => {
+      const sid = `${k}s${si}`;
+      if (ctx.chosen.has(sid) && !ctx.gone.includes(sid)) return `<mark class="hl" data-h="${sid}" title="Click to remove this highlight">${escR(s)}</mark>`;
+      let out = '', last = 0;
+      s.replace(FACT, (m, at) => {
+        const fid = `${k}f${f++}`;
+        out += escR(s.slice(last, at)) + (ctx.gone.includes(fid) ? escR(m) : `<mark class="hl f" data-h="${fid}" title="Click to remove this highlight">${escR(m)}</mark>`);
+        last = at + m.length; return m;
+      });
+      return out + escR(s.slice(last));
+    }).join(' ');
+  }
+
+  /* ---------- rendering helpers ---------- */
+  const paras = text => String(text).split(/\n{2,}/).map(p => `<p>${escR(p)}</p>`).join('');
+  const BOX = { example: 'Example', casestudy: 'Case study', caselaw: 'Case law', section: 'Section', regulation: 'Regulation', form: 'Form', notification: 'Government order / notification' };
+  const REF_TYPES = ['regulation', 'form', 'notification'];   // collected on each chapter's "Regulations, forms and notifications" page
+
+  /* Drafts and formats. Each line is a string with light markup:
+     [[…]] a sentence that must carry specific detail (dim grey, underlined; the part you rewrite in practice)
+     {{…}} a fill-in field (name, address, date, signature…), never compared
+     a leading ^ centres the line, > aligns it right, ~ indents it;
+     lines starting with | are table rows (cells split on |; the first row of a run is the header). */
+  const inline = (t, n) => esc(t).replace(/\[\[(.+?)\]\]/g, (_, f) => `<span class="dfocus" data-n="${n.i++}">${f}</span>`).replace(/\{\{(.+?)\}\}/g, (_, f) => `<span class="dfield">${f}</span>`);
+  function draftLine(line, n) {
+    let cls = '', t = line;
+    const m = t.match(/^([\^>~])\s*/); if (m) { cls = { '^': 'c', '>': 'r', '~': 'i' }[m[1]]; t = t.slice(m[0].length); }
+    return `<p${cls ? ` class="${cls}"` : ''}>${inline(t, n) || '&nbsp;'}</p>`;
+  }
+  function draftBox(b, key, chId) {
+    const n = { i: 0 }; let doc = '', rows = [];
+    const flush = () => {
+      if (!rows.length) return;
+      doc += `<div class="dtable"><table>${rows.map((r, ri) => `<tr>${r.map(c => ri ? `<td>${inline(c, n)}</td>` : `<th>${inline(c, n)}</th>`).join('')}</tr>`).join('')}</table></div>`;
+      rows = [];
+    };
+    b.lines.forEach(l => { if (l.startsWith('|')) rows.push(l.slice(1).split('|').map(s => s.trim())); else { flush(); doc += draftLine(l, n); } });
+    flush();
+    return `<div class="bx draft" data-draft="${key}" data-ch="${chId}"><div class="draft-head"><span class="bx-l">Draft · format</span><h5>${esc(b.title)}</h5></div>
+      <div class="draft-doc">${doc}</div>
+      ${n.i ? `<div class="draft-ctl"><button class="btn ghost small" data-act="d-unmask">Unmask</button><button class="btn small" data-act="d-write">Practise: rewrite it</button>
+        <span class="muted small">${n.i} grey part${n.i > 1 ? 's' : ''} · click any of them to start writing</span></div>` : ''}</div>`;
+  }
+  // model text of every focus part, with fields taken out
+  const draftModel = (chId, key) => {
+    const [ti, bi] = key.split('.').map(Number), b = topicsOf(chId)[ti].body[bi], out = [];
+    b.lines.forEach(l => l.replace(/\[\[(.+?)\]\]/g, (_, f) => out.push(f)));
+    return out;
+  };
+  const NOT_COMPARED = /\{\{.+?\}\}/g;
+  const IGNORE = new Set(['name', 'address', 'signature', 'witness', 'designation', 'date', 'place', 'sd']);
+  const plain = s => s.replace(NOT_COMPARED, ' ');
+  function block(b, chId, key, ctx) {
+    const bi = key.split('.')[1];
+    if (b.type === 'draft') return draftBox(b, key, chId);
+    if (b.type === 'p') return `<p>${hl(b.text, bi, ctx)}</p>`;
+    if (b.type === 'h') return `<h4>${esc(b.text)}</h4>`;
+    if (b.type === 'list') return `<ul>${b.items.map((x, li) => `<li>${hl(x, bi + '.' + li, ctx)}</li>`).join('')}</ul>`;
+    if (b.type === 'section' || b.type === 'regulation') return sectionBox(sectionParse(b));
+    if (b.type === 'form') return formBox(b);
+    if (b.type === 'notification') return noteBox(b);
+    if (BOX[b.type]) {
+      const full = b.ref && casesOf(chId)[b.ref] ? `<button class="link full" data-go="learn" data-arg="cases:${chId}:${b.ref}">Read the full ${b.type === 'caselaw' ? 'case law' : 'case study'} →</button>` : '';
+      return `<div class="bx ${b.type}"><span class="bx-l">${BOX[b.type]}</span>${paras(b.text)}${full}</div>`;
+    }
+    return `<p>${esc(b.text || '')}</p>`;
+  }
+  /* Section box. Fields: act, sec ('46', '2(36)', 'Art. 13(3)(a)', 'Reg. 33'), name (the marginal heading), text.
+     Older blocks carry all of it in text as "Act, Year — s.46: …"; that form is parsed. */
+  const SEC_KIND = { 's': 'Section', 'ss': 'Sections', 'art': 'Article', 'arts': 'Articles', 'reg': 'Regulation', 'regs': 'Regulations', 'r': 'Rule', 'rule': 'Rule', 'rules': 'Rules', 'para': 'Paragraph', 'o': 'Order' };
+  /* Section blocks written as plain text ("Section 134(5), Companies Act, 2013: …", "Regulation 9, SEBI (LODR) Regulations, 2015: …",
+     "Rule 28(1), … Rules, 2014: …", "SEBI circular … dated …: …", "Para 4.1, CSAS-3: …") get a proper heading; regulations and circulars get their own boxes. */
+  const KIND = /^(Explanation to |Proviso to |First proviso to |Second proviso to )?(Sections?|Regulations?|Rules?|Clause|Para(?:graph)?|Articles?|Schedule)\s+([^,:]+?)(?:,\s*([^:]+?))?:\s+([\s\S]+)$/;
+  function sectionParse(b) {
+    if (b.sec || b.name) return b;
+    const text = b.text || '', m = text.match(KIND);
+    if (m) {
+      const kind = m[2][0].toUpperCase() + m[2].slice(1);
+      return { type: /^Regulation/.test(kind) ? 'regulation' : 'section', act: m[4] || (/^Regulation/.test(kind) ? 'Regulation' : 'Section'), sec: (m[1] ? m[1].trim() + ' ' : '') + kind + ' ' + m[3].trim(), text: m[5] };
+    }
+    const g = text.match(/^([^:]{4,150}?):\s+([\s\S]+)$/);
+    if (g && !/[.!?]$/.test(g[1]) && !/^[“"]/.test(text) && !/—\s*(ss?|Arts?|Regs?|Rules?|r|Para|O)\.?\s*\d/i.test(g[1])) {
+      if (/circular|notification|order no|press note/i.test(g[1])) return { type: 'notification', by: /^RBI/.test(g[1]) ? 'Reserve Bank of India' : /^SEBI/.test(g[1]) ? 'Securities and Exchange Board of India' : 'Government order / notification', title: g[1], text: g[2] };
+      return { type: 'section', name: g[1], text: g[2], act: b.act };
+    }
+    return b;
+  }
+  function sectionBox(b) {
+    if (b.type === 'notification') return noteBox(b);
+    let act = b.act, sec = b.sec, text = b.text || '';
+    if (!sec) {
+      const m = text.match(/^(.+?)\s+[—–-]\s+(ss?|Arts?|Regs?|Rules?|r|Para|O)\.?\s*([^:]+?):\s*([\s\S]*)$/i);
+      if (m) { act = act || m[1].trim(); sec = (SEC_KIND[m[2].toLowerCase()] || m[2]) + ' ' + m[3].trim(); text = m[4]; }
+    } else if (/^[\dA-Z]/.test(sec) && !/^(Section|Article|Regulation|Rule|Order|Para|Explanation|Proviso|First|Second|Clause|Schedule)/i.test(sec)) sec = (b.type === 'regulation' ? 'Regulation ' : 'Section ') + sec;
+    const head = sec ? `<h5>${esc(sec)}${b.name ? ` <span class="sec-dash">—</span> ${esc(b.name)}` : ''}</h5>` : (b.name ? `<h5>${esc(b.name)}</h5>` : '');
+    return `<div class="bx ${b.type === 'regulation' ? 'regulation' : 'section'}"><div class="sec-h"><span class="bx-l">${esc(act || BOX[b.type])}</span>${head}</div>${paras(text)}</div>`;
+  }
+  /* Form box: { type:'form', form:'DIR-8', name:'Intimation by director', under:'Companies (Appointment …) Rules, 2014', due, text } */
+  const formBox = b => `<div class="bx form"><div class="sec-h"><span class="bx-l">${esc(b.under || 'Form')}</span><h5>Form ${esc(b.form || '')}${b.name ? ` <span class="sec-dash">—</span> ${esc(b.name)}` : ''}</h5></div>
+    ${b.due ? `<p class="bx-meta">Due: ${escR(b.due)}</p>` : ''}${paras(b.text || '')}</div>`;
+  /* Government order / notification box (orange): { type:'notification', by:'Ministry of Corporate Affairs', no:'G.S.R. 123(E)', date:'1 April 2024', title, text } */
+  const noteBox = b => `<div class="bx notification"><div class="sec-h"><span class="bx-l">${esc(b.by || 'Government order / notification')}</span><h5>${esc(b.title || 'Notification')}</h5>
+    ${b.no || b.date ? `<p class="bx-meta">${esc([b.no, b.date].filter(Boolean).join(' · '))}</p>` : ''}</div>${paras(b.text || '')}</div>`;
+  const refBlocks = chId => topicsOf(chId).flatMap((t, ti) => t.body.map((b, bi) => ({ b, t, ti, bi })).filter(x => REF_TYPES.includes(x.b.type)));
+
+  const wordsIn = t => [t.key, ...t.body.map(b => b.text || (b.items || []).join(' ') || (b.lines || []).join(' '))].join(' ').split(/\s+/).length;
+
+  /* ---------- Topic of the day ---------- */
+  const prefs = () => S.settings.learn || (S.settings.learn = { tod: 'random', todCourse: 'compliance' });
+  function hash(str) { let h = 2166136261; for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; }
+  function topicOfDay() {
+    const p = prefs();
+    const pool = allTopics(p.tod === 'subject' ? { course: p.todCourse } : p.tod === 'pending' ? { pending: true } : null);
+    if (!pool.length) return null;
+    return pool[hash(today() + p.tod + (p.tod === 'subject' ? p.todCourse : '')) % pool.length];
+  }
+  function todInner(full) {
+    const t = topicOfDay(), p = prefs();
+    const filters = full ? `<div class="tod-row"><div class="seg">${[['random', 'Random'], ['subject', 'Subject'], ['pending', 'Pending chapters']].map(([k, l]) =>
+        `<button class="${p.tod === k ? 'on' : ''}" data-act="tod" data-k="${k}">${l}</button>`).join('')}</div>
+        ${p.tod === 'subject' ? `<select data-act-change="todCourse">${SYLLABUS.courses.filter(c => !ON_HOLD.includes(c.id)).map(c => `<option value="${c.id}" ${p.todCourse === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>` : ''}</div>` : '';
+    if (!t) return `<span class="qc-label">Topic of the day</span><b>No topics here yet</b><span class="muted">${p.tod === 'subject' ? 'This subject’s topics haven’t been written yet.' : 'Topics arrive as each chapter is written.'}</span>${filters}`;
+    const m = chapterMeta(chOfTopic(t.id));
+    return `<span class="qc-label">Topic of the day${isRead(t.id) ? ' · read' : ''}</span><b>${esc(t.title)}</b>
+      <span class="tod-key">${escR(t.key)}</span><span class="muted small">${esc(m.course.short)} · Ch ${m.ch.n} · ${esc(m.ch.title)}</span>
+      ${filters}<button class="btn small" data-act="peek" data-tid="${t.id}">Read the topic ${icon('arrow')}</button>`;
+  }
+  const todCard = () => `<div class="card tod">${todInner(false)}</div>`;
+
+  /* ================= VIEWS ================= */
+  App.VIEWS.learn = function (a) {
+    a = a || '';
+    if (a.startsWith('t:')) return topicView(a.slice(2));
+    if (a.startsWith('ch:')) return chapterView(a.slice(3));
+    if (a.startsWith('cases:')) return casesView(a.slice(6).split(':')[0]);
+    if (a.startsWith('refs:')) return refsView(a.slice(5));
+    if (a) return courseView(a);
+    return homeView();
+  };
+
+  function homeView() {
+    const total = allTopics().length, read = allTopics().filter(t => isRead(t.id)).length;
+    return `<header class="page-head"><h1>Learn</h1><p class="sub">Key point first, full explanation on tap. ${total ? `${read} of ${total} topics read.` : ''}</p></header>
+      <section class="card tod">${todInner(true)}</section>
+      <section class="courses">${SYLLABUS.courses.map(c => {
+        if (ON_HOLD.includes(c.id)) return `<div class="card course locked"><span class="c-short">${c.short}</span><b>${esc(c.name)}</b><span class="muted">On hold</span></div>`;
+        const ts = c.chapters.reduce((a, ch) => a + topicsOf(ch.id).length, 0), rd = c.chapters.reduce((a, ch) => a + readIn(ch.id), 0);
+        const ready = c.chapters.filter(ch => topicsOf(ch.id).length).length;
+        return `<button class="card course" data-go="learn" data-arg="${c.id}"><span class="c-short">${c.short}</span><b>${esc(c.name)}</b>
+          <span class="muted">${ts ? `${rd} of ${ts} topics read · ${ready} of ${c.chapters.length} chapters written` : 'Chapters not written yet'}</span>
+          <span class="bar"><i style="width:${ts ? rd / ts * 100 : 0}%"></i></span></button>`;
+      }).join('')}</section>`;
+  }
+
+  function courseView(id) {
+    const c = course(id);
+    if (!c) return homeView();
+    return `<header class="page-head"><button class="link back" data-go="learn">${icon('back')}Learn</button><h1>${esc(c.name)}</h1></header>
+      <section class="card"><ul class="chapters">${c.chapters.map(ch => {
+        const n = topicsOf(ch.id).length, r = readIn(ch.id);
+        return `<li class="${n && r === n ? 'done' : ''}"><span class="ch-n">${ch.n}</span><div class="ch-t"><b>${esc(ch.title)}</b>
+          <span class="muted">${n ? `${r} of ${n} topics read` : 'Not written yet'}</span>${n ? `<span class="bar"><i style="width:${r / n * 100}%"></i></span>` : ''}</div>
+          ${n ? `<button class="btn small ${r === n ? 'ghost' : ''}" data-go="learn" data-arg="ch:${ch.id}">${r ? (r === n ? 'Revisit' : 'Continue') : 'Open'}</button>` : ''}</li>`;
+      }).join('')}</ul></section>`;
+  }
+
+  function chapterView(chId) {
+    const m = chapterMeta(chId), ts = topicsOf(chId), cs = casesOf(chId), r = readIn(chId);
+    if (!ts.length) return `<header class="page-head"><button class="link back" data-go="learn" data-arg="${m.course.id}">${icon('back')}${esc(m.course.short)}</button><h1>Ch ${m.ch.n} · ${esc(m.ch.title)}</h1></header>
+      <section class="card empty"><b>Not written yet</b><p class="muted">This chapter fills in when its module is processed.</p></section>`;
+    const nCases = Object.keys(cs).length, nRefs = refBlocks(chId).length;
+    return `<header class="page-head learn-head"><div><button class="link back" data-go="learn" data-arg="${m.course.id}">${icon('back')}${esc(m.course.short)}</button>
+        <h1>Ch ${m.ch.n} · ${esc(m.ch.title)}</h1><p class="sub">${r} of ${ts.length} topics read${nCases ? ` · ${nCases} cases` : ''}</p>
+        <span class="bar ch-bar"><i style="width:${r / ts.length * 100}%"></i></span></div>${timePill()}</header>
+      <ul class="topics">${ts.map((t, i) => `<li><button class="trow ${isRead(t.id) ? 'read' : ''}" data-act="peek" data-tid="${t.id}">
+          <span class="t-n">${i + 1}</span><span class="t-body"><b>${esc(t.title)}</b><span class="t-key">${escR(t.key)}</span></span>
+          <span class="t-check">${isRead(t.id) ? icon('check') : ''}</span></button></li>`).join('')}
+        ${nCases ? `<li><button class="trow cases-row" data-go="learn" data-arg="cases:${chId}"><span class="t-n">§</span><span class="t-body"><b>Cases</b>
+          <span class="t-key">Every case study and case law of this chapter in full.</span></span><span></span></button></li>` : ''}
+        ${nRefs ? `<li><button class="trow refs-row" data-go="learn" data-arg="refs:${chId}"><span class="t-n">¶</span><span class="t-body"><b>Regulations, forms and notifications</b>
+          <span class="t-key">${nRefs} from this chapter, gathered from its topics.</span></span><span></span></button></li>` : ''}</ul>`;
+  }
+
+  // the topic itself: the reading panel
+  function article(tid, inPeek) {
+    const t = topic(tid), chId = chOfTopic(tid), m = chapterMeta(chId), ts = topicsOf(chId), i = ts.indexOf(t);
+    const prev = ts[i - 1], next = ts[i + 1], read = isRead(tid);
+    const ctx = { tid, on: hlOn(), chosen: chooseSentences(t), gone: removed(tid) };
+    const nav = (x, dir) => inPeek ? `data-act="peek" data-tid="${x.id}"` : `data-go="learn" data-arg="t:${x.id}"`;
+    const mins = Math.max(1, Math.round(wordsIn(t) / 200));
+    return `<article class="topic panel">
+      <div class="topic-meta">${backTo ? `<button class="link" data-go="${backTo.view}" data-arg="${esc(backTo.arg)}">${icon('back')}${/^(practice|review)$/.test(backTo.view) ? 'Back to the question' : 'Back'}</button>` : `<button class="link" data-go="learn" data-arg="ch:${chId}">${icon('back')}Ch ${m.ch.n} · ${esc(m.ch.title)}</button>`}
+        <span>Topic ${i + 1} of ${ts.length} · ${mins} min read</span>
+        <span class="tm-right"><button class="chip ${ctx.on ? 'on' : ''}" data-act="hl-toggle" title="Show or hide highlights">${icon('marker')}Highlights ${ctx.on ? 'on' : 'off'}</button>
+        ${ctx.on && ctx.gone.length ? `<button class="link small" data-act="hl-restore" data-tid="${tid}">Restore ${ctx.gone.length} removed</button>` : ''}${inPeek ? '' : timePill()}</span></div>
+      <h1>${esc(t.title)}</h1>
+      <div class="keypoint"><span class="qc-label">Key point</span>${escR(t.key)}</div>
+      <div class="prose" data-tid="${tid}">${t.body.map((b, bi) => block(b, chId, `${i}.${bi}`, ctx)).join('')}</div>
+      <div class="done-slot">${read ? doneBadge(tid) : ''}</div>
+      <nav class="topic-nav">${prev ? `<button class="btn ghost" ${nav(prev)}>${icon('back')}<span>${esc(prev.title)}</span></button>` : '<span></span>'}
+        ${next ? `<button class="btn ghost" ${nav(next)}><span>${esc(next.title)}</span>${icon('next')}</button>` : (inPeek ? '<span></span>' : `<button class="btn ghost" data-go="learn" data-arg="ch:${chId}"><span>Back to the chapter</span></button>`)}</nav>
+      ${read ? '' : `<div class="pull-space" data-tid="${tid}"><span class="pull-hint">${icon('check')}<span class="sr">Mark complete</span></span></div>`}
+    </article>`;
+  }
+  function topicView(tid) { return topic(tid) ? article(tid, false) : homeView(); }
+  const doneBadge = tid => `<span class="done-badge">${icon('check')}Completed<button data-act="unread" data-tid="${tid}">Undo</button></span>`;
+
+  function casesView(chId) {
+    const m = chapterMeta(chId), cs = casesOf(chId);
+    const list = (prefix, label) => {
+      const items = Object.entries(cs).filter(([k]) => k.startsWith(prefix));
+      return items.length ? `<h2>${label}</h2>${items.map(([k, c]) => `<section class="card case bx ${prefix === 'cl' ? 'caselaw' : 'casestudy'}" id="case-${k}">
+        <span class="bx-l">${prefix === 'cl' ? 'Case law' : 'Case study'}</span><h4>${esc(c.title)}</h4>${c.citation ? `<p class="cite">${esc(c.citation)}</p>` : ''}${paras(c.text)}</section>`).join('')}` : '';
+    };
+    return `<header class="page-head learn-head"><div><button class="link back" data-go="learn" data-arg="ch:${chId}">${icon('back')}Ch ${m.ch.n} · ${esc(m.ch.title)}</button><h1>Cases</h1>
+      <p class="sub">Every case study and case law of this chapter, in full.</p></div>${timePill()}</header>
+      <div class="topic">${list('cs', 'Case studies')}${list('cl', 'Case laws')}</div>`;
+  }
+
+  function refsView(chId) {
+    const m = chapterMeta(chId), all = refBlocks(chId);
+    const group = (type, label) => { const xs = all.filter(x => x.b.type === type); return xs.length ? `<h2>${label}</h2>${xs.map(x => block(x.b, chId, x.ti + '.' + x.bi) + `<button class="link small ref-src" data-act="peek" data-tid="${x.t.id}">From: ${esc(x.t.title)} →</button>`).join('')}` : ''; };
+    return `<header class="page-head learn-head"><div><button class="link back" data-go="learn" data-arg="ch:${chId}">${icon('back')}Ch ${m.ch.n} · ${esc(m.ch.title)}</button><h1>Regulations, forms and notifications</h1>
+      <p class="sub">Every regulation, form and government order or notification in this chapter.</p></div>${timePill()}</header>
+      <div class="topic refs">${group('regulation', 'Regulations')}${group('form', 'Forms')}${group('notification', 'Government orders and notifications')}</div>`;
+  }
+
+  /* ---------- opening a topic: the tapped row grows into the reading panel (full page), no overlay ----------
+     Opened from Practice or Today, the panel's back link returns there; from Learn it returns to the chapter. */
+  let backTo = null;
+  const calm = () => document.documentElement.dataset.motion === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function openTopic(tid, el) {
+    if (!topic(tid)) return;
+    const w = App.where();
+    if (w.view !== 'learn') backTo = { view: w.view, arg: w.arg || '' };
+    else if (!/^t:/.test(w.arg || '')) backTo = null;
+    const go = () => { App.go('learn', 't:' + tid); window.scrollTo(0, 0); };
+    if (!document.startViewTransition || calm() || !el) { go(); const a = $('#main .topic'); a && a.classList.add('opening'); return; }
+    el.style.viewTransitionName = 'topic-panel';
+    document.documentElement.classList.add('vt-topic');
+    const v = document.startViewTransition(() => { el.style.viewTransitionName = ''; go(); const a = $('#main .topic'); if (a) a.style.viewTransitionName = 'topic-panel'; });
+    v.ready.catch(() => {});
+    v.finished.finally(() => { document.documentElement.classList.remove('vt-topic'); const a = $('#main .topic'); if (a) a.style.viewTransitionName = ''; });
+  }
+  const closePeek = () => {};      // kept for callers from the old centre peek
+  const redraw = () => { const y = scrollY; App.render(); scrollTo(0, y); };
+
+  /* ---------- scroll past the end to complete ----------
+     The space under the topic fills the ring as you scroll into it; reaching the end completes the topic. */
+  const bubble = document.createElement('div');
+  bubble.className = 'pull-bubble glass'; bubble.setAttribute('aria-live', 'polite');
+  document.body.appendChild(bubble);
+  const C = 2 * Math.PI * 16;
+  const pullSpace = () => App.where().view === 'learn' ? $('#main .pull-space') : null;
+  function drawBubble(p, done) {
+    bubble.innerHTML = `<svg viewBox="0 0 40 40"><circle class="pb-bg" cx="20" cy="20" r="16"/><circle class="pb-fg" cx="20" cy="20" r="16" style="stroke-dasharray:${C};stroke-dashoffset:${C * (1 - p)}"/></svg>
+      <b>Completed</b>${done ? '<span class="muted">· saved</span>' : '<span class="muted">keep going</span>'}`;
+    bubble.classList.toggle('done', !!done);
+  }
+  function resetPull() { bubble.classList.remove('show'); }
+  function onScroll() {
+    const sp = pullSpace();
+    if (!sp) { bubble.classList.remove('show'); return; }
+    const top = sp.getBoundingClientRect().top, h = sp.offsetHeight;
+    const p = Math.max(0, Math.min(1, (innerHeight - top) / h));        // how far into the empty space
+    sp.style.setProperty('--pull', p);
+    if (p < .12) { bubble.classList.remove('show'); return; }
+    const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    if (atEnd || p >= .98) { complete(sp.dataset.tid); return; }
+    drawBubble((p - .12) / .86, false); bubble.classList.add('show');
+  }
+  function complete(tid) {
+    if (isRead(tid)) return;
+    S.topics[tid] = { readAt: Date.now() }; Store.save();
+    drawBubble(1, true); bubble.classList.add('show');
+    navigator.vibrate && navigator.vibrate(12);
+    const root = $('#main'), slot = root.querySelector('.done-slot'), sp = root.querySelector('.pull-space');
+    if (slot) slot.innerHTML = doneBadge(tid);
+    if (sp) sp.remove();
+    setTimeout(() => bubble.classList.remove('show'), 1800);
+  }
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll, { passive: true });
+
+  /* called after every render */
+  App.afterRender = function () {
+    resetPull();
+    const w = App.where();
+    if (!(w.view === 'learn' && /^t:/.test(w.arg || ''))) backTo = null;
+    if (w.view === 'learn' && /^cases:[^:]+:/.test(w.arg || '')) {
+      const el = document.getElementById('case-' + w.arg.split(':')[2]);
+      if (el) { el.scrollIntoView({ block: 'start' }); el.classList.add('flash'); }
+    }
+  };
+
+  /* ---------- actions ---------- */
+  App.ACT.peek = a => openTopic(a.dataset.tid, a.closest('.trow, .tod, .sol, .card') || a);
+  App.ACT['hl-toggle'] = () => { prefs().hl = !hlOn(); Store.save(); redraw(); };
+  App.ACT['hl-restore'] = a => { if (S.hl) delete S.hl[a.dataset.tid]; Store.save(); redraw(); };
+  document.addEventListener('click', e => {                     // tap a highlight to remove it
+    const mk = e.target.closest('mark.hl'); if (!mk) return;
+    const tid = mk.closest('.prose').dataset.tid, h = S.hl || (S.hl = {});
+    (h[tid] || (h[tid] = [])).includes(mk.dataset.h) || h[tid].push(mk.dataset.h);
+    Store.save();
+    const tr = mk.closest('.topic').querySelector('.tm-right'), n = h[tid].length;
+    mk.replaceWith(document.createTextNode(mk.textContent));   // in place, so a draft being written is kept
+    const link = tr.querySelector('[data-act="hl-restore"]');
+    if (link) link.textContent = `Restore ${n} removed`;
+    else tr.querySelector('.chip').insertAdjacentHTML('afterend', `<button class="link small" data-act="hl-restore" data-tid="${tid}">Restore ${n} removed</button>`);
+  });
+
+  /* ---------- draft practice: unmask, click a grey part and write in place, compare with the model ---------- */
+  const draftEl = a => a.closest('.draft');
+  App.ACT['d-unmask'] = a => { const d = draftEl(a); d.classList.toggle('unmasked'); a.textContent = d.classList.contains('unmasked') ? 'Grey out' : 'Unmask'; };
+  function startWriting(d, at) {
+    if (d.classList.contains('writing')) return;
+    d.classList.add('writing', 'unmasked'); d.querySelectorAll('.dcmp').forEach(x => x.remove());
+    d.querySelectorAll('.dfocus').forEach(f => { f.innerHTML = ''; f.contentEditable = 'plaintext-only'; f.spellcheck = false; f.setAttribute('role', 'textbox'); f.setAttribute('aria-label', 'Write this part'); });
+    d.querySelector('.draft-ctl').innerHTML = `<button class="btn small" data-act="d-compare">Compare with the model</button><button class="btn ghost small" data-act="d-reset">Show the model</button><span class="draft-score muted small">Names, addresses, dates and signatures are not compared.</span>`;
+    const f = d.querySelector(`.dfocus[data-n="${at || 0}"]`); f && f.focus();
+  }
+  App.ACT['d-write'] = a => startWriting(draftEl(a), 0);
+  document.addEventListener('click', e => {
+    const f = e.target.closest('.draft:not(.writing) .dfocus'); if (!f) return;
+    startWriting(f.closest('.draft'), f.dataset.n);
+  });
+  App.ACT['d-compare'] = a => {
+    const d = draftEl(a), model = draftModel(d.dataset.ch, d.dataset.draft);
+    let got = 0, total = 0;
+    d.querySelectorAll('.dcmp').forEach(x => x.remove());
+    d.querySelectorAll('.dfocus').forEach(f => {
+      const m = plain(model[+f.dataset.n]), typed = f.textContent;
+      const mw = Grade.words(m).filter(w => !IGNORE.has(w)), tw = Grade.words(typed);
+      const hit = mw.filter(w => tw.some(t => Grade.sim(w, t) >= .8));
+      got += hit.length; total += mw.length;
+      const pc = mw.length ? Math.round(hit.length / mw.length * 100) : 100;
+      const shown = esc(m).replace(/[A-Za-z0-9₹%]+/g, w => { const g = Grade.words(w)[0]; return g && !IGNORE.has(g) && !tw.some(t => Grade.sim(g, t) >= .8) ? `<mark>${w}</mark>` : w; });
+      f.insertAdjacentHTML('afterend', `<span class="dcmp"><b>${pc}% match.</b> Model: ${shown}</span>`);
+    });
+    const pc = total ? Math.round(got / total * 100) : 0, sc = d.querySelector('.draft-score');
+    sc.className = `draft-score ${pc >= 80 ? 'good' : pc >= 50 ? 'mid' : 'low'}`;
+    sc.textContent = `${pc}% of the model’s key words · missed words highlighted`;
+  };
+  App.ACT['d-reset'] = () => redraw();
+
+  App.ACT.unread = a => { delete S.topics[a.dataset.tid]; Store.save(); redraw(); };
+  App.ACT.tod = a => { prefs().tod = a.dataset.k; Store.save(); App.render(); };
+  document.addEventListener('change', e => {
+    if (e.target.dataset.actChange === 'todCourse') { prefs().todCourse = e.target.value; Store.save(); App.render(); }
+  });
+
+  /* ---------- Ctrl K: jump to a screen, chapter or topic ---------- */
+  function entries() {
+    const out = [['Today', 'Screen', 'today'], ['Study', 'Screen', 'study'], ['Learn', 'Screen', 'learn'], ['Practice', 'Screen', 'practice'],
+      ['Review', 'Screen', 'review'], ['Achievements', 'Screen', 'achievements'], ['Settings', 'Screen', 'settings']].map(([l, g, v]) => ({ l, g, v, s: l }));
+    SYLLABUS.courses.forEach(c => {
+      out.push({ l: c.name, g: 'Subject', v: 'study', a: c.id, s: c.name + ' ' + c.short });
+      c.chapters.forEach(ch => {
+        const has = topicsOf(ch.id).length;
+        out.push({ l: `${c.short} · Ch ${ch.n} · ${ch.title}`, g: has ? 'Chapter · Learn' : 'Chapter · Study', v: has ? 'learn' : 'study', a: has ? 'ch:' + ch.id : c.id, s: ch.title + ' ' + c.short });
+        topicsOf(ch.id).forEach(t => out.push({ l: t.title, g: `Topic · ${c.short} Ch ${ch.n}`, v: 'learn', a: 't:' + t.id, s: t.title, k: t.key }));
+      });
+    });
+    return out;
+  }
+  let list = [], sel = 0;
+  function jump() {
+    modal(`<div class="jump-in">${icon('search')}<input id="jq" placeholder="Search topics, chapters and screens" autocomplete="off"></div><ul class="jump-list" id="jl" role="listbox"></ul>`, 'jump-m');
+    const q = $('#jq'); q.focus(); filter('');
+    q.oninput = () => filter(q.value);
+    q.onkeydown = e => {
+      if (e.key === 'ArrowDown') { sel = Math.min(list.length - 1, sel + 1); draw(); e.preventDefault(); }
+      else if (e.key === 'ArrowUp') { sel = Math.max(0, sel - 1); draw(); e.preventDefault(); }
+      else if (e.key === 'Enter' && list[sel]) open(list[sel]);
+    };
+    $('#jl').onclick = e => { const li = e.target.closest('li'); if (li) open(list[+li.dataset.i]); };
+  }
+  function filter(q) {
+    q = q.trim().toLowerCase(); const words = q.split(/\s+/).filter(Boolean);
+    const all = entries();
+    list = !words.length ? all.slice(0, 7) : all.map(x => {
+      const hay = (x.s + ' ' + (x.k || '')).toLowerCase(), title = x.s.toLowerCase();
+      if (!words.every(w => hay.includes(w))) return null;
+      return { x, score: (title.startsWith(q) ? 3 : 0) + (words.every(w => title.includes(w)) ? 2 : 0) + (x.g === 'Screen' ? 1 : 0) };
+    }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 30).map(r => r.x);
+    sel = 0; draw();
+  }
+  function draw() {
+    $('#jl').innerHTML = list.length ? list.map((x, i) => `<li role="option" data-i="${i}" aria-selected="${i === sel}"><span>${esc(x.l)}</span><em>${esc(x.g)}</em></li>`).join('')
+      : '<li class="muted">Nothing matches.</li>';
+    const s = $('#jl').children[sel]; s && s.scrollIntoView({ block: 'nearest' });
+  }
+  function open(x) { App.closeModal(); closePeek(true); App.go(x.v, x.a); }
+
+  window.Learn = { todCard, topicOfDay, jump, isRead, topicsOf, topic, peek: openTopic, open: openTopic, closePeek, splitSent };
+})();
