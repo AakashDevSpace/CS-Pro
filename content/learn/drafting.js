@@ -7052,3 +7052,2137 @@ LEARN.drafting['drafting-10'].cases = {
   'cl-10': { title: 'Karan Kapoor v. Madhuri Kumar', citation: 'Supreme Court, 2022', text: 'The trial court decreed a suit under Order XII Rule 6 CPC on the basis of what it treated as admissions by the defendant.\n\nThe Supreme Court held that the power to pass judgment on admissions is discretionary and is to be exercised only where the admission of facts or documents is clear, unambiguous and categorical. The statements relied on were neither clear nor categorical, so the judgment on admissions was set aside and the suit was left to be decided on evidence.\n\nPrinciple: judgment on admissions is a short cut that is available only on unequivocal admissions.\n\nDrafting lesson: when drafting a written statement, avoid loose or qualified statements that can be read as admissions; when seeking judgment on admissions, quote the exact admission.' },
   'cs-01': { title: 'A defence lost for want of pleading', citation: 'Case study', text: 'A landlord sued a monthly tenant for ejectment and arrears of rent for eleven months. The tenant’s written statement said only: “Paragraph 3 of the plaint is wrong and denied. No rent is due.” At the trial, the tenant produced bank transfer receipts showing payments to the landlord’s son, and claimed the son was the landlord’s agent for collecting rent.\n\nThe landlord objected that payment to an agent was never pleaded. The court upheld the objection: payment to a third person is a special defence (confession and avoidance) and had to be pleaded with particulars: who the agent was, his authority, and the dates and amounts paid. Evidence on an unpleaded defence could not be looked into. The tenant’s application to amend after the trial had begun failed the due-diligence proviso to Order VI Rule 17, because he had the receipts all along.\n\nWhat the reply should have said: an additional plea that the defendant paid rent for named months by bank transfers on stated dates to Shri X, the plaintiff’s son, who had collected rent on the plaintiff’s behalf since a stated date, with the receipts filed under Order VIII Rule 1A, and a specific denial that the amounts claimed were due.\n\nLesson: a bare denial preserves only a denial. Every affirmative defence must be pleaded, with particulars, in the first written statement.' }
 };
+
+/* ───────────── Chapter 11 · Art of Advocacy and Appearances ───────────── */
+LEARN.drafting['drafting-11'] = [
+  {
+    id: 'drafting-11-t01', title: 'The company secretary as an authorised representative',
+    key: 'Besides being the company’s compliance officer and link with shareholders, lenders and regulators, a company secretary in practice may appear as an authorised representative before NCLT and NCLAT (s.432, Companies Act), SAT (s.15V, SEBI Act), CCI (s.35, Competition Act) and other tribunals, so advocacy and appearance skills are part of the profession.',
+    body: [
+      { type: 'p', text: 'The corporate sector recognises the company secretary as its compliance officer and as the nodal point of contact between the company and its shareholders, debenture holders, depositors, financial institutions and the Government. Company secretaries in practice also render value-added services to companies as independent professionals.' },
+      { type: 'p', text: 'Beyond that, a company secretary may appear as an authorised representative before the National Company Law Tribunal (NCLT), the Competition Commission of India (CCI), the Securities Appellate Tribunal (SAT) and various other tribunals and quasi-judicial bodies. The right is statutory, and it carries a responsibility: a professional who appears for a client must know how to prepare a case, plead it orally and in writing, and conduct himself before the bench. That is the subject of this chapter.' },
+      { type: 'h', text: 'Where the right of appearance comes from' },
+      { type: 'list', items: [
+        'Companies Act, 2013, section 432: a party to any proceeding or appeal before the NCLT or NCLAT may appear in person or authorise one or more chartered accountants, company secretaries, cost accountants, legal practitioners or any other person to present his case.',
+        'SEBI Act, 1992, section 15V: an appellant before the Securities Appellate Tribunal may appear in person or authorise one or more chartered accountants, company secretaries, cost accountants, legal practitioners or any of its officers to present the case. The same applies to appeals under the Depositories Act and the Securities Contracts (Regulation) Act.',
+        'Competition Act, 2002, section 35: a person or an enterprise may appear before the Commission in person or through chartered accountants, company secretaries, cost accountants or legal practitioners; section 53S gives the same right in appeals before the NCLAT.',
+        'Central Goods and Services Tax Act, 2017, section 116: a company secretary in practice may act as an authorised representative before GST authorities and the Appellate Tribunal.'
+      ] },
+      { type: 'p', text: 'The right is personal to the professional and comes with conditions. A company secretary who appears stands before the forum as an officer of that forum, bound to support its dignity and authority, and answerable to the Institute of Company Secretaries of India under the Company Secretaries Act, 1980 for professional misconduct.' },
+      { type: 'example', text: 'A private company receives a notice from the Registrar of Companies, and later a petition is filed against it before the NCLT for oppression and mismanagement. The company’s practising company secretary, already familiar with its records, may file the authorisation (a vakalatnama or memorandum of appearance) and argue the reply before the NCLT bench. If the matter goes in appeal, he may appear before the NCLAT too.' }
+    ]
+  },
+  {
+    id: 'drafting-11-t02', title: 'Professional etiquette and dressing etiquette',
+    key: 'Etiquette is the set of practices for behaving well before others; for professionals it signals maturity and reliability, and covers dressing, greeting, conversation, communication, invitations and dining; dressing etiquette means neat, pressed formal clothes in corporate shades, polished shoes, groomed hair and nails, and clothes one can carry comfortably.',
+    body: [
+      { type: 'p', text: 'Etiquette is the fine art of behaving in front of others: a set of practices and forms followed in many situations. Many regard it as a branch of decorum or general social behaviour. Each society, and each culture within it, has its own norms.' },
+      { type: 'p', text: 'In business, professionals must know how to conduct themselves. In a competitive market, employers look for people with manners, a professional look and demeanour, and the ability to converse appropriately with colleagues and clients. However strong one’s academic knowledge, not knowing the etiquette expected in professional life can block success in a career and in business relationships. Good etiquette tells a prospective employer that the candidate is a mature and responsible adult who can represent the organisation well.' },
+      { type: 'p', text: 'Dealing with a client confidently, acting appropriately at business events and knowing table manners at a business dinner all leave a lasting impression, good or bad. Some manners stay constant everywhere; others change with the occasion, so a professional must understand the particular etiquette each situation calls for. The main heads are dressing, introductions and greetings, conversation, communication, invitations and dining.' },
+      { type: 'h', text: 'Dressing etiquette' },
+      { type: 'list', items: [
+        'Always wear neat, well-pressed formal clothes, in corporate shades for office wear.',
+        'Men’s ties should complement the outfit.',
+        'Women should avoid revealing dresses and keep make-up light and natural; heels should be of modest height.',
+        'Men should keep hair, including facial hair, neatly trimmed.',
+        'Always polish your shoes.',
+        'Keep your nails clean.',
+        'Wear clothes you are comfortable in and can carry well; this matters most in a meeting or client presentation.'
+      ] },
+      { type: 'example', text: 'A company secretary is meeting a new client’s board in the morning and appearing before the Regional Director in the afternoon. A pressed navy suit, white shirt and polished formal shoes serve both: corporate enough for the board, and within the ICSI attire guidelines for the hearing. Bright casual wear, even if fashionable, would undermine both impressions before a word is spoken.' }
+    ]
+  },
+  {
+    id: 'drafting-11-t03', title: 'Etiquette when attending hearings',
+    key: 'Clause 7 of the ICSI (Guidelines for Attire and Conduct of Company Secretaries), 2020 requires members before a quasi-judicial body not to chew gum, pan or tobacco or be inebriated, to silence phones, enter quietly and bow to the bench, keep silence, bring indexed and fastened papers, be courteous, support the court’s work, never photograph or record, and bow before leaving.',
+    body: [
+      { type: 'p', text: 'Court etiquette is not a formality. A tribunal’s time is limited and its authority depends on the decorum of everyone before it. A professional who disrupts a hearing, or who cannot find his papers, damages both his client’s case and the profession’s standing.' },
+      { type: 'regulation', act: 'ICSI (Guidelines for Attire and Conduct of Company Secretaries), 2020', sec: 'Clause 7', name: 'Conduct when appearing before a quasi-judicial body', text: 'All members appearing before any quasi-judicial body shall endeavour to adhere to the following: (a) not enter the court room chewing gum, betel leaf, tobacco, gutka or pan masala; (b) not enter the court room in an inebriated state; (c) switch off all mobile and other beeping devices, or put them on silent mode, before entering the courtroom; (d) enter the courtroom silently and bow to the Judge as a sign of respect before proceeding to the seat; (e) observe silence at all times during the hearing; (f) ensure that all loose sheets of paper are securely fastened, indexed and tagged so as not to waste the time of the court in locating documents; (g) behave politely and courteously with all present and maintain decorum; (h) make all efforts to support and complement the court’s efforts and see that the administration of justice does not fail on account of apathy or neglect; (i) not attempt to photograph or audio or video record the proceedings; (j) bow to the Judge just before leaving the courtroom.' },
+      { type: 'h', text: 'Why each rule matters' },
+      { type: 'list', items: [
+        'Silence and switched-off phones: a ringing phone interrupts the bench and other parties’ matters; many benches treat it as contempt of the forum’s dignity.',
+        'Indexed and tagged papers: a bench asked to “turn to page 112 of the paper book” should find it at once. A professional fumbling through loose sheets wastes the court’s time and loses its attention.',
+        'Bowing on entry and exit: a sign of respect for the office, not the individual, observed even when the bench is not looking.',
+        'No recording: proceedings may be recorded only as the forum permits. Unauthorised recording may be treated as contempt.',
+        'Supporting the court: a professional assists the forum in doing justice, by being on time, being ready, and not seeking needless adjournments.'
+      ] },
+      { type: 'example', text: 'The NCLT calls a matter out of turn while the company secretary appearing in it is outside the court hall on a phone call. On returning, he should wait for the matter being heard to finish, then, with permission, mention that his matter was called in his absence and request that it be taken up again, apologising briefly. He should not interrupt the matter in progress or argue with the court master.' }
+    ]
+  },
+  {
+    id: 'drafting-11-t04', title: 'Handshake, communication and invitation etiquette',
+    key: 'Rise when introduced, shake hands firmly with the right hand, briefly and with eye contact; speak politely, listen without interrupting, keep an arm’s length and stay calm even with a rude client; reply to invitations by the date given, cancel promptly with a note, never bring an uninvited guest, arrive on time, mingle, leave graciously; and keep phones silent in meetings.',
+    body: [
+      { type: 'h', text: 'Handshake etiquette' },
+      { type: 'p', text: 'Etiquette begins with meeting and greeting, and a handshake is a large part of a first impression. A firm handshake signals confidence.' },
+      { type: 'list', items: [
+        'Always rise when introducing someone or being introduced.',
+        'Shake hands with the right hand.',
+        'Grip firmly, neither crushing nor limp, with one squeeze.',
+        'Hold only as long as the greeting takes, pumping once or twice.',
+        'Make eye contact while shaking hands.'
+      ] },
+      { type: 'h', text: 'Communication etiquette' },
+      { type: 'list', items: [
+        'Speak politely and listen attentively; a good listener is valued by every client.',
+        'On the telephone, greet the other person at the start and end of the call.',
+        'Speak only after the other person has finished; do not interrupt.',
+        'Show interest in what others are doing and make them feel at ease.',
+        'Stand about an arm’s length away when talking.',
+        'Ask questions in a friendly, not prying, manner, and make eye contact.',
+        'Avoid foul language, unkind remarks and gossip.',
+        'Keep conversations short and to the point.',
+        'Stay sober and polite even if a client says something offensive; do not reply in a harsh tone.'
+      ] },
+      { type: 'h', text: 'Invitation etiquette' },
+      { type: 'p', text: 'How one responds to an invitation says a great deal about one’s social skills. A response, or the lack of one, that costs the host time or money reflects badly on one’s manners.' },
+      { type: 'list', items: [
+        'Reply by the date given, so the host can plan and food and money are not wasted.',
+        'If there is no RSVP card, reply by phone or a short note.',
+        'If you cancel after accepting, phone your regrets at once and follow with a note.',
+        'Do not ask to bring a guest unless the invitation allows it.',
+        'Arrive promptly, but not too early; mingle with other guests; do not overstay; thank the host as you leave.'
+      ] },
+      { type: 'h', text: 'General workplace etiquette' },
+      { type: 'list', items: [
+        'Be punctual.',
+        'In a meeting, switch the phone off or to silent. If a call must be taken, excuse yourself discreetly and take it outside.',
+        'Stand to greet seniors who arrive after you.',
+        'Overlook awkward or embarrassing sounds in a meeting.',
+        'If you have forgotten someone’s name, apologise and ask politely.',
+        'Keep a comfortable distance, about an arm’s length, while talking.'
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-11-t05', title: 'Court craft and preparing with the client',
+    key: 'Court craft is the art of advocacy: persuading the judge that one’s position is the right one, so that he prefers one’s version of the truth; it rests on sound technical and legal knowledge that no skill can replace, and begins with taking minute facts from the client, listening fully, questioning, and telling him the true legal position and judicial view.',
+    body: [
+      { type: 'p', text: 'Practising these etiquettes makes a lasting impression on everyone a professional deals with; mannerisms reflect on the professional and on his organisation. When company secretaries appear as authorised representatives before tribunals and quasi-judicial bodies, they must also learn the art of advocacy, or court craft, to deliver results for their clients.' },
+      { type: 'p', text: 'Advocacy, in essence, is convincing the judge and others that one’s position in the case is the proper interpretation. Its aim is to make the judge prefer your version of the truth. It is learned mainly in practice. It is also useful, sometimes vital, outside the courtroom: in interviewing clients, in negotiations and meetings, and in seminars and lectures. It is a lifelong skill worth mastering.' },
+      { type: 'p', text: 'Technical and legal knowledge of the area of practice is essential. The better the knowledge, the better the advocacy and the greater its impact. Good advocacy or negotiating skill will not make up for a lack of knowledge.' },
+      { type: 'h', text: 'Preparatory points when a client comes' },
+      { type: 'list', items: [
+        'Take minute facts from the client.',
+        'Listen fully to everything the client has to say.',
+        'Ask questions while taking facts, so the correct and relevant facts emerge.',
+        'Tell the client the exact legal position on the relief he seeks.',
+        'Give him a correct picture of the judicial view on his problem, including unfavourable decisions.'
+      ] },
+      { type: 'example', text: 'A shareholder holding 4% of a company’s shares wants to petition the NCLT for oppression. Taking minute facts reveals the issued capital, the number of members and whether others will join. The company secretary must then tell him frankly that section 244 requires at least 100 members or one-tenth of the members or of the issued share capital, unless the Tribunal waives the requirement, and that waiver is granted only in exceptional cases. An honest picture at the start saves the client a petition that may be dismissed at the threshold.' }
+    ]
+  },
+  {
+    id: 'drafting-11-t06', title: 'Written pleadings before a tribunal',
+    key: 'Written pleadings quote the relevant provisions and judicial observations, frame interim prayers that look modest but secure the need, never suppress facts, highlight material facts, law and decisions and put the main points first; an opponent replies early with all preliminary objections and answers every paragraph, and a petitioner files a rejoinder (with leave) that meets each point raised.',
+    body: [
+      { type: 'p', text: 'Pleadings may be written or oral, and both must be mastered. Before tribunals such as the NCLT, the written pleading (the petition or application, the reply and the rejoinder) is usually decisive, because benches read the paper book before the hearing and the time for oral argument is short.' },
+      { type: 'h', text: 'Drafting the petition' },
+      { type: 'list', items: [
+        'Quote the relevant statutory provisions, and extracts of the courts’ observations on the point.',
+        'Draft the prayer for interim relief so that, while it appears innocuous, it secures what the client actually needs. A bench is more willing to grant “status quo regarding the shareholding” than a sweeping injunction, and the effect may be the same.',
+        'Do not suppress facts. Suppression of material facts is itself a ground for refusing discretionary relief, and can lead to costs.',
+        'Highlight the material facts, legal provisions and court decisions.',
+        'State the important points at the outset, with references to the provisions and judgments.'
+      ] },
+      { type: 'h', text: 'If you act for the opponent' },
+      { type: 'list', items: [
+        'File the reply at the earliest opportunity.',
+        'Take every available preliminary objection (limitation, jurisdiction, maintainability, locus standi), with the law and judgments on each.',
+        'Reply to each paragraph of the petition. A paragraph left unanswered may be treated as admitted.'
+      ] },
+      { type: 'h', text: 'If you act for the petitioner' },
+      { type: 'list', items: [
+        'File the rejoinder at the earliest opportunity after receiving the reply, with the court’s or tribunal’s permission where the rules require it.',
+        'Meet clearly each specific point raised in the reply affidavit. A rejoinder is not the place for a new case; it answers the reply.'
+      ] },
+      { type: 'draft', title: 'Interim prayer in a petition before the NCLT', lines: [
+        "^INTERIM PRAYER",
+        "Pending the hearing and final disposal of this petition, the petitioner prays that this Hon’ble Tribunal may be pleased to:",
+        "~(a) [[direct the parties to maintain status quo as on the date of filing of this petition regarding the shareholding of Respondent No. 1 company and the composition of its Board of Directors;]]",
+        "~(b) [[restrain Respondent No. 1 company from alienating, encumbering or otherwise dealing with its immovable property at {{address}}, except in the ordinary course of business;]]",
+        "~(c) pass such other or further order as this Hon’ble Tribunal may deem fit in the facts and circumstances of the case."
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-11-t07', title: 'Oral pleadings: preparing and presenting the case',
+    key: 'Prepare by reading the petition, law and judgments, noting points with page references and keeping copies of authorities for the bench and opponent; in court, hand in a list of citations, open humbly, refer to the order challenged or relief sought, state brief facts, frame issues and take each with facts, law and binding decisions, refer to pages, argue slowly but firmly, sum up, let the opponent argue uninterrupted and have the client’s instructions on alternative relief.',
+    body: [
+      { type: 'p', text: 'Effective oral pleading matters both when preparing the case and when presenting it before the NCLT or another tribunal.' },
+      { type: 'h', text: 'Before the hearing' },
+      { type: 'list', items: [
+        'Read the petition, the reply and rejoinder, the provisions of law and the judgments carefully.',
+        'Note the points to be argued on a separate sheet, with the relevant pages of the compilation (paper book) against each.',
+        'Keep copies of the judgments to be relied on, ready for the bench and for the opponent.'
+      ] },
+      { type: 'h', text: 'While presenting the case' },
+      { type: 'list', items: [
+        'Submit a list of citations to the court master before the case is opened.',
+        'Open the address to the court or tribunal on a humble note.',
+        'Refer to the order challenged, or the reliefs prayed for.',
+        'State the brief facts.',
+        'Formulate the issues, group them, and address them one by one.',
+        'On each point, state the relevant facts, the provisions of law and the binding decisions.',
+        'Hand copies of the binding decisions to the court master when relying on them.',
+        'Refer to the relevant pages of the compilation, the provisions and the judgments.',
+        'Cover all points slowly but firmly.',
+        'Conclude by restating the points briefly.',
+        'Let the opponent argue without interruption. Interrupt only if facts are being completely twisted, and then only with the bench’s permission.',
+        'Take the client’s instructions in advance on alternative reliefs, so that if the bench suggests a middle course you can respond at once.'
+      ] },
+      { type: 'draft', title: 'List of citations', lines: [
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{BENCH}} BENCH",
+        "^Company Petition No. {{number}} of {{year}}",
+        "{{Petitioner}}",
+        ">… Petitioner",
+        "^Versus",
+        "{{Respondent company and others}}",
+        ">… Respondents",
+        "^LIST OF CITATIONS ON BEHALF OF THE {{PETITIONER / RESPONDENTS}}",
+        "| Sl. No. | Case | Citation | Proposition | Page / para |",
+        "| 1 | {{name of case}} | {{citation}} | [[{{one-line proposition relied on}}]] | {{page, para}} |",
+        "| 2 | {{name of case}} | {{citation}} | [[{{one-line proposition relied on}}]] | {{page, para}} |",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Name}}",
+        ">Practising Company Secretary",
+        ">Authorised Representative for the {{party}}"
+      ] },
+      { type: 'example', text: 'An opening that works: “May it please the Tribunal. I appear for the petitioners, who hold 12% of the issued capital. The petition challenges the allotment of 40,000 shares made on 3 June 2026 without notice to the petitioners, which reduced their holding to 4%. Three points arise: the board meeting was not validly convened; the allotment was not for the company’s benefit; and the petitioners have been excluded from management. May I take them in that order, beginning at page 46 of the paper book?”' }
+    ]
+  },
+  {
+    id: 'drafting-11-t08', title: 'What advocacy requires of a professional',
+    key: 'Advocacy is presenting the facts of a dispute in their right perspective, applying a learned knowledge of law to tell right from wrong; the professional must keep the client’s confidence, analyse facts in their legal context, weigh each side’s strengths, plan a strategy, present facts as a simple narrative and law as a clear framework, argue in propositions from the evidence, and know examination, cross-examination, re-examination and the ethics of advocacy.',
+    body: [
+      { type: 'p', text: 'Advocacy is the presentation of the logical facts of a dispute in their right perspective. It employs the noblest faculties of the mind in distinguishing right from wrong, just from unjust and equitable from inequitable, and that can be done only by applying a knowledge of law acquired by extensive and intensive learning.' },
+      { type: 'p', text: 'A company secretary should be able to formulate and present a coherent submission based on facts, general principles and legal authority, in a structured, concise and persuasive way. He should understand the crucial importance of preparation and the best way to undertake it, and the basic skills of presenting cases before tribunals. He should be able to:' },
+      { type: 'list', items: [
+        'identify the client’s goals and keep his confidence;',
+        'identify and analyse the factual material;',
+        'identify the legal context in which the factual issues arise;',
+        'relate the central legal and factual issues to each other;',
+        'summarise the strengths and weaknesses of the case from each party’s point of view;',
+        'develop a presentation strategy;',
+        'outline the facts as a simple narrative;',
+        'structure and present the legal framework simply;',
+        'structure the submission as a series of propositions based on the evidence;',
+        'identify, analyse and assess the communication skills and techniques used;',
+        'understand the purpose, techniques and tactics of examination-in-chief, cross-examination and re-examination, to adduce, rebut and clarify evidence; and',
+        'understand the professional ethics, etiquette and conventions of advocacy.'
+      ] },
+      { type: 'h', text: 'Examination, cross-examination and re-examination' },
+      { type: 'list', items: [
+        'Examination-in-chief: the party calling a witness brings out his evidence, without leading questions on disputed matters. Before most tribunals it is given by affidavit.',
+        'Cross-examination: the adverse party tests the witness’s evidence, credibility and consistency. Leading questions are allowed. Ask short, closed questions, and do not ask a question whose answer you do not know.',
+        'Re-examination: the party who called the witness explains matters arising in cross-examination. No new matter is introduced without the court’s permission.'
+      ] },
+      { type: 'example', text: 'Writing the submission as propositions: “1. The allotment required a resolution of the board at a duly convened meeting (section 179(3)). 2. No notice of the meeting of 3 June 2026 was sent to two of the five directors (the dispatch register at page 88 has no entry). 3. A meeting held without notice to all directors is not duly convened (section 173(3)). 4. Therefore the allotment is invalid.” Each proposition rests on a provision or a document, and the conclusion follows from them.' }
+    ]
+  },
+  {
+    id: 'drafting-11-t09', title: 'Duty to the court or tribunal',
+    key: 'A company secretary appearing before a forum must act with dignity and self-respect, not servility; keep a respectful attitude to the court; never try to influence it by improper means or private communication; restrain the client from unfair practices and refuse to act if he persists, without being his mere mouthpiece; and not appear where a member of the forum is a relative, for a body on whose executive committee he sits, or in a matter in which he has a financial interest.',
+    body: [
+      { type: 'p', text: 'These duties closely follow the standards of professional conduct the Bar Council of India prescribes for advocates. A company secretary who appears before a tribunal is held to comparable standards, and breach may amount to professional misconduct under the Company Secretaries Act, 1980.' },
+      { type: 'list', items: [
+        'Dignity: while presenting a case and otherwise acting before a court or tribunal, conduct yourself with dignity and self-respect. Do not be servile. Where there is proper ground for serious complaint against a judicial officer, it is your right and duty to submit the grievance to the proper authorities.',
+        'Respect: maintain a respectful attitude towards the courts, remembering that the dignity of judicial office is essential to the survival of a free community and its legal system.',
+        'No improper influence: do not try to influence a decision by any illegal or improper means. Private communication with the judge about a pending case is forbidden.',
+        'Restraining the client: use best efforts to restrain the client from sharp and unfair practices, and from doing anything towards the court, opposing counsel or parties that you yourself ought not to do. Refuse to represent a client who persists in such conduct. You are not a mere mouthpiece of the client: use restrained language in correspondence, avoid scurrilous attacks in pleadings and intemperate language in argument.',
+        'Relatives on the bench: do not appear, act or plead before a court, tribunal or authority if its sole member, or any member, is related to you.',
+        'Executive committee membership: do not appear for or against an organisation, institution, society or corporation if you are a member of its executive committee.',
+        'Personal interest: do not act or plead in any matter in which you have a pecuniary interest.'
+      ] },
+      { type: 'example', text: 'A client wants his company secretary to “meet the member informally at the club” to explain the case before the NCLT hearing. The company secretary must refuse and explain that private communication with a member about a pending case is forbidden and could ruin the case and his own standing. If the client insists on such tactics, the professional should withdraw from the brief, giving reasonable notice.' }
+    ]
+  },
+  {
+    id: 'drafting-11-t10', title: 'Duty to the client and to the opponent',
+    key: 'Do not withdraw from a brief without sufficient cause and reasonable notice; do not act where you may be a witness; disclose any connection with the parties; uphold the client’s interest fearlessly by fair means; never foment litigation or act on anyone else’s instructions; never abuse the client’s confidence; be prompt and systematic, arrange interim protection and see the decision executed; and deal with a represented opponent only through his advocate, keeping promises made to him.',
+    body: [
+      { type: 'h', text: 'Duty to the client' },
+      { type: 'list', items: [
+        'Do not ordinarily withdraw from an engagement once accepted, without sufficient cause and reasonable, sufficient notice to the client.',
+        'Do not accept a brief or appear in a case in which you have reason to believe you will be a witness. If it becomes apparent during the case that you are a witness on a material question of fact, do not continue if you can retire without jeopardising the client’s interest.',
+        'At the start of the engagement, and while it continues, make full and frank disclosure of any connection with the parties or interest in the controversy that may affect the client’s decision to engage or continue with you.',
+        'Uphold the client’s interest fearlessly, by all fair and honourable means, regardless of unpleasant consequences to yourself or others. Defend an accused regardless of your personal opinion of his guilt, remembering that loyalty is owed to the law, which requires that no one be convicted without adequate evidence.',
+        'Never be a party to fomenting litigation. Act only on the instructions of the client or his authorised agent.',
+        'Never abuse or take advantage of the confidence the client places in you.',
+        'Avoid keeping the client in the dark or interrupting him; be prompt, orderly and systematic.',
+        'Advise on, inform the client about, and arrange interim relief to protect the subject matter of the case.',
+        'See that the decision, once obtained, is executed.'
+      ] },
+      { type: 'h', text: 'Duty to the opponent' },
+      { type: 'list', items: [
+        'Do not communicate or negotiate on the subject matter of the controversy with a party who is represented by an advocate, except through that advocate.',
+        'Do your best to carry out legitimate promises made to the opposite party.'
+      ] },
+      { type: 'example', text: 'During settlement talks, the opposing company’s managing director calls a company secretary directly to “sort it out between professionals”, although the company is represented by a law firm. The company secretary should decline to discuss the dispute and suggest that the proposal come through the law firm. If, on an earlier date, he had promised the other side’s counsel to supply the minutes book for inspection, he must honour that promise.' }
+    ]
+  },
+  {
+    id: 'drafting-11-t11', title: 'Principles of advocacy and tips for the hearing',
+    key: 'Act in the client’s best interest and on his instructions, keep him informed, work diligently and competently, give frank independent advice, keep confidences, track the case and know the procedure; at the hearing, a judge looks for clarity, credibility, demeanour, eye contact, modulated voice, confidence, a sense of his psychology, likeability, listening, knowledge and preparation, and a professional keeps track of the order sheets.',
+    body: [
+      { type: 'h', text: 'Principles of advocacy' },
+      { type: 'list', items: [
+        '1. Act in the best interest of the client.',
+        '2. Act in accordance with the client’s wishes and instructions.',
+        '3. Keep the client properly informed.',
+        '4. Carry out instructions with diligence and competence.',
+        '5. Act impartially and give frank, independent advice.',
+        '6. Maintain client confidentiality.',
+        '7. Keep track of the status of the case and follow up when necessary, so it is completed in time.',
+        '8. Understand the procedure before the tribunal.'
+      ] },
+      { type: 'h', text: 'What the judge looks for' },
+      { type: 'list', items: [
+        'Clarity: the judge’s time is limited; make the most of it.',
+        'Credibility: the judge must believe that what you say is true and that you are on the right side. One overstated fact can cost the credibility of the whole argument.',
+        'Demeanour: people gather most information through their eyes; how you stand, move and look is part of the argument.',
+        'Eye contact: keep it with the judge while arguing.',
+        'Voice modulation: modulate to emphasise the points that matter. Be very careful about raising your voice; use anger strategically, rarely, and always under control.',
+        'Confidence and precision: a confident professional presents better, and precise communication makes the bench listen.',
+        'Psychology: understand the judge’s approach, since the task is to make him prefer your version of the truth.',
+        'Likeability: be at least more likeable than your opponent. Turning an unfamiliar bench into listeners sympathetic to you is a real service to the client.',
+        'Listening: listen to the bench and answer its questions; well-judged humour can rescue a difficult moment.',
+        'Knowledge and preparation: these come before every other skill.',
+        'Order sheet: the court master keeps an order sheet recording every order passed. Track it and obtain copies where the rules allow, since it records directions, adjournments and undertakings.'
+      ] },
+      { type: 'example', text: 'Midway through argument, the presiding member asks a question that goes to the weakest point in the case. The poor response is to say “I will come to that” and carry on. The better response is to answer it directly and honestly, concede what must be conceded, and show why the case still succeeds. A judge’s question is a window into what is troubling him.' }
+    ]
+  },
+  {
+    id: 'drafting-11-t12', title: 'Preliminary submissions, merits and closing arguments',
+    key: 'Preliminary submissions put forward suppressed facts and threshold legal objections such as limitation, with law and authority; arguments on merits tie the pleadings to the oral and documentary evidence and expose the opponent’s gaps and contradictions; closing arguments tell the tribunal exactly what it should decide, and can turn a doubtful case; note every point, carry copies of the Act and cases, know the client’s aim and acceptable alternatives, and keep a hearings diary.',
+    body: [
+      { type: 'h', text: 'Preliminary submissions' },
+      { type: 'p', text: 'Preliminary submissions are confined mainly to the true facts on the issue that the other side has suppressed or not disclosed, and to the provisions of law and legal objections that show the opponent’s relief cannot be granted, or that the client’s relief should ordinarily be allowed. The authorised representative must master the provisions and their judicial interpretation first, so that the submissions are accepted. A claim evidently barred by limitation is objected to here, supported by the law and case law.' },
+      { type: 'h', text: 'Arguments on merits' },
+      { type: 'p', text: 'Arguments on the facts pleaded are arguments on merits. Point out the pleadings and the oral and documentary evidence supporting them, and every contradiction between the opponent’s pleadings and his evidence. Where an agreement or contract of service is pleaded with no evidence of it on record, say that the opponent has failed to prove it exists or was executed. Where service of a prior notice is alleged but no postal or courier receipt is on record, say that service is not proved. Highlight the facts and contradictions brought out in cross-examination.' },
+      { type: 'h', text: 'Closing argument' },
+      { type: 'p', text: 'The closing argument is a vital stage of the hearing. The professional sets out before the tribunal exactly what he wants it to decide. Where the members have doubts, an effective close can turn the case, so it needs extra care and preparation. It should be short, structured around the issues, and end with the precise relief sought.' },
+      { type: 'h', text: 'Other important points' },
+      { type: 'list', items: [
+        'Note every important point and make sure all are covered at the hearing. Notes of the other side’s arguments help in reply.',
+        'Keep enough copies of the material the tribunal should rely on: the Act, the cases, reference books.',
+        'Understand why the client has brought the case, and act on that intention so far as possible.',
+        'Take the client’s instructions on every relief he would accept.',
+        'Keep a record of every hearing and a diary so that no hearing is missed.'
+      ] },
+      { type: 'example', text: 'Closing an appeal against a SEBI penalty: “To sum up, Sir: first, the show cause notice did not allege the disclosure lapse on which the order rests; second, the trading window was closed on the dates in question, as the circular at page 214 shows; third, even on SEBI’s own case the penalty ignores the factors in section 15J. We pray that the order be set aside, or in the alternative that the penalty be reduced to the minimum.”' }
+    ]
+  },
+  {
+    id: 'drafting-11-t13', title: 'Before entering appearance: legal pleas, evidence and adverse inference',
+    key: 'Before appearing, take clear legal pleas under “preliminary submissions” (unregistered compulsorily registrable document, no cause of action, no locus, res judicata, estoppel, statutory bar, jurisdiction, limitation, prematurity), prepare the affidavit in evidence within the pleadings, remember that a party withholding its best evidence invites an adverse inference, bring expert evidence on technical issues, confirm the forum’s jurisdiction and have a plan.',
+    body: [
+      { type: 'h', text: 'Legal pleas and written submissions' },
+      { type: 'p', text: 'Legal pleas are taken under the heading “Preliminary submissions/objections” and must be clear and directly applicable to the issues. Where a claim rests on an unregistered agreement that section 17 of the Registration Act, 1908 requires to be registered, plead that it cannot be received in evidence of the transaction (section 49). Take every objection that goes to the root of the dispute: no maintainability for want of statutory notice; no cause of action; no right to sue; res judicata; waiver, estoppel or acquiescence; bar of a special enactment; lack of jurisdiction; limitation; prematurity. Some are special defences: a defendant may admit a contract but avoid it by pleading performance, fraud, release or limitation.' },
+      { type: 'h', text: 'Affidavit in evidence' },
+      { type: 'p', text: 'The rules are those in the Pleadings chapter: evidence must stay within the pleadings (Habib Khan v. Valasula Devi, AIR 1997 AP 52); the deponent should be the person who handled the transaction; facts are proved with documents and law is not restated; experts depose by affidavit on technical issues; documents are produced in original. The burden-of-proof provisions the module cites (sections 101–111 of the Indian Evidence Act, 1872) are now in sections 104–114 of the Bharatiya Sakshya Adhiniyam, 2023, in force from 1 July 2024.' },
+      { type: 'h', text: 'Rule of adverse inference' },
+      { type: 'p', text: 'No evidence is needed of matters formally admitted: in civil cases, by the pleadings, by answers to interrogatories, by agreement or otherwise; in criminal cases, documents whose genuineness is not disputed may be read without formal proof (section 294 of the CrPC, now section 330 of the Bharatiya Nagarik Suraksha Sanhita, 2023).' },
+      { type: 'p', text: 'A party in possession of the best evidence on an issue must produce it. If it does not, the court is justified in drawing an adverse inference against it, that the evidence, if produced, would have been unfavourable to it. This is illustration (g) to section 114 of the Evidence Act, now section 119 of the Sakshya Adhiniyam.' },
+      { type: 'caselaw', text: 'Shefali Bhargava v. Indraprastha Apollo Hospital, 2003 NCJ 787 (NC): a party in possession of the best evidence on the issue who fails to produce it invites an adverse inference.', ref: 'cl-01' },
+      { type: 'p', text: 'Equally, where the issue is complex or technical (engineering, medicine, technology, science), a party should produce expert evidence. The court cannot make itself an expert body and contradict a claim on record unless there is a contrary expert opinion or a recognised publication or treatise on which it can rely.' },
+      { type: 'caselaw', text: 'Dr. Harkanwaljit Singh Saini v. Gurbax Singh, 2003 NCJ 800 (NC): on a technical issue, the forum cannot contradict the claim on record without expert evidence or an acclaimed treatise to the contrary.', ref: 'cl-02' },
+      { type: 'h', text: 'Jurisdiction and planning' },
+      { type: 'p', text: 'A case filed without understanding the forum’s jurisdiction wastes the time of the professional, the client and the tribunal, and makes the professional look ill-informed, which can cost future work. Confirm the jurisdiction (statutory, territorial and pecuniary) before filing. Then prepare an outline plan of how the case will be taken forward, and work to it.' },
+      { type: 'casestudy', text: 'A company secretary preparing a client’s case for a CCI hearing realises the client is withholding internal e-mails that the Director General has asked for. Advising him on adverse inference changes the strategy.', ref: 'cs-01' }
+    ]
+  },
+  {
+    id: 'drafting-11-t14', title: 'Dress code and the ICSI attire guidelines, 2020',
+    key: 'Appearance shapes how professionalism, intelligence and credibility are judged; the ICSI prescribes a navy blue suit or blazer with white shirt and ICSI tie for men, and a navy suit, or a sober saree or dress with a navy blazer, for women, before judicial and quasi-judicial bodies, and its 2020 Guidelines list restricted items (revealing clothes, jeans, T-shirts, caps, masks, sports shoes, gaudy accessories, earphones) and exceptions (sober turbans and head gear, hearing aids, trimmed beards).',
+    body: [
+      { type: 'p', text: 'In professional life, appearance counts. How one looks, talks, acts and works decides whether one is seen as a professional or an amateur. On entering a room, people form perceptions within seconds, before a word is spoken: of professionalism, sophistication, intelligence and credibility. These perceptions influence strangers, peers and superiors, and can affect promotions too.' },
+      { type: 'p', text: 'A dress code is a set of rules for a combination of clothing. Outside the legal profession, business dress codes have relaxed in recent decades and vary by company and role. But dressing for work is about projecting a competent, professional image; those who neglect it are often not taken seriously.' },
+      { type: 'h', text: 'ICSI guidelines for professional dress' },
+      { type: 'p', text: 'To enhance the visibility and brand of the profession and to ensure uniformity, the Council of the ICSI has prescribed the dress for members appearing before judicial and quasi-judicial bodies and tribunals:' },
+      { type: 'list', items: [
+        'Male members: a navy blue suit and white shirt with a tie (preferably the ICSI tie), or a navy blue buttoned-up coat over trousers, or a navy blue safari suit.',
+        'Female members: a saree or other dress of sober colour with a navy blue jacket.',
+        'Members in employment may wear the uniform their employer specifies for all employees, or, if allowed, the professional dress.',
+        'Practising company secretaries must follow any dress code the tribunal or body prescribes, or the attire in the ICSI (Guidelines for Attire and Conduct of Company Secretaries), 2020.'
+      ] },
+      { type: 'h', text: 'The 2020 Guidelines' },
+      { type: 'p', text: 'Their preamble notes that the right to appear before quasi-judicial bodies is a privilege coupled with conditions, one of which is to dress appropriately and maintain decorum. A company secretary appearing for a client stands there as an officer of the court, bound to support its authority and dignity. The Guidelines aim to set rules of etiquette before courts and bodies such as the NCLT, NCLAT, SEBI and CCI, ensure respect for authority and the profession’s dignity, prevent contemptuous behaviour, identify unsuitable attire, and build the profession’s image. They apply to every company secretary appearing before a statutory body, court, tribunal or quasi-judicial body for an employer or client.' },
+      { type: 'list', items: [
+        'Men: navy blue suit (coat and trousers), preferably with the CS logo or insignia, or a navy blue blazer over sober trousers with insignia; ICSI tie; white full-sleeve shirt; formal shoes.',
+        'Women: navy blue corporate suit (coat and trousers), preferably with the CS logo or insignia, or a saree or other dress of sober colour with a navy blue blazer bearing the CS logo; sober footwear such as shoes, bellies or wedges.'
+      ] },
+      { type: 'h', text: 'Restricted items' },
+      { type: 'list', items: [
+        'Clothes that are too revealing or ill-fitting; unpolished shoes; shorts or skirts.',
+        'Scarves, caps, hats and helmets; hand gloves; face masks and veils.',
+        'Sports shoes, slippers and sandals; singlets, T-shirts and jeans; casual or traditional wear.',
+        'Gaudy accessories; medallions, except where the professional has a constitutional right to wear them.',
+        'Medical equipment that would force the judge to grant a continuance or otherwise influence him prejudicially.',
+        'Earphones, headphones and other electronic communication equipment.',
+        'Brightly coloured attire that disrupts or detracts from the solemnity of the proceedings; jewellery or watches meant to attract attention.'
+      ] },
+      { type: 'h', text: 'Exceptions' },
+      { type: 'list', items: [
+        'Turbans worn for religious, cosmetic or other legitimate reasons, in sober colours.',
+        'Head gear consistent with community standards and the professional attire.',
+        'Hearing aids.',
+        'Male members are to be clean shaven, except where a properly trimmed beard is worn as self-expression or a religious or cultural symbol.'
+      ] }
+    ]
+  }
+];
+LEARN.drafting['drafting-11'].cases = {
+  'cl-01': { title: 'Shefali Bhargava v. Indraprastha Apollo Hospital', citation: '2003 NCJ 787 (NC)', text: 'The matter was a consumer complaint before the National Consumer Disputes Redressal Commission in which the evidence on the central issue lay with one of the parties.\n\nThe Commission held that it is incumbent on a party in possession of the best evidence on the issue involved to produce it. If that party fails to do so, an adverse inference is liable to be drawn against it, and the forum is justified in drawing that inference.\n\nPrinciple: withholding the best evidence invites the presumption that it would have been unfavourable (illustration (g) to section 114 of the Evidence Act, now section 119 of the Bharatiya Sakshya Adhiniyam, 2023).\n\nAdvocacy lesson: before a hearing, list the documents the forum will expect your client to have, such as records, registers and correspondence, and produce them. If the opponent holds the key documents, call for them and, if they are not produced, ask the forum to draw the inference.' },
+  'cl-02': { title: 'Dr. Harkanwaljit Singh Saini v. Gurbax Singh', citation: '2003 NCJ 800 (NC)', text: 'The matter, before the National Consumer Disputes Redressal Commission, turned on a technical question that called for professional expertise.\n\nThe Commission held that where the issue is complex or technical, as with engineering, medicine, technology or science, the party must produce the evidence of an expert. The forum cannot constitute itself an expert body and contradict a proposition on record unless there is something to the contrary on record, such as an expert opinion, or a significantly acclaimed publication or treatise on which reliance can be placed.\n\nPrinciple: technical issues are proved by expert evidence; a forum will not substitute its own view for an expert’s.\n\nAdvocacy lesson: on a technical issue, file the expert’s affidavit with his qualifications and the basis of his opinion, and be ready for him to face cross-examination. Rebut the other side’s expert with your own expert or a recognised treatise, not with argument alone.' },
+  'cs-01': { title: 'The withheld e-mails', citation: 'Case study', text: 'A company is under investigation by the Director General of the Competition Commission of India for alleged price coordination with two competitors. The DG has asked for internal e-mails of the sales head for a six-month period. The managing director tells the company’s practising company secretary, who will represent it, that the e-mails “are not helpful” and asks him to say they could not be located.\n\nThe company secretary’s duties pull in one direction. To the forum, he may not make a statement he knows to be false, and he must restrain the client from unfair practices, refusing to act if the client persists. To the client, his duty is frank, independent advice. He therefore explains three things. First, a party that withholds the best evidence invites an adverse inference: the Commission may presume the e-mails would have shown coordination. Second, non-furnishing of information sought by the DG is separately punishable under section 43 of the Competition Act. Third, if the e-mails contain innocent explanations for the pricing, they may help the case if produced with context.\n\nThe company produces the e-mails with an explanatory note and an expert economist’s report showing that the price changes followed input costs. The professional’s credibility before the Commission, and the company’s, remains intact.\n\nLesson: advocacy is persuasion within the bounds of candour. Advising the client about adverse inference is often the most valuable advice the professional gives.' }
+};
+
+/* ───────────── Chapter 12 · Applications, Petitions and Appeals under Companies Act, 2013 ───────────── */
+LEARN.drafting['drafting-12'] = [
+  {
+    id: 'drafting-12-t01', title: 'NCLT and NCLAT: one forum for company matters',
+    key: 'The NCLT and NCLAT were constituted from 1 June 2016 and took over the work of the Company Law Board, the BIFR and the High Courts’ company jurisdiction; the NCLT may pass any order it thinks fit after hearing the parties (s.420) and may rectify an apparent mistake within two years of its order.',
+    body: [
+      { type: 'p', text: 'The Ministry of Corporate Affairs notified the constitution of the National Company Law Tribunal (NCLT) and the National Company Law Appellate Tribunal (NCLAT) with effect from 1 June 2016. The idea goes back to the Eradi Committee: instead of spreading company disputes across the Company Law Board, the Board for Industrial and Financial Reconstruction (BIFR) and the company benches of the High Courts, one specialised forum would hear them all. The multiplicity of forums, and the delay that came with it, was to end.' },
+      { type: 'p', text: 'Today the NCLT hears, among other matters, appeals against refusal to register transfers of securities (s.58), rectification of the register of members (s.59), directions to call meetings (ss.97, 98), schemes of compromise, arrangement and amalgamation (ss.230–232), oppression and mismanagement (ss.241–242), class actions (s.245), compounding of offences above the Regional Director’s limit (s.441) and winding up under the Companies Act (s.271). It is also the Adjudicating Authority for companies under the Insolvency and Bankruptcy Code, 2016.' },
+      { type: 'p', text: 'Appeals from the NCLT lie to the NCLAT (s.421), and from the NCLAT to the Supreme Court on a question of law (s.423). The NCLAT sits at New Delhi, with a bench at Chennai.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '420', name: 'Orders of Tribunal', text: '(1) The Tribunal may, after giving the parties to any proceeding before it, a reasonable opportunity of being heard, pass such orders thereon as it thinks fit. (2) The Tribunal may, at any time within two years from the date of the order, with a view to rectifying any mistake apparent from the record, amend any order passed by it, and shall make such amendment if the mistake is brought to its notice by the parties. (3) The Tribunal shall send a copy of every order passed under this section to all the parties concerned.' },
+      { type: 'p', text: 'The powers are wide: there is no closed list of reliefs the NCLT may grant, so long as the parties have been heard. That makes the drafting of the prayer important. The Tribunal grants what is asked for and justified, and a petition that asks for the wrong relief, or for reliefs that do not follow from one cause of action, makes the bench’s task harder.' },
+      { type: 'h', text: 'Who may appear' },
+      { type: 'p', text: 'Under section 432, a party may appear before the NCLT or NCLAT in person or through one or more chartered accountants, company secretaries, cost accountants, legal practitioners or any other person. A company secretary in practice therefore drafts, files and argues petitions in his own name, filing a memorandum of appearance instead of a vakalatnama.' },
+      { type: 'p', text: 'One change since the module’s older material: winding up of a company because it cannot pay its debts is no longer a Companies Act petition. That ground (s.271(a)) was omitted by the Insolvency and Bankruptcy Code, 2016; a creditor or the company itself now goes to the NCLT under the Code. The Companies Act winding-up petition survives for the other grounds in section 271.' },
+      { type: 'example', text: 'A shareholder whose transfer has been refused, a minority group complaining of oppression and a company seeking sanction for a merger all go to the same NCLT bench having territorial jurisdiction over the registered office. Before 2016 the first two would have gone to the Company Law Board and the third to the High Court.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t02', title: 'Presenting a petition: format, copies, caveat and scrutiny',
+    key: 'A petition is presented in triplicate with an index and proof of service on the other side (rr.20–24), signed and verified by the party with the representative’s name at the foot (r.26), with English translations of other-language documents (r.27); a caveat in NCLT-3C lasts 90 days (r.25), and defects found on scrutiny must be cured within 7 days (r.28).',
+    body: [
+      { type: 'p', text: 'The National Company Law Tribunal Rules, 2016 govern how a matter reaches the bench. The professional who files must get the form right, because a petition returned on scrutiny loses days, and in a limitation-bound appeal those days may be decisive.' },
+      { type: 'list', items: [
+        'Format (r.20): every petition, application or appeal is in English (or with an English translation), fairly typed on one side of standard paper with proper margins, paginated, indexed and stitched in paper-book form; paragraphs are numbered, each containing as nearly as possible a separate fact or allegation.',
+        'Address for service (r.21): the petition states the address at which notices and processes may be served on the petitioner.',
+        'Initialling (r.22): every correction or alteration is initialled by the party or his authorised representative.',
+        'Presentation (r.23): the petition is presented in triplicate, with fee, at the filing counter, accompanied by an index and with proof that a copy has been served on the opposite party. Under r.23A, a joint petition may be filed where more than one person is entitled to relief on the same cause of action.',
+        'Copies (r.24): three authenticated copies for the Tribunal and one copy delivered to each opposite party.',
+        'Caveat (r.25): any person expecting a petition may lodge a caveat in triplicate in Form NCLT-3C after serving a copy on the expected petitioner; it remains valid for ninety days. The Tribunal may still pass urgent interim orders.',
+        'Endorsement and verification (r.26): the name and signature of the authorised representative appear at the foot, and the party signs and verifies the petition.',
+        'Translation (r.27): a document in any other language is filed with an English copy agreed by both sides, certified by the authorised representative or prepared by an approved translator. A matter is not set down for hearing until all relied-on documents are in English.',
+        'Scrutiny (r.28): the filing counter date-stamps the papers and assigns a diary number. If the papers are defective they are returned, and if the defects are not cured within seven days the matter goes before the Registrar.'
+      ] },
+      { type: 'p', text: 'The Registrar may refuse to register a petition that remains defective. A party aggrieved by the Registrar’s order may appeal within fifteen days to the President (at the Principal Bench) or to the Member designated by him, whose decision is final.' },
+      { type: 'p', text: 'Rule 29 provides for registration of a petition found in order; rule 30 for the records kept; and rule 31 requires that a petition by an association be accompanied by a true copy of the resolution of the association authorising the person who signs and verifies it.' },
+      { type: 'h', text: 'Inherent powers' },
+      { type: 'p', text: 'Nothing in the rules limits the Tribunal’s inherent powers to make orders necessary for the ends of justice or to prevent abuse of its process (r.11). It may also exempt a party from a rule (r.14) and extend time fixed by the rules or by its orders (r.15). These rules are the professional’s fallback when a procedural slip needs to be cured.' },
+      { type: 'draft', title: 'Caveat petition', lines: [
+        "^FORM NO. NCLT-3C",
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{BENCH}} BENCH",
+        "^CAVEAT PETITION No. {{number}} of {{year}}",
+        "^IN THE MATTER OF {{name of the company}}",
+        "{{Name and address of the caveator}}",
+        ">… Caveator",
+        "^Versus",
+        "{{Name and address of the expected petitioner}}",
+        ">… Expected Petitioner",
+        "1. [[The caveator has reason to believe that the expected petitioner is likely to file a petition before this Hon’ble Tribunal under section {{section}} of the Companies Act, 2013 against the caveator in relation to {{subject matter}}.]]",
+        "2. [[The caveator prays that no order be passed in any such petition without notice to the caveator and without hearing him.]]",
+        "3. A copy of this caveat has been served on the expected petitioner by registered post on {{date}}; the postal receipt is annexed.",
+        "4. Address for service of the caveator: {{address, e-mail and telephone}}.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Caveator / Authorised representative}}"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-12-t03', title: 'General procedure: forms, notice, advertisement and evidence',
+    key: 'Every petition is in Form NCLT-1 with notice of admission in NCLT-2 (interlocutory applications with NCLT-3), headed as in NCLT-4, verified by affidavit in NCLT-6; notice to the respondent goes in NCLT-5; where required the petition is advertised in NCLT-3A at least 14 days before the hearing, and evidence is given by affidavit in NCLT-7.',
+    body: [
+      { type: 'regulation', act: 'NCLT Rules, 2016', sec: 'Rule 34', name: 'General procedure', text: '(1) In a situation not provided for in these rules, the Tribunal may, for reasons to be recorded in writing, determine the procedure in a particular case in accordance with the principles of natural justice. (2) The general heading in all proceedings before the Tribunal, in all advertisements and notices shall be in Form No. NCLT.4. (3) Every petition or application or reference shall be filed in Form No. NCLT.1 with attachments thereto accompanied by Form No. NCLT.2 and, in case of an interlocutory application, in Form No. NCLT.1 along with Form No. NCLT.3. (4) Every petition or application including interlocutory application shall be verified by an affidavit in Form No. NCLT.6. Notice to be issued by the Tribunal to the opposite party shall be in Form NCLT.5.' },
+      { type: 'p', text: 'Form NCLT-1 sets the skeleton every petition follows: particulars of the parties (with the capacity in which each sues, such as shareholder or depositor); a declaration that the matter is within the Bench’s jurisdiction; a declaration on limitation; the facts in chronological order, one issue to a paragraph; the reliefs sought with their grounds and the legal provisions relied on; and particulars of the fee paid.' },
+      { type: 'h', text: 'Advertisement (r.35)' },
+      { type: 'p', text: 'Where the Act or the Tribunal requires it, the petition is advertised in Form NCLT-3A at least fourteen days before the date of hearing, at least once in a vernacular newspaper in the principal language of the district of the registered office and once in an English newspaper circulating there. The advertisement states the date of presentation, the petitioner and his representative, the nature of the petition, the date of hearing, and that anyone wishing to support or oppose must give notice so as to reach the petitioner at least two days before the hearing. A company also places the advertisement on its website. An affidavit proving advertisement and service is filed at least three days before the hearing. Non-compliance may lead to dismissal, and the Tribunal may dispense with advertisement on application.' },
+      { type: 'h', text: 'Notice and reply (rr.37, 41–43)' },
+      { type: 'p', text: 'The Tribunal issues notice to the respondent in Form NCLT-5 with a copy of the petition and documents. If the respondent does not appear, the Tribunal, after a reasonable opportunity, may proceed ex parte. A person whose interest is affected may file a reply with an affidavit and documents, serving copies in advance on the petitioner (and, where relevant, the Registrar of Companies and the Regional Director). The petitioner may file a rejoinder with leave where the reply raises new facts, and the Tribunal may allow further evidence, including forensic examination of records.' },
+      { type: 'h', text: 'Evidence (rr.38A, 39, 40)' },
+      { type: 'list', items: [
+        'A petition must rest on a single cause of action; it may seek more than one relief only if the reliefs are consequential to one another (r.38A).',
+        'The Tribunal may direct evidence by affidavit, in Form NCLT-7 (r.39).',
+        'Additional evidence is allowed only with leave, for reasons recorded (r.40).',
+        'After the reply, no further pleadings are filed without leave (r.55).'
+      ] },
+      { type: 'draft', title: 'Advertisement of petition', lines: [
+        "^FORM NO. NCLT-3A",
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{BENCH}} BENCH",
+        "^Company Petition No. {{number}} of {{year}}",
+        "^IN THE MATTER OF THE COMPANIES ACT, 2013, SECTION {{section}}",
+        "^AND IN THE MATTER OF {{name of the company}}",
+        "Notice is hereby given that a petition under section {{section}} of the Companies Act, 2013 was presented by {{name of petitioner}} on {{date}} [[seeking {{nature and substance of the petition}}]], and that the petition is fixed for hearing before the {{BENCH}} Bench of the Tribunal on {{date}}.",
+        "[[Any person desirous of supporting or opposing the petition should send to the petitioner’s authorised representative a notice of his intention, signed by him or his authorised representative, with his name and address, so as to reach the authorised representative not later than two days before the date fixed for hearing.]] Where he seeks to oppose, the grounds of opposition or a copy of his affidavit shall be furnished with the notice.",
+        "A copy of the petition will be furnished by the undersigned to any person requiring it on payment of the prescribed charges.",
+        "Date: {{date}}",
+        ">{{Name of authorised representative}}",
+        ">{{Address, e-mail and telephone}}"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-12-t04', title: 'Hearing, appearance and default',
+    key: 'A party appears in person or through an authorised representative filing a vakalatnama or a memorandum of appearance in Form NCLT-12 (r.45); a petition dismissed for the petitioner’s absence may be restored on application within 30 days showing sufficient cause (r.48), an absent respondent may be proceeded against ex parte (r.49), and legal representatives must be substituted within 90 days of a death (r.53).',
+    body: [
+      { type: 'p', text: 'On the date of hearing the Tribunal hears the petitioner, then the respondents, and the petitioner in reply. It may hear the matter on a later date, and may allow withdrawal of a petition with or without liberty to file afresh (r.44). Proceedings may not be photographed or recorded.' },
+      { type: 'h', text: 'Appearance (r.45)' },
+      { type: 'p', text: 'A legal practitioner files a vakalatnama. A chartered accountant, company secretary or cost accountant appearing for a party files a memorandum of appearance in Form NCLT-12, with a copy of the board resolution or authorisation of the client. Where a party is represented by more than one professional, each files his own authorisation.' },
+      { type: 'h', text: 'Default and ex parte orders' },
+      { type: 'list', items: [
+        'Petitioner absent (r.48): the Tribunal may dismiss the petition for default or decide it on merits. If it is dismissed for default, the petitioner may apply within thirty days of dismissal; if he shows sufficient cause for non-appearance, the Tribunal restores the petition. A matter decided on merits is not reopened this way.',
+        'Respondent absent (r.49): the Tribunal may hear and decide the petition ex parte. The respondent may apply within thirty days of receiving a copy of the order to set it aside, showing that notice was not duly served or that he was prevented by sufficient cause from appearing.',
+        'Death of a party (r.53): the legal representatives are brought on record on an application made within ninety days of the death; otherwise the proceeding abates as against that party.',
+        'Execution (r.56): an order of the Tribunal is executed on an application in Form NCLT-8.',
+        'Non-compliance (r.58): where a party fails to comply with an order or direction, the Tribunal may order costs, strike out pleadings or pass such orders as it thinks fit.',
+        'Amicus curiae (r.61): the Tribunal may appoint an amicus to assist it.',
+        'Certified copies (r.50): a party may obtain certified copies of orders on payment of the fee; free copies go to the parties.'
+      ] },
+      { type: 'draft', title: 'Memorandum of appearance', lines: [
+        "^FORM NO. NCLT-12",
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{BENCH}} BENCH",
+        "^Company Petition No. {{number}} of {{year}}",
+        "{{Petitioner}}",
+        ">… Petitioner",
+        "^Versus",
+        "{{Respondents}}",
+        ">… Respondents",
+        "^MEMORANDUM OF APPEARANCE",
+        "Sir,",
+        "[[I, {{name}}, a Company Secretary in practice holding Certificate of Practice No. {{number}} issued by the Institute of Company Secretaries of India, have been authorised by {{name of client}}, the {{Petitioner / Respondent No.}} in the above matter, by a resolution of its Board of Directors dated {{date}}, to appear, plead and act on its behalf before this Hon’ble Tribunal.]]",
+        "[[I hereby enter appearance for the said {{Petitioner / Respondent}} and undertake to be present at every hearing.]] A certified copy of the board resolution and my written consent are annexed.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Name}}",
+        ">Company Secretary in Practice",
+        ">Membership No. {{number}} · CP No. {{number}}",
+        ">{{Address, e-mail and telephone}}",
+        "Accepted",
+        "{{Authorised signatory of the client}}"
+      ] },
+      { type: 'example', text: 'A petition under section 241 is listed for hearing, and the petitioner’s company secretary is held up in another bench. The petition is dismissed for default. Within thirty days he files an application with an affidavit and the cause list of the other bench showing he was arguing there. The Tribunal, satisfied of sufficient cause, restores the petition.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t05', title: 'Appearing before the NCLT: do’s and don’ts',
+    key: 'Prepare thoroughly, carry complete paper-books and extra copies, be in dress code, address the bench politely but firmly and with confidence; never misstate a fact, never interrupt the bench or the other side, never use insulting language, never promise the client an outcome, and seek time rather than guess when a fact is not known.',
+    body: [
+      { type: 'p', text: 'The NCLT is a court in all but name, and practising company secretaries appear there regularly. The module distils the habits that win the bench’s confidence.' },
+      { type: 'h', text: 'Do’s' },
+      { type: 'list', items: [
+        'Read the petition, reply and rejoinder in full before the hearing, and know the documents by page number.',
+        'Prepare a short note of arguments and a list of dates, and hand copies to the bench and the other side.',
+        'Carry copies of the judgments you rely on, flagged at the relevant paragraphs, for the bench and the opponent.',
+        'Reach the court before the matter is called and inform the court master of your appearance.',
+        'Stand when the bench addresses you, and begin with the order challenged or the relief sought before the facts.',
+        'Keep a draft of the minutes of order or the relief sought ready, for the convenience of the bench while it writes the order.',
+        'Be polite and soft but firm and confident. Never give the impression you are unsure of the law or the facts.'
+      ] },
+      { type: 'h', text: 'Don’ts' },
+      { type: 'list', items: [
+        'Do not state anything you are not sure of. If a fact is not known, tell the bench so and seek time to take instructions from the client.',
+        'Do not forget papers, materials and documents.',
+        'Do not appear without the prescribed dress.',
+        'Do not speak in a language other than the official language of the Tribunal.',
+        'Do not speak while a Member or the other side is speaking.',
+        'Never use words derogatory or insulting to anyone.',
+        'Even if you know a point better, do not give the bench the impression that you are superior.',
+        'Do not look to the client’s pocket or to your own benefit in how you conduct the case.',
+        'Never promise the client an outcome.'
+      ] },
+      { type: 'example', text: 'During arguments a Member asks whether the company had sent notice of refusal within thirty days. The company secretary for the company is not sure. Instead of guessing, he says: “Sir, I do not have the dispatch record before me. I seek ten minutes to take instructions, or leave to file it by affidavit.” The bench grants leave. A wrong answer would have cost far more than the request for time.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t06', title: 'Appeal against refusal to register a transfer (s.58)',
+    key: 'A private company must send notice of refusal with reasons within 30 days of receiving the transfer; the transferee may appeal to the NCLT within 30 days of the notice, or 60 days of delivery if no notice came; for a public company refusing without sufficient cause, the appeal lies within 60 days of refusal, or 90 days of delivery if no intimation came; the NCLT may order registration within 10 days or rectification with damages.',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '58', name: 'Refusal of registration and appeal against refusal', text: '(1) If a private company limited by shares refuses, whether in pursuance of any power of the company under its articles or otherwise, to register the transfer of, or the transmission by operation of law of the right to, any securities or interest of a member in the company, it shall within a period of thirty days from the date on which the instrument of transfer, or the intimation of such transmission, as the case may be, was delivered to the company, send notice of the refusal to the transferor and the transferee or to the person giving intimation of such transmission, as the case may be, giving reasons for such refusal. (2) Without prejudice to sub-section (1), the securities or other interest of any member in a public company shall be freely transferable: Provided that any contract or arrangement between two or more persons in respect of transfer of securities shall be enforceable as a contract.' },
+      { type: 'p', text: 'A private company’s articles restrict transfer, so refusal is often within its power; the safeguard is that it must give reasons within thirty days. A public company’s securities are freely transferable, so it may refuse only for sufficient cause.' },
+      { type: 'h', text: 'Time limits for the appeal' },
+      { type: 'list', items: [
+        'Private company (s.58(3)): within thirty days of receipt of the notice of refusal, or, if no notice was sent, within sixty days of the date the instrument of transfer or intimation of transmission was delivered to the company.',
+        'Public company (s.58(4)): where it refuses without sufficient cause within thirty days of delivery, within sixty days of the refusal, or, where no intimation was received from the company, within ninety days of the delivery of the instrument or intimation.'
+      ] },
+      { type: 'p', text: 'Under section 58(5), the Tribunal may dismiss the appeal or direct that the transfer or transmission be registered, with which the company must comply within ten days of receiving the order, or direct rectification of the register under section 59 and payment of damages to any aggrieved party. A person who contravenes the order is punishable with imprisonment of one to three years and fine of one lakh to five lakh rupees (s.58(6)). Under rule 70(4), the Tribunal may also pass interim orders including injunction or stay, orders as to costs, and consequential orders about dividend, bonus or rights shares.' },
+      { type: 'h', text: 'What is “sufficient cause”?' },
+      { type: 'p', text: 'The Act does not list the grounds on which a public company may refuse. Under section 111A of the 1956 Act, the board could refuse “for sufficient cause”, and the Company Law Board held that the words should not be read narrowly. The company may check that formalities such as signatures and stamping are complete, and that the transfer would not breach the Companies Act, SEBI law or any other law. Drawing on the old sections 108A–108D, it may also consider the effect of the acquisition on management, the company’s existing legal and contractual obligations, and whether registration would put it in breach of a contract. What it may not do is act arbitrarily: it must justify the refusal if challenged.' },
+      { type: 'caselaw', text: 'Gujarat Machinery Manufacturers Ltd. v. Nile Ltd. (2001) 105 Com Cas 817 (CLB): “sufficient cause” for refusing a transfer is not to be read narrowly, but the company must justify its refusal.', ref: 'cl-01' },
+      { type: 'p', text: 'Since 1 April 2019, transfers of securities of listed companies (other than transmission and transposition) are effected only in dematerialised form, so physical transfer refusals now arise mainly in unlisted companies and in transmission cases.' },
+      { type: 'example', text: 'Ravi buys 2,000 shares of an unlisted public company from a retiring director and lodges the transfer deed on 3 March. The company neither registers the transfer nor writes to him. With no intimation of refusal, Ravi’s appeal lies to the NCLT within ninety days of 3 March. Had the company written on 20 March refusing the transfer, he would have had sixty days from 20 March.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t07', title: 'Filing the transfer or rectification petition (r.70)',
+    key: 'An appeal under s.58 or a petition under s.59 is filed in Form NCLT-1 on legal-size paper with prescribed margins, each page signed, annexures certified true copies, with the transfer correspondence, verifying affidavit in NCLT-6, fee, memorandum of appearance or vakalatnama in NCLT-12 and two extra copies, and a copy is served at once on the company.',
+    body: [
+      { type: 'p', text: 'Rule 70 of the NCLT Rules prescribes the format. The petition is on legal-size white or green paper, with margins of one and a half inches on the left and top and half an inch on the right and bottom. Each page is signed by the petitioner without rubber stamp, and the last page also with the rubber stamp, if any. Every annexure is certified a true copy.' },
+      { type: 'h', text: 'Documents where the company is the petitioner' },
+      { type: 'list', items: [
+        'Memorandum and articles of association.',
+        'Latest audited financial statements with the auditor’s and directors’ reports.',
+        'Authenticated extract of the register of members.',
+        'Board or committee resolution, where applicable.',
+        'Affidavit verifying the petition in Form NCLT-6, attested by a notary or oath commissioner.',
+        'Proof of payment of the fee.',
+        'Memorandum of appearance with board resolution, or vakalatnama, in Form NCLT-12.',
+        'Two extra copies of the petition (the affidavit is notarised only on the original).'
+      ] },
+      { type: 'h', text: 'Documents where any other person is the petitioner' },
+      { type: 'list', items: [
+        'Documentary evidence for the statements in the petition, including the petitioner’s letter lodging the transfer or transmission and the company’s letter of refusal.',
+        'Copies of the documents returned by the company.',
+        'Verifying affidavit, fee, appearance authorisation and two extra copies, as above.'
+      ] },
+      { type: 'p', text: 'The petition is page-numbered and indexed, with a memo of parties. Some benches, such as New Delhi, also ask for a list of dates and events of three or four pages at the top. A copy of the appeal is served on the company at its registered office immediately after filing.' },
+      { type: 'draft', title: 'Appeal against refusal to register transfer of shares', lines: [
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{BENCH}} BENCH",
+        "^Company Appeal No. {{number}} of {{year}}",
+        "^IN THE MATTER OF SECTION 58(4) OF THE COMPANIES ACT, 2013",
+        "^AND IN THE MATTER OF {{XYZ Limited}}",
+        "{{Name, father’s name, occupation and address of the transferee}}",
+        ">… Appellant",
+        "^Versus",
+        "{{XYZ Limited}}, a company incorporated under the Companies Act, {{year}}, having its registered office at {{address}}",
+        ">… Respondent",
+        "^APPEAL UNDER SECTION 58(4) OF THE COMPANIES ACT, 2013",
+        "1. Particulars of the appellant: as in the cause title. The appellant is the transferee of the shares described below. Address for service: {{address}}.",
+        "2. Jurisdiction: the registered office of the respondent is at {{place}}, within the jurisdiction of this Hon’ble Bench.",
+        "3. Limitation: [[the instrument of transfer was delivered to the respondent on {{date}}; no intimation of registration or refusal has been received; the appeal is filed within ninety days of delivery, as permitted by section 58(4).]]",
+        "4. Facts of the case:",
+        "~(a) The respondent is a public company whose shares are not listed on any stock exchange.",
+        "~(b) [[By an agreement dated {{date}}, {{transferor}} sold to the appellant {{number}} equity shares of ₹{{amount}} each, bearing distinctive numbers {{from}} to {{to}}, for a consideration of ₹{{amount}}, which has been paid in full.]]",
+        "~(c) [[On {{date}}, the appellant lodged with the respondent the duly stamped and executed instrument of transfer in Form SH-4 with the share certificates.]]",
+        "~(d) [[The respondent has neither registered the transfer nor communicated any refusal or reason. A reminder dated {{date}} has gone unanswered.]]",
+        "5. Grounds:",
+        "~(a) [[Under section 58(2) the shares of a public company are freely transferable; the respondent has shown no cause, let alone sufficient cause, for not registering the transfer.]]",
+        "~(b) [[The instrument is complete in all respects; the transfer breaches no law or contract.]]",
+        "6. The appellant has not filed any other proceeding on the same cause of action before any court, tribunal or authority.",
+        "7. Relief sought: the appellant prays that this Hon’ble Tribunal may be pleased to:",
+        "~(a) [[direct the respondent to register the transfer of the said {{number}} shares in the name of the appellant and to rectify its register of members accordingly, within ten days of the order;]]",
+        "~(b) [[direct the respondent to pay to the appellant the dividend declared on the said shares since {{date}};]]",
+        "~(c) award costs; and",
+        "~(d) pass such other orders as this Hon’ble Tribunal may deem fit.",
+        "8. Particulars of fee: ₹{{amount}} paid by {{mode}}, reference {{number}}, dated {{date}}.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Appellant}}",
+        ">Through {{authorised representative}}",
+        "^VERIFICATION",
+        "[[I, {{name}}, the appellant above named, verify that the contents of paragraphs 1 to 8 are true to my knowledge and belief and that nothing material has been concealed.]] Verified at {{place}} on {{date}}.",
+        ">{{Appellant}}"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-12-t08', title: 'Rectification of the register of members (s.59)',
+    key: 'If a name is entered in or omitted from the register without sufficient cause, or entry of a person becoming or ceasing to be a member is delayed, the aggrieved person, any member or the company itself may apply to the NCLT in Form NCLT-1 for rectification; no time limit is fixed, but the application should come within a reasonable time, and Article 137 of the Limitation Act (three years) is generally applied.',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '59', name: 'Rectification of register of members', text: '(1) If the name of any person is, without sufficient cause, entered in the register of members of a company, or after having been entered in the register, is, without sufficient cause, omitted therefrom, or if a default is made, or unnecessary delay takes place in entering in the register, the fact of any person having become or ceased to be a member, the person aggrieved, or any member of the company, or the company may appeal in such form as may be prescribed, to the Tribunal, or to a competent court outside India, specified by the Central Government by notification, in respect of foreign members or debenture holders residing outside India, for rectification of the register.' },
+      { type: 'p', text: 'Section 59 is wider than section 58 in two ways. First, it covers every wrong entry, omission or delay, not only refused transfers. Second, the right to apply belongs not only to the transferee but to any aggrieved person, any member, and the company itself. For foreign members and debenture holders residing outside India, the Central Government may notify competent courts abroad.' },
+      { type: 'p', text: 'The Tribunal may dismiss the appeal or direct rectification and payment of damages (s.59(2)), and the company must comply within ten days of receiving the order. Under rule 70(5), it may decide any question relating to the title of a party to have his name entered in or omitted from the register, and generally any question necessary or expedient to decide in connection with the rectification. This is why rectification proceedings often turn into a contest over title to shares.' },
+      { type: 'h', text: 'Limitation' },
+      { type: 'p', text: 'No time limit is fixed by section 59. Under section 111A of the 1956 Act, courts held that the aggrieved person must still approach the forum within a reasonable time. Since section 433 of the 2013 Act applies the Limitation Act to NCLT proceedings, Article 137 (three years from when the right to apply accrues) is generally applied, counted from the date of knowledge of the wrong entry. The module says “section 137”; the residuary provision is Article 137 of the Schedule to the Limitation Act.' },
+      { type: 'p', text: 'The procedure, format and documents are the same as for an appeal under section 58 (rule 70), including service on the company and, where directed, advertisement.' },
+      { type: 'example', text: 'A shareholder’s 5,000 shares are transmitted to a person claiming under a forged will, whose name is entered in the register. On learning of it, the legal heir applies under section 59 for deletion of that name and entry of his own. The NCLT, under rule 70(5), decides the question of title to the shares, and directs rectification and payment to the heir of the dividends wrongly paid out.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t09', title: 'Directions to call meetings (ss.97 and 98)',
+    key: 'If a company fails to hold its AGM, the NCLT may on any member’s application call it or direct it to be called (s.97); if it is impracticable to call or conduct any other meeting, the NCLT may order one on its own motion or on a director’s or voting member’s application (s.98); the company itself cannot apply under s.97, and an applicant whose membership is disputed lacks standing.',
+    body: [
+      { type: 'p', text: 'Section 97 deals with the annual general meeting. If a company defaults in holding its AGM under section 96, the Tribunal may, on the application of any member, call or direct the calling of the meeting, and give such ancillary directions as it thinks expedient, including a direction that one member present in person or by proxy shall be deemed to constitute a meeting. A meeting so held is deemed an AGM.' },
+      { type: 'p', text: 'Section 98 deals with every other general meeting. If for any reason it is impracticable to call or conduct a meeting of the company (other than an AGM) in the manner prescribed by the Act or the articles, the Tribunal may, on its own motion or on the application of any director or any member entitled to vote, order a meeting to be called, held and conducted as it thinks fit. Such a meeting is deemed duly called, held and conducted for all purposes.' },
+      { type: 'caselaw', text: 'Cannanore Whole Body CT Scan and Research Centre (P.) Ltd. v. Saibunnisa S.V. (1998) 93 Com Cas 99 (CLB): only a member, not the company, may seek a direction to hold the AGM; an application by the company is bad in law, since a company cannot seek a direction against itself.', ref: 'cl-02' },
+      { type: 'caselaw', text: 'M. Sampath v. AKMN Cylinders (P.) Ltd. (1998) 29 CLA 455 (CLB): an applicant whose membership the company disputes, by showing he has transferred all his shares, has no locus standi to apply.', ref: 'cl-03' },
+      { type: 'h', text: 'Procedure (r.74 and the general rules)' },
+      { type: 'list', items: [
+        'File before the Bench having territorial jurisdiction, in Form NCLT-1, with the heading in Form NCLT-4.',
+        'Follow the sequence: particulars of the applicant; jurisdiction; limitation; facts, explaining in detail why the AGM was not held; relief sought (a direction to call the AGM and such other directions as the Tribunal deems fit); and particulars of fee.',
+        'Annex the verifying affidavit in Form NCLT-6, proof of the fee of ₹1,000, the board resolution appointing the authorised representative (where the applicant is a body corporate), the last audited financial statements and the memorandum and articles.',
+        'Annex the vakalatnama or memorandum of appearance in Form NCLT-12.',
+        'Serve a copy on the Registrar of Companies on or before the date of hearing.'
+      ] },
+      { type: 'draft', title: 'Application for direction to call the annual general meeting', lines: [
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{BENCH}} BENCH",
+        "^Company Application No. {{number}} of {{year}}",
+        "^IN THE MATTER OF SECTION 97 OF THE COMPANIES ACT, 2013",
+        "^AND IN THE MATTER OF {{ABC Private Limited}}",
+        "{{Name and address of the member}}",
+        ">… Applicant",
+        "^Versus",
+        "{{ABC Private Limited}}, having its registered office at {{address}}",
+        ">… Respondent",
+        "1. The applicant is a member of the respondent company holding {{number}} equity shares of ₹10 each, entered in its register of members at folio {{number}}.",
+        "2. Jurisdiction: the registered office of the respondent is within the jurisdiction of this Hon’ble Bench.",
+        "3. Limitation: the default is continuing and the application is within time.",
+        "4. [[The respondent was required by section 96 of the Companies Act, 2013 to hold its annual general meeting for the financial year ended 31 March {{year}} on or before 30 September {{year}}. It has not done so, nor obtained any extension from the Registrar of Companies.]]",
+        "5. [[By letter dated {{date}}, the applicant requested the Board to convene the meeting. No reply has been received. The audited financial statements have not been laid before the members, and no dividend has been considered.]]",
+        "6. [[The failure deprives the members of their right to consider the accounts, to appoint the auditor and to elect directors retiring by rotation.]]",
+        "7. The applicant prays that this Hon’ble Tribunal may be pleased to:",
+        "~(a) [[call, or direct the respondent to call, the annual general meeting for the financial year {{year}} within {{30}} days, at such place and time as the Tribunal may direct;]]",
+        "~(b) [[direct that one member present in person or by proxy shall be deemed to constitute the meeting, if the quorum is not present;]]",
+        "~(c) [[appoint {{name}} as chairperson of the meeting to report the proceedings to the Tribunal;]] and",
+        "~(d) pass such other order as this Hon’ble Tribunal deems fit.",
+        "8. Fee of ₹1,000 paid by {{mode}}, reference {{number}}, dated {{date}}.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Applicant}}",
+        ">Through {{authorised representative}}"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-12-t10', title: 'Schemes of arrangement: the first application (s.230, rr.3–5)',
+    key: 'A company, creditor, member or liquidator applies under s.230(1) in Form NCLT-1 with notice of admission in NCLT-2, affidavit in NCLT-6 and the scheme with s.230(2) disclosures; companies in one scheme may apply jointly; the NCLT then gives directions on classes, meetings, chairperson, scrutinizer, quorum, voting, notice and advertisement (r.5).',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '230(1)', name: 'Power to compromise or make arrangements with creditors and members', text: 'Where a compromise or arrangement is proposed— (a) between a company and its creditors or any class of them; or (b) between a company and its members or any class of them, the Tribunal may, on the application of the company or of any creditor or member of the company, or in the case of a company which is being wound up, of the liquidator, appointed under this Act or under the Insolvency and Bankruptcy Code, 2016, as the case may be, order a meeting of the creditors or class of creditors, or of the members or class of members, as the case may be, to be called, held and conducted in such manner as the Tribunal directs.' },
+      { type: 'p', text: 'The Companies (Compromises, Arrangements and Amalgamations) Rules, 2016 lay down the procedure. Under rule 3, the first application is in Form NCLT-1 with a notice of admission in Form NCLT-2, an affidavit in Form NCLT-6, the scheme with the disclosures required by section 230(2) (including any material facts, a report on the effect of the scheme on key managerial personnel, directors, promoters, non-promoter members, creditors and employees, and, for a corporate debt restructuring, a creditors’ responsibility statement in Form CAA.1), and the fee. Where more than one company is involved, they may file a joint application. Where the company is not the applicant, notice of admission and the affidavit are served on it at least fourteen days before the hearing. The application must disclose the basis on which each class of members or creditors has been identified.' },
+      { type: 'h', text: 'Takeover offer by a 75% holder' },
+      { type: 'p', text: 'Under rule 3(5)–(6), a member who, with other members, holds at least three-fourths of the shares may apply for an arrangement under section 230(11) to acquire any part of the remaining shares. The application includes a registered valuer’s report (taking into account the highest price paid in the last twelve months and a fair price based on return on net worth, book value, earnings per share, price-earnings multiple and other customary parameters) and details of a separate bank account in which at least half of the total consideration has been deposited.' },
+      { type: 'h', text: 'Directions at the hearing (r.5)' },
+      { type: 'list', items: [
+        'Determining the classes of creditors or members whose meetings must be held, or dispensing with meetings under section 230(9) where creditors with 90% in value agree by affidavit.',
+        'Fixing the time and place of the meetings.',
+        'Appointing a chairperson and a scrutinizer and fixing their remuneration.',
+        'Fixing the quorum and procedure, including voting in person, by proxy, by postal ballot or electronically.',
+        'Determining the values of the creditors or members whose meetings are to be held.',
+        'Notice to be given of the meeting and the advertisement of it.',
+        'Notice to the regulators under section 230(5).',
+        'The time within which the chairperson must report the result to the Tribunal.'
+      ] },
+      { type: 'p', text: 'For listed companies, SEBI’s requirements run alongside: the draft scheme is filed with the stock exchanges for an observation letter under regulation 37 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 before it is filed with the NCLT.' },
+      { type: 'example', text: 'Two group companies propose to merge. They file one joint application before the NCLT bench having jurisdiction over both registered offices, annexing the scheme, the valuation report, the auditors’ certificates on accounting treatment and the list of creditors. The NCLT dispenses with the creditors’ meetings because 92% of creditors in value have consented by affidavit, and directs meetings of equity shareholders with e-voting and a retired judge as chairperson.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t11', title: 'Notice, meetings, report and sanction (rr.6–21)',
+    key: 'Notice of the meeting goes to each member or creditor with the scheme and explanatory statement at least one month before, and is advertised in Form CAA.2 at least 30 days before; regulators get notice in Form CAA.3 with 30 days to object; the scheme needs a majority in number holding three-fourths in value; the chairperson reports in CAA.4 within the time fixed, the company petitions for sanction in CAA.5 within 7 days of the report, and yearly compliance statements go to the Registrar in CAA.8.',
+    body: [
+      { type: 'p', text: 'Once the Tribunal gives directions, the company works through a fixed sequence. Each step has its own form, and the professional who drafts them must keep the dates straight, since the Tribunal checks compliance at the final hearing.' },
+      { type: 'list', items: [
+        'Notice (r.6): the notice of the meeting in Form CAA.2 is sent individually to each creditor or member by registered post, speed post, courier or e-mail at least one month before the meeting, with the scheme, the explanatory statement under section 230(3) and rule 6(3), and a proxy form.',
+        'Advertisement (r.7): the notice is advertised in Form CAA.2 in an English and a vernacular newspaper at least thirty days before the meeting, and placed on the company’s website.',
+        'Notice to authorities (r.8): notice in Form CAA.3, with the scheme and statement, goes to the Central Government (through the Regional Director), the Registrar, the income-tax authorities and, as applicable, the RBI, SEBI, the stock exchanges, the CCI and sectoral regulators. They may make representations within thirty days; silence is taken as no representation.',
+        'Voting: the scheme must be agreed by a majority of persons representing three-fourths in value of the creditors or members, or of each class, voting in person, by proxy or by postal ballot (s.230(6)). Objections may be made only by persons holding at least 10% of the shareholding or 5% of the outstanding debt (s.230(4)).',
+        'Chairperson’s report (r.14): the chairperson reports the result to the Tribunal in Form CAA.4 within the time fixed, or within three days of the meeting.',
+        'Petition for sanction (r.15): within seven days of the chairperson’s report, the company files a petition in Form CAA.5 for sanction of the scheme. The Tribunal fixes a date of hearing, which is advertised.',
+        'Sanction: the Tribunal may sanction the scheme only after the company’s auditor certifies that the accounting treatment conforms to the accounting standards (s.230(7) and s.232(3) proviso). The order is filed with the Registrar in Form INC-28 within thirty days.',
+        'Compliance statement (r.21): until the scheme is fully implemented, the company files with the Registrar every year a statement in Form CAA.8, certified by a chartered accountant, cost accountant or company secretary in practice, within 210 days from the end of each financial year.'
+      ] },
+      { type: 'h', text: 'What the sanction order provides (s.232(3))' },
+      { type: 'p', text: 'In a merger or amalgamation, the order provides for the transfer of the undertaking, property and liabilities of the transferor company to the transferee; the allotment of shares; the continuation of legal proceedings; dissolution of the transferor without winding up; provision for dissenters; transfer of employees; and the set-off of fees paid on authorised capital by the transferor against the fees payable by the transferee on its enhanced authorised capital.' },
+      { type: 'draft', title: 'Notice and advertisement of meeting', lines: [
+        "^FORM NO. CAA.2",
+        "^[Pursuant to section 230(3) and rules 6 and 7]",
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{BENCH}} BENCH",
+        "^Company Application No. {{number}} of {{year}}",
+        "{{Name of the company}}",
+        ">… Applicant",
+        "^NOTICE OF MEETING OF {{EQUITY SHAREHOLDERS}}",
+        "Notice is hereby given that by an order dated {{date}}, the {{BENCH}} Bench of the National Company Law Tribunal has directed a meeting of the {{equity shareholders}} of the applicant company [[to consider and, if thought fit, approve with or without modification, the scheme of amalgamation of {{transferor company}} with {{transferee company}} and their respective shareholders and creditors.]]",
+        "In pursuance of the said order, notice is further given that a meeting of the {{equity shareholders}} of the company will be held at {{venue}} on {{day, date}} at {{time}}, which the said {{equity shareholders}} are requested to attend.",
+        "[[Copies of the scheme and of the statement under section 230 can be obtained free of charge at the registered office of the company or at the office of its authorised representative {{name}} at {{address}}.]] Persons entitled to attend and vote at the meeting may vote in person or by proxy, provided that proxies in the prescribed form are deposited at the registered office not later than 48 hours before the meeting. Remote e-voting will be available from {{date}} to {{date}}.",
+        "The Tribunal has appointed {{name}}, and failing him {{name}}, as chairperson of the meeting. [[The scheme, if approved by the meeting, will be subject to the subsequent approval of the Tribunal.]]",
+        "Dated this {{day}} day of {{month}} {{year}}",
+        ">{{Name}}",
+        ">Chairperson appointed for the meeting"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-12-t12', title: 'Fast-track mergers and dissenting shareholders (ss.233, 235)',
+    key: 'Small companies, a holding company and its wholly-owned subsidiary, and start-ups (with each other or with small companies, r.25(1A)) may merge without the NCLT: notice in CAA.9 inviting objections within 30 days, declarations of solvency in CAA.10, approval by members holding 90% of shares and creditors with nine-tenths in value, filing in CAA.11 within 7 days, and confirmation by the Central Government in CAA.12; a 90% acquirer may buy out dissenters by notice in CAA.14 (s.235).',
+    body: [
+      { type: 'p', text: 'Section 233 is the route that avoids the Tribunal altogether. It is available between two or more small companies, between a holding company and its wholly-owned subsidiary, and between such other classes as are prescribed. Rule 25(1A) adds two or more start-up companies, and one or more start-ups with one or more small companies. The classes have been widened by later amendments to rule 25, so check the current rule before advising.' },
+      { type: 'list', items: [
+        'Notice of the proposed scheme in Form CAA.9 to the Registrar, the Official Liquidator and persons affected, inviting objections or suggestions within thirty days (s.233(1)(a); r.25(1)).',
+        'Declaration of solvency by each company in Form CAA.10, filed with the Registrar before the meetings are convened (s.233(1)(c); r.25(2)).',
+        'Approval by members holding at least 90% of the total number of shares at a general meeting, after considering the objections (s.233(1)(b)).',
+        'Approval by a majority representing nine-tenths in value of creditors, at a meeting convened on twenty-one days’ notice or in writing (s.233(1)(d)).',
+        'Within seven days after the meetings, the transferee files the scheme and the results in Form CAA.11 with the Central Government (Regional Director), with the Registrar in Form GNL-1, and with the Official Liquidator (r.25(4)).',
+        'If there are no sustainable objections, the Central Government confirms the scheme in Form CAA.12. If it thinks the scheme is not in the public interest or the creditors’ interest, it applies to the Tribunal in Form CAA.13 within sixty days, asking it to consider the scheme under section 232 (r.25(5)–(6)).',
+        'The confirmation order is filed in Form INC-28 within thirty days (r.25(7)). Companies eligible for section 233 may still choose the full section 230–232 route (r.25(8)).'
+      ] },
+      { type: 'h', text: 'Acquiring the shares of dissenters (s.235)' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '235(1)', name: 'Power to acquire shares of shareholders dissenting from scheme or contract approved by majority', text: 'Where a scheme or contract involving the transfer of shares or any class of shares in a company (the transferor company) to another company (the transferee company) has, within four months after making of an offer in that behalf by the transferee company, been approved by the holders of not less than nine-tenths in value of the shares whose transfer is involved, other than shares already held at the date of the offer by, or by a nominee of the transferee company or its subsidiary companies, the transferee company may, at any time within two months after the expiry of the said four months, give notice in the prescribed manner to any dissenting shareholder that it desires to acquire his shares.' },
+      { type: 'p', text: 'The notice goes in Form CAA.14 to the dissenting shareholder’s last intimated address (r.26). The dissenter may apply to the Tribunal within one month of the notice; unless the Tribunal orders otherwise, the transferee becomes entitled and bound to acquire his shares on the terms of the approved offer. Every circular containing the offer and the directors’ recommendation to accept it must carry the information in Form CAA.15 and be presented to the Registrar for registration (s.238; r.28).' },
+      { type: 'example', text: 'A wholly-owned subsidiary is to merge into its parent. Both boards approve a scheme, issue notice in CAA.9, file declarations of solvency in CAA.10, and obtain approval of members and of creditors holding 94% in value. The parent files CAA.11 within seven days. The Registrar and the Official Liquidator raise no objection, and the Regional Director issues the confirmation order in CAA.12 within weeks, without any hearing before the NCLT.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t13', title: 'Oppression and mismanagement: who may apply (ss.241, 244)',
+    key: 'A member may apply under s.241 where the company’s affairs are conducted in a manner prejudicial to public interest, to him or other members or to the company, or where a material change in management or control is likely to prejudice the company; eligibility under s.244 is 100 members or one-tenth of members (whichever is less) or holders of one-tenth of issued capital with calls paid, or one-fifth of members in a company without share capital, and the NCLT may waive these.',
+    body: [
+      { type: 'p', text: 'Under the 1956 Act, oppression (s.397) and mismanagement (s.398) were separate remedies. The 2013 Act merges them in section 241, and gathers the Tribunal’s powers in section 242.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '241(1)', name: 'Application to Tribunal for relief in cases of oppression, etc.', text: 'Any member of a company who complains that— (a) the affairs of the company have been or are being conducted in a manner prejudicial to public interest or in a manner prejudicial or oppressive to him or any other member or members or in a manner prejudicial to the interests of the company; or (b) the material change, not being a change brought about by, or in the interest of, any creditors, including debenture holders or any class of shareholders of the company, has taken place in the management or control of the company, whether by an alteration in the Board of Directors, or manager, or in the ownership of the company’s shares, or if it has no share capital, in its membership, or in any other manner whatsoever, and that by reason of such change, it is likely that the affairs of the company will be conducted in a manner prejudicial to its interests or its members or any class of members, may apply to the Tribunal, provided such member has a right to apply under section 244, for an order under this Chapter.' },
+      { type: 'p', text: 'The Central Government may also apply, or refer a matter, where it thinks the affairs of the company are being conducted prejudicially to public interest (s.241(2)), and may apply against persons who have acted fraudulently or in breach of trust (s.241(3)), in which case the Tribunal decides whether they are fit and proper to hold office.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '244(1)', name: 'Right to apply under section 241', text: 'The following members of a company shall have the right to apply under section 241, namely:— (a) in the case of a company having a share capital, not less than one hundred members of the company or not less than one-tenth of the total number of its members, whichever is less, or any member or members holding not less than one tenth of the issued share capital of the company, subject to the condition that the applicant or applicants has or have paid all calls and other sums due on his or their shares; (b) in the case of a company not having a share capital, not less than one-fifth of the total number of its members: Provided that the Tribunal may, on an application made to it in this behalf, waive all or any of the requirements specified in clause (a) or clause (b) so as to enable the members to apply under section 241.' },
+      { type: 'p', text: 'Joint holders count as one member. Where several members are entitled to apply, one or more of them may apply on behalf of all, with the written consent of the rest (s.244(2)). Sections 337 to 341, on fraudulent conduct and liability of delinquent officers, apply to proceedings under sections 241 and 245 (s.246).' },
+      { type: 'h', text: 'Filing (rr.81, 82)' },
+      { type: 'list', items: [
+        'The application is in Form NCLT-1 with the documents in Annexure B to the rules.',
+        'Where it is filed on behalf of others, their letters of consent are annexed, with a schedule of their names and addresses, and the application states whether all calls have been paid.',
+        'A copy is served on the company, the other respondents and anyone the Tribunal directs.',
+        'An application under section 241 cannot be withdrawn without the Tribunal’s leave; the withdrawal application is in Form NCLT-9. This protects the members on whose behalf it was filed.',
+        'Where the petitioners do not meet the thresholds, a separate application for waiver under the proviso to section 244(1) is filed with the main petition.'
+      ] },
+      { type: 'example', text: 'A private company has 12 members. Two sisters hold 8% between them and complain that their brother, the managing director, is diverting business to his own firm. One-tenth of 12 members is 1.2, so two members exceed it: they qualify by number, even though they hold under 10% of the capital. Had the company 1,000 members, they would have needed to apply for a waiver.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t14', title: 'What amounts to oppression',
+    key: 'Oppression is conduct that is burdensome, harsh and wrongful, mala fide or for a collateral purpose, or against probity and fair dealing, even if technically lawful; it must be a continuing course of conduct up to the petition, mere loss of confidence or deadlock is not enough, and allegations of fraud must be pleaded with particulars.',
+    body: [
+      { type: 'p', text: 'The Act does not define oppression. The courts have built the meaning, and a petition under section 241 is drafted with these tests in view.' },
+      { type: 'caselaw', text: 'Shanti Prasad Jain v. Kalinga Tubes Ltd. (1965) 35 Comp Cas 351 (SC): oppression means conduct that is burdensome, harsh and wrongful, shown by a continuous course of conduct up to the date of the petition; mere lack of confidence between majority and minority is not enough unless it springs from oppression involving lack of probity or fair dealing towards a member’s proprietary rights.', ref: 'cl-04' },
+      { type: 'p', text: 'In Kalinga Tubes the Supreme Court adopted the reasoning of the House of Lords in Scottish Co-operative Wholesale Society v. Meyer, and of Harmer’s case, where “oppressive” was read as “burdensome, harsh and wrongful”. The conduct must at the lowest involve a visible departure from the standards of fair dealing and a violation of the conditions of fair play on which every shareholder who entrusts money to a company is entitled to rely. The events are considered not in isolation but as a consecutive story.' },
+      { type: 'caselaw', text: 'V.S. Krishnan v. Westfort Hi-Tech Hospital Ltd. (2008) 142 Comp Cas 235 (SC): oppression is made out where conduct is harsh, burdensome and wrong, mala fide or for a collateral purpose, or against probity and good conduct; an act may be lawful and still oppressive, and whether it is so is a question of fact.', ref: 'cl-05' },
+      { type: 'list', items: [
+        'Harsh, burdensome and wrong conduct.',
+        'Mala fide conduct for a collateral purpose: the ultimate aim may serve the company, but the immediate purpose gives some shareholders an advantage over others.',
+        'Action against probity and good conduct.',
+        'An act fully permissible in law may still be oppressive; the test is not legality but fairness.',
+        'Once oppression is found, the Tribunal’s power to remedy it is very wide.',
+        'Whether conduct is oppressive is basically a question of fact.'
+      ] },
+      { type: 'caselaw', text: 'Bengal Luxmi Cotton Mills Ltd., In re (1965) 35 Comp Cas 187 (Cal): a petitioner who relies on fraud or misconduct must give particulars; vague allegations will not lead the court into a rambling enquiry, and a petitioner lacking particulars should seek discovery first.', ref: 'cl-06' },
+      { type: 'caselaw', text: 'Dale & Carrington Investment (P.) Ltd. v. P.K. Prathapan (2004) 122 Comp Cas 161 (SC): an allotment of further shares by the managing director to himself, made without justification or proper procedure and only to gain control, was mala fide and oppressive and was set aside in full.', ref: 'cl-07' },
+      { type: 'h', text: 'Drafting lessons' },
+      { type: 'list', items: [
+        'Plead a story, not a list: set out the acts in date order and show how they continue up to the petition.',
+        'Plead particulars of every allegation of fraud or diversion: dates, amounts, documents, persons.',
+        'Show the effect on the petitioner as a member, in his proprietary rights, not only as a director or employee.',
+        'Where relying on “just and equitable” facts, show also that winding up would unfairly prejudice the members, as section 242(1)(b) requires.'
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-12-t15', title: 'Oppression in practice: common patterns',
+    key: 'Tribunals have treated as oppressive the removal of directors without special notice or a valid meeting, allotments of shares to create a new majority, and exclusion of a family member from a quasi-partnership company, while respecting genuine capital needs and the board’s business judgment; statutory relief under ss.241–242 cannot be ousted by an arbitration clause, though disputes purely under a shareholders’ agreement may be.',
+    body: [
+      { type: 'p', text: 'Most oppression petitions fall into a few recurring patterns. The decisions below, mostly of the Company Law Board under sections 397 and 398 of the 1956 Act, are still applied by the NCLT under sections 241 and 242.' },
+      { type: 'h', text: 'Removal of directors' },
+      { type: 'list', items: [
+        'Removal without the special notice required by law (s.284 of the 1956 Act; now s.169) is invalid and oppressive; the director is restored and consequent actions are void (Manmohan Singh Kohli v. Venture India Properties, (2005) 123 Com Cas 198 (CLB)).',
+        'Removal at an extraordinary general meeting called without a board meeting is invalid, and the director is entitled to pending remuneration; tricking a director into resigning in a family company is oppression (B.V. Thirumalai v. Best Vestures Trading, (2004) 4 Comp LJ 519 (CLB)).',
+        'Resolutions passed to oust directors and take control, and removal of a long-associated shareholder-director in a closely held company, can be agitated in an oppression petition (Naginder Singh Shiena v. R.S. Infrastructures, (2007) 139 Com Cas 246 (CLB)).',
+        'In a quasi-partnership, removal of a director amounts to oppression; a board meeting without quorum is invalid (Badri Nath Galhotra v. Aanaam P. Ltd., (2007) 135 Com Cas (CLB)).',
+        'A promoter-director has a legitimate expectation of a board seat and cannot be removed merely for missing an AGM (Scholastica Antony v. Azhimala Beach Resorts, (2007) 139 Com Cas 618 (CLB)).'
+      ] },
+      { type: 'h', text: 'Further issue of shares' },
+      { type: 'list', items: [
+        'Raising capital is a managerial decision; the forum interferes only when the issue has an ulterior motive, such as consolidating control or converting a majority into a minority (PIK Securities v. United Western Bank, (2001) 33 SCL 671 (CLB)).',
+        'Excluding an existing group from a new allotment is oppressive; the company may be directed to transfer shares to restore the earlier ratio (Satish Chandra Sanwalka v. Tinplate Dealers Assn., (2001) 107 Com Cas 98 (CLB)).',
+        'Where the company genuinely needed funds, the issue stands, but the diluted shareholders may be offered an exit (Hardeep Kaur v. Thinlac Enterprises, (2004) 122 Com Cas 944 (CLB)).',
+        'Once an issue is shown to be made to gain control, earlier consent or deemed knowledge of the victims is immaterial (Ashok Kumar Oswal v. Panchsheel Textile, (2002) 110 Com Cas 800 (CLB)).',
+        'In a family company, mere disturbance of the shareholding pattern may be oppression, and a parting of ways on independent valuation may be ordered (Navin Ramji Shah v. Simplex Engineering, (2007) 136 Com Cas 770 (CLB)).',
+        'A procedural breach in allotment is not by itself oppression (BNS Steel Trading v. Orissa Sponge Iron, (2010) 154 Com Cas 357 (CLB)).'
+      ] },
+      { type: 'h', text: 'Deadlock and parting of ways' },
+      { type: 'p', text: 'Where two rival groups cannot run the company together, the usual remedy is that one buys out the other at a value fixed by an independent valuer, or a lump sum acceptable to the petitioner (Synchron Machine Tools v. U.M. Suresh Rao, (1994) 79 Com Cas 868 (Kar); Surendra Goyal v. Nile Aqua Faucets, (2008) 142 Com Cas 634 (CLB)).' },
+      { type: 'h', text: 'Arbitration clauses' },
+      { type: 'caselaw', text: 'Sudershan Chopra v. Company Law Board (2004) 52 SCL 429 (P&H): an arbitration clause in the articles cannot fetter the statutory jurisdiction over oppression and mismanagement, which cannot be ousted even by consent of the parties.', ref: 'cl-08' },
+      { type: 'p', text: 'The line is drawn by the nature of the dispute. Reliefs available only from the Tribunal, such as removal of directors or regulation of the company’s affairs, cannot be granted by an arbitrator (Das Lagerway Wind Turbines v. Cynosure Investments, (2007) 80 CLA 211 (Mad)). But where the dispute arises purely out of a shareholders’ agreement that provides for arbitration, the Tribunal may decline to entertain the petition (Airtouch International v. RPG Cellular, (2004) 121 Com Cas 647 (CLB)). Section 8 of the Arbitration and Conciliation Act, 1996 makes reference mandatory only where the dispute is arbitrable and covered by the clause.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t16', title: 'Powers of the Tribunal in oppression cases (ss.242, 243)',
+    key: 'If the Tribunal finds oppression or mismanagement and that winding up would unfairly prejudice members though just and equitable, it may make any order to end the matters complained of, including regulating future conduct, buy-outs, restrictions on transfer, setting aside agreements and transfers, removing directors, recovering undue gains and appointing directors; it may grant interim relief, and persons whose agreements are terminated cannot hold office for five years without leave.',
+    body: [
+      { type: 'p', text: 'Section 242 replaces sections 402 (final relief) and 403 (interim relief) of the 1956 Act. Two findings open the door: (a) that the company’s affairs have been or are being conducted in a manner prejudicial or oppressive to any member, prejudicial to public interest or prejudicial to the company; and (b) that to wind up the company would unfairly prejudice the members, although the facts would justify winding up on the just and equitable ground. The Tribunal may then make such order as it thinks fit to bring the matters complained of to an end.' },
+      { type: 'h', text: 'Orders the Tribunal may make (s.242(2))' },
+      { type: 'list', items: [
+        '(a) Regulation of the conduct of the company’s affairs in future.',
+        '(b) Purchase of shares or interests of any members by other members or by the company, and (c) consequent reduction of share capital.',
+        '(d) Restrictions on transfer or allotment of shares.',
+        '(e) Termination, setting aside or modification of any agreement between the company and its managing director, director or manager; and (f) of any agreement with any other person, but only after due notice and with the consent of that party.',
+        '(g) Setting aside any transfer, delivery of goods, payment or other act relating to property made within three months before the application, which would be a fraudulent preference in the case of an individual.',
+        '(h) Removal of the managing director, manager or any director, and (j) the manner of appointing a successor.',
+        '(i) Recovery of undue gains made by a managing director, manager or director, and their use, including transfer to the Investor Education and Protection Fund or repayment to identifiable victims.',
+        '(k) Appointment of directors to report to the Tribunal on matters it directs.',
+        '(l) Imposition of costs; and (m) any other matter for which it is just and equitable to provide.'
+      ] },
+      { type: 'p', text: 'A certified copy of the order is filed with the Registrar within thirty days (s.242(3)). The Tribunal may make any interim order regulating the company’s affairs on the application of any party (s.242(4)). In a proceeding under section 241(3), it records whether the respondent is fit and proper to hold office as a director (s.242(4A)). If the order alters the memorandum or articles, the company cannot make inconsistent alterations without the Tribunal’s leave; a breach is punishable with fine of ₹1 lakh to ₹25 lakh on the company and ₹25,000 to ₹1 lakh on each officer in default (s.242(5)–(8)).' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '243', name: 'Consequence of termination or modification of certain agreements', text: '(1) Where an order made under section 242 terminates, sets aside or modifies an agreement such as is referred to in sub-section (2) of that section,— (a) such order shall not give rise to any claims whatever against the company by any person for damages or for compensation for loss of office or in any other respect either in pursuance of the agreement or otherwise; (b) no managing director or other director or manager whose agreement is so terminated or set aside shall, for a period of five years from the date of the order terminating or setting aside the agreement, without the leave of the Tribunal, be appointed, or act, as the managing director or other director or manager of the company. (1A) The person who is not a fit and proper person pursuant to sub-section (4A) of section 242 shall not hold the office of a director or any other office connected with the conduct and management of the affairs of any company for a period of five years from the date of the said decision.' },
+      { type: 'p', text: 'Leave to act within the five years is granted only after notice to the Central Government and a hearing. A person removed is not entitled to compensation for loss of office (s.243(1B)). Knowingly acting in breach is punishable with fine up to ₹5 lakh on him and on every director who is knowingly a party (s.243(2)). Rule 83 requires notice to the Central Government at least fifteen days before an application for leave is heard.' },
+      { type: 'example', text: 'The Tribunal finds that the managing director of a family company allotted himself shares to take control and diverted contracts to his relative. It sets aside the allotment, removes him, appoints an independent director to report quarterly, directs him to repay the profit on the diverted contracts, and records that he is not fit and proper to hold office. For five years he cannot be a director of any company without leave.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t17', title: 'Drafting the oppression petition',
+    key: 'The s.241 petition in Form NCLT-1 sets out the company, the petitioners’ eligibility under s.244 (or a waiver prayer), jurisdiction and limitation, a dated narrative of oppressive and prejudicial acts with particulars, the legal grounds, final reliefs under s.242(2) and interim reliefs under s.242(4), verified by affidavit and supported by consent letters and documents.',
+    body: [
+      { type: 'p', text: 'An oppression petition is the most demanding pleading before the NCLT. The bench reads it to find three things quickly: that the petitioners may apply, what exactly was done to them and when, and what order will end it. The structure of Form NCLT-1 serves that purpose.' },
+      { type: 'list', items: [
+        'Cause title: the company is always a respondent, with the directors and others whose acts are complained of.',
+        'Eligibility: the petitioners’ shareholding and number, against section 244; consent letters of others on whose behalf they apply; a statement that calls are paid. If short, a separate application for waiver.',
+        'Jurisdiction and limitation: Article 137 of the Limitation Act is generally applied, but a continuing course of oppression keeps the cause of action alive.',
+        'Facts: the company’s history, capital and shareholding pattern; how management was shared; then each oppressive act in date order with documents annexed.',
+        'Grounds: why the acts are oppressive (Kalinga Tubes, Westfort) and prejudicial to the company; why winding up would unfairly prejudice the members.',
+        'Reliefs: specific final reliefs mapped to section 242(2) clauses, and interim reliefs such as status quo on shareholding and board, restraint on alienation of assets and on holding meetings.',
+        'Verification and affidavit in Form NCLT-6; list of documents; fee; appearance authorisation.'
+      ] },
+      { type: 'draft', title: 'Petition under sections 241 and 242', lines: [
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{BENCH}} BENCH",
+        "^Company Petition No. {{number}} of {{year}}",
+        "^IN THE MATTER OF SECTIONS 241, 242 AND 244 OF THE COMPANIES ACT, 2013",
+        "^AND IN THE MATTER OF {{Bell Cements Limited}}",
+        "1. {{Name and address of petitioner 1}}",
+        "2. {{Name and address of petitioner 2}}",
+        ">… Petitioners",
+        "^Versus",
+        "1. {{Bell Cements Limited}}, having its registered office at {{address}}",
+        "2. {{Name of director}}, Managing Director, {{address}}",
+        "3. {{Name of director}}, Director, {{address}}",
+        ">… Respondents",
+        "^PETITION UNDER SECTIONS 241 AND 242 OF THE COMPANIES ACT, 2013",
+        "1. Particulars of the petitioners: [[the petitioners are members of Respondent No. 1, together holding {{number}} equity shares, being {{percentage}}% of its issued share capital. All calls on their shares have been paid. They are entitled to apply under section 244(1)(a).]] The consent letters of {{number}} other members on whose behalf this petition is also filed are annexed as Annexure P-1.",
+        "2. Jurisdiction: the registered office of Respondent No. 1 is at {{place}}, within the jurisdiction of this Hon’ble Bench.",
+        "3. Limitation: [[the acts complained of form a continuing course of conduct up to the date of this petition, which is therefore within time.]]",
+        "4. Facts of the case:",
+        "~(a) Respondent No. 1 is a public company incorporated in {{year}}, with an issued share capital of ₹{{amount}}. Its shareholding pattern is at Annexure P-2.",
+        "~(b) [[Since {{date}}, decisions to invest the company’s funds, to borrow monies, and to give loans, guarantees and security have been taken without any meeting of the Board, though section 179(3) requires these powers to be exercised only by resolution at a meeting of the Board.]] Particulars are tabulated at Annexure P-3.",
+        "~(c) [[No notice of any board meeting was sent to the directors, including Respondent No. 3, and no resolution has been filed with the Registrar of Companies in Form MGT-14 as section 117 requires.]]",
+        "~(d) [[On {{date}}, a loan of ₹{{amount}} was given to {{name}}, an entity in which Respondent No. 2 is interested, without disclosure of interest under section 184 or approval under section 185 or 186.]]",
+        "~(e) [[By letter dated {{date}}, the petitioners sought inspection of the minutes and the register of loans; no inspection has been allowed.]]",
+        "5. Grounds:",
+        "~(a) [[The affairs of Respondent No. 1 are being conducted in a manner prejudicial to its interests and oppressive to the petitioners, in disregard of the Act, the articles and the standards of probity and fair dealing.]]",
+        "~(b) [[The conduct is a continuing course, burdensome, harsh and wrongful: Shanti Prasad Jain v. Kalinga Tubes Ltd. (1965) 35 Comp Cas 351 (SC); V.S. Krishnan v. Westfort Hi-Tech Hospital Ltd. (2008) 142 Comp Cas 235 (SC).]]",
+        "~(c) [[The facts would justify winding up on the just and equitable ground, but winding up a profitable company would unfairly prejudice the petitioners and other members.]]",
+        "6. The petitioners have not filed any other proceeding on the same cause of action.",
+        "7. Reliefs sought: the petitioners pray that this Hon’ble Tribunal may be pleased to:",
+        "~(a) [[declare that the affairs of Respondent No. 1 have been conducted in a manner oppressive to the petitioners and prejudicial to the company;]]",
+        "~(b) [[set aside the loans, investments and guarantees listed in Annexure P-3 made without a board resolution, and direct Respondents 2 and 3 to make good any loss caused;]]",
+        "~(c) [[remove Respondent No. 2 as Managing Director and appoint {{number}} independent directors to report to this Tribunal;]]",
+        "~(d) [[regulate the future conduct of the company’s affairs by directing that no decision under section 179(3) be taken except at a duly convened meeting of the Board with notice to all directors;]]",
+        "~(e) award costs, and pass such other orders as this Hon’ble Tribunal deems just.",
+        "8. Interim relief: pending disposal, [[restrain the respondents from making any investment, loan, guarantee or borrowing outside the ordinary course of business, and from altering the composition of the Board or the shareholding of Respondent No. 1.]]",
+        "9. Particulars of fee: ₹{{amount}} paid by {{mode}}, reference {{number}}, dated {{date}}.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Petitioners}}",
+        ">Through {{authorised representative}}",
+        "^VERIFICATION",
+        "[[We, the petitioners above named, verify that paragraphs 1 to 9 are true to our knowledge and belief based on the records of the company, and that nothing material has been concealed.]] Verified at {{place}} on {{date}}."
+      ] },
+      { type: 'casestudy', text: 'Bell Cements Ltd.: a shareholder complains that investment, borrowing, loan and guarantee decisions have been taken without board meetings, notices or filings with the Registrar. The petition above is built on these facts.', ref: 'cs-01' }
+    ]
+  },
+  {
+    id: 'drafting-12-t18', title: 'Class action under section 245',
+    key: 'Members or depositors may file a class action before the NCLT to restrain ultra vires acts, breaches of the articles and the Act, void resolutions and acts against members’ resolutions, and to claim damages from the company, directors, auditors, experts and advisers; thresholds under r.84 are 100 members or 5% of members, or holders of 5% of issued capital (2% in a listed company), and for depositors 100 or 5% or 5% of deposits.',
+    body: [
+      { type: 'p', text: 'Section 245 brought the class action into Indian company law. Individual small shareholders rarely sue: the cost is out of proportion to their stake, and the law often demands a minimum holding. A class action lets many people with the same grievance sue together, sharing the cost and binding everyone by one decision. Two features are present in every class action: the issues are common to the class, and the class is too large to bring each member before the forum.' },
+      { type: 'h', text: 'Orders that may be sought (s.245(1))' },
+      { type: 'list', items: [
+        '(a) Restraining the company from an act ultra vires its memorandum or articles; (b) from breaching its memorandum or articles.',
+        '(c) Declaring void a resolution altering the memorandum or articles passed by suppression of material facts or misstatement; (d) restraining the company and its directors from acting on it.',
+        '(e) Restraining the company from an act contrary to the Act or any other law; (f) from acting contrary to a resolution of the members.',
+        '(g) Claiming damages or compensation or other suitable action from the company, its directors, its auditor (including the audit firm), or any expert, adviser or consultant, for wrongful, unlawful or fraudulent acts or incorrect or misleading statements.',
+        '(h) Any other remedy the Tribunal thinks fit.'
+      ] },
+      { type: 'h', text: 'Who may apply (s.245(3) read with r.84)' },
+      { type: 'list', items: [
+        'Members of a company with share capital: at least 100 members or 5% of total members, whichever is less; or members holding at least 5% of the issued share capital in an unlisted company, or 2% in a listed company.',
+        'Members of a company without share capital: more than one-fifth of total members.',
+        'Depositors: at least 100 depositors or 5% of total depositors, whichever is less; or depositors to whom the company owes at least 5% of total deposits.'
+      ] },
+      { type: 'h', text: 'Admission and procedure' },
+      { type: 'p', text: 'The application is filed in Form NCLT-9 and served on the company and the other respondents (r.84). In deciding whether to admit it, the Tribunal considers whether the applicants act in good faith; evidence of the involvement of persons other than directors or officers; whether they could have pursued the action in their own right; the views of members or depositors with no personal interest; and whether the act or omission could be authorised or ratified by the company (s.245(4)). Rule 85 adds the tests familiar from other jurisdictions: numerosity, common questions of law or fact, typical claims, and adequate representation.' },
+      { type: 'p', text: 'On admission, the Tribunal issues a public notice in Form NCLT-13 within seven days, published once in a vernacular and once in an English newspaper in the State of the registered office, and placed on the websites of the company, the Tribunal, the MCA, the Registrar and, for a listed company, the stock exchanges (r.87). It consolidates all similar applications into one; no second class action on the same cause is allowed (s.245(5)). A class member is bound unless he opts out with the Tribunal’s permission, and opting out does not bar his individual claim under other law (r.86). The order binds the company, its members, depositors, auditors and advisers (s.245(6)). Costs are borne by the company or the person responsible for the oppressive act; the applicant initially bears the cost of the public notice.' },
+      { type: 'p', text: 'Failure to comply with the order is punishable: the company with fine of ₹5 lakh to ₹25 lakh, and each officer in default with imprisonment up to three years and fine of ₹25,000 to ₹1 lakh (s.245(7)). No specific limitation is prescribed, so Article 137 of the Limitation Act (three years) is likely to apply. Separately, section 37 allows an action by any person or group affected by misleading statements in a prospectus under sections 34–36.' },
+      { type: 'casestudy', text: 'EBC JCK Ltd.: 65 shareholders holding 15% of a listed steel company want to stop directors moving company funds to personal accounts and using company property. They qualify, since a listed company’s threshold is 2% of issued capital.', ref: 'cs-02' }
+    ]
+  },
+  {
+    id: 'drafting-12-t19', title: 'Other collective actions in Indian law',
+    key: 'Representative suits under Order 1 Rule 8 CPC and public-nuisance suits under s.91 CPC, consumer complaints on behalf of consumers with the same interest, compensation claims for anti-competitive conduct under s.53N of the Competition Act, collective bargaining in industrial law and public interest litigation all predate and sit beside the s.245 class action.',
+    body: [
+      { type: 'p', text: 'Section 245 is not India’s first collective remedy. The professional advising a group of aggrieved persons should know the alternatives, because the forum and remedy depend on who the wrongdoer is and what relief is sought.' },
+      { type: 'h', text: 'Civil Procedure Code' },
+      { type: 'p', text: 'Under Order 1 Rule 8, where numerous persons share the same interest in a suit, one or more may sue or defend on behalf of all, with the court’s permission. The court gives notice to all interested persons; no part of the claim may be abandoned or compromised without notice to them; a representative who does not proceed diligently may be replaced; and the decree binds everyone on whose behalf the suit was brought (O.1 R.8(6)). Section 91 allows two or more persons, with the court’s leave, to sue for a declaration and injunction against a public nuisance or other wrongful act affecting the public, even without special damage. The scope of Order 1 Rule 8 is wider than section 245, since it is not limited to members and depositors.' },
+      { type: 'h', text: 'Consumer law' },
+      { type: 'p', text: 'The module describes the Consumer Protection Act, 1986, which has been replaced by the Consumer Protection Act, 2019. Under section 35(1)(c) of the 2019 Act, one or more consumers with the same interest may, with the District Commission’s permission, complain on behalf of all of them; the Central Consumer Protection Authority may also act on class grounds. Pecuniary jurisdiction now runs, under the 2021 rules, up to ₹50 lakh for the District Commission, above ₹50 lakh up to ₹2 crore for the State Commission, and above ₹2 crore for the National Commission (the module’s ₹20 lakh and ₹1 crore limits are outdated).' },
+      { type: 'h', text: 'Competition law' },
+      { type: 'p', text: 'Where many persons suffer loss from anti-competitive conduct established by the Competition Commission or the appellate forum, one or more of them may claim compensation on behalf of all (s.53N(4)), with Order 1 Rule 8 applying with modifications. The module names the Competition Appellate Tribunal (COMPAT); COMPAT was merged into the NCLAT by the Finance Act, 2017, so these claims now go to the NCLAT.' },
+      { type: 'h', text: 'Labour and public law' },
+      { type: 'p', text: 'Industrial law has always allowed collective claims through trade unions; the Industrial Disputes Act, 1947 is now subsumed in the Industrial Relations Code, 2020, in force from 21 November 2025. Public interest litigation lets any public-spirited person approach a High Court or the Supreme Court in the public interest, but only against the State or public authorities, and without needing personal injury. A class action, by contrast, may be brought against private entities, and the representative must himself be aggrieved.' },
+      { type: 'example', text: 'Fifty flat buyers in one project complain of delay. They may file one consumer complaint with the Commission’s permission, or a representative suit under Order 1 Rule 8. If the builder is a company and some buyers are also its depositors or members, section 245 may become available for reliefs against the company and its directors.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t20', title: 'Compounding of offences (s.441)',
+    key: 'Offences punishable with fine only, or with imprisonment or fine or both, may be compounded before or after prosecution by the Regional Director (maximum fine up to ₹25 lakh) or the NCLT (above that), on payment of a sum not exceeding the maximum fine; offences punishable with imprisonment only or imprisonment and fine cannot be compounded, nor can a similar offence within three years, nor where an investigation is pending; the application goes through the Registrar.',
+    body: [
+      { type: 'p', text: 'To compound is to settle a matter by a money payment instead of other liability. Compounding converts a prosecution into a payment: the company or officer pays the compounding fee, and in return is not prosecuted, or is discharged if prosecution has begun. It suits technical defaults, giving the defaulter an honourable discharge without a long trial.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '441(1)', name: 'Compounding of certain offences', text: 'Notwithstanding anything contained in the Code of Criminal Procedure, 1973, any offence punishable under this Act (whether committed by a company or any officer thereof) not being an offence punishable with imprisonment only, or punishable with imprisonment and also with fine, may, either before or after the institution of any prosecution, be compounded by— (a) the Tribunal; or (b) where the maximum amount of fine which may be imposed for such offence does not exceed twenty-five lakh rupees, by the Regional Director or any officer authorised by the Central Government, on payment or credit, by the company or, as the case may be, the officer, to the Central Government of such sum as that Tribunal or the Regional Director or any officer authorised by the Central Government, as the case may be, may specify: Provided that the sum so specified shall not, in any case, exceed the maximum amount of the fine which may be imposed for the offence so compounded.' },
+      { type: 'list', items: [
+        'Any additional fee paid under section 403 is taken into account in fixing the sum.',
+        'No compounding where an investigation against the company has been initiated or is pending under the Act.',
+        'No compounding of an offence committed within three years of the compounding of a similar offence by the same company or officer; after three years, a repeat is treated as a first offence (s.441(2)).',
+        'Offences punishable with imprisonment or fine, or both, are compoundable only with the permission of the Special Court where prosecution is pending (s.441(6)).',
+        'Every application is made to the Registrar, who forwards it with his comments to the Regional Director or the Tribunal (s.441(3)(a)).',
+        'The company intimates the Registrar within seven days of compounding (s.441(3)(b)).',
+        'If compounded before prosecution, no prosecution may follow; if after, the Registrar informs the court and the accused is discharged (s.441(3)(c)–(d)).',
+        'For defaults in filing returns or documents, the authority may also direct that the document be filed with fee and additional fee within a set time (s.441(4)).'
+      ] },
+      { type: 'h', text: 'Procedure' },
+      { type: 'list', items: [
+        'Prepare the application, signed by the company and the officers in default (a joint application is allowed), with an affidavit verifying it, the memorandum of appearance or authority, a copy of any Registrar’s notice and other relevant documents.',
+        'File it with the Registrar online with the prescribed fee (the module names e-form GNL-1; check the current MCA form before filing).',
+        'The Registrar sends it to the Regional Director or the NCLT, depending on the maximum fine.',
+        'The authority hears the applicants and passes an order specifying the sum; it is paid within the time fixed.',
+        'File the order with the Registrar in e-form INC-28.'
+      ] },
+      { type: 'p', text: 'A large number of offences that were once compoundable have been decriminalised by the Companies (Amendment) Acts of 2019 and 2020: they now carry only civil penalties, imposed by an adjudicating officer under section 454 rather than compounded under section 441. Before drafting, check whether the default is still an offence at all.' },
+      { type: 'draft', title: 'Application for compounding of offence', lines: [
+        "^BEFORE THE REGIONAL DIRECTOR, {{REGION}} REGION",
+        "^(Through the Registrar of Companies, {{State}})",
+        "^Compounding Application No. {{number}} of {{year}}",
+        "^IN THE MATTER OF SECTION 441 OF THE COMPANIES ACT, 2013",
+        "^AND IN THE MATTER OF SECTION {{section}} OF THE COMPANIES ACT, 2013",
+        "1. {{Name of company}}, CIN {{number}}, having its registered office at {{address}}",
+        "2. {{Name}}, Managing Director, DIN {{number}}",
+        "3. {{Name}}, Company Secretary, Membership No. {{number}}",
+        ">… Applicants",
+        "^APPLICATION FOR COMPOUNDING OF OFFENCE",
+        "1. Applicant No. 1 was incorporated on {{date}} under the Companies Act, {{year}}. Applicants 2 and 3 are its officers in default within section 2(60).",
+        "2. [[Section {{section}} required the company to {{nature of requirement}} by {{date}}. The company did so only on {{date}}, a delay of {{number}} days.]]",
+        "3. [[The default arose because {{reason}}. It was not wilful, and no person has suffered loss. The default was made good on {{date}}, before any notice was issued.]]",
+        "4. [[The offence is punishable under section {{penal section}} with fine of up to ₹{{amount}} and is therefore compoundable under section 441(1)(b).]]",
+        "5. The applicants declare that no investigation is pending against the company under the Act, and that no similar offence has been compounded within the last three years.",
+        "6. The applicants pray that the offence be compounded on such terms as may be deemed fit, and they undertake to pay the sum specified within the time fixed.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">For {{Name of company}}",
+        ">{{Director}}",
+        ">{{Applicant No. 2}} · {{Applicant No. 3}}",
+        "Enclosures: affidavit verifying the application; board resolution; copy of the document filed late with the challan; memorandum of appearance."
+      ] },
+      { type: 'casestudy', text: 'Timber Industries Pvt. Ltd. failed for three years to file financial statements and to comply with CSR rules. The defaults have since been made good. The question is whether compounding is still the right remedy.', ref: 'cs-03' }
+    ]
+  },
+  {
+    id: 'drafting-12-t21', title: 'Adjudication of penalties (s.454) and appeal to the Regional Director',
+    key: 'An adjudicating officer, not below the rank of Registrar, issues a show-cause notice giving 15–30 days to reply electronically (extendable by 15), may call for a hearing, and passes an order within 30 days (no hearing) or 90 days (hearing), weighing size, nature of business, public interest, nature and repetition of default, gain and loss; an appeal lies to the Regional Director in Form ADJ within 60 days.',
+    body: [
+      { type: 'p', text: 'Section 454 is the civil side of enforcement. The Central Government appoints officers not below the rank of Registrar as adjudicating officers, with defined jurisdiction. An adjudicating officer may impose penalty on the company, the officer in default or any other person, and direct rectification of the default. If the default is under section 92(4) (annual return) or section 137(1) or (2) (financial statements) and is rectified before, or within thirty days of, the notice, no penalty is imposed and the proceedings are deemed concluded.' },
+      { type: 'h', text: 'Procedure under the Companies (Adjudication of Penalties) Rules, 2014 (r.3)' },
+      { type: 'list', items: [
+        'Show-cause notice stating the default, the penal provision and the maximum penalty, giving not less than fifteen and not more than thirty days to reply.',
+        'Reply in electronic mode only. The time may be extended by up to fifteen days for sufficient cause or a short notice.',
+        'If physical appearance is needed, a notice within ten working days of the reply fixes a date. A person who asked in his reply to make an oral representation is given a hearing.',
+        'The officer may summon persons acquainted with the facts and call for documents. If the person fails to reply or appear, the order may be passed in his absence, with reasons.',
+        'Order within thirty days after the reply period where no appearance was needed, or within ninety days of the notice where a hearing was held; a later order is not invalid but the reasons for delay are recorded.',
+        'Factors: size of company; nature of business; injury to public interest; nature of default; repetition; disproportionate gain or unfair advantage; loss to investors or creditors. Penalty is never below the prescribed minimum, and where a fixed sum is provided, that sum is imposed.',
+        'Copies of the order go to the persons concerned and the Central Government, and the order is placed on the website.'
+      ] },
+      { type: 'p', text: 'Since 16 September 2024, the amended rules route notices, replies, hearings and orders through the MCA’s electronic adjudication platform, with hearings by video conference. This is what the module’s heading “e-adjudication” refers to.' },
+      { type: 'h', text: 'Appeal to the Regional Director (rr.4–6)' },
+      { type: 'list', items: [
+        'Within sixty days of receiving the order, in Form ADJ, setting out the grounds, with a certified copy of the order. Where a representative appears, his authorisation and written consent are annexed. One appeal may not challenge more than one order unless the reliefs are consequential.',
+        'Defects must be cured within at least fourteen days of intimation (extendable by fourteen days); otherwise registration may be refused, with reasons communicated within seven days.',
+        'The adjudicating officer is given up to twenty-one days to reply (extendable by twenty-one); the hearing date is at least thirty days after notification.',
+        'The appeal may be decided ex parte if a party is absent, and restored if the appellant later shows sufficient cause.',
+        'The Regional Director may confirm, modify or set aside the order; copies go to the parties and the Central Government.'
+      ] },
+      { type: 'draft', title: 'Reply to show-cause notice of the adjudicating officer', lines: [
+        "^To",
+        "The Adjudicating Officer and Registrar of Companies, {{State}}",
+        "{{Address}}",
+        "Subject: Reply to show-cause notice No. {{number}} dated {{date}} under section 454 of the Companies Act, 2013 read with rule 3 of the Companies (Adjudication of Penalties) Rules, 2014 — {{Name of company}} (CIN {{number}})",
+        "Sir,",
+        "1. The above notice alleges a default under section {{section}} [[in that {{nature of default as alleged}}]]. The company and its officers named in the notice reply as follows.",
+        "2. [[The company held its board meeting on {{date}} and filed the required form on {{date}}, SRN {{number}}. The delay was {{number}} days, caused by {{reason}}, and was not deliberate.]]",
+        "3. [[The default has been rectified. No shareholder, creditor or member of the public has suffered loss, and no gain has accrued to the company or any officer.]]",
+        "4. [[The company is a small company with a turnover of ₹{{amount}}, and this is its first default under the provision. In fixing any penalty, the factors in rule 3(12) may kindly be considered.]]",
+        "5. [[The company wishes to make an oral representation through its authorised representative {{name}}, Company Secretary in Practice, and requests a date of hearing.]]",
+        "6. It is prayed that the proceedings be dropped or, in the alternative, the minimum penalty be imposed.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">For {{Name of company}}",
+        ">{{Name}}, Director, DIN {{number}}",
+        "Enclosures: copy of SRN and challan; board resolution authorising the representative; written consent of the representative."
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-12-t22', title: 'Petition for winding up by the Tribunal (ss.271–272)',
+    key: 'Under the Companies Act a winding-up petition may now be filed only on the s.271 grounds that remain after the IBC (special resolution, acts against sovereignty or security, fraud or misconduct, five years’ default in filings, just and equitable); petitioners are the company, contributories, the Registrar (with Central Government sanction), an authorised person or the Government; the petition goes in WIN 1 or WIN 2 in triplicate with affidavit in WIN 3.',
+    body: [
+      { type: 'p', text: 'Since the Insolvency and Bankruptcy Code, 2016, a company that cannot pay its debts is dealt with under the Code (corporate insolvency resolution, and liquidation if resolution fails). Section 271(a) of the Companies Act (inability to pay debts) was omitted. The Companies Act petition now lies on the remaining grounds of section 271:' },
+      { type: 'list', items: [
+        '(a) the company has, by special resolution, resolved that it be wound up by the Tribunal;',
+        '(b) it has acted against the sovereignty and integrity of India, the security of the State, friendly relations with foreign States, public order, decency or morality;',
+        '(c) on an application by the Registrar or an authorised person, the Tribunal finds that its affairs have been conducted fraudulently, or it was formed for a fraudulent or unlawful purpose, or those in charge have been guilty of fraud, misfeasance or misconduct, and it is proper that it be wound up;',
+        '(d) it has defaulted in filing its financial statements or annual returns for five consecutive financial years; or',
+        '(e) the Tribunal is of the opinion that it is just and equitable that it be wound up.'
+      ] },
+      { type: 'h', text: 'Who may petition (s.272)' },
+      { type: 'list', items: [
+        'The company; any contributory or contributories; the company and contributories together; the Registrar; any person authorised by the Central Government; and, on ground (b), the Central or a State Government.',
+        'A contributory may petition even if his shares are fully paid or the company has no surplus assets, provided the shares were originally allotted to him or held and registered in his name for at least six months during the eighteen months before the winding up, or devolved on him by death.',
+        'The Registrar may petition on any ground except a special resolution, with the previous sanction of the Central Government, which is given only after the company has had a reasonable opportunity to make representations.',
+        'A petition by the company is admitted only with a statement of affairs (Form WIN 4).',
+        'A copy of every petition is filed with the Registrar, who submits his views within sixty days.'
+      ] },
+      { type: 'h', text: 'Companies (Winding Up) Rules, 2020' },
+      { type: 'p', text: 'The petition is in Form WIN 1 (by a person other than the company) or Form WIN 2 (by the company), presented in triplicate, and verified by affidavit in Form WIN 3 made by the petitioner or, for a body corporate, by a director, secretary or authorised person (r.3).' },
+      { type: 'draft', title: 'Petition by the company for winding up', lines: [
+        "^FORM WIN 2",
+        "^[See rule 3(1)]",
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{BENCH}} BENCH",
+        "^IN THE MATTER OF {{DVR LIMITED}} (incorporated under the Companies Act, {{year}})",
+        "^Company Petition No. {{number}} of {{year}}",
+        "{{DVR Limited}}",
+        ">… Petitioner",
+        "^PETITION BY COMPANY",
+        "The petition of {{DVR Limited}}, the petitioner herein, showeth as follows:",
+        "1. The address of the petitioner for service of all notices and processes is that of its representative {{name}} at {{address}}.",
+        "2. The company was incorporated in the month of {{month}} {{year}} under the Companies Act, {{year}} as a public company limited by shares.",
+        "3. The registered office of the company is situated at {{address}}.",
+        "4. The nominal capital of the company is ₹{{amount}} divided into {{number}} equity shares of ₹{{amount}} each, of which ₹{{amount}} is paid up.",
+        "5. The objects for which the company was incorporated are [[to design, manufacture and supply drones and imaging solutions for agriculture, surveying, mapping and infrastructure]], and matters incidental thereto.",
+        "6. [[By a special resolution passed at a general meeting held on {{date}}, after due notice under the Act, the company resolved by a majority of {{number}} votes against {{number}} votes as follows: “RESOLVED THAT pursuant to section 271(a) of the Companies Act, 2013, the company be wound up by the Tribunal.”]]",
+        "7. [[The circumstances leading to the resolution are these: {{set out the financial position and the circumstances, for example that the company’s business has ceased, its assets are insufficient to carry on, and the members consider continuance not viable}}.]]",
+        "8. The statement of affairs of the company in Form WIN 4 is annexed.",
+        "9. The petitioner therefore prays:",
+        "~(1) [[that {{DVR Limited}} be wound up by the Tribunal under the provisions of the Companies Act, 2013; and]]",
+        "~(2) that such other order be made as shall be just.",
+        ">{{Representative for the petitioner}}",
+        ">For {{DVR Limited}}",
+        ">{{Director}}",
+        "Note: Copies of this petition are being filed with the Registrar of Companies, {{State}}, under section 272(5)."
+      ] },
+      { type: 'casestudy', text: 'DVR Ltd., a listed drone company with mounting losses, unpaid salaries and defaulted bank loans, wants to file for voluntary winding up before the NCLT. On these facts the Companies Act petition is the wrong route.', ref: 'cs-04' }
+    ]
+  },
+  {
+    id: 'drafting-12-t23', title: 'Appeals to the NCLAT and beyond (ss.421–423)',
+    key: 'Any person aggrieved by an NCLT order (other than a consent order) may appeal to the NCLAT within 45 days of the copy being made available, extendable by at most 45 more for sufficient cause, and section 5 of the Limitation Act cannot extend it further; the NCLAT confirms, modifies or sets aside after hearing; matters should be decided within three months (extendable by 90 days); a further appeal lies to the Supreme Court on a question of law within 60 days, extendable by 60.',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '421', name: 'Appeal from orders of Tribunal', text: '(1) Any person aggrieved by an order of the Tribunal may prefer an appeal to the Appellate Tribunal. (2) No appeal shall lie to the Appellate Tribunal from an order made by the Tribunal with the consent of parties. (3) Every appeal under sub-section (1) shall be filed within a period of forty-five days from the date on which a copy of the order of the Tribunal is made available to the person aggrieved and shall be in such form, and accompanied by such fees, as may be prescribed: Provided that the Appellate Tribunal may entertain an appeal after the expiry of the said period of forty-five days from the date aforesaid, but within a further period not exceeding forty-five days, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal within that period.' },
+      { type: 'h', text: '“Any person aggrieved”' },
+      { type: 'p', text: 'A person is aggrieved when the order operates directly and injuriously on his personal, pecuniary or proprietary rights. Disappointment with the result is not enough. The concept has been liberalised in public law, so that only a meddlesome interloper is excluded (Fertilizer Corporation Kamgar Union v. Union of India, AIR 1981 SC 344; Bangalore Medical Trust v. Muddappa, AIR 1991 SC 1902), but the person must still show a legal injury.' },
+      { type: 'caselaw', text: 'Ayaaub Khan Noor Khan Pathan v. State of Maharashtra (2013) 4 SCC 465: a person who raises a grievance must show how he has suffered a legal injury; a legal right means an entitlement arising out of legal rules.', ref: 'cl-09' },
+      { type: 'h', text: 'Limitation is strict' },
+      { type: 'p', text: 'The words “not exceeding forty-five days” in the proviso are an express exclusion within section 29(2) of the Limitation Act. Section 5 (condonation of delay), and with it sections 4 to 24, cannot be used to extend the time further. The total outer limit is ninety days from the date the copy was made available. The courts reached the same conclusion on the corresponding section 10F of the 1956 Act (60 + 60 days) in Manohar Lal Sharma v. Union of India, (2009) 152 Comp Cas 412 (AP), relying on Popular Construction; and the NCLAT has applied it in Kabul Chawla v. CPI India Real Estate Ventures.' },
+      { type: 'caselaw', text: 'Union of India v. Popular Construction Co. (2001) 8 SCC 470: where a special statute fixes a period with a limited extension (“but not thereafter”), section 5 of the Limitation Act is excluded and the court cannot condone delay beyond it.', ref: 'cl-10' },
+      { type: 'p', text: 'Within the extended period, “sufficient cause” receives a liberal construction to advance substantial justice where there is no negligence, inaction or want of bona fides (Dinabandhu Sahu v. Jadumoni Mangaraj, AIR 1954 SC 411; N. Balakrishnan v. M. Krishnamurthy, AIR 1998 SC 3222). But a concocted or negligent explanation will be rejected, since the successful party has acquired rights under the order (Maniben Devraj Shah v. Municipal Corporation of Brihan Mumbai, (2012) 5 SCC 157).' },
+      { type: 'h', text: 'What can be appealed' },
+      { type: 'p', text: '“An order” is of wide amplitude and includes interlocutory orders. An order that does not finally decide the parties’ rights may still be appealable (Gharib Ram Sharma v. Daulat Ram Kashyap, (1994) 80 Com Cas). Consent orders are not appealable (s.421(2)).' },
+      { type: 'h', text: 'Hearing, speed and further appeal' },
+      { type: 'list', items: [
+        'Opportunity of being heard (s.421(4)): natural justice requires notice, a chance to present evidence and argument, and to meet the material relied on; a personal hearing is required mainly where disputed facts must be determined (Karibasappa Kuravateppa Maradibankar v. Assistant Commissioner, ILR 1997 Kar 2236).',
+        'Expeditious disposal (s.422): matters should be decided within three months; if not, reasons are recorded and the President or Chairperson may extend the period by up to ninety days.',
+        'Appeal to the Supreme Court (s.423): within sixty days of receipt of the NCLAT’s order, on a question of law, extendable by up to sixty days for sufficient cause.'
+      ] },
+      { type: 'caselaw', text: 'L. Chandra Kumar v. Union of India (1997) 3 SCC 261: the High Courts’ power of judicial review under Articles 226 and 227 is part of the basic structure and cannot be excluded; tribunals’ decisions remain subject to it.', ref: 'cl-11' },
+      { type: 'p', text: 'In practice, since a direct appeal lies to the Supreme Court, a High Court will entertain a writ against an NCLT or NCLAT order only for breach of natural justice or lack of jurisdiction.' }
+    ]
+  },
+  {
+    id: 'drafting-12-t24', title: 'Filing an appeal before the NCLAT',
+    key: 'The appeal is in Form NCLAT-1 with a certified copy of the impugned order, an index and copies for service, in English, typed in double spacing, paginated and in paper-book form, with numbered paragraphs and the provision under which it is filed; affidavits follow Form NCLAT-4 attested by a notary or oath commissioner; interlocutory applications go in NCLAT-2; and filing is now electronic.',
+    body: [
+      { type: 'h', text: 'Format (NCLAT Rules, 2016, r.19)' },
+      { type: 'list', items: [
+        'In English, or with an English translation; typed or printed in double spacing on one side of standard paper, with a top margin of about 4 cm, left margin of 5 cm and right margin of 2.5 cm; paginated, indexed and stitched in paper-book form.',
+        'The cause title reads “In the National Company Law Appellate Tribunal” and sets out the order appealed against.',
+        'Paragraphs are numbered consecutively, each with a separate fact or point. Saka dates carry Gregorian equivalents.',
+        'Full name, parentage, description and address of each party, numbered on separate lines; legal heirs of a deceased party are shown by sub-numbers; added parties are numbered within their category.',
+        'The provision of law under which the appeal is preferred is stated immediately after the cause title.'
+      ] },
+      { type: 'h', text: 'Presentation and papers' },
+      { type: 'list', items: [
+        'Presentation (r.22–23): in Form NCLAT-1, in triplicate, by the appellant or his authorised representative, with the fee; a certified copy of the impugned order; an index in triplicate; copies for service on each respondent; in pending matters, applications are filed after advance service on the other side.',
+        'Endorsement (r.24): the authorised representative’s name and signature at the foot; signature and verification by the party.',
+        'Translation (r.25): documents in other languages with an English copy agreed by both parties or certified by the representative.',
+        'Interlocutory applications (r.31): for stay, directions, condonation of delay, exemption from filing a certified copy, or extension of time, in Form NCLAT-2 with a supporting affidavit.',
+        'Fee (r.55): ₹5,000 for an appeal or interlocutory application, with process fee; the Tribunal may waive it for indigent appellants.',
+        'Affidavits (rr.67–72): titled “Before the National Company Law Appellate Tribunal” with the cause title; in Form NCLAT-4 conforming to Order XIX Rule 3 CPC; sworn before a notary or oath commissioner; Form NCLAT-5 for an illiterate or visually challenged deponent; annexures marked and endorsed by the attestor.',
+        'Marking of documents (r.75): the appellant’s documents are marked A series, the respondent’s B series, and the Tribunal’s C series.'
+      ] },
+      { type: 'h', text: 'E-filing' },
+      { type: 'p', text: 'NCLAT requires appeals, interlocutory applications, replies and rejoinders to be e-filed through its portal (efiling.nclat.gov.in); by its order of 15 May 2023, hard copies are no longer mandatory. The NCLT runs its own portal (efiling.nclt.gov.in), and both publish cause lists, case status, orders and judgments online. Practically, the professional must keep digitally signed, bookmarked PDFs of the appeal, the impugned order and the annexures ready, since scrutiny defects are now notified online.' },
+      { type: 'draft', title: 'Memorandum of appeal before the NCLAT', lines: [
+        "^FORM NCLAT-1",
+        "^IN THE NATIONAL COMPANY LAW APPELLATE TRIBUNAL, NEW DELHI",
+        "^Company Appeal (AT) No. {{number}} of {{year}}",
+        "^(Arising out of the order dated {{date}} passed by the National Company Law Tribunal, {{BENCH}} Bench, in C.P. No. {{number}} of {{year}})",
+        "^Appeal under section 421 of the Companies Act, 2013",
+        "^IN THE MATTER OF:",
+        "1. {{Name, parentage, description and address of appellant}}",
+        ">… Appellant",
+        "^Versus",
+        "1. {{Name and address of respondent 1}}",
+        "2. {{Name and address of respondent 2}}",
+        ">… Respondents",
+        "1. Particulars of the order appealed against: order dated {{date}} passed by the NCLT, {{BENCH}} Bench, in C.P. No. {{number}} of {{year}}, [[{{dismissing the appellant’s petition under section 241 / directing …}}]]. A certified copy is annexed as Annexure A-1.",
+        "2. Jurisdiction: the appellant declares that the subject matter of the appeal is within the jurisdiction of this Appellate Tribunal.",
+        "3. Limitation: [[the copy of the impugned order was made available to the appellant on {{date}}; the appeal is filed within forty-five days as required by section 421(3).]]",
+        "4. Facts of the case: {{concise facts in chronological order, one fact to a paragraph}}.",
+        "5. Grounds of appeal:",
+        "~(a) [[The Tribunal erred in holding that the allotment of {{number}} shares on {{date}} was for the bona fide needs of the company, ignoring the board minutes at page {{number}} showing that no funds were required.]]",
+        "~(b) [[The Tribunal failed to consider that the allotment reduced the appellant’s holding from 40% to 12% and was made to gain control, contrary to Dale & Carrington Investment (P.) Ltd. v. P.K. Prathapan (2004) 122 Comp Cas 161 (SC).]]",
+        "~(c) [[The impugned order relies on documents filed by Respondent No. 2 after the hearing, without giving the appellant an opportunity to rebut them, in breach of natural justice.]]",
+        "6. Matters not previously filed or pending: the appellant has not filed any other appeal or proceeding against the impugned order.",
+        "7. Relief sought: [[set aside the impugned order and allow C.P. No. {{number}} of {{year}}, with costs.]]",
+        "8. Interim order prayed for: [[stay the operation of the impugned order and restrain the respondents from altering the shareholding or Board of Respondent No. 1 pending the appeal.]]",
+        "9. Particulars of fee: ₹5,000 paid online, transaction reference {{number}}, dated {{date}}.",
+        "10. List of enclosures: certified copy of the impugned order; petition, reply and rejoinder before the NCLT; documents relied on; memorandum of appearance; affidavit in Form NCLAT-4.",
+        "Place: New Delhi",
+        "Date: {{date}}",
+        ">{{Appellant}}",
+        ">Through {{authorised representative}}",
+        "^VERIFICATION",
+        "[[I, {{name}}, the appellant, verify that the contents of paragraphs 1 to 10 are true to my knowledge and belief and that I have not suppressed any material fact.]] Verified at {{place}} on {{date}}.",
+        ">{{Appellant}}"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-12-t25', title: 'Case study: the merger petition',
+    key: 'For a merger of two listed companies, the scheme first goes to the stock exchanges and SEBI for an observation letter, then to the NCLT on a joint first-motion application; shareholders approve at the NCLT-convened meeting (with e-voting and, for listed companies, the public shareholder majority where SEBI requires), not at an ordinary EGM, before the second-motion petition for sanction.',
+    body: [
+      { type: 'p', text: 'The module asks for a specimen petition for the amalgamation of I Kall Ltd. into HIJ Infocom Ltd., two companies listed on NSE and BSE. The facts in the question have one oddity worth correcting before drafting.' },
+      { type: 'casestudy', text: 'HIJ Infocom Ltd. and I Kall Ltd., both listed, propose that I Kall amalgamate into HIJ. The question says HIJ’s members approved the merger at an EGM in April 2021. The sequence under ss.230–232 and SEBI’s rules is different.', ref: 'cs-05' },
+      { type: 'h', text: 'Steps for two listed companies' },
+      { type: 'list', items: [
+        'Boards approve the scheme, the share exchange ratio based on a registered valuer’s report, and a fairness opinion from a SEBI-registered merchant banker; the audit committee and independent directors recommend it.',
+        'The scheme is filed with the stock exchanges under regulation 37 of the LODR Regulations; SEBI comments, and the exchanges issue observation letters.',
+        'First motion: a joint application in Form NCLT-1 (rule 3) seeking directions to convene, or dispense with, meetings of shareholders and creditors.',
+        'Meetings as directed: notice in CAA.2, advertisement, notice in CAA.3 to authorities, e-voting; for listed companies SEBI may require approval by a majority of votes cast by public shareholders.',
+        'Chairperson’s report in CAA.4; second-motion petition in CAA.5 within seven days; hearing after advertisement; sanction order; INC-28 within thirty days; CAA.8 every year until the scheme is implemented.'
+      ] },
+      { type: 'draft', title: 'Second-motion petition for sanction of scheme of amalgamation', lines: [
+        "^FORM NO. CAA.5",
+        "^[Pursuant to section 230 and rule 15(1)]",
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{BENCH}} BENCH",
+        "^Company Petition (CAA) No. {{number}} of {{year}}",
+        "^Connected with Company Application (CAA) No. {{number}} of {{year}}",
+        "^IN THE MATTER OF SECTIONS 230 TO 232 OF THE COMPANIES ACT, 2013",
+        "^AND IN THE MATTER OF THE SCHEME OF AMALGAMATION OF I KALL LIMITED WITH HIJ INFOCOM LIMITED AND THEIR RESPECTIVE SHAREHOLDERS",
+        "I Kall Limited, having its registered office at {{address}}",
+        ">… Petitioner Company No. 1 (Transferor Company)",
+        "HIJ Infocom Limited, having its registered office at {{address}}",
+        ">… Petitioner Company No. 2 (Transferee Company)",
+        "^PETITION TO SANCTION SCHEME OF AMALGAMATION",
+        "The petition of the petitioner companies is as follows:",
+        "1. [[The object of this petition is to obtain the sanction of this Hon’ble Tribunal to a scheme of amalgamation whereby the whole of the undertaking of the transferor company is transferred to and vested in the transferee company as a going concern, and the shareholders of the transferor company receive {{number}} equity shares of ₹10 each of the transferee company for every {{number}} equity shares of ₹10 each held.]]",
+        "2. The transferor company was incorporated under the Companies Act, {{year}}, with an authorised capital of ₹11 crore divided into 1,10,00,000 equity shares of ₹10 each, of which ₹9 crore is issued and paid up. Its shares are listed on NSE and BSE.",
+        "3. The transferee company was incorporated under the Companies Act, 1956, with an authorised capital of ₹15 crore divided into 1,50,00,000 equity shares of ₹10 each, of which ₹7.5 crore is issued and paid up. Its shares are listed on NSE and BSE.",
+        "4. [[The transferor company makes networking and connectivity devices; the transferee company provides IT hardware, software services and total IT solutions. The amalgamation will combine complementary businesses, achieve economies of scale, consolidate manufacturing and widen the customer base, to the benefit of shareholders, creditors and employees.]]",
+        "5. The terms of the scheme are set out in Annexure P-1. [[The appointed date is {{date}}. Employees of the transferor company become employees of the transferee company on terms no less favourable. The fees paid by the transferor company on its authorised capital shall be set off against the fees payable by the transferee company on its increased authorised capital.]]",
+        "6. [[BSE Limited and National Stock Exchange of India Limited issued observation letters dated {{date}} under regulation 37 of the SEBI (LODR) Regulations, 2015, conveying no adverse observations.]]",
+        "7. By order dated {{date}} in C.A. (CAA) No. {{number}} of {{year}}, this Hon’ble Tribunal directed meetings of the equity shareholders of the petitioner companies, [[dispensed with meetings of the secured and unsecured creditors on the basis of their consents]], and appointed {{name}} as chairperson.",
+        "8. Notice of the meetings was sent individually to the shareholders with the scheme, the statement under section 230(3) and a proxy form, advertised in {{English newspaper}} and {{vernacular newspaper}} on {{date}}, and served on the Central Government, the Registrar, the Income-tax authorities, SEBI, the stock exchanges and the Official Liquidator in Form CAA.3.",
+        "9. [[At the meetings held on {{date}}, the scheme was approved by {{number}} shareholders holding {{percentage}}% in value of those voting in the transferor company, and by {{number}} shareholders holding {{percentage}}% in value of those voting in the transferee company, including the requisite majority of public shareholders.]] The chairperson’s reports in Form CAA.4 dated {{date}} are on record.",
+        "10. The statutory auditors of the petitioners have certified that the accounting treatment in the scheme conforms to the accounting standards under section 133 (Annexure P-5).",
+        "11. [[No investigation or proceeding under sections 210 to 227 of the Act is pending against either petitioner.]]",
+        "12. The petitioners therefore pray:",
+        "~(1) [[that the scheme of amalgamation be sanctioned so as to be binding on the petitioner companies, their shareholders and creditors;]]",
+        "~(2) [[that the transferor company be dissolved without winding up;]] and",
+        "~(3) such other orders as this Hon’ble Tribunal deems fit.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">For I Kall Limited · For HIJ Infocom Limited",
+        ">{{Authorised signatories}}",
+        ">Through {{authorised representative}}"
+      ] }
+    ]
+  }
+];
+
+LEARN.drafting['drafting-12'].cases = {
+  'cl-01': { title: 'Gujarat Machinery Manufacturers Ltd. v. Nile Ltd.', citation: '(2001) 105 Com Cas 817 (CLB)', text: 'The case concerned a public company’s refusal to register a transfer of shares under section 111A of the Companies Act, 1956, which allowed the board to refuse “for sufficient cause”.\n\nThe Company Law Board held that the words “sufficient cause” should not be given a restricted meaning. A company is entitled to examine whether the formalities of transfer, such as signatures and stamping, are complete, and whether the transfer would violate the Companies Act, SEBI law or any other law in force. Drawing on the factors under the old sections 108A–108D, it may also consider the effect of the acquisition on management and whether registration would put the company in breach of existing legal or contractual obligations.\n\nBut the company cannot act arbitrarily. If its refusal is questioned, it must justify it.\n\nPrinciple: “sufficient cause” is broad but not unlimited; the burden of justifying a refusal rests on the company. Under section 58(4) of the 2013 Act the same test governs a public company’s refusal.' },
+  'cl-02': { title: 'Cannanore Whole Body CT Scan and Research Centre (P.) Ltd. v. Saibunnisa S.V.', citation: '(1998) 93 Com Cas 99 (CLB)', text: 'The company itself applied to the Company Law Board under section 167 of the Companies Act, 1956 (now section 97 of the 2013 Act) for a direction to call its annual general meeting.\n\nThe Board held that only a member, and not the company, is empowered to invoke the section. An application by the company is bad in law and defective from the start, because a company cannot seek a direction against itself: it is the company whose default the section remedies.\n\nPrinciple: an application under section 97 must be brought by a member. A company that cannot hold its AGM in time should seek an extension from the Registrar, or its members should apply.' },
+  'cl-03': { title: 'M. Sampath v. AKMN Cylinders (P.) Ltd.', citation: '(1998) 29 CLA 455 (CLB)', text: 'An applicant sought a direction for holding a general meeting. The company showed that he had transferred his entire shareholding and was no longer a member.\n\nThe Company Law Board held that an applicant whose membership is disputed by the company, on a showing that he has transferred all his shares, has no locus standi to make an application under the section.\n\nPrinciple: the right to seek a direction for a meeting belongs to members. Where membership itself is in dispute, it must be established first, for example by a rectification proceeding under section 59.' },
+  'cl-04': { title: 'Shanti Prasad Jain v. Kalinga Tubes Ltd.', citation: '(1965) 35 Comp Cas 351 (SC)', text: 'Three groups had come together to run Kalinga Tubes. The appellant’s group alleged that the other two groups had excluded it from management and made fraudulent changes in shareholding, and sought relief under section 397 of the Companies Act, 1956, arguing that winding up a prosperous company would unfairly prejudice the minority.\n\nThe Supreme Court, following Harmer’s case and Scottish Co-operative Wholesale Society v. Meyer, explained oppression. It is not enough to show facts that would justify winding up on the just and equitable ground; it must further be shown that the majority’s conduct was oppressive to the minority as members. Events are viewed as a consecutive story, not in isolation, and there must be continuous acts up to the date of the petition. The conduct must be burdensome, harsh and wrongful. Mere lack of confidence between majority and minority is not enough unless it springs from oppression of the minority in the management of the company’s affairs, and such oppression must involve at least an element of lack of probity or fair dealing towards a member in the matter of his proprietary rights as a shareholder.\n\nOn the facts, the appellant failed to make out oppression of that kind.\n\nPrinciple: the classic Indian test of oppression, still applied under section 241 of the 2013 Act.' },
+  'cl-05': { title: 'V.S. Krishnan v. Westfort Hi-Tech Hospital Ltd.', citation: '(2008) 142 Comp Cas 235 (SC); (2008) 3 SCC 363', text: 'The dispute concerned the conduct of the affairs of a hospital company and the actions of those in control, challenged by members under sections 397 and 398 of the Companies Act, 1956.\n\nAfter reviewing the earlier judgments, the Supreme Court set out when oppression is made out: (a) where the conduct is harsh, burdensome and wrong; (b) where it is mala fide and for a collateral purpose, so that although the ultimate objective may be in the company’s interest, the immediate purpose gives some shareholders an advantage over others; (c) where the action is against probity and good conduct. An act may be fully permissible in law and yet oppressive: the test is not legality but whether it is against probity, good conduct, burdensome, harsh, wrong, mala fide or collateral. Once oppression is found, the power to remedy it is very wide. And whether an act is oppressive is basically a question of fact.\n\nPrinciple: legality is no defence to a charge of oppression. A petition should plead the purpose and effect of the act, not only its breach of law.' },
+  'cl-06': { title: 'Bengal Luxmi Cotton Mills Ltd., In re', citation: '(1965) 35 Comp Cas 187 (Cal)', text: 'A minority group of shareholders made charges of fraud and misconduct against those managing the company, without giving particulars.\n\nThe Calcutta High Court held that an applicant who wants the court to rely on and investigate charges of fraud and misconduct must give particulars. Vague allegations are not enough, and the court should decline to embark on an enquiry into them. A minority group may not have all the particulars in its possession; if so, it is entitled to discovery to obtain material, and it should apply for particulars. But it is not excused from giving them merely because it lacks them.\n\nPrinciple: in an oppression petition, every allegation of fraud, misappropriation or misconduct must be pleaded with particulars: dates, amounts, documents and persons.' },
+  'cl-07': { title: 'Dale & Carrington Investment (P.) Ltd. v. P.K. Prathapan', citation: '(2005) 1 SCC 212; (2004) 122 Comp Cas 161 (SC)', text: 'The managing director of a closely held company issued additional share capital to himself, turning his minority into a majority and gaining control.\n\nThe Supreme Court found that he had placed nothing on record to justify the further issue, and had not shown that proper procedure was followed. The conclusion was inevitable that the allotment was neither bona fide nor in the company’s interest, nor made by a proper and legal procedure. The only motive was to gain control. Directors hold the power to issue shares in a fiduciary capacity, to be used for the company’s benefit, not to alter the balance of control.\n\nThe entire allotment was set aside.\n\nPrinciple: an allotment made to gain control is mala fide and oppressive, whatever the board’s formal power to issue shares.' },
+  'cl-08': { title: 'Sudershan Chopra v. Company Law Board', citation: '(2004) 52 SCL 429 (P&H)', text: 'The company’s articles contained an arbitration clause for disputes among shareholders. In a petition alleging oppression and mismanagement, it was argued that the dispute had to go to arbitration.\n\nThe Punjab and Haryana High Court held that even with an arbitration clause in the articles, the statutory jurisdiction under sections 397 and 398 of the 1956 Act cannot be fettered. The jurisdiction of the Company Law Board, and the right of appeal from its orders, cannot be ousted even by the consent of the parties.\n\nPrinciple: oppression and mismanagement remedies, now under sections 241 and 242 before the NCLT, are statutory and cannot be contracted out of. Where the dispute is purely contractual under a shareholders’ agreement, the result may differ.' },
+  'cl-09': { title: 'Ayaaub Khan Noor Khan Pathan v. State of Maharashtra', citation: '(2013) 4 SCC 465', text: 'The question was whether a person could challenge an order passed in proceedings to which he was a stranger.\n\nThe Supreme Court held that only a person who has suffered a legal injury can challenge an act or order in a court of law. A writ under Article 226 lies to enforce a legal or fundamental right, or where there is a sustainable complaint that a statutory duty has been breached to the petitioner’s prejudice. A legal right means an entitlement arising out of legal rules. Summing up, the Court held that a person who raises a grievance must show how he has suffered a legal injury.\n\nPrinciple: the same idea governs “any person aggrieved” in section 421: the appellant must show that the NCLT’s order injures his legal rights.' },
+  'cl-10': { title: 'Union of India v. Popular Construction Co.', citation: '(2001) 8 SCC 470; AIR 2001 SC 4010', text: 'Section 34(3) of the Arbitration and Conciliation Act, 1996 allows an application to set aside an award within three months, extendable by thirty days for sufficient cause, “but not thereafter”. The question was whether section 5 of the Limitation Act could extend the time further.\n\nThe Supreme Court held that the words “but not thereafter” amount to an express exclusion within section 29(2) of the Limitation Act. Section 5 cannot be invoked, and the court has no power to condone delay beyond the period the special statute allows.\n\nPrinciple: where a special law fixes a period and a capped extension, the cap is absolute. The same reasoning applies to the 45 + 45 days in section 421(3) of the Companies Act, and to many similar provisions.' },
+  'cl-11': { title: 'L. Chandra Kumar v. Union of India', citation: '(1997) 3 SCC 261', text: 'Constitutional amendments and statutes had sought to exclude the jurisdiction of the High Courts over the decisions of administrative tribunals.\n\nA seven-judge bench of the Supreme Court held that the power of judicial review vested in the High Courts under Articles 226 and 227, and in the Supreme Court under Article 32, is part of the basic structure of the Constitution and cannot be excluded. Tribunals may function as courts of first instance, but their decisions remain subject to scrutiny by a division bench of the High Court having jurisdiction.\n\nPrinciple: NCLT and NCLAT orders remain open to writ jurisdiction. In practice, because the Companies Act provides an appeal to the Supreme Court, High Courts interfere only for breach of natural justice or lack of jurisdiction.' },
+  'cs-01': { title: 'Bell Cements Ltd.: board decisions without meetings', citation: 'Case study', text: 'Bell Cements Ltd. is a public company among the top 50 cement makers, incorporated in 1989 by a Kolkata family, with a capacity of 29.3 million tonnes, revenue of ₹9,455 crore and a market capitalisation of ₹45,411 crore. A shareholder complains that decisions to invest the company’s funds, borrow money, give loans and give guarantees or security have been taken without physical board meetings, without notice to directors and without filing resolutions with the Registrar.\n\nAnalysis. Section 179(3) requires these powers to be exercised only by resolutions passed at meetings of the Board (with limited delegation to committees and officers for some). Section 117 requires such resolutions to be filed in Form MGT-14. Taking them without meetings and without notice to all directors (s.173(3)) is a breach that prejudices the company, and, where it advantages those in control, is oppressive to the other members. Loans to entities in which directors are interested may also breach sections 184 to 186.\n\nWho may apply. Under section 244, the shareholder needs, alone or with others, at least 100 members or one-tenth of the members, or one-tenth of the issued capital; for a large listed company, 100 members is the practical route, or else an application for waiver. Since the complaint is about acts contrary to the Act, a class action under section 245(1)(e) is an alternative.\n\nDrafting. The petition at topic 17 pleads the transactions in a table with dates and amounts, shows they continue to the date of filing, cites Kalinga Tubes and Westfort, and maps each relief to section 242(2): setting aside the transactions, regulating future conduct, removing the managing director and appointing independent directors, with interim restraint.' },
+  'cs-02': { title: 'EBC JCK Ltd.: class action by 65 shareholders', citation: 'Case study', text: 'EBC JCK Ltd. is a listed integrated steel company. Employees notice that its directors have moved company funds to their personal accounts, are using company property for themselves and are ignoring the company’s rules. 65 shareholders holding 15% of the equity want to file a class action to restrain the directors from acts ultra vires the memorandum and articles.\n\nCan they? Yes. Under section 245(3)(i) read with rule 84(3), in a company with share capital the applicants must be at least 100 members or 5% of members (whichever is less), or members holding at least 5% of the issued capital of an unlisted company, or 2% of a listed company. The 65 members do not meet the numerical test unless they are 5% of all members, but holding 15% of the capital of a listed company, they comfortably meet the capital test.\n\nReliefs. Section 245(1)(a) and (b) (restraining ultra vires acts and breaches of the memorandum and articles), (e) (acts contrary to the Act, such as related-party use of assets without approval), and (g) (damages from the directors). The application is in Form NCLT-9, served on the company and the directors.\n\nWhat follows. If admitted, the Tribunal issues a public notice in Form NCLT-13 within seven days, consolidates any similar applications, and the order will bind all members. The applicants should also seek interim restraint on further transfers from company accounts, and consider an application under section 241 if they want removal of the directors.' },
+  'cs-03': { title: 'Timber Industries Pvt. Ltd.: compounding or adjudication?', citation: 'Case study', text: 'Timber Industries Pvt. Ltd., a Bengaluru aluminium extrusion maker incorporated in 1981 with income of ₹71.2 crore, failed to file its financial statements with the Registrar for three financial years, and did not comply with the CSR provisions. A new director noticed the defaults, and all the pending forms have since been filed. The module asks for an application for compounding before the NCLT.\n\nThe law has moved. Failure to file financial statements under section 137 and failure to comply with section 135 on CSR are no longer criminal offences: the Companies (Amendment) Acts of 2019 and 2020 converted them into civil penalties. They are dealt with by the adjudicating officer under section 454, not by compounding under section 441. A compounding application for them would be returned.\n\nWhat to do. The company should respond to the adjudicating officer’s show-cause notice (or approach the Registrar for adjudication), showing that the filings have been made. For section 137 defaults rectified before or within thirty days of the notice, section 454(3) proviso says no penalty is imposed and proceedings are deemed concluded. Otherwise the penalty is fixed after considering size, nature of default and repetition. For CSR, the unspent amount must be transferred as section 135(5)–(6) requires, and penalty follows under section 135(7).\n\nWhen compounding is right. Compounding remains for offences still punishable with fine, or with imprisonment or fine, or both. The draft at topic 20 is drafted for such an offence; the NCLT hears it only where the maximum fine exceeds ₹25 lakh, otherwise the Regional Director does.' },
+  'cs-04': { title: 'DVR Ltd.: winding up or insolvency?', citation: 'Case study', text: 'DVR Ltd., a listed drone maker that came to the market in 2012, has seen losses rise from ₹75 crore to ₹115 crore. All directors have resigned and new ones have been appointed. It cannot pay salaries or repay heavy secured loans from banks and financial institutions, and the promoters have pledged their entire 26% holding. The module asks for a petition for voluntary winding up by the company before the NCLT.\n\nThe route. The company is insolvent: it cannot pay its debts. Since 2016 that is a matter for the Insolvency and Bankruptcy Code, not the Companies Act. The company may itself initiate the corporate insolvency resolution process under section 10 of the Code, by an application in Form 6 to the NCLT, once the default is of ₹1 crore or more. Voluntary liquidation under section 59 of the Code is open only to a solvent company that declares it has no debt or can pay its debts in full. A Companies Act petition under section 271 is not the remedy for inability to pay debts, since that ground was omitted.\n\nWhen the Companies Act petition still fits. If the company had resolved by special resolution to be wound up by the Tribunal for reasons other than insolvency, or if one of the other section 271 grounds applied, the petition in Form WIN 2 (topic 22) would be used, with a statement of affairs in WIN 4.\n\nFor a listed company, the board must also disclose the default and the filing to the stock exchanges under regulation 30 of the LODR Regulations.' },
+  'cs-05': { title: 'HIJ Infocom Ltd. and I Kall Ltd.: amalgamation of listed companies', citation: 'Case study', text: 'HIJ Infocom Ltd. (listed; authorised capital ₹15 crore, paid-up ₹7.5 crore; IT hardware, software and total IT solutions; promoters hold 58.33%) is to absorb I Kall Ltd. (listed; authorised capital ₹11 crore, paid-up ₹9 crore; networking and connectivity devices). The question records that HIJ’s shareholders consented at an EGM on 22 April 2021 and asks for a specimen petition to the NCLT.\n\nSequence. Under sections 230–232, member approval is given at the meeting the NCLT convenes on the first-motion application (or the Tribunal dispenses with it), not at an ordinary EGM held beforehand. For listed companies, the scheme must first be filed with the stock exchanges for observation letters under regulation 37 of the LODR Regulations; SEBI’s requirements on valuation, fairness opinions and, in specified cases, approval by a majority of public shareholders apply. An earlier EGM resolution may show intent, but it does not replace the Tribunal-convened meeting.\n\nThe petition. After the meetings, the chairperson reports in Form CAA.4 and the companies file the second-motion petition in Form CAA.5 within seven days, showing compliance with every direction, the result of voting, the observation letters, the auditors’ certificates on accounting treatment and the absence of pending investigations. The specimen at topic 25 follows this structure.' }
+};
+
+/* ───────────── Chapter 13 · Adjudications and Appeals under SEBI Laws ───────────── */
+LEARN.drafting['drafting-13'] = [
+  {
+    id: 'drafting-13-t01', title: 'SEBI’s enforcement powers',
+    key: 'SEBI protects investors and regulates the securities market through three streams of action: directions (including disgorgement) under ss.11, 11B and 11D, penalties imposed by an adjudicating officer under ss.15A–15HB read with s.15I (or by SEBI itself under ss.11(4A) and 11B(2)), and enquiry proceedings against intermediaries under s.12(3); criminal prosecution under s.24 sits alongside.',
+    body: [
+      { type: 'p', text: 'The Securities and Exchange Board of India was established under the SEBI Act, 1992 with a twofold objective: to protect the interests of investors in securities, and to promote the development of, and regulate, the securities market. To do that it needs teeth, and the Act, the Securities Contracts (Regulation) Act, 1956 (SCRA) and the Depositories Act, 1996 (together, the “SEBI laws”) give it several.' },
+      { type: 'list', items: [
+        'Directions under sections 11(4) and 11B: after an enquiry, SEBI may issue directions in the interest of investors or the orderly development of the market, to prevent the affairs of an intermediary being conducted to investors’ detriment, or to secure its proper management. Directions may go to any intermediary or person associated with the market, or to a company on matters in section 11A.',
+        'Disgorgement: the Explanation to section 11B confirms that directions include requiring a person who made a profit or averted a loss by a contravention to disgorge an equivalent amount.',
+        'Cease and desist (s.11D): SEBI may order a person to cease and desist from a contravention.',
+        'Penalties under sections 15A–15HB, imposed by an adjudicating officer after an inquiry (s.15I). Since 2018, SEBI itself may also impose these penalties in proceedings under sections 11(4A) and 11B(2).',
+        'Enquiry proceedings under section 12(3): suspension or cancellation of an intermediary’s certificate of registration.',
+        'Prosecution: offences under section 24 are tried by the Special Court; some are compoundable under section 24A.'
+      ] },
+      { type: 'p', text: 'The civil and administrative stream (directions, penalties, suspension) and the criminal stream (prosecution) run independently. A person may face a penalty order and a criminal complaint on the same facts, and the settlement and compounding routes (topics 10 to 13) map onto these two streams.' },
+      { type: 'section', act: 'SEBI Act, 1992', sec: '11B', name: 'Power to issue directions and levy penalty', text: '(1) Save as otherwise provided in section 11, if after making or causing to be made an enquiry, the Board is satisfied that it is necessary,— (i) in the interest of investors, or orderly development of securities market; or (ii) to prevent the affairs of any intermediary or other persons referred to in section 12 being conducted in a manner detrimental to the interest of investors or securities market; or (iii) to secure the proper management of any such intermediary or person, it may issue such directions,— (a) to any person or class of persons referred to in section 12, or associated with the securities market; or (b) to any company in respect of matters specified in section 11A, as may be appropriate in the interests of investors in securities and the securities market.' },
+      { type: 'p', text: 'Appeals from SEBI’s orders and from adjudicating officers’ orders lie to the Securities Appellate Tribunal (SAT), and from SAT to the Supreme Court on a question of law (topics 14 to 16). A company secretary in practice may appear for a party before SEBI and before SAT.' },
+      { type: 'example', text: 'A listed company’s promoter sells shares while in possession of unpublished results. SEBI may, in one proceeding, direct him to disgorge the loss he avoided, restrain him from the market for a period and impose a penalty under section 15G; separately it may file a criminal complaint under section 24. He may apply to settle the civil proceedings and, if prosecuted, to compound the offence.' }
+    ]
+  },
+  {
+    id: 'drafting-13-t02', title: 'Penalties under the SEBI Act (ss.15A–15HB)',
+    key: 'Most procedural defaults (failure to furnish information, enter into client agreements, redress grievances, comply with mutual fund, AMC, investment adviser and broker rules) carry ₹1 lakh to ₹1 lakh a day up to ₹1 crore; insider trading (s.15G) and non-disclosure of acquisitions and takeovers (s.15H) carry ₹10 lakh to ₹25 crore or three times the profit, fraudulent and unfair trade practices (s.15HA) ₹5 lakh to ₹25 crore or three times the profit, and the residuary s.15HB ₹1 lakh to ₹1 crore.',
+    body: [
+      { type: 'p', text: 'The SEBI Act attaches a specific penalty to each class of default. A notice and the order that follows must name the exact section, because the range of penalty and the factors to be weighed depend on it.' },
+      { type: 'list', items: [
+        '15A: failure to furnish documents, returns or reports to SEBI, to file them within time, filing false or incomplete information, or failure to maintain books and records: not less than ₹1 lakh, up to ₹1 lakh for each day of failure, maximum ₹1 crore.',
+        '15B: an intermediary failing to enter into a required agreement with a client: the same range.',
+        '15C: a listed company or registered intermediary failing to redress investor grievances within the time SEBI specifies after being called upon: the same range.',
+        '15D: defaults by collective investment schemes and mutual funds, such as operating without registration, breaching registration conditions, failing to list schemes, despatch unit certificates, refund application money or invest as required: the same range for each.',
+        '15E: an asset management company breaching regulations restricting its activities: the same range.',
+        '15EA: alternative investment funds, InvITs and REITs breaching regulations or directions: the same range, or three times the gains, whichever is higher.',
+        '15EB: investment advisers and research analysts breaching regulations or directions: the same range.',
+        '15F: stock brokers failing to issue contract notes in the form the exchange specifies (₹1 lakh to ₹1 crore), failing to deliver securities or pay investors (₹1 lakh a day up to ₹1 crore), or charging excess brokerage (₹1 lakh up to five times the excess, whichever is higher).',
+        '15G: insider trading, that is, dealing on the basis of unpublished price-sensitive information, communicating it except in the ordinary course of business or under law, or counselling another to deal on it: not less than ₹10 lakh, up to ₹25 crore or three times the profit, whichever is higher.',
+        '15H: failing to disclose shareholding before acquisition, to make a public announcement, to send a letter of offer, or to pay consideration under an open offer: not less than ₹10 lakh, up to ₹25 crore or three times the profit, whichever is higher.',
+        '15HA: fraudulent and unfair trade practices: not less than ₹5 lakh, up to ₹25 crore or three times the profit, whichever is higher.',
+        '15HAA: knowingly altering, destroying or concealing records to impede an investigation, or unauthorised access to, copying of, or damage to SEBI’s regulatory database.',
+        '15HB: any contravention for which no separate penalty is provided: not less than ₹1 lakh, up to ₹1 crore.'
+      ] },
+      { type: 'p', text: 'Sums realised as penalties are credited to the Consolidated Fund of India (s.15JA); disgorged amounts go to the Investor Protection and Education Fund.' },
+      { type: 'example', text: 'A listed company fails, for 40 days after SEBI’s written direction, to resolve 25 investor complaints about non-receipt of dividend. The penalty is under section 15C: at least ₹1 lakh, and up to ₹1 lakh for each of the 40 days, that is up to ₹40 lakh, within the ₹1 crore cap. The adjudicating officer fixes the figure after weighing the factors in section 15J.' }
+    ]
+  },
+  {
+    id: 'drafting-13-t03', title: 'Penalties under the SCRA and the Depositories Act',
+    key: 'The SCRA mirrors the SEBI Act’s scheme: s.23 makes core contraventions criminal (up to 10 years or ₹25 crore fine), while ss.23A–23H impose civil penalties on listed companies, brokers and exchanges, notably up to ₹25 crore for breach of listing or delisting conditions (s.23E) and ₹5–25 crore for excess dematerialisation (s.23F); the Depositories Act does the same in ss.19A–19G, with ₹5–25 crore for ignoring SEBI’s directions (s.19F).',
+    body: [
+      { type: 'h', text: 'Securities Contracts (Regulation) Act, 1956' },
+      { type: 'list', items: [
+        'Section 23 (criminal): failing to comply with SEBI’s requisition under section 6(4), contracts in breach of sections 13, 16, 17, 17A, 18A or 19, running an unrecognised exchange, or touting for illegal contracts is punishable on conviction with imprisonment up to ten years, fine up to ₹25 crore, or both, without prejudice to any penalty imposed by the adjudicating officer. Section 23(2) covers contracts against section 15, breach of sections 21, 21A or 22, and disobedience of SAT’s orders.',
+        '23A: failure to furnish information to the exchange or SEBI within time under the listing agreement or bye-laws, or to maintain books: ₹1 lakh, up to ₹1 lakh a day, maximum ₹1 crore.',
+        '23B: failure to enter into an agreement with clients: the same.',
+        '23C: a broker or listed company failing to redress investor grievances when called upon by SEBI or the exchange: the same.',
+        '23D: a broker failing to segregate client securities or money, or using them for himself or another client: ₹1 lakh to ₹1 crore.',
+        '23E: a company, mutual fund, REIT, InvIT or AIF failing to comply with listing or delisting conditions: ₹5 lakh to ₹25 crore.',
+        '23F: an issuer dematerialising more securities than issued, or delivering unlisted securities: ₹5 crore to ₹25 crore, or three times the gain, whichever is higher.',
+        '23G and 23GA: a stock exchange or clearing corporation failing to furnish returns, amend bye-laws as directed, or conduct business in accordance with SEBI’s rules.',
+        '23H: residuary: ₹1 lakh to ₹1 crore.'
+      ] },
+      { type: 'h', text: 'Depositories Act, 1996' },
+      { type: 'list', items: [
+        '19A–19E: failure to furnish information, enter into agreements, redress grievances, dematerialise or issue certificates on time, or reconcile records: ₹1 lakh, up to ₹1 lakh a day, maximum ₹1 crore.',
+        '19F: failure to comply with SEBI’s directions under section 19: ₹5 crore to ₹25 crore, or three times the gain, whichever is higher.',
+        '19FA: a depository failing to conduct business fairly with participants and issuers.',
+        '19G: residuary: ₹1 lakh to ₹1 crore.'
+      ] },
+      { type: 'p', text: 'Adjudication under these Acts follows the same pattern: section 23-I of the SCRA and section 19H of the Depositories Act empower SEBI to appoint adjudicating officers, and parallel procedure rules of 2005 apply.' },
+      { type: 'example', text: 'A registrar to an issue fails for three months to reconcile dematerialised holdings with the issued capital of a client company. The default falls under section 19E of the Depositories Act: penalty from ₹1 lakh up to ₹1 lakh for each day, capped at ₹1 crore.' }
+    ]
+  },
+  {
+    id: 'drafting-13-t04', title: 'Stock exchange fines for listing non-compliance',
+    key: 'Under SEBI’s standard operating procedure (circular of 22 January 2020, now in SEBI’s LODR master circular), stock exchanges levy fixed fines for specified LODR breaches, such as ₹1,000 a day for no compliance officer (reg 6(1)), ₹5,000 a day for improper board composition (reg 17(1)) and ₹5,000 a day for late financial results (reg 33), followed by suspension of trading and freezing of promoter holdings if fines stay unpaid; fines must rest on a provision with force of law, as SAT held in Century Enka.',
+    body: [
+      { type: 'p', text: 'Beyond SEBI’s own penalties, the stock exchanges impose fines for breaches of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. The framework began with circulars of 2015, 2016 and 3 May 2018, and was replaced by the circular of 22 January 2020, applicable to compliance periods ending on or after 30 June 2020. It is now carried in SEBI’s master circular on the LODR Regulations, which should be checked for current amounts.' },
+      { type: 'h', text: 'Typical fines for listed equity issuers' },
+      { type: 'list', items: [
+        'Regulation 6(1), no qualified company secretary as compliance officer: ₹1,000 a day.',
+        'Regulation 7(1), no share transfer agent: ₹1,000 a day.',
+        'Regulation 13(1) and 13(3), investor complaints and the quarterly complaints statement: ₹1,000 a day.',
+        'Regulation 17(1), board composition, including failure to appoint a woman director: ₹5,000 a day.',
+        'Regulations 18, 19, 20 and 21, constitution of the audit, nomination and remuneration, stakeholders’ relationship and risk management committees: ₹2,000 a day each.',
+        'Regulation 29(2)/(3), late prior intimation of a board meeting: ₹10,000 per instance per item.',
+        'Regulation 31, late shareholding pattern: ₹2,000 a day.',
+        'Regulation 33, late financial results: ₹5,000 a day.',
+        'Regulation 34, late annual report: ₹2,000 a day.',
+        'Regulation 44(3), late voting results: ₹10,000 per instance.',
+        'Regulation 46, website norms: advisory or warning letters, then ₹10,000 per additional letter beyond four in a year.'
+      ] },
+      { type: 'p', text: 'Similar schedules apply, from 1 August 2022, to issuers of listed non-convertible securities (for example, ₹5,000 a day for late results under regulation 52) and to issuers of listed commercial paper. If fines remain unpaid or the default continues, the exchanges may move the scrip to a restricted trading segment, suspend trading and freeze the holdings of the promoter and promoter group. A company may apply to the exchange for waiver of a fine, giving reasons.' },
+      { type: 'caselaw', text: 'Century Enka Ltd. v. SEBI (SAT, 25 March 2022): a fine of ₹5,000 a day for falling below six directors under regulation 17(1) was quashed, because regulation 17(1) prescribes no period to fill a casual vacancy, and an exchange cannot invent one; a fine must rest on a statute or a circular having the force of law.', ref: 'cl-01' },
+      { type: 'example', text: 'A listed company’s compliance officer resigns on 1 March and a new company secretary joins on 20 April. The exchange levies ₹1,000 a day for the gap. The company secretary advising the company pays under protest and files a waiver application within the exchange’s timeline, explaining the recruitment steps taken and attaching the board’s interim designation of a compliance officer.' }
+    ]
+  },
+  {
+    id: 'drafting-13-t05', title: 'The adjudicating officer and his powers (s.15I)',
+    key: 'SEBI appoints an officer not below the rank of Division Chief as adjudicating officer to hold an inquiry and impose penalties under ss.15A–15HB (and the parallel SCRA and Depositories Act sections), with power to summon persons and call for documents; SEBI may call for the record and enhance an erroneous penalty after hearing the person, but only within three months of the order or before the appeal is disposed of, whichever is earlier.',
+    body: [
+      { type: 'section', act: 'SEBI Act, 1992', sec: '15-I', name: 'Power to adjudicate', text: '(1) For the purpose of adjudging under sections 15A, 15B, 15C, 15D, 15E, 15EA, 15EB, 15F, 15G, 15H, 15HA and 15HB, the Board may appoint any officer not below the rank of a Division Chief to be an adjudicating officer for holding an inquiry in the prescribed manner after giving any person concerned a reasonable opportunity of being heard for the purpose of imposing any penalty. (2) While holding an inquiry the adjudicating officer shall have power to summon and enforce the attendance of any person acquainted with the facts and circumstances of the case to give evidence or to produce any document which in the opinion of the adjudicating officer, may be useful for or relevant to the subject-matter of the inquiry and if, on such inquiry, he is satisfied that the person has failed to comply with the provisions of any of the sections specified in sub-section (1), he may impose such penalty as he thinks fit in accordance with the provisions of any of those sections.' },
+      { type: 'p', text: 'Section 23-I of the SCRA and section 19H of the Depositories Act are drafted the same way for penalties under those Acts.' },
+      { type: 'h', text: 'SEBI’s power of revision' },
+      { type: 'p', text: 'Under section 15-I(3), SEBI may call for and examine the record of any adjudication. If it considers the order erroneous to the extent it is not in the interests of the securities market, it may, after such inquiry as it deems necessary, pass an order enhancing the penalty. Two safeguards apply: the person must be heard first, and the power lapses three months after the adjudicating officer’s order or on disposal of an appeal against it under section 15T, whichever is earlier.' },
+      { type: 'h', text: 'What the adjudicating officer can do' },
+      { type: 'list', items: [
+        'Hold an inquiry in the manner prescribed by the 1995 Rules (topic 6).',
+        'Summon and enforce the attendance of any person acquainted with the facts.',
+        'Require production of documents useful or relevant to the inquiry.',
+        'Impose such penalty as he thinks fit within the range the section allows.'
+      ] },
+      { type: 'p', text: 'The officer is not bound by the Evidence Act, but he is bound by natural justice: the notice must disclose the case, the material relied on must be shared, and the noticee must be heard.' },
+      { type: 'example', text: 'An adjudicating officer imposes ₹2 lakh on a broker for failing to segregate client funds of ₹40 crore. SEBI, reviewing the record a month later, thinks the penalty inadequate. It issues notice to the broker, hears him, and enhances the penalty to ₹50 lakh. Had four months passed since the order, or had SAT already decided the broker’s appeal, SEBI could not have done so.' }
+    ]
+  },
+  {
+    id: 'drafting-13-t06', title: 'Procedure of the inquiry (rule 4) and replying to a show-cause notice',
+    key: 'The adjudicating officer first issues a show-cause notice stating the alleged offence and giving at least 14 days to reply; if he decides an inquiry is needed, he fixes a hearing at which the provisions alleged to be breached are explained and the noticee may produce documents and evidence (the Evidence Act does not bind him); hearing may be waived at the noticee’s request, and a noticee who fails to appear may be proceeded against in his absence.',
+    body: [
+      { type: 'p', text: 'The SEBI (Procedure for Holding Inquiry and Imposing Penalties) Rules, 1995 govern the inquiry, with parallel rules of 2005 under the SCRA and the Depositories Act.' },
+      { type: 'list', items: [
+        'Show-cause notice (r.4(1)–(2)): SEBI or the adjudicating officer issues a notice requiring the person to show cause, within a period of not less than fourteen days from service, why an inquiry should not be held. It must indicate the nature of the offence alleged.',
+        'Hearing notice (r.4(3)): if, after considering the reply, an inquiry is thought necessary, a notice fixes a date for appearance in person or through a lawyer or other authorised representative.',
+        'Explaining the charge (r.4(4)): on that date the officer explains the alleged offence and the provisions said to be contravened.',
+        'Evidence (r.4(5)): the noticee may produce documents and evidence; the hearing may be adjourned; the Evidence Act, 1872 does not bind the officer. At the noticee’s request, the hearing may be waived and the matter decided on the written reply.',
+        'Presenting officer (r.4(5A)): SEBI may appoint a presenting officer.',
+        'Summons (r.4(6)): the officer may summon persons and documents.',
+        'Absence (r.4(7)): if the noticee fails to appear, the inquiry may proceed in his absence, with reasons recorded.'
+      ] },
+      { type: 'h', text: 'Drafting the reply' },
+      { type: 'p', text: 'The reply is the most important document in the proceeding, because the officer decides largely on it. It should: seek inspection of the documents relied on before replying, if they are not annexed; deal with each allegation in the notice by paragraph; raise preliminary objections (limitation of time, jurisdiction, wrong section) first; distinguish facts admitted from facts denied; set out mitigating factors under section 15J; and ask for a personal hearing.' },
+      { type: 'draft', title: 'Reply to show-cause notice under rule 4', lines: [
+        "^BEFORE THE ADJUDICATING OFFICER, SECURITIES AND EXCHANGE BOARD OF INDIA",
+        "^In the matter of {{name of company}}",
+        "^Show-cause notice No. {{number}} dated {{date}}",
+        "^REPLY ON BEHALF OF {{NAME OF NOTICEE}}",
+        "1. The noticee received the above notice on {{date}}. It alleges that the noticee [[failed to make disclosure under regulation 7(2)(a) of the SEBI (Prohibition of Insider Trading) Regulations, 2015 of trades on {{dates}}, and proposes penalty under section 15A(b) of the SEBI Act, 1992.]] This reply is filed within the time allowed.",
+        "2. Preliminary submissions:",
+        "~(a) [[By letter dated {{date}}, the noticee sought inspection of the BSE report and trade data relied on in the notice. Inspection was granted on {{date}}. The noticee reserves the right to supplement this reply.]]",
+        "~(b) [[The trades on {{date}} were below the threshold of ₹10 lakh in value over a calendar quarter in regulation 7(2)(a), and required no disclosure.]]",
+        "3. Reply on merits:",
+        "~(a) [[The noticee admits that the disclosure for trades on {{date}} was made on {{date}}, {{number}} days late.]]",
+        "~(b) [[The delay arose because {{reason}}. The noticee did not trade again during the period, and the delayed disclosure was available to the market before the next trading window opened.]]",
+        "4. Factors under section 15J:",
+        "~(a) [[No disproportionate gain or unfair advantage accrued to the noticee; the shares were bought and are still held.]]",
+        "~(b) [[No loss was caused to any investor.]]",
+        "~(c) [[The default is not repetitive; this is the noticee’s first proceeding under the securities laws.]]",
+        "5. [[The noticee requests an opportunity of personal hearing through its authorised representative, {{name}}, Company Secretary in Practice, whose authorisation and consent are annexed.]]",
+        "6. The noticee prays that the proceedings be dropped or, in the alternative, that a minimal penalty be imposed having regard to the above.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Noticee}}",
+        ">Through {{authorised representative}}",
+        "Enclosures: authorisation and consent of the representative; copies of disclosures filed with the stock exchange; demat statement for {{period}}."
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-13-t07', title: 'Fixing the quantum of penalty (s.15J)',
+    key: 'In fixing the penalty, SEBI or the adjudicating officer must have regard to the disproportionate gain or unfair advantage made, the loss caused to investors and the repetitive nature of the default; the Supreme Court in Bhavesh Pabari held these factors illustrative, not exhaustive, while civil penalty for a proven contravention does not need proof of intention (Shriram Mutual Fund).',
+    body: [
+      { type: 'section', act: 'SEBI Act, 1992', sec: '15J', name: 'Factors to be taken into account while adjudging quantum of penalty', text: 'While adjudging quantum of penalty under section 15-I or section 11 or section 11B, the Board or the adjudicating officer shall have due regard to the following factors, namely:— (a) the amount of disproportionate gain or unfair advantage, wherever quantifiable, made as a result of the default; (b) the amount of loss caused to an investor or group of investors as a result of the default; (c) the repetitive nature of the default. Explanation.—For the removal of doubts, it is clarified that the power to adjudge the quantum of penalty under sections 15A to 15E, clauses (b) and (c) of section 15F, 15G, 15H and 15HA shall be and shall always be deemed to have been exercised under the provisions of this section.' },
+      { type: 'p', text: 'Section 23J of the SCRA and section 19-I of the Depositories Act are the same. Rule 5(2) of the 1995 Rules repeats the three factors for the order.' },
+      { type: 'caselaw', text: 'Adjudicating Officer, SEBI v. Bhavesh Pabari (2019) 5 SCC 90: the factors in section 15J are illustrative, not exhaustive; the adjudicating officer has discretion to fix the penalty within the statutory range after weighing all aggravating and mitigating circumstances.', ref: 'cl-03' },
+      { type: 'caselaw', text: 'SEBI v. Shriram Mutual Fund (2006) 5 SCC 361: penalty is attracted as soon as a contravention of the statutory obligation is established; the intention of the party is wholly irrelevant to civil liability for penalty.', ref: 'cl-04' },
+      { type: 'p', text: 'The two decisions work together. Shriram decides liability: once the default is proved, a penalty follows, and good faith is no defence. Bhavesh Pabari decides quantum: within the range, the officer may consider every relevant circumstance, including the absence of gain or loss, the size of the default, and the noticee’s conduct, which is why the mitigating factors in a reply matter so much.' },
+      { type: 'caselaw', text: 'Mega Resources Ltd. v. SEBI (SAT): ignorance of law is no excuse; and where a disclosure and open-offer obligation continued after the penalty was raised from ₹5 lakh to ₹25 crore, the enhanced provision applied, so a penalty of ₹50 lakh was upheld.', ref: 'cl-02' },
+      { type: 'casestudy', text: 'Mahamaya Steel Industries Ltd. (adjudication order, 5 October 2018): a promoter-group member who repeatedly failed to disclose trades under regulation 7(2)(a) of the PIT Regulations was penalised ₹2 lakh under section 15A(b), after weighing the section 15J factors.', ref: 'cs-01' }
+    ]
+  },
+  {
+    id: 'drafting-13-t08', title: 'The order, its service, and recovery of dues',
+    key: 'The order states the provisions breached and brief reasons, is dated and signed, and may be corrected for an apparent error within 15 days (rule 5); copies go to the noticee and SEBI (rule 6) and are served by hand, post, fax or digitally signed e-mail, then by affixing, then by newspaper (rule 7); unpaid penalties and disgorgement are recovered by a Recovery Officer by attachment, sale, arrest or receivership (s.28A), and liability survives against legal representatives to the extent of the estate (s.28B).',
+    body: [
+      { type: 'h', text: 'The order (rules 5 and 6)' },
+      { type: 'list', items: [
+        'If satisfied that the person is liable, the officer imposes penalty by a written order, having regard to the section 15J factors.',
+        'The order specifies the provisions contravened and contains brief reasons; it is dated and signed.',
+        'An error apparent on the face of the record (a typographical slip or one needing no long reasoning to see) may be rectified by the officer on his own motion, or on the affected person’s application within fifteen days of the order.',
+        'A copy goes to the person concerned and to SEBI.'
+      ] },
+      { type: 'h', text: 'Service (rule 7)' },
+      { type: 'p', text: 'Notices and orders are served by delivery to the person or his authorised agent, or by fax, e-mail or instant messaging with e-mail, courier, speed post or registered post to his residence or business address. A fax must say so and state the number of pages; an e-mail must be digitally signed, and a bounced e-mail is not valid service. If these fail, the notice is affixed on the outer door of the premises with a report in the presence of two witnesses; if that fails, it is published in two newspapers, one English daily with national circulation and one in the regional language.' },
+      { type: 'h', text: 'Recovery (s.28A)' },
+      { type: 'p', text: 'If a person fails to pay a penalty, to refund money or disgorge as directed, or to pay fees due to SEBI, a Recovery Officer draws up a certificate and recovers the amount by attachment and sale of movable or immovable property, attachment of bank accounts, arrest and detention, or appointment of a receiver. The Income-tax Act’s recovery machinery (sections 220 to 227, 228A, 229, 232 and the Second and Third Schedules) applies. Property transferred to a spouse, minor child or son’s wife without adequate consideration after the amount fell due is treated as the defaulter’s own. Recovery of amounts due under directions has priority over other claims. Section 23JB of the SCRA and section 19-IB of the Depositories Act are the same.' },
+      { type: 'h', text: 'Death of the defaulter (s.28B)' },
+      { type: 'p', text: 'A legal representative is liable to pay what the deceased would have paid, but for a penalty only if it was imposed before the death. Proceedings for disgorgement, refund or recovery (but not for levy of penalty) continue or may be begun against the legal representative. His liability is limited to the value of the estate, though he becomes personally liable to the extent he disposes of or charges estate assets while the liability is unpaid.' },
+      { type: 'example', text: 'A noticee is directed to disgorge ₹3 crore and dies before paying. His son, who inherits a flat worth ₹2 crore, is liable to the extent of ₹2 crore. A proceeding to levy a fresh penalty for the same default cannot be started against the son. If the son sells the flat before paying, he becomes personally liable to the extent of its value.' }
+    ]
+  },
+  {
+    id: 'drafting-13-t09', title: 'Insider trading: lessons from decided cases',
+    key: 'Early cases defined who is an insider and what information is “unpublished” (Hindustan Lever, Sun Infoways), required brokers to frame internal codes (Kedar Nath Agarwal), and once accepted motive as a defence (Rakesh Agrawal); the PIT Regulations, 2015 now define UPSI and “generally available information”, presume that an insider who trades while in possession of UPSI traded on it, and list the limited defences.',
+    body: [
+      { type: 'p', text: 'Insider trading is penalised under section 15G of the SEBI Act and prohibited by the SEBI (Prohibition of Insider Trading) Regulations, 2015, which replaced the 1992 Regulations. The early cases under the 1992 Regulations shaped the present law, and some of their reasoning has since been overtaken.' },
+      { type: 'caselaw', text: 'Hindustan Lever Ltd. v. SEBI (1998) 18 SCL 311: HLL, which bought shares of Brooke Bond Lipton India from UTI two weeks before their merger was announced, was an insider because both companies shared a parent and directors; merger information was price-sensitive even between two healthy companies.', ref: 'cl-06' },
+      { type: 'caselaw', text: 'In re Sun Infoways Ltd. (SAT): a statutory auditor could not reasonably be expected to have access to the board’s policy decision on a merger, so the auditor was not shown to be an insider and the penalty was set aside.', ref: 'cl-07' },
+      { type: 'caselaw', text: 'Kedar Nath Agarwal v. SEBI (SAT): a stock broker, as a registered intermediary, must frame a code of internal procedures and conduct to prevent insider trading, even if no instance of insider dealing is shown.', ref: 'cl-08' },
+      { type: 'caselaw', text: 'Rakesh Agrawal v. SEBI (2004) 49 SCL 351 (SAT): a managing director who bought shares through a relative to help an acquirer reach 51% was held not guilty of insider trading, because he acted in the company’s interest and made no unfair gain.', ref: 'cl-05' },
+      { type: 'h', text: 'The law today' },
+      { type: 'list', items: [
+        'UPSI is information relating to a company or its securities, directly or indirectly, that is not generally available and which on becoming generally available is likely to materially affect the price; it ordinarily includes financial results, dividends, changes in capital structure, mergers, demergers, acquisitions, delistings, disposals and expansion of business, and changes in key managerial personnel (reg 2(1)(n)).',
+        '“Generally available information” is information accessible to the public on a non-discriminatory basis (reg 2(1)(e)); speculative media reports are not publication.',
+        'An insider shall not trade when in possession of UPSI (reg 4(1)). When an insider trades while in possession of UPSI, the trades are presumed to have been motivated by it, and the insider may prove his innocence only by the defences listed in the proviso (such as off-market inter se transfers between insiders in possession of the same UPSI, block deals, trades under a pre-approved trading plan, or trades by non-individuals with information barriers).',
+        'An insider shall not communicate UPSI except for legitimate purposes, performance of duties or discharge of legal obligations (reg 3).',
+        'Promoters, members of the promoter group, designated persons and directors must disclose trades above ₹10 lakh in a calendar quarter within two trading days (reg 7(2)).'
+      ] },
+      { type: 'p', text: 'So Rakesh Agrawal’s reliance on motive would no longer carry the day by itself: the 2015 Regulations shift the burden to the insider and confine him to the listed defences. And Shriram Mutual Fund (topic 7) holds that intention is irrelevant to civil penalty once the contravention is proved.' },
+      { type: 'casestudy', text: 'NextDial Ltd.: the share price rises from ₹10 to ₹50 between April and September 2022 while a share purchase agreement for 40% (with change of management) is discussed from 1 April and signed on 25 April. The promoter and his wife traded throughout.', ref: 'cs-06' }
+    ]
+  },
+  {
+    id: 'drafting-13-t10', title: 'Compounding of offences under SEBI laws (s.24A)',
+    key: 'An offence under the SEBI Act, SCRA or Depositories Act that is not punishable with imprisonment only or with imprisonment and fine may be compounded, before or after proceedings begin, by SAT or the court where the case is pending (s.24A; s.23N SCRA; s.22A DA); SEBI’s consent is not mandatory but its view deserves deference (Prakash Gupta), and immunity from prosecution for full disclosure is a separate power of the Central Government on SEBI’s recommendation (s.24B).',
+    body: [
+      { type: 'section', act: 'SEBI Act, 1992', sec: '24A', name: 'Composition of certain offences', text: 'Notwithstanding anything contained in the Code of Criminal Procedure, 1973, any offence punishable under this Act, not being an offence punishable with imprisonment only, or with imprisonment and also with fine, may either before or after the institution of any proceeding, be compounded by a Securities Appellate Tribunal or a court before which such proceedings are pending.' },
+      { type: 'p', text: 'Compounding belongs to the criminal stream. The accused pays compounding charges instead of facing the consequences of prosecution, saving cost, time and anxiety. Only offences punishable with fine alone, or with imprisonment or fine, or both, can be compounded. Section 23N of the SCRA and section 22A of the Depositories Act are identical. The Code of Criminal Procedure is now the Bharatiya Nagarik Suraksha Sanhita, 2023 (in force 1 July 2024); the non-obstante clause applies to it in the same way.' },
+      { type: 'caselaw', text: 'Prakash Gupta v. SEBI (Supreme Court, 23 July 2021): section 24A does not require SEBI’s consent before SAT or a court compounds an offence, but SEBI’s view (through its High Powered Advisory Committee) deserves due deference and should be departed from only if mala fide or manifestly arbitrary; offences of a public character affecting the market should not be compounded even if restitution has been made.', ref: 'cl-09' },
+      { type: 'h', text: 'Guidelines from Prakash Gupta' },
+      { type: 'list', items: [
+        'Apply the factors in SEBI’s guidelines on consent orders and composition of offences (2007 FAQs, now reflected in the Settlement Regulations, regulation 33).',
+        'Give due deference to SEBI and its HPAC, since they judge the effect of non-prosecution on the market.',
+        'Compounding rests on the aggrieved party having been restored and consenting to end the dispute; since the offences are public and the victims are often absent, SEBI’s opinion on restitution is essential.',
+        'Even with restitution, an offence of public character whose non-prosecution would affect the public should not be compounded.'
+      ] },
+      { type: 'h', text: 'Immunity (s.24B)' },
+      { type: 'p', text: 'Section 24B is different in kind. The Central Government, on SEBI’s recommendation, may grant a person immunity from prosecution if satisfied that he has made a full and true disclosure of the alleged violation, subject to conditions (including payment). SEBI’s recommendation does not bind the Government, and the immunity may be withdrawn if the person does not comply with the conditions or gave false evidence. Where Parliament wanted SEBI’s recommendation to matter, it said so; its silence in section 24A was one of the Supreme Court’s reasons in Prakash Gupta.' },
+      { type: 'p', text: 'Under regulation 33 of the Settlement Regulations, SEBI applies the settlement procedure and Schedule II mutatis mutandis in deciding what terms to propose on a compounding application.' },
+      { type: 'example', text: 'A director prosecuted under section 24 for failing to comply with a SEBI direction to furnish information applies to the Special Court to compound the offence after furnishing everything. SEBI does not object, and the court compounds it on payment. Had the charge been large-scale price rigging during an IPO, as in Prakash Gupta, the court would likely refuse even with SEBI’s consent, because the offence affects the market as a whole.' }
+    ]
+  },
+  {
+    id: 'drafting-13-t11', title: 'Settlement of civil and administrative proceedings (s.15JB)',
+    key: 'Any person facing or likely to face proceedings under ss.11, 11B, 11D, 12(3) or 15-I may apply to SEBI to settle them on payment and other terms (s.15JB); under the Settlement Regulations, 2018 the application must be made within 60 days of the show-cause notice, with full and true disclosure, one application per cause of action; matters with market-wide impact, large investor losses or damage to market integrity, and applicants who are wilful defaulters or fugitives, are generally not settled; no appeal lies against a settlement order.',
+    body: [
+      { type: 'p', text: 'A consent or settlement order settles administrative or civil proceedings between SEBI and a person who may prima facie have violated securities laws. It may settle all issues or reserve some (stating precisely which), and may or may not include a finding that a violation occurred. The point is a wider range of remedies, appropriate sanction and deterrence, without years of litigation before SEBI, SAT and the courts, freeing SEBI’s resources for cases that need the full process. A settlement does not waive SEBI’s statutory powers: if the objectives are not met, it may proceed.' },
+      { type: 'section', act: 'SEBI Act, 1992', sec: '15JB', name: 'Settlement of administrative and civil proceedings', text: '(1) Notwithstanding anything contained in any other law for the time being in force, any person, against whom any proceedings have been initiated or may be initiated under section 11, section 11B, section 11D, sub-section (3) of section 12 or section 15-I, as the case may be, may file an application in writing to the Board proposing for settlement of the proceedings initiated or to be initiated for the alleged defaults. (2) The Board may, after taking into consideration the nature, gravity and impact of defaults, agree to the proposal for settlement, on payment of such sum by the defaulter or on such other terms as may be determined by the Board in accordance with the regulations made under this Act. (3) For the settlement proceedings under this section, the procedure as specified by the Board under this Act shall apply. (4) No appeal shall lie under section 15T against any order passed by the Board or the adjudicating officer, as the case may be, under this section.' },
+      { type: 'p', text: 'Section 23JA of the SCRA and section 19-IA of the Depositories Act are the same. The SEBI (Settlement Proceedings) Regulations, 2018 came into force on 1 January 2019.' },
+      { type: 'h', text: 'The application (regulations 3 to 5)' },
+      { type: 'list', items: [
+        'Form: Part A of Schedule I, with the non-refundable fee in Part B and the undertakings and waivers in Part C (including waivers of limitation and laches, which survive even if the application is rejected or withdrawn).',
+        'Full and true disclosure of the alleged default; facts established or admitted in other proceedings on the same cause of action are deemed admitted.',
+        'One application for all proceedings, initiated or likely, on the same cause of action.',
+        'For a disclosure default, make the disclosure first, as far as possible.',
+        'An incomplete application is returned; a revised one may be filed within fifteen days, but only once at that stage.',
+        'A body corporate’s application is signed by the person in charge of its business and binds the company and its officers in default.',
+        'Limitation: an application in a proceeding pending before SEBI is not considered if made more than sixty days after service of the show-cause notice (or supplementary notice, whichever is later). The limit does not apply to proceedings pending before SAT or a court.'
+      ] },
+      { type: 'h', text: 'What will not be settled' },
+      { type: 'list', items: [
+        'A default for which an earlier settlement application was rejected; matters where the investigation, inspection or audit is incomplete (except confidentiality applications); and cases where money due under a securities-law order is liable for recovery.',
+        'Defaults that, in SEBI’s opinion, have market-wide impact, caused losses to a large number of investors, or affected market integrity.',
+        'Applicants who are wilful defaulters, fugitive economic offenders, or in default of fees or penalties under securities laws.'
+      ] },
+      { type: 'p', text: 'In deciding, SEBI may consider whether the applicant has refunded or disgorged money due, given investors an exit, and is otherwise compliant. The panel of Whole Time Members may also reject an application without examination by the committees.' },
+      { type: 'casestudy', text: 'Kapashi Commercials Ltd. (2020): four shareholders who made delayed disclosures of changes in their holdings under the Takeover Regulations settled the proceedings by paying about ₹34 lakh.', ref: 'cs-03' }
+    ]
+  },
+  {
+    id: 'drafting-13-t12', title: 'How a settlement application is decided',
+    key: 'An Internal Committee (headed by an officer not below Chief General Manager) examines the application, may call for documents, hear the applicant and allow revised terms within 15 working days; a High Powered Advisory Committee (a retired Supreme Court or High Court judge and three experts) recommends terms; the Panel of Whole Time Members accepts or rejects; on acceptance a demand notice issues within 7 working days and the amount must be paid within 30 calendar days.',
+    body: [
+      { type: 'list', items: [
+        'Internal Committee (regs 12–13): examines whether the matter may be settled and on what terms. It may call for information and documents (the applicant has no right to seek information from SEBI for this), call for personal appearance (an authorised representative may appear, including by video), set conditions precedent, and permit revised settlement terms within fifteen working days of its meeting.',
+        'High Powered Advisory Committee (regs 11, 14): a judicial member who has been a judge of the Supreme Court or a High Court, and three external experts; quorum three; three-year term extendable by two. It considers the application, the factors in regulation 10 and the proposed terms, may refer the matter back for revision, and sends its recommendation to the Panel.',
+        'Panel of Whole Time Members (reg 15): accepts or rejects the recommendation, recording reasons for rejecting a recommendation to settle. If accepted, a notice of demand issues within seven working days; the applicant must remit the amount through SEBI’s payment gateway within thirty calendar days of receipt, with no acceptance after that, and fulfil or undertake to fulfil the other terms. The Panel may instead return the application for re-examination.'
+      ] },
+      { type: 'h', text: 'Settlement terms (reg 9)' },
+      { type: 'p', text: 'Terms may include a settlement amount and non-monetary terms: suspension of business for a period; exit from management; disgorgement; restraint from acting as a director or officer of an intermediary or listed company; cancellation of fraudulently issued securities and reimbursement of dividends; lock-in; better compliance policies and an independent consultant; staff training; enhanced internal audit; and restraint from the securities market for a period. The settlement amount (excluding legal costs and disgorgement) goes to the Consolidated Fund of India; the application fee and legal costs to SEBI’s General Fund; disgorged profits to the Investor Protection and Education Fund.' },
+      { type: 'h', text: 'Factors (reg 10)' },
+      { type: 'list', items: [
+        'The applicant’s conduct during the proceeding, investigation, inspection or audit.',
+        'The applicant’s role where a group committed the default.',
+        'The nature, gravity and impact of the default.',
+        'Other proceedings, pending or concluded, against the applicant.',
+        'Harm or loss to investors, and gains made by the applicant.',
+        'Processes introduced since to prevent recurrence, and the proposed compliance schedule.',
+        'Economic benefit from non-compliance or delayed compliance.',
+        'Conditions needed to deter future non-compliance.',
+        'Satisfaction of investors’ claims, and other enforcement action already taken.'
+      ] },
+      { type: 'h', text: 'Rejection, withdrawal and effect on proceedings (regs 6–8)' },
+      { type: 'list', items: [
+        'An application may be rejected if the applicant refuses communications, delays documents, fails to appear more than once, breaches the undertakings, or does not pay or meet conditions in time.',
+        'It may be withdrawn before the Panel’s decision is communicated; a fresh application on the same default is then barred, unless the HPAC recommends one with at least 50% more than the Schedule II amount.',
+        'Pending proceedings continue, but the final order is held back until the application is decided; proceedings not yet begun are not begun, except for interim directions to protect investors.'
+      ] },
+      { type: 'draft', title: 'Covering letter for settlement application', lines: [
+        "^To",
+        "The Division Chief, {{Department}}",
+        "Securities and Exchange Board of India",
+        "SEBI Bhavan, Plot C4-A, G Block, Bandra Kurla Complex, Bandra (East), Mumbai 400 051",
+        "Subject: Application for settlement under the SEBI (Settlement Proceedings) Regulations, 2018 — show-cause notice No. {{number}} dated {{date}} in the matter of {{name of company}}",
+        "Sir,",
+        "1. [[The applicant, {{name}}, was served with the above show-cause notice on {{date}}, alleging violation of {{regulation}} and proposing penalty under section {{section}} of the SEBI Act, 1992. This application is filed within sixty days of service, as regulation 4 requires.]]",
+        "2. The applicant encloses the application in the form in Part A of Schedule I, the non-refundable application fee of ₹{{amount}} paid through the payment gateway (reference {{number}}), and the undertakings and waivers in Part C, duly executed.",
+        "3. [[The applicant makes full and true disclosure of the alleged default in paragraph {{number}} of the application. The disclosure that was delayed was made on {{date}}, before this application.]]",
+        "4. [[The applicant proposes settlement on payment of ₹{{amount}}, computed under Schedule II, and is willing to consider such non-monetary terms as the Internal Committee may propose.]]",
+        "5. This application covers all proceedings initiated or likely to be initiated against the applicant on the same cause of action. The applicant requests an opportunity to appear before the Internal Committee through its authorised representative, {{name}}, Company Secretary in Practice.",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Applicant}}",
+        "Enclosures: Part A application; fee receipt; Part C undertakings and waivers; authorisation and consent of representative."
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-13-t13', title: 'Summary settlement, confidentiality and the settlement order',
+    key: 'For minor defaults such as delayed or wrong-format disclosures, SEBI may send a summary settlement notice before proceedings, to be accepted within 30 days (extendable by 15); a person who confesses and gives substantial help against others may settle with confidentiality; settlement orders are published, are not evidence in other proceedings and do not affect third-party rights, and are revoked, without refund, if the applicant breaches terms or made untrue disclosure.',
+    body: [
+      { type: 'h', text: 'Summary settlement (regs 16–17)' },
+      { type: 'p', text: 'Before starting proceedings, SEBI may issue a notice of summary settlement for delayed disclosures and filings, non-disclosures by companies exclusively listed on exited regional exchanges, disclosures not in the specified format, delayed compliance with law or directions, and other defaults SEBI specifies. Within thirty calendar days of receipt the noticee files a settlement application with the fee and undertakings, remits the amount, and complies or undertakes to comply with non-monetary terms. It may seek rectification of the computation. SEBI may extend time by fifteen days. On compliance, a settlement order follows. A noticee who does not accept may later seek settlement only of proceedings before SAT or a court, after the SEBI or adjudication stage is over.' },
+      { type: 'h', text: 'Settlement with confidentiality (regs 19–22)' },
+      { type: 'p', text: 'A person may admit a violation for the limited purpose of settlement and give substantial assistance in an investigation against others. He must stop participating in the violation, make complete and true disclosure of information and evidence, cooperate fully throughout, and not destroy or tamper with documents. The application is made before or during the investigation. SEBI may assure confidentiality, mark priority, and refrain from regulatory measures in the interim. His identity and the information are kept confidential unless law requires disclosure, he consents, or he has made it public. If he breaches the conditions, SEBI may use his information against him.' },
+      { type: 'h', text: 'The settlement order (regs 23–25)' },
+      { type: 'list', items: [
+        'The Whole Time Member, adjudicating officer or competent officer disposes of the proceeding by an order on the approved terms.',
+        'The order states the alleged default, the provisions, brief facts, any admissions and the settlement terms.',
+        'For proceedings pending before SAT or a court, the settlement terms (or rejection) are placed before that forum for orders.',
+        'Orders are served and published on SEBI’s website; confidential settlements omit the applicant’s identity.'
+      ] },
+      { type: 'h', text: 'Effect and revocation (regs 27–29)' },
+      { type: 'list', items: [
+        'A settlement order is not evidence in any other proceeding on a default it does not cover, and does not affect third parties’ rights.',
+        'In proceedings against co-noticees, SEBI may make observations about the settled applicant as needed to prove another’s act, subject to his settlement.',
+        'Observations about others in a settlement order are not in themselves evidence against them.',
+        'If the applicant fails to comply, or it later appears that he did not make full and true disclosure or broke his undertakings, the order stands revoked and proceedings are restored; nothing paid is refunded.',
+        'Information and discussions in settlement proceedings are held in a fiduciary capacity; on rejection or withdrawal, neither side may use the proposals as evidence, except facts discovered in consequence.'
+      ] },
+      { type: 'casestudy', text: 'Aptech Ltd. insider trading matter (2021): investors including a promoter-director settled allegations of trading on UPSI about Aptech’s entry into pre-schools, without admitting or denying guilt, paying amounts that included disgorgement.', ref: 'cs-02' }
+    ]
+  },
+  {
+    id: 'drafting-13-t14', title: 'The Securities Appellate Tribunal: constitution and powers',
+    key: 'SAT, established under s.15K and sitting ordinarily at Mumbai, hears appeals against orders of SEBI, its adjudicating officers, stock exchanges (under the SCRA), IRDAI and PFRDA; it has a Presiding Officer and Judicial and Technical Members, regulates its own procedure guided by natural justice, has specified civil court powers including review, and its proceedings are judicial proceedings.',
+    body: [
+      { type: 'p', text: 'The Securities Appellate Tribunal is constituted under section 15K of the SEBI Act to hear and dispose of appeals against orders of SEBI and its adjudicating officers, and to exercise jurisdiction under any other law. Under the SCRA it also hears appeals against decisions of recognised stock exchanges. Since 2014 it hears appeals against orders of the Pension Fund Regulatory and Development Authority, and since 2015 against orders of the Insurance Regulatory and Development Authority of India under the insurance laws.' },
+      { type: 'h', text: 'Composition (ss.15L–15N)' },
+      { type: 'list', items: [
+        'A Presiding Officer and such Judicial and Technical Members as the Central Government notifies. Benches of two or more Members, each including at least one Judicial and one Technical Member; they ordinarily sit at Mumbai.',
+        'Presiding Officer: a sitting or retired Supreme Court Judge, Chief Justice of a High Court, or High Court Judge of at least seven years. Judicial Member: a High Court Judge of at least five years. Technical Member: a Secretary or Additional Secretary to the Government, or a person of proven ability with fifteen years’ experience in the financial sector, including securities, pensions, commodity derivatives or insurance.',
+        'Judicial appointments are made in consultation with the Chief Justice of India; Technical Members on a search-cum-selection committee’s recommendation. Members and senior officers of SEBI, IRDAI and PFRDA are ineligible during service and for two years after.',
+        'Tenure under section 15N is five years, with reappointment, up to age 70. For appointments after the Finance Act, 2017 and the Tribunal Reforms Act, 2021, the term is four years, with an upper age of 70 for the Presiding Officer and 67 for Members.'
+      ] },
+      { type: 'h', text: 'Procedure and powers (s.15U)' },
+      { type: 'list', items: [
+        'Not bound by the Code of Civil Procedure; guided by natural justice; regulates its own procedure.',
+        'Has a civil court’s powers to summon and examine on oath, require discovery and production of documents, receive evidence on affidavits, issue commissions, review its decisions, dismiss for default or decide ex parte, and set such orders aside.',
+        'Proceedings are judicial proceedings for the offences of false evidence and contempt in the public servant’s presence (the module cites sections 193, 196 and 228 IPC and section 195 and Chapter XXVI CrPC, now the corresponding provisions of the BNS and BNSS); SAT is deemed a civil court for those purposes.',
+        'The Presiding Officer distributes business among benches and may transfer cases. If a two-member bench differs, the point goes to the Presiding Officer, who hears it or refers it to other Members, and the majority view prevails.'
+      ] },
+      { type: 'p', text: 'No order appointing a Member, and no act or proceeding of SAT, may be challenged merely because of a defect in its constitution (s.15R).' },
+      { type: 'example', text: 'An insurance company penalised by IRDAI under the Insurance Act and a broker penalised by a SEBI adjudicating officer both appeal to SAT at Mumbai. A listed company whose securities a stock exchange has delisted also appeals to SAT, under the SCRA.' }
+    ]
+  },
+  {
+    id: 'drafting-13-t15', title: 'Appeal to SAT and to the Supreme Court',
+    key: 'A person aggrieved by an order of SEBI, an adjudicating officer, IRDAI or PFRDA (or, under the SCRA, a stock exchange) may appeal to SAT within 45 days of receiving the order, and SAT may admit a later appeal for sufficient cause without a fixed cap; SAT aims to decide within six months; the appellant may appear in person or through chartered accountants, company secretaries, cost accountants, legal practitioners or its officers (s.15V); a further appeal on a question of law lies to the Supreme Court within 60 days, extendable by 60 (s.15Z).',
+    body: [
+      { type: 'section', act: 'SEBI Act, 1992', sec: '15T', name: 'Appeal to the Securities Appellate Tribunal', text: '(1) Save as provided in sub-section (2), any person aggrieved,— (a) by an order of the Board made, on and after the commencement of the Securities Laws (Second Amendment) Act, 1999, under this Act, or the rules or regulations made thereunder; or (b) by an order made by an adjudicating officer under this Act; or (c) by an order of the Insurance Regulatory and Development Authority or the Pension Fund Regulatory and Development Authority, may prefer an appeal to a Securities Appellate Tribunal having jurisdiction in the matter. (3) Every appeal under sub-section (1) shall be filed within a period of forty-five days from the date on which a copy of the order made by the Board or the adjudicating officer or the Insurance Regulatory and Development Authority or the Pension Fund Regulatory and Development Authority, as the case may be, is received by him and it shall be in such form and be accompanied by such fee as may be prescribed: Provided that the Securities Appellate Tribunal may entertain an appeal after the expiry of the said period of forty-five days if it is satisfied that there was sufficient cause for not filing it within that period.' },
+      { type: 'p', text: 'Unlike section 421 of the Companies Act (45 days plus at most 45), the proviso to section 15T sets no outer limit: SAT may condone longer delay if sufficient cause is shown. Under section 15T(2), no appeal lies from an order made with the consent of the parties; and settlement orders under section 15JB are expressly not appealable.' },
+      { type: 'list', items: [
+        'Hearing and order (s.15T(3)–(4)): after hearing the parties, SAT confirms, modifies or sets aside the order, and sends copies to SEBI (or IRDAI or PFRDA), the parties and the adjudicating officer.',
+        'Speed (s.15T(5)): SAT endeavours to dispose of the appeal within six months of receipt.',
+        'Representation (s.15V): the appellant may appear in person or authorise one or more chartered accountants, company secretaries or cost accountants holding certificates of practice, legal practitioners, or any of its officers.',
+        'Parallel provisions: section 23L (appeals) and 22C (representation) of the SCRA; sections 23A and 23C of the Depositories Act.',
+        'Supreme Court (s.15Z; s.22F SCRA; s.23F DA): within sixty days of communication of SAT’s order, on any question of law arising from it; the Supreme Court may allow a further sixty days for sufficient cause.'
+      ] },
+      { type: 'h', text: 'Appeals against delisting by a stock exchange' },
+      { type: 'p', text: 'Under section 21A of the SCRA, a recognised stock exchange may delist a company’s securities on grounds such as repeated non-compliance, after giving it a reasonable opportunity of being heard. The listed company or an aggrieved investor may appeal to SAT within fifteen days of the exchange’s decision, and SAT may admit it within a further month for sufficient cause. Where the delisting order is SEBI’s own, the forty-five-day period under section 15T applies.' },
+      { type: 'casestudy', text: 'PQ Ltd., a loss-making listed company facing reports of financial irregularities and investor complaints, has had its securities ordered to be delisted. As its company secretary, advise on the course of action.', ref: 'cs-04' },
+      { type: 'casestudy', text: 'Shyam and Company Ltd.: SEBI penalised its directors for breaching LODR provisions that came into effect after an amendment; the directors say they complied with the provisions in force at the time.', ref: 'cs-05' }
+    ]
+  },
+  {
+    id: 'drafting-13-t16', title: 'Filing the appeal before SAT (Procedure Rules, 2000)',
+    key: 'The memorandum of appeal is presented at the Registry or by registered post in five sets in a paper book, typed in double space on one side of foolscap paper, with grounds stated concisely under distinct heads without argument, with a certified copy of the order, the representative’s authorisation and consent, and the fee by slab (₹500 to a maximum ₹1,50,000 for adjudication orders; ₹5,000 for other orders); one appeal may not challenge more than one order unless the reliefs are consequential; the respondent replies within one month.',
+    body: [
+      { type: 'list', items: [
+        'Presentation (r.4): at the Registry of the SAT having jurisdiction, or by registered post to the Registrar (deemed presented when received).',
+        'Language (r.6): English or Hindi; documents in other languages need a true translation.',
+        'Form (r.7): typed or printed neatly on one side of good foolscap paper in double space, pages numbered and stitched, in five sets in a paper book, with an empty file-size envelope addressed to each respondent.',
+        'Scrutiny (r.8): a formal defect may be cured in the Registrar’s presence; others within the time allowed. If not cured, registration may be refused by reasoned order communicated within seven days; an appeal against the Registrar’s order lies within fifteen days to the Presiding Officer, whose decision is final.',
+        'Fee (r.9): for appeals against adjudication orders, ₹500 where the penalty is below ₹10,000; ₹1,200 for ₹10,000 to below ₹1 lakh; ₹1,200 plus ₹500 for every additional lakh or part, up to ₹1,50,000, for ₹1 lakh or more. Any other appeal against a SEBI order: ₹5,000.',
+        'Contents (r.10): grounds set out concisely under distinct heads, numbered, without argument or narrative; interim relief may be prayed for in the same memorandum.',
+        'Documents (r.11): five copies, with copies of the order (at least one certified); the authorisation of the representative and his written consent.',
+        'Plural remedies (r.12): relief against only one order, unless the reliefs are consequential.',
+        'Service and reply (rr.13–14): the Registrar serves the appeal on the respondent; the respondent files five sets of its reply with documents within one month, serving a copy on the appellant; SAT may allow a late reply.',
+        'Hearing (r.16): the appellant is heard first, then SEBI, and the appellant in reply; written arguments may be supplemented by time-bound oral arguments. If the appellant is absent, SAT may decide on merits, but will restore the appeal if sufficient cause for absence is later shown.',
+        'Dress (r.17): an authorised representative appears in his professional dress, or a suit, buttoned-up coat or national dress; a woman in a coat over a sober saree or other sober dress.',
+        'Orders (rr.18–21): signed and dated; pronounced in open sitting; certified copies to SEBI, the adjudicating officer and the parties; SAT may make orders to give effect to its orders and prevent abuse of process.'
+      ] },
+      { type: 'p', text: 'SAT has since moved to electronic filing through its own portal, and appeals are now generally e-filed with scanned paper books; the rules on contents and fee continue to apply.' },
+      { type: 'draft', title: 'Memorandum of appeal before the Securities Appellate Tribunal', lines: [
+        "^BEFORE THE SECURITIES APPELLATE TRIBUNAL, MUMBAI",
+        "^Appeal No. {{number}} of {{year}}",
+        "^(Under section 15T of the Securities and Exchange Board of India Act, 1992)",
+        "{{Name and address of appellant}}",
+        ">… Appellant",
+        "^Versus",
+        "Securities and Exchange Board of India, SEBI Bhavan, Bandra Kurla Complex, Bandra (East), Mumbai 400 051",
+        ">… Respondent",
+        "^MEMORANDUM OF APPEAL",
+        "1. Particulars of the appellant: {{name, address, PAN, e-mail}}.",
+        "2. Particulars of the respondent: as in the cause title.",
+        "3. Order appealed against: [[order dated {{date}} passed by the Adjudicating Officer, SEBI, under section 15-I of the SEBI Act, imposing a penalty of ₹{{amount}} on the appellant under section {{section}}]] (Annexure A, certified copy).",
+        "4. Jurisdiction: the appellant declares that the matter is within the jurisdiction of this Hon’ble Tribunal.",
+        "5. Limitation: [[the copy of the order was received on {{date}}; the appeal is filed within forty-five days.]]",
+        "6. Facts in brief: {{concise statement of facts, one fact to a paragraph}}.",
+        "7. Grounds of appeal:",
+        "~(a) [[The Adjudicating Officer erred in holding that regulation 17(1) of the LODR Regulations required the vacancy to be filled within three months, when no period is prescribed: Century Enka Ltd. v. SEBI (SAT, 25 March 2022).]]",
+        "~(b) [[The Adjudicating Officer failed to consider the factors in section 15J: no gain accrued, no investor suffered loss, and the default was not repetitive.]]",
+        "~(c) [[The order relies on an inspection report not furnished to the appellant, in breach of natural justice.]]",
+        "~(d) [[The penalty of ₹{{amount}} is disproportionate to a technical default rectified within {{number}} days.]]",
+        "8. Matters not previously filed or pending: the appellant has not filed any other appeal or proceeding against the order.",
+        "9. Reliefs sought: [[quash and set aside the order dated {{date}}; in the alternative, reduce the penalty.]]",
+        "10. Interim relief: [[stay the operation of the order and the recovery of the penalty pending the appeal.]]",
+        "11. Particulars of fee: ₹{{amount}} under rule 9, paid by {{mode}}, reference {{number}}, dated {{date}}.",
+        "12. List of enclosures: certified copy of the order; show-cause notice and reply; documents relied on; authorisation and written consent of the authorised representative.",
+        "Place: Mumbai",
+        "Date: {{date}}",
+        ">{{Appellant}}",
+        ">Through {{authorised representative}}",
+        "^VERIFICATION",
+        "[[I, {{name}}, the appellant, verify that the contents of paragraphs 1 to 12 are true to my knowledge and belief and that nothing material has been concealed.]] Verified at Mumbai on {{date}}.",
+        ">{{Appellant}}"
+      ] }
+    ]
+  }
+];
+
+LEARN.drafting['drafting-13'].cases = {
+  'cl-01': { title: 'Century Enka Ltd. v. SEBI', citation: 'SAT, order dated 25 March 2022', text: 'A non-independent, non-executive director of Century Enka died on 3 July 2019, reducing the board from six to five. An independent director was appointed on 5 February 2020. BSE and NSE levied fines at ₹5,000 a day for non-compliance with regulation 17(1) of the LODR Regulations (minimum six directors) for the quarters ended December 2019 and March 2020, giving the company three months or until the next board meeting to fill the vacancy (borrowing regulation 25(6)) and charging from 3 October 2019. SEBI rejected the company’s waiver application on 30 June 2021.\n\nSAT quashed the fines. The fine schedule in SEBI’s circular has the force of law, having been issued under section 11A(2) of the SEBI Act, sections 9 and 21 of the SCRA and regulation 98 of the LODR Regulations. But regulation 17(1) prescribes no period for filling a vacancy caused by death or resignation. Regulation 25(6) prescribes one only for independent directors. Where no timeline is provided, there is no basis for a per-day fine. An exchange cannot decide on its own to impose a fine; it can do so only under a statute or a circular having the force of law.\n\nPrinciple: a fine needs a clear legal basis, including a clear time limit before a default begins. Where the rule is silent, the regulator must amend the rule, not the exchange its practice.' },
+  'cl-02': { title: 'Mega Resources Ltd. v. SEBI', citation: 'SAT, appeal against adjudication order dated 13 August 2014', text: 'Promoters acquired 25,000 shares off-market in February 2001, raising their holding from 50.46% to 60.46%. This triggered disclosure under regulation 7 and an open offer under regulation 11(1) of the SAST Regulations, 1997, neither of which was made. The adjudicating officer imposed ₹2 lakh under section 15A(b) and ₹50 lakh under section 15H(ii).\n\nThe appellant pleaded lack of awareness and no mala fide intent. It also argued that on the date of violation, section 15H allowed a maximum of ₹5 lakh, raised to ₹25 crore (or three times the profit) only on 29 October 2002.\n\nSAT held that ignorance of the law excuses no one. On the second point, the obligation to disclose and to make a public announcement continued after 29 October 2002, because the default was never cured. A continuing violation attracts the law in force while it continues. The penalty of ₹50 lakh, well within ₹25 crore, was just and not disproportionate. The appeal was dismissed.\n\nPrinciple: a continuing default is judged under the law as it stands during the continuance; curing a default early limits exposure.' },
+  'cl-03': { title: 'Adjudicating Officer, SEBI v. Bhavesh Pabari', citation: '(2019) 5 SCC 90', text: 'The question before a three-judge bench of the Supreme Court was whether the factors in section 15J of the SEBI Act (gain, loss, repetition) are exhaustive, so that a penalty could not be reduced below the statutory minimum or fixed without reference to other circumstances.\n\nThe Court, considering also the Explanation added to section 15J in 2017, held that the factors are illustrative, not exhaustive. The adjudicating officer has discretion to fix the quantum after considering all relevant aggravating and mitigating circumstances, within the range the penal section prescribes.\n\nPrinciple: in a reply to a show-cause notice, every relevant mitigating circumstance should be pleaded, not only the three factors named in section 15J.' },
+  'cl-04': { title: 'SEBI v. Shriram Mutual Fund', citation: '(2006) 5 SCC 361', text: 'A mutual fund was charged with breaching SEBI’s regulations on dealing in securities. SAT had set aside the penalty, finding no deliberate intention.\n\nThe Supreme Court reversed. Penalty under Chapter VIA of the SEBI Act is a civil liability for breach of a statutory obligation. It is attracted as soon as the contravention of the obligation contemplated by the Act and the Regulations is established, and the intention of the party committing the violation is wholly irrelevant. Mens rea is not an essential ingredient for imposing a penalty in civil proceedings under the Act.\n\nPrinciple: good faith is no defence to liability for a civil penalty, though it may bear on quantum. (Later amendments and Bhavesh Pabari give the adjudicating officer discretion on quantum.)' },
+  'cl-05': { title: 'Rakesh Agrawal v. SEBI', citation: '(2004) 49 SCL 351 (SAT)', text: 'In 1996, Bayer AG agreed to acquire 51% of ABS Industries Ltd. Before the deal was announced, the managing director bought ABS shares through his brother-in-law, and later tendered them in the open offer. SEBI held him guilty of insider trading and directed him to deposit ₹34 lakh (₹17 lakh each with the investor protection funds of BSE and NSE).\n\nSAT allowed his appeal. It found that he bought the shares because Bayer would not proceed without 51%, so the purchase served the company’s interest, and he made no unfair gain. Reviewing the jurisprudence, SAT held that although the regulations did not expressly make mens rea an ingredient, the motive of the insider had to be considered; it rejected SEBI’s “disclose or abstain” approach.\n\nStatus today: the PIT Regulations, 2015 presume that an insider trading while in possession of UPSI traded on it, and allow only the defences in the proviso to regulation 4(1). The Supreme Court in Shriram Mutual Fund also held intention irrelevant to civil penalty. Rakesh Agrawal is now cited mainly to show how the law moved.' },
+  'cl-06': { title: 'Hindustan Lever Ltd. v. SEBI', citation: '(1998) 18 SCL 311 (Appellate Authority)', text: 'Two weeks before the public announcement of the merger of Brooke Bond Lipton India Ltd. (BBLIL) into Hindustan Lever Ltd. (HLL), HLL bought 8 lakh BBLIL shares from UTI. Both companies had Unilever as their parent and shared directors. SEBI found HLL and its directors to be insiders and the merger information to be UPSI.\n\nThe appellate authority (the module calls it SAT; the appeal was decided under the pre-SAT appellate scheme of the SEBI Act) agreed that HLL was an insider: common directors and a common parent meant the companies were effectively managed together, and HLL could be presumed privy to BBLIL’s decision on the merger. Even a merger of two healthy companies has synergies that make the information price-sensitive. On the facts, however, it found the information had been the subject of press reports and was not strictly unpublished.\n\nAftermath: SEBI amended the 1992 Regulations to define “unpublished” (speculative media reports are not publication) and to deem merger information price-sensitive. The 2015 Regulations now define “generally available information” as information accessible to the public on a non-discriminatory basis.' },
+  'cl-07': { title: 'In re Sun Infoways Ltd.', citation: 'SAT, appeal against adjudication order dated 6 November 2006', text: 'The adjudicating officer found the company’s statutory auditor, Sadhana Nabera, guilty of insider trading in connection with the merger of Zap with the company, and imposed a penalty of ₹5 lakh.\n\nSAT allowed the appeal. An auditor could not reasonably be expected to have access to information about a merger, which was a policy decision of the board. It was not part of the auditor’s duty to have such information, and no company would let such sensitive information reach its auditor until it was public. Without evidence of actual access, the auditor could not be treated as an insider on that information.\n\nPrinciple: being connected with a company does not automatically make a person an insider for every piece of UPSI; access to the specific information must be shown or reasonably expected from the role.' },
+  'cl-08': { title: 'Kedar Nath Agarwal v. SEBI', citation: 'SAT', text: 'A stock broker was charged with failing to frame a code of internal procedures and conduct for prevention of insider trading, as regulation 12 of the PIT Regulations, 1992 required of intermediaries. The enquiry officer noted that no specific instance of insider dealing by the broker or its associates had been shown, and did not view the lapse seriously.\n\nSAT held otherwise. A stock broker, registered under section 12 of the SEBI Act and active in the market, must comply with the requirement to frame the code, whether or not any insider trading is shown. The obligation is preventive.\n\nPrinciple: the duty to have a code of conduct is independent of proof of misuse. Under the 2015 Regulations, regulation 9 and Schedules B and C impose the same duty on listed companies and intermediaries, and the compliance officer must monitor it.' },
+  'cl-09': { title: 'Prakash Gupta v. SEBI', citation: 'Supreme Court, judgment dated 23 July 2021', text: 'A director of Ideal Hotels & Industries Ltd. was prosecuted under section 24(1) of the SEBI Act for alleged price rigging and insider trading during the company’s 1996 IPO: six entities had bought about 75% of the post-issue floating stock. He had paid a penalty imposed by the adjudicating officer and, with SEBI’s permission, bought shares from investors at a price above the IPO price. He then applied to the trial court to compound the offence under section 24A. SEBI, through its High Powered Advisory Committee, objected; the court refused on the ground that SEBI had not consented, and the High Court upheld that.\n\nThe Supreme Court held that section 24A does not require SEBI’s consent: where Parliament wanted SEBI’s recommendation, as for immunity under section 24B, it said so. But SAT or the court must give SEBI’s views due deference, departing from them only if they are mala fide or manifestly arbitrary; should apply the factors in SEBI’s 2007 guidelines; should see whether the aggrieved have been restored; and should not compound an offence of a public character whose non-prosecution would affect the public, even after restitution. On the nature of the allegations, the Court declined to compound the offence.\n\nPrinciple: compounding is discretionary and public-interest-led; market-abuse offences are poor candidates.' },
+  'cs-01': { title: 'Mahamaya Steel Industries Ltd.: repeated non-disclosure', citation: 'Adjudication order dated 5 October 2018', text: 'Following a BSE report, SEBI found that a member of the promoter group of Mahamaya Steel Industries Ltd. had traded in 2016 without making the disclosures required by regulation 7(2)(a) of the PIT Regulations, 2015.\n\nThe noticee argued that she was not a promoter but only part of the promoter group. The adjudicating officer rejected this: she had herself filed disclosures as a promoter, and regulation 6(2) extends disclosure to trades by immediate relatives and persons for whom the discloser takes trading decisions. As the spouse of a promoter, she was within the requirement. Relying on Shriram Mutual Fund, intention was irrelevant.\n\nOn quantum, no disproportionate gain or investor loss was shown, but the failure occurred on more than one occasion, so it was repetitive. A penalty of ₹2 lakh was imposed under section 15A(b).\n\nLesson for the reply: arguments on status rarely succeed where the noticee has filed disclosures in that status; the stronger case is on the section 15J factors.' },
+  'cs-02': { title: 'Aptech Ltd.: settlement of insider trading allegations', citation: 'SEBI settlement order, 2021', text: 'SEBI alleged that certain investors, including persons in management control of Aptech Ltd. and their relatives, traded in Aptech shares while in possession of UPSI about Aptech’s entry into the pre-school education segment, which was UPSI from 14 March 2016 until its announcement on 7 September 2016. Large purchases in September 2016 coincided with the share price hitting the upper circuit.\n\nThe noticees applied under the Settlement Regulations and settled without admitting or denying the findings. The amounts paid included disgorgement of the alleged gains; the largest single payment was about ₹18.5 crore, of which about ₹6 crore was disgorgement, and other applicants paid amounts between about ₹1.7 crore and ₹6.2 crore.\n\nLesson: settlement can cover serious allegations such as insider trading where the panel is satisfied with disgorgement and terms; but regulation 5(2) allows SEBI to refuse where the default has market-wide impact or harms many investors.' },
+  'cs-03': { title: 'Kapashi Commercials Ltd.: settlement of disclosure defaults', citation: 'SEBI settlement order, July 2020', text: 'Four shareholders of Kapashi Commercials Ltd., a BSE-listed company, were alleged to have made delayed disclosures to the company and the exchange of changes in their shareholdings, as required by the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations.\n\nThey applied to settle the proceedings and paid a little over ₹34 lakh in total as settlement amount. A settlement order disposed of the proceedings without a finding of violation.\n\nLesson: delayed-disclosure defaults are the classic case for settlement, and now often for summary settlement under regulation 16. The application should be made within sixty days of the show-cause notice, after making the pending disclosures.' },
+  'cs-04': { title: 'PQ Ltd.: advising on a delisting order', citation: 'Case study', text: 'PQ Ltd., listed on XYZ Stock Exchange, has been making continuous losses. The media report financial irregularities and SEBI has received many complaints. An order has been passed to delist its securities.\n\nAdvice. First, identify who passed the order and under what power. If the stock exchange delisted the securities under section 21A of the SCRA (read with the SEBI (Delisting of Equity Shares) Regulations, 2021), the company may appeal to SAT within fifteen days of the exchange’s decision, extendable by one month for sufficient cause. If SEBI itself passed the order under sections 11 and 11B, the appeal under section 15T lies within forty-five days of receipt.\n\nSecond, prepare the appeal: grounds on natural justice (was a hearing given, were the complaints and irregularities put to the company?), on proportionality (could the defaults be cured instead?), and on the compliance steps taken. Pray for a stay, because delisting is hard to reverse.\n\nThird, in parallel, cure what can be cured: redress the pending investor complaints (failure to do so attracts section 15C and section 23C penalties), file overdue disclosures, and commission a forensic review of the alleged irregularities.\n\nFourth, explain the consequences if the order stands: on compulsory delisting, the promoters must buy out public shareholders at a fair value determined by an independent valuer, and the company, its whole-time directors and promoters face debarment from the market for ten years.' },
+  'cs-05': { title: 'Shyam and Company Ltd.: penalty under an amended provision', citation: 'Case study', text: 'SEBI levied a penalty on the directors of Shyam and Company Ltd. for breaching certain provisions of the LODR Regulations. The directors say the provisions came into effect only after an amendment, and the company had complied with the old provisions in force at the time.\n\nAdvice. A penalty may be imposed only for breach of an obligation in force when the act or omission occurred; regulations are not applied retrospectively unless expressly so made, and a penal consequence will not be read back. If the alleged default was complete before the amendment and the company complied with the old provision, the order is open to challenge. But if the default continued after the amendment took effect, the amended provision applies to the continuing period, as SAT held in Mega Resources.\n\nRemedy. Appeal to SAT under section 15T within forty-five days of receipt of the order, with grounds that the provision was not in force on the relevant date, that the company complied with the provision then in force, and that the order applies the amendment retrospectively; seek a stay of recovery. Alternatively, if facts are not seriously disputed, consider a settlement application, though that forecloses an appeal.' },
+  'cs-06': { title: 'NextDial Ltd.: promoter trading during deal talks', citation: 'Case study', text: 'The share price of NextDial Ltd. rose from ₹10 to ₹50 between 1 April and 30 September 2022. NDL entered into a share purchase agreement for 40% of its subscribed equity with acquirers, leading to a change of management; discussions began on 1 April 2022 and the SPA was signed on 25 April 2022. The promoter and his wife traded in the shares throughout.\n\n(i) UPSI is information relating to a company or its securities, not generally available, which on becoming generally available is likely to materially affect the price (regulation 2(1)(n)); it ordinarily includes changes in control, acquisitions and changes in key managerial personnel.\n\n(ii) Yes. A proposed acquisition of 40% leading to a change of management is price-sensitive, and was not generally available.\n\n(iii) The UPSI arose when the information became sufficiently concrete, here from 1 April 2022 when the deal discussions began (SEBI generally takes the start of serious negotiations, not the signing), and continued until the public announcement under the Takeover Regulations.\n\n(iv) The promoter is an insider; his wife is an immediate relative, and trades by her are presumed to be on UPSI if he was in possession of it (regulations 4(1) and 6(2)). Penalty under section 15G is at least ₹10 lakh, up to ₹25 crore or three times the profit, whichever is higher. The adjudicating officer weighs the factors in section 15J: the disproportionate gain (the profit made on the rise from ₹10 to ₹50), the loss to investors who sold to them, and whether the conduct was repetitive, along with any other aggravating or mitigating circumstance (Bhavesh Pabari). SEBI may also direct disgorgement under section 11B and debar them from the market.' }
+};
+
+/* ───────────── Chapter 14 · Appearance before other Regulatory and Quasi-judicial Authorities ───────────── */
+LEARN.drafting['drafting-14'] = [
+  {
+    id: 'drafting-14-t01', title: 'Quasi-judicial authorities and natural justice',
+    key: 'A quasi-judicial authority is a body set up by statute, usually for one sector, that decides rights and liabilities after a hearing and on evidence, without being a court; it must follow natural justice (a fair hearing, an unbiased decision-maker and a reasoned order), and its decisions can be appealed or judicially reviewed.',
+    body: [
+      { type: 'p', text: 'Much of a company secretary’s representation work happens outside the ordinary courts. Parliament has handed the decision of whole classes of disputes to specialised bodies: the National Company Law Tribunal for company and insolvency matters, the Securities and Exchange Board of India and its adjudicating officers for securities law, the Competition Commission of India for anti-competitive conduct and combinations, the Real Estate Regulatory Authorities for real estate projects, and the Telecom Disputes Settlement and Appellate Tribunal for telecom disputes. These bodies are not courts, but when they decide a dispute they act judicially.' },
+      { type: 'h', text: 'What makes a body quasi-judicial' },
+      { type: 'list', items: [
+        'It is created by statute and its powers come only from that statute and the rules and regulations under it.',
+        'It decides questions affecting the rights, duties or liabilities of identified persons: a penalty, a refund, a licence, a direction to cease and desist.',
+        'There is a lis, or at least two sides: the regulator’s case (a show-cause notice, an investigation report) and the noticee’s answer.',
+        'It must hear the person affected, consider the material, and decide on the evidence and the law, not on policy preference or instructions.',
+        'Its decision binds the parties and is usually appealable to an appellate tribunal, and from there to the Supreme Court or a High Court; it is in any case open to judicial review under Articles 226 and 227 of the Constitution.'
+      ] },
+      { type: 'h', text: 'Natural justice' },
+      { type: 'p', text: 'Every quasi-judicial authority is bound by the principles of natural justice, even where its statute says nothing about them. Three are central. First, audi alteram partem: no one shall be condemned unheard. The person affected must receive a notice stating the case against him with the material relied on, a reasonable time to reply, inspection of documents, and an opportunity of personal hearing where the statute or the seriousness of the consequence requires it. Second, nemo judex in causa sua: no one shall be a judge in his own cause; a member with a personal or pecuniary interest, or who has prejudged the issue, must recuse. Third, a reasoned order: the authority must deal with the defence and give reasons, so that the appellate forum can test the decision.' },
+      { type: 'p', text: 'Natural justice is flexible. Its content depends on the statute, the nature of the inquiry and the consequence. An urgent interim order may be passed first and the hearing given afterwards (a post-decisional hearing), and a statute may exclude a principle expressly or by necessary implication. But breach of a principle that applies usually makes the order void and is the commonest ground of appeal.' },
+      { type: 'caselaw', text: 'A.K. Kraipak v. Union of India (1969) 2 SCC 262: the dividing line between administrative and quasi-judicial power is thin and is being gradually obliterated; the rules of natural justice apply to administrative inquiries too, and a selection in which one member of the board was himself a candidate was vitiated by the likelihood of bias.', ref: 'cl-01' },
+      { type: 'example', text: 'An adjudicating officer of a regulator issues a show-cause notice relying on a trading analysis, but refuses the noticee a copy of the analysis on the ground that it is internal. The noticee’s representative should request inspection in writing, record the refusal, and argue (and, if the order goes against him, plead in appeal) that the noticee could not meet a case whose basis was withheld.' }
+    ]
+  },
+  {
+    id: 'drafting-14-t02', title: 'Preparing for and conducting an appearance',
+    key: 'A good appearance rests on five things: a prepared file (documents, chronology, issues, evidence, authorities), a valid written authorisation, strict compliance with the forum’s procedure and deadlines, courteous and concise conduct at the hearing, and prompt compliance with and recording of whatever the authority directs.',
+    body: [
+      { type: 'p', text: 'The procedure of each authority differs, but the discipline of appearing before any of them is the same. The professional who appears is often the only person the authority sees from the company, so the company’s credibility rides on his preparation and demeanour.' },
+      { type: 'h', text: 'Before the hearing' },
+      { type: 'list', items: [
+        'Read the statute, the rules and regulations of procedure, and any practice directions or standard operating procedures of the forum. Note limitation periods, fees, formats, number of copies and e-filing requirements.',
+        'Collect every relevant document: the notice or order, correspondence, board and committee minutes, filings, financial statements, compliance certificates. Prepare a dated chronology and an index.',
+        'Identify the issues: what must the authority decide, on whom is the burden, and what evidence answers each allegation. Separate admitted facts from disputed ones.',
+        'Research the law: the provisions, recent orders of the same authority, and appellate decisions. Prepare a short compilation with relevant passages marked.',
+        'Obtain written authority. A company acts through a board resolution, followed by a letter of authority signed by an authorised officer; an individual signs a letter of authority. File it with a memorandum of appearance where the rules require one.',
+        'Consult internally: management, finance, legal and compliance must agree on the position to be taken, and on any concession, so that the representative is not contradicted later.',
+        'Decide whether senior counsel should lead. A practising company secretary may appear in his own right before the forums the statutes allow, but complex or high-value matters may justify briefing counsel, with the company secretary instructing and assisting.'
+      ] },
+      { type: 'h', text: 'At the hearing' },
+      { type: 'list', items: [
+        'Arrive early and in sober professional dress. Address the presiding member courteously, as “Sir” or “Madam” or as the forum’s practice requires.',
+        'Open with what the matter is and what you seek, then take the authority through the issues in order, referring to pages of the paper book.',
+        'Answer questions directly. Do not guess; if you do not know, say you will take instructions and file a note.',
+        'Never mislead the authority on facts or law. Disclose adverse authority you know of and distinguish it.',
+        'Keep notes of what was said and of any directions, and confirm the next date and what must be filed before it.'
+      ] },
+      { type: 'h', text: 'After the hearing' },
+      { type: 'p', text: 'File written submissions or documents within the time allowed. Report the outcome to the company in writing, with the directions, deadlines and the representative’s assessment. When the order comes, diarise the limitation for appeal at once, and comply with any direction that is not stayed, because non-compliance with a regulator’s order is itself an offence or a ground of penalty under most of these statutes.' },
+      { type: 'draft', title: 'Board resolution authorising a representative to appear', lines: [
+        "^CERTIFIED TRUE COPY OF THE RESOLUTION PASSED BY THE BOARD OF DIRECTORS OF {{NAME OF COMPANY}} LIMITED AT ITS MEETING HELD ON {{DATE}} AT {{PLACE}}",
+        "^Authority to appear before {{name of authority}}",
+        "“RESOLVED THAT [[{{Name}}, Company Secretary in Practice (Membership No. {{number}}, Certificate of Practice No. {{number}}), be and is hereby authorised to appear, act and plead on behalf of the Company before the {{name of authority}}, and before any appellate forum, in the matter of {{description of proceeding}}, including at every hearing, adjourned hearing and inspection of records.]]",
+        "RESOLVED FURTHER THAT [[the said representative be and is hereby authorised to sign, verify and file replies, applications, affidavits, written submissions and other documents, to inspect and obtain copies of records, to make statements and give undertakings on behalf of the Company on the instructions of the Managing Director, and to receive notices and orders.]]",
+        "RESOLVED FURTHER THAT [[{{name}}, Managing Director, and {{name}}, Company Secretary, be and are hereby severally authorised to issue a letter of authority in favour of the said representative, to engage counsel where they consider it necessary, and to do all acts, deeds and things necessary to give effect to this resolution.]]”",
+        "^Certified to be true",
+        ">For {{Name of Company}} Limited",
+        ">{{Name}}",
+        ">Company Secretary (Membership No. {{number}})",
+        "Place: {{place}}",
+        "Date: {{date}}"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-14-t03', title: 'The right to legal representation',
+    key: 'An accused person has a constitutional right to consult and be defended by a lawyer of his choice (Art. 22(1)), and Art. 39A directs free legal aid; before tribunals and regulators, representation is a statutory right, usually extended to chartered accountants, company secretaries, cost accountants and legal practitioners, and in purely domestic inquiries it is not part of natural justice and may be restricted.',
+    body: [
+      { type: 'p', text: 'The right to be represented is widely recognised: the Universal Declaration of Human Rights and the International Covenant on Civil and Political Rights both protect a fair hearing, which in criminal matters includes defence through counsel of one’s choice. In India it has three sources.' },
+      { type: 'list', items: [
+        'The Constitution. Article 22(1) gives a person who is arrested the right to consult, and to be defended by, a legal practitioner of his choice. Article 39A, a directive principle, requires the State to secure equal justice and free legal aid; the Legal Services Authorities Act, 1987 gives it effect.',
+        'The Advocates Act, 1961. Section 30 entitles every advocate on the State roll to practise in all courts, before any tribunal or person legally authorised to take evidence, and before any other authority before which he is entitled to practise by law.',
+        'The statute constituting each forum. Representation before tribunals and regulators is a creature of statute, and the professions named in it may appear. Section 432 of the Companies Act, 2013, section 15V of the SEBI Act, section 35 of the Competition Act, section 56 of the RERA Act and section 17 of the TRAI Act each name chartered accountants, company secretaries, cost accountants and legal practitioners; most explanations require the professional to hold a certificate of practice.'
+      ] },
+      { type: 'p', text: 'Where no statute confers the right, the position is different. In a domestic inquiry, such as a disciplinary inquiry by an employer, the right to be represented by a lawyer or an agent of one’s choice is not part of natural justice, and may be regulated or excluded by the standing orders, the rules or a statute. Even then, if the employer is represented by a legally trained officer, or the charge is complex, refusing the employee comparable help may make the inquiry unfair.' },
+      { type: 'caselaw', text: 'Crescent Dyes and Chemicals Ltd. v. Ram Naresh Tripathi (1993) 2 SCC 115: the right to be represented by an agent of one’s choice in a departmental inquiry is not an element of natural justice; it can be restricted by statute or standing orders, though fairness may require representation in a particular case.', ref: 'cl-02' },
+      { type: 'p', text: 'Representation does not mean the professional replaces the client. Before investigating agencies (the SFIO, the Enforcement Directorate, SEBI’s investigating authority), a summons usually requires personal attendance, and the person summoned must answer himself; the professional advises before and after, and may accompany him only where the agency permits. The representative’s role is strongest in adjudication and appeal, where he presents the case, examines the record and argues the law.' },
+      { type: 'example', text: 'A director is summoned by the SFIO to give a statement on oath under section 217 of the Companies Act. He cannot send his company secretary in his place. The company secretary prepares him: the documents he will be asked about, the chronology, and the duty to answer truthfully. If a show-cause notice for penalty later follows before the Registrar, the same professional may appear for him in the adjudication.' }
+    ]
+  },
+  {
+    id: 'drafting-14-t04', title: 'Appearance before the NCLT and NCLAT (section 432)',
+    key: 'Under section 432 of the Companies Act, 2013 a party to any proceeding or appeal before the NCLT or NCLAT may appear in person or authorise one or more chartered accountants, company secretaries, cost accountants, legal practitioners or any officer to present its case; the representative files a memorandum of appearance with the authorisation, and the same rule applies to insolvency proceedings before these tribunals.',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '432', name: 'Right to legal representation', text: 'A party to any proceeding or appeal before the Tribunal or the Appellate Tribunal, as the case may be, may either appear in person or authorise one or more chartered accountants or company secretaries or cost accountants or legal practitioners or any officer to present his or its case before the Tribunal or the Appellate Tribunal, as the case may be.' },
+      { type: 'p', text: 'Section 432 is the source of the company secretary’s right of audience before the National Company Law Tribunal and the National Company Law Appellate Tribunal. The NCLT hears applications and petitions under the Companies Act (oppression and mismanagement, schemes of arrangement, rectification of the register, transfer refusals, class actions, revival and winding up) and acts as the Adjudicating Authority for corporate insolvency under the Insolvency and Bankruptcy Code, 2016. Because the NCLT Rules, 2016 and the NCLAT Rules, 2016 apply to IBC proceedings too, the same right of appearance applies there.' },
+      { type: 'h', text: 'How appearance is made' },
+      { type: 'list', items: [
+        'The party issues a written authorisation (vakalatnama or letter of authority) in favour of the professional. For a company it is backed by a board resolution.',
+        'The professional files a memorandum of appearance in Form NCLT-12 with the authorisation, stating his name, membership number and address for service (Chapter 12 has a specimen).',
+        'Where more than one professional is authorised, any of them may appear, and notices served on one are good service.',
+        'The representative must be present when the matter is called. If the applicant does not appear, the Tribunal may dismiss for default; if the respondent does not appear, it may proceed ex parte (rule 48 of the NCLT Rules).'
+      ] },
+      { type: 'p', text: 'Beyond section 432, the Companies Act brings a company before several authorities, each with its own rules on representation: the Registrar of Companies (filings, inspection, inquiry, strike-off and adjudication of penalties under section 454), the Regional Director (appeals against adjudication orders, compounding, fast-track mergers, shifting of registered office), and the Serious Fraud Investigation Office (investigation). Topic 5 deals with them.' },
+      { type: 'draft', title: 'Letter of authority for appearance before the NCLT', lines: [
+        "^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL",
+        "^{{CITY}} BENCH, {{CITY}}",
+        "^Company Petition No. {{number}} of {{year}}",
+        "^IN THE MATTER OF: Sections 241 and 242 of the Companies Act, 2013",
+        "^AND IN THE MATTER OF:",
+        "{{Name}} ... Petitioner",
+        "^Versus",
+        "{{Name of Company}} Limited and others ... Respondents",
+        "^LETTER OF AUTHORITY UNDER SECTION 432 OF THE COMPANIES ACT, 2013",
+        "[[We, {{Name of Company}} Limited, Respondent No. 1, having its registered office at {{address}}, acting through {{name}}, Managing Director, authorised by resolution of the Board of Directors dated {{date}}, hereby authorise {{name}}, Company Secretary in Practice (Membership No. {{number}}, Certificate of Practice No. {{number}}), of {{address}}, to appear, act and plead for us in the above petition and in all applications arising out of it.]]",
+        "[[The authorised representative may file replies, affidavits, applications and written submissions; inspect records and obtain certified copies; make and receive service of notices; seek adjournments; and engage counsel on our behalf. We agree to ratify all acts done by the representative in pursuance of this authority.]]",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">For {{Name of Company}} Limited",
+        ">{{Name}}, Managing Director",
+        "^ACCEPTED",
+        ">{{Name}}",
+        ">Company Secretary in Practice",
+        ">M. No. {{number}} · C.P. No. {{number}}",
+        ">E-mail: {{email}} · Mobile: {{number}}"
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-14-t05', title: 'Registrar of Companies, Regional Director and SFIO',
+    key: 'The Registrar registers companies, inspects and inquires into them (ss.206–208), strikes off defunct names (s.248) and adjudicates civil penalties (s.454); appeals against a Registrar’s penalty order lie to the Regional Director within 60 days (s.454(5)); the Regional Director also compounds offences up to ₹25 lakh, approves fast-track mergers and shifting of registered office between States; the SFIO investigates serious fraud with powers of arrest (s.212).',
+    body: [
+      { type: 'h', text: 'Registrar of Companies' },
+      { type: 'p', text: 'Registrars appointed under section 396 register companies in their States and Union Territories, keep the public registry of documents filed, and see that companies comply with the Act. A company appears before the Registrar on an inspection, an inquiry or a call for information under sections 206 and 207; on a notice for removal of its name under section 248; on a notice under section 92 or 137 for unfiled returns; and, most often now, in penalty adjudication under section 454, where the Registrar is the adjudicating officer. Since 16 September 2024, adjudication is conducted on the MCA’s e-adjudication platform: the notice, reply, hearing (by video) and order are all electronic, and the representative files his authorisation there.' },
+      { type: 'h', text: 'Regional Director' },
+      { type: 'p', text: 'There are seven Regional Directors, each supervising the Registrars and Official Liquidators in its region and exercising powers of the Central Government delegated to it. Matters before a Regional Director include:' },
+      { type: 'list', items: [
+        'Appeals under section 454(5) against an adjudicating officer’s order, filed within sixty days of receipt in Form ADJ with the fee; the Regional Director may confirm, modify or set aside the order.',
+        'Compounding under section 441 of offences punishable with fine only, where the maximum fine does not exceed ₹25 lakh.',
+        'Shifting of registered office from one State to another (section 13(4)) and within a State from one Registrar’s jurisdiction to another (section 12(5)).',
+        'Conversion of a public company into a private company (section 14, a Central Government power since 2019, delegated to the Regional Director).',
+        'Fast-track mergers of small companies, start-ups and holding–wholly-owned subsidiaries (section 233), where the Regional Director confirms the scheme or refers it to the NCLT.'
+      ] },
+      { type: 'p', text: 'The Company Law Board, which heard many of these matters under the 1956 Act, was dissolved on 1 June 2016 and its functions went to the NCLT and NCLAT.' },
+      { type: 'h', text: 'Serious Fraud Investigation Office' },
+      { type: 'p', text: 'The SFIO investigates frauds relating to companies referred to it by the Central Government under section 212. Once a case is assigned to it, no other agency may proceed with an investigation under the Companies Act into the same offence. Its officers have the inspector’s powers under section 217: officers, employees and agents must preserve and produce books and papers, give all assistance, and appear to be examined on oath; the notes of examination are read over to and signed by the person examined. The Director, Additional Director or Assistant Director may arrest a person on reasonable belief, recorded in writing, that he is guilty of an offence under section 447 (fraud), and the twin conditions for bail in section 212(6) apply. The professional’s role here is advisory: preparing the officer and the documents, and ensuring that what is produced is indexed and acknowledged.' },
+      { type: 'draft', title: 'Memorandum of appeal to the Regional Director against an adjudication order', lines: [
+        "^BEFORE THE REGIONAL DIRECTOR, {{REGION}} REGION, MINISTRY OF CORPORATE AFFAIRS, {{CITY}}",
+        "^Appeal under section 454(5) of the Companies Act, 2013 read with rule 4 of the Companies (Adjudication of Penalties) Rules, 2014 (Form ADJ)",
+        "^In the matter of {{Name of Company}} Private Limited (CIN {{number}})",
+        "| Particulars | Details",
+        "| Name and address of the appellant | {{Name of Company}} Private Limited, {{address}}; and {{name}}, Director (DIN {{number}})",
+        "| Order appealed against | Order No. {{number}} dated {{date}} of the Registrar of Companies, {{State}}, as adjudicating officer",
+        "| Date of receipt of the order | {{date}}",
+        "| Provision under which penalty was imposed | Section 12(8) read with section 454 — failure to verify registered office",
+        "| Penalty imposed | ₹{{amount}} on the company and ₹{{amount}} on each officer in default",
+        "| Fee paid | ₹{{amount}}, SRN {{number}}",
+        "^GROUNDS OF APPEAL",
+        "1. [[The adjudicating officer failed to consider that the registered office was functional throughout, as shown by the lease deed, the electricity bills and the photographs filed with the reply, and that the physical verification under section 12(9) took place on a public holiday when the office was closed.]]",
+        "2. [[The penalty was computed for {{number}} days although the default, if any, ceased on {{date}} when the company filed Form INC-22; the period after that date could not be counted.]]",
+        "3. [[The order does not deal with the reply dated {{date}} and gives no reasons for rejecting it, in breach of natural justice.]]",
+        "4. [[The appellant has no history of default, gained nothing from the alleged lapse and caused no loss to any person; the factors in section 454(4) were not weighed.]]",
+        "^RELIEF SOUGHT",
+        "[[The appellant prays that the Regional Director may set aside the order dated {{date}}, or in the alternative reduce the penalty, and grant a personal hearing to the appellant through its authorised representative, {{name}}, Company Secretary in Practice.]]",
+        "^VERIFICATION",
+        "[[I, {{name}}, Director of the appellant company, verify that the contents of this appeal are true to my knowledge and belief and that nothing material has been concealed.]]",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">For {{Name of Company}} Private Limited",
+        ">{{Name}}, Director (DIN {{number}})",
+        "Enclosures: certified copy of the order; copy of the show-cause notice and reply; board resolution; authorisation; fee challan."
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-14-t06', title: 'TRAI and the Telecom Disputes Settlement and Appellate Tribunal',
+    key: 'TRAI regulates telecom tariffs, interconnection, quality of service and consumer protection, and recommends licensing terms to the Government (it does not grant or revoke licences); disputes between service providers, and appeals against TRAI’s orders, go to the TDSAT within 30 days (s.14A), where section 17 lets a party appear through a practising company secretary; a further appeal lies to the Supreme Court within 90 days (s.18).',
+    body: [
+      { type: 'p', text: 'The Telecom Regulatory Authority of India was set up under the TRAI Act, 1997. Its functions under section 11 are of two kinds. It makes recommendations to the Central Government on the need and timing of new service providers, the terms and conditions of licences (now authorisations under the Telecommunications Act, 2023), revocation for non-compliance, spectrum management and similar matters; the Government decides. And it discharges regulatory functions directly: it notifies tariffs, fixes the terms of interconnection, lays down standards of quality of service, and protects consumers, including through its regulations on unsolicited commercial communications.' },
+      { type: 'p', text: 'The module says TRAI grants and revokes licences and adjudicates disputes. Neither is correct today. Licences, now “authorisations”, are granted by the Department of Telecommunications. TRAI’s adjudicatory functions were removed by the 2000 amendment, which created the Telecom Disputes Settlement and Appellate Tribunal.' },
+      { type: 'h', text: 'Appearance before TRAI' },
+      { type: 'p', text: 'TRAI proceeds mainly by consultation: it issues a consultation paper, invites written comments and counter-comments, and holds open house discussions at which service providers, consumer organisations and others appear. In its regulatory role it also issues show-cause notices for breach of its regulations or directions (for example on tariff reporting or quality of service benchmarks) and hears the service provider before imposing financial disincentives. A professional may draft the comments and replies and appear in these proceedings.' },
+      { type: 'h', text: 'The TDSAT' },
+      { type: 'list', items: [
+        'Section 14: the TDSAT adjudicates disputes between a licensor and a licensee, between two or more service providers, and between a service provider and a group of consumers (individual consumer complaints go to consumer forums), and hears appeals against any direction, decision or order of TRAI.',
+        'Section 14A: an appeal is filed within thirty days of receipt of the order; the Tribunal may admit it later for sufficient cause.',
+        'Section 15: no civil court has jurisdiction over matters the TDSAT is empowered to decide.',
+        'Section 17: the applicant or appellant may appear in person or through a chartered accountant, company secretary, cost accountant or legal practitioner, or any of its officers; the Explanation requires the company secretary to hold a certificate of practice under section 6(1) of the Company Secretaries Act, 1980.',
+        'Section 18: an appeal against a TDSAT order (other than an interlocutory or consent order) lies to the Supreme Court within ninety days.',
+        'The TDSAT also hears appeals under the Information Technology Act, 2000 (since the Cyber Appellate Tribunal was merged into it in 2017) and under the Airports Economic Regulatory Authority Act, 2008.'
+      ] },
+      { type: 'section', act: 'Telecom Regulatory Authority of India Act, 1997', sec: '17', name: 'Right to legal representation', text: 'The applicant or the appellant may either appear in person or authorise one or more chartered accountants or company secretaries or cost accountants or legal practitioners or any of its officers to present his or its case before the Appellate Tribunal. Explanation.— “company secretary” means a company secretary as defined in clause (c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980 and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act.' },
+      { type: 'caselaw', text: 'Competition Commission of India v. Bharti Airtel Ltd. (2019) 2 SCC 521: where the alleged anti-competitive conduct (denial of points of interconnection to a new operator) turns on telecom-specific questions, TRAI as the sectoral regulator must first decide them; the CCI’s jurisdiction is not ousted, but it is triggered once TRAI has ruled.', ref: 'cl-03' }
+    ]
+  },
+  {
+    id: 'drafting-14-t07', title: 'Appearance before SEBI, SAT and the stock exchanges',
+    key: 'Before SEBI a noticee may be represented in replies, inspection and personal hearings by an authorised representative; before SAT section 15V lets him appear in person or through a practising company secretary, chartered accountant, cost accountant or legal practitioner; listed companies and brokers also appear before stock exchange committees, chiefly to seek waiver of fines levied under SEBI’s standard operating procedure.',
+    body: [
+      { type: 'p', text: 'SEBI regulates the securities market under the SEBI Act, 1992, the Securities Contracts (Regulation) Act, 1956 and the Depositories Act, 1996. A company, its officers or an intermediary meets SEBI in four kinds of proceedings: compliance and inspection (letters of observation, warnings, advisories), investigation (summons under section 11C to produce documents and give statements), adjudication and enquiry (show-cause notices, reply, inspection of documents and personal hearing before an adjudicating officer, a Whole Time Member or a designated authority), and settlement (Chapter 13 covers adjudication, settlement and compounding in detail).' },
+      { type: 'p', text: 'In adjudication the noticee may appear through an authorised representative. Practice is to file the reply with an authorisation and a request for inspection of the documents relied on, then appear at the personal hearing with a written synopsis. In investigation the person summoned appears himself; the representative may accompany him where the investigating authority permits.' },
+      { type: 'section', act: 'SEBI Act, 1992', sec: '15V', name: 'Right to legal representation', text: 'The appellant may either appear in person or authorise one or more chartered accountants or company secretaries or cost accountants or legal practitioners or any of its officers to present his or its case before the Securities Appellate Tribunal. Explanation.— “company secretary” means a company secretary as defined in clause (c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980 and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act.' },
+      { type: 'h', text: 'Before the stock exchanges' },
+      { type: 'p', text: 'Recognised stock exchanges enforce the listing obligations of companies and the conduct rules of their trading members. A listed company typically meets the exchange when it levies fines under SEBI’s standard operating procedure for non-compliance with the LODR Regulations (for example ₹5,000 a day for a board not properly constituted under regulation 17(1), or for financial results not filed in time under regulation 33). The company may apply for waiver or reduction under the exchange’s policy, and the relevant committee may grant a personal hearing. Repeated non-payment can lead to freezing of promoter holdings and suspension of trading. A refusal to list (section 22 of the SCRA) and a delisting order (section 21A) can be appealed to SAT.' },
+      { type: 'p', text: 'Waiver applications succeed when the default was caused by a factor outside the company’s control (a director’s death or sudden resignation, a court order), was cured promptly, or when the rule gave no clear timeline, as in Century Enka (Chapter 13). They fail when the company simply missed a date.' },
+      { type: 'draft', title: 'Application to a stock exchange for waiver of fine', lines: [
+        "{{Name of Company}} Limited",
+        "CIN: {{number}} · Regd. Office: {{address}} · Tel: {{number}} · E-mail: {{email}}",
+        ">Date: {{date}}",
+        "To",
+        "The Listing Compliance Department",
+        "{{Name of Stock Exchange}}",
+        "{{address}}",
+        "Scrip code: {{number}}",
+        "Subject: Request for waiver of fine levied for non-compliance with regulation 17(1) of the SEBI (LODR) Regulations, 2015 for the quarter ended {{date}} — your e-mail dated {{date}}",
+        "Dear Sir/Madam,",
+        "1. [[By the above e-mail the Exchange levied a fine of ₹{{amount}} (plus GST) for non-compliance with regulation 17(1) for {{number}} days from {{date}} to {{date}}, on the ground that the board did not have the required number of independent directors.]]",
+        "2. [[The shortfall arose from the death of Mr. {{name}}, Independent Director, on {{date}}. The vacancy was a casual vacancy outside the company’s control. Regulation 25(6) requires the vacancy to be filled not later than the next board meeting or three months from the vacancy, whichever is later.]]",
+        "3. [[The Nomination and Remuneration Committee began the search immediately and the Board appointed Ms. {{name}} as Independent Director on {{date}}, within the period allowed by regulation 25(6). Copies of the disclosures made to the Exchange on both dates are enclosed.]]",
+        "4. [[The company has an unblemished compliance record, and no investor was affected. We submit that the fine is not attracted, and in any event that this is a fit case for waiver under the Exchange’s policy.]]",
+        "5. We request the Exchange to waive the fine in full, and to grant us a personal hearing through our authorised representative, {{name}}, Company Secretary in Practice, if the Exchange is not inclined to accept this request on the papers.",
+        "Thanking you,",
+        ">Yours faithfully,",
+        ">For {{Name of Company}} Limited",
+        ">{{Name}}",
+        ">Company Secretary and Compliance Officer",
+        "Enclosures: death certificate; disclosures under regulation 30 dated {{date}} and {{date}}; NRC and Board resolutions; letter of authority."
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-14-t08', title: 'Appearance before the Competition Commission of India',
+    key: 'Section 35 of the Competition Act, 2002 lets a person, an enterprise or the Director General appear before the CCI in person or through practising chartered accountants, company secretaries, cost accountants or legal practitioners, or its officers; the CCI hears information and reference cases on anti-competitive agreements and abuse of dominance, reviews combinations, and decides lesser-penalty (leniency), settlement and commitment applications.',
+    body: [
+      { type: 'section', act: 'Competition Act, 2002', sec: '35', name: 'Appearance before Commission', text: 'A person or an enterprise or the Director General may either appear in person or authorise one or more chartered accountants or company secretaries or cost accountants or legal practitioners or any of his or its officers to present his or its case before the Commission. Explanation.— For the purposes of this section,— (a) “chartered accountant” means a chartered accountant as defined in clause (b) of sub-section (1) of section 2 of the Chartered Accountants Act, 1949 and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act; (b) “company secretary” means a company secretary as defined in clause (c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980 and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act; (c) “cost accountant” means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act; (d) “legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.' },
+      { type: 'p', text: 'Competition law is economics applied through law. Concepts such as the relevant product and geographic market, market share, dominance, turnover, value of assets and the factors for “appreciable adverse effect on competition” in section 19(3) need professional analysis, which is why companies retain professionals to advise them, to design competition compliance programmes, and to appear before the Commission.' },
+      { type: 'h', text: 'Proceedings before the CCI' },
+      { type: 'list', items: [
+        'Information and reference cases (sections 19 and 26). On information from any person, a reference from a government or statutory authority, or on its own motion, the CCI forms a prima facie opinion; if one exists, it directs the Director General to investigate under section 26(1). The parties may be heard before the prima facie order is passed, and are heard on the DG’s report, which they may object to. A final order under section 27 can include cease and desist directions and a penalty of up to 10% of average turnover (computed on global turnover since the 2023 amendment).',
+        'Combinations (sections 5, 6, 29–31). An acquisition, merger or amalgamation crossing the asset or turnover thresholds, or since 10 September 2024 a deal value above ₹2,000 crore with substantial business operations in India, must be notified before completion. The CCI forms a prima facie opinion within thirty days (deemed approval otherwise); if it thinks the combination is likely to cause an appreciable adverse effect, it issues a show-cause notice, may call for a report and public comments (section 29), and must decide within 150 days. It may approve, approve with modifications (remedies), or block. A target with assets in India not over ₹450 crore or turnover not over ₹1,250 crore is exempt (de minimis).',
+        'Lesser penalty (section 46). A cartel member who makes full, true and vital disclosure may get a reduction of penalty up to 100% for the first applicant, and less for later ones, under the Competition Commission of India (Lesser Penalty) Regulations, 2024; “lesser penalty plus” rewards disclosure of a second cartel.',
+        'Settlement and commitment (sections 48A and 48B, inserted in 2023). In vertical agreement and abuse of dominance cases, a party may offer commitments before the DG’s report, or settlement after it, to close the case without a finding.'
+      ] },
+      { type: 'p', text: 'Hearings are governed by the Competition Commission of India (General) Regulations, 2009. Parties file replies and objections in the format prescribed, with confidentiality claims for commercially sensitive material, and present oral arguments before the Commission. The DG’s investigation is separate: the DG may summon persons and examine them on oath, and they must attend personally.' }
+    ]
+  },
+  {
+    id: 'drafting-14-t09', title: 'Appeals under the Competition Act',
+    key: 'Orders of the CCI listed in section 53A (including orders under ss.26(2), 26(6), 27, 31 and penalty orders) are appealable to the NCLAT within 60 days (s.53B), and from the NCLAT to the Supreme Court within 60 days (s.53T); since 2023 an appeal against a penalty requires a deposit of 25% of it; the Director General passes no appealable orders, and a High Court’s Article 226 jurisdiction is judicial review, not an appeal.',
+    body: [
+      { type: 'p', text: 'The Competition Appellate Tribunal (COMPAT) was abolished by the Finance Act, 2017, and from 26 May 2017 its work passed to the National Company Law Appellate Tribunal, which section 410 of the Companies Act now names as the appellate tribunal for any direction, decision or order referred to in section 53A of the Competition Act.' },
+      { type: 'list', items: [
+        'Section 53A: the NCLAT hears appeals against the directions, decisions or orders of the CCI under the sections listed there, including closure of information under section 26(2) and 26(6), final orders under section 27, interim orders under section 33, orders on combinations under section 31, and penalty orders; it also decides claims for compensation arising from the CCI’s findings (section 53N).',
+        'Section 53B: the Central Government, a State Government, a local authority, an enterprise or any person aggrieved may appeal within sixty days of receipt of the copy of the order; the NCLAT may admit a later appeal for sufficient cause. Since the Competition (Amendment) Act, 2023, an appeal against an order imposing a penalty under section 27 is not entertained unless 25% of the penalty is deposited.',
+        'Section 53T: any person aggrieved by a decision or order of the NCLAT may appeal to the Supreme Court within sixty days of its communication, extendable for sufficient cause.'
+      ] },
+      { type: 'p', text: 'The module lists the Director General as an authority whose “orders” are appealable, and High Courts as appellate authorities under Article 226. Both need correcting. The DG is the CCI’s investigation arm; his report is not an order, and objections to it are made before the CCI. A High Court, under Article 226, exercises writ jurisdiction to review whether the CCI acted within its powers and fairly; it is not an appeal on merits, and courts usually decline to interfere where the statutory appeal to the NCLAT is available. Writs have been entertained mainly on jurisdiction, as in Bharti Airtel, and on natural justice.' },
+      { type: 'example', text: 'The CCI imposes a penalty of ₹40 crore on a cement manufacturer for cartelisation. The company files an appeal before the NCLAT under section 53B within sixty days, deposits ₹10 crore (25%), and applies for a stay of the remaining demand. If the NCLAT upholds the order, the company may appeal to the Supreme Court within sixty days under section 53T.' }
+    ]
+  },
+  {
+    id: 'drafting-14-t10', title: 'Appearance under the RERA Act, 2016',
+    key: 'Section 56 of the Real Estate (Regulation and Development) Act, 2016 lets an applicant or appellant appear before the Regulatory Authority, the adjudicating officer or the Appellate Tribunal through a practising company secretary, chartered accountant, cost accountant or legal practitioner; complaints go to the Authority (s.31), compensation claims to the adjudicating officer (s.71), appeals to the Appellate Tribunal within 60 days (s.44, promoters pre-depositing at least 30%), and then to the High Court within 60 days (s.58).',
+    body: [
+      { type: 'p', text: 'The RERA Act, 2016 regulates the real estate sector through a Real Estate Regulatory Authority in each State and Union Territory, adjudicating officers appointed by each Authority, and a Real Estate Appellate Tribunal. It requires promoters to register projects, disclose project details, keep 70% of allottees’ money in a separate account, and deliver possession as promised.' },
+      { type: 'section', act: 'Real Estate (Regulation and Development) Act, 2016', sec: '56', name: 'Right to legal representation', text: 'The applicant or appellant may either appear in person or authorise one or more chartered accountants or company secretaries or cost accountants or legal practitioners or any of its officers to present his or its case before the Appellate Tribunal or the Regulatory Authority or the adjudicating officer, as the case may be.' },
+      { type: 'p', text: 'A company secretary in practice can therefore represent a promoter before the Authority for registration of a project, and represent a promoter, an allottee or an agent in a complaint before the Authority, in a compensation claim before the adjudicating officer, and in an appeal before the Appellate Tribunal.' },
+      { type: 'list', items: [
+        'Registration (sections 3–5): a promoter must register a project before advertising or selling it. The Authority grants or rejects registration within thirty days, after giving the promoter a hearing before rejecting; if it does neither, the project is deemed registered.',
+        'Complaints (section 31): any aggrieved person may complain to the Authority or the adjudicating officer about a violation of the Act, rules or regulations by a promoter, allottee or real estate agent, in the form prescribed by the State rules.',
+        'Refund, interest and penalty: the Authority directs refund with interest, or interest for delay, and imposes penalties.',
+        'Compensation (section 71): the adjudicating officer decides compensation under sections 12, 14, 18 and 19, after holding an inquiry and giving a reasonable opportunity of being heard.',
+        'Appeal (section 44): to the Appellate Tribunal within sixty days of receipt of the order. Under the proviso to section 43(5), a promoter must first deposit at least 30% of the penalty, or such higher percentage as the Tribunal decides, or the total amount payable to the allottee with interest and compensation.',
+        'Second appeal (section 58): to the High Court within sixty days, on the grounds in section 100 of the Code of Civil Procedure (a substantial question of law).'
+      ] },
+      { type: 'caselaw', text: 'Newtech Promoters and Developers Pvt. Ltd. v. State of U.P. (2021) 18 SCC 1: an allottee’s right to refund with interest under section 18 is unconditional where the promoter fails to deliver; the Authority decides refund, interest and penalty, the adjudicating officer decides compensation; and the pre-deposit for a promoter’s appeal is valid.', ref: 'cl-04' },
+      { type: 'draft', title: 'Complaint to the Real Estate Regulatory Authority under section 31', lines: [
+        "^BEFORE THE {{STATE}} REAL ESTATE REGULATORY AUTHORITY, {{CITY}}",
+        "^Complaint No. {{number}} of {{year}}",
+        "^(under section 31 of the Real Estate (Regulation and Development) Act, 2016 read with rule {{number}} of the {{State}} Real Estate (Regulation and Development) Rules, {{year}})",
+        "{{Name}}, {{address}} ... Complainant",
+        "^Versus",
+        "{{Name of Promoter}} Private Limited, {{address}} ... Respondent",
+        "^Project: {{name of project}}, RERA Registration No. {{number}}",
+        "| Particulars | Details",
+        "| Unit | Flat No. {{number}}, Tower {{number}}, carpet area {{number}} sq. m",
+        "| Agreement for sale | Dated {{date}}, registered as document No. {{number}}",
+        "| Total consideration | ₹{{amount}}",
+        "| Amount paid | ₹{{amount}} (receipts at Annexure C-2)",
+        "| Promised date of possession | {{date}} (clause {{number}} of the agreement)",
+        "^FACTS OF THE CASE",
+        "1. [[The complainant booked the above flat on {{date}} and entered into the agreement for sale with the respondent on {{date}}, which fixed the date of possession as {{date}}.]]",
+        "2. [[The complainant has paid ₹{{amount}}, being {{number}}% of the consideration, as per the construction-linked plan. The respondent has not obtained the occupancy certificate and the tower remains incomplete. No force majeure event within the agreement has been notified.]]",
+        "3. [[The complainant issued a notice dated {{date}} seeking possession or refund. The respondent has not replied.]]",
+        "^GROUNDS",
+        "4. [[The respondent has failed to complete the project and give possession by the date in the agreement, and is liable under section 18(1) to return the amount received with interest at the prescribed rate, as the complainant wishes to withdraw from the project.]]",
+        "^RELIEF SOUGHT",
+        "[[The complainant prays that the Authority may direct the respondent to refund ₹{{amount}} with interest at the rate prescribed under rule {{number}} from the date of each payment until realisation, and impose a penalty under section 61; and grants liberty to claim compensation before the adjudicating officer under section 71.]]",
+        "^VERIFICATION",
+        "[[I, {{name}}, the complainant, verify that the contents of paragraphs 1 to 4 are true to my knowledge and that nothing material has been concealed.]]",
+        "Place: {{place}}",
+        "Date: {{date}}",
+        ">{{Complainant}}",
+        ">Through: {{name}}, Company Secretary in Practice (M. No. {{number}}, C.P. No. {{number}})",
+        "Annexures: C-1 agreement for sale; C-2 payment receipts; C-3 notice dated {{date}}; C-4 authorisation under section 56."
+      ] }
+    ]
+  },
+  {
+    id: 'drafting-14-t11', title: 'Appearance before the RBI and the Enforcement Directorate',
+    key: 'Before the RBI, companies appear in registration, inspection, penalty and FEMA compounding matters, where the CS prepares the file, aligns the company’s position and presents accurate information; before the Enforcement Directorate, FEMA adjudications are contested through representatives, but a person summoned under section 50 of PMLA must attend and give a statement on oath, as upheld in Vijay Madanlal Choudhary.',
+    body: [
+      { type: 'h', text: 'Reserve Bank of India' },
+      { type: 'p', text: 'The Reserve Bank regulates banks, non-banking financial companies and foreign exchange. A company secretary meets it in matters such as: an NBFC’s application for a certificate of registration (section 45-IA of the RBI Act), which the Bank may reject only after a hearing, with an appeal to the Central Government within thirty days of rejection or cancellation; supervisory inspection findings; show-cause notices before penalties under section 58G of the RBI Act or section 47A of the Banking Regulation Act, where the Bank gives a personal hearing before imposing the penalty; and compounding of FEMA contraventions under section 15 of FEMA and the Foreign Exchange (Compounding Proceedings) Rules, 2024.' },
+      { type: 'list', items: [
+        'Know the provision. Identify exactly which section, direction or master direction the matter arises under, and what the Bank must decide.',
+        'Build the record. Gather financial statements, compliance reports, board resolutions, returns filed and correspondence. A chronology of each event and filing is the most useful document at a hearing.',
+        'Align internally. Agree with management, the legal team and compliance on the company’s position and any remedial steps, before the hearing.',
+        'Engage counsel where the legal stakes justify it.',
+        'Prepare for questions on the company’s compliance status and the corrective action taken; regulators weigh remediation heavily.',
+        'At the hearing, be punctual and courteous; give accurate, concise answers; do not argue for the sake of it.',
+        'Comply with every direction on information and timelines; keep minutes of the hearing and copies of everything submitted.',
+        'Follow up: track the actions promised and report completion to the Bank in writing.'
+      ] },
+      { type: 'h', text: 'Enforcement Directorate' },
+      { type: 'p', text: 'The ED enforces the Foreign Exchange Management Act, 1999, the Prevention of Money Laundering Act, 2002 and the Fugitive Economic Offenders Act, 2018. (The module refers to an “Enforcement Directorate Act”; there is none.) The same principles of preparation and conduct apply, but the procedure differs by statute.' },
+      { type: 'list', items: [
+        'FEMA adjudication (section 16): an adjudicating authority issues a show-cause notice and holds an inquiry with a hearing; the noticee may be represented. Appeals lie to the Special Director (Appeals) (section 17) or the Appellate Tribunal (section 19, within forty-five days), and then to the High Court on a question of law within sixty days (section 35).',
+        'PMLA summons (section 50): the officer may summon any person to give evidence or produce records; the person must attend in person or through authorised agents as the officer directs, and must state the truth. The proceeding is deemed a judicial proceeding.',
+        'PMLA attachment (sections 5 and 8): a provisional attachment must be confirmed by the Adjudicating Authority after a hearing; appeals lie to the Appellate Tribunal within forty-five days (section 26) and to the High Court within sixty days (section 42).'
+      ] },
+      { type: 'caselaw', text: 'Vijay Madanlal Choudhary v. Union of India (2022 SCC OnLine SC 929): ED officers are not police officers; a statement recorded under section 50 of PMLA is not hit by Article 20(3), since the person is not then an accused; an ECIR is an internal document, not an FIR, and need not be supplied, though the grounds of arrest must be disclosed.', ref: 'cl-05' }
+    ]
+  },
+  {
+    id: 'drafting-14-t12', title: 'Appearance before IPR authorities',
+    key: 'Before the Registrar of Trade Marks, only a legal practitioner, a registered trade marks agent or the applicant’s own regular employee may act (s.145), and before the Controller of Patents only a registered patent agent or legal practitioner; hearings arise on examination objections and oppositions, and since the IPAB was abolished in 2021, appeals and rectification go to the High Courts.',
+    body: [
+      { type: 'p', text: 'Intellectual property work brings a company before the Registrar of Trade Marks, the Controller of Patents and Designs, the Registrar of Copyrights and the Registrar of Geographical Indications, all under the Controller General of Patents, Designs and Trade Marks. Unlike the corporate regulators, these statutes do not name company secretaries; a company secretary may act only by qualifying separately, chiefly as a registered trade marks agent.' },
+      { type: 'list', items: [
+        'Trade marks: section 145 of the Trade Marks Act, 1999 allows an act before the Registrar to be done by a legal practitioner, a registered trade marks agent, or a person in the sole and regular employment of the principal. Hearings arise on the examination report (a show-cause hearing before refusal, section 18(4)), in opposition proceedings after advertisement (section 21), and on rectification or removal for non-use.',
+        'Patents: a registered patent agent (sections 126 and 127 of the Patents Act, 1970) or a legal practitioner may practise before the Controller. Hearings arise on objections in the examination report (section 14), in pre-grant opposition (section 25(1)), and before the Opposition Board in post-grant opposition (section 25(2)).',
+        'Copyright and designs: applications and hearings before the Registrar of Copyrights and the Controller of Designs follow the same pattern.'
+      ] },
+      { type: 'p', text: 'The Intellectual Property Appellate Board, which heard appeals from the Registrar and the Controller, was abolished by the Tribunals Reforms Act, 2021 with effect from 4 April 2021. Appeals now go to the High Court (section 91 of the Trade Marks Act, section 117A of the Patents Act, within three months), as do rectification proceedings that the IPAB used to hear. The Delhi and Madras High Courts have set up dedicated Intellectual Property Divisions.' },
+      { type: 'p', text: 'The company secretary’s role is to coordinate: to keep the IP portfolio register, track renewal and opposition deadlines, and instruct the agent or advocate, and to keep the board informed of disputes that affect the value of the company’s brands and technology.' },
+      { type: 'example', text: 'A company’s application for the mark “ZENTRA” is objected to as similar to an earlier mark. The trade marks agent files a reply to the examination report and appears at the show-cause hearing with evidence of the company’s prior use since 2016 and the different trade channels. The company secretary assembles the invoices and advertisements that prove use and gets the board to ratify the agent’s appointment.' }
+    ]
+  },
+  {
+    id: 'drafting-14-t13', title: 'Appellate authorities under the Companies Act and the SEBI Act',
+    key: 'Orders of the NCLT go to the NCLAT within 45 days (+45 for sufficient cause, s.421), and NCLAT orders to the Supreme Court on a question of law within 60 days (+60, s.423); the NCLAT also hears NFRA and Competition Act appeals; Registrars’ penalty orders go to the Regional Director (s.454(5)); SEBI, adjudicating officer, IRDAI and PFRDA orders go to SAT within 45 days (s.15T), which aims to decide within six months.',
+    body: [
+      { type: 'h', text: 'Under the Companies Act, 2013' },
+      { type: 'p', text: 'The NCLT is constituted under section 408 (a President and judicial and technical members) and the NCLAT under section 410 (a Chairperson and judicial and technical members). The module describes section 408 as constituting the Appellate Tribunal; it constitutes the Tribunal. The NCLAT sits at New Delhi with a bench at Chennai.' },
+      { type: 'list', items: [
+        'NCLAT jurisdiction (section 410): appeals against orders of the NCLT and of the National Financial Reporting Authority, and against directions, decisions or orders under section 53A of the Competition Act. It also hears appeals under section 61 of the IBC (thirty days, plus fifteen for sufficient cause).',
+        'Section 421: any person aggrieved by an NCLT order may appeal within forty-five days from the date a copy of the order is made available; the NCLAT may allow a further forty-five days for sufficient cause. No appeal lies from an order made with the consent of the parties. After hearing the parties, the NCLAT confirms, modifies or sets aside the order, and sends a copy to the NCLT and the parties.',
+        'Section 423: an appeal to the Supreme Court lies on a question of law arising out of the NCLAT’s order, within sixty days of receipt, extendable by sixty days.',
+        'Regional Director: hears appeals against Registrars’ adjudication orders under section 454(5) (topic 5). The module says the Regional Director hears appeals against “orders of the Registrar” generally; that is true for penalty adjudication, not for every act of a Registrar.',
+        'Company Law Board: the CLB under the 1956 Act was dissolved on 1 June 2016, and its pending matters went to the NCLT.'
+      ] },
+      { type: 'h', text: 'Under the SEBI Act, 1992' },
+      { type: 'p', text: 'Section 15T allows any person aggrieved by an order of SEBI under the Act, rules or regulations, by an order of an adjudicating officer, or by an order of the Insurance Regulatory and Development Authority of India or the Pension Fund Regulatory and Development Authority, to appeal to the Securities Appellate Tribunal. The appeal is filed within forty-five days of receipt of the order (SAT may admit it later for sufficient cause), in the prescribed form with the fee. No appeal lies against an order made with the consent of the parties. SAT, after hearing the parties, confirms, modifies or sets aside the order, sends a copy to the regulator, the parties and the adjudicating officer, and endeavours to dispose of the appeal within six months. An appeal against a SAT order lies to the Supreme Court within sixty days on a question of law (section 15Z). Chapter 13 covers the procedure in full.' },
+      { type: 'example', text: 'An NCLT order dated 2 June is uploaded and made available to the appellant on 9 June. Limitation runs from 9 June: forty-five days end on 24 July. An appeal filed on 20 August is within the further forty-five days, but needs an application for condonation explaining the delay with sufficient cause.' }
+    ]
+  },
+  {
+    id: 'drafting-14-t14', title: 'Appellate authorities under the Income-tax law',
+    key: 'An assessee aggrieved by an Assessing Officer’s order appeals first to the Commissioner (Appeals), now in faceless mode, or to the Joint Commissioner (Appeals) for smaller cases; then to the Income Tax Appellate Tribunal, the last fact-finding body; then to the High Court on a substantial question of law; and finally to the Supreme Court; the Income-tax Act, 2025 replaced the 1961 Act from 1 April 2026 but keeps the same ladder.',
+    body: [
+      { type: 'p', text: 'The Income-tax Act, 2025 replaced the Income-tax Act, 1961 from 1 April 2026. The section numbers below are those of the 1961 Act, which the module uses and which still govern appeals for assessment years under that Act; the 2025 Act keeps the same appellate structure under renumbered provisions.' },
+      { type: 'list', items: [
+        'Commissioner of Income-tax (Appeals) [CIT(A)]: the first appeal against the orders listed in section 246A, chiefly assessment orders, filed within thirty days. Since 2020 these appeals are heard in faceless mode through the National Faceless Appeal Centre, with hearings by video conference. The CIT(A) may confirm, reduce, enhance or annul the assessment.',
+        'Joint Commissioner (Appeals): introduced in 2023 for appeals involving smaller disputed amounts, against orders of officers below the rank of Joint Commissioner.',
+        'Dispute Resolution Panel (section 144C): an eligible assessee, chiefly in transfer pricing cases and foreign companies, may object to a draft order before the DRP instead of appealing to the CIT(A).',
+        'Income Tax Appellate Tribunal (sections 253 and 254): hears appeals by the assessee or the department against orders of the CIT(A), the DRP-directed assessment and certain Commissioners’ orders. It is the final fact-finding authority.',
+        'High Court (section 260A): an appeal lies against an ITAT order only on a substantial question of law, within 120 days.',
+        'Supreme Court (section 261): an appeal against the High Court’s judgment lies where the High Court certifies the case as fit; otherwise by special leave under Article 136.'
+      ] },
+      { type: 'p', text: 'Representation before income-tax authorities is governed by section 288, which lists who may be an “authorised representative”, including chartered accountants and legal practitioners. Before relying on a company secretary’s right to appear in a particular tax proceeding, check the current list in the statute and the rules.' },
+      { type: 'example', text: 'An assessment adds ₹3 crore to a company’s income. The company appeals to the CIT(A) within thirty days. The CIT(A) deletes ₹1 crore. The company appeals to the ITAT on the remaining ₹2 crore, and the department cross-appeals on the ₹1 crore. If the ITAT’s order turns on the interpretation of a provision, the losing side may appeal to the High Court under section 260A within 120 days, framing the substantial question of law.' }
+    ]
+  },
+  {
+    id: 'drafting-14-t15', title: 'Case studies: corporate insolvency resolution',
+    key: 'Essar Steel (ArcelorMittal’s ₹42,000 crore plan, upheld by the Supreme Court in 2019 with the commercial wisdom of the CoC on distribution), Jaypee Infratech (homebuyers as financial creditors, Suraksha’s plan approved by the NCLT in 2023) and Jet Airways (a plan approved in 2021 but never implemented, ending in liquidation by order of the Supreme Court in 2024) show how the IBC’s timelines stretch in practice and why implementation matters as much as approval.',
+    body: [
+      { type: 'p', text: 'The corporate insolvency resolution process (CIRP) under the Insolvency and Bankruptcy Code, 2016 is a time-bound process: a creditor or the company applies to the NCLT; on admission a moratorium begins and an interim resolution professional takes over management; a committee of creditors (CoC) of financial creditors is formed; the resolution professional invites resolution plans; the CoC approves a plan by 66% of voting share; and the NCLT approves it under section 31. The process should finish within 180 days, extendable once by 90 days, and in any case within 330 days including litigation. If no plan is approved, the company goes into liquidation. The case studies below show the process under strain. The module’s account of these cases contains several errors, corrected here.' },
+      { type: 'casestudy', text: 'Essar Steel India Ltd.: admitted in August 2017 on the RBI’s first list of large defaulters, with debts of about ₹49,000 crore. After two rounds of bidding, the CoC approved ArcelorMittal’s plan of about ₹42,000 crore in October 2018 (the module wrongly names JSW Steel). Litigation by Standard Chartered Bank and operational creditors over the distribution, and by the promoters, ended with the Supreme Court upholding the plan on 15 November 2019.', ref: 'cs-01' },
+      { type: 'caselaw', text: 'Committee of Creditors of Essar Steel India Ltd. v. Satish Kumar Gupta (2020) 8 SCC 531: how the plan distributes money among creditors is for the CoC’s commercial wisdom; equitable treatment means treating similarly situated creditors alike, not paying operational and financial creditors the same; the 330-day limit is the norm but “mandatorily” was struck down, so it may be exceeded in exceptional cases.', ref: 'cl-06' },
+      { type: 'casestudy', text: 'Jaypee Infratech Ltd.: admitted on 9 August 2017. Thousands of homebuyers, recognised as financial creditors by the 2018 amendment, were caught in a CIRP that ran for years. The Supreme Court ordered fresh rounds limited to NBCC and Suraksha; it set aside the NCLT’s approval of NBCC’s plan in March 2021; the CoC then approved Suraksha’s plan in June 2021, and the NCLT approved it in March 2023.', ref: 'cs-02' },
+      { type: 'caselaw', text: 'Jaypee Kensington Boulevard Apartments Welfare Association v. NBCC (India) Ltd. (2022) 1 SCC 401: the commercial wisdom of the CoC is not open to judicial review except on the limited grounds in sections 30 and 31; a dissenting financial creditor must be paid in money, not in land or other assets; the Court directed a fresh, time-bound round of bids.', ref: 'cl-07' },
+      { type: 'casestudy', text: 'Jet Airways (India) Ltd.: stopped flying in April 2019 and was admitted into CIRP in June 2019 on a petition by State Bank of India. The CoC approved the plan of the consortium of Kalrock Capital and Murari Lal Jalan, and the NCLT approved it in June 2021. The consortium did not meet its payment obligations. On 7 November 2024 the Supreme Court ordered liquidation (the module says the airline was revived; it was not).', ref: 'cs-03' },
+      { type: 'caselaw', text: 'State Bank of India v. Consortium of Murari Lal Jalan and Florian Fritsch (Supreme Court, 7 November 2024): a successful resolution applicant that fails to implement the approved plan cannot hold the process hostage; using Article 142, the Court directed liquidation of Jet Airways and forfeiture of the ₹200 crore already paid.', ref: 'cl-08' },
+      { type: 'p', text: 'Lessons for the professional: the CIRP timeline is an aim, not a guarantee; plans must be realistic and backed by funding commitments that can be enforced; the CoC’s commercial decisions are rarely disturbed, so the place to fight is before the CoC; and sector regulators (DGCA slots for an airline, land authorities for a real estate project) can decide whether a plan is workable.' }
+    ]
+  },
+  {
+    id: 'drafting-14-t16', title: 'Case studies: combinations before the CCI',
+    key: 'Walmart’s acquisition of 77% of Flipkart for US$16 billion was approved by the CCI on 8 August 2018 without modifications (not, as the module says, with conditions), and the Reliance–Future deal was approved in November 2020 but collapsed after Amazon’s arbitration and the CCI’s 2021 suspension of its approval of the Amazon–Future Coupons combination.',
+    body: [
+      { type: 'p', text: 'A combination is an acquisition of shares, voting rights, control or assets, or a merger or amalgamation, that crosses the thresholds in section 5. Under section 6(2) it must be notified to the CCI before it is completed, and section 6(2A) bars completion until approval or the expiry of 150 days. The CCI forms a prima facie opinion within thirty days; most combinations are approved in this first phase. Only where it believes the combination is likely to cause an appreciable adverse effect does it issue a show-cause notice, call for a report and invite public comments (section 29). The module says the CCI “initiated an investigation under section 6(2)” of the Reliance–Future deal; section 6(2) is the duty to notify, and no Phase II investigation was opened.' },
+      { type: 'casestudy', text: 'Walmart–Flipkart: in May 2018 Walmart agreed to acquire about 77% of Flipkart Private Ltd., Singapore, for about US$16 billion. The parties notified the CCI. The CCI found no appreciable adverse effect, given Walmart’s limited presence in Indian B2C retail and the competition among e-commerce players, and approved the combination under section 31(1) on 8 August 2018 without modifications.', ref: 'cs-04' },
+      { type: 'casestudy', text: 'Reliance–Future: in August 2020 Reliance Retail Ventures agreed to acquire the retail, wholesale, logistics and warehousing businesses of the Future Group for ₹24,713 crore. The CCI approved the combination on 20 November 2020. Amazon, which had invested in Future Coupons Pvt. Ltd. in 2019, obtained an emergency award in SIAC arbitration restraining the deal. In December 2021 the CCI suspended its 2019 approval of the Amazon–Future Coupons combination and imposed penalties of ₹202 crore. Reliance called the deal off in April 2022 after Future Retail’s secured creditors voted against it.', ref: 'cs-05' },
+      { type: 'caselaw', text: 'Amazon.com NV Investment Holdings LLC v. Future Retail Ltd. (2022) 1 SCC 209: an emergency arbitrator’s award in an arbitration seated in India under institutional rules is an order under section 17(1) of the Arbitration and Conciliation Act, 1996 and is enforceable under section 17(2).', ref: 'cl-09' },
+      { type: 'p', text: 'Lessons: notify every part of a transaction, including connected agreements; a combination notice must disclose the strategic intent and inter-connected arrangements accurately, because the CCI can revisit an approval obtained on incomplete disclosure (sections 43A, 44 and 45); and contractual consent rights with investors can block a deal that the regulator has cleared.' }
+    ]
+  }
+];
+
+LEARN.drafting['drafting-14'].cases = {
+  'cl-01': { title: 'A.K. Kraipak v. Union of India', citation: '(1969) 2 SCC 262', text: 'A selection board was constituted to select officers for the Indian Forest Service from the forest service of Jammu and Kashmir. One member of the board, the acting Chief Conservator of Forests, was himself a candidate. He withdrew from the board when his own name was considered, but took part in deliberations on the claims of his rivals, some of whom ranked above him in seniority.\n\nThe Supreme Court held the selection vitiated. The power was administrative, but the dividing line between administrative and quasi-judicial power is thin and being gradually obliterated; the aim of natural justice is to secure justice and prevent its miscarriage, and the rules apply to administrative inquiries too. The real question was whether there was a reasonable likelihood of bias, not whether the member was in fact biased. His mere presence, with an interest in the outcome, was enough.\n\nPrinciple: an authority deciding rights, however its function is labelled, must be free of bias and act fairly.' },
+  'cl-02': { title: 'Crescent Dyes and Chemicals Ltd. v. Ram Naresh Tripathi', citation: '(1993) 2 SCC 115', text: 'An employee facing a domestic inquiry asked to be represented by an office-bearer of a union that was not a recognised union. A Maharashtra statute allowed representation in such inquiries only through a recognised union or a fellow employee. The labour courts held that the refusal vitiated the inquiry.\n\nThe Supreme Court reversed. The right to be represented by an agent of one’s choice in a departmental inquiry is not a part of natural justice. It can be restricted or excluded by the standing orders, the rules or a statute, and the legislature had chosen to restrict it. Fairness may still require representation in a particular case, for example where the employer is represented by a lawyer or the charge is complex.\n\nPrinciple: before regulators and tribunals the right of representation comes from statute; where no statute grants it, natural justice does not by itself give it.' },
+  'cl-03': { title: 'Competition Commission of India v. Bharti Airtel Ltd.', citation: '(2019) 2 SCC 521', text: 'Reliance Jio complained to the CCI that the incumbent telecom operators, acting through their association, had cartelised to deny it adequate points of interconnection, keeping its network from working. The CCI formed a prima facie view and directed the Director General to investigate. The Bombay High Court set the order aside.\n\nThe Supreme Court held that the issues (whether points of interconnection had been denied and what the licence and interconnection terms required) were technical questions within TRAI’s domain as the sectoral regulator. TRAI must decide them first. The CCI’s jurisdiction is not ousted: once TRAI has determined the jurisdictional facts, the CCI can examine whether the conduct is anti-competitive under the Competition Act.\n\nPrinciple: where a sectoral regulator governs the conduct, the representative must place the matter first before that regulator, and plead its findings before the CCI.' },
+  'cl-04': { title: 'Newtech Promoters and Developers Pvt. Ltd. v. State of U.P.', citation: '(2021) 18 SCC 1', text: 'Promoters challenged orders of the Uttar Pradesh RERA directing refunds with interest to allottees, arguing that the Act did not apply to projects begun before it came into force, that refund was a matter for the adjudicating officer, that a single member could not decide complaints, and that the pre-deposit condition for appeals was unconstitutional.\n\nThe Supreme Court rejected each argument. The Act applies to ongoing projects that had no completion certificate when it commenced. An allottee’s right under section 18(1) to the return of his money with interest, on the promoter’s failure to complete or give possession, is unconditional and does not depend on proving fault. The Authority decides refund, interest and penalty; the adjudicating officer decides compensation under sections 12, 14, 18 and 19 read with section 71. The Authority may delegate the hearing of complaints to a single member under section 81. The pre-deposit in the proviso to section 43(5) is valid, as it ensures that the allottee’s money is not locked up during the appeal.\n\nPrinciple: a complaint should seek refund and interest from the Authority and reserve compensation for the adjudicating officer.' },
+  'cl-05': { title: 'Vijay Madanlal Choudhary v. Union of India', citation: '2022 SCC OnLine SC 929', text: 'Over 200 petitions challenged the Prevention of Money Laundering Act, 2002, including the ED’s powers of summons, search, seizure, arrest and attachment, the reversal of burden of proof and the twin conditions for bail.\n\nA three-judge bench upheld the challenged provisions. Officers of the Enforcement Directorate are not police officers; a statement recorded under section 50 is therefore not barred by section 25 of the Evidence Act, and since the person summoned is not then an accused, Article 20(3) is not attracted. The Enforcement Case Information Report is an internal document, not an FIR, and need not be supplied, though the grounds of arrest must be disclosed. The twin conditions for bail in section 45 are valid.\n\nPrinciple: a person summoned under section 50 must attend and answer truthfully; the professional’s work is preparation and record-keeping, not substitution. (Later decisions require the grounds of arrest to be given in writing; review proceedings on some issues have been pending.)' },
+  'cl-06': { title: 'Committee of Creditors of Essar Steel India Ltd. v. Satish Kumar Gupta', citation: '(2020) 8 SCC 531', text: 'The CoC of Essar Steel approved ArcelorMittal’s resolution plan of about ₹42,000 crore, distributing most of it to secured financial creditors. The NCLAT modified the distribution, putting operational creditors and financial creditors on an equal footing and reducing the share of secured creditors such as State Bank of India, while Standard Chartered Bank, a financial creditor with a weaker security position, sought equal treatment.\n\nThe Supreme Court set aside the NCLAT’s modification and upheld the plan as approved by the CoC. The ultimate discretion on what to pay each class of creditor lies with the CoC, in its commercial wisdom, subject to the floor for operational creditors under section 30(2)(b). Equality means equal treatment of similarly situated creditors; secured and unsecured creditors may be treated differently. The NCLT and NCLAT may only check the plan against sections 30(2) and 31. The Court struck down the word “mandatorily” in the 2019 amendment to section 12, so the 330-day limit may be exceeded in exceptional cases, for example where time is lost to litigation.\n\nPrinciple: the CoC is the forum for commercial objections; the tribunals’ review is legal and limited.' },
+  'cl-07': { title: 'Jaypee Kensington Boulevard Apartments Welfare Association v. NBCC (India) Ltd.', citation: '(2022) 1 SCC 401', text: 'NBCC’s resolution plan for Jaypee Infratech was approved by the CoC, in which homebuyers held most of the vote, and by the NCLT in March 2020. Appeals came from homebuyers, financial institutions, the Yamuna Expressway Industrial Development Authority (on land and dues) and others.\n\nOn 24 March 2021 the Supreme Court held that the CoC’s commercial wisdom is not subject to judicial review except within sections 30(2) and 31; the authorised representative of a class of creditors votes as the class decides; a dissenting financial creditor must receive payment in money and cannot be forced to take land or other assets. Finding that issues with the land and authority dues had not been properly resolved, the Court set aside the approval to that extent and directed a fresh process limited to NBCC and Suraksha, to be completed within forty-five days.\n\nPrinciple: protect dissenting creditors’ statutory entitlement and engage early with land and regulatory authorities, whose consent can make or break a real estate plan.' },
+  'cl-08': { title: 'State Bank of India v. Consortium of Murari Lal Jalan and Florian Fritsch', citation: 'Supreme Court, judgment dated 7 November 2024', text: 'The NCLT approved the Jalan–Kalrock consortium’s resolution plan for Jet Airways in June 2021. The consortium did not pay the first tranche of ₹350 crore within the agreed time, and sought to adjust a performance bank guarantee against it. The NCLAT nonetheless directed transfer of ownership to the consortium. The lenders appealed.\n\nThe Supreme Court set aside the NCLAT’s order. The consortium had failed to comply with the essential terms of the plan; the performance guarantee could not be adjusted against the upfront payment. With five years gone, no revival and no realistic prospect of implementation, the Court used its power under Article 142 to direct liquidation of Jet Airways and forfeiture of the ₹200 crore already paid. It criticised the NCLAT for disregarding the CoC and the IBC’s timelines.\n\nPrinciple: an approved plan binds the applicant; failure to implement it can end in liquidation, and tribunals cannot rewrite the plan’s terms.' },
+  'cl-09': { title: 'Amazon.com NV Investment Holdings LLC v. Future Retail Ltd.', citation: '(2022) 1 SCC 209', text: 'Amazon had invested in Future Coupons Pvt. Ltd., a promoter entity of Future Retail, under agreements that gave it rights against transfer of Future Retail’s retail assets to certain restricted persons, including Reliance. When Future agreed to sell its retail businesses to Reliance, Amazon began arbitration under the SIAC Rules, with the seat in New Delhi, and obtained an emergency arbitrator’s award on 25 October 2020 restraining the deal.\n\nThe Supreme Court held that the emergency arbitrator’s award is an order under section 17(1) of the Arbitration and Conciliation Act, 1996, and enforceable under section 17(2) as an order of court. Parties who agree to institutional rules providing for an emergency arbitrator are bound by his orders.\n\nPrinciple: a regulator’s approval of a combination does not override contractual rights; deal advisers must clear both.' },
+  'cs-01': { title: 'Essar Steel India Ltd.: CIRP', citation: 'Case study', text: 'Essar Steel, one of India’s largest steel producers, owed about ₹49,000 crore to financial creditors and was among the twelve large accounts the RBI directed banks to refer under the IBC. The NCLT admitted it in August 2017 and appointed a resolution professional.\n\nArcelorMittal (with Nippon Steel) and Numetal (a VTB-backed consortium) bid in the first round; both were initially found ineligible under section 29A, which bars persons connected to defaulting promoters. ArcelorMittal cleared its connected companies’ dues and was allowed to bid. In October 2018 the CoC approved its plan of about ₹42,000 crore. (JSW Steel won a different case, Bhushan Power and Steel; the module confuses the two.) The former promoters, the Ruia family, offered about ₹54,389 crore under section 12A to withdraw the CIRP; the offer was not accepted because they were ineligible under section 29A and the process had moved on.\n\nThe NCLT approved the plan in March 2019. The NCLAT in July 2019 equalised the distribution between financial and operational creditors; the Supreme Court set that aside on 15 November 2019, upholding the CoC’s distribution. ArcelorMittal Nippon Steel took over in December 2019, more than two years after admission.\n\nLessons: section 29A eligibility can decide who bids; the CoC is the forum for commercial distribution; and litigation can double the timeline even where the outcome is never in doubt.' },
+  'cs-02': { title: 'Jaypee Infratech Ltd.: CIRP with homebuyers', citation: 'Case study', text: 'Jaypee Infratech, the developer of the Yamuna Expressway and of townships with about 20,000 flats, was admitted into CIRP on 9 August 2017 on an application by IDBI Bank. Homebuyers who had paid for flats not delivered first had no say; in Chitra Sharma v. Union of India the Supreme Court protected their position, and the 2018 amendment to the IBC recognised allottees as financial creditors.\n\nThe first round of bidding failed, and the Supreme Court in August 2018 directed a fresh CIRP. In November 2019 the Court directed that the process be completed within ninety days, with only NBCC and Suraksha invited to submit revised plans. The CoC approved NBCC’s plan in December 2019 and the NCLT approved it in March 2020. On appeal the Supreme Court in March 2021 (Jaypee Kensington) directed a fresh, short round between the two bidders. The CoC approved Suraksha’s plan in June 2021; the NCLT approved it in March 2023, and the NCLAT dismissed appeals in May 2023. Disputes with the land authority continued afterwards.\n\nLessons: in real estate insolvency, homebuyers are both the largest creditor class and the people who need the project completed; plans must resolve land, approvals and authority dues, not only debt.' },
+  'cs-03': { title: 'Jet Airways (India) Ltd.: approval without implementation', citation: 'Case study', text: 'Jet Airways stopped operations on 17 April 2019 with large debts to banks, lessors, employees and vendors. On a petition by State Bank of India, the NCLT admitted it into CIRP in June 2019.\n\nAfter a first round failed, the CoC in October 2020 approved the plan of a consortium of Kalrock Capital and Murari Lal Jalan, and the NCLT approved it in June 2021. The plan required the airline’s slots and air operator certificate to be restored; the DGCA revalidated the certificate in 2022, but slots had been reallocated. The consortium did not pay the upfront amounts on time, and disputes over conditions precedent, the use of a performance guarantee and employee dues dragged on before the NCLT and NCLAT.\n\nOn 7 November 2024 the Supreme Court ordered the airline’s liquidation and forfeiture of the ₹200 crore paid by the consortium. (The module, written earlier, says the consortium took over and revived the airline; that never happened.)\n\nLessons: a plan is only as good as its implementation; regulatory assets (licences, slots) must be secured in the plan; and the CoC should insist on firm funding and timelines with consequences for default.' },
+  'cs-04': { title: 'Walmart–Flipkart combination', citation: 'CCI, order dated 8 August 2018', text: 'In May 2018 Walmart International Holdings agreed to acquire about 77% of Flipkart Private Ltd., Singapore, the parent of India’s largest e-commerce marketplace, for about US$16 billion. It was then the largest e-commerce deal in India and Walmart’s largest acquisition.\n\nThe acquisition crossed the thresholds in section 5, and the parties notified the CCI under section 6(2). The CCI examined the overlaps: Walmart ran cash-and-carry wholesale stores and a B2B online platform in India, while Flipkart operated a marketplace and, through group entities, B2B wholesale. It found the horizontal overlaps in B2B wholesale insignificant, with many competitors, and no vertical concerns likely to cause an appreciable adverse effect.\n\nThe CCI approved the combination under section 31(1) on 8 August 2018 in the first phase, without modifications. (The module says approval was conditional on Flipkart remaining separate and Walmart lacking control, with compliance reports; there were no such conditions, and Walmart acquired control.)\n\nLessons: most combinations are cleared within the first thirty days when the notice is complete and the market definition is well argued; competitors’ complaints about business practices go to the CCI’s enforcement side under sections 3 and 4, not to a combination review.' },
+  'cs-05': { title: 'Reliance–Future and Amazon', citation: 'Case study', text: 'In August 2019 Amazon acquired 49% of Future Coupons Pvt. Ltd., which held a stake in Future Retail Ltd., with CCI approval in November 2019. In August 2020 the Future Group agreed to transfer its retail, wholesale, logistics and warehousing businesses to Reliance Retail Ventures for ₹24,713 crore. The CCI approved the Reliance combination on 20 November 2020.\n\nAmazon objected that its agreements with Future Coupons barred a transfer of Future Retail’s retail assets to Reliance. It started SIAC arbitration seated in India and obtained an emergency award on 25 October 2020 restraining the transaction. In August 2021 the Supreme Court held the award enforceable.\n\nFuture’s companies then complained to the CCI that Amazon had concealed its real purpose (strategic interest in Future Retail) when notifying its 2019 investment. In December 2021 the CCI held that Amazon had suppressed material facts, kept its 2019 approval in abeyance, and imposed penalties totalling ₹202 crore; the NCLAT largely upheld this in June 2022. Meanwhile, in April 2022, Future Retail’s secured creditors voted against the scheme, and Reliance called the deal off. Future Retail later went into insolvency.\n\nLessons: a combination notice must disclose the full commercial arrangement and strategic purpose; the CCI can revisit an approval obtained by suppression; and regulatory approval does not override contractual consent rights.' }
+};
