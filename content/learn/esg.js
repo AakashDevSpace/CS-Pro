@@ -4690,3 +4690,1482 @@ LEARN.esg['esg-15'].cases = {
   'cs-09': { title: 'SAIL: solid waste utilisation', citation: 'As described in the ICSI module', text: 'SAIL follows a “4R” policy (reduce, recover, recycle, reuse) to reach full solid waste utilisation. With ICAR’s Indian Agricultural Research Institute, under the Ministry of Steel, it is developing low-cost, eco-friendly fertiliser from steel (BOF) slag. Under the Solid Waste Management Rules, 2016, Bhilai Steel Plant set up a Solid Liquid Resource Management centre that segregates waste, composts green waste and converts plastic into useful products, handling 50 tonnes a day.' },
   'cs-10': { title: 'Indian Oil and Bharat Petroleum: refinery effluent management', citation: 'As described in the ICSI module', text: 'Refineries generate wastewater, flue gases, fugitive emissions and solid waste and use much water and energy. Indian Oil collects segregated wastewater streams through underground sewers and treats them in effluent treatment plants using tilted plate interceptors, dissolved air flotation, bio-towers, activated sludge, dual-media filters and oxidation of spent caustic, with real-time monitoring. Marketing and pipeline sites route effluent through oil–water separators.\n\nBharat Petroleum runs a modern effluent plant to maximise recycling, uses oil containment booms and skimmers on surface runoff, real-time monitoring of treated water and a fully equipped environmental laboratory.' }
 };
+
+/* ───────────── Chapter 16 · Governance Influencers ───────────── */
+LEARN.esg['esg-16'] = [
+  {
+    id: 'esg-16-t01', title: 'Governance influencers and ICSI’s role',
+    key: 'Governance influencers are people or bodies outside the board that shape how companies are directed and controlled: professional bodies such as ICSI, investor associations, proxy advisers, institutional investors and ESG-minded capital; ICSI, a statutory body under the Company Secretaries Act, 1980, promotes governance through its CCGRT, secretarial standards, a PMQ course, awards and programmes.',
+    body: [
+      { type: 'p', text: 'Governance is the framework that identifies who may make decisions, who may act for an organisation and who is accountable for how it and its people behave. Corporate governance is “the system by which companies are directed and controlled” (Cadbury Report, 1992). An influencer is a person or group able to shape the behaviour or opinions of others. Boards are not the only drivers of governance: shareholders, their associations and advisers, regulators and professional bodies all push companies towards better practice.' },
+      { type: 'h', text: 'ICSI as a governance leader' },
+      { type: 'p', text: 'The Institute of Company Secretaries of India is the only recognised professional body in India that develops and regulates the profession of company secretaries. It was set up under the Company Secretaries Act, 1980 and functions under the Ministry of Corporate Affairs.' },
+      { type: 'list', items: [
+        'Motto: “Satyam Vada, Dharmam Chara” (Speak the truth, abide by the law). Vision: to be a global leader in promoting good corporate governance. Mission: to develop high-calibre professionals facilitating good corporate governance.',
+        'ICSI Centre for Corporate Governance, Research and Training (CCGRT), Navi Mumbai, since May 1999: research, professional development and high-end training on governance.',
+        'Post-membership qualification (PMQ) course in corporate governance.',
+        'Secretarial Standards: SS-1 (board meetings) and SS-2 (general meetings) are mandatory under section 118(10) of the Companies Act, 2013; others are recommendatory. ICSI has also issued Auditing Standards (CSAS) for its members and guidance notes.',
+        'ICSI National Awards for Excellence in Corporate Governance (instituted 2001), plus CSR Excellence, Best Secretarial Audit Report, Best PCS Firm and Business Responsibility and Sustainability awards.',
+        'Seminars, webinars and conferences in India and abroad.'
+      ] },
+      { type: 'p', text: 'The company secretary sits at the centre of this ecosystem: the CS prepares the board for investor and proxy-adviser scrutiny, engages with institutional shareholders, ensures disclosures are accurate and, in practice, as a secretarial auditor, reports on compliance.' }
+    ]
+  },
+  {
+    id: 'esg-16-t02', title: 'Investor associations: recognition and role',
+    key: 'Investor associations are non-profit bodies (societies, trusts or companies) that educate investors and represent their grievances; SEBI recognises them if they have existed at least two years, have at least 100 members (individual shareholders or non-profits), a governing board of at least seven elected every three years, and no SEBI intermediaries or listed-company directors as office bearers.',
+    body: [
+      { type: 'p', text: 'Investor associations are non-profit organisations formed for the benefit of the investing community. They educate individual investors about shares, bonds, mutual funds and other instruments and about their rights and remedies. SEBI recognises investor associations and lists them on its website.' },
+      { type: 'h', text: 'SEBI’s conditions for recognition' },
+      { type: 'list', items: [
+        'Formation: a registered society, trust or company in existence for at least two years (SEBI may exempt in exceptional cases), whose primary object is bona fide protection of investors’ and consumers’ interests.',
+        'Membership: at least 100 members, being individual shareholders or non-profit organisations; any body corporate or institution admitted must be dropped within three months of recognition.',
+        'Governance: rules or bye-laws consistent with the conditions; a governing board or management committee of at least seven members (directors if a company), elected at least once in three years, with Companies Act rules on directors applying to a company.',
+        'Independence: no board member or office bearer may be a SEBI-registered intermediary or a director (other than an independent professional director) of a listed company.'
+      ] },
+      { type: 'h', text: 'Role in corporate governance' },
+      { type: 'list', items: [
+        'Protect small investors who rely on newspapers, brokers and market trends and lack information about lapses and malpractice.',
+        'Speak collectively for members before companies, regulators, government and international forums.',
+        'Educate members on sound investment and act as a link between investee companies and investors.',
+        'Help members pursue grievances (non-receipt of dividends, transfers, misleading offer documents) through companies, SCORES (SEBI’s complaints system) and the exchanges.',
+        'Monitor board decisions and use their collective weight to steer companies towards good governance and protection of investor rights.'
+      ] },
+      { type: 'p', text: 'Section 245 of the Companies Act, 2013 lets a prescribed number of members or depositors (for a company with share capital, at least 100 members or 10% of members, whichever is less, or members holding at least 10% of the capital) bring a class action before the NCLT; investor associations can organise and support such actions.' }
+    ]
+  },
+  {
+    id: 'esg-16-t03', title: 'Proxy advisory firms: meaning and emergence',
+    key: 'Proxy advisers research company resolutions and advise institutional investors and shareholders how to vote; they grew in the US after the 1988 Labor Department ruling that pension-plan voting is a fiduciary duty, and in India after Satyam and SEBI’s 2010 mutual fund voting disclosure rules, with InGovern (2010), IiAS and SES as the main domestic firms.',
+    body: [
+      { type: 'p', text: 'A proxy adviser, as defined in the SEBI (Research Analysts) Regulations, 2014, is any person who provides advice, through any means, to institutional investors or shareholders of a company in relation to exercise of their rights in the company, including recommendations on public offers or voting recommendations on agenda items.' },
+      { type: 'p', text: 'Directors run the company day to day, but shareholders vote on crucial matters. Many shareholders (especially institutions holding hundreds of companies) cannot study every notice, so proxy advisers analyse resolutions such as mergers and acquisitions, key appointments, CEO pay, election of directors, equity-based compensation, deposits and shareholder proposals, and recommend “for” or “against”. They can vote on a client’s behalf only if expressly authorised.' },
+      { type: 'h', text: 'How the industry grew' },
+      { type: 'list', items: [
+        'United States: proxy advice was established by the 1980s. In 1988 the US Department of Labor (the “Avon letter”) took the view that voting the shares held by a pension plan is part of the fiduciary duty to manage plan assets, so managers sought outside help. ISS and Glass Lewis now dominate the global market.',
+        'India: after the 2009 Satyam fraud, SEBI amended the Mutual Funds Regulations in 2010 to require funds to disclose their voting policies and actual votes. InGovern Research Services, founded by Shriram Subramanian in June 2010, was the first Indian proxy adviser; Institutional Investor Advisory Services (IiAS) and Stakeholders Empowerment Services (SES) followed.',
+        'Later SEBI rules made mutual funds vote on all resolutions of investee companies and publish their votes, and the Stewardship Code (2019–20) requires institutional investors to have voting and engagement policies, which further increased demand.'
+      ] },
+      { type: 'p', text: 'Because most Indian listed companies are promoter-controlled, proxy advisers here cannot swing most votes as they can in the widely held US market; their influence is greatest on resolutions where promoters cannot vote (related party transactions) or need special majorities, and on public opinion.' }
+    ]
+  },
+  {
+    id: 'esg-16-t04', title: 'Functions of proxy advisers and their role in governance',
+    key: 'Proxy advisers analyse resolutions and issue voting recommendations, governance scorecards and ESG analysis, monitor risks and encourage investor participation; companies take their reports seriously because adverse advice can defeat resolutions and hurt reputation, as seen with director appointments, excess remuneration and related party transactions.',
+    body: [
+      { type: 'list', items: [
+        'Advise on complex resolutions (for example, should the CEO get a 25% pay rise; is a merger with a competitor good for shareholders).',
+        'Help shareholders exercise votes on appointments, policy changes and restructurings.',
+        'Publish governance scorecards or ratings (IiAS, for instance, runs a governance scorecard with IFC and BSE).',
+        'Carry out ESG analysis of risks and opportunities.',
+        'Monitor risks, protect investors’ interests and encourage participation in corporate decisions.',
+        'Charge institutional clients fees for reports and voting platforms; custodians often vote on institutions’ behalf in line with the advice.'
+      ] },
+      { type: 'h', text: 'Role in corporate governance' },
+      { type: 'p', text: 'Stricter governance under the Companies Act, 2013 and the SEBI (LODR) Regulations, 2015 has made proxy advisers significant. They help investors understand agendas, call out proposals against shareholders’ interests and make passive shareholders active. A company facing a negative recommendation risks a defeated resolution, reputational damage and lower investor confidence, so boards increasingly design proposals with proxy guidelines in mind and engage before the meeting.' },
+      { type: 'casestudy', text: 'Proxy advisers questioned board positions and long tenure of directors at HDFC, Wipro, IDFC and IDBI.', ref: 'cs-01' },
+      { type: 'casestudy', text: 'Shareholders of Hindustan Construction Company rejected excess remuneration paid to its chairman after proxy advisers flagged it.', ref: 'cs-02' },
+      { type: 'example', text: 'A listed company proposes to reappoint its 72-year-old executive chairman on a pay package 40% higher than last year, with commission not linked to profit targets. A proxy adviser’s report notes that the special resolution under regulation 17(6)(e) of LODR (for an executive promoter director in certain pay cases) and section 196(3) (for appointment of a person over 70) both need strong justification, compares pay with peers and recommends voting against. The company secretary arranges calls with the main institutional holders, the board revises the package with performance-linked commission, and the resolution passes.' }
+    ]
+  },
+  {
+    id: 'esg-16-t05', title: 'Issues and challenges for proxy advisers',
+    key: 'Proxy advisers are criticised for one-size-fits-all policies stricter than law, conflicts of interest from consulting work, errors without a chance for companies to respond, and exposure to litigation; in India they also face passive shareholders, distrust from companies, a small and competitive market, and a shortage of trained analysts.',
+    body: [
+      { type: 'list', items: [
+        'Over-standardisation: recommendations against independent directors merely for long association (as InGovern’s advice at Wipro, IDFC and IDBI), although law allows two five-year terms (up to ten years) under section 149(10)–(11), may be stricter than the law requires.',
+        'Related party transactions: under regulation 23 of LODR, related parties cannot vote on material RPTs, so the decision lies with the minority. A small, sometimes foreign, group of shareholders guided by advisers can block a transaction, as at Tata Motors.',
+        'Litigation: advisers are exposed to defamation and other claims, as when ITC sued IiAS over its comments on the chairman’s remuneration.',
+        'Conflicts of interest: advisers that also sell consulting services to companies they rate risk bias.',
+        'Accuracy and due process: factual errors can sway votes before the company can respond.',
+        'Passive shareholders and low awareness: many do not value their votes; ICAI, ICSI and SEBI run awareness programmes.',
+        'Lack of trust: companies alleged personal interest, weak research and unreliable advice early on.',
+        'Limited market: even in the US the industry is essentially a duopoly, so competition is fierce.',
+        'Skills: there were no specialised training programmes, so firms hired and trained engineers and other graduates.'
+      ] },
+      { type: 'casestudy', text: 'Minority shareholders holding a small slice of equity rejected Tata Motors’ related party proposals worth about ₹1,170 crore.', ref: 'cs-03' },
+      { type: 'casestudy', text: 'ITC filed a defamation suit against IiAS over its note questioning the remuneration proposal for chairman Y.C. Deveshwar.', ref: 'cs-04' }
+    ]
+  },
+  {
+    id: 'esg-16-t06', title: 'Regulation of proxy advisers in India',
+    key: 'Proxy advisers must register with SEBI under the Research Analysts Regulations, 2014 and follow SEBI’s Procedural Guidelines for Proxy Advisors (August 2020): annual review of voting policies, sharing reports with the company and clients together, addenda for company comments, disclosure of errors within 24 hours, disclosed methodology, conflict management and reasons for standards stricter than law, backed by a grievance mechanism for listed companies.',
+    body: [
+      { type: 'p', text: 'The SEBI (Research Analysts) Regulations, 2014 first brought proxy advisers under regulation. They require registration with SEBI, eligibility and capital norms, disclosures in recommendations, internal policies and procedures, conflict-of-interest management and maintenance of records; a specific regulation deals with disclosures by proxy advisers. (The RA Regulations were substantially amended in December 2024; check the current numbering.)' },
+      { type: 'p', text: 'SEBI set up a working group on proxy advisers in November 2018, which reported in May 2019. On 3 August 2020 SEBI issued Procedural Guidelines for Proxy Advisors and a separate circular on resolving grievances between listed entities and proxy advisers.' },
+      { type: 'h', text: 'Key requirements of the Procedural Guidelines' },
+      { type: 'list', items: [
+        'Disclose voting recommendation policies and review them at least annually.',
+        'Share the report with clients and the company at the same time; the company may send comments within a set time, and the adviser includes them or issues an addendum or revised report where views differ.',
+        'Disclose any error, false information or material revision to clients within 24 hours of discovering it.',
+        'Disclose methodology, processes and sources used.',
+        'Maintain a framework to identify and manage conflicts of interest, including those from ancillary consulting services, and disclose them to clients.',
+        'State in the voting policy when no recommendation will be given.',
+        'Give reasons when recommending a standard higher than the law requires.',
+        'Set up a communication process with clients and companies.'
+      ] },
+      { type: 'p', text: 'Under the grievance mechanism, a listed company that disagrees with a proxy adviser’s report may first raise it with the adviser and, if unresolved, complain to SEBI, which examines it giving both sides a hearing. The aim is fair, accurate advice without silencing independent views.' },
+      { type: 'draft', title: 'Company comments on a proxy adviser’s report', lines: [
+        '^{{PQR LIMITED}}',
+        '^CIN: {{L24100MH1995PLC012345}}',
+        '>{{18 August 2026}}',
+        'To,',
+        'The Head of Research',
+        '{{XYZ Proxy Advisory Services Private Limited}}',
+        '(SEBI Registration No. {{INH000001234}})',
+        'Dear Sir / Madam,',
+        '^Sub: Comments on your report dated {{15 August 2026}} on Resolution No. {{6}} of the Notice of the {{31st}} Annual General Meeting',
+        '1. We refer to your report recommending that shareholders vote against [[the re-appointment of Ms. {{R. Nair}} as an Independent Director for a second term of five years]].',
+        '2. Your report states that [[Ms. {{Nair}} attended only half of the Board meetings held in {{2025-26}}]]. This is factually incorrect: [[she attended {{7}} of the {{8}} meetings held, as disclosed in the Corporate Governance Report at page {{112}} of the Annual Report]].',
+        '3. [[The Nomination and Remuneration Committee recommended her re-appointment on the basis of her performance evaluation, which is summarised in the explanatory statement under section 102 of the Companies Act, 2013.]]',
+        '4. In accordance with SEBI’s Procedural Guidelines for Proxy Advisors, we request that [[these comments be shared with your clients along with your report, and that the factual error be corrected by an addendum]].',
+        'Yours faithfully,',
+        'For {{PQR Limited}}',
+        '{{S. Menon}}',
+        'Company Secretary and Compliance Officer'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-16-t07', title: 'Institutional investors: meaning and types',
+    key: 'Institutional investors are legal entities that pool money from many investors and invest it professionally in large volumes (mutual funds, insurers, pension and endowment funds, banks, hedge funds, private equity and venture capital), divided in India into foreign portfolio investors and domestic institutional investors; they differ from retail investors in size, access, expertise, market impact and lower regulatory protection.',
+    body: [
+      { type: 'p', text: 'An institutional investor is a legal organisation that pools the funds of many individuals or entities and invests them in shares, bonds, commodities and other assets. Because it trades in large quantities it enjoys lower commissions and preferential treatment. It is the enterprise managing a fund (an asset management company), not the fund itself; it acts professionally for its clients and manages large sums. Being sophisticated, institutions receive less regulatory protection than retail investors, though regulators still police misuse of their power.' },
+      { type: 'p', text: 'In India they are broadly foreign portfolio investors (FPIs, registered under the SEBI (FPI) Regulations, 2019) and domestic institutional investors (DIIs: mutual funds, insurers, banks, pension funds). In recent years DIIs, fed by monthly SIP flows into mutual funds, have often matched or outweighed FPIs in market influence.' },
+      { type: 'h', text: 'Types' },
+      { type: 'list', items: [
+        'Hedge funds: concentrated, aggressive strategies, lock-in periods; higher risk and return (in India, Category III AIFs).',
+        'Mutual funds: diversified pools open to small investors; lower risk for beginners.',
+        'Insurance companies: invest premiums to meet claims; large, long-term holders.',
+        'Endowment funds: set up by universities, hospitals and foundations to finance their activities, such as scholarships.',
+        'Pension funds: invest employer and employee contributions for stable long-term income (in India, EPFO and NPS funds).',
+        'Private equity funds: limited partnerships with about a ten-year term, investing in unlisted companies; illiquid and high-risk.',
+        'Venture capital funds: invest in small, high-growth, high-failure start-ups and often take part in management.'
+      ] },
+      { type: 'h', text: 'Retail versus institutional investors' },
+      { type: 'list', items: [
+        'Retail investors deal for themselves through brokers in small amounts; institutions invest for others in large amounts.',
+        'Institutions have access to opportunities closed to individuals (private placements, institutional real estate, anchor allocations in IPOs).',
+        'Institutions move prices and supply and demand; retail investors are more prone to emotional bias.',
+        'Institutions tend to be long-term and professionally managed with research teams.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-16-t08', title: 'Institutional investors and corporate governance',
+    key: 'Institutional investors pay a premium for well-governed companies and, because their large stakes make monitoring worthwhile and give them voting power, they counter the agency problem by “voice” (engagement, voting, resolutions) rather than costly “exit”; India’s Stewardship Code makes this a duty, though institutions can also create dependency, move markets and dilute promoters’ control.',
+    body: [
+      { type: 'p', text: 'Institutional investors are important sources of capital (often anchoring IPOs), give retail savers professional management and diversification, and get lower costs and faster execution that benefit their clients. Their relationship with governance runs both ways: good governance attracts them, and their presence improves governance.' },
+      { type: 'list', items: [
+        'McKinsey’s investor surveys (1996, and 2000–02) found institutions willing to pay a premium for well-governed companies: about 11% in early studies and roughly 18–28% depending on region in later ones.',
+        'Agency problem: managers may pursue their own interests at shareholders’ expense; information asymmetry and moral hazard follow.',
+        'Grossman and Hart: small shareholders have little incentive to monitor (others free-ride), but large investors have both the incentive (size of holding) and the ability (voting blocks) to act.',
+        'Exit or voice: an unhappy institution can sell (exit), but selling large stakes is costly, so it more often engages (voice) through consultations, voting, shareholder resolutions, priority lists and governance ratings: “investor activism”.',
+        'Institutions also bring expertise from sitting on many boards and have the numbers that small shareholders at AGMs lack, though they tend to seek stability rather than radical change.'
+      ] },
+      { type: 'p', text: 'In India, SEBI’s Stewardship Code (for mutual funds and AIFs from 1 July 2020; IRDAI and PFRDA have similar codes) requires institutional investors to have a stewardship policy, manage conflicts, monitor investee companies, have a policy on intervention and collaboration, vote and disclose voting, and report periodically. Mutual funds must vote on resolutions of investee companies and disclose their votes with reasons.' },
+      { type: 'casestudy', text: 'A foreign institutional shareholder publicly challenged Coal India’s government-directed pricing in 2012, highlighting minority rights in a PSU.', ref: 'cs-05' },
+      { type: 'casestudy', text: 'Institutional investors pressed Vedanta on environmental and social obligations, some divesting their holdings.', ref: 'cs-06' },
+      { type: 'h', text: 'Issues' },
+      { type: 'list', items: [
+        'Dependency: companies relying on a few large holders face sharp price falls if one exits.',
+        'Market influence: large entries and exits can move prices and may be used to their advantage.',
+        'Loss of control: winning institutional money means meeting their risk-return demands and accepting their scrutiny and, sometimes, board seats.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-16-t09', title: 'ESG investing: meaning, evolution and trends',
+    key: 'ESG investing considers environmental, social and governance factors alongside financial ones; it grew from faith-based and ethical exclusions through the 1960s socially responsible investing and anti-apartheid divestment to the mainstream after the UN Principles for Responsible Investment (2006), and is now shaped by financial materiality, regulation and concerns about greenwashing.',
+    body: [
+      { type: 'p', text: 'ESG investing (also described as socially responsible, sustainable or impact investing, though these are not identical) means investing in the debt or equity of companies with sustainable practices and ethical conduct, considering environmental, social and governance factors together with financial analysis. It rests on the view that environmental and social factors increasingly affect financial performance.' },
+      { type: 'list', items: [
+        'Environmental: climate action and net-zero progress, biodiversity, pollution, resource use.',
+        'Social: human rights in supply chains (for example modern slavery statements), workplace diversity and equal opportunity, treating all stakeholders with respect.',
+        'Governance: organised, ethical, legally compliant and risk-aware management.'
+      ] },
+      { type: 'p', text: 'Not every issue matters equally: materiality depends on industry, geography and circumstances, and investors weigh issues differently according to their values and motives.' },
+      { type: 'h', text: 'Evolution' },
+      { type: 'list', items: [
+        'Religious and ethical investing for centuries: Islamic finance avoiding prohibited activities; Quaker and Methodist ethical trusts in the UK and US.',
+        '1960s onwards: socially responsible investing excluded tobacco, weapons and companies supporting apartheid in South Africa.',
+        '2006: UN Principles for Responsible Investment (PRI), six principles for incorporating ESG into investment practice. Signatories, about 2,000 when the module was written, now exceed 5,000.',
+        '2020: COVID-19 drove record inflows into ESG funds, which proved resilient.',
+        'Since 2022: a backlash and correction in the US (anti-ESG laws in some states), stricter fund-naming and anti-greenwashing rules in the EU (SFDR and ESMA naming guidelines) and UK (SDR), and a shift from values-based exclusion to financial materiality and stewardship.'
+      ] },
+      { type: 'p', text: 'The module cites $30.7 trillion in sustainable investment assets and Morningstar findings that most sustainable funds outperformed and survived better than traditional funds over ten years; later research is more mixed, and returns depend heavily on sector and period, so performance claims should be treated with care.' }
+    ]
+  },
+  {
+    id: 'esg-16-t10', title: 'ESG investing: benefits, challenges and influence on governance',
+    key: 'ESG investing can reduce risk, support long-term returns and align money with values while signalling to companies that ESG performance matters; in India it is held back by poor data, inconsistent standards, short fund track records, cost perceptions and low awareness, which SEBI addresses through BRSR, ESG rating provider regulation and ESG mutual fund rules.',
+    body: [
+      { type: 'p', text: 'Approaches include negative screening (excluding companies that fail ESG criteria), positive or best-in-class selection, thematic investing, ESG integration into valuation, and active stewardship.' },
+      { type: 'h', text: 'Benefits' },
+      { type: 'list', items: [
+        'Reduced risk: companies with strong ESG practices may face fewer regulatory, legal and reputational shocks.',
+        'Long-term return potential: they may be better placed to weather risks and seize opportunities.',
+        'Growing demand from investors in India and abroad.',
+        'Alignment with personal values.',
+        'Improved corporate behaviour: capital flows signal that ESG performance matters.'
+      ] },
+      { type: 'h', text: 'Challenges in India' },
+      { type: 'list', items: [
+        'Absence of quality, comparable data: information comes from analysts, sustainability reports, annual reports and media, and may be inaccurate.',
+        'Absence of measurement standards and consistent terminology (impact, sustainable, responsible).',
+        'Traditional mindset that treats ESG as an unnecessary cost.',
+        'Limited track record: Indian ESG funds date only from about 2019–20.',
+        'Low awareness among investors.'
+      ] },
+      { type: 'p', text: 'Regulators have responded. SEBI mandated BRSR (and BRSR Core with assurance) for the top 1,000 listed companies; regulated ESG Rating Providers from 2023; and in July 2023 allowed multiple ESG mutual fund schemes with distinct strategies (exclusion, integration, best-in-class, impact, thematic), requiring at least 65% of assets in companies reporting comprehensive BRSR, with assurance requirements, plus disclosure of the fund manager’s voting on ESG matters. SEBI also introduced a framework for green and ESG debt securities.' },
+      { type: 'h', text: 'ESG investing as a governance influencer' },
+      { type: 'p', text: 'Asset managers such as Axis, ICICI Prudential, Quantum and SBI launched ESG funds, and investor demand pushes boards to treat ESG as a front-line issue. Companies with clear ESG strategies attract customers and talent, find cost savings in energy and waste, and are more resilient; directors must understand their duties on ESG. Nature contributes an estimated $44 trillion of economic value, so biodiversity loss is an investment risk too. The real test is whether ESG capital drives genuine change or merely box-ticking reports.' },
+      { type: 'casestudy', text: 'The Tata Group housed doctors and frontline workers at Taj hotels during COVID-19, building trust and brand loyalty.', ref: 'cs-07' }
+    ]
+  }
+];
+LEARN.esg['esg-16'].cases = {
+  'cs-01': { title: 'Proxy advice on board positions and director tenure', citation: 'HDFC, Wipro, IDFC and IDBI, as reported in the ICSI module', text: 'Some global funds opposed Deepak Parekh’s reappointment as non-executive chairman of HDFC because he sat on the boards of several other companies, questioning whether he could give each enough time.\n\nInGovern recommended voting against B.C. Prabhakar as an independent director of Wipro, Shardul Shroff at IDFC and S.H. Khan at IDBI, arguing that their long association made them too close to the company (“married to the company”). The advice reflected the tightening of independence norms under clause 49 of the Listing Agreement.\n\nThe cases show both the value of proxy scrutiny (attention to over-boarding and independence) and its main criticism: the law (section 149(10)–(11) and LODR) allows two five-year terms, so advice stricter than the law needs clear reasons.' },
+  'cs-02': { title: 'Hindustan Construction Company: chairman’s excess remuneration', citation: 'As reported; the module refers to it as the Lavasa case', text: 'Ajit Gulabchand, chairman of Hindustan Construction Company (the promoter of the Lavasa hill-city project), received remuneration in excess of the limits then allowed without the required central government and shareholder approvals. Proxy advisers analysed the proposals to approve the excess, shareholders voted against them, and he was required to refund the excess amounts.\n\nThe case shows how proxy advisers turn passive shareholders into a check on managerial pay.' },
+  'cs-03': { title: 'Tata Motors: related party transactions rejected', citation: 'As reported in the ICSI module', text: 'Under the rule that related parties cannot vote on material related party transactions, the decision lay with minority shareholders. A group holding about 3.77% of the equity, influenced by proxy advice, voted down related party proposals of about ₹1,170 crore with other Tata group companies, embarrassing the group.\n\nThe case shows the power that the majority-of-minority rule gives to institutional and foreign investors, and why companies must explain related party transactions clearly and engage before the vote.' },
+  'cs-04': { title: 'ITC v. Institutional Investor Advisory Services (IiAS)', citation: 'Defamation suit filed 2014', text: 'IiAS issued a note to investors questioning ITC’s proposal on remuneration for its non-executive chairman, Y.C. Deveshwar. ITC filed a large defamation suit against IiAS, alleging defamatory comments about one of its directors.\n\nThe case shows the litigation risk proxy advisers run and the tension between independent criticism and corporate reputation; SEBI’s 2020 guidelines (sharing reports with companies and allowing their comments) and grievance mechanism were later designed to reduce such disputes.' },
+  'cs-05': { title: 'Coal India and The Children’s Investment Fund', citation: '2012', text: 'The Children’s Investment Fund (TCI), a UK hedge fund and Coal India’s largest minority shareholder at the time, objected to government directions on coal pricing and supply that it said hurt minority shareholders, and threatened legal action against the directors. The episode drew attention to minority rights in government-controlled listed companies and showed institutional investors acting as a check on a dominant shareholder.' },
+  'cs-06': { title: 'Vedanta and institutional investors', citation: 'Around 2007–2010', text: 'Vedanta faced intense criticism over its bauxite mining project in Niyamgiri, Odisha, and other environmental and social issues. Several institutional investors, including Norway’s Government Pension Fund and the Church of England, divested, and others engaged to press for compliance with social and environmental norms. The Supreme Court later required the consent of local gram sabhas, which rejected the project in 2013. The case shows investors using both exit and voice on ESG grounds.' },
+  'cs-07': { title: 'Tata Group: COVID-19 support', citation: '2020', text: 'In the early days of the COVID-19 pandemic, the Taj group of hotels (Indian Hotels Company) offered accommodation to doctors, nurses and other frontline workers, and the Tata Trusts and Tata Sons committed large sums to relief. Such conduct builds trust and brand loyalty and is cited as an example of how responsible behaviour supports long-term value, the premise of ESG investing.' }
+};
+
+/* ───────────── Chapter 17 · Empowerment of the Company Secretary Profession ───────────── */
+LEARN.esg['esg-17'] = [
+  {
+    id: 'esg-17-t01', title: 'The company secretary as a governance professional',
+    key: 'The company secretary is a key managerial personnel under the Companies Act, 2013 and has grown from compliance specialist into the board’s governance adviser and confidant, the “glue” of decision-making and guardian of the company’s reputation and licence to operate, well placed (as the UN Global Compact notes) to raise the board’s attention to sustainability.',
+    body: [
+      { type: 'p', text: 'Company secretaries are recognised as key managerial personnel (KMP) under section 2(51) of the Companies Act, 2013 and hold senior positions close to the board. Over five decades the ICSI has won recognition for its members from regulators and government, and CS professionals have built core competence in compliance under statutes, rules, regulations and guidelines, and in corporate governance.' },
+      { type: 'p', text: 'Complex business, stakeholders’ expectation that companies discharge social obligations, and large collapses caused by governance failures have given the CS a structural role in the corporate hierarchy. With economic, legal and digital change, the profession is increasingly the preferred one for governance work.' },
+      { type: 'h', text: 'The UN Global Compact view' },
+      { type: 'p', text: 'The UN Global Compact’s discussion paper “The Essential Role of the Corporate Secretary to Enhance Board Sustainability Oversight” describes the corporate secretary as:' },
+      { type: 'list', items: [
+        'a key managerial person central to good governance and highly functioning boards;',
+        'a resource and confidant to the board and senior management, advising on board duties;',
+        'the “glue” behind effective decision-making and advancing priorities;',
+        'the guardian of the company’s reputation and its legal and social licence to operate;',
+        'a member of management sharing responsibility with the CEO and C-suite for ensuring the board is aware of sustainability trends and takes them into account in stewardship and oversight;',
+        'a catalyst for good governance in business practices, culture and strategy, well placed to help the board address sustainability risks and opportunities.'
+      ] },
+      { type: 'p', text: 'The CS may be in employment (KMP or compliance officer) or in practice (holding a certificate of practice under the Company Secretaries Act, 1980). Both now work well beyond company law: securities law, FEMA, competition, insolvency, valuation, arbitration, taxation, CSR, BRSR and ESG.' }
+    ]
+  },
+  {
+    id: 'esg-17-t02', title: 'From “mere servant” to officer: the judicial journey',
+    key: 'In Barnett Hoare v South London Tramways (1887) the secretary was “a mere servant” with no presumed authority; in Panorama Developments v Fidelis Furnishing Fabrics (1971) Lord Denning held that the modern secretary is an officer with extensive duties and ostensible authority to make contracts in the day-to-day running of the company; the Cadbury Report and company law then gave the role full legal status.',
+    body: [
+      { type: 'caselaw', text: 'Lord Esher MR: a company secretary is “a mere servant; his position is that he is to do what he is told”, and no one can assume he has authority to represent anything.', ref: 'cl-01' },
+      { type: 'caselaw', text: 'Lord Denning MR: “times have changed”; the company secretary is an officer with extensive duties, “no longer a mere clerk”, with ostensible authority for the administrative side of the business.', ref: 'cl-02' },
+      { type: 'p', text: 'It took about 85 years for the courts to recognise the change. Denning’s judgment was a defining moment: the secretary had become an important cog in the corporate wheel, a result of the spread of the corporate form, corporate law and growing compliance requirements.' },
+      { type: 'p', text: 'In the UK the governance movement gained force with the Cadbury Committee report (1992), which recognised the company secretary’s role in board procedure and governance. The UK Companies Acts required every public company to have a secretary (since the Companies Act 2006, private companies need not appoint one, but public companies must have a suitably qualified secretary).' },
+      { type: 'p', text: 'In India the profession was born on 4 October 1968, when the ICSI was incorporated as a company under the Companies Act, 1956; it became a statutory body under the Company Secretaries Act, 1980 (from 1 January 1981).' }
+    ]
+  },
+  {
+    id: 'esg-17-t03', title: 'Statutory recognition: from section 383A to sections 203 and 205',
+    key: 'Section 383A of the 1956 Act (from 1975) first required qualifying companies to appoint a whole-time secretary, later with a compliance certificate from a practising CS for smaller companies; the 2013 Act makes the CS a KMP (s.2(51)), requires listed companies and public companies with paid-up capital of ₹10 crore or more to appoint one (s.203, Rule 8), sets out functions in section 205 and Rule 10, and gives statutory force to SS-1 and SS-2.',
+    body: [
+      { type: 'list', items: [
+        'Section 383A, Companies Act, 1956 (inserted by the Companies (Amendment) Act, 1974, from 1 February 1975): companies with prescribed paid-up capital had to appoint a whole-time secretary; where the board had only two directors, neither could be the secretary; continuing default attracted penalties.',
+        'Compliance certificate (inserted 2000): companies with paid-up capital above ₹10 lakh but below the threshold for a whole-time secretary had to obtain a secretarial compliance certificate from a CS in practice.',
+        'Section 2(45), inserted by the Companies (Amendment) Act, 1988 (from 1 December 1988): “secretary” defined as a company secretary within section 2(1)(c) of the Company Secretaries Act, 1980.',
+        'Companies Act, 2013 (based largely on the J.J. Irani Committee): the CS is KMP (s.2(51)) and an “officer” and “officer who is in default” (s.2(59), s.2(60)).'
+      ] },
+      { type: 'section', act: 'Companies Act, 2013', sec: '203', name: 'Appointment of key managerial personnel', text: 'Every listed company and every other public company having a paid-up share capital of ten crore rupees or more shall have a whole-time company secretary (Rule 8 of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014); and under Rule 8A, every other company with a paid-up share capital of ten crore rupees or more shall have a whole-time company secretary. Whole-time KMP are appointed by a board resolution, and a vacancy must be filled by the board within six months.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '205', name: 'Functions of company secretary', text: 'The functions of the company secretary shall include: (a) to report to the Board about compliance with the provisions of this Act, the rules made thereunder and other laws applicable to the company; (b) to ensure that the company complies with the applicable secretarial standards; and (c) to discharge such other duties as may be prescribed.' },
+      { type: 'p', text: 'Rule 10 prescribes further duties: providing directors guidance on their duties, responsibilities and powers; facilitating the convening and conduct of board, committee and general meetings and maintaining minutes; obtaining approvals from the board and shareholders and the government; representing the company before regulators and other authorities in connection with duties under the Act; assisting the board in conduct of affairs; assisting and advising on good corporate governance and compliance; and discharging other assigned duties.' },
+      { type: 'p', text: 'Section 118(10) makes the Secretarial Standards on board meetings (SS-1) and general meetings (SS-2) mandatory, standardising board practice and anchoring the CS in the boardroom. Section 204 requires secretarial audit by a CS in practice for listed companies and prescribed public companies (paid-up capital ₹50 crore or more, or turnover ₹250 crore or more) and companies with outstanding borrowings of ₹100 crore or more.' }
+    ]
+  },
+  {
+    id: 'esg-17-t04', title: 'Governance committees, SEBI and the two arms of the profession',
+    key: 'The Kumar Mangalam Birla Committee (clause 49, 2000) made the CS the compliance officer; the Naresh Chandra and Narayana Murthy Committees widened governance duties; SEBI’s LODR now treats the CS as compliance officer and senior management and relies on practising CSs for secretarial audit and governance certificates; members work either in employment or in practice across many specialist areas.',
+    body: [
+      { type: 'list', items: [
+        'Kumar Mangalam Birla Committee (SEBI, 1999): India’s first code of corporate governance, implemented as clause 49 of the listing agreement in 2000; board composition with independent directors; the CS recognised as compliance officer.',
+        'Naresh Chandra Committee (2002): auditor independence, conflicts and financial disclosure, drawing on the US Sarbanes-Oxley reforms after Enron.',
+        'N.R. Narayana Murthy Committee (February 2003): stronger audit committees, better financial disclosures and related party disclosures.',
+        'Each wave of reform raised the CS’s role as the prime mover of the governance agenda.'
+      ] },
+      { type: 'p', text: 'Under the SEBI (LODR) Regulations, 2015, the compliance officer must be a qualified company secretary (regulation 6), and is part of senior management; the CS is responsible for timely and truthful dissemination of material information and guides the board. Practising CSs issue the secretarial audit report, the annual secretarial compliance report (regulation 24A), the certificate on corporate governance and the certificate that no director is debarred. From 1 April 2025 listed companies must appoint a peer-reviewed secretarial auditor with shareholders’ approval for a fixed term (one five-year term for an individual, up to two for a firm). The CS must also prevent misuse of unpublished price-sensitive information and has faced action for lapses.' },
+      { type: 'h', text: 'CS in employment and CS in practice' },
+      { type: 'p', text: 'After passing the Professional Programme and completing training, a student becomes an associate member and may work in employment or obtain a certificate of practice.' },
+      { type: 'list', items: [
+        'In employment: KMP or compliance officer, a governance professional balancing the interests of management, board, shareholders and other stakeholders. Recognised under the Companies Act, LODR, the NCS (non-convertible securities) Regulations, IFSCA listing regulations, PNGRB gas exchange regulations, IRDAI and LIC regulations, among others.',
+        'In practice: corporate governance, secretarial audit and certification, corporate restructuring, representation before NCLT and other tribunals, securities law, banking, finance and tax, arbitration and mediation, IPR and international trade, GST, internal audit, and roles as registered valuer and insolvency professional.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-17-t05', title: 'Technology, AI and the future company secretary',
+    key: 'Governance institutes in South Africa, Australia and the UK agree that AI and board technology will automate routine tasks (filings, board packs, notices, minute drafts) but not judgement: advising the board, reading boardroom dynamics, inducting directors and deciding what is confidential stay human, so the CS role shifts from administration to strategic, ethical and sustainability advice.',
+    body: [
+      { type: 'h', text: 'Chartered Secretaries Southern Africa' },
+      { type: 'list', items: [
+        'Likely to be automated: lodging documents with regulators; filing financial statements in XBRL; distributing minutes; drafting standard agendas and notices; distributing board packs; recording minutes with machine support; reviewing standard contract clauses.',
+        'Not automatable: acting as trusted adviser on risks; interviewing and inducting directors (questionnaires can be automated, judgement cannot); deciding what information is confidential.',
+        'AI is an opportunity: freeing time for good corporate citizenship and legal compliance, and giving the CS a greater voice.'
+      ] },
+      { type: 'h', text: 'Governance Institute of Australia (Future of the Governance Professional, 2019)' },
+      { type: 'p', text: 'AI and machine learning will make the role more interesting, but humans must oversee machines and make qualitative judgements. Machines lack emotional intelligence, creativity, the ability to read nuance and boardroom dynamics, and the wisdom to handle governance’s grey zones.' },
+      { type: 'h', text: 'Grant Thornton and ICSA (now the Chartered Governance Institute UK & Ireland)' },
+      { type: 'list', items: [
+        'Most organisations now circulate board packs electronically, from email to secure board portals.',
+        'Speech-to-text minute-taking is a disruptor but needs human oversight for accuracy, content and style; the profession will move from compliance and administration to adding value through knowledge and strategic oversight.',
+        'Next Generation Governance: future governance issues include demographic change (younger people expect all organisations to address social and environmental problems), technological change (job insecurity, ethics and privacy, e-waste, unexplainable neural-network decisions, manipulation through “affective data”) and environmental sustainability.',
+        'Other determinants of good governance: procedures and controls, social purpose, communication, diversity, stakeholder engagement and fair pay.'
+      ] },
+      { type: 'p', text: 'Since these studies, generative AI has made drafting and summarising far easier, raising new duties for the CS: ensuring AI-produced minutes and disclosures are accurate, protecting confidential board information fed into AI tools (also a DPDP Act issue), and helping boards oversee AI risk.' }
+    ]
+  },
+  {
+    id: 'esg-17-t06', title: 'The company secretary in board governance and sustainability oversight',
+    key: 'The IFC calls the company secretary the “conscience of the company”; the UN Global Compact maps each traditional CS duty (governance documents, board roles, agendas, minutes, director recruitment, induction, training, evaluation, disclosure, shareholder communication) to a way of embedding sustainability in the board’s work.',
+    body: [
+      { type: 'p', text: 'The IFC’s Corporate Secretaries Toolkit describes the CS as the conscience of the company. Board governance covers board processes, meeting management, independence and conflicts, and financial and non-financial reporting; the CS’s work runs from appointment and induction of directors to training, ESG advice, agenda management, committees and board portals.' },
+      { type: 'h', text: 'UN Global Compact: connecting duties to sustainability' },
+      { type: 'list', items: [
+        'Governance processes and documents: track sustainability governance trends and regulators’ expectations; amend governing documents to include the board’s sustainability oversight.',
+        'Board roles: write “sustainability oversight” into board and director responsibilities.',
+        'Chair and management liaison: brief the chair, committee chairs and CEO on best practice; help the sustainability head bring risks and opportunities to the board.',
+        'Agendas: give sustainability enough time, embedded in relevant items and not left to the end; include stakeholder considerations in board papers.',
+        'Minutes: record discussion of sustainability and stakeholder interests.',
+        'Recruitment: promote diversity (gender, skills, ethnicity, age) and include sustainability in the skills matrix, with at least one director experienced in it.',
+        'Induction: brief new directors on sustainability risks, strategy, policies and stakeholders, and include the latest sustainability report.',
+        'Training: schedule sustainability education; every director should understand material impacts, stakeholders, reputational risk and the business case.',
+        'Evaluation: assess directors’ sustainability knowledge and the board’s monitoring of sustainability performance.',
+        'Disclosure and communication: report sustainability governance under recognised standards such as GRI; include sustainability in shareholder communications and at the AGM.',
+        'Board operations: run meetings sustainably (venues, travel, catering, gifts).',
+        'Personal development: include sustainability governance in the CS’s own job description and training.'
+      ] },
+      { type: 'p', text: 'Informally, the CS can raise sustainability with the governance committee, with chairs through personal relationships, and with the C-suite, and can help the sustainability head get onto the agenda and prepare board presentations.' }
+    ]
+  },
+  {
+    id: 'esg-17-t07', title: 'The company secretary in other jurisdictions',
+    key: 'Malaysia and Vietnam describe the CS as a senior governance adviser who manages board logistics and minutes, advises on duties, disclosure and listing rules, inducts and trains directors, runs shareholder meetings and is the stakeholders’ focal point; the UK Corporate Governance Code makes the CS responsible for advising the board through the chair on all governance matters, with appointment and removal a matter for the whole board.',
+    body: [
+      { type: 'h', text: 'Malaysia (Malaysian Code on Corporate Governance)' },
+      { type: 'list', items: [
+        'manage board and committee meeting logistics, attend and minute meetings, facilitate board communication;',
+        'advise the board on its roles and responsibilities;',
+        'facilitate orientation and training of directors;',
+        'advise on corporate disclosures and compliance with company and securities law and listing requirements;',
+        'manage processes for the annual general meeting;',
+        'monitor governance developments and help the board apply them;',
+        'serve as focal point for stakeholder communication on governance.'
+      ] },
+      { type: 'p', text: 'The CS should be suitably qualified in company and securities law, finance and governance, and undertake continuing professional development.' },
+      { type: 'h', text: 'Vietnam (Corporate Governance Code of Best Practices)' },
+      { type: 'p', text: 'The corporate secretary is a senior management position in a public company covering governance, advice, communication and compliance, appointed by and accountable to the board for its proper functioning. The secretary bridges board and management, and company and shareholders (in big companies, investor relations officers share this), performs functions similar to Malaysia’s, and must act with integrity, independence, neutrality and objectivity.' },
+      { type: 'h', text: 'United Kingdom (UK Corporate Governance Code)' },
+      { type: 'list', items: [
+        '2012: under the chair, the CS ensures good information flows within the board and committees and between senior management and non-executive directors, facilitates induction and development, and advises the board through the chair on all governance matters.',
+        '2014 (provision B.5.2): all directors should have access to the CS, who is responsible to the board for ensuring board procedures are followed; appointment and removal of the CS is a matter for the whole board.',
+        '2018 (and 2024): the board, supported by the CS, should ensure it has the policies, processes, information, time and resources to function effectively (Principle F); under Provision 16 all directors should have access to the CS’s advice on all governance matters, and appointment and removal is for the whole board.'
+      ] },
+      { type: 'p', text: 'India follows a similar pattern: section 203 requires a board resolution to appoint or remove the CS, and Rule 10 lists functions close to these international descriptions.' }
+    ]
+  },
+  {
+    id: 'esg-17-t08', title: 'The company secretary in ESG, BRSR, social audit and CSR',
+    key: 'The CS is the natural professional for ESG and BRSR reporting, structuring and listing on the Social Stock Exchange, social audit under ICSI’s 16 Social Audit Standards, CSR compliance under section 135, and risk management as a chief risk officer, given the profession’s grounding in governance, compliance and multidisciplinary coordination.',
+    body: [
+      { type: 'list', items: [
+        'ESG: investors now weigh non-financial metrics, and disclosure requirements change fast; the CS, who reports to the board and committees, can support sustainability initiatives internally.',
+        'BRSR: SEBI replaced Business Responsibility Reporting with BRSR in 2021, mandatory for the top 1,000 listed companies by market capitalisation from 2022–23, covering climate, biodiversity, water and supply chains under the nine NGRBC principles; BRSR Core adds assured key indicators. The CS’s knowledge of governance and compliance systems gives an edge.',
+        'Social Stock Exchange: announced in the Union Budget of July 2019; SEBI notified the framework in 2022 and NSE and BSE launched SSE segments, with the first not-for-profit listing (zero-coupon zero-principal instruments) in 2023. The CS can advise on structuring, registration, listing and compliance, and coordinate impact assessment.',
+        'Social audit: a formal review of a company’s social responsibility activities and their impact on society (environment, community development, donations, working conditions, equal opportunity). Social impact reports of SSE entities must be assessed by social auditors, and the ICSI’s Institute of Social Auditors trains and registers CS and others for this.',
+        'CSR: the CS in employment ensures compliance with section 135, Schedule VII and the CSR Rules, runs the CSR committee and coordinates departments; companies without a whole-time CS turn to a CS in practice for CSR advice and CSR-1 certification.',
+        'Chief risk officer: section 134(3)(n) requires the board’s report to state the development and implementation of a risk management policy, including elements of risk that may threaten the company’s existence; many companies treat this as boilerplate. The CS can lead risk identification, measurement, mitigation and disclosure across compliance, legal, country and operational risks.'
+      ] },
+      { type: 'h', text: 'ICSI Social Audit Standards (SAS-01 to SAS-16)' },
+      { type: 'list', items: [
+        '01 hunger, poverty, malnutrition and inequality; 02 health care including mental health, sanitation and safe water; 03 education, employability and livelihoods; 04 gender equality, women and LGBTQIA+ communities;',
+        '05 environmental sustainability, climate change, forests and wildlife; 06 national heritage, art and culture; 07 rural, national, Paralympic and Olympic sports; 08 incubators of social enterprises;',
+        '09 platforms strengthening the non-profit ecosystem; 10 livelihoods of rural and urban poor, small farmers and non-farm workers; 11 slum development, affordable housing and resilient cities; 12 disaster management;',
+        '13 financial inclusion; 14 access to land and property for disadvantaged communities; 15 bridging the digital divide, misinformation and data protection; 16 welfare of migrants and displaced persons.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-17-t09', title: 'The company secretary and climate governance',
+    key: 'Surveys by CSIA and PwC (2020) and BDO’s guidance show the CS helping boards govern climate change in five ways: building climate governance structures, ensuring strategic and scenario discussions, embedding climate in risk management, setting and monitoring metrics and targets linked to pay, and producing accurate, assured climate disclosures, originally under TCFD and now under ISSB-based standards.',
+    body: [
+      { type: 'p', text: 'The Corporate Secretaries International Association (CSIA) and PwC surveyed organisations in late 2020 on how they govern climate change: regulators’ measures, adoption of guidance, allocation of responsibility, the CS’s influence, awareness and maturity, skills and training of the CS and board, reporting and risk management. It found that a CS involved in major decisions (expansion, investment) can push for analysis aligned with the company’s culture and mission, and can help align business objectives with the SDGs.' },
+      { type: 'h', text: 'Five roles (BDO, climate governance and the company secretary)' },
+      { type: 'list', items: [
+        'Climate governance professional: put climate oversight into board and committee mandates; suggest a dedicated committee where impacts are material; embed climate in culture; arrange continuous training; help the board understand how management manages climate risks; recommend climate expertise in board composition.',
+        'Strategy: ensure board discussions cover industry decarbonisation trends, the company’s climate risks and opportunities, their financial impact and timing, and the resilience of strategy under different scenarios; document decisions and facilitate shareholder engagement on major changes.',
+        'Risk management: help the audit or risk committee identify financial risks from physical and transition risks, bring a climate lens to the three lines of defence, and integrate climate-related financial disclosures.',
+        'Metrics and targets: work with management to propose metrics and targets, get board approval, monitor performance against targets, and link executive pay to climate performance.',
+        'Disclosure: coordinate the sustainability working group, obtain independent assurance, ensure disclosures meet the framework, and get board and management sign-off.'
+      ] },
+      { type: 'p', text: 'Update: the Task Force on Climate-related Financial Disclosures (TCFD) completed its work and disbanded in October 2023, handing monitoring to the IFRS Foundation; its four pillars (governance, strategy, risk management, metrics and targets) live on in IFRS S2 Climate-related Disclosures (2023), which many jurisdictions are adopting. In India, BRSR Core requires assured GHG data, and SEBI and the RBI have consulted on climate disclosure frameworks.' },
+      { type: 'example', text: 'A cement company’s CS, preparing the annual board calendar, schedules a dedicated session on climate scenario analysis with the risk management committee, adds “climate and energy transition” to the board skills matrix ahead of a director appointment, drafts amendments to the risk committee’s charter to include climate risk, and coordinates with the sustainability head and assurance provider so that Scope 1 and 2 figures in BRSR Core are reasonably assured before board approval.' }
+    ]
+  },
+  {
+    id: 'esg-17-t10', title: 'Protecting governance: Mayank Agarwal v. Technology Frontiers',
+    key: 'In Mayank Agarwal v. Technology Frontiers (India) Pvt Ltd (NCLT Chennai, 1 July 2022) the Tribunal held that a company secretary, as KMP and officer in default with functions under section 205 and Rule 10, has locus standi to approach the NCLT under section 90(7) to enforce significant beneficial ownership disclosure even without a board resolution: the CS is a watchdog of governance, not a glorified clerk.',
+    body: [
+      { type: 'p', text: 'A CS who fails to perform duties diligently becomes an “officer in default”. When the board resists compliance, the CS may face a dilemma; this case shows a CS going to the Tribunal to secure compliance.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '90', name: 'Register of significant beneficial owners', text: 'Every individual who, acting alone or together, or through one or more persons or trusts, holds beneficial interest of not less than twenty-five per cent or such other percentage as may be prescribed (ten per cent under the Companies (Significant Beneficial Owners) Rules, 2018), or exercises significant influence or control, shall declare it to the company (Form BEN-1). The company shall file a return with the Registrar (BEN-2), take steps to identify significant beneficial owners (s.90(4A)), and give notice (BEN-4) to any person it believes to be, or to know the identity of, a significant beneficial owner (s.90(5)). The information must be given within thirty days (s.90(6)); if it is not given or is unsatisfactory, the company shall apply to the Tribunal within fifteen days for an order restricting the shares, including suspension of rights (s.90(7)).' },
+      { type: 'caselaw', text: 'The NCLT held that the CS had locus standi to file the section 90(7) petition without a board resolution, as KMP, officer in default and the person charged with compliance under section 205 and Rule 10(4).', ref: 'cl-03' },
+      { type: 'p', text: 'Lesson for practice: the regulator expects more than an email reminding the board of a compliance requirement. Where the board does not act, a diligent CS should record the issue, advise in writing and, if necessary, approach the competent authority.' },
+      { type: 'draft', title: 'Notice to a member to disclose significant beneficial ownership (Form BEN-4, extract)', lines: [
+        '^{{TECHNO SYSTEMS (INDIA) PRIVATE LIMITED}}',
+        '^CIN: {{U72200TN2010PTC012345}}',
+        '^Regd. Office: {{12, Anna Salai, Chennai 600002}}',
+        '>{{3 May 2026}}',
+        'To,',
+        '{{Crest Holdings Private Limited}}',
+        '{{45, Nariman Point, Mumbai 400021}}',
+        '^NOTICE UNDER SECTION 90(5) OF THE COMPANIES ACT, 2013 READ WITH RULE 2A OF THE COMPANIES (SIGNIFICANT BENEFICIAL OWNERS) RULES, 2018',
+        '1. [[You hold {{38.5}} per cent of the equity share capital of the Company and are therefore a member holding not less than ten per cent of its shares.]]',
+        '2. The Company has reasonable cause to believe that [[you know the identity of an individual who is a significant beneficial owner of the Company, or that such an individual exercises significant influence or control over the Company through you]].',
+        '3. You are required to furnish [[the particulars of every such individual, including name, nationality, address, the nature of the interest held and the date of its acquisition]], in the format attached, within thirty days of the date of this notice.',
+        '4. Please note that [[if the information is not given within that time, or is not satisfactory, the Company is required by section 90(7) to apply to the National Company Law Tribunal for an order restricting the transfer of the shares and suspending the rights attached to them]].',
+        'For {{Techno Systems (India) Private Limited}}',
+        '{{S. Srinivasan}}',
+        'Company Secretary (Membership No. {{A23456}})'
+      ] }
+    ]
+  }
+];
+LEARN.esg['esg-17'].cases = {
+  'cl-01': { title: 'Barnett, Hoare & Co. v. South London Tramways Co.', citation: '(1887) 18 QBD 815 (CA)', text: 'The question was whether a company was bound by a statement made by its secretary. The Court of Appeal held it was not. Lord Esher MR said that a secretary is a mere servant whose position is to do what he is told, and that no person can assume he has any authority to represent anything at all, nor can anyone assume that statements made by him are necessarily to be accepted as trustworthy without further inquiry.\n\nThe case reflects the 19th-century view of the secretary as a clerk, which later case law and statute overturned.' },
+  'cl-02': { title: 'Panorama Developments (Guildford) Ltd. v. Fidelis Furnishing Fabrics Ltd.', citation: '[1971] 2 QB 711; [1971] 3 All ER 16 (CA)', text: 'The company secretary of Fidelis hired cars from Panorama, ostensibly to collect the company’s customers from the airport, but used them for his own purposes. Fidelis refused to pay, arguing that the secretary had no authority to bind it.\n\nThe Court of Appeal held the company liable. Lord Denning MR said times had changed: a company secretary is a much more important person than in 1887, an officer with extensive duties and responsibilities, no longer a mere clerk, who regularly makes representations and enters into contracts within the day-to-day running of the company’s business, and so may be regarded as held out as having authority to do such things. Hiring cars was within his ostensible authority on the administrative side of the business.\n\nThe case is the classic statement of the modern secretary’s status and of ostensible authority in administrative matters.' },
+  'cl-03': { title: 'Mayank Agarwal v. Technology Frontiers (India) Pvt. Ltd.', citation: 'NCLT Chennai Bench, order dated 1 July 2022', text: 'Sriram Srivatsan, company secretary of Technology Frontiers, issued a notice on 3 May 2021 under section 90(5) to Crest Investment Holdings, a shareholder above the significant beneficial ownership threshold, asking it to disclose its ultimate beneficial owner. When it did not comply, the CS petitioned the NCLT under section 90(7). Mayank Agarwal, Crest’s nominee director on the company’s board, filed an interlocutory application arguing that only the company, acting through its board, could apply; there was no board resolution; section 205 did not let the CS supersede the board; and the CS should bear the costs. He also alleged professional misconduct.\n\nThe CS replied that the board resolution appointing him as compliance officer authorised him to perform duties under the Act; that under Order XXIX, Rule 1 of the CPC a principal officer may sign and verify pleadings for a corporation; and that section 205 and Rule 10(4) of the Managerial Personnel Rules allow him to represent the company before regulators and authorities.\n\nThe Tribunal dismissed the application. It observed that the CS is the secretary of the company, not of the shareholders; he receives the Registrar’s show-cause notices and faces penalties for non-compliance; he is a watchdog protecting governance and stakeholders’ interests, “not a bloodhound”, and should approach the competent authority when the board fails. The era of the CS as a glorified clerk has gone. As KMP (s.2(51)) and officer in default (s.2(60)), with functions under s.205(1)(c) and Rule 10(4), he had locus standi to file the petition before the NCLT, a quasi-judicial authority.' }
+};
+
+/* ───────────── Chapter 18 · Risk Management ───────────── */
+LEARN.esg['esg-18'] = [
+  {
+    id: 'esg-18-t01', title: 'Risk and risk management',
+    key: 'Risk is anything that may prevent an organisation from achieving its objectives (financially, the chance that actual returns fall below expected returns); it cannot be avoided altogether, only controlled, and risk management is the process of establishing context and identifying, analysing, assessing, treating, monitoring and communicating risks so as to minimise losses and maximise opportunities.',
+    body: [
+      { type: 'p', text: 'The Oxford Dictionary defines risk as exposure to the possibility of loss, injury or other adverse circumstance. In business, risk is anything that prevents an organisation from achieving its goals; in finance, the probability that the actual return on an investment will be lower than expected. ISO 31000 puts it neutrally as the “effect of uncertainty on objectives”, which may be positive or negative.' },
+      { type: 'p', text: 'Every business carries risk, and there is no significant return without it. Risk cannot be eliminated, only controlled or reduced, and the cost of poor risk management (including management time spent firefighting) is usually underestimated. Traditionally, risk meant natural disasters (fire, earthquake, flood) handled with safety equipment; today technology, complex business, cross-border trade, regulation and environmental concerns create compliance, legal, country, operational, cyber, climate and reputational risks.' },
+      { type: 'p', text: 'Risk management helps organisations identify, understand, assess and manage risks so that success is more likely and failure less likely or less damaging. It shows that the company follows governance principles and reassures shareholders, customers, employees and society that it is properly run. It is part of strategy and a tool for protecting assets so they can be used productively.' },
+      { type: 'h', text: 'Advantages' },
+      { type: 'list', items: [
+        'Saves money in the long run, reduces firefighting and creates solid contingency plans.',
+        'Helps the organisation prepare for opportunities as well as threats.',
+        'Improves strategic and corporate planning and lowers costs by avoiding litigation and breakdowns.',
+        'Builds stakeholders’ confidence and reputation.',
+        'Gives early warning so problems are fixed quickly, and promotes accountability and performance at all levels.'
+      ] },
+      { type: 'p', text: 'Recognised frameworks include COSO’s Enterprise Risk Management: Integrating with Strategy and Performance (2017: five components and 20 principles, replacing the 2004 eight-component cube) and ISO 31000:2018 (principles, framework and process).' }
+    ]
+  },
+  {
+    id: 'esg-18-t02', title: 'Risk identification and analysis',
+    key: 'Risk identification, the first step, systematically finds all risks that could affect objectives, using varied sources and tools and recording them in a risk register; risk analysis then lists threats (human, operational, reputational, procedural, project, financial, technical, natural, political, structural) and estimates each by likelihood and impact (risk value = probability × cost).',
+    body: [
+      { type: 'p', text: 'The risk management process runs: identification, analysis, assessment and handling (treatment), with monitoring and communication throughout.' },
+      { type: 'h', text: 'Identification' },
+      { type: 'p', text: 'Unidentified risks cannot be controlled. Classify risks by category, set surveillance areas inside and outside the organisation, and assign identification tasks to departments. The process should be rigorous and repeated throughout a project:' },
+      { type: 'list', items: [
+        'create a systematic process starting from objectives and success factors;',
+        'gather reliable information from varied sources;',
+        'apply suitable tools (brainstorming, checklists, interviews, SWOT, process mapping) according to risk type and organisational maturity;',
+        'document risks, causes and consequences in a risk register and risk breakdown structure;',
+        'document the identification process (approach, participants, scope);',
+        'review the process’s effectiveness afterwards.'
+      ] },
+      { type: 'h', text: 'Analysis' },
+      { type: 'p', text: 'Risk analysis is used when planning projects, deciding whether to proceed, improving workplace safety, preparing for failures, theft, illness or disasters, and anticipating new competitors or policy changes. It should be objective and sector-specific and may use scenarios. It has two stages:' },
+      { type: 'list', items: [
+        'Identify threats: human (loss of a key person), operational (supply or distribution failure), reputational, procedural (control failure or fraud), project (overruns, quality), financial (failure, market moves, interest rates, funding), technical, natural, political (tax, policy, foreign influence) and structural (unsafe chemicals, lighting, conditions).',
+        'Estimate risk: likelihood multiplied by the cost of recovery. Risk value = event probability × event cost. The results are often shown in a risk matrix (likelihood against impact) for decision-makers.'
+      ] },
+      { type: 'example', text: 'A logistics company estimates a 10% chance in a year that its only warehouse management server fails for more than two days, costing about ₹2 crore in penalties and lost orders. Risk value = 0.10 × ₹2 crore = ₹20 lakh a year. A cloud failover costing ₹8 lakh a year is clearly worth buying.' }
+    ]
+  },
+  {
+    id: 'esg-18-t03', title: 'Risk assessment: inherent and residual risk, prioritisation',
+    key: 'Risk assessment ranks risks by their importance to objectives using common criteria (impact, likelihood, vulnerability, speed of onset), qualitative and quantitative methods, analysis of how risks interact, and comparison with risk appetite and tolerance, distinguishing inherent risk (before controls) from residual risk (after controls) so that responses can be chosen.',
+    body: [
+      { type: 'list', items: [
+        'Inherent risk: the risk that exists without any management action to change its likelihood or impact.',
+        'Residual risk: the risk that remains after management’s response and controls.'
+      ] },
+      { type: 'h', text: 'The assessment process' },
+      { type: 'list', items: [
+        '1. Develop assessment criteria used across all business units and projects, typically impact and likelihood, and often vulnerability and speed of onset.',
+        '2. Assess risks: screen first qualitatively (benchmarking, questionnaires, workshops, interviews, scenario analysis), then quantify the significant ones (point estimates from deterministic models, probability distributions, at-risk models of cash flow or earnings at a given confidence level).',
+        '3. Assess interactions: small risks can combine into large ones; use interaction matrices, bow-tie diagrams and aggregated distributions for an integrated view.',
+        '4. Prioritise: compare each risk with target levels and tolerance limits so the board and senior management focus on key risks.',
+        '5. Respond: choose to accept, reduce, share or avoid after cost-benefit analysis, and prepare response plans.',
+        '6. Keep it sustainable: simple, practical, understandable and supported by technology.'
+      ] },
+      { type: 'p', text: 'Risk appetite is the amount and type of risk an organisation is willing to pursue to achieve its objectives; risk tolerance is the acceptable variation around them. Boards should approve both, and the risk register should show each risk’s owner, inherent and residual ratings and planned actions.' }
+    ]
+  },
+  {
+    id: 'esg-18-t04', title: 'Handling and mitigating risk',
+    key: 'Risks are handled by avoidance (not doing the risky activity), retention or absorption (active or passive, including self-insurance and deductibles), reduction (loss prevention and internal controls), transfer (by contract or insurance), combination (diversification), sharing (insurance and reinsurance) and hedging; each risk needs an owner accountable for the response.',
+    body: [
+      { type: 'p', text: 'Risk ownership must be allocated, and anyone who sees a risk materialise should report it so prompt action can be taken. Risk mitigation means reducing unacceptable risks to a manageable level by lowering their likelihood, their impact or the organisation’s exposure.' },
+      { type: 'list', items: [
+        'Avoid (terminate): do not undertake the activity, or abandon it, for example not buying a company to avoid its liabilities. Avoidance also gives up the potential gain.',
+        'Retain or absorb (tolerate): accept the loss when it occurs. Active retention is a deliberate decision after analysis; passive retention happens through ignorance or carelessness. Suitable for frequent small losses, or for risks too large or expensive to insure. A deductible is a common example.',
+        'Reduce (treat): loss prevention and internal controls bring risk to a tolerable level; best designed at the planning stage and evaluated like any investment. Outsourcing to a more capable party can reduce risk.',
+        'Transfer: shift the cost of loss to another party by tort, by contract (indemnities, hold-harmless clauses) or, most commonly, by insurance; also by passing work to agencies with the relevant core competence.',
+        'Combine: pool or diversify exposures, as in a portfolio of shares and debentures, so they partly offset.',
+        'Share: insurance shares risk for a premium, and insurers share it again through reinsurance.',
+        'Hedge: use forwards, futures, options and swaps to protect against currency, interest rate and commodity price movements.'
+      ] },
+      { type: 'example', text: 'A food exporter faces four risks. Currency risk on dollar receivables: hedge with forward contracts. Fire at its main plant: transfer through insurance and reduce through sprinklers and drills. Small breakages in transit: retain, as insuring them costs more than the losses. A proposed plant in a conflict-prone country: avoid by choosing a stable location.' }
+    ]
+  },
+  {
+    id: 'esg-18-t05', title: 'Who is responsible: the legal framework for risk management',
+    key: 'The board must state in its report the development and implementation of a risk management policy (s.134(3)(n)); the audit committee evaluates risk management systems (s.177(4)(vii)); independent directors must satisfy themselves that these systems are robust (Schedule IV); listed companies’ boards frame, implement and monitor the risk management plan (LODR reg 17(9)); and the top 1,000 listed companies must have a Risk Management Committee (reg 21).',
+    body: [
+      { type: 'list', items: [
+        'Section 134(3)(n), Companies Act, 2013: the board’s report must include a statement on the development and implementation of a risk management policy, including identification of elements of risk that in the board’s opinion may threaten the company’s existence.',
+        'Section 134(5)(e): for listed companies, directors’ responsibility statement that adequate internal financial controls are in place and operating effectively.',
+        'Section 177(4)(vii): the audit committee evaluates internal financial controls and risk management systems.',
+        'Schedule IV (Code for Independent Directors): independent directors should satisfy themselves that financial controls and risk management systems are robust and defensible.',
+        'LODR regulation 17(9): the listed entity shall lay down procedures to inform the board about risk assessment and minimisation; the board is responsible for framing, implementing and monitoring the risk management plan.',
+        'LODR regulation 21: Risk Management Committee for the top 1,000 listed entities by market capitalisation (and high-value debt-listed entities): at least three members, majority directors, at least one independent director; meets at least twice a year with no more than 210 days between meetings; frames and reviews (at least once in two years) the risk management policy, including financial, operational, sectoral, sustainability (particularly ESG), information and cyber security risks and business continuity; may appoint and remove the Chief Risk Officer.'
+      ] },
+      { type: 'p', text: 'Good practice: the risk management plan should cover likelihood, consequence, timing, correlation with other events and confidence in estimates; policies should reflect the company’s risk profile and set out the roles of board, committees, management and internal audit; and a Chief Risk Officer with vision and diplomatic skill, supported by risk groups, should drive the work. Banks, NBFCs and insurers face additional sector rules (for example RBI requirements for a CRO with a fixed tenure who reports to the risk committee).' }
+    ]
+  },
+  {
+    id: 'esg-18-t06', title: 'The company secretary’s role in risk management',
+    key: 'As KMP, governance adviser and board confidant, the company secretary advises on governance, risk and compliance, champions the compliance framework and ethics, ensures the Risk Management Committee and integrated framework of internal control are in place, spreads risk awareness, reports non-compliance, and makes sure the board asks the right ERM questions on philosophy, appetite, tolerance, controls and communication.',
+    body: [
+      { type: 'list', items: [
+        'Advise on best practice in governance, risk management and compliance.',
+        'Champion the compliance framework to safeguard organisational integrity.',
+        'Act as a sounding board on ethical and corporate behaviour.',
+        'Balance the interests of the board, management and other stakeholders.',
+        'Ensure the RMC is properly constituted and meets as LODR requires, and report non-compliance with governance norms.',
+        'Ensure an integrated framework of internal control so that risk is considered at every stage of strategy and across business units.'
+      ] },
+      { type: 'h', text: 'Questions the CS should make sure the board addresses' },
+      { type: 'list', items: [
+        'What is our risk management philosophy, and do all staff understand it?',
+        'How do ERM, performance and value relate, and how is ERM built into initiatives?',
+        'What risk culture do we want, and where is our risk appetite set?',
+        'What are our strategic and operational objectives and strategies?',
+        'Which internal and external events could help or hinder them?',
+        'What is our risk tolerance, and are our responses within it?',
+        'Are control activities (approvals, authorisations, verifications, reconciliations, performance reviews, asset security, segregation of duties) in place at every level?',
+        'Is communication effective top-down, across and bottom-up, and with external parties?',
+        'How do we assess the presence and quality of all ERM components over time?'
+      ] },
+      { type: 'draft', title: 'Risk register (extract)', lines: [
+        '^{{ABC LIMITED}}',
+        '^RISK REGISTER AS ON {{30 SEPTEMBER 2026}}',
+        '^(Reviewed by the Risk Management Committee on {{20 October 2026}})',
+        '|S. No.|Risk area|Key risk|Root cause|Inherent rating|Mitigation measures|Risk owner|Residual rating',
+        '|1|Business|[[Falling market share]]|[[Slow product innovation]]|{{High}}|[[Quarterly market surveys; new product pipeline reviewed by the board]]|{{Chief Marketing Officer}}|{{Medium}}',
+        '|2|Financial|[[Refinancing of ₹500 crore term loan due 2027]]|[[High leverage; rising interest rates]]|{{High}}|[[Resource planning policy; early refinancing; interest rate swaps]]|{{Chief Financial Officer}}|{{Medium}}',
+        '|3|Regulatory and compliance|[[Non-compliance with applicable laws]]|[[Not tracking regulatory changes]]|{{Medium}}|[[Compliance management tool; legal update circulars; quarterly compliance certificate to the board]]|{{Company Secretary}}|{{Low}}',
+        '|4|Cyber security|[[Ransomware attack on ERP]]|[[Phishing; unpatched systems]]|{{High}}|[[Multi-factor authentication; offline backups; staff phishing drills; incident reporting to CERT-In within six hours]]|{{Chief Information Security Officer}}|{{Medium}}',
+        '>{{S. Iyer}}',
+        '>Chief Risk Officer'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-18-t07', title: 'Fraud risk management',
+    key: 'Fraud is an act or omission intended to cause wrongful gain to one and wrongful loss to another; fraud risk management identifies, prioritises and assesses fraud risks and their root causes, responds with anti-fraud controls, monitors continuously and reports objectively, supported in India by auditors’ fraud reporting (s.143(12)), the vigil mechanism and CARO.',
+    body: [
+      { type: 'p', text: 'Fraud is any behaviour by which one person intends to gain a dishonest advantage over another, by concealment or otherwise. Under section 447 of the Companies Act, 2013, fraud includes any act, omission, concealment or abuse of position with intent to deceive, gain undue advantage or injure the interests of the company, its shareholders, creditors or any other person, whether or not there is wrongful gain or loss.' },
+      { type: 'p', text: 'Technology creates new opportunities for fraudsters as well as new defences. PwC’s Global Economic Crime and Fraud Survey 2022 (over 1,200 respondents in 53 countries and regions) found 46% of organisations had experienced fraud in the previous two years. Fraud damages reputation, trust and customer loyalty.' },
+      { type: 'h', text: 'Fraud risk management process' },
+      { type: 'list', items: [
+        'Identify: which employees, departments and processes are most exposed and what methods they might use (brainstorming with staff); prioritise where time and money are limited.',
+        'Assess: look for root causes, not just symptoms, and estimate impact on the company.',
+        'Respond: design mitigation plans, assign owners, prevent recurrence and plan for repeat scenarios.',
+        'Monitor and review continuously, as new frauds emerge.',
+        'Report objectively with concrete recommendations.'
+      ] },
+      { type: 'h', text: 'Indian safeguards' },
+      { type: 'list', items: [
+        'Section 143(12): auditors (and cost and secretarial auditors) must report frauds of ₹1 crore or more to the Central Government, and smaller frauds to the audit committee or board, which disclose them in the board’s report.',
+        'Section 177(9)–(10) and LODR regulation 22: vigil mechanism for directors and employees to report genuine concerns.',
+        'CARO 2020, clause (xi): auditor reports on fraud and whistle-blower complaints.',
+        'RBI Master Directions on Fraud Risk Management (revised July 2024) for banks and NBFCs, requiring board-approved fraud policies, early warning signals and natural justice before classifying accounts as fraud.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-18-t08', title: 'Reputation risk and internal control',
+    key: 'Reputation risk is the risk that negative perception among customers, investors, lenders, analysts or regulators harms business relationships and access to funding; it rarely hits immediately but destroys brand and share value if unchecked; internal control, covering all of strategy, governance and operations, counters threats and helps seize opportunities, and parent companies must ensure subsidiaries have suitable systems.',
+    body: [
+      { type: 'p', text: 'Reputation risk arises from negative perception by customers, counterparties, shareholders, investors, debt-holders, analysts or regulators that adversely affects the ability to keep or build business relationships and access funding. Its effects are usually delayed but serious:' },
+      { type: 'list', items: [
+        'loss of brand value;',
+        'steep fall in share price;',
+        'ruined strategic relationships;',
+        'damaged regulatory relationships and stricter supervision;',
+        'difficulty recruiting and retaining staff.'
+      ] },
+      { type: 'p', text: 'It is managed by integrating it into strategy, board oversight, effective communication, a compliance culture, living the corporate values, engaging stakeholders and acting on feedback, strong internal controls, peer review, quality publications and cultural alignment.' },
+      { type: 'h', text: 'Internal control' },
+      { type: 'p', text: 'Internal control is essential to daily operations and to achieving objectives. Its scope covers all controls in strategy, governance and management processes, not only financial reporting, and includes compliance and performance. Control is not a burden but a tool to maximise opportunities and limit losses; many successful companies have been harmed by weak controls.' },
+      { type: 'list', items: [
+        'Each business must set up risk management and internal control suited to its circumstances.',
+        'A parent must ensure each subsidiary has suitable systems adapted to its features, and should consider reviewing those of significant affiliates.',
+        'Risk management identifies threats and opportunities; internal control counters threats and helps take advantage of opportunities. Together with governance, they should operate at every level.',
+        'Section 134(5)(e) makes directors of listed companies responsible for adequate and effective internal financial controls, and auditors report on them under section 143(3)(i).'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-18-t09', title: 'Internal audit',
+    key: 'Internal audit is an independent management function that continuously and critically appraises an entity’s functioning to add value and strengthen governance, risk management and internal control; section 138 and Rule 13 require it for listed companies, unlisted public companies above set capital, turnover, borrowing or deposit thresholds, and large private companies.',
+    body: [
+      { type: 'p', text: 'The ICAI’s Standards on Internal Audit define internal audit as “an independent management function, which involves a continuous and critical appraisal of the functioning of an entity with a view to suggest improvements thereto and add value to and strengthen the overall governance mechanism of the entity, including the entity’s strategic risk management and internal control system”. Globally, the IIA’s Global Internal Audit Standards (effective January 2025) replaced the earlier IPPF.' },
+      { type: 'section', act: 'Companies Act, 2013', sec: '138', name: 'Internal audit', text: 'Such class or classes of companies as may be prescribed shall appoint an internal auditor, who shall be a chartered accountant, cost accountant or such other professional as may be decided by the Board, to conduct internal audit of the functions and activities of the company. Under Rule 13 of the Companies (Accounts) Rules, 2014 these are: every listed company; every unlisted public company with paid-up share capital of ₹50 crore or more, turnover of ₹200 crore or more, outstanding loans or borrowings from banks or public financial institutions exceeding ₹100 crore, or outstanding deposits of ₹25 crore or more, during or in the preceding financial year; and every private company with turnover of ₹200 crore or more or outstanding bank or PFI borrowings exceeding ₹100 crore. The audit committee or board formulates the scope, functioning, periodicity and methodology in consultation with the internal auditor.' },
+      { type: 'h', text: 'Importance' },
+      { type: 'list', items: [
+        'Increases productivity by systematically improving risk management, control and governance, and makes the organisation depend on processes rather than individuals.',
+        'Evaluates risks, protects assets, uncovers fraud and gaps, and tracks remediation.',
+        'Quality control: checks that systems and processes are well designed and suggests improvements.',
+        'Gives independent, unbiased insight into controls.',
+        'Supports good governance: compliance, accurate and timely reporting, and early correction before external audit.'
+      ] },
+      { type: 'h', text: 'Role of the internal auditor' },
+      { type: 'p', text: 'The internal auditor assesses the internal control system and recommends improvements, raises awareness and trains managers, but is not involved in designing or running the system. Under an approved plan based on the main risks, internal audit checks compliance with laws, execution of management’s instructions and reliability of reporting and information systems, investigates fraud, follows up on management action, promotes ethics and reports significant findings to management and the audit committee or board.' }
+    ]
+  },
+  {
+    id: 'esg-18-t10', title: 'Crisis management',
+    key: 'Crisis management is the planned approach to identifying and responding to threats or sudden disruptions that could harm people, property or business; crises may be natural, technological, organisational misdeeds, confrontations or rumours, and a crisis plan needs a crisis manager and team, training and drills, scenario plans, early warning, contact lists, assembly points and regular testing.',
+    body: [
+      { type: 'h', text: 'Types of crisis' },
+      { type: 'list', items: [
+        'Natural disasters (“acts of God”): floods, earthquakes, cyclones, droughts; hardest to foresee.',
+        'Technological crises: data breaches, malware, system failures.',
+        'Organisational misdeeds: wrong decisions by the company; prevented by ensuring every action is legal and ethical.',
+        'Confrontational crises: clashes between groups, departments or governments; blockades, sit-ins, union boycotts.',
+        'Rumours: false accusations by rivals or on social media, countered quickly with evidence.'
+      ] },
+      { type: 'h', text: 'A crisis management plan' },
+      { type: 'list', items: [
+        'Appoint a crisis manager (internal or a professional) and form a crisis team.',
+        'Train regularly and run drills.',
+        'Plan responses for different scenarios.',
+        'Install early warning systems (for example smoke detectors, social media monitoring).',
+        'Keep and display a list of key persons and contacts, and name a ground-level coordinator.',
+        'Mark assembly points and emergency exits.',
+        'Test and update the plan and equipment regularly.'
+      ] },
+      { type: 'p', text: 'Crisis management prepares people to face adversity calmly, helps them adjust and understand causes, lets managers spot early signs and decide a course of action, and depends on coordination and communication between departments. Finance, marketing and HR managers each have roles: preserving liquidity and compliance, protecting reputation and customer communication, and keeping staff paid, safe and informed.' },
+      { type: 'casestudy', text: 'YES Bank’s aggressive lending, under-reported bad loans and governance failures led to a run on deposits, an RBI moratorium and an SBI-led rescue in March 2020.', ref: 'cs-02' }
+    ]
+  },
+  {
+    id: 'esg-18-t11', title: 'Business continuity, crisis management and disaster recovery plans',
+    key: 'A business continuity plan (BCP) sets out how critical operations continue during a disruption; a crisis management plan (CMP) guides the immediate response to a crisis; a disaster recovery plan (DRP) restores critical systems, data and services afterwards; together they form the resilience part of risk management and must be tested and updated.',
+    body: [
+      { type: 'h', text: 'Business continuity plan' },
+      { type: 'p', text: 'A BCP is a system of prevention and recovery that keeps a business operating during an unplanned disruption. Its components are strategy, organisation (structure, skills, responsibilities), applications and data, processes, technology and facilities (including an alternate site). It may be tailored to finance (systems, liquidity, reporting), HR (payroll, benefits, staff safety) and marketing (customer communication, reputation).' },
+      { type: 'list', items: [
+        'Step 1: assemble a business continuity team with a contact list, roles and an update process.',
+        'Step 2: ensure employees’ safety and wellbeing (remote work, reliable emergency messaging).',
+        'Step 3: understand the risks through a business impact analysis (BIA) covering finances, operations, supply chain, reputation and people, setting recovery time objectives.',
+        'Step 4: implement recovery strategies (alternate sites, remote work, backup suppliers).',
+        'Step 5: test, retest and improve; a plan is never finished.'
+      ] },
+      { type: 'h', text: 'Disaster recovery plan' },
+      { type: 'list', items: [
+        'create a disaster recovery team with defined roles and contacts;',
+        'identify and assess disaster risks (natural, man-made, technological);',
+        'determine critical applications, documents and resources, focusing on short-term survival (cash flow, payroll);',
+        'specify backup and off-site storage: what, by whom, how, where and how often (financial statements, tax returns, employee, customer and vendor lists, inventory records, the DRP itself);',
+        'test and maintain the DRP as risks change.'
+      ] },
+      { type: 'h', text: 'How they relate' },
+      { type: 'list', items: [
+        'BCP: keeps critical operations running during a disruption; covers the whole business (people, processes, suppliers); applies before, during and after.',
+        'CMP: manages the immediate response, decisions and communication; focuses on leadership, reputation, stakeholders and media; applies in the first hours and days.',
+        'DRP: restores IT systems, data and facilities; focuses on technology and infrastructure; applies after the disruption until recovery.'
+      ] },
+      { type: 'p', text: 'In a crisis, the CMP directs the response, the BCP provides the roadmap for continuing operations, and the DRP the roadmap for recovering systems. For listed companies, the RMC’s remit under regulation 21 expressly includes business continuity planning, and SEBI requires market infrastructure institutions and many intermediaries to have tested BCP-DR arrangements.' }
+    ]
+  },
+  {
+    id: 'esg-18-t12', title: 'ESG risk assessment',
+    key: 'ESG risks are environmental (emissions, deforestation, pollution, water, biodiversity, waste), social (human and labour rights, safety, diversity, supply chains, data security, communities) and governance (ethics, board diversity, executive pay, corruption, fraud, transparency, tax) risks; assessing them improves sustainability, compliance, access to capital, employee productivity and profitability, and failures such as the PNB fraud show the cost of weak governance.',
+    body: [
+      { type: 'p', text: 'Investors use non-financial ESG factors to find significant risks and opportunities. Standards bodies (SASB, GRI and TCFD, now consolidated in the ISSB’s IFRS S1 and S2) help define materiality. ESG risk management follows the usual steps (identify, quantify, manage), and is often summarised in an ESG risk score or rating, where a low risk rating indicates good management.' },
+      { type: 'list', items: [
+        'Environmental: climate change and GHG emissions, water security, waste and recycling, pollution, deforestation, ecosystems and biodiversity, marine resources, the circular economy, environmental management. They harm people who did not choose them, so they require regulation.',
+        'Social: diversity, equity and inclusion; workplace safety; human rights; training; data security; community relations; fair labour standards in the supply chain; product recalls and boycotts.',
+        'Governance: ethics, anti-competitive conduct, ESG compliance and transparency, grievance processes, fraud and corruption, executive pay, board diversity, tax.'
+      ] },
+      { type: 'h', text: 'Why assess ESG risk' },
+      { type: 'list', items: [
+        'Sustainability and resilience: better use of resources, safer investments, retention and competitive advantage.',
+        'Regulatory compliance as ESG obligations grow.',
+        'Investment potential: ESG-aware investors favour well-managed companies.',
+        'Productivity: companies with the most satisfied employees had ESG scores 14% above average (Marsh McLennan).',
+        'Profitability: McKinsey estimates ESG can affect operating profits by as much as 60%.'
+      ] },
+      { type: 'p', text: 'Governance is the culture, values, structure, policies and processes by which organisations are directed and controlled; compliance checks that policies are followed. Governance should foresee vulnerabilities and get the right information to the right people for risk-aware decisions.' },
+      { type: 'casestudy', text: 'At PNB, fraudulent letters of undertaking issued through unauthorised SWIFT messages, outside core banking, let Nirav Modi’s firms raise thousands of crores abroad.', ref: 'cs-01' }
+    ]
+  },
+  {
+    id: 'esg-18-t13', title: 'Climate risk management',
+    key: 'Climate risks include physical risks (extreme events and slow-onset changes) and transition risks (policy, technology, market and legal shifts); “loss and damage” refers to impacts people cannot cope with or adapt to; a six-step climate risk management process runs from matching information needs to evaluating options, and India, with high exposure, needs a robust framework.',
+    body: [
+      { type: 'p', text: 'Weather and climate-related losses have risen sharply, and projections show more frequent, longer and more intense extremes and slow-onset changes. Adaptation and mitigation may not be enough, so climate science and negotiations stress assessing and managing climate risk to avert, minimise and address loss and damage.' },
+      { type: 'p', text: 'There is no official definition of loss and damage; the UNFCCC working definition is the negative effects of climate variability and change that people have not been able to cope with or adapt to. A Loss and Damage Fund was agreed at COP27 (2022) and operationalised at COP28 (2023).' },
+      { type: 'h', text: 'Six-step climate risk management process' },
+      { type: 'list', items: [
+        '1. Assess and match information needs with risk management objectives.',
+        '2. Define the system of interest.',
+        '3. Develop a context-specific methodology.',
+        '4. Identify low and high levels of climate-related risk.',
+        '5. Evaluate risks as acceptable, tolerable or intolerable.',
+        '6. Assess risk management options.'
+      ] },
+      { type: 'h', text: 'Why India needs a framework' },
+      { type: 'p', text: 'India’s Second National Communication to the UNFCCC found most of the population vulnerable. The economy depends on climate-sensitive sectors (agriculture, forestry, water) and natural resources; about 18% of the world’s people live on 2.3% of its land; and varied geography brings cyclones, earthquakes, landslides and floods. Climate and disaster risks overlap, so India needs a robust climate risk management framework.' },
+      { type: 'p', text: 'For companies, the TCFD categories remain useful: physical risks (acute events such as floods and cyclones; chronic shifts in temperature, rainfall and sea level) and transition risks (carbon pricing and regulation, low-carbon technology, changing demand, litigation and reputation). Disclosure now follows IFRS S2 and, in India, BRSR Core.' }
+    ]
+  },
+  {
+    id: 'esg-18-t14', title: 'Cyber risk management',
+    key: 'Cyber security evolved from protecting 1960s military networks through antivirus (1980s), firewalls (1990s), phishing and ransomware (2000s) and cloud risks (2010s) to state-sponsored and AI-driven threats; cyber risk management identifies vulnerabilities and threats, analyses and evaluates them against appetite, prioritises and treats, tolerates, terminates or transfers them, and monitors continuously, using legal, technical, organisational, capacity-building and cooperation measures.',
+    body: [
+      { type: 'h', text: 'A short history' },
+      { type: 'list', items: [
+        'Late 1960s: ARPANET, the US Defense Department’s network, raised the first need for network security; early attacks exploited technical weaknesses, like “phone phreaking” on telephone networks.',
+        '1980s: first commercial antivirus (Symantec, McAfee, Trend Micro), PC viruses and the first Computer Emergency Response Team (CERT, 1988).',
+        '1990s: firewalls (Check Point), rising cybercrime and the first cyber laws.',
+        '2000s: phishing, ransomware, zero-day attacks and large data breaches.',
+        '2010s: cloud computing risks; multi-factor authentication, encryption, cyber insurance and AI-based detection.',
+        '2020s: state-sponsored attacks, ransomware-as-a-service, 5G, quantum threats to encryption, and AI used by both attackers and defenders.'
+      ] },
+      { type: 'h', text: 'The process' },
+      { type: 'list', items: [
+        '1. Identify risks: vulnerabilities in systems and threats that could exploit them.',
+        '2. Analyse severity: likelihood and impact.',
+        '3. Evaluate each risk against risk appetite.',
+        '4. Prioritise.',
+        '5. Respond: treat (security controls), tolerate (within acceptance criteria), terminate (stop the activity) or transfer (outsourcing, cyber insurance).',
+        '6. Monitor and review continuously, as threats, systems and activities change.'
+      ] },
+      { type: 'p', text: 'The ITU classifies cyber security measures as legal (laws and regulation), technical (software and hardware to prevent, detect and respond), organisational (policies and governance), capacity building (skills and awareness) and cooperation (partnerships).' },
+      { type: 'h', text: 'Indian requirements' },
+      { type: 'list', items: [
+        'Information Technology Act, 2000 (s.43A, s.72A; CERT-In under s.70B). CERT-In Directions of 28 April 2022 require reporting of specified cyber incidents within six hours and retention of logs for 180 days.',
+        'DPDP Act, 2023 and Rules, 2025: reasonable security safeguards and notification of personal data breaches to the Data Protection Board and affected persons.',
+        'SEBI’s Cybersecurity and Cyber Resilience Framework (CSCRF, August 2024) for regulated entities; RBI cyber security frameworks for banks and NBFCs.',
+        'LODR: cyber security incidents and breaches are disclosed in the quarterly governance report, and the RMC covers cyber risk.'
+      ] },
+      { type: 'casestudy', text: 'A grocery retailer’s employee opened a vague “shared document” email from a spoofed colleague, exposing credentials; training and rapid response limited the damage.', ref: 'cs-09' },
+      { type: 'casestudy', text: 'An industrial thermostat maker found an intruder logging in at odd hours with a weak, common password and hiding stolen data in images on its website.', ref: 'cs-10' }
+    ]
+  },
+  {
+    id: 'esg-18-t15', title: 'Enterprise risk management in practice',
+    key: 'Leading companies run ERM with a framework, risk appetite and board oversight: Tata Steel maps macroeconomic, financial, regulatory, operational, market, climate, people and strategic risks; Marico links each risk to stakeholders and capitals; Infosys combines ERM with sustainability to manage water risk; TD Bank, GSK and Zurich show ERM in banking, pharmaceuticals and insurance.',
+    body: [
+      { type: 'casestudy', text: 'Tata Steel’s ERM identifies eight categories of risk, each with mitigation strategies, from overcapacity and debt to climate regulation and safety.', ref: 'cs-03' },
+      { type: 'casestudy', text: 'Marico’s risk framework maps strategic, financial, operational, compliance, environmental and social risks to the stakeholders and capitals they affect.', ref: 'cs-04' },
+      { type: 'casestudy', text: 'Infosys reduces water-scarcity risk at its Indian campuses through site risk assessments, root cause analysis, storage for about a week and per capita water metrics.', ref: 'cs-05' },
+      { type: 'casestudy', text: 'TD Bank built ERM on a framework and a risk appetite statement overseen by the board’s risk committee.', ref: 'cs-06' },
+      { type: 'casestudy', text: 'GSK’s conflicting goals of growth and quality led to manufacturing failures at its Cidra plant and a large settlement.', ref: 'cs-07' },
+      { type: 'casestudy', text: 'Zurich Insurance uses Total Risk Profiling to take calculated risks within a defined tolerance.', ref: 'cs-08' },
+      { type: 'p', text: 'Common features: a board-approved framework and appetite; clear ownership (risk owners, CRO, risk committee); linkage of risks to strategy, stakeholders and capitals; inherent and residual ratings; integration with sustainability; root cause analysis; and metrics tracked at enterprise level. Using the integrated reporting “capitals” (financial, manufactured, intellectual, human, social and relationship, natural) to show which capital each risk affects, as Marico does, links risk reporting to integrated reports and BRSR.' }
+    ]
+  },
+  {
+    id: 'esg-18-t16', title: 'Lessons from risk management failures',
+    key: 'Failures share common causes: ignored regulatory findings and weak compliance (USAA’s $140 million AML penalty), speculation beyond mandate with no effective limits or disclosure (China Aviation Oil’s $550 million loss), and risk models changed to fit positions with weak oversight (JPMorgan’s “London Whale” loss of about $6.2 billion).',
+    body: [
+      { type: 'casestudy', text: 'US regulators fined USAA Federal Savings Bank $140 million in 2022 for failing to maintain an effective anti-money laundering programme despite earlier findings.', ref: 'cs-11' },
+      { type: 'casestudy', text: 'China Aviation Oil (Singapore) lost about $550 million on speculative jet-fuel options in 2004 and hid the losses until it collapsed.', ref: 'cs-12' },
+      { type: 'casestudy', text: 'JPMorgan’s Chief Investment Office built a huge synthetic credit portfolio that lost about $6.2 billion in 2012.', ref: 'cs-13' },
+      { type: 'h', text: 'Lessons' },
+      { type: 'list', items: [
+        'Act on regulatory findings promptly; fines result from accumulated, deferred failures.',
+        'Keep hedging and speculation separate, with board-approved limits enforced independently.',
+        'Risk models and limits must not be changed to accommodate positions; model changes need independent validation.',
+        'Risk functions need independence, staffing, skills and direct access to the board.',
+        'Boards must ask hard questions and insist on timely, accurate escalation of losses.',
+        'Concealment turns a loss into a fraud, with personal criminal liability for executives.'
+      ] }
+    ]
+  }
+];
+LEARN.esg['esg-18'].cases = {
+  'cs-01': { title: 'Punjab National Bank fraud', citation: 'Disclosed 14 February 2018', text: 'On 14 February 2018 PNB disclosed fraudulent transactions of about ₹11,400 crore (later estimated at about ₹13,000 crore or more) involving jeweller Nirav Modi, his uncle Mehul Choksi, related firms and some bank employees. Bank officials at a Mumbai branch issued letters of undertaking (LoUs) through the SWIFT system without recording them in the core banking system and without sanctioned limits. Overseas branches of other Indian banks lent against these LoUs for pearl imports, for periods beyond the 90 days allowed by RBI rules, without sharing documents with PNB. The funds flowed to dummy companies in the British Virgin Islands and other tax havens. Nirav Modi and his relatives left India weeks before the disclosure.\n\nThe Enforcement Directorate found that bank token devices of the dummy companies had been destroyed and a UAE server secured. Weak internal controls at PNB and gaps in RBI supervision were both blamed.\n\nAftermath: RBI directed banks to integrate SWIFT with core banking and stopped LoUs for trade credit, and a committee examined divergence in asset classification and fraud. Parliament passed the Fugitive Economic Offenders Act, 2018 (first promulgated as an ordinance in April 2018) to confiscate the property of offenders who flee. Nirav Modi was arrested in London in 2019 and his extradition approved; Mehul Choksi was arrested in Belgium in 2025.\n\nLesson: segregation of duties, system integration, reconciliation and staff rotation are basic controls whose absence created a governance and reputational disaster.' },
+  'cs-02': { title: 'YES Bank crisis', citation: '2018–2020', text: 'YES Bank, founded in 2004 by Rana Kapoor and Ashok Kapoor, grew into India’s fifth-largest private bank. Its loan book quadrupled from ₹55,633 crore (March 2014) to about ₹2.25 lakh crore (September 2019), while deposits grew more slowly. It lent aggressively to stressed groups (Reliance ADA group companies, DHFL, IL&FS and others), breaching prudent limits, and under-reported bad loans.\n\nRBI’s asset quality reviews in 2017 and 2018 found large divergences (for 2018–19, about ₹3,277 crore of under-reported NPAs). RBI refused to extend Rana Kapoor’s term, and he stepped down in January 2019; RBI placed former deputy governor R. Gandhi on the board. Gross NPAs doubled to ₹17,134 crore between April and September 2019, and exposure to IL&FS and DHFL was about 11.5% of loans. Ravneet Gill could not raise capital as confidence fell and deposits drained. On 10 January 2020 independent director Uttam Prakash Agarwal resigned, citing deteriorating governance and compliance failures.\n\nOn 5 March 2020 RBI superseded the board, appointed an administrator and imposed a moratorium capping withdrawals. Under a reconstruction scheme, SBI (with other banks) invested capital, taking about 49%, and the moratorium was lifted on 18 March 2020. Rana Kapoor was arrested by the Enforcement Directorate.\n\nLessons: independent, empowered boards (a majority independent, separate chair and CEO, annual evaluations, independent directors meeting without management), risk limits enforced, honest asset classification, and crisis plans for liquidity.' },
+  'cs-03': { title: 'Tata Steel: enterprise risk management', citation: 'As described in the ICSI module (based on Tata Steel’s annual report)', text: 'Tata Steel operates in an interconnected world with strict regulatory and environmental requirements, geopolitical risks and technological disruption, and uses ERM to see aggregated exposures and inform decisions.\n\n1. Macroeconomic (global overcapacity, imports, consolidation, slower Indian growth): diversify products, develop markets, take part in consolidation.\n2. Financial (currency, high debt, impairment): maximise operating cash flow, term out and refinance debt, hedge, integrate planning with liquidity management.\n3. Regulatory (environmental norms, mining lease renewals, trade measures): compliance focus, dialogue with regulators, work through industry bodies.\n4. Operational (raw material and energy price volatility, IT failure, safety): in-house capability, alternate supply sources, rail and port logistics, “Committed to Zero” safety drive.\n5. Market (cyclicality, substitutes, product liability): value-added products and services, stronger contracts.\n6. Climate change (stricter GHG rules after the Paris Agreement): invest in environmental projects, research collaboration.\n7. People (labour unrest, loss of senior managers): stakeholder relations, succession planning, talent policies.\n8. Strategic (organic and inorganic growth, the proposed joint venture with thyssenkrupp): strong project teams, applying past learnings, integration of acquired businesses.\n\nNote: the thyssenkrupp joint venture was abandoned in 2019 after the European Commission’s competition objections, illustrating that strategic risks do materialise.' },
+  'cs-04': { title: 'Marico: risk management framework', citation: 'As described in the ICSI module (based on Marico’s integrated report)', text: 'Marico, a consumer products company in beauty and wellness, maps each risk to its mitigation, the stakeholders affected and the capitals impacted.\n\nStrategic: changing consumer preferences (consumer insight, social media monitoring); competition (diversification into foods, male grooming, skincare, premium haircare; brand building; agile response); new product failure (funnel-based innovation, prototyping); private labels in modern trade and e-commerce (brand building, category partnerships).\nFinancial: interest rates (capital gearing framework, liquidity chest, board-approved investment policy); foreign currency (hedging framework for India and Bangladesh); macroeconomic downtrading (value-added mass products, cost management); cyber and data security (DR plans, ISO 27001 practices).\nOperational: commodity prices (procurement manual, no speculative buying); political instability (insurance, country selection); acquisitions (target playbook, integration and controls).\nCompliance and governance: non-compliance (IT-enabled compliance tools, awareness, monitoring); ethics violations (Code of Conduct and Marico Code of Business Ethics, vigil mechanism, mandatory certification, board oversight).\nEnvironmental: climate disruption (adaptation, resilient farming, low-carbon investment, CDP and science-based targets); energy and water scarcity (conservation, reduce-reuse-recycle, watershed programmes); plastic waste (4Rs, R&D, EPR compliance).\nSocial: talent (open, meritocratic culture); community distress (inclusive outreach, engagement); product quality and safety (regulatory compliance, supplier checks, consumer service cell, crisis framework).' },
+  'cs-05': { title: 'Infosys: mitigating water risk at Indian campuses', citation: 'As described in the ICSI module (COSO/WBCSD case example)', text: 'Infosys, with over 200,000 employees and its largest development centres in India, treats water scarcity as a significant near-term risk: shortages could halt campuses and breach client contracts.\n\nIts ERM and sustainability teams work together: sustainability does site-level assessments, ERM tracks enterprise-level risk. It assesses inherent risk, applies controls and reassesses residual risk, choosing among COSO responses (accept, avoid, pursue, reduce, share). Where water risk is high it chooses to reduce it, using root cause analysis to address access, storage or other causes. Measures include efficient fixtures and wastewater recycling, aquifer recharge through injection wells, rainwater harvesting, underground reservoirs holding at least five days’ supply (campuses can run about seven days on stored water) and smart metering. If needed, it can shift work away from an affected centre.\n\nMonitoring uses ten years of rainfall data, water tables, storage capacity, tanker availability and cost, and sources of fresh water; ERM tracks per capita water consumption as an emerging-risk metric.\n\nOutcomes: the ability to open campuses where competitors cannot operate and to maintain continuity, protecting client confidence and profitability.' },
+  'cs-06': { title: 'TD Bank: ERM in banking', citation: 'As described in the ICSI module', text: 'Toronto-Dominion Bank structures risk management around two pillars: an enterprise risk framework (how risks are identified, assessed and controlled, and which risks the bank must manage) and a risk appetite statement (how much risk it will take to meet growth goals), both overseen by the board’s risk committee. Frameworks such as ISO 31000 and COSO ERM provide general guidance for such programmes.\n\nPostscript: in October 2024 TD Bank pleaded guilty in the US to anti-money laundering failures and agreed to pay about $3 billion, with an asset cap on its US retail operations, a reminder that a well-designed framework is no substitute for effective implementation.' },
+  'cs-07': { title: 'GSK: conflicting goals and manufacturing failure', citation: 'Cidra, Puerto Rico; US settlement 2010', text: 'Early in the 2000s GSK sought to boost sales and profit while ensuring its products were safe and effective. At its plant in Cidra, Puerto Rico, it failed to follow current good manufacturing practice (CGMP), the rules for controlling manufacturing, managing risk and assuring the safety of materials and products. Problems included mix-ups and contamination risks affecting several medicines. Escalating regulatory action followed, and in 2010 a GSK subsidiary pleaded guilty and GSK paid about $750 million to settle criminal and civil claims; a whistle-blowing quality manager received a large award.\n\nLesson: ERM must ensure strategic aims (growth, cost) do not override quality and compliance; conflicts between objectives are themselves a risk.' },
+  'cs-08': { title: 'Zurich Insurance: ERM in insurance', citation: 'As described in the ICSI module', text: 'Zurich Insurance Group treats risk as inherent in insurance and aims to take calculated risks within a defined tolerance. Its ERM framework seeks to protect capital, liquidity, earnings and reputation, and is grounded in governance that specifies who accepts, manages, oversees and reports risks. Its Total Risk Profiling (TRP) process evaluates internal and external threats to strategy and the financial plan by probability and severity and helps develop and implement mitigation. Its risk tolerance is constrained by the need to keep sufficient capital to meet obligations and maintain its credit rating.' },
+  'cs-09': { title: 'Phishing attack and password compromise', citation: 'Illustrative case in the ICSI module', text: 'An employee of a regional grocery retailer received an email apparently from a colleague saying she was sharing a document. He had received documents from her before but was not expecting one, and the email was vague. Clicking the link led to a fake login page that harvested his credentials, which could have been used to spread ransomware or reach a larger partner company’s data.\n\nThe response involved resetting credentials, checking for further access, and training staff to verify unexpected requests through another channel. Phishing is social engineering: the defence is awareness, multi-factor authentication, email filtering and a culture where staff report suspicious messages quickly.' },
+  'cs-10': { title: 'Weak passwords and infrastructure monitoring', citation: 'Illustrative case in the ICSI module', text: 'An industrial thermostat manufacturer noticed unusual network activity: logs showed someone logging into networks and servers at odd hours with company credentials. There was no malware; the attacker simply used a very weak, common password. After changing it, the team remotely imaged servers to preserve forensic evidence for reporting and insurance, and found that large amounts of data had been stolen by converting it into images hidden on the company’s website, which the attacker could revisit at will.\n\nLessons: enforce strong passwords and multi-factor authentication, monitor logs for anomalies, preserve evidence, and have an incident response and insurance plan.' },
+  'cs-11': { title: 'USAA Federal Savings Bank: AML failures', citation: 'FinCEN and OCC, March 2022', text: 'The US Financial Crimes Enforcement Network and the Office of the Comptroller of the Currency imposed penalties totalling $140 million on USAA FSB for wilfully failing to implement and maintain an effective anti-money laundering programme under the Bank Secrecy Act. Deficiencies included weak internal controls; poor detection, evaluation and reporting of suspicious activity; inadequate staffing and training; reliance on unqualified contractors; poor third-party risk management; and a new monitoring system so sensitive that it generated an unmanageable number of alerts.\n\nLesson: “ignore regulatory findings at your own risk”. Fines accumulate from deferred fixes; a weak control environment attracts penalties worldwide (Asian regulators alone have imposed billions in AML fines).' },
+  'cs-12': { title: 'China Aviation Oil (Singapore): jet fuel options scandal', citation: '2004–2006', text: 'China Aviation Oil (Singapore), which by 2000 supplied about 92% of jet fuel imported for China’s civil aviation, was highly profitable as a near-monopoly. It began options trading in 2002, initially hedging with futures and swaps, but from mid-2003 sold speculative options to earn premiums, betting that oil prices would fall. When prices rose in 2004, it restructured losing positions into larger, longer ones rather than closing them, and failed to recognise and report the losses properly. Losses reached about $550 million and the company sought court protection in late 2004, the biggest scandal in Singapore since Barings (1995).\n\nCEO Chen Jiulin was convicted of offences including failing to report losses and insider trading, sentenced to over four years in prison and fined about S$335,000. Causes: speculation beyond the hedging mandate, risk limits not enforced, improper accounting, and a board and parent that did not challenge management.' },
+  'cs-13': { title: 'JPMorgan Chase: the “London Whale”', citation: '2012', text: 'JPMorgan’s Chief Investment Office (CIO) invested the bank’s excess deposits. In 2007 it built a synthetic credit portfolio (SCP) of credit default swap index positions (CDX, iTraxx) to hedge against credit stress; it earned about $1 billion in 2009. In 2011 its notional size grew from about $4 billion to $51 billion. In December 2011, told to reduce risk-weighted assets, the CIO avoided an estimated $500 million cost of unwinding by adding large offsetting positions instead, making the book bigger and more complex. Trader Bruno Iksil’s positions were so large that the market nicknamed him the “London Whale”.\n\nIn early 2012 the CIO breached risk limits repeatedly; a new value-at-risk model, adopted without proper validation and containing spreadsheet errors, halved the reported risk; and losses were understated by mismarking. Total losses reached about $6.2 billion. JPMorgan paid about $920 million in penalties to US and UK regulators in 2013 and admitted wrongdoing.\n\nLessons: limit breaches must trigger action, models need independent validation, a hedging unit must not become a profit centre, and senior management and the board must get accurate, timely information.' }
+};
+
+/* ───────────── Chapter 19 · Sustainability Audit; ESG Rating; Emerging Mandates ───────────── */
+LEARN.esg['esg-19'] = [
+  {
+    id: 'esg-19-t01', title: 'Sustainable development and business sustainability',
+    key: 'Sustainable development is “development that meets the needs of the present without compromising the ability of future generations to meet their own needs” (Brundtland, 1987); business sustainability extends this to operations that respect community, environmental, social and governance impacts, now framed in five dimensions: economic, governance, social, ethical and environmental (EGSEE).',
+    body: [
+      { type: 'p', text: 'Sustainable development gained momentum in the late 1980s. The UN’s Brundtland Report (Our Common Future, 1987) defined it as development that meets present needs without compromising future generations’ ability to meet theirs. It draws on ecological modernisation, the view that economic growth and ecological care can be combined, and recognises the interdependence of economic (profit), social (people) and environmental (planet) factors.' },
+      { type: 'p', text: 'The UN’s 2010 publication “Corporate Governance in the Wake of the Financial Crisis” described business sustainability as conducting operations so as to meet existing needs without compromising future generations, with regard to the impact on the community, including environmental, social and governance issues. It suggested that sustainability information be integrated with financial information in a single report with professional assurance, the idea behind integrated reporting.' },
+      { type: 'p', text: 'After the corporate scandals of the early 2000s and the 2007–09 crisis, frameworks widened “people, planet, profit” into five dimensions: economic, governance, social, ethical and environmental (EGSEE). A programme or activity is sustainable if it:' },
+      { type: 'list', items: [
+        'creates economic value;',
+        'increases public wealth, with mechanisms for its proper distribution;',
+        'is socially justified;',
+        'is environmentally sound;',
+        'is ethically conducted; and',
+        'conforms to all applicable laws, rules and regulations.'
+      ] },
+      { type: 'h', text: 'From reporting to audit' },
+      { type: 'p', text: 'The first voluntary environmental reports appeared in the late 1980s, published mostly by large polluters; socially sensitive businesses developed CSR reports. As reporting spread, users demanded credibility, which led to sustainability audit and assurance. Corporate sustainability can be understood as creating value for present shareholders while protecting the rights of future shareholders and stakeholders.' }
+    ]
+  },
+  {
+    id: 'esg-19-t02', title: 'Meaning and evolution of sustainability audit',
+    key: 'A sustainability audit is a comprehensive, targeted assessment of an organisation’s environmental, social and economic (triple bottom line) impacts and practices, internal and external, used to find improvements, set a strategy and goals, and assure stakeholders; it began with environmental issues and widened to human rights, labour, community and governance, shaped by UNEP, WBCSD and GRI.',
+    body: [
+      { type: 'p', text: 'A sustainability audit typically covers energy use, greenhouse gas emissions, waste, water, product sourcing, supply chains, employee relations and community engagement. Because it assesses social, environmental and economic aspects, it is also called a triple bottom line assessment. It considers tangible measures (energy use, recycling rates) and external factors (climate legislation, customer preferences), and its outcome is a sustainability strategy with goals for continual improvement, together with greater transparency and accountability to stakeholders.' },
+      { type: 'h', text: 'Evolution' },
+      { type: 'list', items: [
+        'Early audits focused on environmental issues: energy, waste, water.',
+        'Scope widened to social and economic factors: human rights, labour practices, community engagement, economic performance.',
+        'The rise of sustainability reporting and stakeholder demand for transparency made audits a way to measure and demonstrate commitment.',
+        'Data analytics and machine learning now help measure and monitor performance.',
+        'No single founder; UNEP, the World Business Council for Sustainable Development (WBCSD) and the Global Reporting Initiative (GRI) set standards and best practice. ISO 26000, SASB standards and the UN SDGs added further reference points.'
+      ] },
+      { type: 'p', text: 'Sustainability runs from strategic goals down to operations and across the value chain. ESG malpractice creates environmental, compliance, financial and reputational risk well beyond “traditional” reputational risk. Banks and insurers face supervisory expectations on climate stress testing and disclosure; asset managers must embed sustainable investment across their business.' },
+      { type: 'p', text: 'Note on terms: “audit” is often used loosely. In formal terms, an internal sustainability audit or review is a management tool, while independent assurance (limited or reasonable) is a professional engagement under standards such as ISAE 3000, ISAE 3410 (GHG statements), AA1000AS, the ICAI’s SSAE 3000 and the new ISSA 5000 (IAASB, issued November 2024).' }
+    ]
+  },
+  {
+    id: 'esg-19-t03', title: 'Framework and process of a sustainability audit',
+    key: 'A sustainability audit runs through planning and scoping, data collection and analysis, assessment and benchmarking against standards, a report with recommendations, implementation and monitoring, and communication to stakeholders; auditors assess culture, strategy documents, execution, policy alignment (such as suppliers’ human rights records) and give management and the board a scorecard.',
+    body: [
+      { type: 'p', text: 'Measuring and verifying sustainability information is harder than auditing accounts. Teams may need experts in performance auditing, environmental auditing and stakeholder engagement.' },
+      { type: 'h', text: 'Steps' },
+      { type: 'list', items: [
+        '1. Define scope and objectives: which operations, sites, value-chain stages and sustainability goals are covered; identify stakeholders and plan.',
+        '2. Gather data on environmental, social and economic impacts; review policies, procedures and practices; use existing reports, employee and stakeholder surveys and internal records.',
+        '3. Assess and evaluate performance, benchmarking against industry standards and best practice; identify gaps.',
+        '4. Prepare a clear, concise, actionable report with recommendations.',
+        '5. Implement and monitor: new policies, technologies and processes, and stakeholder engagement, with progress tracked over time.',
+        '6. Report and communicate results and the action plan to employees, customers, shareholders and the community.'
+      ] },
+      { type: 'h', text: 'What the auditor examines' },
+      { type: 'list', items: [
+        'Culture: how openly employees discuss responsibility practices and what training they have had.',
+        'The sustainability strategy and related documents: supplier contracts, regulatory filings.',
+        'Execution: results achieved, negative side-effects of CSR/ESG initiatives, and any infractions.',
+        'Alignment of policies with stated aims, for example the human rights records of suppliers.',
+        'Output: a report to management and the board with recommendations and a scorecard of performance against goals.'
+      ] },
+      { type: 'casestudy', text: 'A European manufacturer’s audit covered operations, supply chain and product life cycle, benchmarked against GRI and ISO 26000, and produced a time-bound action plan.', ref: 'cs-01' }
+    ]
+  },
+  {
+    id: 'esg-19-t04', title: 'The sustainability audit report',
+    key: 'A sustainability audit report, ideally prepared by an independent third party for credibility, contains an executive summary, background and scope, methodology, key findings on material ESG issues and compliance, recommendations, an implementation plan with goals, timelines and responsibilities, and a conclusion; it may be published to show transparency.',
+    body: [
+      { type: 'list', items: [
+        'Executive summary: purpose, key findings, main recommendations.',
+        'Background: the organisation, its sustainability goals and the audit scope.',
+        'Methodology: data sources, stakeholders consulted, tools and techniques.',
+        'Key findings: performance on energy, GHG emissions, waste, water, employee relations, community engagement and legal compliance.',
+        'Recommendations: specific actions, such as cutting energy use or strengthening employee engagement.',
+        'Implementation plan: goals, timelines and responsibilities.',
+        'Conclusion: summary and the organisation’s commitment.'
+      ] },
+      { type: 'p', text: 'Companies such as Unilever, Nike, Google and Coca-Cola carry out regular sustainability assessments and publish sustainability reports. The Olympic Games show the gap that independent assessment can expose between sustainability claims and outcomes.' },
+      { type: 'casestudy', text: 'A University of Lausanne study of 16 Olympic Games (1992–2020) found sustainability declining over time despite growing claims; Sochi 2014 and Rio 2016 scored lowest.', ref: 'cs-02' },
+      { type: 'casestudy', text: 'Beijing 2022 reused five 2008 venues, powered all venues with renewable energy and used low-carbon transport and forestry offsets to claim carbon neutrality.', ref: 'cs-03' },
+      { type: 'draft', title: 'Independent assurance statement on BRSR Core (extract)', lines: [
+        '^INDEPENDENT PRACTITIONER’S REASONABLE ASSURANCE REPORT',
+        'To the Board of Directors of {{XYZ Limited}}',
+        '~We have undertaken a reasonable assurance engagement on the Business Responsibility and Sustainability Report Core indicators (“BRSR Core”) of {{XYZ Limited}} (“the Company”) for the year ended {{31 March 2026}}, as set out in Annexure {{A}} to the BRSR forming part of the Annual Report.',
+        'Management’s responsibility',
+        '~[[Management is responsible for preparing the BRSR Core in accordance with regulation 34(2)(f) of the SEBI (LODR) Regulations, 2015 and the applicable SEBI circulars, and for designing, implementing and maintaining internal controls relevant to its preparation that are free from material misstatement.]]',
+        'Our responsibility',
+        '~[[Our responsibility is to express a reasonable assurance opinion based on the procedures performed and evidence obtained. We conducted our engagement in accordance with the Standard on Sustainability Assurance Engagements (SSAE) 3000 issued by the Institute of Chartered Accountants of India. We have complied with the independence and quality management requirements applicable to such engagements.]]',
+        'Procedures performed',
+        '~[[Our procedures included understanding the reporting process and controls, site visits to {{four}} plants selected on the basis of risk, testing source data for GHG emissions, energy, water and waste, recalculating intensity ratios, and examining evidence for the social and governance indicators.]]',
+        'Opinion',
+        '~[[In our opinion, the BRSR Core indicators for the year ended {{31 March 2026}} are prepared, in all material respects, in accordance with the reporting criteria.]]',
+        '>For {{ABC & Associates}}',
+        '>{{Partner}}',
+        '>Membership No. {{000000}}',
+        'Place: {{Mumbai}}',
+        'Date: {{20 May 2026}}'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-19-t05', title: 'Standards for sustainability audit and assurance',
+    key: 'Sustainability audits and assurance draw on reporting standards (GRI, ISO 26000, SASB/ISSB), assessment and assurance standards (AA1000, ISAE 3000/3410, ISSA 5000, India’s SSAE 3000) and regional schemes such as the EU’s Eco-Management and Audit Scheme (EMAS); a good audit identifies ESG risks and benchmarks the organisation against peers.',
+    body: [
+      { type: 'list', items: [
+        'GRI Standards: the most widely used framework for reporting impacts, with universal, sector and topic standards (GRI 1, 2, 3 were updated in 2021).',
+        'ISO 26000 (2010): guidance on social responsibility (governance, human rights, labour, environment, fair operating practices, consumers, community); guidance only, not certifiable.',
+        'AA1000 series (AccountAbility): AccountAbility Principles (inclusivity, materiality, responsiveness, impact) and the AA1000 Assurance Standard (AA1000AS v3).',
+        'Environmental management accounting, and sustainability assessment frameworks that structure the audit.',
+        'EU EMAS: a voluntary scheme for organisations to evaluate, report and improve environmental performance, with a verified environmental statement.',
+        'ISO 14001 (environmental management systems) and ISO 50001 (energy) for certification-based audits.',
+        'Assurance standards: ISAE 3000 (Revised) and ISAE 3410; ISSA 5000 General Requirements for Sustainability Assurance Engagements (IAASB, issued November 2024); in India, the ICAI’s SSAE 3000 (applicable to BRSR assurance).',
+        'Reporting baselines: ISSB’s IFRS S1 and S2 (June 2023), which consolidated SASB and the TCFD recommendations.'
+      ] },
+      { type: 'h', text: 'Why a sustainability audit matters' },
+      { type: 'list', items: [
+        'Identifies important ESG risks and benchmarks the organisation against competitors.',
+        'Finds areas for improvement, leading to cost savings, efficiency and lower environmental impact.',
+        'Measures performance systematically and tracks progress over time.',
+        'Demonstrates commitment and enhances reputation and brand image.',
+        'Fosters innovation and competitiveness by responding to changing market demands.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-19-t06', title: 'ESG and ESG criteria',
+    key: 'ESG is a framework embedded in strategy that considers how to create value for all stakeholders; environmental criteria cover natural resources, climate, energy, pollution and waste, social criteria cover people, communities, customers, data privacy, DEI, health and safety and human rights, and governance criteria cover leadership, board composition, corruption, lobbying, pay, tax and whistle-blowing.',
+    body: [
+      { type: 'p', text: 'Capital markets use ESG to evaluate organisations and anticipate future performance. Although non-financial, ESG factors create accountability for impacts such as a carbon footprint. ESG reporting helps stakeholders assess material sustainability risks and opportunities; investors may also build models assuming that good management of such risks yields higher long-term risk-adjusted returns.' },
+      { type: 'list', items: [
+        'Environmental: air and water quality, biodiversity, deforestation, energy performance, carbon footprint and GHG emissions, natural resource depletion, waste and pollution.',
+        'Social: customer satisfaction, data protection and privacy, support for underserved communities, diversity, equity and inclusion, employee engagement, health and safety, human rights (including child and forced labour), labour standards.',
+        'Governance: leadership, board composition (diversity and structure), corruption and bribery, donations and political lobbying, executive pay, tax strategy, audit committee and internal controls, whistle-blower programmes.'
+      ] },
+      { type: 'h', text: 'ESG key performance indicators' },
+      { type: 'p', text: 'ESG KPIs are trackable figures that help firms understand the impact of their operations, and help investors (including venture capital and private equity) understand the impact and risks of their portfolio companies. Typical KPIs:' },
+      { type: 'list', items: [
+        'Environmental: environmental policy and impacts, energy consumption and intensity, carbon emissions, primary energy source, share of renewable energy, water consumption and recycling, waste generated, recycled and reclaimed.',
+        'Social: monetary and non-monetary benefits, attrition, training hours per employee, health care benefits, human rights policy and grievances, prohibition of child and forced labour, gender parity, local procurement, community work hours.',
+        'Governance: board independence and diversity, separation of chair and CEO, voting results, gender pay ratio, codes of business ethics and supplier conduct, anti-money laundering and anti-bribery policies.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-19-t07', title: 'BRSR Core and assurance of ESG disclosures',
+    key: 'Regulation 34(2)(f) of LODR requires the top 1,000 listed entities to include a BRSR in the annual report, and the BRSR Core, a limited set of quantifiable KPIs, must be assured (since December 2024, “assessed or assured”) on a glide path from the top 150 in FY 2023-24 to the top 1,000 in FY 2026-27, with value chain disclosures phased in for the top 250.',
+    body: [
+      { type: 'regulation', act: 'SEBI (LODR) Regulations, 2015', sec: '34(2)(f)', name: 'Business Responsibility and Sustainability Report', text: 'For the top one thousand listed entities based on market capitalisation, the annual report shall contain a Business Responsibility and Sustainability Report on environmental, social and governance disclosures, in the format specified by the Board. Assessment or assurance of the BRSR Core shall be obtained with effect from, and in the manner, specified by the Board. BRSR Core comprises such key performance indicators as the Board specifies, and “value chain” is specified by the Board.' },
+      { type: 'p', text: 'SEBI’s February 2023 consultation paper on ESG Disclosures, Ratings and Investing proposed BRSR Core. Its ESG Advisory Committee designed it to be quantifiable and comparable, relevant to manufacturing and services in the Indian context, and expressed through intensity ratios so companies of different sizes can be compared. Assurance can be limited (cheaper, lower confidence; common globally) or reasonable (costlier, higher confidence); SEBI chose reasonable assurance for a narrow set of KPIs.' },
+      { type: 'h', text: 'BRSR Core attributes' },
+      { type: 'list', items: [
+        'Green-house gas footprint; water footprint; energy footprint.',
+        'Embracing circularity: waste management.',
+        'Enhancing employee wellbeing and safety.',
+        'Enabling gender diversity in business.',
+        'Enabling inclusive development.',
+        'Fairness in engaging with customers and suppliers.',
+        'Openness of business (concentration of purchases and sales, related party transactions).'
+      ] },
+      { type: 'h', text: 'Glide path as finally adopted (SEBI circular of 12 July 2023, as revised)' },
+      { type: 'list', items: [
+        'Reasonable assurance (now assessment or assurance) of BRSR Core: top 150 listed entities from FY 2023-24, top 250 from FY 2024-25, top 500 from FY 2025-26, top 1,000 from FY 2026-27.',
+        'Value chain ESG disclosures for the top 250: on a comply-or-explain basis from FY 2025-26, with assessment or assurance from FY 2026-27 (after the March 2025 revision, which also limited the value chain to partners making up at least 2% of purchases or sales, together covering 75%).'
+      ] },
+      { type: 'p', text: 'Note: the module reproduces the glide path proposed in the consultation paper (top 250 in FY 2023-24, and so on). The table above is what SEBI actually adopted; the December 2024 LODR amendment and the 28 March 2025 circular introduced “assessment” as an alternative to assurance and eased value chain requirements. Check the latest SEBI circulars before applying them.' },
+      { type: 'p', text: 'Globally, assurance is spreading: KPMG’s 2022 survey found 63% of the world’s 250 largest companies (G250) obtained assurance, and an IFAC study of about 1,350 companies in 15 jurisdictions found 64% obtained some assurance. Frameworks with assurance expectations include the Hong Kong ESG reporting code, the EU CSRD and ESRS, Nasdaq’s ESG Reporting Guide (2019) and the JSE Climate Disclosure Guidance (2022), which says it is better to start reporting with little assurance than not to report at all.' }
+    ]
+  },
+  {
+    id: 'esg-19-t08', title: 'SGX core ESG metrics',
+    key: 'The Singapore Exchange recommends 27 core ESG metrics as a common starting point: GHG emissions and intensity, energy, water and waste (environmental); gender and age diversity, turnover, training, fatalities (social); and board independence, women on boards and in management, anti-corruption, certifications, framework alignment and assurance (governance), each aligned to GRI, TCFD, SASB and WEF metrics.',
+    body: [
+      { type: 'list', items: [
+        'Environmental: absolute GHG emissions (total, Scope 1, Scope 2 and, if appropriate, Scope 3, in tCO2e, calculated under the GHG Protocol); emission intensity per organisation-specific metric (revenue, units, floor space, employees); total energy consumption (MWh or GJ) and energy intensity; total water consumption (ML or m³) and water intensity; total waste generated (tonnes, with composition where possible).',
+        'Social: current employees, new hires and turnover by gender and by age group (under 30, 30–50, over 50); total turnover; total number of employees; average training hours per employee overall and by gender; fatalities, injuries and high-consequence injuries, including non-employee workers whose work is controlled by the organisation.',
+        'Governance: board independence (%); women on the board (%); women in management (%); anti-corruption disclosures and training; relevant certifications (for example ISO 45001, green building, LEED); alignment with frameworks; assurance of the sustainability report (external, internal or none, with scope).'
+      ] },
+      { type: 'p', text: 'Intensity denominators must be clearly defined and disclosed so that figures can be compared. Since FY 2025, SGX issuers must also make climate disclosures based on ISSB standards (IFRS S2), with phased requirements for Scope 3 and external assurance of Scope 1 and 2 emissions.' },
+      { type: 'example', text: 'A listed hospital chain emits 48,000 tCO2e (Scope 1 and 2) with 12,000 beds; its intensity is 4 tCO2e per bed. A rival emits 30,000 tCO2e with 6,000 beds: 5 tCO2e per bed. The smaller absolute figure hides worse efficiency, which is why both SGX and BRSR Core use intensity ratios.' }
+    ]
+  },
+  {
+    id: 'esg-19-t09', title: 'ESG ratings: meaning and methodology',
+    key: 'An ESG rating or score evaluates a company, fund or security’s exposure to and management of long-term ESG risks relative to peers; providers weight criteria (industry-specific or industry-agnostic), score performance from disclosures, news, questionnaires and interviews, and combine them, so a good rating means risks are managed well compared with peers.',
+    body: [
+      { type: 'p', text: 'ESG rating providers (ERPs) collect data from company disclosures, news, third-party reports and questionnaires, and use proprietary methodologies to reduce it to a single score or rating. The final score is typically a sum-product of criteria scores and weights.' },
+      { type: 'list', items: [
+        'Industry-specific systems focus on issues material to that industry.',
+        'Industry-agnostic systems use issues relevant across sectors: climate change, DEI, human rights.',
+        'Some ratings measure risk (exposure to unmanaged ESG risk, where lower is better), others performance or disclosure quality; ratings of the same company by different providers often diverge widely.'
+      ] },
+      { type: 'h', text: 'Key takeaways' },
+      { type: 'list', items: [
+        'An ESG score evaluates performance against sustainability metrics.',
+        'Analysts evaluate disclosures, interview management and review public information.',
+        'Investors, lenders, customers and employees use scores differently, and products have evolved accordingly.',
+        'ESG ratings supplement financial analysis by capturing risks (energy efficiency, worker safety, board independence) with financial implications not visible in traditional reviews.'
+      ] },
+      { type: 'h', text: 'Regulation of ESG ratings' },
+      { type: 'list', items: [
+        'IOSCO (November 2021) recommended oversight of ESG ratings and data providers.',
+        'India: SEBI amended the Credit Rating Agencies Regulations in July 2023 to require registration of ESG Rating Providers (ERPs), with core ESG ratings based on BRSR Core, conflict-of-interest rules and disclosure of methodology.',
+        'EU: Regulation (EU) 2024/3005 on ESG rating activities applies from 2 July 2026, with ESMA authorisation and supervision.',
+        'UK: the government has legislated to bring ESG ratings providers within FCA regulation (the module mentions the FCA’s June 2022 statement on this).'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-19-t10', title: 'ESG rating providers',
+    key: 'Major providers include MSCI (AAA–CCC, industry-adjusted key issues), Morningstar Sustainalytics (ESG Risk Ratings), S&P Global (Corporate Sustainability Assessment), Bloomberg (disclosure scores), LSEG (formerly Refinitiv/Thomson Reuters), FTSE Russell, ISS ESG, Moody’s, CDP (climate, water, forests A–D) and Dun & Bradstreet; their methods and results differ.',
+    body: [
+      { type: 'list', items: [
+        'Dun & Bradstreet: business data and analytics with company-level ESG scores, sector analysis and comparison with industry averages, useful for assessing third parties and suppliers.',
+        'Morningstar Sustainalytics: ESG Risk Ratings measuring unmanaged ESG risk, across many thousands of companies; lower scores mean lower risk.',
+        'MSCI ESG Ratings: industry-relative ratings from AAA (leader) to CCC (laggard) for many thousands of equity and fixed-income issuers, aggregated to fund and portfolio level.',
+        'Bloomberg ESG Disclosure Scores: rate the extent of disclosure (not performance) across environmental (emissions, pollution, waste, renewable energy), social (supply chain, diversity, human rights, community) and governance (executive pay, shareholder rights, takeover defences, staggered boards, independent directors) topics.',
+        'LSEG ESG scores (formerly Thomson Reuters/Refinitiv): hundreds of metrics grouped into ten categories (resource use, emissions, innovation, workforce, human rights, community, product responsibility, management, shareholders, CSR strategy) and three pillars.',
+        'FTSE Russell ESG Ratings: underpin the FTSE4Good indices; assess themes such as governance, environmental, social, labour and supply chain policies.',
+        'ISS ESG (majority-owned by Deutsche Börse): company, country and fund ratings covering climate, human rights, labour, corruption and controversial weapons.',
+        'S&P Global ESG Scores: built bottom-up from its Corporate Sustainability Assessment questionnaire, with industry-specific criteria; feed the Dow Jones Sustainability Indices.',
+        'CDP: a not-for-profit disclosure system scoring companies A to D- on climate change, water security and forests.',
+        'Moody’s: ESG assessments and second-party opinions; it acquired Vigeo Eiris and Four Twenty Seven in 2019.'
+      ] },
+      { type: 'p', text: 'In India, SEBI-registered ERPs include CRISIL ESG Ratings and Analytics, ICRA ESG Ratings, CareEdge ESG Ratings and others, which rate listed companies under the 2023 framework.' }
+    ]
+  },
+  {
+    id: 'esg-19-t11', title: 'How MSCI ESG ratings work',
+    key: 'MSCI selects the key issues material to each industry from about 35 issues across ten themes, scores companies 0–10 on each based on exposure and management, weights issues by their likely impact and time horizon (with governance always included), combines them into an industry-adjusted 0–10 score and maps it to AAA–CCC.',
+    body: [
+      { type: 'list', items: [
+        'Environmental themes: climate change (carbon emissions, product carbon footprint, financing environmental impact, climate vulnerability); natural capital (water stress, biodiversity and land use, raw material sourcing); pollution and waste (toxic emissions, packaging, electronic waste); environmental opportunities (clean tech, green building, renewable energy).',
+        'Social themes: human capital (labour management, health and safety, development, supply chain labour standards); product liability (product safety and quality, chemical safety, consumer financial protection, privacy and data security, responsible investment, health and demographic risk); stakeholder opposition (controversial sourcing, community relations); social opportunities (access to communications, finance and health care, nutrition and health).',
+        'Governance themes: corporate governance (board, pay, ownership and control, accounting) and corporate behaviour (business ethics, tax transparency).'
+      ] },
+      { type: 'h', text: 'Scoring' },
+      { type: 'list', items: [
+        '1. Identify key issues by industry: packaging waste matters for soft drinks but not for IT infrastructure; governance applies to all.',
+        '2. Score each key issue 0–10 using exposure metrics and management metrics (a low score means high exposure and poor management).',
+        '3. Weight issues by impact and time horizon: issues with major impact within two years get the highest weights; those with low impact over more than five years get the lowest.',
+        '4. Combine and normalise by industry into a 0–10 score and translate it into a rating: AAA and AA leaders, A, BBB and BB average, B and CCC laggards.'
+      ] },
+      { type: 'p', text: 'Data sources include company filings (10-Ks, annual and sustainability reports, proxy statements), thousands of media sources, and government, regulatory and NGO datasets; companies can review and comment on their data.' },
+      { type: 'casestudy', text: 'Amazon held an average MSCI rating of BBB: a leader on governance and data security but a laggard on labour management and corporate behaviour.', ref: 'cs-05' }
+    ]
+  },
+  {
+    id: 'esg-19-t12', title: 'Reliability and advantages of ESG ratings',
+    key: 'ESG ratings face criticism for opaque data, divergence between providers, retrospective changes and failure to capture geopolitics and human rights (Sberbank was highly rated until the 2022 invasion of Ukraine), yet good ratings bring competitive advantage, cost savings, easier access to capital, supply-chain opportunities and better talent.',
+    body: [
+      { type: 'casestudy', text: 'Russia’s state-backed Sberbank was rated well by MSCI and Sustainalytics in December 2021, then downgraded or suspended after Russia invaded Ukraine.', ref: 'cs-04' },
+      { type: 'p', text: 'A European Corporate Governance Institute working paper found that some ESG data providers rewrote historical scores, undermining confidence. Divergence between providers is large because they define, measure and weight ESG differently. Regulation of ERPs (India 2023, EU 2024, UK) aims at transparency of methodology and management of conflicts of interest.' },
+      { type: 'h', text: 'Advantages of a good ESG profile' },
+      { type: 'list', items: [
+        'Competitive advantage: brand recognition and loyalty among ethically aware customers.',
+        'Cost reduction: tracking energy, water, waste and materials enables efficiency; fewer fines and better risk management.',
+        'Attractiveness to lenders and investors, who increasingly prefer companies with ESG programmes.',
+        'Supply chain prospects: large buyers prefer suppliers with good ESG performance, which matters most to small and mid-sized companies.',
+        'Attracting and retaining talent, especially millennials and Gen Z.',
+        'Growth and financial performance, with ESG software now lowering the cost of a programme.'
+      ] },
+      { type: 'h', text: 'Importance of ESG reporting (BSE Guidance Document on ESG Disclosures)' },
+      { type: 'list', items: [
+        'Raises corporate transparency beyond financial metrics.',
+        'Strengthens risk management by revealing emerging risks and overlooked opportunities.',
+        'Promotes stakeholder identification and engagement.',
+        'Improves communication with stakeholders and allows benchmarking against peers over time.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-19-t13', title: 'Emerging mandates in India',
+    key: 'India’s ESG reporting grew from the MCA’s 2009 voluntary CSR guidelines and the 2011 NVGs to Business Responsibility Reports (top 100 in 2012, top 500 in 2015, top 1,000 in 2019) and the BRSR (May 2021; mandatory for the top 1,000 from FY 2022-23) on the nine NGRBC principles, alongside the Companies Act (ss.134(3)(m), 135, 166(2)), LODR reg 34(3), green and ESG debt rules and ESG fund and rating regulation.',
+    body: [
+      { type: 'list', items: [
+        '2009: MCA Voluntary Guidelines on CSR; 2011: National Voluntary Guidelines on Social, Environmental and Economic Responsibilities of Business (NVGs).',
+        'Companies Act, 2013: s.134(3)(m) and Rule 8(3)(A) of the Companies (Accounts) Rules, 2014 require the board’s report to cover conservation of energy, technology absorption and foreign exchange; s.135 mandates CSR; s.166(2) requires directors to act in good faith for the benefit of members and in the best interests of the company, employees, shareholders, community and protection of the environment.',
+        'LODR regulation 34(3) and Schedule V: management discussion and analysis on opportunities, threats, risks and concerns, though without metrics.',
+        'SEBI Business Responsibility Report (BRR): top 100 listed companies (2012), top 500 (2015), top 1,000 (2019).',
+        '2019: National Guidelines on Responsible Business Conduct (NGRBC), nine principles replacing the NVGs.',
+        '10 May 2021: SEBI circular introducing the BRSR, with essential (mandatory) and leadership (voluntary) indicators under each NGRBC principle; voluntary for FY 2021-22 and mandatory for the top 1,000 from FY 2022-23.',
+        '12 July 2023: BRSR Core and assurance glide path; ESG ratings and ESG funds frameworks.'
+      ] },
+      { type: 'h', text: 'Sustainable finance' },
+      { type: 'list', items: [
+        'SEBI’s 2017 circular on green debt securities (under the 2008 debt regulations) is now replaced by the SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021 and the ESG debt securities framework (2023), covering green, social, sustainability and sustainability-linked bonds and “blue” and “yellow” bonds, with greenwashing safeguards.',
+        'The Indian Banks’ Association’s National Voluntary Guidelines for Responsible Financing (2015) ask lenders to integrate ESG into lending and risk management.',
+        'Sovereign green bonds since January 2023; RBI framework for acceptance of green deposits (2023) and draft climate disclosure rules for regulated entities (2024).'
+      ] },
+      { type: 'casestudy', text: 'Asian Paints reports on product stewardship, environment, health and safety, and community, including low-VOC paints and its Colour Academy.', ref: 'cs-06' },
+      { type: 'casestudy', text: 'HDFC Bank made sustainability a core value in 2014-15, adopted an environmental policy in 2019 and set up an ESG committee reporting to the board’s CSR committee.', ref: 'cs-08' },
+      { type: 'casestudy', text: 'Tata Motors reported an S&P Global ESG score of 64/100 for 2022, with renewable electricity targets and a supply chain sustainability platform.', ref: 'cs-09' }
+    ]
+  },
+  {
+    id: 'esg-19-t14', title: 'ESG mandates around the world',
+    key: 'ESG disclosure is becoming mandatory worldwide: the EU’s CSRD with ESRS, SFDR, the Taxonomy and the due diligence directive; ISSB-based climate rules in the UK, Australia, Singapore, Hong Kong and Japan; supply chain laws in Germany and Switzerland; while the US SEC’s 2024 climate rule was stayed and abandoned in 2025.',
+    body: [
+      { type: 'list', items: [
+        'United States: SEC 2010 climate guidance (material climate risks in filings); NYSE s.303A (code of business conduct and ethics); Department of Labor guidance on ESG in investment decisions. The SEC adopted a climate disclosure rule in March 2024 (Scope 1 and 2 for large filers, no Scope 3), stayed it in April 2024 and voted in March 2025 to stop defending it. California’s SB 253 and SB 261 (2023) require large companies doing business there to report emissions and climate risks.',
+        'European Union: Non-Financial Reporting Directive (2014) replaced by the Corporate Sustainability Reporting Directive (2022/2464) with the European Sustainability Reporting Standards (2023), including mandatory assurance; Sustainable Finance Disclosure Regulation (2021) for financial market participants; EU Taxonomy Regulation (2020); Corporate Sustainability Due Diligence Directive (2024/1760). The 2025 Omnibus package postponed and narrowed CSRD and CSDDD.',
+        'Germany: Supply Chain Due Diligence Act from 1 January 2023 (companies with 3,000+ employees; 1,000+ from 2024).',
+        'Switzerland: Code of Obligations Articles 964a–964c (non-financial reporting for large public-interest companies) and 964j–964l (due diligence on conflict minerals and child labour).',
+        'United Kingdom: TCFD-aligned disclosures for listed companies and for large private companies and LLPs; UK Sustainability Reporting Standards based on ISSB being finalised.',
+        'Netherlands: National Climate Agreement (2019) with sectoral targets.',
+        'Singapore: MAS Environmental Risk Management guidelines (2020) for banks, insurers and asset managers; SGX climate reporting.',
+        'Hong Kong: HKEX ESG reporting (since 2015, strengthened 2020); climate disclosures aligned to ISSB from 1 January 2025; SFC rules for ESG funds.',
+        'Japan: Corporate Governance Code (2018, revised 2021) and SSBJ standards (2025) aligned with ISSB.',
+        'Brazil: CVM rules on environmental disclosure; CMN Resolution 4,661/2018 asking pension funds to consider ESG; CVM adoption of ISSB standards.',
+        'China: CSRC and stock exchange rules; mandatory sustainability reporting for large listed companies on the Shanghai, Shenzhen and Beijing exchanges from 2026.',
+        'Australia: Workplace Gender Equality Act (employers with 100+ staff); ASX Corporate Governance Principles (4th edition); NGER scheme; Corporations Act directors’ reports; mandatory climate reporting under AASB S2 from 1 January 2025 for large entities.'
+      ] },
+      { type: 'p', text: 'Note: the module’s statement that the SEC would require Scope 1 and 2 reporting from 2024 described a proposal; the final rule was stayed and is not in force. The US$8.4 trillion figure for US sustainable investment assets (early 2022) is from US SIF.' }
+    ]
+  },
+  {
+    id: 'esg-19-t15', title: 'ESG: the way ahead for companies',
+    key: 'To prepare for growing mandates and guard against greenwashing, companies should appoint a chief sustainability officer with authority across functions, set aside an ESG budget with the CFO’s support, and assess partners’ sustainability across the supply chain, backed by board-level governance structures such as Nestlé’s and HDFC Bank’s.',
+    body: [
+      { type: 'list', items: [
+        'Appoint a chief sustainability executive: drives cross-functional change, overcomes resistance and may link ESG goals to bonuses.',
+        'Create an ESG budget: new roles, partners and systems need funds and CFO support; many changes save money, such as extending IT asset life.',
+        'Assess partners’ sustainability: Scope 3 and value chain disclosures require data and action from suppliers of goods, utilities and professional services.'
+      ] },
+      { type: 'p', text: 'Net-zero targets by 2050 or earlier are spreading, and regulators are separating genuine efforts from greenwashing. Companies that meet the challenge future-proof their business and earn the trust of investors, customers and employees.' },
+      { type: 'casestudy', text: 'Nestlé’s sustainability governance runs from the board through the Executive Board, an ESG and Sustainability Council and a dedicated unit, with board and external advisory committees.', ref: 'cs-07' }
+    ]
+  }
+];
+LEARN.esg['esg-19'].cases = {
+  'cs-01': { title: 'Sustainability audit of a European manufacturer', citation: 'Illustrative case in the ICSI module', text: 'A European manufacturing company engaged a sustainability consultancy for a comprehensive audit.\n\nScope: operations, supply chain and product life cycle, covering energy and resource use, waste, GHG emissions, and social and ethical responsibilities.\nInformation: data on energy, resources, waste and emissions, and on labour rights, human rights and community engagement.\nAssessment: performance was benchmarked against sustainability indicators, including the GRI Standards and ISO 26000. The company did well on energy efficiency and waste management, but needed to improve emissions reduction and community engagement.\nImprovements: reduce GHG emissions, improve community engagement and reduce hazardous materials in the supply chain.\nAction plan: specific, measurable, achievable targets with a timeline and a monitoring and reporting framework, implemented with the consultancy’s continuing support.\nReporting: results and the action plan were published in a sustainability report for employees, customers, shareholders and the community.\n\nThe audit helped the company demonstrate commitment, improve its reputation and foster innovation.' },
+  'cs-02': { title: 'Are the Olympic Games sustainable?', citation: 'Müller et al., Nature Sustainability (2021); as reported in the ICSI module', text: 'Sustainability is a contractual requirement for Olympic host cities and one of the three pillars of the IOC’s Olympic Agenda 2020 (continued in Agenda 2020+5). In 2018 a UN resolution recognised sport as an enabler of sustainable development.\n\nResearchers at the University of Lausanne assessed 16 Summer and Winter Games from Albertville 1992 to Tokyo 2020 using a model giving equal weight to ecological, social and economic dimensions, each measured by three indicators. Performance declined over time even as environmental claims grew. Sochi 2014 and Rio 2016 scored lowest: Rio displaced many residents, relied on sweeping legal exceptions, left poorly used venues and had the highest cost overruns. No Games scored highly on all or most indicators; Vancouver and London, marketed as sustainable models, scored below average, while Salt Lake City 2002 and Albertville 1992 scored highest.\n\nLesson: the rhetoric of sustainability may not match outcomes; independent measurement against a defined model reveals the gap.' },
+  'cs-03': { title: 'Sustainability at the Beijing 2022 Winter Olympics', citation: 'IOC and Beijing 2022 briefing', text: 'The IOC aims to make the Games a catalyst for sustainable development. Beijing 2022 organisers embedded “green Games” principles in planning, with carbon neutrality and environmental protection as key focus areas.\n\nMeasures included reusing five Beijing 2008 venues to minimise construction, powering all venues with renewable energy, low-carbon technologies (including CO2 refrigeration for ice venues), low-carbon transport and forestry-based carbon sequestration. New venues met water and energy efficiency, insulation and cooling standards; environmental impact assessments and conservation measures protected local species.\n\nCritics questioned the reliance on artificial snow in a water-scarce region and on offsets, showing why independent verification of such claims matters.' },
+  'cs-04': { title: 'Sberbank and the reliability of ESG ratings', citation: '2021–2022', text: 'As of December 2021, Russia’s state-backed Sberbank was rated highly by both MSCI ESG Research and Sustainalytics, scoring especially well on data security and governance compared with Western lenders. After Russia’s invasion of Ukraine in February 2022, MSCI and Sustainalytics downgraded or suspended ratings of Sberbank and other Russian state-linked companies.\n\nAt the same time, Europe loosened some climate objectives and turned back to fossil fuels to replace Russian supplies, showing environmental and social goals in conflict.\n\nThe episode prompted calls to factor geopolitics, sovereign risk and human rights into ESG ratings, and added to concerns, including retrospective rating changes found by a European Corporate Governance Institute paper, that led regulators to oversee ESG rating providers.' },
+  'cs-05': { title: 'Amazon’s MSCI ESG rating', citation: 'As reported in the ICSI module (MSCI data at the time of writing)', text: 'Amazon held an average MSCI ESG rating of BBB. It led on corporate governance and privacy and data security, was average on product carbon footprint, and lagged on labour management and corporate behaviour.\n\nThe laggard scores reflected years of reports of hazardous working conditions, efforts to block unionisation and treatment of pregnant workers, and antitrust claims: in 2021 retail booksellers filed a class action alleging Amazon and major publishers fixed e-book wholesale prices, and the District of Columbia sued alleging Amazon barred third-party sellers from offering lower prices elsewhere.\n\nSuch issues carry financial risks: staff turnover, recruitment costs, lawsuits and reputational damage. Ratings change over time; check the current rating before relying on it.' },
+  'cs-06': { title: 'Asian Paints: sustainability practices', citation: 'As reported in the company’s sustainability report', text: 'Asian Paints reports sustainability in four areas.\n\nProduct stewardship: eco-friendly and low-VOC paints, green certification of products, lower product carbon footprints and shorter cycle times that cut energy use.\nEnvironment: natural resource conservation, energy and emissions optimisation and relentless waste reduction.\nHealth and safety: industry-accredited occupational health and safety practices, aiming at zero accidents, zero occupational illness and zero property damage.\nCommunity: the Colour Academy trains new and experienced painters to raise skills and productivity; during COVID-19 the company supplied oxygen cylinders, ventilators, concentrators, sanitation and ration kits and PPE to communities near its plants.' },
+  'cs-07': { title: 'Nestlé: sustainability governance', citation: 'As reported in Nestlé’s disclosures', text: 'Nestlé’s sustainability governance has several layers.\n\nBoard of Directors: responsible for strategy and organisation, including financial and non-financial reporting and ESG disclosure rules, especially where ESG risks may affect performance.\nExecutive Board: executes the sustainability strategy and handles mandatory reporting, delegating to the ESG and Sustainability Council.\nESG and Sustainability Council: strategic leadership and implementation, including the 2050 Net Zero Roadmap.\nESG Strategy and Deployment Unit: execution, monitoring of external developments, KPIs, coordination and oversight of ESG data and disclosures.\nSustainability Committee (of the board): reviews the sustainability agenda and long-term strategy for creating shared value.\nCreating Shared Value Council: external experts advising senior management.\n\nLesson: clear allocation of responsibility from board to operations is the backbone of credible ESG reporting.' },
+  'cs-08': { title: 'HDFC Bank: ESG policy framework', citation: 'As reported in HDFC Bank’s ESG Policy Framework', text: 'HDFC Bank added sustainability as its fifth core value in FY 2014-15, alongside customer focus, operational excellence, product leadership and people. In 2019 it adopted a board-governed environmental policy to understand and manage environmental risks, impacts and opportunities.\n\nIts management-level ESG Committee, chaired by a senior management member, reports to the board’s CSR Committee on ESG strategy and targets, and works through three sub-committees: Environment (targets for emissions, energy, water and waste); Social and Governance (code of conduct, human rights, diversity, stakeholder engagement, governance policies); and Product Responsibility (environmental and social risks, including climate risk, in the portfolio and new opportunities).' },
+  'cs-09': { title: 'Tata Motors: sustainability efforts', citation: 'As reported for FY 2021-22', text: 'Tata Motors reported an S&P Global ESG score of 64/100 in 2022, an 18% improvement over the previous year.\n\nInitiatives included planting about one million saplings through customer touch-point programmes, a biodiversity and nature strategy based on nature-based solutions, a commitment to source 100% of electricity from renewables by 2030, the “AIKYAM” platform for co-creating a supply chain sustainability roadmap with suppliers, and a “Zero Incident Plan” that delivered a fatality-free year and falling injury rates.' }
+};
+
+/* ───────────── Chapter 20 · Integrated Reporting; GRI; BRSR ───────────── */
+LEARN.esg['esg-20'] = [
+  {
+    id: 'esg-20-t01', title: 'Integrated reporting and integrated thinking',
+    key: 'Integrated reporting is “a process founded on integrated thinking that results in a periodic integrated report by an organization about value creation over time”; an integrated report is a concise communication about how strategy, governance, performance and prospects, in the context of the external environment, lead to value creation in the short, medium and long term, aimed primarily at providers of financial capital.',
+    body: [
+      { type: 'p', text: 'Integrated reporting is part of an evolving corporate reporting system supported by frameworks and standards covering all capitals, regulation and assurance. It brings together material information about strategy, governance, performance and prospects in a way that reflects the commercial, social and environmental context, and shows how the organisation demonstrates stewardship and creates value now and in future.' },
+      { type: 'p', text: 'It rests on integrated thinking (systems thinking): the active consideration by an organisation of the relationships between its operating and functional units and the capitals it uses or affects. Integrated thinking improves understanding of value creation and board and management decisions; the more it is embedded in daily operations, the more naturally it shows in communications. The two are mutually reinforcing.' },
+      { type: 'h', text: 'How an integrated report differs' },
+      { type: 'list', items: [
+        'It combines conciseness, strategic focus and future orientation, connectivity of information, and the capitals and their interdependencies.',
+        'It emphasises integrated thinking within the organisation.',
+        'Its primary purpose is to explain to providers of financial capital how the organisation creates, preserves or erodes value over time, while benefiting all stakeholders interested in that ability: employees, customers, suppliers, partners, communities, legislators, regulators and policy-makers.'
+      ] },
+      { type: 'p', text: 'Historical financial statements remain essential, particularly for compliance, but say little about how value is created. Users want a forward-looking view without companies having to publish forecasts; an integrated report gives a fuller, more holistic picture. The <IR> Framework, written for private-sector, for-profit companies of any size, is also used by public-sector and not-for-profit bodies.' }
+    ]
+  },
+  {
+    id: 'esg-20-t02', title: 'Evolution of the Integrated Reporting Framework',
+    key: 'After the 2007–09 crisis exposed short-termism, a 2009 meeting convened by the Prince of Wales led to the IIRC (2010; renamed Council in 2011), a pilot of over 90 businesses, the <IR> Framework (December 2013), a revised Framework (January 2021, for periods from 1 January 2022), the IIRC–SASB merger into the Value Reporting Foundation (June 2021) and transfer to the IFRS Foundation (August 2022).',
+    body: [
+      { type: 'list', items: [
+        'Before 2007: capitalism was seen as efficient allocation of capital to deliver investor returns.',
+        '2007–09: the global financial crisis exposed dependence on short-term financial factors and neglect of interactions with nature.',
+        '2009: the Prince of Wales’s Accounting for Sustainability project convened investors, companies, accounting bodies, the UN, IFAC and GRI.',
+        '2010: the International Integrated Reporting Committee (IIRC) was formed; renamed the International Integrated Reporting Council in 2011, a coalition of regulators, investors, companies, standard setters, the accounting profession, academia and NGOs.',
+        '2011: Pilot Programme of over 90 businesses.',
+        'December 2013: the International <IR> Framework published.',
+        'November 2020 – June 2021: the IIRC and the Sustainability Accounting Standards Board (SASB) merged into the Value Reporting Foundation (VRF).',
+        'January 2021: revised <IR> Framework, applicable to reporting periods beginning on or after 1 January 2022, superseding the 2013 version.',
+        'August 2022: the VRF was consolidated into the IFRS Foundation, which now holds the <IR> Framework and SASB Standards. Its two boards are the IASB (accounting standards) and the ISSB (sustainability disclosure standards; IFRS S1 and S2 issued June 2023).'
+      ] },
+      { type: 'p', text: 'The IASB and ISSB have encouraged continued use of the <IR> Framework and are building its concepts into their work on management commentary and connected financial and sustainability information.' },
+      { type: 'h', text: 'India' },
+      { type: 'p', text: 'By a circular of 6 February 2017, SEBI advised the top 500 listed companies to adopt integrated reporting voluntarily from FY 2017-18, either in the annual report or as a separate report on the website. ICSI and ICAI have issued guidance, and several large Indian companies publish integrated reports.' }
+    ]
+  },
+  {
+    id: 'esg-20-t03', title: 'Fundamental concepts: value creation, the capitals and the business model',
+    key: 'The <IR> Framework explains value creation through six capitals (financial, manufactured, intellectual, human, social and relationship, and natural) that serve as inputs to a business model, which transforms them through business activities into outputs and outcomes that increase, decrease or transform the capitals over time.',
+    body: [
+      { type: 'list', items: [
+        'Financial capital: funds available, from financing or generated by operations.',
+        'Manufactured capital: buildings, equipment and infrastructure used in production.',
+        'Intellectual capital: intangibles such as patents, software, systems and organisational knowledge.',
+        'Human capital: people’s competencies, experience, motivation and alignment with governance and ethics.',
+        'Social and relationship capital: institutions and relationships with communities and stakeholders, shared norms, trust, brand and reputation, and the social licence to operate.',
+        'Natural capital: renewable and non-renewable environmental resources and processes, such as air, water, land, minerals, forests and biodiversity.'
+      ] },
+      { type: 'h', text: 'Key terms' },
+      { type: 'list', items: [
+        'Business model: the system of transforming inputs through business activities into outputs and outcomes that fulfils strategic purposes and creates value over the short, medium and long term.',
+        'Inputs: the capitals (resources and relationships) the organisation draws on.',
+        'Outputs: products, services, by-products and waste.',
+        'Outcomes: internal and external consequences, positive and negative, for the capitals.',
+        'Value: created for the organisation (returns to providers of financial capital) and for others (stakeholders and society); the two are interrelated.'
+      ] },
+      { type: 'example', text: 'A cement company draws on natural capital (limestone, water), manufactured capital (kilns), human capital (engineers) and financial capital. Its outputs are cement and CO2 emissions. Outcomes: profits (financial capital up), skilled jobs and community programmes (human and social capital up), but quarry land and emissions (natural capital down). An integrated report shows these trade-offs and the plan to manage them, for example alternative fuels and land restoration.' }
+    ]
+  },
+  {
+    id: 'esg-20-t04', title: 'Guiding Principles of the <IR> Framework',
+    key: 'The principles-based <IR> Framework prescribes no KPIs or measurement methods but seven Guiding Principles: strategic focus and future orientation, connectivity of information, stakeholder relationships, materiality, conciseness, reliability and completeness, and consistency and comparability, applied with judgement when they conflict.',
+    body: [
+      { type: 'p', text: 'The principles-based approach balances flexibility and prescription, recognising different circumstances while allowing enough comparability. Preparers judge which matters are material and how to disclose them, using generally accepted measurement methods where appropriate; information based on other published information must be prepared on the same basis or be easily reconcilable with it.' },
+      { type: 'list', items: [
+        'Strategic focus and future orientation: insight into strategy and how it relates to the ability to create value and to the use of and effects on the capitals.',
+        'Connectivity of information: a holistic picture of the combination, interrelatedness and dependencies between factors that affect value creation.',
+        'Stakeholder relationships: the nature and quality of relationships with key stakeholders and how their legitimate needs and interests are understood and responded to.',
+        'Materiality: matters that substantively affect the ability to create value over the short, medium and long term.',
+        'Conciseness: the report should be concise.',
+        'Reliability and completeness: all material matters, positive and negative, in a balanced way and without material error.',
+        'Consistency and comparability: presented consistently over time and in a way that allows comparison with other organisations, to the extent material.'
+      ] },
+      { type: 'p', text: 'The principles are applied individually and collectively. Judgement is needed where they pull in different directions, for example between conciseness and completeness.' }
+    ]
+  },
+  {
+    id: 'esg-20-t05', title: 'Content Elements of an integrated report',
+    key: 'An integrated report answers eight linked Content Elements, framed as questions rather than a checklist: organisational overview and external environment, governance, business model, risks and opportunities, strategy and resource allocation, performance, outlook, and basis of presentation.',
+    body: [
+      { type: 'list', items: [
+        'Organisational overview and external environment: What does the organisation do and in what circumstances does it operate?',
+        'Governance: How does the governance structure support value creation in the short, medium and long term?',
+        'Business model: What is the business model?',
+        'Risks and opportunities: Which specific risks and opportunities affect value creation, and how is the organisation dealing with them?',
+        'Strategy and resource allocation: Where does the organisation want to go and how will it get there?',
+        'Performance: To what extent has it achieved its strategic objectives for the period, and what are the outcomes in terms of effects on the capitals?',
+        'Outlook: What challenges and uncertainties is it likely to encounter, and what are the implications for its business model and future performance?',
+        'Basis of presentation: How does it decide what to include, and how are such matters quantified or evaluated?'
+      ] },
+      { type: 'p', text: 'The Content Elements are not a fixed structure or a sequence of standalone sections; the report should make the connections between them apparent. The 2021 Framework also asks for a statement from those charged with governance acknowledging their responsibility for the integrity of the integrated report, or an explanation of why there is none.' },
+      { type: 'draft', title: 'Statement of responsibility for the integrated report', lines: [
+        '^{{XYZ LIMITED}}',
+        '^STATEMENT OF RESPONSIBILITY BY THE BOARD OF DIRECTORS',
+        '~[[The Board of Directors acknowledges its responsibility for ensuring the integrity of this Integrated Report for the year ended {{31 March 2026}}. The Board has applied its collective mind to the preparation and presentation of the report and believes that it addresses all matters material to the Company’s ability to create value over the short, medium and long term.]]',
+        '~[[The report has been prepared in accordance with the International <IR> Framework (January 2021) issued by the IFRS Foundation, and is consistent with the Business Responsibility and Sustainability Report and the audited financial statements forming part of the Annual Report.]]',
+        '~[[The Board has relied on the Company’s internal controls, the review by the Audit Committee and the Risk Management Committee, and the independent assurance obtained on the BRSR Core indicators.]]',
+        '>For and on behalf of the Board of Directors',
+        '>{{Name}}',
+        '>Chairperson',
+        '>DIN: {{00000000}}',
+        'Place: {{Bengaluru}}',
+        'Date: {{12 May 2026}}'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-20-t06', title: 'Benefits and challenges of integrated reporting',
+    key: 'Integrated reporting encourages integrated thinking, clearer strategy and business model, one concise report, links between financial and non-financial performance, better risk identification and decisions, lower reputational risk and cost savings over many separate reports; challenges include conciseness, describing the business model through the capitals, data and measurement, lack of standardisation, reluctance to disclose and cost.',
+    body: [
+      { type: 'h', text: 'Benefits' },
+      { type: 'list', items: [
+        'Encourages the organisation to think in an integrated way.',
+        'Clearer articulation of strategy and the business model.',
+        'A single, accessible, clear and concise report, avoiding the dilemma of which stakeholder group’s report to prioritise and the cost of several reports.',
+        'Links non-financial performance directly to the business and shows future targets.',
+        'Brings governance and the capitals onto a common platform, improving transparency and accountability.',
+        'Lowers reputational risk, for example by showing how state-owned companies allocate resources.',
+        'Better identification of risks and opportunities, improved internal processes and decisions, and greater engagement with shareholders and stakeholders.',
+        'Enhances reputation and brand with stakeholders seeking ESG information.'
+      ] },
+      { type: 'h', text: 'Challenges' },
+      { type: 'list', items: [
+        'Moving from a traditional, lengthy financial report to a concise value-creation story.',
+        'Describing the business model in terms of the capitals is one of the hardest parts.',
+        'Conciseness versus adding regulatory or helpful information.',
+        'Less detailed information; requires expertise to understand a summarised report.',
+        'Time-consuming collection of non-financial data and costly changes to management information systems, especially for smaller companies.',
+        'Lack of standardisation, reluctance to disclose sensitive information, doubts about the importance of non-financial information, and difficulty measuring and linking sustainability performance.'
+      ] },
+      { type: 'p', text: 'The real benefits depend on the honesty, fairness and integrity embedded in the company’s values; an integrated report that is polished but unbalanced is a reputational risk in itself.' }
+    ]
+  },
+  {
+    id: 'esg-20-t07', title: 'The Global Reporting Initiative and the GRI Standards',
+    key: 'GRI, founded in 1997 in Boston by CERES and the Tellus Institute with UNEP support and now headquartered in Amsterdam, provides the global common language for reporting an organisation’s impacts on the economy, environment and people through a modular system of Universal, Sector and Topic Standards.',
+    body: [
+      { type: 'p', text: 'GRI is an independent international organisation that helps businesses and other bodies take responsibility for their impacts. It remains a collaborating centre of UNEP and works with the UN Global Compact. Its mission is to make sustainability reporting standard practice. Its scope widened over time from environmental to social, economic and governance issues: from guidelines (G1 in 2000 to G4 in 2013) to the GRI Standards (2016), revised in 2021.' },
+      { type: 'h', text: 'Three series of standards' },
+      { type: 'list', items: [
+        'Universal Standards (apply to all organisations): GRI 1 Foundation 2021, GRI 2 General Disclosures 2021 and GRI 3 Material Topics 2021, which replaced GRI 101, 102 and 103 (2016) for reports published from 1 January 2023.',
+        'Sector Standards: likely material topics for a sector; initially planned for 40 sectors, starting with the highest-impact ones. Published so far include GRI 11 Oil and Gas (2021), GRI 12 Coal (2022), GRI 13 Agriculture, Aquaculture and Fishing (2022) and GRI 14 Mining (2024). Where an applicable Sector Standard exists, its use is required.',
+        'Topic Standards: disclosures on particular topics, such as GRI 205 Anti-corruption, GRI 207 Tax, GRI 303 Water and Effluents, GRI 305 Emissions, GRI 306 Waste and GRI 403 Occupational Health and Safety. An organisation uses those for its material topics.'
+      ] },
+      { type: 'p', text: 'Note: the GRI 100 numbers are now being reused for new topic standards: GRI 101 Biodiversity 2024 (effective 2026), and GRI 102 Climate Change and GRI 103 Energy (2025, effective 2027), which replace parts of GRI 304, 305 and 302. Do not confuse them with the old universal GRI 101–103.' }
+    ]
+  },
+  {
+    id: 'esg-20-t08', title: 'GRI Universal, Sector and Topic Standards in detail',
+    key: 'GRI 1 sets out the purpose, key concepts, reporting principles (accuracy, balance, clarity, comparability, completeness, sustainability context, timeliness, verifiability) and requirements; GRI 2 covers the organisation’s profile, activities and workers, governance, strategy, policies and stakeholder engagement; GRI 3 explains how to determine and manage material topics, tested against the Sector Standards.',
+    body: [
+      { type: 'list', items: [
+        'GRI 1 Foundation 2021: purpose and key concepts (impact, material topics, due diligence, stakeholder), requirements for reporting in accordance with the Standards, and the eight reporting principles: accuracy, balance, clarity, comparability, completeness, sustainability context, timeliness and verifiability.',
+        'GRI 2 General Disclosures 2021: the organisation and its reporting practices (2-1 to 2-5); activities and workers (2-6 to 2-8); governance (2-9 to 2-21, including board composition, conflicts of interest, remuneration and the annual total compensation ratio); strategy, policies and practices (2-22 to 2-28, including policy commitments, remediation, grievance mechanisms and compliance with laws); stakeholder engagement (2-29, 2-30 collective bargaining).',
+        'GRI 3 Material Topics 2021: the process to determine material topics, the list of material topics, and management of each topic (3-1 to 3-3).'
+      ] },
+      { type: 'h', text: 'Sector Standards' },
+      { type: 'p', text: 'Each starts with an overview of the sector’s characteristics, activities and business relationships, then lists likely material topics, describing the most significant impacts and pointing to the relevant Topic Standard disclosures. It may add disclosures not found in any Topic Standard. Topics are chosen from sector evidence, international instruments and expert advice, reflecting stakeholder expectations.' },
+      { type: 'h', text: 'Environmental topics' },
+      { type: 'p', text: 'GRI reporting requires detailed tracking of materials, chemicals, emissions, water and waste across operations and supply chains. The module lists the nine categories of environmental indicators from the older GRI guidelines (materials; energy; water; biodiversity; emissions, effluents and waste; products and services; compliance; transport; overall expenditure). Under the current Standards these map to GRI 301 Materials, 302 Energy, 303 Water and Effluents, 304 Biodiversity (being replaced by GRI 101), 305 Emissions, 306 Waste and 308 Supplier Environmental Assessment; environmental compliance (formerly GRI 307) is now reported under GRI 2-27.' }
+    ]
+  },
+  {
+    id: 'esg-20-t09', title: 'The GRI reporting process',
+    key: 'An organisation identifies and assesses its actual and potential impacts, prioritises the most significant into material topics (tested against the Sector Standards), reports GRI 2 and GRI 3 disclosures and the Topic Standard disclosures for each material topic, and publishes a GRI content index; it reports “in accordance with” the Standards or, if it cannot meet all requirements, “with reference to” them.',
+    body: [
+      { type: 'list', items: [
+        'Identify and assess impacts: understand the organisation’s context (GRI 2 helps), use the Sector Standards to identify likely impacts, and assess significance (severity and likelihood) under GRI 3.',
+        'Determine material topics: group impacts into topics (such as “water and effluents” or “child labour”), prioritise, test against the applicable Sector Standard, and document the process. A Sector Standard is an aid, not a substitute, for this analysis.',
+        'Report disclosures: gather data for the Topic Standard disclosures listed for each material topic, plus GRI 2 and 3. Where a requirement cannot be met, a permitted reason for omission (not applicable, legal prohibition, confidentiality, information unavailable) must be given.',
+        'Choose the reporting basis: “in accordance with” (all material topics and requirements; recommended) or “with reference to” (selected standards or content, for example for regulatory purposes), stated in a statement of use.',
+        'Publish a GRI content index: lists standards and disclosures used, their location (page or URL), and any omissions with reasons and Sector Standard reference numbers; it makes the report traceable and credible. “In accordance” reports must notify GRI.'
+      ] },
+      { type: 'h', text: 'Five practical steps (GRI’s earlier guidance)' },
+      { type: 'list', items: [
+        '1. Prepare: vision for the report, report team, action plan, kick-off meeting.',
+        '2. Connect: identify and engage key stakeholders to set priorities and scope.',
+        '3. Define: select issues for action and reporting and decide content.',
+        '4. Monitor: record data, check processes and systems, assure quality.',
+        '5. Report: choose the channel, write, finalise and launch publicly.'
+      ] },
+      { type: 'draft', title: 'GRI content index (extract)', lines: [
+        '^GRI CONTENT INDEX',
+        'Statement of use: [[{{XYZ Limited}} has reported in accordance with the GRI Standards for the period {{1 April 2025 to 31 March 2026}}.]]',
+        'GRI 1 used: GRI 1: Foundation 2021',
+        'Applicable GRI Sector Standard: {{None}}',
+        '|GRI Standard|Disclosure|Location|Omission',
+        '|GRI 2: General Disclosures 2021|2-1 Organizational details|{{Page 4}}|—',
+        '|GRI 2: General Disclosures 2021|2-9 Governance structure and composition|{{Page 38}}|—',
+        '|GRI 3: Material Topics 2021|3-2 List of material topics|{{Page 22}}|—',
+        '|GRI 305: Emissions 2016|305-3 Other indirect (Scope 3) GHG emissions|{{Page 61}}|[[Information unavailable for categories 10–12; data systems to be in place for FY 2026-27]]',
+        '|GRI 403: Occupational Health and Safety 2018|403-9 Work-related injuries|{{Page 74}}|—'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-20-t10', title: 'Evolution of ESG reporting in India: from BRR to BRSR',
+    key: 'India moved from the MCA’s 2009 voluntary CSR guidelines and the 2011 NVGs to SEBI’s Business Responsibility Report (top 100 in 2012, top 500 under LODR from FY 2016-17, top 1,000 from 2019), the 2019 NGRBC, and the BRSR (May 2021); the BRR was largely a yes/no questionnaire, while the BRSR seeks detailed quantitative and qualitative ESG data drawing on GRI and other frameworks.',
+    body: [
+      { type: 'list', items: [
+        '2009: MCA Voluntary Guidelines on CSR.',
+        '2011: UN Human Rights Council adopted the UN Guiding Principles on Business and Human Rights, endorsed by India; MCA issued the National Voluntary Guidelines on Social, Environmental and Economic Responsibilities of Business (NVGs), nine principles based on the triple bottom line, with sections on implementation (leadership, integration, engagement, reporting) and MSMEs.',
+        'August 2012: SEBI mandated the BRR for the top 100 listed companies by market capitalisation, based on the NVGs.',
+        '2014: mandatory CSR (s.135 and CSR Rules) in force from 1 April 2014.',
+        '2015–16: BRR extended to the top 500 listed companies under LODR regulation 34(2)(f).',
+        '2017: SEBI advised voluntary integrated reporting for the top 500 from FY 2017-18.',
+        '2019: NVGs revised as the National Guidelines on Responsible Business Conduct (NGRBC); BRR extended to the top 1,000.',
+        '2019–20: MCA’s Committee on Business Responsibility Reporting recommended renaming BRR as BRSR, with formats for listed and unlisted companies and a possible Business Responsibility–Sustainability Index.',
+        'May 2021: SEBI introduced the BRSR.',
+        'July 2023: BRSR Core and assurance; value chain disclosures.'
+      ] },
+      { type: 'h', text: 'BRR versus BRSR' },
+      { type: 'list', items: [
+        'Both are built on the nine principles of the MCA guidelines.',
+        'BRR: mostly qualitative, often a yes/no questionnaire on policies, giving little meaningful data; five broad categories of information.',
+        'BRSR: detailed quantitative and qualitative data, standardised metrics and intensity ratios, comparability across companies, sectors and years; inspired by GRI and other international frameworks; essential and leadership indicators; climate and social disclosures; value chain coverage; and interoperability with other frameworks.'
+      ] }
+    ]
+  },
+  {
+    id: 'esg-20-t11', title: 'BRSR: overview and applicability',
+    key: 'By SEBI’s notification of 5 May 2021 amending LODR regulation 34(2)(f) and circular of 10 May 2021, the top 1,000 listed entities by market capitalisation (as on 31 March) must file a BRSR from FY 2022-23, replacing the BRR (voluntary BRSR in FY 2021-22); other listed entities, including SME-listed ones, may file voluntarily.',
+    body: [
+      { type: 'list', items: [
+        'Notification SEBI/LAD-NRO/GN/2021/22 (5 May 2021) amended regulation 34(2)(f).',
+        'Circular of 10 May 2021 set out the BRSR format (Annexure I) and a Guidance Note (Annexure II).',
+        'BRR discontinued after FY 2021-22; BRSR mandatory for the top 1,000 from FY 2022-23; voluntary for others.',
+        'Market capitalisation is determined as on 31 March of each financial year; an entity that falls out of the top 1,000 continues to apply the requirement under LODR regulation 3(2) (now subject to the 2024 “three consecutive years” rule).',
+        'July 2023: an updated BRSR format, BRSR Core (a subset of KPIs subject to assessment or assurance) and value chain disclosures for the top 250 on a comply-or-explain basis.'
+      ] },
+      { type: 'p', text: 'BRSR aims to give investors quantitative, standardised ESG data for decisions, to keep pace with ESG investing and climate concerns, and to help companies engage stakeholders beyond financials. Beyond the disclosure format, it promotes implementation of NGRBC principles, disclosure of policies and mechanisms, quantifiable metrics, enhanced climate and social disclosures, essential (mandatory) and leadership (voluntary) indicators, and cross-referencing for companies already reporting under international frameworks.' },
+      { type: 'regulation', act: 'SEBI (LODR) Regulations, 2015', sec: '34(2)(f)', name: 'Annual report: BRSR', text: 'For the top one thousand listed entities based on market capitalisation, a Business Responsibility and Sustainability Report on the environmental, social and governance disclosures, in the format specified by the Board, forms part of the annual report; assessment or assurance of BRSR Core is obtained as specified by the Board.' }
+    ]
+  },
+  {
+    id: 'esg-20-t12', title: 'Structure of the BRSR and the nine NGRBC principles',
+    key: 'The BRSR has three sections: A, general disclosures (entity, products, operations, employees, group companies, CSR, transparency); B, management and process disclosures (policies, governance, leadership and oversight); and C, principle-wise performance against the nine NGRBC principles, split into mandatory essential indicators and voluntary leadership indicators.',
+    body: [
+      { type: 'list', items: [
+        'Section A: name, CIN, registered office, contacts, paid-up capital, BRSR contact person, reporting boundary, operations, products, markets, turnover, employees and workers by gender and differently abled, women in the board and KMP, turnover rates, holding, subsidiary, associate and joint venture companies, CSR details, and complaints under each principle.',
+        'Section B: policies covering each principle and their approval, implementation, value chain extension, certifications, commitments, goals and performance; a director’s statement on ESG challenges, targets and achievements; the highest authority for the BRSR; committees on sustainability decisions; and independent assessment of policies.',
+        'Section C: essential indicators (mandatory), such as training, energy, emissions, water and waste, and social impact; leadership indicators (voluntary), such as life cycle assessments, biodiversity, energy break-up, Scope 3 emissions and value chain data.'
+      ] },
+      { type: 'h', text: 'The nine NGRBC principles' },
+      { type: 'list', items: [
+        'P1 Ethics, transparency and accountability: training on the principles; fines, penalties and settlements; anti-corruption policy and cases; conflicts of interest.',
+        'P2 Sustainable and safe goods and services: R&D and capex on sustainable technologies; sustainable sourcing; life cycle assessment; extended producer responsibility.',
+        'P3 Well-being of employees, including in value chains: benefits, retirement benefits, accessibility, parental leave and return rates, unions, grievance mechanisms, health and safety.',
+        'P4 Responsiveness to all stakeholders: processes to identify key stakeholder groups and engage them.',
+        'P5 Human rights: training, minimum wages, remuneration, complaints (including sexual harassment) and assessments.',
+        'P6 Environment: energy, water withdrawal and discharge, zero liquid discharge, air emissions and GHG (Scope 1 and 2, intensity), waste, environmental impact assessments, compliance.',
+        'P7 Responsible and transparent public policy advocacy: trade and industry chamber affiliations; corrective action on anti-competitive conduct.',
+        'P8 Inclusive growth and equitable development: social impact assessments, rehabilitation and resettlement, preferential procurement from MSMEs and local suppliers, CSR beneficiaries.',
+        'P9 Responsible engagement with consumers: complaints (data privacy, advertising, cyber security, unfair trade practices), recalls, cyber security and data privacy policy.'
+      ] },
+      { type: 'p', text: 'The NGRBC apply to all businesses in India, whatever their ownership, size or sector, including foreign multinationals, and guide Indian multinationals abroad. Businesses should also encourage suppliers, distributors and partners to follow them.' }
+    ]
+  },
+  {
+    id: 'esg-20-t13', title: 'BRSR key disclosures and the BRSR Core approach',
+    key: 'The BRSR seeks general disclosures (business, markets, exports, ESG investments, affiliations), environmental KPIs (energy, water, Scope 1–3 emissions, waste, EPR, LCA, biodiversity, compliance, business continuity), social KPIs (wages, retention, safety, human rights, grievances, communities, consumers, data privacy) and governance KPIs (anti-bribery actions, conflicts of interest, stakeholder engagement); BRSR Core uses quantifiable, outcome-oriented, India-relevant KPIs with intensity ratios, including PPP-adjusted ones.',
+    body: [
+      { type: 'list', items: [
+        'General: principal activities and products, markets, plants and offices, customers, exports, R&D and capex in ESG technologies, trade affiliations, material responsible business conduct issues, ESG commitments, external assessment of ESG policies.',
+        'Environmental: material impacts and risks; energy and water consumption and intensity; water withdrawal and discharge; GHG emissions (Scope 1 to 3) and reduction projects; plastics, waste and wastewater management; sustainable sourcing; EIAs; EPR; LCAs; operations in ecologically sensitive areas; compliance; business continuity and disaster management plans.',
+        'Social: median remuneration and minimum wages; return-to-work and retention; union membership; occupational safety and health; safety incidents; human rights due diligence and grievances; training; product recalls; benefits; employee complaints and protection of complainants; rehabilitation and community grievances; social impact assessments; consumer issues and labelling; sourcing from small producers and vulnerable groups; CSR beneficiaries; data privacy and cyber security policy.',
+        'Governance: anti-bribery disciplinary action involving directors and employees; conflicts of interest involving directors or KMP; stakeholder identification and engagement; anti-corruption policies.'
+      ] },
+      { type: 'h', text: 'How BRSR Core was designed' },
+      { type: 'list', items: [
+        'Quantifiable and outcome-oriented: for example, gross wages paid to females as a share of total wages, which reflects whether a company attracts and retains women.',
+        'Relevant to India and to both manufacturing and services: job creation in smaller towns, inclusive development, and openness of business (concentration of purchases and sales, related party transactions).',
+        'Comparable across sizes and jurisdictions: intensity ratios for GHG, water, energy and waste based on revenue and on physical output, with an additional ratio based on revenue adjusted for purchasing power parity (PPP) so comparisons are fairer to developing economies; country-level PPP first, sector-specific later.'
+      ] },
+      { type: 'example', text: 'An Indian textile company and a European rival both emit 100,000 tCO2e. Revenues: ₹4,000 crore (about €440 million) and €1.2 billion. Revenue intensity makes the Indian company look nearly three times worse, partly because Indian prices are lower. Using PPP-adjusted revenue (India’s rupee goes roughly three times further), the intensities are much closer, which is why BRSR Core asks for both.' }
+    ]
+  },
+  {
+    id: 'esg-20-t14', title: 'Benefits and challenges of BRSR reporting',
+    key: 'BRSR reporting improves ESG performance, gives competitive advantage, ensures compliance, strengthens stakeholder engagement, risk management, cost savings, innovation, investor confidence, reputation and long-term value; challenges include differing views of sustainability, multiple frameworks, time and data demands, lack of management understanding, uncertain financial returns and the need for assurance.',
+    body: [
+      { type: 'h', text: 'Benefits' },
+      { type: 'list', items: [
+        'Improved ESG performance through measurement and monitoring.',
+        'Competitive advantage with ESG-minded investors and customers.',
+        'Compliance with SEBI requirements and the NGRBC, avoiding penalties.',
+        'Better stakeholder engagement, trust and opportunities to collaborate.',
+        'Risk management and resilience to unexpected events.',
+        'Cost savings from energy, water and waste reductions and fewer fines.',
+        'Innovation in low-carbon and water-efficient products and services.',
+        'Investor confidence through relevant, comparable ESG data.',
+        'Reputation and long-term value creation for shareholders and society.'
+      ] },
+      { type: 'h', text: 'Challenges' },
+      { type: 'list', items: [
+        'No single definition of sustainability, so the scope can be overwhelming.',
+        'Multiple frameworks (CDP, CDSB, GRI, IIRC, SASB, and now ISSB), each with its own guidance; CDSB, IIRC and SASB have since been consolidated into the IFRS Foundation.',
+        'Time-consuming data collection, especially for smaller companies.',
+        'Lack of understanding and coordination within management; data accuracy drives credibility.',
+        'Mixed evidence of financial return on investment.'
+      ] },
+      { type: 'p', text: 'ESG reporting systems are still developing compared with financial reporting. Companies need to invest in capturing data, choosing frameworks and metrics, and obtaining the right level of assurance. With investors and ESG rating providers relying on BRSR disclosures, assurance of BRSR Core is key to credibility. The company secretary, often the BRSR nodal officer, coordinates policies, board approvals, data owners and disclosures.' }
+    ]
+  }
+];
+LEARN.esg['esg-20'].cases = {};
