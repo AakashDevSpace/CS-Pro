@@ -3867,3 +3867,791 @@ LEARN.crvi['crvi-15'].cases = {
     text: 'Tiffins Barytes Asbestos & Paints Ltd, in CIRP, held a mining lease from the Government of Karnataka. The state refused the resolution professional’s request for a deemed extension of the lease. The NCLT set aside the state’s decision, treating it as a matter arising out of the insolvency under s.60(5).\nThe Supreme Court held that the NCLT had no jurisdiction. A decision of the government or a statutory authority in the exercise of public-law powers, such as the grant or extension of a mining lease under the Mines and Minerals Act, is not a matter “arising out of” the insolvency; it can be challenged only before a High Court under Article 226. The NCLT and NCLAT cannot assume the powers of judicial review. The judgment marks the outer limit of the NCLT’s s.60(5) jurisdiction, later confirmed in Gujarat Urja (2021).'
   }
 };
+
+/* ───────────── Chapter 16 · Role, Functions and Duties of IP/IRP/RP ───────────── */
+LEARN.crvi['crvi-16'] = [
+  {
+    id: 'crvi-16-t01', title: 'The insolvency professional at the centre of the Code',
+    key: 'The Code moves control of a defaulting company from its promoters to an insolvency professional, a regulated private professional who acts as interim resolution professional (IRP) from admission, as resolution professional (RP) once the committee of creditors confirms or replaces him, and later as liquidator if the CIRP fails; he runs the business, gathers information and conducts the process, while the commercial decisions belong to the CoC and adjudication to the NCLT.',
+    body: [
+      { type: 'list', items: [
+        'The BLRC saw the IP as the linchpin of a “creditor in control” regime: a neutral manager who protects value and gives creditors reliable information.',
+        'The IP is an officer of the process, not an agent of the creditor who proposed him.',
+        'His powers come from the Code; he has no adjudicatory power — he collates and verifies claims and checks plans for compliance, but disputes go to the NCLT (Arcelor Mittal v Satish Kumar Gupta, SC 2018).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-16-t02', title: 'Becoming an insolvency professional',
+    key: 'Under the IBBI (Insolvency Professionals) Regulations, 2016 an individual qualifies by passing the Limited Insolvency Examination and completing a pre-registration educational course with an IPA, and having either ten years’ experience as a member of ICAI, ICSI, ICMAI or the Bar, or fifteen years’ managerial experience after graduation, or the IBBI’s Graduate Insolvency Programme; he must be enrolled with an IPA, registered with the IBBI, fit and proper, and hold an authorisation for assignment from his IPA to take up work.',
+    body: [
+      { type: 'list', items: [
+        'Disqualifications include minors, non-residents, undischarged insolvents, persons of unsound mind and those convicted of offences with six months or more of imprisonment within the previous five years.',
+        'The authorisation for assignment (AFA) is issued by the IPA, valid for up to five years and renewable, and requires the IP to be under 70, have no disciplinary bar and meet continuing education.',
+        'An insolvency professional entity — a company, LLP or partnership of IPs — may be recognised to provide support services, but assignments are personal to the IP.',
+        'Continuing professional education: at least 75 hours over three years (hedged: check the IPA’s current requirement).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-16-t03', title: 'Code of conduct for insolvency professionals',
+    key: 'The First Schedule to the IP Regulations requires integrity and objectivity, independence and impartiality (no conflict with the corporate debtor or creditors, disclosures of relationships), professional competence, representation of correct facts, timeliness, proper information management, confidentiality, restrictions on occupation and on taking employment with or work for the debtor and its related parties for a year after the process, and reasonable remuneration without gifts or inducements.',
+    body: [
+      { type: 'list', items: [
+        'The IP must disclose his relationships with the corporate debtor, creditors and other parties to the IPA within the time specified, and the IPA publishes them.',
+        'He must not outsource his core duties, and must take reasonable care that work done by others is supervised.',
+        'He must not accept an assignment if he or his relatives have a conflict, and must not use confidential information for personal gain.',
+        'Breach leads to inspection or investigation and orders by the IBBI’s disciplinary committee, including suspension or cancellation of registration.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-16-t04', title: 'Appointment of the IRP (s.16)',
+    key: 'The NCLT appoints the IRP on the insolvency commencement date: the person proposed by the financial creditor or corporate debtor (or by an operational creditor who chose to propose one), with his consent in Form 2; where no one is proposed, or the proposed IP faces disciplinary proceedings, the NCLT asks the IBBI to recommend a name within ten days; the IRP continues until the RP is appointed.',
+    body: [
+      { type: 'list', items: [
+        'The IBBI maintains panels of IPs for recommendation to each NCLT bench, refreshed every six months.',
+        'The IRP must make the public announcement within three days of appointment and constitute the CoC within 30 days of appointment (CIRP reg 17).',
+        'The 2019 amendment removed the earlier 30-day limit on the IRP’s term.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-16-t05', title: 'Public announcement and claims',
+    key: 'Within three days of appointment the IRP publishes the public announcement in Form A — in one English and one regional-language newspaper with wide circulation where the debtor has its registered office and principal place of business, on the debtor’s website and on the IBBI’s website — giving the debtor’s details, the insolvency commencement date, the last date for claims (14 days from the IRP’s appointment), the IRP’s details, the classes of creditors and the names of three IPs for each class to choose an authorised representative from.',
+    body: [
+      { type: 'draft', title: 'Public announcement (Form A)', lines: [
+        '^FORM A',
+        '^PUBLIC ANNOUNCEMENT',
+        '^(Under Regulation 6 of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Corporate Persons) Regulations, 2016)',
+        '^FOR THE ATTENTION OF THE CREDITORS OF {{CORPORATE DEBTOR}}',
+        '|Relevant particulars|Details',
+        '|1. Name of corporate debtor|{{corporate debtor}}',
+        '|2. Date of incorporation of corporate debtor|{{date}}',
+        '|3. Authority under which corporate debtor is incorporated / registered|Registrar of Companies, {{place}}',
+        '|4. Corporate identity number|{{cin}}',
+        '|5. Address of registered office and principal office|{{address}}',
+        '|6. Insolvency commencement date|{{date}}',
+        '|7. Estimated date of closure of insolvency resolution process|{{date}} (180 days from the insolvency commencement date)',
+        '|8. Name and registration number of the insolvency professional acting as interim resolution professional|{{name}}, IBBI/IPA-{{number}}',
+        '|9. Address and e-mail of the interim resolution professional, as registered with the Board|{{address}}; {{email}}',
+        '|10. Address and e-mail to be used for correspondence with the interim resolution professional|{{address}}; {{email}}',
+        '|11. Last date for submission of claims|{{date}}',
+        '|12. Classes of creditors, if any, under clause (b) of sub-section (6A) of section 21|[[Allottees under a real estate project]]',
+        '|13. Names of insolvency professionals identified to act as authorised representative of creditors in a class|[[(1) {{name}} (2) {{name}} (3) {{name}}]]',
+        '|14. (a) Relevant forms and (b) details of authorised representatives are available at|[[Web link: https://ibbi.gov.in/home/downloads; physical address: {{address}}]]',
+        '[[Notice is hereby given that the National Company Law Tribunal, {{bench}} Bench, has ordered the commencement of a corporate insolvency resolution process of {{corporate debtor}} on {{date}}.]]',
+        '[[The creditors of {{corporate debtor}} are hereby called upon to submit their claims with proof on or before {{date}} to the interim resolution professional at the address mentioned against entry No. 10.]]',
+        '[[Financial creditors shall submit their claims with proof by electronic means only. All other creditors may submit claims with proof in person, by post or by electronic means.]]',
+        '[[Submission of false or misleading proofs of claim shall attract penalties.]]',
+        '>{{name}}, Interim Resolution Professional',
+        'Date and place: {{date}}, {{place}}'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-16-t06', title: 'Management vests in the IRP (ss.17, 19, 20)',
+    key: 'From the IRP’s appointment the management of the corporate debtor vests in him, the board of directors or partners are suspended and their powers are exercised by him, officers and managers report to him, and banks must act on his instructions (s.17); personnel, promoters and others must cooperate and provide information, failing which the IRP may apply to the NCLT (s.19); and he must manage the operations as a going concern, with power to appoint accountants, lawyers and other professionals, enter contracts, raise interim finance and issue instructions to personnel (s.20).',
+    body: [
+      { type: 'list', items: [
+        'The IRP is responsible for complying with all laws on the debtor’s behalf — returns, filings and statutory compliance — during the CIRP (s.17(2)(e)).',
+        'Suspended directors keep their duties to cooperate, and may attend CoC meetings without voting (s.24(3)).',
+        'Contracts and licences cannot be terminated merely because of insolvency during the moratorium, which helps keep the debtor a going concern.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'Vijay Kumar Jain v Standard Chartered Bank (SC, 2019): suspended directors, entitled to attend CoC meetings, must also be given copies of the resolution plans and other documents placed before the CoC, subject to confidentiality undertakings.' }
+    ]
+  },
+  {
+    id: 'crvi-16-t07', title: 'Duties of the IRP (s.18)',
+    key: 'The IRP must collect all information on the debtor’s assets, finances and operations; receive and collate claims; constitute the committee of creditors; monitor the assets and manage operations until the RP is appointed; file information collected with an information utility; and take control and custody of every asset over which the debtor has ownership rights as shown in its balance sheet or other records — but not assets held in trust, assets of subsidiaries or Indian or foreign subsidiaries’ assets, or third-party assets in the debtor’s possession.',
+    body: [
+      { type: 'list', items: [
+        'Claims must be verified within seven days of the last date for receipt and a list of creditors published and updated (CIRP regs 12–13).',
+        'The IRP files a report certifying the constitution of the CoC with the NCLT within two days of verifying claims, and holds the first CoC meeting within seven days of that report (regs 17, 19).',
+        'Assets in the debtor’s possession under a lease or hire-purchase (for example vehicles financed by a lender who retains title) are not the debtor’s assets for s.18 (BMW India Financial Services v SK Wheels, NCLAT 2021).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-16-t08', title: 'Appointment and replacement of the RP (ss.22, 27)',
+    key: 'At its first meeting the CoC, by a vote of at least 66% of voting share, either confirms the IRP as RP or replaces him with another IP who has given consent, and the NCLT confirms the appointment if the IBBI raises no objection; later in the CIRP the CoC may, by the same 66% vote, replace the RP at any time, and the NCLT forwards the name to the IBBI for confirmation.',
+    body: [
+      { type: 'list', items: [
+        'Where an operational creditor initiated the CIRP and no IRP was proposed, the IBBI-recommended IRP may be replaced by the CoC.',
+        'The outgoing RP must hand over records, and his fees are paid for the period served.',
+        'Replacement thresholds were 75% before the 2018 amendment.',
+        'An RP replaced for misconduct may face IBBI action; the NCLT does not examine the CoC’s reasons for replacing an RP (commercial wisdom).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-16-t09', title: 'Duties of the RP (s.25)',
+    key: 'The RP must preserve and protect the debtor’s assets and continue its business, including by taking custody of assets, representing the debtor with third parties and in proceedings, raising interim finance with CoC approval, appointing professionals, maintaining an updated list of claims, convening and attending CoC meetings, preparing the information memorandum, inviting resolution plans through an invitation for expressions of interest, presenting compliant plans to the CoC, and filing avoidance applications.',
+    body: [
+      { type: 'list', items: [
+        'Avoidance applications for preferential, undervalued, extortionate and fraudulent transactions (ss.43–51, 66) must be filed by the 135th day from the insolvency commencement date, with the RP forming an opinion by the 75th day and determining by the 115th day (CIRP reg 35A).',
+        'The information memorandum (s.29, reg 36) covers assets and liabilities, latest financial statements, audited accounts, lists of creditors, material litigation, related parties and other information needed to bid; it is shared with applicants under confidentiality undertakings.',
+        'Since 2022, the RP must also examine whether a merger, demerger or sale of assets would give better value, and may place plans for parts of the business (reg 36B(6A)).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-16-t10', title: 'Actions needing CoC approval (s.28)',
+    key: 'During the CIRP the RP cannot, without prior approval of at least 66% of the CoC’s voting share, raise interim finance above a limit set by the CoC, create a security interest, change the capital structure, record share transfers, change management or the auditors, make related-party transactions, amend the constitutional documents, delegate authority, make changes in the ordinary course beyond limits, or transfer rights and debts except in the ordinary course; acts done without approval are void, and the CoC may report the RP to the IBBI.',
+    body: [
+      { type: 'list', items: [
+        'Matters requiring CoC approval are listed in s.28(1)(a)–(m); the threshold was 75% until 2018.',
+        'The RP must also obtain CoC approval for his expenses (reg 33) and the CIRP costs.',
+        'Routine operations — paying suppliers, salaries, statutory dues during the CIRP — do not need case-by-case approval.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-16-t11', title: 'Authorised representative of a class of creditors',
+    key: 'Where financial debt is owed to a class of creditors — such as homebuyers or deposit holders — exceeding the prescribed number, the IRP offers in the public announcement a choice of three IPs, each creditor in the class indicates its choice in its claim form, and the IP chosen by the largest number is appointed by the NCLT as the class’s authorised representative, who attends CoC meetings and votes for the class as its members instruct (s.21(6A), s.25A, CIRP reg 16A).',
+    body: [
+      { type: 'list', items: [
+        'The authorised representative circulates the agenda to the class, seeks their votes during a voting window of at least 12 hours, and votes on their behalf in proportion to the instructions received (s.25A(3A), added 2020, which also makes the class’s vote bind the whole class if a majority of those voting decide).',
+        'He receives a fee fixed by regulation per meeting, scaled to the size of the class, paid as part of the CIRP costs.',
+        'He cannot vote on a matter on which no instructions were received from a member, who is treated as abstaining.'
+      ] },
+      { type: 'caselaw', ref: 'cs-02', text: 'Manish Kumar v Union of India (SC, 2021): the 2020 amendments, including the minimum threshold for allottee applications and the voting arrangements for classes through authorised representatives, were upheld.' }
+    ]
+  },
+  {
+    id: 'crvi-16-t12', title: 'Fees of the IRP and RP',
+    key: 'The applicant fixes the IRP’s fees, and the CoC fixes the RP’s fees and the CIRP costs, which are paid in priority as insolvency resolution process costs (s.5(13)); fees must be reasonable and reflect work, risk and value, and since 2022 the CIRP Regulations add a minimum fixed fee scaled to the amount of admitted claims and a performance-linked fee for timely resolution and higher realisation.',
+    body: [
+      { type: 'list', items: [
+        'Until the CoC is constituted, the IRP’s expenses are borne by the applicant and later reimbursed as CIRP costs (reg 33).',
+        'Fees cannot be a percentage of the recovery by the RP himself unless the regulations provide; the IBBI has issued circulars on reasonable fees and disclosures to IPAs.',
+        'If the CoC fails to fix or pay fees, the NCLT may decide them.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-16-t13', title: 'Case law on the role of the RP',
+    key: 'Courts have consistently held that the RP is a facilitator with no adjudicating power: he verifies and collates claims and checks plans for statutory compliance but cannot reject claims on merits or decide eligibility disputes himself; he must act fairly toward all stakeholders, share information with the CoC and suspended directors, and stays personally accountable to the IBBI for professional misconduct.',
+    body: [
+      { type: 'list', items: [
+        'Arcelor Mittal India v Satish Kumar Gupta (SC, 2018): the RP examines whether a plan complies with s.30(2) and may seek the NCLT’s directions, but the decision on s.29A eligibility rests with the CoC and NCLT.',
+        'Anil Goel v LML (NCLAT): the RP acts in the interest of all stakeholders and must follow the CoC’s commercial decisions, not substitute his own.',
+        'The IBBI has suspended IPs for failing to take custody of assets, for conflicts of interest and for excessive fees.'
+      ] },
+      { type: 'caselaw', ref: 'cs-03', text: 'Committee of Creditors of Essar Steel v Satish Kumar Gupta (SC, 2019): the RP has no adjudicatory role; the CoC, not the RP or NCLT, decides the commercial merits of resolution plans, but its decision must consider the interests of all stakeholders, including operational creditors.' }
+    ]
+  }
+];
+LEARN.crvi['crvi-16'].cases = {
+  'cs-01': {
+    title: 'Vijay Kumar Jain v Standard Chartered Bank',
+    citation: '(2019) 20 SCC 455 (SC, 31 January 2019)',
+    text: 'In the CIRP of Ruchi Soya, a suspended director asked for copies of the resolution plans placed before the CoC so that he could take part in its meetings meaningfully. The RP refused on grounds of confidentiality, and the NCLAT upheld the refusal.\nThe Supreme Court held that s.24(3) gives members of the suspended board the right to notice of, and to attend, CoC meetings, and that this right would be empty if they could not see the documents to be discussed, including resolution plans. Directors are also stakeholders: they may have to answer for avoidance transactions, and personal guarantors among them have an interest in the plan. The RP must therefore give them the plans, subject to a confidentiality undertaking. The suspended directors have no vote, but their participation helps the CoC take an informed decision.'
+  },
+  'cs-02': {
+    title: 'Manish Kumar v Union of India',
+    citation: '(2021) 5 SCC 1 (SC, 19 January 2021)',
+    text: 'Homebuyers challenged the IBC (Amendment) Act, 2020, which required an application by allottees of a real-estate project to be made jointly by at least 100 allottees or 10% of the total, whichever is less, and applied this even to pending applications.\nThe Supreme Court upheld the amendment. Parliament could reasonably fear that individual homebuyers, numbering in thousands, would trigger CIRPs that harm the project and the other homebuyers, and a threshold ensures that a meaningful body of allottees supports the process. Applying it to pending cases was not arbitrary, since the purpose was to protect the project as a whole. The Court also upheld s.32A, which protects a new owner and the corporate debtor from liability for offences committed before the CIRP.'
+  },
+  'cs-03': {
+    title: 'Committee of Creditors of Essar Steel India Ltd v Satish Kumar Gupta',
+    citation: '(2020) 8 SCC 531 (SC, 15 November 2019)',
+    text: 'ArcelorMittal’s resolution plan of about ₹42,000 crore for Essar Steel was approved by the CoC, which proposed to distribute the money mainly to secured financial creditors. The NCLAT modified the distribution, putting operational and financial creditors on a broadly equal footing.\nThe Supreme Court restored the CoC’s distribution. It held that the CoC’s commercial wisdom in approving a plan and deciding how to distribute among creditors is paramount; the NCLT and NCLAT can only examine whether the plan complies with s.30(2) and whether the CoC has considered the interests of all stakeholders, including operational creditors, who must receive at least what they would get in liquidation. Secured and unsecured creditors may be treated differently according to their security and priority. The RP is not an adjudicator. The Court also struck down the word “mandatorily” in the 330-day limit, allowing extensions in exceptional cases, and held that a successful plan extinguishes claims not included in it.'
+  }
+};
+
+/* ───────────── Chapter 17 · Resolution Strategies ───────────── */
+LEARN.crvi['crvi-17'] = [
+  {
+    id: 'crvi-17-t01', title: 'The menu of resolution measures',
+    key: 'A resolution plan may use any lawful measure to rescue the corporate debtor as a going concern — CIRP regulation 37 lists transfer or sale of all or part of the assets, retaining or selling assets subject to security, restructuring by merger, amalgamation or demerger, substantial acquisition of shares, cancellation or delisting of shares, satisfaction or modification of security interests, curing defaults, reducing amounts payable, extending maturities, amending constitutional documents, issuing securities for cash or for claims, change of portfolio, and obtaining necessary approvals.',
+    body: [
+      { type: 'list', items: [
+        'Resolution is broader than recovery: the aim is to maximise the value of the business and keep it running, balancing all stakeholders.',
+        'Strategies fall into three groups: debt restructuring (what is owed and when), equity restructuring (who owns and controls), and asset or business restructuring (what the company does and holds).',
+        'Section 30(2) sets the floor: costs paid first, operational and dissenting financial creditors paid at least their liquidation entitlements, management and implementation provided for, and no breach of law.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-17-t02', title: 'Debt restructuring',
+    key: 'Debt restructuring changes the terms of the debtor’s liabilities so they match what the business can pay: reducing principal (haircuts) or interest, waiving penal charges, extending tenor and moratoria on repayment, converting debt into equity or quasi-equity (optionally convertible debentures, preference shares), refinancing with new lenders, and swapping debt for assets — with the plan binding dissenting creditors once approved.',
+    body: [
+      { type: 'example', text: 'A debtor owes ₹1,000 crore to lenders and can sustainably service ₹450 crore. A plan offers ₹300 crore upfront, ₹150 crore of new 10-year debentures and 26% equity for ₹550 crore of debt converted. Creditors recover ₹450 crore in cash and paper plus an equity stake worth more if the turnaround succeeds, against an estimated ₹220 crore in liquidation.' },
+      { type: 'list', items: [
+        'Outside the IBC, banks restructure under the RBI Prudential Framework for Resolution of Stressed Assets (7 June 2019) with an inter-creditor agreement, a 30-day review period and a 180-day resolution period, with additional provisions if a plan is not implemented in time.',
+        'The RBI’s older schemes — CDR, SDR, S4A, 5/25 — were withdrawn on 12 February 2018.',
+        'Tax: losses survive the change in shareholding under an approved plan (s.79 relaxation), and MAT relief applies to companies under CIRP (s.115JB); whether a haircut is taxable income of the debtor turns on the nature of the loan, so check current law.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-17-t03', title: 'Equity restructuring',
+    key: 'Equity restructuring changes ownership and control: reduction or cancellation of existing share capital (often wiping out the old promoters), fresh issue of shares to the resolution applicant, conversion of creditors’ debt into equity, consolidation of shares, and delisting — and because a plan approved under s.31 binds the company and its members, these steps do not need the separate shareholder approvals, offers or pricing rules that would normally apply.',
+    body: [
+      { type: 'list', items: [
+        'Under s.30(2)(f) read with the Explanation to s.30(2), approval of shareholders under the Companies Act or other law is deemed given for actions in an approved plan.',
+        'SEBI SAST reg 10(1)(da): acquisitions under an NCLT-approved resolution plan are exempt from the open offer.',
+        'ICDR: preferential issues under a resolution plan are exempt from the pricing and most other chapter V conditions (reg 159(1)(c)); since 2022, a listed debtor emerging from CIRP must have at least 5% public shareholding and reach 25% in three years, with the new investor’s shares locked in.',
+        'Delisting Regulations reg 3(3): delisting under a resolution plan is exempt from the normal process if the plan provides an exit price for public shareholders at least equal to what promoters get (2018 amendment).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-17-t04', title: 'Change of control through acquisition',
+    key: 'The most common resolution in large Indian cases has been acquisition of the corporate debtor by a new owner — a strategic buyer, a financial investor or an asset reconstruction company — who pays creditors a negotiated amount, brings fresh capital, and takes control with the old promoters removed (s.29A largely bars defaulting promoters from bidding).',
+    body: [
+      { type: 'list', items: [
+        'Examples: Tata Steel–Bhushan Steel (about ₹35,200 crore, 2018), ArcelorMittal–Essar Steel (about ₹42,000 crore, 2019), JSW–Bhushan Power & Steel (about ₹19,350 crore; the Supreme Court in May 2025 ordered its liquidation for non-compliance, then on review in 2025 allowed the plan to stand — check the current status).',
+        'Combinations arising from resolution plans need CCI approval before the CoC approves the plan where thresholds are crossed (proviso to s.31(4), as held in Independent Sugar Corp v Girish Sriram Juneja, SC 2025).',
+        'Section 32A protects the corporate debtor and its new owner from liability for offences committed before the CIRP, if the new owner is not a related party or abettor.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'Edelweiss ARC v Synergies Dooray Automotive (NCLAT, 2019 [module citation; hedged]): an approved resolution plan may provide for the debtor to merge with another company, and accumulated losses may then be carried forward by the merged entity subject to tax law.' }
+    ]
+  },
+  {
+    id: 'crvi-17-t05', title: 'Merger, demerger and sale within a plan',
+    key: 'A resolution plan may itself provide for the corporate debtor’s amalgamation with the resolution applicant or another company, a demerger of a business into a new company, or the sale of one or more undertakings, and the NCLT’s approval under s.31 makes these effective without a separate scheme under ss.230–232 of the Companies Act.',
+    body: [
+      { type: 'list', items: [
+        'Since 2022, CIRP reg 36B allows the RP to invite plans for the debtor as a whole or for one or more of its businesses, and reg 37 recognises sale of part of the business.',
+        'Tax neutrality: amalgamation under a plan must still meet s.2(1B) and s.72A conditions for losses; s.79 relaxations apply to change in shareholding under an approved plan.',
+        'Stamp duty on transfers under a plan depends on state law; several states treat the NCLT order as an instrument.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-17-t06', title: 'Business and operational restructuring',
+    key: 'Lasting resolution often needs the business itself to change: selling non-core or loss-making divisions, closing unviable plants, renegotiating supply and customer contracts, cutting costs and headcount within labour law, upgrading technology, and bringing in new management — and the plan must show how it will be implemented and supervised (reg 38(2)–(3)).',
+    body: [
+      { type: 'list', items: [
+        'A plan must set out its term, implementation schedule, management and control of the debtor during implementation, adequacy of funds, and how it addresses the cause of default (reg 38).',
+        'Monitoring committees, usually including the RP and creditor representatives, oversee implementation.',
+        'Promoters cannot simply return: s.29A excludes defaulters with NPA accounts over a year old unless they clear overdue amounts, and related parties of ineligible persons.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-17-t07', title: 'Sale as a going concern in liquidation',
+    key: 'If the CIRP fails, value can still be saved in liquidation: the liquidator may sell the corporate debtor as a going concern (all assets, liabilities, employees and licences together, so the company survives with a new owner), or sell the business of the debtor as a going concern (the undertaking without the corporate shell), under reg 32(e)–(f) of the Liquidation Process Regulations, normally by auction.',
+    body: [
+      { type: 'list', items: [
+        'The CoC may recommend during the CIRP that the liquidator first explore a going-concern sale (reg 39C CIRP Regs), identifying the assets and liabilities to be sold.',
+        'A buyer of the corporate debtor as a going concern takes it free of past claims in the manner the NCLT orders; the company is then not dissolved but continues (Liquidation reg 45(3)).',
+        'The liquidator has 90 days from the liquidation order for such a sale before moving to piecemeal sale, extendable by the NCLT (hedged — timelines have been amended).',
+        'The buyer must not be ineligible under s.29A (proviso to s.35(1)(f)).'
+      ] },
+      { type: 'caselaw', ref: 'cs-02', text: 'Alchemist ARC v Moser Baer India (NCLAT, 2019 [module citation; hedged]): the liquidator should consider selling the company as a going concern before breaking up its assets, since this generally fetches more and preserves employment.' }
+    ]
+  },
+  {
+    id: 'crvi-17-t08', title: 'Compromise or arrangement during liquidation',
+    key: 'The Supreme Court and NCLAT accepted that a scheme of compromise or arrangement under s.230 of the Companies Act could be proposed for a company in liquidation under the IBC, and the Liquidation Regulations (reg 2B) allowed it within 90 days of the liquidation order, with persons ineligible under s.29A barred from proposing it; the IBBI has since moved to limit this route — check the current regulations.',
+    body: [
+      { type: 'list', items: [
+        'A s.230 scheme needs approval of three-fourths in value of each class of creditors and members and the NCLT’s sanction.',
+        'Arun Kumar Jagatramka v Jindal Steel and Power (SC, 2021): a promoter ineligible under s.29A cannot propose a s.230 scheme for a company in liquidation, because the bar extends to all stages.',
+        'The time spent on a scheme counts toward the liquidation timeline.'
+      ] },
+      { type: 'caselaw', ref: 'cs-03', text: 'Y. Shivram Prasad v S. Dhanapal (NCLAT, 2019): during liquidation, the liquidator should try a compromise or arrangement under s.230 and, failing that, sale as a going concern, before resorting to piecemeal sale.' }
+    ]
+  },
+  {
+    id: 'crvi-17-t09', title: 'Choosing a strategy',
+    key: 'The right strategy depends on whether the problem is financial (too much debt on a sound business — fix the balance sheet), operational (a sound market position run badly — change management and operations) or terminal (no viable business — sell assets efficiently), and on what creditors, buyers and regulators will accept; a CS advising the RP or a bidder must map each step to the approvals, tax and stamp-duty consequences and the s.30(2) tests.',
+    body: [
+      { type: 'list', items: [
+        'Questions to ask: Is there a buyer for the whole? Are licences and contracts transferable? What do operational creditors receive versus liquidation value? Are there avoidance recoveries to assign to creditors?',
+        'Hybrid plans are common: part cash upfront, part deferred, part equity, with sale of non-core assets.',
+        'Plans that are vague on funding or implementation are rejected or fail after approval; the CoC weighs feasibility and viability, not only price.'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-17'].cases = {
+  'cs-01': {
+    title: 'Edelweiss Asset Reconstruction Co Ltd v Synergies Dooray Automotive Ltd',
+    citation: 'NCLAT, Company Appeal (AT) (Insolvency) Nos. 169 & 172 of 2017 (2019)',
+    text: 'Synergies Dooray Automotive was in CIRP. The approved resolution plan was submitted by Synergies Castings, a related company, and provided for the debtor to amalgamate with the resolution applicant. Edelweiss, an assignee financial creditor holding a large share of debt, challenged the plan, arguing it unduly favoured a related party and that the merger allowed the applicant to use the debtor’s large accumulated losses for tax.\nThe NCLAT upheld the plan. A resolution plan may provide for merger or amalgamation (as reg 37 contemplates), and the use of tax losses is a matter for the tax authorities, not a ground to reject the plan. The CoC’s commercial decision, taken by the required majority, was respected. (Section 29A, which would now bar many related-party applicants, was being introduced at the time; the case is cited for the merger point.)'
+  },
+  'cs-02': {
+    title: 'Alchemist Asset Reconstruction Co Ltd v Moser Baer India Ltd',
+    citation: 'NCLT New Delhi / NCLAT, 2019 (as cited in the module)',
+    text: 'Moser Baer, a maker of optical storage media, went into liquidation after its CIRP failed. Questions arose about how the liquidator should realise its assets, including whether secured creditors who had relinquished their security should share proceeds with workmen, and how sales should be conducted.\nThe tribunals emphasised that liquidation under the IBC is meant to maximise value: the liquidator should first consider selling the corporate debtor or its business as a going concern, which preserves value and jobs, and only then sell assets piecemeal. Distribution must follow s.53. The case is cited in the module for the going-concern sale principle that the IBBI later wrote into the Liquidation Regulations.'
+  },
+  'cs-03': {
+    title: 'Y. Shivram Prasad v S. Dhanapal',
+    citation: 'NCLAT, Company Appeal (AT) (Insolvency) No. 224 of 2018 (27 February 2019)',
+    text: 'The CIRP of Kumar Prasad Rudra Pratap Ltd failed and the NCLT ordered liquidation. The promoters wanted to propose a scheme of compromise or arrangement.\nRelying on the Supreme Court’s order in Meghal Homes v Shree Niwas Girni (2007) on schemes for companies in liquidation under the Companies Act, the NCLAT held that during liquidation under the IBC the liquidator should first try to revive the company through a compromise or arrangement under s.230, and if that failed, sell it as a going concern; only as a last resort should assets be sold piecemeal and the company dissolved. It directed the liquidator to follow this sequence.\nThe IBBI then added reg 2B to the Liquidation Regulations, allowing a scheme within 90 days. The Supreme Court in Arun Kumar Jagatramka (2021) later held that persons ineligible under s.29A cannot propose such schemes.'
+  }
+};
+
+/* ───────────── Chapter 18 · Convening and Conduct of Meetings of Committee of Creditors ───────────── */
+LEARN.crvi['crvi-18'] = [
+  {
+    id: 'crvi-18-t01', title: 'The committee of creditors',
+    key: 'The committee of creditors (CoC), constituted by the IRP after collating claims (s.21), consists of all financial creditors of the corporate debtor other than its related parties, each voting in proportion to its admitted financial debt; it takes the key commercial decisions of the CIRP — appointing or replacing the RP, approving major actions, and approving or rejecting resolution plans — because, as the BLRC put it, only creditors in default are able to judge whether a business is viable.',
+    body: [
+      { type: 'list', items: [
+        'If there are no financial creditors (or all are related parties), the CoC consists of the 18 largest operational creditors by value (or all of them, if fewer), one representative elected by the workmen and one elected by the employees (CIRP reg 16).',
+        'Related-party financial creditors are excluded, except regulated financial entities that became related parties only by converting debt into equity under a restructuring (proviso to s.21(2)).',
+        'The CoC is a creature of statute with only the powers the Code gives it (Numetal v Satish Kumar Gupta, NCLAT 2018 [module citation]).',
+        'Operational creditors with aggregate dues of at least 10% of debt, through a representative, may attend meetings without voting (s.24(3)(c)).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-18-t02', title: 'Who attends CoC meetings',
+    key: 'Notice of every CoC meeting must go to the members of the CoC (and authorised representatives of classes), the members of the suspended board or partners, and operational creditors or their representative if their aggregate dues are at least 10% of the debt; only financial creditors (and authorised representatives) vote, while the others may attend and speak without a vote (s.24).',
+    body: [
+      { type: 'list', items: [
+        'Each creditor may be represented by an authorised representative or by proxy (s.24(5)–(6)); voting rights follow its share of financial debt.',
+        'The RP chairs the meeting, unless the CoC decides otherwise (reg 24(1)).',
+        'Meetings may be held by video conference or other audio-visual means, and the RP must ensure participants can be identified and recorded (reg 20, 24).',
+        'Suspended directors must receive the agenda papers and plans, under confidentiality (Vijay Kumar Jain, SC 2019).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-18-t03', title: 'Calling a meeting and notice',
+    key: 'The RP convenes CoC meetings as he considers necessary and must convene one when members representing at least 33% of voting rights ask (reg 18); the notice — at least five days, reducible by the CoC to not less than 24 hours (48 hours if there is an authorised representative) — must state the date, time and venue, the video-conference option, the agenda with copies of documents, and that participants may attend and vote by electronic means (regs 19–21).',
+    body: [
+      { type: 'draft', title: 'Notice of meeting of the committee of creditors', lines: [
+        '^{{CORPORATE DEBTOR}} (under corporate insolvency resolution process)',
+        '^NOTICE OF THE {{NUMBER}} MEETING OF THE COMMITTEE OF CREDITORS',
+        '>Date: {{date}}',
+        'To: All members of the committee of creditors; authorised representative of {{class}}; members of the suspended board of directors; representative of operational creditors',
+        '[[Notice is hereby given under section 24 of the Insolvency and Bankruptcy Code, 2016 and regulation 19 of the IBBI (Insolvency Resolution Process for Corporate Persons) Regulations, 2016 that the {{number}} meeting of the committee of creditors of {{corporate debtor}} will be held on {{date}} at {{time}} at {{venue}}, with facility to attend by video conference.]]',
+        '|Item|Agenda',
+        '|1|[[To take note of the minutes of the previous meeting held on {{date}}]]',
+        '|2|[[To approve the insolvency resolution process costs incurred up to {{date}}]]',
+        '|3|[[To consider and vote on extension of the CIRP period by 90 days under section 12(2)]]',
+        '|4|[[To consider the resolution plans received and the evaluation matrix]]',
+        '[[Video-conference link: {{link}}. Participants are requested to confirm attendance by e-mail to {{email}} at least 24 hours before the meeting.]]',
+        '[[Members who are not present may vote on items 2 to 4 by electronic means during the voting window from {{date and time}} to {{date and time}}, which will be announced with the minutes.]]',
+        '[[The agenda papers and documents are attached. Participants are reminded that they are bound by confidentiality undertakings.]]',
+        '>{{name}}, Resolution Professional, IBBI Reg. No. {{number}}',
+        '>For {{corporate debtor}}'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-18-t04', title: 'Quorum, conduct and minutes',
+    key: 'A CoC meeting is quorate when members representing at least 33% of voting rights are present in person or by video conference (the CoC may set a higher quorum); if not quorate, it stands adjourned to the same time and place next day; the RP conducts the meeting, records proceedings and circulates the minutes by electronic means within 48 hours, seeking electronic votes from members absent from the meeting (regs 22, 24).',
+    body: [
+      { type: 'list', items: [
+        'If quorum is not present at the adjourned meeting, the members present constitute quorum.',
+        'At the start the RP takes a roll call of participants, confirms that they can hear and see the proceedings and announces the agenda.',
+        'The electronic voting window is kept open for at least 24 hours (hedged: check current reg 26), and votes are counted by voting share.',
+        'All discussions and decisions must be minuted; minutes are signed by the RP and form part of the record placed before the NCLT.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-18-t05', title: 'Voting thresholds',
+    key: 'Ordinary decisions of the CoC need at least 51% of voting share of financial creditors (s.21(8)); decisions to appoint or replace the RP, extend the CIRP, approve a resolution plan and approve s.28 actions need 66%; withdrawal of the CIRP needs 90% (s.12A); and a decision to liquidate before a plan is approved needs 66% (s.33(2)).',
+    body: [
+      { type: 'example', text: 'A CoC has six members with voting shares of 30%, 20%, 15%, 15%, 12% and 8%. A resolution plan gets votes from the 30%, 20%, 12% and 8% members: 70% — approved (≥66%). If the 8% member had abstained, 62% — not approved. For withdrawal of the CIRP the same 70% would fail, since 90% is needed.' },
+      { type: 'list', items: [
+        'Thresholds were 75% for most key decisions until the June 2018 amendment lowered them to 66%, and routine decisions to 51%.',
+        'Votes of absent members cast electronically within the window count; abstention counts as not voting in favour.',
+        'Dissenting financial creditors are protected by s.30(2)(b): they must receive at least their liquidation value under s.53, paid in priority to assenting creditors.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-18-t06', title: 'Authorised representatives at CoC meetings',
+    key: 'For classes such as homebuyers or deposit holders, the authorised representative circulates the agenda to the class, seeks preliminary views (a window of at least 12 hours, opening at least 24 hours after the request), attends the meeting, then circulates the minutes and announces a voting window of at least 12 hours (opened at least 24 hours later) for the class’s voting instructions, and votes for the class as instructed (reg 16A, s.25A).',
+    body: [
+      { type: 'list', items: [
+        'Preliminary views are not voting instructions.',
+        'Since 2020, if a majority of the class members who vote instruct him one way, he votes the whole class’s share that way (s.25A(3A)), so a few active members do not leave the class split.',
+        'The authorised representative must keep records of instructions and must not act on his own views.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-18-t07', title: 'Replacing the RP',
+    key: 'The CoC may at its first meeting replace the IRP and at any later meeting replace the RP by a resolution passed by at least 66% of voting share, proposing another IP with his written consent; the NCLT forwards the name to the IBBI for confirmation and, on confirmation, appoints him (ss.22, 27).',
+    body: [
+      { type: 'list', items: [
+        'No reasons need be given; replacement is a commercial decision of the CoC (but the IBBI may examine any misconduct separately).',
+        'The outgoing RP must cooperate in the handover and is paid for work done.',
+        'If the IBBI does not confirm within ten days, the NCLT may direct the IRP to continue until a new RP is confirmed.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-18-t08', title: 'Extension of the CIRP period',
+    key: 'If the CIRP cannot be completed within 180 days, the RP files an application with the NCLT for extension of up to 90 days if the CoC, by at least 66% of voting share, so resolves; the NCLT may grant it once if satisfied the case justifies it, and the overall period should not exceed 330 days including litigation, though the NCLT may exclude periods lost to stays and other causes outside the parties’ control (s.12, reg 40).',
+    body: [
+      { type: 'list', items: [
+        'The application must be filed before the 180 days expire, with the CoC resolution and reasons.',
+        'In Essar Steel (SC, 2019) the Supreme Court allowed extension beyond 330 days where delay is attributable to the tribunal or litigation and only a short period remains.',
+        'Model timeline (reg 40A): public announcement T+3, claims T+14, CoC constitution T+30, first meeting T+37, information memorandum T+54, expression of interest T+75, resolution plans T+105, plan to NCLT T+165.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-18-t09', title: 'Approving a resolution plan',
+    key: 'The RP places before the CoC all plans that comply with s.30(2); the CoC evaluates them on the evaluation matrix, may negotiate and ask for revisions, and approves one by at least 66% of voting share, after considering feasibility, viability, the manner of distribution (taking into account priority and the value of security interests) and the interests of all stakeholders; it may approve plans for parts of the business and may vote on multiple plans together, with the plan getting the most votes above 66% winning (reg 39).',
+    body: [
+      { type: 'list', items: [
+        'Since 2021 the CoC must record reasons for approving or rejecting a plan.',
+        'Section 30(4): the CoC considers feasibility and viability and the manner of distribution, including the order of priority under s.53(1) and the value of security interests.',
+        'Plans must provide for payment to operational and dissenting financial creditors of not less than liquidation value (or the s.53 amount if higher), paid in priority.',
+        'The RP then files the approved plan with the NCLT with a compliance certificate in Form H.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-18-t10', title: 'Commercial wisdom of the CoC',
+    key: 'The Supreme Court has repeatedly held that the CoC’s commercial wisdom — its decision to approve or reject a plan, the amount offered and how it is distributed — is not open to judicial review on merits; the NCLT may only check compliance with s.30(2) and that the CoC considered the interests of all stakeholders, and can send a plan back to the CoC but cannot rewrite it.',
+    body: [
+      { type: 'list', items: [
+        'Maharashtra Seamless v Padmanabhan Venkatesh (SC, 2020): a plan offering less than liquidation value can still be approved; the Code contains no such requirement for financial creditors.',
+        'Kalpraj Dharamshi v Kotak Investment Advisors (SC, 2021): the NCLT and NCLAT cannot substitute their view for the CoC’s on a plan approved by the required majority, even if procedural irregularities occurred in accepting a late plan.',
+        'Jaypee Kensington Boulevard Apartments Welfare Association v NBCC (SC, 2021): dissenting financial creditors are paid in cash, not given assets or land, in the amount of their liquidation entitlement.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'K. Sashidhar v Indian Overseas Bank (SC, 2019): when the CoC rejects a plan by failing to reach the required majority, the NCLT cannot examine the reasons for dissent; the commercial wisdom of dissenting creditors is non-justiciable and liquidation follows.' }
+    ]
+  },
+  {
+    id: 'crvi-18-t11', title: 'Duties and limits of the CoC',
+    key: 'The CoC is not a free agent: it must act in good faith and for the purpose of the Code — resolution and value maximisation — considering the interests of all stakeholders, including operational creditors and the corporate debtor itself; it must not decide on related-party dealings in a way that benefits insiders, and its decisions on matters like extension, costs and RP fees must be reasoned.',
+    body: [
+      { type: 'list', items: [
+        'Members owe no fiduciary duty to each other, but must follow the Code’s process and confidentiality.',
+        'The IBBI has issued guidelines on CoC conduct (2023), urging members to send senior, empowered representatives, decide promptly and record reasons — these are advisory.',
+        'A CoC cannot approve a plan that pays dissenting creditors less than the statutory minimum, or that ignores statutory dues entirely (MCGM v Abhilash Lal, SC 2019: approvals under other statutes must still be obtained for transfer of public property).'
+      ] },
+      { type: 'caselaw', ref: 'cs-02', text: 'Phoenix ARC v Spade Financial (SC, 2021): creditors that are related parties in substance, or that shed that status only to enter the CoC, are excluded so that the committee is driven by external creditors.' }
+    ]
+  }
+];
+LEARN.crvi['crvi-18'].cases = {
+  'cs-01': {
+    title: 'K. Sashidhar v Indian Overseas Bank',
+    citation: '(2019) 12 SCC 150 (SC, 5 February 2019)',
+    text: 'In the CIRPs of Kamineni Steel & Power and Innoventive Industries, resolution plans failed to get the then-required 75% of the CoC’s voting share because some banks voted against or abstained. The NCLT ordered liquidation; in one case the NCLAT disagreed and the matters reached the Supreme Court.\nThe Court held that the Code gives primacy to the commercial wisdom of the financial creditors as a collective body. The NCLT’s jurisdiction under s.31 is limited to checking whether the approved plan complies with s.30(2); there is no provision for it to examine the reasons of creditors who dissented, nor for the NCLAT to do so on appeal under s.61. If the plan is not approved by the required majority, the consequence is liquidation under s.33. The financial creditors take the decision after due diligence, and their assessment of viability is not subject to judicial review on merits.\nThe case is the foundation of the “commercial wisdom” doctrine, built on in Essar Steel (2019) and later cases.'
+  },
+  'cs-02': {
+    title: 'Phoenix ARC Pvt Ltd v Spade Financial Services Ltd',
+    citation: '(2021) 3 SCC 475 (SC, 1 February 2021)',
+    text: 'In the CIRP of AAA Landmark, Spade Financial and AAA Landmark Ltd claimed to be financial creditors entitled to sit on the CoC. Evidence showed they were closely connected with the corporate debtor’s promoters and that the transactions underlying their claims were collusive; they had ceased to be related parties shortly before the CIRP.\nThe Supreme Court held that collusive transactions dressed up as loans are not financial debt. It also held that the purpose of excluding related parties from the CoC under the first proviso to s.21(2) is to ensure that the CIRP is driven by external creditors and not sabotaged by insiders; a creditor that ceased to be a related party only to enter the CoC and influence the process can still be excluded. The case limits who can take the CoC’s commercial decisions.'
+  }
+};
+
+/* ───────────── Chapter 19 · Preparation & Approval of Resolution Plan ───────────── */
+LEARN.crvi['crvi-19'] = [
+  {
+    id: 'crvi-19-t01', title: 'Resolution plan and resolution applicant',
+    key: 'A resolution plan (s.5(26)) is a plan proposed by a resolution applicant for insolvency resolution of the corporate debtor as a going concern, and may include restructuring by merger, amalgamation or demerger; a resolution applicant (s.5(25)) is any person who, alone or jointly, submits a plan in response to the RP’s invitation — subject to the eligibility criteria set by the RP with the CoC’s approval and the absolute bars in s.29A.',
+    body: [
+      { type: 'list', items: [
+        'The BLRC envisaged an open market for plans: anyone may bid, the CoC chooses, and the NCLT confirms legality.',
+        'Plans may cover the whole debtor or, since 2022, one or more of its businesses or assets, with the CoC able to accept combinations.',
+        'A plan binds the corporate debtor, its employees, members, creditors (including governments and statutory authorities), guarantors and other stakeholders once approved (s.31(1)).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-19-t02', title: 'Persons ineligible under s.29A',
+    key: 'Section 29A bars any person who, alone or with persons acting in concert, is an undischarged insolvent; a wilful defaulter; holds an account classified as NPA for over a year (unless it pays all overdue amounts with interest before submitting the plan); has been convicted of an offence punishable with two years or more (under Twelfth Schedule laws) within two years of release; is a disqualified director; is barred by SEBI from securities markets; was a promoter or in management of a company with preferential, undervalued, extortionate or fraudulent transactions; executed an unenforced guarantee for a debtor in CIRP or liquidation; is subject to similar disabilities abroad; or is a connected person of any of these.',
+    body: [
+      { type: 'list', items: [
+        'Connected persons include promoters and managers of the applicant, its holding, subsidiary and associate companies and related parties.',
+        'The NPA bar (clause (c)) does not apply to financial entities that are not related parties, nor to applicants holding the NPA account because of an earlier resolution plan, for three years from that plan.',
+        'MSMEs: clauses (c) and (h) do not apply to resolution applicants for corporate debtors registered as MSMEs (s.240A), so promoters may bid for their own small companies.',
+        'Section 29A was inserted by ordinance on 23 November 2017 to keep defaulting promoters from buying back their companies at a discount.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'ArcelorMittal India v Satish Kumar Gupta (SC, 2018): eligibility under s.29A is tested on the date of submission of the plan, the corporate veil may be lifted to see who is really behind the applicant, and ArcelorMittal and Numetal had to clear the overdue dues of companies they were connected with before they could bid for Essar Steel.' }
+    ]
+  },
+  {
+    id: 'crvi-19-t03', title: 'Invitation for expressions of interest (Form G)',
+    key: 'The RP, with the CoC’s approval of eligibility criteria, publishes an invitation for expressions of interest in Form G not later than the 60th day from the insolvency commencement date — in one English and one regional newspaper, on the debtor’s and IBBI’s websites and elsewhere as decided — allowing at least 15 days for EoIs; he then issues a provisional list of eligible prospective resolution applicants within ten days of the last date, takes objections for five days, and issues the final list within ten days after that (reg 36A).',
+    body: [
+      { type: 'list', items: [
+        'Eligibility criteria consider complexity and scale of operations, and may set minimum net worth, experience or financial capacity; they must not be arbitrary or designed to favour a bidder.',
+        'Prospective applicants submit undertakings that they are eligible under s.29A and that they will maintain confidentiality of the information memorandum.',
+        'The RP conducts due diligence on applicants’ eligibility and may seek further information.',
+        'An applicant may be disqualified if information it furnished is false (reg 36A(13)).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-19-t04', title: 'Request for resolution plans and the evaluation matrix',
+    key: 'The RP issues the information memorandum, the evaluation matrix and the request for resolution plans (RFRP) to every prospective applicant on the provisional list within five days of its issue, allowing at least 30 days to submit plans (reg 36B); the evaluation matrix — approved by the CoC — sets out the parameters and their weights for scoring plans, such as upfront cash, total value, net present value of payments, equity infusion, feasibility, timeline and treatment of stakeholders.',
+    body: [
+      { type: 'example', text: 'An evaluation matrix gives 50 marks to NPV of payments to creditors, 20 to upfront cash, 15 to equity infusion and 15 to the business plan. Plan A: NPV ₹900 crore (50), upfront ₹300 crore (14), equity ₹200 crore (15), business plan (10) = 89. Plan B: NPV ₹850 crore (47), upfront ₹600 crore (20), equity ₹100 crore (8), business plan (13) = 88. A scores higher, though the CoC may still negotiate with both before voting.' },
+      { type: 'list', items: [
+        'The RFRP sets out the format, the performance security to be furnished on approval, and any other conditions; the RP may modify the RFRP or matrix only once, with CoC approval, giving at least 15 days for revised plans.',
+        'The CoC may run a challenge mechanism to improve offers (since 2022, reg 39(1A)), giving applicants a chance to better their bids, but must treat applicants fairly.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-19-t05', title: 'Mandatory contents of a plan (s.30(2), reg 38)',
+    key: 'A resolution plan must provide for payment of CIRP costs in priority; payment to operational creditors of at least the higher of their liquidation entitlement under s.53 and what they would get if the plan’s value were distributed under s.53(1); payment to dissenting financial creditors of at least their liquidation entitlement; the management of the debtor after approval; implementation and supervision; and compliance with law — and per reg 38, a statement on how it deals with the interests of all stakeholders, its term and implementation schedule, adequate funds, and the means to address the cause of default.',
+    body: [
+      { type: 'list', items: [
+        'Payments to operational creditors and dissenting financial creditors must be made in priority to assenting financial creditors.',
+        'Plans must include a statement of the applicant’s and related parties’ past failed plan implementations, if any.',
+        'A plan must include performance security to be provided on approval, which is forfeited if the applicant fails to implement (reg 36B(4A)).',
+        'Plans must say whether any regulatory approvals are needed and obtain them within one year of NCLT approval (s.31(4)), with CCI approval needed before CoC approval where applicable.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-19-t06', title: 'Valuation and fair value in plan approval',
+    key: 'Two registered valuers appointed by the RP (by the 47th day) estimate the fair value and liquidation value of the corporate debtor, which the RP shares with CoC members after receiving plans (under confidentiality); these figures are benchmarks for the CoC, which may approve a plan below liquidation value, and they set the floor for operational and dissenting creditors (regs 27, 35).',
+    body: [
+      { type: 'list', items: [
+        'Fair value: estimated realisable value on the insolvency commencement date if sold between willing buyer and seller at arm’s length after proper marketing; liquidation value: estimated realisable value if liquidated on that date.',
+        'If the two estimates differ significantly, a third valuer may be appointed and the average of the two closest taken.',
+        'Valuations are not shared with resolution applicants, to avoid anchoring bids.',
+        'Maharashtra Seamless (SC, 2020): no rule requires plans to match liquidation value; the CoC’s acceptance of a lower bid is commercial wisdom.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-19-t07', title: 'Approval by the CoC and the NCLT (ss.30–31)',
+    key: 'The RP presents compliant plans to the CoC, which approves one by at least 66% of voting share after considering feasibility, viability and the manner of distribution; the RP files it with the NCLT with a compliance certificate in Form H, and the NCLT approves it by order if it meets s.30(2) and has effective implementation provisions, or rejects it, in which case it may order liquidation (s.31); the plan binds all stakeholders, and the moratorium ends.',
+    body: [
+      { type: 'list', items: [
+        'The NCLT cannot modify a plan, only approve or reject (or remit to the CoC for reconsideration on compliance issues).',
+        'On approval, the RP hands over records to the monitoring committee or the applicant and sends the order to the IBBI.',
+        'Approval by the NCLT may be conditional on obtaining sectoral regulatory approvals within a year.'
+      ] },
+      { type: 'caselaw', ref: 'cs-02', text: 'Ebix Singapore v CoC of Educomp Solutions (SC, 2021): a successful resolution applicant cannot withdraw or modify its plan after the CoC has approved it and it is pending before the NCLT; the Code has no provision for it and allowing it would undermine the process.' }
+    ]
+  },
+  {
+    id: 'crvi-19-t08', title: 'Clean slate and the binding effect',
+    key: 'Once the NCLT approves a plan, all claims not included in it stand extinguished and no one can pursue them against the corporate debtor — including claims of the central and state governments and statutory authorities for the period before approval — so the resolution applicant takes over on a clean slate; this was clarified by the 2019 amendment to s.31(1) and confirmed in Ghanashyam Mishra and Sons v Edelweiss ARC (SC, 2021).',
+    body: [
+      { type: 'list', items: [
+        'Proceedings for past dues, including tax demands for the pre-CIRP period, cannot continue against the debtor after approval.',
+        'Personal guarantors are not discharged by the approval of the debtor’s plan (Lalit Kumar Jain, SC 2021).',
+        'Section 32A (2020): the debtor is not liable for offences committed before the CIRP, and its property is protected from attachment, once the plan results in a change of control to a person who is not a related party or abettor — but individual wrongdoers remain liable.'
+      ] },
+      { type: 'caselaw', ref: 'cs-03', text: 'Committee of Creditors of Essar Steel v Satish Kumar Gupta (SC, 2019): a successful resolution applicant cannot be faced with undecided claims after the plan is accepted; all claims must be submitted and decided during the CIRP so the buyer knows exactly what it is paying for.' }
+    ]
+  },
+  {
+    id: 'crvi-19-t09', title: 'Appeals against approval (s.61)',
+    key: 'An appeal against an order approving a plan lies to the NCLAT within 30 days (extendable by 15 days) only on limited grounds: the plan contravenes law, there was material irregularity by the RP during the CIRP, operational creditors’ debts were not provided for as required, CIRP costs were not provided for in priority, or the plan does not comply with any other criteria specified by the IBBI (s.61(3)); a further appeal on a question of law lies to the Supreme Court within 45 days (s.62).',
+    body: [
+      { type: 'list', items: [
+        'Limitation runs from the date the order is pronounced, and certified copy delays may be excluded only in limited circumstances (V. Nagarajan v SKS Ispat, SC 2021).',
+        'Appeals cannot challenge the CoC’s commercial wisdom on the amount or distribution.',
+        'Implementation does not automatically stop on appeal; stays are discretionary.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-19-t10', title: 'Implementation and failure',
+    key: 'After approval the applicant implements the plan, usually under a monitoring committee; if the debtor contravenes an approved plan, any person whose interests are prejudiced may apply to the NCLT for a liquidation order (s.33(3)), and the applicant who fails to implement forfeits its performance security and faces penalties (s.74(3): imprisonment up to five years and fine of ₹1 lakh to ₹1 crore for knowing contravention).',
+    body: [
+      { type: 'list', items: [
+        'Under s.11 a corporate debtor that violated a plan approved in the last twelve months cannot itself start a new CIRP.',
+        'Example of failure: JSW–Bhushan Power & Steel, where the Supreme Court in May 2025 held the implementation flawed and ordered liquidation, before recalling that judgment on review later in 2025 — check the current position.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-19-t11', title: 'Key judgments on resolution plans',
+    key: 'The leading cases define the edges of the plan process: plans must maximise value and balance stakeholders, not merely recover debt (Binani Industries, NCLAT 2018); late or revised bids may be considered if the CoC wants, but the process must be fair (Kalpraj Dharamshi, SC 2021); and a plan that keeps assets out of the debtor’s hands or treats similar creditors unequally without reason can be rejected.',
+    body: [
+      { type: 'list', items: [
+        'Binani Industries v Bank of Baroda (NCLAT, 2018): a plan that discriminates between similarly placed financial and operational creditors in favour of the applicant’s associates is not a resolution plan; UltraTech’s higher plan was approved.',
+        'Tata Steel v Liberty House (NCLAT, 2018 [module citation]): a bidder that submitted its plan after the deadline had no right to have it considered; the CoC’s process prevails.',
+        'Brilliant Alloys v S. Rajagopal (SC, 2018): the reg 30A rule barring withdrawal after the EoI is directory; the 90% CoC approval governs.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-19-t12', title: 'Draft: Form G invitation for expression of interest',
+    key: 'Form G is the public invitation that starts the bidding: it states the debtor’s details, its business and installed capacity, the location and value of key assets, number of employees, where the eligibility criteria and further details are available, the last date for EoIs, the dates for the provisional and final lists and for plans, and the RP’s contact details.',
+    body: [
+      { type: 'draft', title: 'Invitation for expression of interest (Form G)', lines: [
+        '^FORM G',
+        '^INVITATION FOR EXPRESSION OF INTEREST',
+        '^(Under sub-regulation (1) of regulation 36A of the IBBI (Insolvency Resolution Process for Corporate Persons) Regulations, 2016)',
+        '|Relevant particulars|Details',
+        '|1. Name of the corporate debtor with PAN and CIN|{{corporate debtor}}; PAN {{pan}}; CIN {{cin}}',
+        '|2. Address of the registered office|{{address}}',
+        '|3. URL of website|{{url}}',
+        '|4. Details of place where majority of fixed assets are located|[[Plant at {{place}}, {{state}}]]',
+        '|5. Installed capacity of main products or services|[[{{capacity}} tonnes per annum of {{product}}]]',
+        '|6. Quantity and value of main products or services sold in last financial year|[[{{quantity}}; ₹{{amount}} crore]]',
+        '|7. Number of employees or workmen|[[{{number}}]]',
+        '|8. Further details including last available financial statements and lists of creditors are available at|[[{{url or email}}]]',
+        '|9. Eligibility for resolution applicants under section 25(2)(h) of the Code is available at|[[{{url}}; minimum tangible net worth ₹{{amount}} crore]]',
+        '|10. Last date for receipt of expression of interest|{{date}}',
+        '|11. Date of issue of provisional list of prospective resolution applicants|{{date}}',
+        '|12. Last date for submission of objections to provisional list|{{date}}',
+        '|13. Date of issue of final list of prospective resolution applicants|{{date}}',
+        '|14. Date of issue of information memorandum, evaluation matrix and request for resolution plans|{{date}}',
+        '|15. Last date for submission of resolution plans|{{date}}',
+        '|16. Process e-mail ID to submit expression of interest|{{email}}',
+        '>{{name}}, Resolution Professional, IBBI Reg. No. {{number}}',
+        'Date and place: {{date}}, {{place}}'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-19'].cases = {
+  'cs-01': {
+    title: 'ArcelorMittal India Pvt Ltd v Satish Kumar Gupta',
+    citation: '(2019) 2 SCC 1 (SC, 4 October 2018)',
+    text: 'In the CIRP of Essar Steel, ArcelorMittal and Numetal (a consortium including a trust linked to the Ruia family, Essar’s promoters) submitted resolution plans. Both were challenged as ineligible under s.29A: Numetal because of its link to the promoters, and ArcelorMittal because it had been a promoter of Uttam Galva, an NPA account, and held shares in KSS Petron, another NPA.\nThe Supreme Court held that s.29A must be read to keep out persons who caused the default or are connected with such persons, and that the corporate veil may be lifted to see who is really in control of an applicant. The relevant time for testing eligibility is when the plan is submitted, and “acting jointly or in concert” is to be given its natural meaning. Both applicants were ineligible as they stood, but the Court gave them a chance to become eligible by paying the overdue amounts of the NPA companies they were connected with within two weeks. ArcelorMittal paid about ₹7,000 crore and its plan was later approved. The Court also held that the RP is not an adjudicator: he can only examine plans for compliance and place them before the CoC.'
+  },
+  'cs-02': {
+    title: 'Ebix Singapore Pvt Ltd v Committee of Creditors of Educomp Solutions Ltd',
+    citation: '(2022) 2 SCC 401 (SC, 13 September 2021)',
+    text: 'Ebix Singapore’s resolution plan for Educomp Solutions was approved by the CoC and filed with the NCLT for approval. While approval was pending, Ebix sought to withdraw, citing delays and the CBI’s investigation into Educomp’s affairs, which it said changed the basis of its offer. Similar withdrawal attempts were made in the Kundan Care and Seroco cases.\nThe Supreme Court held that the Code and regulations do not allow a successful resolution applicant to withdraw or modify its plan after the CoC has approved it. A plan approved by the CoC is not a mere contract that the applicant can rescind under contract law; the CIRP is a creature of statute, and allowing withdrawals would introduce uncertainty, undermine the time-bound process and harm creditors who relied on the plan. Applicants must build appropriate conditions into their plans if they want protection from contingencies.'
+  },
+  'cs-03': {
+    title: 'Committee of Creditors of Essar Steel India Ltd v Satish Kumar Gupta',
+    citation: '(2020) 8 SCC 531 (SC, 15 November 2019)',
+    text: 'ArcelorMittal’s plan of about ₹42,000 crore for Essar Steel was approved by the CoC, which proposed to give most of the money to secured financial creditors. The NCLAT modified the distribution to treat financial and operational creditors broadly equally and allowed undecided claims to be pursued later.\nThe Supreme Court set aside the NCLAT’s changes. It held that the CoC’s commercial wisdom on the plan and its distribution is paramount, subject only to compliance with s.30(2) and consideration of all stakeholders; secured and unsecured creditors may be treated differently. It also held that a successful resolution applicant cannot be suddenly faced with undecided claims after the plan is approved — all claims must be submitted and decided during the CIRP, and those not in the plan are extinguished. The word “mandatorily” in the 330-day limit was struck down. The judgment laid the basis for the “clean slate” principle confirmed in Ghanashyam Mishra (2021).'
+  }
+};
+
+/* ───────────── Chapter 20 · Pre-Packaged Insolvency Resolution Process ───────────── */
+LEARN.crvi['crvi-20'] = [
+  {
+    id: 'crvi-20-t01', title: 'What a pre-pack is',
+    key: 'A pre-packaged insolvency resolution process (PPIRP) is a hybrid of informal workout and formal insolvency: the debtor and its unrelated financial creditors agree on a resolution plan before going to the NCLT, and the formal process then approves it quickly with the protection of a moratorium and binding effect — introduced in India for MSMEs by the IBC (Amendment) Act, 2021 (Chapter III-A, ss.54A–54P, from 4 April 2021).',
+    body: [
+      { type: 'list', items: [
+        'Benefits: speed and lower cost, less disruption to the business, preservation of value and jobs, and debtor-in-possession management that keeps the promoter engaged, with creditors in control of the plan.',
+        'Pre-packs grew in the UK (sale of the business agreed before administration) and the US (pre-packaged Chapter 11, plan voted on before filing).',
+        'The Sub-Committee of the Insolvency Law Committee (2020) recommended a pre-pack for MSMEs after COVID-19, when s.10A had suspended CIRP filings.',
+        'Use has been very limited: only a handful of PPIRPs have been admitted since 2021 (the first was GCCL Infrastructure & Projects, NCLT Ahmedabad, 2021).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-20-t02', title: 'Who can use a pre-pack (s.54A)',
+    key: 'A PPIRP may be started only by a corporate debtor classified as a micro, small or medium enterprise under the MSMED Act, 2006 that has committed a default of at least ₹10 lakh, has not undergone a PPIRP or completed a CIRP in the preceding three years, is not in a CIRP, has no liquidation order against it, and whose promoters are eligible to be resolution applicants under s.29A (as modified for MSMEs by s.240A).',
+    body: [
+      { type: 'list', items: [
+        'Minimum default: ₹10 lakh (notification of 9 April 2021); the Code allows up to ₹1 crore.',
+        'Unlike a CIRP, a pre-pack can only be initiated by the debtor, never by creditors.',
+        'The debtor must still be able to show that its default is real; a pre-pack cannot be used without default.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-20-t03', title: 'Approvals needed before filing',
+    key: 'Before applying, the corporate debtor needs: financial creditors who are not related parties, holding at least 66% in value of financial debt due to such creditors, to propose the resolution professional and approve the filing; a declaration by a majority of directors (or partners) that the debtor will file within 90 days, that the process is not to defraud anyone, and naming the proposed RP; and a special resolution of members (or resolution of at least three-fourths of partners) approving the filing.',
+    body: [
+      { type: 'list', items: [
+        'If there are no unrelated financial creditors, the operational creditors’ approval is sought in the manner specified.',
+        'The proposed RP’s consent in Form P1 and a report confirming that the debtor meets the eligibility conditions and that the base resolution plan conforms to the Code (reg 4, 2021 Regulations).',
+        'Before seeking approval, the debtor gives the financial creditors the base resolution plan and other information they need.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-20-t04', title: 'Application and admission (s.54C)',
+    key: 'The corporate debtor applies to the NCLT in Form 1 (under the Pre-packaged Regulations) with the declaration, the special resolution, the financial creditors’ approval, the RP’s consent, the base resolution plan and other documents; the NCLT admits or rejects within 14 days, and the pre-packaged insolvency commencement date is the date of admission (s.5(23B)).',
+    body: [
+      { type: 'list', items: [
+        'The NCLT may give seven days to rectify defects before rejecting.',
+        'The base resolution plan is submitted by the debtor itself, usually with its promoters’ involvement.',
+        'Once admitted, a moratorium under s.54E applies, broadly as in a CIRP.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-20-t05', title: 'Timeline (s.54D)',
+    key: 'The PPIRP must be completed within 120 days of the pre-packaged insolvency commencement date: the RP must submit the resolution plan approved by the committee of creditors to the NCLT within 90 days, and if no plan is approved within that time, the RP applies for termination of the process.',
+    body: [
+      { type: 'example', text: 'PPIRP admitted on 1 June. Claims and CoC constitution within about 7–9 days; CoC considers the base plan and, if needed, invites competing plans; approved plan must reach the NCLT by 30 August (90 days); the NCLT should approve or reject by 29 September (120 days).' },
+      { type: 'list', items: [
+        'Compare the CIRP: 180 days, extendable to 330 including litigation.',
+        'The tight timeline works only because the main plan is prepared and largely agreed before filing.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-20-t06', title: 'Debtor in possession and the RP’s role',
+    key: 'Unlike a CIRP, the management of the corporate debtor stays with its board or partners during a PPIRP (s.54H), who must run it as a going concern; the RP confirms the list of claims, constitutes the committee of creditors, conducts its meetings, monitors the management, examines transactions for avoidance, and ensures the process follows the Code — and the CoC may by 66% vote shift management to the RP, and the NCLT may order it, for fraud or gross mismanagement (s.54J).',
+    body: [
+      { type: 'list', items: [
+        'Within two days of the commencement date, the debtor submits to the RP the list of claims and a preliminary information memorandum (s.54G).',
+        'The RP constitutes the CoC within seven days on the basis of the claims list (s.54I).',
+        'Management must not make key decisions (such as sale of assets beyond the ordinary course) without CoC approval.',
+        'If the board misleads or defrauds, it faces penalties under s.77A and the NCLT may terminate the PPIRP and order a CIRP.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-20-t07', title: 'The base plan and the Swiss challenge (s.54K)',
+    key: 'The corporate debtor submits its base resolution plan to the RP within two days of commencement; the CoC may approve it, and if the base plan does not impair the claims of operational creditors it can go straight to the NCLT; but if the CoC does not approve it, or it impairs operational creditors, the RP invites competing resolution plans, and the base plan is then subjected to a Swiss challenge — the best competing plan is compared and the base-plan applicant may match or improve it.',
+    body: [
+      { type: 'list', items: [
+        '“Impairment” means operational creditors would not receive their dues in full.',
+        'The CoC may give the debtor a chance to revise the base plan before inviting others.',
+        'A competing plan chosen as significantly better gives the base applicant the right to improve its offer; the CoC then approves the best plan by 66% vote.',
+        'All plans must meet the s.30(1)–(2) requirements, as in a CIRP.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-20-t08', title: 'Approval of the plan (s.54L)',
+    key: 'If the NCLT is satisfied that the plan approved by the CoC meets the Code’s requirements, it approves it within 30 days of receipt, making it binding on the debtor, its employees, members, creditors, guarantors and other stakeholders, and ending the moratorium; if not, it rejects the plan and orders termination of the PPIRP and, where applicable, liquidation.',
+    body: [
+      { type: 'list', items: [
+        'Appeals lie to the NCLAT under s.61 on the same limited grounds as for CIRP plans.',
+        'Section 32A protection extends to plans approved in a PPIRP.',
+        'Contraventions of an approved pre-pack plan may lead to liquidation on application.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-20-t09', title: 'Termination and conversion to CIRP (ss.54N, 54O)',
+    key: 'If no plan is approved within 90 days, or the CoC resolves by 66% to terminate, the RP applies to the NCLT, which terminates the PPIRP; and at any time before a plan is approved, the CoC may by 66% resolve to start a CIRP instead, in which case the NCLT orders a CIRP, appoints the RP as IRP (or another IP proposed by the CoC), and the CIRP runs from that order.',
+    body: [
+      { type: 'list', items: [
+        'Where the PPIRP converts to a CIRP, the PPIRP period is counted toward its time for some purposes, and the moratorium continues into the CIRP.',
+        'If the PPIRP is terminated without a CIRP, the NCLT may order liquidation in appropriate cases.',
+        'The debtor cannot start another PPIRP for three years.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-20-t10', title: 'Pre-pack versus CIRP',
+    key: 'Pre-packs differ from CIRPs in who can start them (only the MSME debtor), the threshold (₹10 lakh), management (debtor in possession), the starting point (a base plan agreed with creditors), the timeline (120 days) and confidentiality before filing; they rely heavily on trust between debtor and creditors, which is why uptake has been low and why the government has consulted on extending pre-packs to larger companies.',
+    body: [
+      { type: 'list', items: [
+        'In a CIRP the IRP takes over management on day one; in a pre-pack the promoters continue under supervision.',
+        'A CIRP begins with an open invitation for bids; a pre-pack begins with the promoter’s base plan and opens to competition only if needed.',
+        'The IBC (Amendment) Bill, 2025 proposes a creditor-initiated insolvency resolution process (out-of-court start by notified financial creditors, debtor in possession) and other reforms — check whether enacted.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-20-t11', title: 'Draft: special resolution approving a PPIRP application',
+    key: 'The special resolution under s.54A(2)(g) records the members’ approval of the application, names the proposed resolution professional, notes the approval of unrelated financial creditors holding at least 66% of financial debt and authorises a director to file.',
+    body: [
+      { type: 'draft', title: 'Special resolution approving initiation of PPIRP', lines: [
+        '^{{COMPANY NAME}}',
+        '^CIN: {{cin}}   Udyam Registration No.: {{number}}',
+        '^EXTRACT OF THE MINUTES OF THE EXTRA-ORDINARY GENERAL MEETING HELD ON {{date}}',
+        '[[RESOLVED AS A SPECIAL RESOLUTION THAT pursuant to section 54A(2)(g) of the Insolvency and Bankruptcy Code, 2016 and the IBBI (Pre-packaged Insolvency Resolution Process) Regulations, 2021, approval of the members be and is hereby accorded to the Company, a micro, small or medium enterprise which has committed a default of ₹{{amount}}, to file an application before the National Company Law Tribunal, {{bench}} Bench, for initiating the pre-packaged insolvency resolution process.]]',
+        '[[RESOLVED FURTHER THAT the members note that financial creditors of the Company, not being its related parties, representing {{percent}}% in value of the financial debt due to such creditors, have approved the filing of the application and proposed {{name}}, insolvency professional (Registration No. {{number}}), to act as resolution professional.]]',
+        '[[RESOLVED FURTHER THAT the base resolution plan placed before the meeting be and is hereby noted.]]',
+        '[[RESOLVED FURTHER THAT {{name}}, Director (DIN {{din}}), be and is hereby authorised to sign and file the application, declarations and affidavits, and to do all things necessary to give effect to this resolution.]]',
+        '>Certified true copy',
+        '>For {{company}}',
+        '>{{name}}, Director, DIN {{din}}'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-20'].cases = {};
