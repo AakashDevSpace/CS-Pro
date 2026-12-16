@@ -1153,3 +1153,22 @@ html[data-motion=off] .fx-menu { animation: none; }
 .qcard.primary.perf::before { background: radial-gradient(closest-side, rgba(168, 85, 247, .42), transparent); animation: perfhalo 5s ease-in-out infinite; }
 @keyframes perfhalo { 50% { transform: translate(-8%, 6%) scale(1.12); opacity: .7; } }
 html[data-motion=off] :is(.perf-tag, .qcard.primary.perf::after, .st-timer.perf::after, .qcard.primary.perf::before) { animation: none; }
+
+/* Open-book aids (IBC): quick-reference tables, past exam questions, tips */
+:root { --pyq: #d97706; --pyq-ink: #b45309; --tip: #0d9488; --tip-ink: #0f766e; --ot: #475569; }
+:root[data-theme="dark"] { --pyq: #fbbf24; --pyq-ink: #fcd34d; --tip: #2dd4bf; --tip-ink: #5eead4; --ot: #94a3b8; }
+.bx.otable { border-color: color-mix(in srgb, var(--ot) 45%, var(--line)); } .bx.otable .bx-l { color: var(--ot); }
+.bx.otable .ot-h { margin: 0 0 10px; font-size: 17px; font-weight: 600; letter-spacing: -.015em; }
+.rtable { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+.rtable table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 1.45; }
+.rtable th, .rtable td { border-bottom: 1px solid var(--line); padding: 8px 10px; vertical-align: top; text-align: left; }
+.rtable th { background: var(--card-2); font-weight: 600; font-size: 12.5px; white-space: nowrap; }
+.rtable tr:last-child td { border-bottom: 0; }
+.rtable td:first-child { font-weight: 600; min-width: 9em; }
+.rtable td + td, .rtable th + th { border-left: 1px solid var(--line); }
+@media (max-width: 760px) { .rtable table { min-width: 560px; } }
+.bx.pyq { border-color: var(--pyq); background: color-mix(in srgb, var(--pyq) 6%, var(--card)); } .bx.pyq .bx-l { color: var(--pyq-ink); }
+.bx.pyq .pyq-q { font-style: italic; }
+.bx.pyq .pyq-h { margin: 10px 0 4px; font-size: 12.5px; font-weight: 700; color: var(--pyq-ink); letter-spacing: .04em; text-transform: uppercase; }
+.bx.pyq ol { padding-left: 22px; display: flex; flex-direction: column; gap: 6px; }
+.bx.tip { border-color: var(--tip); border-style: dashed; background: color-mix(in srgb, var(--tip) 5%, var(--card)); } .bx.tip .bx-l { color: var(--tip-ink); }

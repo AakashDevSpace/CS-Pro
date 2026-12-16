@@ -142,6 +142,9 @@
     if (b.type === 'section' || b.type === 'regulation') return sectionBox(sectionParse(b));
     if (b.type === 'form') return formBox(b);
     if (b.type === 'notification') return noteBox(b);
+    if (b.type === 'table') return refTable(b);
+    if (b.type === 'pyq') return pyqBox(b);
+    if (b.type === 'tip') return `<div class="bx tip"><span class="bx-l">${esc(b.label || 'Open-book tip')}</span>${paras(b.text)}</div>`;
     if (BOX[b.type]) {
       const full = b.ref && casesOf(chId)[b.ref] ? `<button class="link full" data-go="learn" data-arg="cases:${chId}:${b.ref}">Read the full ${b.type === 'caselaw' ? 'case law' : 'case study'} →</button>` : '';
       return `<div class="bx ${b.type}"><span class="bx-l">${BOX[b.type]}</span>${paras(b.text)}${full}</div>`;
@@ -184,9 +187,15 @@
   /* Government order / notification box (orange): { type:'notification', by:'Ministry of Corporate Affairs', no:'G.S.R. 123(E)', date:'1 April 2024', title, text } */
   const noteBox = b => `<div class="bx notification"><div class="sec-h"><span class="bx-l">${esc(b.by || 'Government order / notification')}</span><h5>${esc(b.title || 'Notification')}</h5>
     ${b.no || b.date ? `<p class="bx-meta">${esc([b.no, b.date].filter(Boolean).join(' · '))}</p>` : ''}</div>${paras(b.text || '')}</div>`;
+  /* Quick-reference table: { type:'table', label?, title?, rows:[[header…],[cell…]…] } — the first row is the header */
+  const refTable = b => `<div class="bx otable">${b.label !== '' ? `<span class="bx-l">${esc(b.label || 'Quick reference')}</span>` : ''}${b.title ? `<h5 class="ot-h">${esc(b.title)}</h5>` : ''}
+    <div class="rtable"><table>${b.rows.map((r, ri) => `<tr>${r.map(c => ri ? `<td>${escR(c)}</td>` : `<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div></div>`;
+  /* Past exam question: { type:'pyq', session:'June 2025', marks:5, q:'question', a:['answer point', …] } */
+  const pyqBox = b => `<div class="bx pyq"><span class="bx-l">Asked in the exam${b.session ? ' · ' + esc(b.session) : ''}${b.marks ? ' · ' + esc(String(b.marks)) + ' marks' : ''}</span>
+    <p class="pyq-q">${escR(b.q)}</p>${b.a && b.a.length ? `<p class="pyq-h">How to answer</p><ol>${b.a.map(x => `<li>${escR(x)}</li>`).join('')}</ol>` : ''}</div>`;
   const refBlocks = chId => topicsOf(chId).flatMap((t, ti) => t.body.map((b, bi) => ({ b, t, ti, bi })).filter(x => REF_TYPES.includes(x.b.type)));
 
-  const wordsIn = t => [t.key, ...t.body.map(b => b.text || (b.items || []).join(' ') || (b.lines || []).join(' '))].join(' ').split(/\s+/).length;
+  const wordsIn = t => [t.key, ...t.body.map(b => b.text || (b.items || []).join(' ') || (b.lines || []).join(' ') || (b.rows || []).flat().join(' ') || [b.q, ...(b.a || [])].join(' '))].join(' ').split(/\s+/).length;
 
   /* ---------- Topic of the day ---------- */
   const prefs = () => S.settings.learn || (S.settings.learn = { tod: 'random', todCourse: 'compliance' });

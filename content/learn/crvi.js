@@ -4935,7 +4935,7 @@ LEARN.crvi['crvi-22'] = [
   },
   {
     id: 'crvi-22-t11', title: 'Dissolution (s.54)',
-    key: 'When the assets have been completely liquidated, or the debtor has been sold as a going concern, the liquidator applies to the NCLT for dissolution (or, after a going-concern sale, for closure of the process without dissolution), and the NCLT orders the corporate debtor dissolved from the date of its order, with a copy sent to the registrar within 14 days.',
+    key: 'When the assets have been completely liquidated, or the debtor has been sold as a going concern, the liquidator applies to the NCLT for dissolution (or, after a going-concern sale, for closure of the process without dissolution), and the NCLT orders the corporate debtor dissolved from the date of its order, with a copy sent to the registrar within seven days (s.54(3)).',
     body: [
       { type: 'list', items: [
         'A going-concern sale ends liquidation without dissolution; the company continues under its new owner (reg 45(3)).',

@@ -14,6 +14,9 @@
         { type: 'form', form: 'DIR-8', name: 'Intimation by director', under: 'Companies (Appointment and Qualification of Directors) Rules, 2014', due: '…', text: '…' },
         { type: 'notification', by: 'Ministry of Corporate Affairs', no: 'G.S.R. 123(E)', date: '1 April 2024', title: '…', text: '…' },  // orange
         // regulation, form and notification blocks are also gathered on each chapter's "Regulations, forms and notifications" page
+        { type: 'table', label: 'Quick reference', title: '…', rows: [['Header', '…'], ['cell', '…']] },  // open-book reference table; first row is the header
+        { type: 'pyq', session: 'June 2025', marks: 5, q: 'Past exam question…', a: ['answer point', '…'] },  // amber "Asked in the exam" box
+        { type: 'tip', text: '…' },             // teal dashed "Open-book tip"
         { type: 'h', text: '…' },               // subheading inside the explanation
         { type: 'list', items: ['…', '…'] }     // enumerations (exam lists)
        ] }
