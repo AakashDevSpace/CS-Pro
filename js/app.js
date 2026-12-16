@@ -42,7 +42,7 @@
     marker: 'M14.5 4.5l5 5L11 18H6v-5l8.5-8.5ZM4 21h16', quote: 'M7 7h4v4c0 3-1.5 5-4 6M14 7h4v4c0 3-1.5 5-4 6',
     grid: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z', sidebar: 'M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm4 0v16',
     bulb: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z',
-    scales: 'M12 4v16M8 20h8M5 7h14M12 4a1 1 0 1 0 0 .01M5 7l-3 6.5a3 3 0 0 0 6 0L5 7Zm14 0-3 6.5a3 3 0 0 0 6 0L19 7Z',
+    scales: 'M12 4v16M8 20h8M4.5 7h15M4.5 7 2 13a2.5 2.5 0 0 0 5 0L4.5 7Zm15 0L17 13a2.5 2.5 0 0 0 5 0l-2.5-6Z',
     shuffle: 'M4 7h3.5c2 0 3.2 1 4.5 3l1 1.5c1.3 2 2.5 3 4.5 3H20M17 4l3 3-3 3M4 17h3.5c1.2 0 2.1-.4 2.9-1.1M14.5 8.1c.8-.7 1.7-1.1 2.9-1.1M17 14l3 3-3 3'
   };
   const icon = (n, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${P[n]}"/></svg>`;
@@ -420,7 +420,7 @@
         ${row('Sundays are Performance Days', 'Every Sunday counts toward 10 hours. Any single Sunday can still be made a normal day before its first session.', seg('settings.sundayPerformance', String(s.sundayPerformance), [['true', 'On'], ['false', 'Off']]))}
       </section>
       <section class="card"><h2>Learn and Practice</h2>
-        ${row('Topic of the day', 'Where the daily topic is picked from: any subject, one subject, or chapters you haven’t finished.', `<div class="row" style="gap:10px;flex-wrap:wrap;justify-content:flex-end">${seg('settings.learn.tod', lp.tod || 'random', [['random', 'Random'], ['subject', 'Subject'], ['pending', 'Pending chapters']])}${(lp.tod || 'random') === 'subject' ? `<select data-act-change="todCourse" aria-label="Subject for the topic of the day">${SYLLABUS.courses.filter(c => c.id !== 'ifsca').map(c => `<option value="${c.id}" ${(lp.todCourse || 'compliance') === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>` : ''}</div>`)}
+        ${row('Topic of the day', 'Where the daily topic is picked from: any subject, one subject, or chapters you haven’t finished.', `<div class="row" style="gap:10px;flex-wrap:wrap;justify-content:flex-end">${seg('settings.learn.tod', lp.tod || 'random', [['random', 'Random'], ['subject', 'Subject'], ['pending', 'Pending chapters']])}${(lp.tod || 'random') === 'subject' ? `<select data-act-change="todCourse" aria-label="Subject for the topic of the day">${SYLLABUS.courses.filter(c => c.id !== 'ifsca').map(c => `<option value="${c.id}" ${(lp.todCourse || 'compliance') === c.id ? 'selected' : ''} title="${esc(c.name)}">${esc(c.short)}</option>`).join('')}</select>` : ''}</div>`)}
         ${row('Highlights in topics', 'Marks the sentences closest to the key point, plus time limits and amounts. Tap one to remove it.', seg('settings.learn.hl', String(lp.hl !== false), [['true', 'On'], ['false', 'Off']]))}
         ${row('Show answers', 'After each question, or all together at the end of a set.', seg('settings.practice.feedback', s.practice.feedback, [['each', 'After each'], ['end', 'At the end']]))}
       </section>

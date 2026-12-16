@@ -457,3 +457,11 @@ html:not([data-motion=off]) .an-bar { animation: st-grow .7s var(--ease) both; a
 .ss.pf .pf-bar > span { width: 52px; }
 .ss.pf .pf-award.row small { display: none; }
 @media (max-width: 1180px) { .pf-body { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .st-classes { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .st-class-body { padding: 12px 12px 14px; gap: 8px; }
+  .st-class-body > b { font-size: 14px; }
+  .st-class-code { font-size: 20px; }
+  .st-class-meta { font-size: 11.5px; gap: 2px 8px; justify-content: flex-start; }
+  .st-class-tools span { display: none; }
+}

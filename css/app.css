@@ -1010,5 +1010,6 @@ html[data-view=learn] .main { max-width: 1440px; }
 .t-li.open .t-tog { top: 15px; transform: none; }
 .t-li.open .t-tog .ic { transform: rotate(90deg); }
 .t-tog:focus-visible { outline: 3px solid var(--focus-ring); }
-.trow .t-n .ic { width: 16px; height: 16px; display: block; }
-.trow.cases-row .t-n { padding: 6px 8px; }
+.trow .t-n .ic { width: 18px; height: 18px; display: block; stroke-width: 1.9; }
+.trow.cases-row .t-n { padding: 6px; }
+.lvl-chip { white-space: nowrap; }

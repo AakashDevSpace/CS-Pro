@@ -177,7 +177,11 @@
   }
   document.addEventListener('input', e => {
     if (e.target.id !== 'pk-q') return;
-    const l = document.getElementById('pk-list'); if (l) l.innerHTML = pkList(e.target.value);
+    const l = document.getElementById('pk-list'); if (!l) return;
+    l.innerHTML = pkList(e.target.value);
+    // the chosen chapter must stay visible: if the search hides it, the first match is chosen instead
+    if (!l.querySelector('.pk-row.on')) { const f = l.querySelector('.pk-row'); pk.ch = f ? f.dataset.id : null; if (f) { f.classList.add('on'); f.setAttribute('aria-selected', true); } }
+    document.getElementById('pk-add').disabled = !pk.ch;
   });
   document.addEventListener('keydown', e => {
     if (e.target.id !== 'pk-q' || e.key !== 'Enter') return;
