@@ -40,6 +40,7 @@
     check: 'm5 12.5 4.5 4.5L19 7.5', back: 'M15 5l-7 7 7 7', next: 'M9 5l7 7-7 7', chev: 'm6 9 6 6 6-6',
     close: 'M6 6l12 12M18 6 6 18', expand: 'M14 4h6v6M10 20H4v-6M20 4l-6.5 6.5M4 20l6.5-6.5',
     marker: 'M14.5 4.5l5 5L11 18H6v-5l8.5-8.5ZM4 21h16', quote: 'M7 7h4v4c0 3-1.5 5-4 6M14 7h4v4c0 3-1.5 5-4 6',
+    dashboard: 'M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z',
     grid: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z', sidebar: 'M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm4 0v16',
     bulb: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z',
     scales: 'M12 4v16M8 20h8M4.5 7h15M4.5 7 2 13a2.5 2.5 0 0 0 5 0L4.5 7Zm15 0L17 13a2.5 2.5 0 0 0 5 0l-2.5-6Z',
@@ -70,7 +71,7 @@
   /* ---------- router ---------- */
   let view = 'today', arg = null, lastKey = null;
   const VIEWS = {};
-  const NAV = [['today', 'Today'], ['study', 'Study'], ['learn', 'Learn'], ['practice', 'Practice'], ['review', 'Review'], ['achievements', 'Achievements'], ['settings', 'Settings']];
+  const NAV = [['today', 'Today'], ['dashboard', 'Dashboard'], ['study', 'Study'], ['learn', 'Learn'], ['practice', 'Practice'], ['review', 'Review'], ['achievements', 'Achievements'], ['settings', 'Settings']];
   function go(v, a) { view = v; arg = a || null; window.scrollTo(0, 0); render(); }
   const reviewN = () => Object.keys(S.review).length;
 
@@ -80,7 +81,7 @@
     const item = ([v, l]) => `<button class="navbtn" data-go="${v}" ${view === v ? 'aria-current="page"' : ''}>${icon(v)}<span>${l}</span>${v === 'review' && rc ? `<b class="count">${rc}</b>` : ''}</button>`;
     return `<div class="brand"><span class="mark"></span><b>Study Dashboard</b><button class="iconbtn side-tog" data-act="side" aria-label="Hide sidebar" title="Hide sidebar">${icon('sidebar')}</button></div>
       <button class="jump" data-act="jump">${icon('search')}<span>Jump to…</span><kbd>Ctrl K</kbd></button>
-      <nav class="navlist">${NAV.slice(0, 5).map(item).join('')}<div class="nav-lower">${NAV.slice(5).map(item).join('')}</div></nav>
+      <nav class="navlist">${NAV.slice(0, 6).map(item).join('')}<div class="nav-lower">${NAV.slice(6).map(item).join('')}</div></nav>
       <div class="nav-foot">
         <div class="today-mini" title="Today’s sheet: the study target, and 50 questions with today’s misses cleared">${bub(R.bubble1(t), 'Study target')}${bub(R.bubble2(t), '50 questions + Review')}<b>Today</b><span class="muted" data-live="mins">${hm(mins)}</span></div>
         <div class="lvl"><b>Level ${lv}</b><span class="muted">${fmt(S.xp - lo)} / ${fmt(hi - lo)} XP</span></div>
@@ -91,9 +92,10 @@
   // phone: a frosted top bar carries what the tab bar has no room for
   const mtop = () => `<div class="brand"><span class="mark"></span><b>Study Dashboard</b></div><span class="lvl-chip">Level ${R.level()}</span>${themeBtn()}
     <button class="iconbtn" data-act="jump" aria-label="Search">${icon('search')}</button>
+    <button class="iconbtn" data-go="dashboard" aria-label="Dashboard" ${view === 'dashboard' ? 'aria-current="page"' : ''}>${icon('dashboard')}</button>
     <button class="iconbtn" data-go="achievements" aria-label="Achievements" ${view === 'achievements' ? 'aria-current="page"' : ''}>${icon('achievements')}</button>
     <button class="iconbtn" data-go="settings" aria-label="Settings" ${view === 'settings' ? 'aria-current="page"' : ''}>${icon('settings')}</button>`;
-  const tabbar = () => NAV.slice(0, 5).map(([v, l]) => `<button data-go="${v}" ${view === v ? 'aria-current="page"' : ''}>${icon(v)}<span>${l}</span>${v === 'review' && reviewN() ? `<b class="count">${reviewN()}</b>` : ''}</button>`).join('');
+  const tabbar = () => NAV.slice(0, 6).filter(([v]) => v !== 'dashboard').map(([v, l]) => `<button data-go="${v}" ${view === v ? 'aria-current="page"' : ''}>${icon(v)}<span>${l}</span>${v === 'review' && reviewN() ? `<b class="count">${reviewN()}</b>` : ''}</button>`).join('');
 
   function render() {
     $('#side').innerHTML = nav();

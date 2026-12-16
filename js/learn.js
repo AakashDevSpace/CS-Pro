@@ -433,7 +433,7 @@
   /* ---------- Ctrl K: jump to a screen, chapter or topic ---------- */
   function entries() {
     const out = [['Today', 'Screen', 'today'], ['Study', 'Screen', 'study'], ['Learn', 'Screen', 'learn'], ['Practice', 'Screen', 'practice'],
-      ['Review', 'Screen', 'review'], ['Achievements', 'Screen', 'achievements'], ['Settings', 'Screen', 'settings']].map(([l, g, v]) => ({ l, g, v, s: l }));
+      ['Review', 'Screen', 'review'], ['Dashboard', 'Screen', 'dashboard'], ['Achievements', 'Screen', 'achievements'], ['Settings', 'Screen', 'settings']].map(([l, g, v]) => ({ l, g, v, s: l }));
     SYLLABUS.courses.forEach(c => {
       out.push({ l: c.name, g: 'Subject', v: 'study', a: c.id, s: c.name + ' ' + c.short });
       c.chapters.forEach(ch => {
