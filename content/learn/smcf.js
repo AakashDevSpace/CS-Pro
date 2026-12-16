@@ -2763,3 +2763,1801 @@ LEARN.smcf['smcf-10'] = [
 LEARN.smcf['smcf-10'].cases = {
   'cs-01': { title: 'India’s early InvITs: IRB, IndiGrid, POWERGRID and NHAI', citation: 'InvIT listings, 2017–2021', text: 'IRB InvIT Fund, sponsored by the road developer IRB Infrastructure, and India Grid Trust, a power transmission InvIT sponsored by Sterlite Power, completed India’s first InvIT IPOs in 2017. Their sponsors moved operating toll roads and transmission lines into the trusts and used the money to pay down debt and fund new projects. Early unit prices fell below the issue price as investors learned how to value distributions made up of interest, dividend and capital repayment.\nIn 2021 POWERGRID Infrastructure Investment Trust became the first public InvIT sponsored by a central public sector enterprise, monetising inter-state transmission assets under the Government’s National Monetisation Pipeline. NHAI’s National Highways Infra Trust used a privately placed InvIT to monetise completed toll roads, later raising money from retail investors through listed non-convertible debentures.\nThe module lists 20 InvITs registered as of March 2023, including road, power, renewable, telecom-fibre, data and logistics trusts. Its list includes “IRB Infrastructure Developers Limited”, which is the sponsor company rather than an InvIT; IRB also sponsors a second, privately placed trust.' }
 };
+
+/* ───────────── Chapter 11 · Raising of Funds – Private Funding ───────────── */
+LEARN.smcf['smcf-11'] = [
+  {
+    id: 'smcf-11-t01', title: 'Private capital and the move from VCF to AIF Regulations',
+    key: 'Private equity and venture capital reach Indian companies mainly through Alternative Investment Funds, which SEBI regulates under the SEBI (Alternative Investment Funds) Regulations, 2012 (notified 21 May 2012); they replaced the SEBI (Venture Capital Funds) Regulations, 1996, under which registration was optional and the venture route was being used by PE and real estate funds without investment restrictions.',
+    body: [
+      { type: 'p', text: 'Entrepreneurs need private equity and private debt for growth, restructuring, turnarounds and start-ups. That capital is scarce in India, so the policy and regulatory setting matters. SEBI regulates AIFs; the Finance Ministry, RBI and the pension and insurance regulators also shape the market, because they decide tax treatment and whether institutions may invest in AIFs.' },
+      { type: 'p', text: 'Under the 1996 VCF Regulations, funds that registered got tax and regulatory exemptions, while funds that did not register faced no investment limits at all. Private equity funds, real estate funds and others used the VCF route, and many funds stayed outside regulation. SEBI responded with a single framework: every privately pooled fund investing in Indian securities must register as an AIF in one of three categories. Funds already registered as VCFs continue under the 1996 Regulations until their existing schemes are wound up.' },
+      { type: 'list', items: [
+        'An AIF is a privately pooled vehicle that collects money from sophisticated Indian or foreign investors and invests it under a defined investment policy for their benefit.',
+        'An AIF may not invite the public to subscribe: its constitution must prohibit public solicitation, and it raises money only by private placement through a placement memorandum.',
+        'Investors can complain about AIFs on SEBI’s SCORES portal; the AIF must also set up arbitration or another agreed dispute mechanism with its investors.'
+      ] },
+      { type: 'h', text: 'The EU Alternative Investment Fund Managers Directive' },
+      { type: 'p', text: 'The EU’s AIFMD regulates managers of hedge funds, private equity and real estate funds: marketing, remuneration, risk monitoring, reporting and accountability. The module says it came just before the 2007–08 crisis; it was in fact adopted in 2011 as a response to that crisis. After the UK left the EU on 31 January 2020, the Union Cabinet approved SEBI signing an updated AIFMD memorandum of understanding with the UK Financial Conduct Authority so that cross-border fund cooperation could continue.' }
+    ]
+  },
+  {
+    id: 'smcf-11-t02', title: 'What is and is not an AIF; accredited investors',
+    key: 'An AIF is a fund set up in India as a trust, company, LLP or body corporate that pools money privately for a defined investment policy and is not a mutual fund or collective investment scheme; family trusts, ESOP and employee welfare trusts, holding companies, regulated securitisation SPVs, ARC funds and pools regulated by other regulators are excluded; accredited investors are those certified by an accreditation agency against income or net-worth thresholds, with governments, QIBs, Category I FPIs, sovereign wealth funds and multilaterals deemed accredited.',
+    body: [
+      { type: 'list', items: [
+        'Excluded from the AIF definition: family trusts for relatives under the Companies Act; ESOP trusts; employee welfare and gratuity trusts; holding companies under s.2(46); SPVs not set up by fund managers, such as securitisation trusts under their own framework; funds managed by RBI-registered securitisation or reconstruction companies under s.3 of the SARFAESI Act; and any pool directly regulated by another Indian regulator.',
+        'Most AIFs are trusts; companies, LLPs and other bodies corporate are also allowed. A company AIF must also follow the Companies Act.'
+      ] },
+      { type: 'h', text: 'Accredited investor' },
+      { type: 'list', items: [
+        'Individual, HUF, family trust or sole proprietor: annual income of at least ₹2 crore; or net worth of at least ₹7.5 crore, of which at least ₹3.75 crore is financial assets; or annual income of at least ₹1 crore plus net worth of at least ₹5 crore, of which at least ₹2.5 crore is financial assets.',
+        'Body corporate, or a trust other than a family trust: net worth of at least ₹50 crore.',
+        'Partnership firm: each partner must qualify independently.',
+        'Deemed accredited, without a certificate: Central and State Governments and their development agencies and funds, QIBs, Category I FPIs, sovereign wealth funds and multilateral agencies.',
+        'Accreditation agency: a subsidiary of a recognised stock exchange or depository, or another entity SEBI specifies.'
+      ] },
+      { type: 'p', text: 'A Large Value Fund for Accredited Investors is an AIF or scheme in which every investor, other than the manager, sponsor and their employees or directors, is an accredited investor investing at least ₹70 crore. LVFs get lighter rules: no SEBI comments on the placement memorandum, longer tenure extensions and higher concentration limits. SEBI cut the LVF minimum to ₹25 crore in 2025; check the current Regulation 2(1)(pa).' }
+    ]
+  },
+  {
+    id: 'smcf-11-t03', title: 'Types of fund defined in the Regulations',
+    key: 'The AIF Regulations define venture capital funds (unlisted securities of start-ups and early-stage ventures, including angel funds), SME funds, social impact funds, infrastructure funds, private equity funds (mainly equity of investee companies), debt funds (mainly debt) and hedge funds (complex trading strategies including derivatives); corpus is the money investors commit in writing, and investable funds are corpus net of estimated administration and management expenses over the fund’s tenure.',
+    body: [
+      { type: 'list', items: [
+        'Venture capital fund: invests mainly in unlisted securities of start-ups and emerging or early-stage venture capital undertakings in new products, services, technology, IP or new business models; includes angel funds.',
+        'Venture capital undertaking: a domestic company that is unlisted when the investment is made.',
+        'Start-up: a private company or LLP meeting DPIIT’s start-up criteria (notification G.S.R. 127(E) of 19 February 2019, as updated).',
+        'SME fund: invests mainly in unlisted SMEs (as defined in the MSMED Act, 2006) or in companies listed or to be listed on an SME exchange.',
+        'Infrastructure fund: invests mainly in unlisted securities, partnership interests, listed debt or securitised debt of companies or SPVs that operate, develop or hold infrastructure projects.',
+        'Social impact fund: invests mainly in social ventures or social enterprises and meets the social performance norms it sets; it may issue social units, for which investors accept only social returns.',
+        'Social venture: a public charitable trust, charitable society, Section 8 company, microfinance institution or similar body formed to promote social welfare. Social enterprise and Social Stock Exchange take their meaning from ICDR Regulation 292A.',
+        'Private equity fund: invests mainly in equity, equity-linked instruments or partnership interests. Debt fund: invests mainly in debt securities or securitised debt.',
+        'Hedge fund: uses diverse or complex trading strategies and trades securities with diverse risks or complex products, including listed and unlisted derivatives.',
+        'Sponsor: the person who sets up the AIF, including the promoter of a company and the designated partner of an LLP. Manager: the person appointed to manage investments, who may also be the sponsor.',
+        'Tenure: from the date of first close to the last day of the term stated in the fund documents.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-11-t04', title: 'The three categories of AIF',
+    key: 'Category I AIFs invest in areas the Government or regulators see as socially or economically desirable (venture capital, SME, social impact, infrastructure and special situation funds) and may get incentives; Category II covers funds that fit neither I nor III and do not borrow except for day-to-day needs (private equity and debt funds); Category III uses complex trading strategies and may use leverage, including through derivatives (hedge funds and short-term trading funds).',
+    body: [
+      { type: 'list', items: [
+        'Category I: generally seen as having a positive spill-over on the economy. Those formed as trusts or companies are treated as venture capital funds or companies under s.10(23FB) of the Income-tax Act, 1961 (the Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with equivalent provisions).',
+        'Category II: no specific incentives or concessions; leverage only for temporary operational needs.',
+        'Category III: may be open-ended or close-ended; no specific incentives; regulated through SEBI directions on operational standards, conduct, prudential norms, redemption limits and conflicts of interest.'
+      ] },
+      { type: 'p', text: 'Categories I and II have pass-through tax status for most income, so investors are taxed as if they held the investments directly. Category III is taxed at the fund level, which is why it is less tax-efficient for investors.' }
+    ]
+  },
+  {
+    id: 'smcf-11-t05', title: 'Registration, change of category and investment strategy',
+    key: 'No one may act as an AIF without a SEBI certificate in one of the three categories, applied for online through the SEBI Intermediary Portal; the certificate lasts until the AIF is wound up or the certificate is cancelled, several schemes may run under one registration, a category can be changed only with SEBI approval and only before any investment is made (circular of 7 August 2013), and a change in investment strategy needs consent of two-thirds of unit holders by value.',
+    body: [
+      { type: 'list', items: [
+        'An entity that does not apply for a certificate within the time allowed must stop acting as an AIF.',
+        'The placement memorandum must state the investment strategy, purpose and methodology.',
+        'Registration applications, compliance reports and other requests go through SEBI’s online system only.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-11-t06', title: 'Investing in an AIF: corpus, minimum ticket and sponsor commitment',
+    key: 'An AIF raises money only by issuing units through private placement to Indian, foreign or NRI investors; each scheme needs a corpus of at least ₹20 crore (₹5 crore for social impact funds), each investor must put in at least ₹1 crore (₹25 lakh for employees and directors of the AIF or its manager), a scheme may have at most 1,000 investors, and the manager or sponsor must keep a continuing interest of the lower of 2.5% of corpus or ₹5 crore (Category III: lower of 5% or ₹10 crore), not through waived fees.',
+    body: [
+      { type: 'list', items: [
+        'The manager or sponsor must disclose its own investment in the AIF to investors.',
+        'Accredited investors are exempt from the ₹1 crore minimum.',
+        'A social impact fund investing only in not-for-profit organisations on a Social Stock Exchange may accept individual investments as low as ₹2 lakh (SEBI has since lowered this further for SSE-focused funds; check the current figure).',
+        'If an open-ended scheme’s corpus falls below ₹20 crore after a redemption request, the AIF tells SEBI within 2 days, restores the corpus within 3 months, or else redeems all investors; repeated breaches attract action.'
+      ] },
+      { type: 'h', text: 'Foreign investors' },
+      { type: 'list', items: [
+        'The investor must be resident in a country whose securities regulator signs the IOSCO multilateral MoU or a bilateral MoU with SEBI.',
+        'Neither the investor nor its underlying investors holding 25% or more, or with control, may be on the UN Security Council sanctions list.',
+        'The investor may not be resident in a country FATF lists as having strategic AML/CFT deficiencies subject to countermeasures, or one not making progress on its FATF action plan.'
+      ] },
+      { type: 'example', text: 'A Category II private equity scheme closes with a corpus of ₹400 crore. Its sponsor’s continuing interest must be the lower of 2.5% × ₹400 crore = ₹10 crore and ₹5 crore, so ₹5 crore. Had it been a Category III scheme of the same size, the requirement would be the lower of 5% × ₹400 crore = ₹20 crore and ₹10 crore, so ₹10 crore. In both cases the sponsor must invest the money; waiving its management fee does not count.' }
+    ]
+  },
+  {
+    id: 'smcf-11-t07', title: 'Placement memorandum and launching schemes',
+    key: 'The placement memorandum must give all material information an investor needs, including the manager and key team, fees and expenses, tenure, redemption limits, strategy, risk tools, service providers, the investment committee, conflicts of interest, disciplinary history and winding-up; a scheme is launched only after the memorandum is filed with SEBI through a SEBI-registered merchant banker at least 30 days before launch with a ₹1 lakh scheme fee, and SEBI’s comments are incorporated first (LVFs are exempt).',
+    body: [
+      { type: 'list', items: [
+        'Also disclosed: targeted investors, the terms on which the manager offers services, its affiliations with other intermediaries, and the procedure for identifying and handling conflicts.',
+        'No scheme fee for an AIF’s first scheme, except for angel funds.',
+        'The merchant banker independently verifies the disclosures and files a due-diligence certificate with the draft memorandum on the SEBI portal; its details appear in the memorandum; it may not be an associate of the AIF, sponsor, manager or trustee.',
+        'Changes to the memorandum are reported to SEBI on a consolidated basis within a month of each financial year end, again through a merchant banker with a due-diligence certificate.',
+        'Changes must be told to all unit holders within 7 days. A change that significantly affects whether investors would stay invested requires an exit option for dissenting investors.'
+      ] },
+      { type: 'h', text: 'Exit option on a material change' },
+      { type: 'list', items: [
+        'Open-ended scheme: the manager, or someone it arranges, buys the units at a value based on the market price of the underlying assets, or the units are redeemed by selling underlying assets.',
+        'Close-ended scheme: the manager, or someone it arranges, buys the units at not less than the average of two independent valuations; the trustee (or sponsor, if the AIF is not a trust) oversees the process.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-11-t08', title: 'Tenure and listing of AIF units',
+    key: 'Category I and II AIFs are close-ended with a minimum tenure of three years, Category III may be open- or close-ended, and a close-ended fund may extend its tenure by up to two years with two-thirds of unit holders by value (LVFs may extend further under their documents); without consent the fund must fully liquidate within one year after tenure ends; close-ended units may be listed only after final close, with a minimum trading lot of ₹1 crore.',
+    body: [
+      { type: 'list', items: [
+        'SEBI specifies how tenure is calculated and modified for close-ended schemes.',
+        'Since 2024 SEBI also allows a dissolution period and in-specie distribution of unsold investments with investor consent; check the current master circular for the conditions.',
+        'Angel fund units cannot be listed.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-11-t09', title: 'General investment conditions and overseas investment',
+    key: 'Category I and II AIFs may put at most 25% of investable funds into one investee company (50% for LVFs) and Category III at most 10% (20% for LVFs, and for listed equity either investable funds or NAV may be the base); co-investment by the manager or sponsor may not be on better terms and must exit on identical terms; investing in associates or in AIFs run by the same manager or sponsor needs 75% of investors by value; and overseas investment is allowed within a combined AIF/VCF limit of US$1,500 million.',
+    body: [
+      { type: 'list', items: [
+        'The concentration limits apply to direct investment and investment through other AIFs.',
+        'An AIF allowed to invest in other AIFs may not offer its own units to other AIFs, so fund-of-fund layers do not stack.',
+        'Un-invested funds and proceeds awaiting distribution may sit in liquid mutual funds, bank deposits, treasury bills, TREPS, commercial paper and certificates of deposit.',
+        'An AIF may act as a nominated investor in SME issues, taking up unsubscribed shares or making a market. The module cites Regulation 106N of the ICDR Regulations, 2009; the current provision is in Chapter IX of the ICDR Regulations, 2018.',
+        'Category I and II investments in companies listed on the institutional trading platform after the 2015 ICDR amendment are treated as unlisted investments.'
+      ] },
+      { type: 'h', text: 'Overseas investment by AIFs and VCFs' },
+      { type: 'list', items: [
+        'The fund applies to SEBI for a share of the overseas limit in the prescribed format.',
+        'The investee company must have an Indian connection.',
+        'The investee’s country must have signed the IOSCO MoU or a bilateral MoU with SEBI and must not be on FATF’s high-risk lists.',
+        'When an overseas investment is sold, the amount originally invested returns to the common limit for all AIFs and VCFs, including the seller.',
+        'Overseas holdings may be sold only to entities eligible to invest overseas under FEMA.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-11-t10', title: 'Investment conditions for Category I AIFs',
+    key: 'Category I AIFs invest in investee companies, venture capital undertakings, SPVs, LLPs, units of other Category I AIFs of the same sub-category or Category II AIFs; they may hedge, including through credit default swaps, but may borrow only for temporary needs (up to 30 days, four times a year, 10% of investable funds); and each sub-category must put at least 75% of investable funds into its target area by the end of its life.',
+    body: [
+      { type: 'list', items: [
+        'Venture capital fund: 75% in unlisted equity or equity-linked instruments of venture capital undertakings, or companies listed or to be listed on an SME exchange.',
+        'SME fund: 75% in unlisted securities or partnership interests of SMEs, SME-exchange companies, or Category II AIFs that invest mainly in such companies.',
+        'Infrastructure fund: 75% in unlisted securities, units or partnership interests of infrastructure companies or SPVs, or Category II AIFs investing in them; it may also hold listed debt and securitised debt of such entities.',
+        'Social impact fund: 75% in unlisted securities or partnership interests of social ventures, their units, or securities of social enterprises; an existing fund may put the rest into not-for-profit organisations on a Social Stock Exchange with 75% investor consent; a fund launched only for SSE not-for-profits may invest 100% there.',
+        'Social impact funds may accept grants of at least ₹10 lakh (no minimum for accredited investors), used only for social ventures, with no return to the grantor; they may also make grants to social ventures if the memorandum discloses it.'
+      ] },
+      { type: 'h', text: 'SME exchange investments' },
+      { type: 'p', text: 'VC and SME funds (and Category II AIFs) may underwrite or make a market in SME issues under Chapter IX of the ICDR Regulations. They are exempt from the PIT Regulations’ bar on communicating and trading on UPSI (Regulations 3(1), 3(2) and 4(1)) for SME-exchange companies they have done due diligence on, if they disclose any trade to the exchange within two trading days and lock the investment in for one year.' }
+    ]
+  },
+  {
+    id: 'smcf-11-t11', title: 'Category II and III conditions, leverage and reporting',
+    key: 'Category II AIFs invest mainly in unlisted companies, directly or through other Category I or II AIFs, may hedge and trade credit default swaps, and borrow only for temporary needs; Category III may invest in listed or unlisted securities, derivatives, other AIFs and complex products and may use leverage with investor consent, capped at two times NAV, with leverage measured as total exposure (longs plus shorts after permitted offsets) divided by NAV.',
+    body: [
+      { type: 'list', items: [
+        'Category III may also hold goods received on physical settlement of commodity derivatives and buy or sell credit default swaps.',
+        'Category III must disclose its overall leverage, leverage from cash borrowing and from derivatives, and its main source of leverage to investors and SEBI, and report end-of-day leverage to its custodian by the next working day.',
+        'Leveraged Category III AIFs need an independent risk management function, a strong compliance function, trade records available to SEBI, and full disclosure of conflicts of interest.',
+        'Reporting: Category I, II and unleveraged Category III AIFs report to SEBI quarterly; leveraged Category III AIFs report monthly.',
+        'Open-ended Category III schemes must maintain a liquidity management policy so that asset liquidity matches redemption obligations.'
+      ] },
+      { type: 'example', text: 'A Category III long-short fund has NAV of ₹100 crore, long positions of ₹150 crore and short positions of ₹80 crore, of which ₹40 crore offset against matching longs under SEBI’s rules. Exposure after offsetting = (150 − 40) + (80 − 40) = ₹150 crore, so leverage = 150 ÷ 100 = 1.5 times, within the 2-times cap. The fund could not take exposure beyond ₹200 crore without first raising NAV.' }
+    ]
+  },
+  {
+    id: 'smcf-11-t12', title: 'Angel funds',
+    key: 'An angel fund is a sub-category of Category I venture capital fund that raises money only from angel investors (individuals with ₹2 crore of net tangible assets excluding their home plus investment, entrepreneurial or 10 years’ senior management experience; bodies corporate with ₹10 crore net worth; or registered AIFs/VCFs), needs a ₹5 crore corpus, takes at least ₹25 lakh per angel over up to five years, and invests ₹25 lakh to ₹10 crore per start-up with a one-year lock-in.',
+    body: [
+      { type: 'list', items: [
+        'Schemes are launched by filing a term sheet with SEBI; no scheme may have more than 200 angel investors.',
+        'Start-ups invested in must not be promoted by, sponsored by or related to an industrial group with turnover above ₹300 crore, and must not have a family connection with any investing angel (for individuals: promoted by them or a relative, a relative is a director, or 15% control; for bodies corporate: group companies or 15% control).',
+        'An angel fund may not invest in associates or put more than 25% of total investments under all schemes into one start-up, measured at the end of its tenure; it may invest overseas within RBI and SEBI limits.',
+        'The manager or sponsor keeps a continuing interest of the lower of 2.5% of corpus or ₹50 lakh, and must get each angel’s written approval before investing in a start-up.',
+        'Records of assets, valuation policies, strategy, investors and investment rationale are kept for five years after winding up. Units are never listed.',
+        'Seed funding, the small early capital that founders, friends, family or angels provide, is treated as venture capital and falls under the angel fund rules.'
+      ] },
+      { type: 'p', text: 'SEBI overhauled angel funds in 2025: they now raise money only from accredited investors, the investment band per start-up was widened (as low as ₹10 lakh and up to ₹25 crore) and the 200-investor cap was raised. Check the current Chapter III-A before relying on the older figures above.' }
+    ]
+  },
+  {
+    id: 'smcf-11-t13', title: 'Special situation funds',
+    key: 'A special situation fund is a Category I AIF that invests only in special situation assets — stressed loans under RBI’s 2021 Transfer of Loan Exposures Directions or an IBC resolution plan, ARC security receipts, and securities of companies that are stressed, in CIRP or in continuing default for 90 days — and may act as a resolution applicant under the IBC; each scheme needs ₹100 crore corpus and investors put in at least ₹10 crore (₹5 crore if accredited, ₹25 lakh for employees and directors) under SEBI’s circular of 27 January 2022.',
+    body: [
+      { type: 'list', items: [
+        'Special situation assets also include securities of companies whose borrowings carry ARC security receipts, and companies that have disclosed payment defaults on bank loans or debt securities continuing for at least 90 days.',
+        'It may accept money from other AIFs only if they are special situation funds.',
+        'It may not invest in associates, in units of AIFs other than special situation funds, or in special situation funds run by its own manager, sponsor or their associates.',
+        'When it bids as a resolution applicant it must meet IBC eligibility, including s.29A.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-11-t14', title: 'Compliance test report and investor protection',
+    key: 'At each financial year end the manager prepares a compliance test report on the AIF Regulations and circulars and sends it within 30 days to the trustee and sponsor (or to the sponsor alone if the AIF is not a trust); the trustee or sponsor comments within 30 days, the manager responds within 15 days, and any violation found is reported to SEBI as soon as possible.',
+    body: [
+      { type: 'list', items: [
+        'The placement memorandum must disclose fees and charges in detail and the disciplinary history of the AIF, sponsor, manager, their directors, partners, promoters and associates.',
+        'SEBI’s KYC, anti-money-laundering and outsourcing guidelines apply to AIFs, and the manager is responsible for compliance.',
+        'Since 2024 SEBI also requires AIF units to be held in demat form and managers, sponsors and AIFs to carry out due diligence on investors and investments so that AIFs are not used to get around RBI and other regulators’ rules; check the current master circular.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-11-t15', title: 'Private equity',
+    key: 'Private equity is investment in assets not traded on a stock exchange, or in listed companies with a view to taking them private; funds raised from institutions and wealthy investors over long horizons buy stakes in companies, often using high-yield debt to boost returns, and exit through an IPO or sale; the main types are leveraged buyouts, venture capital and growth capital.',
+    body: [
+      { type: 'list', items: [
+        'Leveraged buyout: buying a company, unit or assets from existing shareholders mostly with borrowed money; targets are mature businesses with steady operating cash flow to service the debt.',
+        'Venture capital: equity in less mature companies for launch, early development or expansion.',
+        'Growth capital: usually minority stakes in companies expanding, restructuring, entering new markets or making a major acquisition, without a change of control.'
+      ] },
+      { type: 'p', text: 'PE money can fund new technology, working capital, acquisitions or balance-sheet repair. Investors include angels, pension funds, insurers, banks and funds of funds. Holding periods are long because returns come from a turnaround or a liquidity event such as an IPO or a sale to a listed company.' }
+    ]
+  },
+  {
+    id: 'smcf-11-t16', title: 'Venture capital: features and stages of financing',
+    key: 'Venture capital is early-stage equity in privately held, high-growth companies, in which the promoter gives up some ownership and control for a limited period (typically three to five years) and the investor seeks capital appreciation of five to ten times rather than interest; venture firms finance both early stages (seed and R&D, start-up, second round) and later stages (development, expansion, buyouts, replacement capital and turnarounds) to balance risk and return.',
+    body: [
+      { type: 'p', text: 'Venture investors include pension funds, insurers, foundations, corporations and individuals. Favoured sectors are biotechnology, medical services, communications, electronics and software; in India software has drawn the most, along with media, health and pharmaceuticals, agri-business and retail.' },
+      { type: 'h', text: 'Early-stage financing' },
+      { type: 'list', items: [
+        'Seed capital and R&D: small sums to turn an idea into a product; risk rises as research moves into development and testing.',
+        'Start-up: launching the business after R&D, the riskiest stage because the product is untested in the market.',
+        'Second round: the product is on the market but not yet profitable enough to attract new investors; larger sums, sometimes as debt, over three to seven years.'
+      ] },
+      { type: 'h', text: 'Later-stage financing' },
+      { type: 'list', items: [
+        'Development capital: profitable but not ready to go public; equipment, distribution, new regions; one to three years, medium risk.',
+        'Expansion finance: bigger plant, new products or markets, or acquisitions; one to three years, low risk; often the last round before a planned exit.',
+        'Management buyout: the existing management buys the business or product line with VC backing.',
+        'Management buy-in: an outside team buys the company; riskier than an MBO because outsiders cannot easily judge the target, so it usually targets weaker firms.',
+        'Replacement capital: buying out existing owners’ shares (personal need, family dispute or bringing in a known name); one to three years, low risk.',
+        'Turnaround: buying control of a sick company, often rescheduling debt and changing management; three to five years, medium to high risk, with a hands-on investor who may appoint the chair or nominee directors.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-11-t17', title: 'Foreign venture capital investors',
+    key: 'A foreign venture capital investor is an investor incorporated outside India and registered with SEBI under the FVCI Regulations, 2000 to invest in Indian venture capital funds or undertakings; it must disclose its strategy and fund life, may put all its money into one VCF or AIF, must invest at least two-thirds of investable funds in unlisted equity of venture capital undertakings or investee companies, and keeps books for eight years.',
+    body: [
+      { type: 'list', items: [
+        'Up to one-third may go into IPOs of venture capital undertakings to be listed, debt of companies it already holds equity in, preferential allotments of listed companies with a one-year lock-in, and SPVs set up to facilitate investment.',
+        'The investment conditions must be met by the end of the fund’s life cycle.',
+        'It appoints a domestic custodian, which monitors its Indian investments and reports to SEBI, and an RBI-approved bank branch as designated bank for foreign currency or special non-resident rupee accounts.',
+        'It tells SEBI where its books are kept.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-11-t18', title: 'Listing AIF units: process and documents',
+    key: 'A close-ended AIF lists units in three steps: it seeks in-principle approval from the stock exchange, then SEBI’s approval, then applies to the exchange for listing and trading; the in-principle stage needs the draft placement memorandum, SEBI registration and fund agreements, a trustee, board or partner resolution approving listing and a compliance undertaking, and the listing stage needs the final memorandum, SEBI’s observations, the unit holding pattern, depository and RTA confirmations and the listing agreement.',
+    body: [
+      { type: 'list', items: [
+        'In-principle documents (certified copies): draft placement memorandum (hard and soft copy); and for a first listing, the investment management agreement, SEBI registration certificate, custodian and registrar agreements, trust deed or memorandum and articles.',
+        'Listing documents: application letter; applicant and issue details; SEBI’s observations; final placement memorandum; unit holding pattern (scheme, option, ISIN, symbol, allotment date, units, face value, issue price, redemption date); CEO or compliance officer confirmations on allotment and on compliance with the AIF Regulations; collection statement; listing agreement under LODR (first listing).',
+        'Depository and registrar confirmations: ISIN activation from NSDL and CDSL, the RTA’s split of units between the depositories, credit confirmations, any switch undertaking and dispatch of statements.',
+        'Annual listing fee plus taxes. The exchange may ask for more.'
+      ] },
+      { type: 'draft', title: 'Resolution of the trustee approving listing of units of a close-ended AIF scheme', lines: [
+        '^{{NAME OF TRUSTEE COMPANY}}',
+        '^Trustee to {{Name}} Alternative Investment Fund (SEBI Registration No. {{number}})',
+        '^EXTRACT OF THE RESOLUTION PASSED AT THE MEETING OF THE BOARD OF DIRECTORS HELD ON {{date}} AT {{place}}',
+        '“RESOLVED THAT pursuant to the SEBI (Alternative Investment Funds) Regulations, 2012 and the circulars issued thereunder, and [[the final close of {{Name of Scheme}}, a close-ended scheme of the Fund, having taken place on {{date}}]], approval be and is hereby accorded to the listing of the units of the said scheme on {{name of stock exchange}}, [[subject to a minimum tradable lot of ₹1 crore]].',
+        'RESOLVED FURTHER THAT {{Name}}, Compliance Officer of {{Name of Investment Manager}}, be authorised to apply to the stock exchange for in-principle approval and listing, to file the required documents and undertakings, [[to give the undertaking that the Fund complies with the AIF Regulations and all other applicable laws]], and to do all acts necessary to give effect to this resolution.”',
+        '>Certified true copy',
+        '>For {{Name of Trustee Company}}',
+        '>{{Name}}',
+        '>Director (DIN {{number}})'
+      ] }
+    ]
+  }
+];
+LEARN.smcf['smcf-11'].cases = {};
+
+/* ───────────── Chapter 12 · Raising of Funds – Non Fund Based ───────────── */
+LEARN.smcf['smcf-12'] = [
+  {
+    id: 'smcf-12-t01', title: 'Bonus shares: meaning, purpose and effect',
+    key: 'A bonus issue gives existing shareholders free, fully paid shares in proportion to their holding on a record date, by capitalising free reserves, securities premium or capital redemption reserve; it brings in no money, leaves each holder’s percentage stake unchanged, and simply turns accumulated profits into share capital.',
+    body: [
+      { type: 'p', text: 'A prosperous company that has built up large reserves may convert them into capital to bring paid-up capital closer to the assets it actually employs. Members pay nothing. Rights in the bonus shares vest only when the shares are allotted, not earlier. Because capital grows, the company must earn more afterwards to keep the same earnings and dividend per share.' },
+      { type: 'list', items: [
+        'Cash flow is not affected: no money leaves or enters the company.',
+        'The share price falls in proportion to the ratio (after a 1:1 bonus, roughly halves), which makes the shares more affordable and often more liquid. The module says the market value “comes down to nominal value”; it only adjusts by the bonus ratio.',
+        'Shareholders hold more shares; the total value of their holding is broadly unchanged on the day, though the market often reads a bonus as a sign of confidence.',
+        'Receiving bonus shares is not taxed as income; the shares have a nil cost of acquisition, so the gain is taxed when they are sold.',
+        'Paid-up share capital increases; reserves fall by the same amount.'
+      ] },
+      { type: 'example', text: 'Mr X holds 300 shares of ABC Ltd. On a 1:1 bonus he gets 300 free shares and holds 600. On a 4:1 bonus (four new for each one held) he gets 1,200 and holds 1,500. If he held 400 shares and the ratio were 1:4 (one new for every four held), he would get 100 and hold 500. If ABC has paid-up capital of ₹10 crore, a 1:1 bonus needs ₹10 crore of free reserves, securities premium or capital redemption reserve to be capitalised.' }
+    ]
+  },
+  {
+    id: 'smcf-12-t02', title: 'Bonus issue under the Companies Act, 2013',
+    key: 'Under s.63 a company may issue fully paid bonus shares only out of free reserves, securities premium or capital redemption reserve — never out of revaluation reserves — and only if its articles authorise it, the general meeting approves on the Board’s recommendation, it has not defaulted on deposits, debt securities or employees’ statutory dues, and any partly paid shares have been made fully paid; bonus shares may not be issued in lieu of dividend, and once the Board announces a bonus it cannot withdraw it (Rule 14).',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '63', name: 'Issue of bonus shares', text: '(1) A company may issue fully paid-up bonus shares to its members out of its free reserves, the securities premium account or the capital redemption reserve account; no bonus shares shall be issued by capitalising reserves created by revaluation of assets. (2) No company shall capitalise its profits or reserves for bonus shares unless it is authorised by its articles, it is authorised in general meeting on the recommendation of the Board, it has not defaulted in payment of interest or principal on fixed deposits or debt securities, it has not defaulted on statutory dues of employees such as provident fund, gratuity and bonus, and partly paid shares outstanding on the date of allotment are made fully paid. (3) Bonus shares shall not be issued in lieu of dividend.' },
+      { type: 'p', text: 'Rule 14 of the Companies (Share Capital and Debentures) Rules, 2014 adds that a company which has announced its Board’s decision recommending a bonus issue may not later withdraw it. The general meeting resolution is an ordinary resolution unless the articles require a special one; if the articles must first be altered to permit capitalisation, that alteration needs a special resolution.' }
+    ]
+  },
+  {
+    id: 'smcf-12-t03', title: 'Bonus issue by listed companies under ICDR Chapter XI',
+    key: 'A listed issuer may make a bonus issue (ICDR Regulations 293–295) if its articles permit capitalisation (or are amended to), it has listing approval for all its securities, it has not defaulted on deposits, debt securities or employees’ dues, partly paid shares are made fully paid and no promoter or director is a fugitive economic offender; it must reserve shares for holders of compulsorily convertible instruments, use only genuine profits or premium collected in cash, allot only in demat form, never in lieu of dividend, and implement within 15 days of Board approval (two months if shareholders must approve).',
+    body: [
+      { type: 'list', items: [
+        'Convertible holders: shares of the same class are reserved for holders of outstanding fully or partly compulsorily convertible debt instruments in proportion to the convertible part, and issued to them on conversion on the same terms, so the bonus does not dilute their rights.',
+        'Revaluation reserves cannot be capitalised; securities premium counts only if it was collected in cash.',
+        'Superior-voting (SR) shares: a bonus on SR shares carries the same voting ratio as the existing SR shares, and those bonus SR shares convert to ordinary shares together with the existing SR shares.',
+        'Implementation means the date trading in the bonus shares begins. SEBI levies a per-day fine if the 15-day or two-month deadline is missed.',
+        'Once announced, a bonus issue cannot be withdrawn.'
+      ] },
+      { type: 'p', text: 'SEBI’s circular of 16 September 2024 now requires listed companies to credit bonus shares and start trading on T+2, where T is the record date, for bonus issues announced from 1 October 2024; the company must also apply for in-principle approval within five working days of the Board meeting. Check the current master circular for the exact timeline.' }
+    ]
+  },
+  {
+    id: 'smcf-12-t04', title: 'LODR requirements, check points and procedure for a bonus issue',
+    key: 'A listed company gives the exchange at least two working days’ notice of the Board meeting that will consider a bonus (LODR Regulation 29), discloses the outcome within 30 minutes of the meeting’s close (Regulation 30) and intimates the record date (Regulation 42); before the issue it checks its articles, authorised capital, defaults, partly paid shares, the source of reserves and convertible reservations, then runs Board meeting, general meeting, MGT-14 for any alteration, listing approval, allotment, PAS-3 within 30 days and depository credit.',
+    body: [
+      { type: 'h', text: 'Check points' },
+      { type: 'list', items: [
+        'Articles permit capitalisation; if not, alter them by special resolution.',
+        'Enlarged capital fits within authorised capital; if not, increase it first.',
+        'Existing securities are listed; no default on deposits, debt securities or employees’ statutory dues; partly paid shares made fully paid; no promoter or director is a fugitive economic offender.',
+        'Bonus comes from free reserves out of genuine profits or premium collected in cash; no revaluation reserves; not in lieu of dividend.',
+        'Shares reserved for outstanding convertible instruments; issue implemented within 15 days or two months; no withdrawal once announced.'
+      ] },
+      { type: 'h', text: 'Procedure' },
+      { type: 'list', items: [
+        'Notice of Board meeting to directors at least 7 days ahead; prior intimation to the exchange at least 2 working days ahead (excluding the dates of intimation and meeting).',
+        'Board meeting recommends the bonus, fixes the record date and calls a general meeting; outcome disclosed within 30 minutes.',
+        'Notice of general meeting at least 21 clear days ahead; pass the resolution; file MGT-14 within 30 days for any special resolution.',
+        'Obtain RBI or FEMA clearance for non-resident shareholders where the issue is not under the automatic route.',
+        'Obtain in-principle approval; allot at a Board meeting; file PAS-3 within 30 days of allotment; apply for listing and trading; credit shares through NSDL and CDSL; issue any physical certificates within 60 days (the Companies Act now gives two months).'
+      ] },
+      { type: 'draft', title: 'Ordinary resolution for issue of bonus shares', lines: [
+        '“RESOLVED THAT pursuant to section 63 and other applicable provisions of the Companies Act, 2013, the Companies (Share Capital and Debentures) Rules, 2014, Chapter XI of the SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Article {{number}} of the Articles of Association of the Company, and on the recommendation of the Board of Directors, consent of the members be and is hereby accorded to capitalise a sum of ₹{{amount}} [[standing to the credit of the free reserves and/or securities premium account of the Company as on 31 March {{year}}]] for the issue of {{number}} fully paid-up equity shares of ₹{{face value}} each as bonus shares [[in the proportion of {{ratio}} new equity share(s) for every {{ratio}} existing equity share(s) held by the members as on the record date fixed by the Board]].',
+        'RESOLVED FURTHER THAT the bonus shares shall rank pari passu in all respects with the existing equity shares, [[shall not be issued in lieu of dividend]], and shall be allotted only in dematerialised form; [[equity shares of the same class shall be reserved for the holders of outstanding compulsorily convertible instruments in proportion to the convertible part thereof]].',
+        'RESOLVED FURTHER THAT the Board be authorised to allot the bonus shares, apply for their listing and admission to trading, and do all acts, deeds and things necessary to give effect to this resolution.”'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t05', title: 'Documents for listing bonus shares',
+    key: 'For in-principle approval under LODR Regulation 28(1) the company files the Board resolution, general meeting notice with explanatory statement and resolution (and any increase in authorised capital), an auditor’s, CA’s or CS’s certificate of compliance with ICDR Chapter XI, a bonus entitlement statement, the amended MoA and AoA, confirmations, fee and annual report; for final listing it files the application, allotment resolution, shareholding pattern before and after, a compliance certificate and an explanation of any delay beyond Regulation 295.',
+    body: [
+      { type: 'list', items: [
+        'In-principle stage: certified Board resolution; notice and explanatory statement; shareholders’ resolution; compliance certificate from the statutory auditor, practising CA or practising CS; statement of total entitlement, shares to be allotted and shares kept in abeyance (signed by the company secretary); amended memorandum and articles or confirmation that none were needed; confirmation by the MD or CS; processing fee; latest audited annual report; contact details.',
+        'Listing stage: letter of application; certified allotment resolution; particulars of the new shares; shareholding pattern under Regulation 31 before and after the bonus; ICDR compliance certificate; dates of Board and shareholder approval, the Regulation 295 deadline and days of delay if any; MD or CS confirmation; listing fee details.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t06', title: 'SEBI (SBEB and Sweat Equity) Regulations, 2021: origin and scope',
+    key: 'The SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, in force from 13 August 2021, merged the Sweat Equity Regulations, 2002 and the SBEB Regulations, 2014 on an expert group’s advice; they apply to listed companies that issue sweat equity or run a scheme dealing in their securities that is set up, funded, guaranteed, controlled or managed by the company or its group — covering ESOS, ESPS, SARs, general employee benefit schemes and retirement benefit schemes — and ICDR’s preferential-issue rules do not apply to shares issued under them.',
+    body: [
+      { type: 'p', text: 'Companies use equity to attract and keep people: options, discounted purchases, appreciation rights, or sweat equity for know-how. Because the two older regulations covered overlapping ground, SEBI set up an expert group to revisit both, reconcile the sweat equity rules with the Companies Act and draft a combined code. The SEBI Board approved the merged regulations on 6 August 2021.' },
+      { type: 'list', items: [
+        'Covered schemes: employee stock option schemes, employee stock purchase schemes, stock appreciation rights schemes, general employee benefits schemes and retirement benefit schemes, plus sweat equity.',
+        'Covered companies: equity listed on a recognised Indian exchange, with a scheme that deals in, subscribes to or purchases the company’s securities directly or indirectly.',
+        'Not covered: unlisted companies, which follow s.62(1)(b) and Rule 12 (ESOPs) and s.54 and Rule 8 (sweat equity) of the Companies Act.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t07', title: 'Key definitions: employees, schemes and the option life cycle',
+    key: 'An “employee” for share-based schemes is a designated employee working exclusively for the company in India or abroad, or a director other than an independent director (including non-executive directors outside the promoter group), or such a person in a group, associate or holding company — but never a promoter, promoter-group member or a director holding over 10% of equity; an option is granted, vests after the vesting period, and is exercised within the exercise period at the exercise price.',
+    body: [
+      { type: 'list', items: [
+        'Contractual staff qualify if the employer designates them as employees and they work exclusively for the company or its group.',
+        'ESOS: options granted directly or through a trust. ESPS: shares offered to employees, in a public issue or otherwise, or through a trust that may buy in the market.',
+        'SAR: a right to the appreciation on a number of shares, settled in cash or shares; the Regulations cover only equity-settled SARs. Appreciation is the market price on exercise or vesting minus the SAR price.',
+        'GEBS: a scheme dealing in the company’s (or listed holding company’s) shares for welfare such as healthcare, sickness, accident, disability, death or scholarships. RBS: such a scheme for retirement benefits.',
+        'Grant: the issue of options, SARs, shares or benefits; grant date is when the compensation committee approves it.',
+        'Vesting: when the employee becomes entitled to the benefit; vesting period is the time over which that happens.',
+        'Exercise: applying for shares or cash appreciation against vested options or SARs; exercise period is the window after vesting; exercise price is what the employee pays.',
+        'Relevant date: the compensation committee meeting date for a grant; the date of notice of exercise for an exercise.',
+        'Market price: the latest closing price on the exchange on the day before the relevant date. Secondary acquisition: the trust buying existing shares on an exchange for cash.',
+        'Secretarial auditor: the practising company secretary appointed under Rule 8 of the Meetings of Board Rules for the Regulation 24A audit.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t08', title: 'Implementing schemes through an employee welfare trust',
+    key: 'A company may run schemes directly or through an irrevocable trust, decided when shareholders approve the scheme (changeable only by fresh special resolution); a trust is compulsory if the scheme uses secondary acquisition or gifts; trustees may not vote the trust’s shares, the trust may not trade derivatives, secondary acquisition is capped at 2% of paid-up capital a year and 5% in total (2% for GEBS and RBS), shares bought must be held six months, and the trust’s holding is shown as “non-promoter non-public”.',
+    body: [
+      { type: 'list', items: [
+        'One trust may run several schemes but keeps separate books and records for each.',
+        'The trust deed contains the Schedule I Part A minimum provisions (name, objects, settlor, schemes, sources and use of funds, beneficiaries, trustees’ powers, dissolution, a duty to act for employee beneficiaries) and is filed with the exchanges.',
+        'Trustees cannot be directors, KMP or promoters of the company or its group, their relatives, or anyone holding 10% or more of capital or votes. Individual or one-person-company trustees: at least two; a corporate trustee may act alone.',
+        'The company may lend to the trust under the Companies Act and Share Capital Rules to buy shares by fresh issue or secondary acquisition.',
+        'Shares held by the trust do not count towards the 25% minimum public shareholding.',
+        'Unappropriated shares bought for ESOS, ESPS or SAR schemes must be appropriated to grants by the end of the next financial year (or the year after, with compensation committee approval).',
+        'Off-market transfers only to employees under the schemes, or in an open offer, buy-back, delisting or similar exit.',
+        'Market sales only to fund an employee’s exercise price and tax, on vesting or exercise of SARs, in emergencies for GEBS or RBS (reasons recorded), in exits offered to all shareholders, to repay the loan when stock is not appropriated in time, on winding up, or with SEBI approval on an application with a ₹1 lakh fee.',
+        'The trust follows the PIT Regulations’ disclosure duties applicable to insiders and promoters.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t09', title: 'Compensation committee, shareholder approval and variation',
+    key: 'A compensation committee (constituted like the LODR Regulation 19 nomination and remuneration committee, which may itself be designated) decides eligibility, frames the detailed terms and anti-insider-trading safeguards and delegates administration to any trust; no scheme may be offered without a special resolution with Schedule I Part C disclosures, and separate resolutions are needed for secondary acquisition, for top-ups after capital expansion, for grants to subsidiary or holding company employees, and for grants to any employee of 1% or more of issued capital in a year.',
+    body: [
+      { type: 'list', items: [
+        'Detailed terms (Schedule I Part B): number of options or benefits per employee and in total, kinds of benefit, vesting conditions and lapse on termination for misconduct, the exercise period and lapse of unexercised options.',
+        'Explanatory statement (Part C): description of the scheme, total options or benefits, classes of eligible employees, vesting requirements and maximum vesting period, exercise or purchase price or pricing formula, and other particulars.',
+        'Nominee directors of institutions may take grants only if their nominating contract allows it, they do not renounce the grant to the institution, and the contract is filed with the company and the exchanges.',
+        'Variation: by special resolution, if not prejudicial to employees, with full details, rationale and beneficiaries in the notice; changes needed only to meet regulatory requirements need no shareholder approval.',
+        'Repricing of unexercised options, SARs or shares, vested or not, is allowed if a fall in the share price has made the scheme unattractive, the repricing is not detrimental to employees and shareholders approve by special resolution.',
+        'Winding up: surplus money or shares in the trust go to repay the loan, to employees, or (with shareholder approval) to another scheme, as the compensation committee recommends.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t10', title: 'Rights of employees: non-transferability, death, exit and transfer',
+    key: 'Options, SARs and other benefits are personal: they cannot be transferred, pledged or otherwise alienated and only the grantee may benefit; on death in service everything granted vests at once in the legal heirs or nominees, on permanent incapacity it vests in the employee that day, on resignation or termination unvested grants lapse while vested ones may be kept under the committee’s terms, and grants continue on transfer to an associate or under a scheme of arrangement.',
+    body: [
+      { type: 'list', items: [
+        'For ESOS and SARs the company or trustee may fund, or let empanelled brokers fund, the exercise price, tax and expenses, recovered from the sale of some of the shares (a “cashless exercise”).',
+        'The treatment of grants of employees moving under a merger, demerger or arrangement is set out in that scheme and must not prejudice the employee.',
+        'SEBI’s FAQs say grants to directors who retire continue to vest on schedule, subject to company policy.',
+        'Option holders have no dividend or voting rights until shares are issued on exercise.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t11', title: 'Listing, pre-IPO schemes, certificates and accounting',
+    key: 'Shares newly issued under a scheme are listed at once on every exchange where existing shares trade, after the company files the SEBI-format statement and takes in-principle approval before granting options or SARs; a company may make fresh grants under a pre-IPO scheme only after shareholders ratify it post-IPO, may not vary pre-IPO grants without a special resolution, appoints a merchant banker until in-principle approval, and places a secretarial auditor’s certificate of compliance before every AGM.',
+    body: [
+      { type: 'list', items: [
+        'Shares from options granted before an IPO are listed on exercise, subject to ICDR and the in-principle approval requirement.',
+        'Corporate-action adjustments to pre-IPO grants need no fresh approval.',
+        'When a holding company grants benefits to a subsidiary’s employees, the cost is disclosed in the subsidiary’s notes to accounts; any reimbursement is disclosed by both companies.',
+        'The Board discloses scheme details as SEBI specifies, in addition to Companies Act disclosures.',
+        'Companies follow the accounting standards under s.133 (Ind AS 102, share-based payment) and the ICAI Guidance Note on employee share-based payments.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t12', title: 'Administering ESOS, ESPS, SAR, GEBS and RBS',
+    key: 'ESOS and SAR schemes need disclosures to grantees, a minimum vesting period of one year (waived on death or permanent incapacity, and credited for time held under a merged company’s scheme) and give no shareholder rights until shares are issued; the company sets the exercise or purchase price freely within accounting rules; ESPS shares are locked in for at least one year; and GEBS and RBS may hold the company’s shares only up to 10% of the scheme’s total assets (lowest of book, market or fair value), certified by the secretarial auditor.',
+    body: [
+      { type: 'list', items: [
+        'ESOS: if options are not exercised in time, money paid may be forfeited; if they fail to vest because conditions were not met, it may be refunded. The company may also set a lock-in on shares issued on exercise.',
+        'ESPS: shares under the scheme carry a minimum lock-in of one year from allotment, adjusted for lock-in already served under a merged company’s scheme and lifted on death or permanent incapacity.',
+        'SAR: may be cash-settled or equity-settled at the company’s choice (only equity-settled SARs fall under the Regulations); fractional shares are paid in cash.',
+        'GEBS and RBS: must state their benefits and operation; RBS must also comply with retirement-benefit laws.'
+      ] },
+      { type: 'example', text: 'An employee holds 1,000 vested equity-settled SARs with a SAR price of ₹200. On exercise the market price is ₹290. Appreciation = (290 − 200) × 1,000 = ₹90,000. Settled in shares at ₹290, that is 90,000 ÷ 290 = 310.34 shares: the employee receives 310 shares and ₹98.60 in cash for the 0.34 fraction. Had the grant been options with an exercise price of ₹200, the employee would instead pay ₹2,00,000 to receive 1,000 shares worth ₹2,90,000.' }
+    ]
+  },
+  {
+    id: 'smcf-12-t13', title: 'LODR provisions and stock exchange formalities for employee schemes',
+    key: 'Under LODR Regulation 17(6) shareholders approve fees and compensation of non-executive directors, including limits on stock options to them each year and in total, and grants under ESOP or ESPS schemes are disclosed under Regulation 30 if material; before granting, a company seeks in-principle approval with the scheme, the Regulation 10(b) statement, notice and special resolution, secretarial auditor’s and merchant banker’s certificates, lists of large grantees and the trust deed, and after each exercise it applies for listing with the Regulation 10(c) statement, allotment resolution, money-receipt certificate, allottee list and undertakings.',
+    body: [
+      { type: 'list', items: [
+        'Regulation 30 disclosure covers options granted, the pricing formula, options vested, exercised and lapsed, money realised, shares arising, variations and diluted EPS (SEBI circular of 9 September 2015).',
+        'The module gives the Regulation 30 deadline as 24 hours. Since the July 2023 amendment it is 30 minutes for Board decisions, 12 hours for events arising within the company and 24 hours for events from outside.',
+        'Pre-issue also lists: promoters, employees granted more than 5% of the year’s grants or 1% or more of issued capital, annual report, specimen certificate, company confirmation, SEBI undertakings, reconciliation, disclosure document (ESOS and SAR) and fee.',
+        'Post-issue also needs: depository credit confirmation from the RTA, an auditor’s certificate of compliance and lock-in, a reconciliation of shares approved, allotted and outstanding, and an undertaking that the company has complied, is not restrained, has received the money and is not in breach of the Delisting Regulations or SEBI’s 2017 restrictions. The money-receipt certificate may be filed quarterly for schemes other than ESPS.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t14', title: 'Procedure for an ESOP by a listed company',
+    key: 'A listed company drafts the plan under the Companies Act and SBEB Regulations, passes a Board resolution approving it, appointing a merchant banker and calling a general meeting, passes a special resolution (filing MGT-14 within 30 days for each resolution), obtains in-principle approval, issues grant letters and option certificates, lets options vest after at least a year, receives exercise letters, allots shares at a Board meeting, credits them to demat accounts and lists them.',
+    body: [
+      { type: 'list', items: [
+        'Board notice at least 7 days ahead; general meeting notice at least 21 clear days ahead.',
+        'Grant letter with acceptance form; option certificates issued on acceptance and any upfront payment.',
+        'Vesting letter with exercise form; allotment at Board meetings held at intervals during the exercise period.',
+        'Independent directors cannot receive stock options (s.149(9) of the Companies Act and the SBEB definition of employee).'
+      ] },
+      { type: 'draft', title: 'Special resolution approving an employee stock option scheme', lines: [
+        '“RESOLVED THAT pursuant to section 62(1)(b) and other applicable provisions of the Companies Act, 2013, the rules made thereunder, the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 and the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, approval of the members be and is hereby accorded to the {{Name}} Employee Stock Option Scheme {{year}} (“the Scheme”) and to the Board, [[acting through its Nomination and Remuneration Committee designated as the Compensation Committee]], to create, grant, offer and allot from time to time to eligible employees of the Company, [[excluding promoters, members of the promoter group, independent directors and directors holding more than ten per cent of the outstanding equity shares]], not more than {{number}} options exercisable into not more than {{number}} equity shares of ₹{{face value}} each.',
+        'RESOLVED FURTHER THAT [[the options shall vest not earlier than one year and not later than {{number}} years from the date of grant]], shall be exercisable within {{number}} years from vesting at an exercise price of ₹{{price}} per share [[or such price as the Committee may determine in accordance with the applicable accounting standards]], and the Scheme shall be implemented [[directly by the Company / through the {{Name}} Employee Welfare Trust]].',
+        'RESOLVED FURTHER THAT the shares allotted on exercise shall rank pari passu with the existing equity shares, [[the number of options and the exercise price shall be adjusted fairly for corporate actions such as bonus, split or rights issues]], and the Board be authorised to obtain in-principle approval and listing of the shares and to do all acts necessary to give effect to this resolution.”'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t15', title: 'Sweat equity under the Companies Act',
+    key: 'Sweat equity shares (s.2(88)) are equity shares issued to directors or employees at a discount or for non-cash consideration for know-how, intellectual property rights or value additions; under s.54 they must be of an existing class, authorised by special resolution stating the number, market price, consideration and the classes of recipients, rank pari passu with other equity, and — for unlisted companies — follow Rule 8: a registered valuer’s price and valuation, a cap of 15% of paid-up capital a year and 25% in total (50% for start-ups within ten years of incorporation) and a three-year lock-in.',
+    body: [
+      { type: 'list', items: [
+        'Any company may issue sweat equity: one-person, private, public, Section 8, listed or unlisted.',
+        'ESOP versus sweat equity: an option vests no earlier than a year after grant and the employee pays the exercise price; sweat equity is allotted at once with no vesting, as a reward for a contribution already made or committed.',
+        'Employee under Rule 8: a permanent employee working in India or abroad, a director (whole-time or not), or such a person of a subsidiary or holding company.',
+        'Value additions: actual or expected economic benefits from an expert or professional’s know-how or IP, not already paid for or included in normal remuneration.',
+        'The gist of the valuation report is sent to members with the notice. The special resolution is valid for 12 months.',
+        'Sweat equity is not a preferential issue: ICDR Regulation 2(1)(nn) and Rule 8(13) exclude it.'
+      ] },
+      { type: 'section', act: 'Companies Act, 2013', sec: '54', name: 'Issue of sweat equity shares', text: '(1) A company may issue sweat equity shares of a class of shares already issued if (a) the issue is authorised by a special resolution; (b) the resolution specifies the number of shares, the current market price, the consideration if any, and the class or classes of directors or employees to whom they are to be issued; and (d) in the case of a listed company, they are issued in accordance with SEBI’s regulations, and otherwise in accordance with the prescribed rules. (2) The rights, limitations, restrictions and provisions applicable to equity shares apply to sweat equity shares, whose holders rank pari passu with other equity shareholders.' },
+      { type: 'p', text: 'Whether sweat equity may go to an independent director is not settled expressly: s.149(9) bars only stock options, and both the Rules and the SBEB Regulations define employee for sweat equity to include any director. In practice it would sit uneasily with independence, since the shares must reward know-how or IP the director contributes.' }
+    ]
+  },
+  {
+    id: 'smcf-12-t16', title: 'Sweat equity by listed companies under the SBEB Regulations',
+    key: 'A listed company may issue sweat equity to employees and directors for know-how, IP or value additions up to 15% of paid-up capital a year and 25% in total (IGP companies 15% a year and 50% in total for ten years from incorporation), priced as a preferential issue to non-QIBs, with each issue approved by a separate special resolution valid for 12 months carrying Schedule II disclosures, promoter recipients approved also by a majority of non-promoter votes, the IP valued by a merchant banker with a CA’s certificate, and lock-in as for preferential issues.',
+    body: [
+      { type: 'list', items: [
+        'Employee for sweat equity: an employee working in India or abroad, or a director, whole-time or not.',
+        'Schedule II disclosures: number of shares; current market price; valuation of the know-how, IP or value addition with the report or its basis; names of recipients and their relationship to the company; consideration; issue price; effect on the managerial-remuneration ceiling; adherence to SEBI’s accounting policies; diluted EPS.',
+        'Promoters and promoter group: approved by a simple majority of shareholders, with postal ballot or e-voting, and promoters may not vote.',
+        'Valuation: by a merchant banker, who may consult experts and must obtain an independent CA’s certificate that the valuation follows accounting standards.',
+        'Accounting: non-cash consideration that is a depreciable or amortisable asset is capitalised; otherwise it is expensed.',
+        'Managerial remuneration: sweat equity to a director or manager for non-cash consideration that cannot be capitalised counts towards the limits under ss.196 and 197.',
+        'If the company later makes a public issue, ICDR lock-in and promoters’ contribution rules apply; acquisitions of sweat equity are subject to the Takeover Regulations.',
+        'Within 7 days of issue the company tells the exchanges the number, price, amount received, recipients and the change in capital and shareholding; the secretarial auditor’s certificate of compliance is placed before the next general meeting.',
+        'Unlisted companies going public after issuing sweat equity must comply with ICDR.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-12-t17', title: 'Procedure for issuing sweat equity shares',
+    key: 'The company settles the number, market price, consideration and recipients, holds a Board meeting (7 days’ notice) to approve the proposal and call a general meeting (filing MGT-14), passes a special resolution at a meeting called on 21 clear days’ notice and files MGT-14, allots within 12 months by Board resolution, files PAS-3 within 30 days, obtains listing approval if listed, and places the secretarial auditor’s certificate before the next general meeting.',
+    body: [
+      { type: 'list', items: [
+        'Listed companies issuing to promoters: simple majority with postal ballot, promoters abstaining, a separate resolution for each issue.',
+        'Unlisted companies: registered valuer’s fair price and IP valuation report addressed to the Board; gist sent with the notice; three-year lock-in.',
+        'The module’s check-point list mixes the listed and unlisted rules; for listed companies the lock-in follows ICDR’s preferential-issue rules and the IP is valued by a merchant banker.'
+      ] }
+    ]
+  }
+];
+LEARN.smcf['smcf-12'].cases = {};
+
+/* ───────────── Chapter 13 · Listing and Issuance of Securities in IFSC ───────────── */
+LEARN.smcf['smcf-13'] = [
+  {
+    id: 'smcf-13-t01', title: 'Why list in an IFSC',
+    key: 'An International Financial Services Centre such as GIFT City lets Indian and foreign issuers raise money from global investors in foreign currency from Indian soil; s.23(3) of the Companies Act, notified on 28 September 2020, allows Indian public companies to list equity in permissible foreign jurisdictions including the IFSC, and the IFSC has its own stock exchanges, clearing corporations and depositories regulated by the International Financial Services Centres Authority.',
+    body: [
+      { type: 'p', text: 'International capital drives growth, and the IFSC is meant to tap global flows for India’s needs while giving international issuers a competitive platform. Before IFSCA existed, equity listing in the IFSC was governed by a patchwork: SEBI’s IFSC Guidelines, 2015, parts of the ICDR Regulations, the Companies Act and the depository receipts scheme. IFSCA, set up under the IFSCA Act, 2019, replaced this with a single code built on global practice and ease of doing business.' },
+      { type: 'list', items: [
+        'Cross-border listing lets a company pick an exchange that suits its financing needs beyond its home market.',
+        'IFSCA allowed start-ups to list (to build a fintech ecosystem) and SPACs to list (so sponsors can raise money for acquisitions).',
+        'It enabled listing of green, social, sustainability and sustainability-linked bonds, to make the IFSC a centre for sustainable finance in line with the Paris Agreement and the SDGs.',
+        'Market infrastructure institutions in GIFT-IFSC: two international stock exchanges (India INX and NSE IFSC), their clearing corporations, and depositories.'
+      ] },
+      { type: 'casestudy', text: 'Dr. Reddy’s Laboratories made the first listing of depository receipts in the IFSC in December 2020, and IRFC listed US$500 million of green bonds exclusively on IFSC exchanges in January 2022.', ref: 'cs-01' },
+      { type: 'p', text: 'In 2024 the Government notified the Companies (Listing of equity shares in permissible jurisdictions) Rules and amended the FEMA non-debt rules so that Indian public companies, listed or unlisted, can list equity directly on IFSC exchanges. IFSCA has also replaced the 2021 Regulations described in this chapter with the IFSCA (Listing) Regulations, 2024; check the current thresholds before relying on the figures below.' }
+    ]
+  },
+  {
+    id: 'smcf-13-t02', title: 'The IFSCA (Issuance and Listing of Securities) Regulations, 2021',
+    key: 'Notified on 16 July 2021, the Regulations are a single framework for issuing and listing specified securities and debt securities by companies incorporated in the IFSC, in India or in a foreign jurisdiction, with dedicated chapters for start-ups, SMEs, SPACs and ESG debt; an MCA notification of 5 August 2021 under s.393A exempts foreign companies from the prospectus rules of ss.387–392 for offers in the IFSC, which made foreign listings possible.',
+    body: [
+      { type: 'list', items: [
+        'Specified securities: equity shares and convertible securities. SR equity shares carry superior voting rights.',
+        'Debt securities: non-convertible instruments that create or acknowledge debt, including debentures and bonds.',
+        'Depository receipt: a negotiable instrument representing underlying securities of a company listed in another jurisdiction.',
+        'Foreign jurisdiction: a country other than India whose securities regulator signs the IOSCO multilateral MoU (Appendix A) or a bilateral MoU with IFSCA, and which is not on FATF’s high-risk or non-cooperating lists.',
+        'SPAC: a company with no operating business formed mainly to effect a business combination, that is, a merger, amalgamation or acquisition of shares or assets of operating companies.',
+        'Key managerial personnel: the core management team one level below the executive directors, functional heads, KMP under the Companies Act and anyone the issuer declares.',
+        'Listed company: one whose specified securities or DRs are listed on an IFSC exchange. Lead manager: the merchant banker managing the issue and running the book.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-13-t03', title: 'Applicability and who may list',
+    key: 'The Regulations cover IPOs and FPOs of specified securities, listing by start-ups and SMEs, secondary listings, SPAC IPOs, rights and preferential issues, depository receipts, debt securities and ESG debt; any issuer must be validly incorporated, operate under its constitution and list in line with its home law, and is barred if it or its promoters, promoter group, controlling shareholders, directors or selling shareholders are debarred from the capital market, wilful defaulters or fugitive economic offenders.',
+    body: [
+      { type: 'p', text: 'Securities to be listed must be freely transferable and held in demat form. IFSCA may add other securities to the list of what can be issued and listed.' }
+    ]
+  },
+  {
+    id: 'smcf-13-t04', title: 'Initial public offer in the IFSC',
+    key: 'An issuer may make an IPO if it has operating revenue of at least US$20 million in the preceding year or an average consolidated pre-tax profit of at least US$1 million over three years, and has been in business at least three years before filing; the issue must be at least US$15 million, and it succeeds only if at least 75% is subscribed by at least 200 subscribers.',
+    body: [
+      { type: 'p', text: 'The module’s round-up lists the three conditions with “or”; the Regulations read the revenue and profit tests as alternatives, with the three-year business history required in addition.' },
+      { type: 'example', text: 'A Singapore fintech with operating revenue of US$18 million last year and pre-tax profits of US$0.8 million, US$1.1 million and US$1.4 million over three years, in business for five years, plans a US$40 million IPO on an IFSC exchange. It fails the revenue test but its average profit is US$1.1 million, so it qualifies. The issue clears the US$15 million minimum; it will succeed only if bids reach US$30 million (75%) from at least 200 investors.' }
+    ]
+  },
+  {
+    id: 'smcf-13-t05', title: 'Follow-on offers, fast track and rights or preferential issues',
+    key: 'A listed issuer may make a follow-on offer with merchant bankers as lead managers and full, true disclosures; shares offered for sale must have been held for a year before filing (with exceptions for merger shares and bonus shares on year-old holdings); a fast-track FPO is open to issuers listed 18 months with three years’ clean compliance, no pending IFSCA show-cause notice, no qualified audit opinions and no disclosed material irregularities; rights and preferential issues follow exchange and IFSCA requirements.',
+    body: [
+      { type: 'list', items: [
+        'Holding period counts time held as convertible securities or DRs before conversion.',
+        'Bonus shares count only if issued out of free reserves and premium existing at the end of the year before filing, not revaluation reserves or unrealised profits.',
+        'If the issuer has been listed less than three years, the clean-compliance and audit-opinion tests run from listing.',
+        'The offer document contains a summary, risk factors, general information, capital structure and other material disclosures; IPO rules on timing, size, pricing, offer period, subscription, underwriting, allotment, listing, post-issue reports and the ban on incentives apply to FPOs.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-13-t06', title: 'Listing by start-ups and SMEs',
+    key: 'A start-up may list with or without a public offer if it files within ten years of incorporation, its turnover has never exceeded US$20 million in any year, and it is innovating or has high potential for jobs or wealth creation; an SME may list if its turnover has never exceeded US$50 million; public issues are US$2–15 million with reservations of up to 20% for employees, directors and shareholders of listed group companies, and need 75% subscription from at least 50 subscribers.',
+    body: [
+      { type: 'list', items: [
+        'In-principle approval: the exchange decides within 30 days of complete information; with several exchanges, one is chosen as designated exchange.',
+        'Listing without a public offer: an information document filed with IFSCA (with fee) and the exchanges, with the lead manager’s due-diligence certificate.',
+        'Reservations are on a competitive basis and disclosed in the offer document.'
+      ] },
+      { type: 'p', text: 'The module’s test question describes a start-up whose turnover exceeded US$20 million in a year. Because the test is “any of the financial years since incorporation”, that start-up is not eligible under the start-up route even though it filed within ten years; it could consider the SME route if its turnover never exceeded US$50 million.' }
+    ]
+  },
+  {
+    id: 'smcf-13-t07', title: 'Special purpose acquisition companies: concept and eligibility',
+    key: 'A SPAC is a shell company with no operating business that raises money through an IPO, keeps it in escrow and then acquires an operating business; a SPAC from the IFSC, India or a foreign jurisdiction may list in the IFSC if no target has been identified before the IPO, it has redemption and liquidation provisions, and its sponsor has a disclosed track record in SPACs, business combinations, fund management or merchant banking; the IPO must be at least US$50 million and sponsors hold 15–20% of post-issue capital.',
+    body: [
+      { type: 'p', text: 'SPACs boomed in the US as an alternative to a traditional IPO. The parties are the sponsors or founders, investors, underwriters and institutional PIPE investors who add money at the acquisition. The cycle runs: formation, IPO, proceeds into escrow, search for a target, shareholder vote on the combination, and liquidation if no deal closes within 36 months of listing.' },
+      { type: 'list', items: [
+        'Sponsors must also subscribe, before or with the IPO, at least the lower of 2.5% of the issue size or US$10 million.',
+        'Minimum application US$100,000; at least 75% subscribed by at least 50 subscribers; no applicant allotted more than 10% of post-issue capital; allotment proportionate or discretionary as disclosed.',
+        'The IPO may be underwritten; at least half the underwriting commission is deferred into escrow until the combination succeeds and is forfeited if the SPAC liquidates.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-13-t08', title: 'SPAC investor protection: escrow, vote, redemption and liquidation',
+    key: 'All SPAC IPO proceeds sit in an interest-bearing escrow controlled by an independent custodian, invested only in short-term investment-grade liquid instruments; the business combination needs approval of a majority of non-sponsor shareholders after a detailed prospectus, dissenters and holders on a change of control can redeem for their pro rata share of escrow, the target must be worth at least 80% of escrow, there may be no related-party link with sponsors, the deal must close within 36 months, and sponsors’ and the target’s insiders are locked in for a year.',
+    body: [
+      { type: 'list', items: [
+        'Escrow interest may be withdrawn only for taxes and, with a special resolution of non-sponsor shareholders, for working capital.',
+        'The 80% test excludes deferred underwriting commission and taxes on escrow income.',
+        'If no combination closes in time, the escrow is liquidated and returned; sponsors do not share in the liquidation proceeds.',
+        'The resulting company must meet IFSC listing eligibility within 180 days and then follows the continuing listing obligations.',
+        'Lock-in of one year from closing applies to the sponsors and to the resulting company’s promoters, promoter group, controlling shareholders, directors and KMP.'
+      ] },
+      { type: 'example', text: 'A SPAC raises US$100 million. The underwriters’ commission is US$4 million, of which US$2 million is deferred into escrow; escrow interest has created US$0.5 million of tax liability. The target must have a fair value of at least 80% × (100 − 2 − 0.5) = US$78 million. If holders of 30% of the shares vote against the deal, they can redeem and receive about US$29.25 million (30% of the US$97.5 million net escrow), so the SPAC may need PIPE money to complete the purchase.' }
+    ]
+  },
+  {
+    id: 'smcf-13-t09', title: 'Secondary listing',
+    key: 'A company already listed in India (outside the IFSC) or in a foreign jurisdiction may list its specified securities on an IFSC exchange without a public offer by applying in the manner the exchange specifies and meeting its and IFSCA’s requirements, or with a public offer, in which case the IPO rules on lead managers, in-principle approval, offer document, pricing, size, subscription, underwriting, allotment and listing apply.',
+    body: [
+      { type: 'p', text: 'Secondary listing lets a company already trading at home reach investors who prefer to deal in dollars in GIFT City without moving its primary listing. Without an offer, no new money is raised: existing shares or DRs simply become tradable on the IFSC exchange. With an offer, the company raises fresh capital and must meet the full IPO process, including a lead manager’s due diligence on the offer document.' },
+      { type: 'list', items: [
+        'Eligible: companies with specified securities listed in India outside the IFSC, or in a foreign jurisdiction as defined.',
+        'Without public offer: application in the exchange’s format and compliance with the exchange’s and IFSCA’s requirements.',
+        'With public offer: IPO provisions on lead managers, in-principle approval, offer document, timing, disclosures, pricing, offer period, size, minimum subscription, underwriting, allotment, listing, post-issue report and the ban on incentives apply as they would to an IPO.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-13-t10', title: 'Depository receipts in the IFSC',
+    key: 'A company incorporated in India (outside the IFSC) or a foreign jurisdiction may issue DRs if it is authorised to and its home law permits; the underlying securities must be freely transferable, in demat, fully paid, free of liens, ranking pari passu and listed at home before the DRs list; an IPO of DRs must be at least US$700,000, priced with the lead manager or by book building, open three to ten working days, with allotment, payment and refunds within five working days; DRs already listed elsewhere may list without an offer.',
+    body: [
+      { type: 'list', items: [
+        'All DRs are freely negotiable.',
+        'The issuer signs a dematerialisation agreement with the depository for the DRs.',
+        'Listing is permitted only if subscriptions reach US$700,000; DRs list within the period the exchange sets.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-13-t11', title: 'Listing debt securities in the IFSC',
+    key: 'IFSC exchanges may list debt (standalone issues or medium-term note programmes) issued by IFSC entities, by Indian or foreign issuers in any currency other than the rupee, by supranational, multilateral or statutory bodies, by municipalities and government-notified SPVs (for example for smart cities), by sovereign-guaranteed issuers, and masala bonds; IFSC-incorporated issuers must list their debt, private placements need a minimum of US$100,000 per investor, ratings may come from IFSCA-registered, Indian or foreign agencies and must be disclosed if obtained.',
+    body: [
+      { type: 'list', items: [
+        'Public issues require compliances such as a trustee and a debenture redemption reserve, as IFSCA or the exchange specifies.',
+        'Exchanges may relax requirements for supranational and multilateral bodies, sovereign-guaranteed issuers and others IFSCA specifies.',
+        'Masala bonds are rupee-denominated bonds sold abroad and settled in foreign currency, so investors, not the issuer, bear the currency risk.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-13-t12', title: 'ESG debt securities',
+    key: 'Green bonds fund projects with environmental benefits, social bonds fund projects for groups such as the poor, marginalised, unemployed, women, disabled and displaced, sustainability bonds combine both, and sustainability-linked bonds tie the coupon to the issuer’s performance on set KPIs while the money may go to general purposes; labels must align with ICMA principles, the Climate Bonds Standard, ASEAN or EU standards, an Indian authority’s framework or other international standards, and an independent external reviewer is mandatory.',
+    body: [
+      { type: 'list', items: [
+        'Reviewer: independent of the issuer, its directors, senior management, KMP and advisers; paid so as to avoid conflicts; expert in ESG debt.',
+        'Green, social and sustainability bonds disclose in the offer document the ESG objectives, how projects are evaluated and selected, the use of proceeds and how deployment will be tracked; after listing they report annually, until fully allocated, on utilisation, allocation and impact.',
+        'Sustainability-linked bonds disclose the rationale and fit with the issuer’s sustainability and business strategy, and follow the pre- and post-issue duties of the standard they align with.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-13-t13', title: 'Listing obligations in the IFSC',
+    key: 'An IFSC-listed entity must prepare information under applicable accounting standards with an independent, qualified auditor, give exchanges and investors timely, accurate, plain-language and non-misleading information through channels with equal access, file periodic and event-based reports on time, and appoint a qualified company secretary as compliance officer responsible for conformity, coordination with IFSCA, exchanges and depositories, and the correctness of filings.',
+    body: [
+      { type: 'list', items: [
+        'The listed entity must ensure its KMP, directors, promoters, controlling shareholders and others dealing with it meet the conditions the Regulations place on them.',
+        'Periodic reports must let investors track performance over time and judge the entity’s current position.',
+        'Disclosures follow the spirit as well as the letter of the rules, in the interest of all stakeholders.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-13-t14', title: 'Sustainable finance and fund management at the IFSC',
+    key: 'IFSCA has a strategy for sustainable finance across capital markets, banking, insurance and fintech, helped by the IFSC’s cost and tax advantages — ESG-labelled debt listed on IFSC exchanges reached US$5,234 million in 2021–22 — and it replaced the SEBI-derived rules for AIFs, REITs, InvITs and portfolio managers with a single IFSCA (Fund Management) Regulations, 2022, based on the report of an expert committee chaired by Nilesh Shah submitted on 31 January 2022.',
+    body: [
+      { type: 'p', text: 'Funds in the IFSC were first governed by the SEBI AIF Regulations, with separate IFSCA frameworks later issued for REITs, InvITs and portfolio management, and nothing yet for funds aimed at non-institutional investors. The expert committee recommended a unified fund-management regime in line with other global centres. The module says the draft was approved in March 2022; the Regulations were notified in April 2022 and took effect on 1 May 2022, and IFSCA replaced them with the IFSCA (Fund Management) Regulations, 2025. Check the current version for registration categories and scheme thresholds.' }
+    ]
+  }
+];
+LEARN.smcf['smcf-13'].cases = {
+  'cs-01': { title: 'First listings at GIFT-IFSC: Dr. Reddy’s DRs and IRFC green bonds', citation: 'NSE IFSC, 9 December 2020; IFSC exchanges, 24 January 2022', text: 'Dr. Reddy’s Laboratories, whose equity shares trade on BSE and NSE and whose American Depositary Receipts trade on the New York Stock Exchange, listed its depository receipts on NSE IFSC on 9 December 2020 as a secondary listing without a fresh offer. It was the first DR listing in the IFSC since the centre opened in 2015, and showed that an Indian company already listed abroad could add an IFSC line for international investors trading in dollars from GIFT City.\nOn 24 January 2022 Indian Railway Finance Corporation listed US$500 million of green bonds exclusively on IFSC exchanges, the first central public sector enterprise to list offshore bonds only in the IFSC rather than in London or Singapore. The issue sat within IFSCA’s ESG debt framework, which requires alignment with an international standard, an external review and annual reports on allocation and impact.' }
+};
+
+/* ───────────── Chapter 14 · Raising of Funds from Debt and Procedural Aspects ───────────── */
+LEARN.smcf['smcf-14'] = [
+  {
+    id: 'smcf-14-t01', title: 'Why India needs a corporate bond market',
+    key: 'A deep corporate bond market supplements bank credit with long-term money, steadies financing when equity markets are volatile, lets firms match asset and liability maturities and makes the economy less exposed to volatile capital flows; it gained urgency as banks’ bad loans rose and infrastructure needs grew, and regulators have added partial credit enhancement by banks, information repositories, electronic book building, tighter rating standards, ISIN consolidation, tri-party repo and removal of the 1% security deposit for public debt issues.',
+    body: [
+      { type: 'p', text: 'Banks remain India’s main lenders, but top-rated firms increasingly borrow through bonds. Infrastructure in particular needs very long-dated money that banks, funded by short-term deposits, cannot comfortably provide. A debenture or bond lets a company borrow directly from investors for a fixed term at a coupon; non-convertible debentures usually pay higher rates than convertible ones because they carry no equity upside.' },
+      { type: 'list', items: [
+        'Partial credit enhancement lets banks guarantee part of a bond so that it earns a higher rating.',
+        'Exchanges and depositories run repositories of primary issues and secondary trades.',
+        'Electronic book building brings transparency to private placements.',
+        'Consolidating ISINs (fewer, larger issues) concentrates liquidity.',
+        'Tri-party repo in corporate bonds on exchanges improves liquidity and price discovery.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-14-t02', title: 'The debt market and its segments',
+    key: 'India’s debt market has a government securities segment (Central and State Government securities, treasury bills, zero coupon and floating rate bonds), which dominates outstanding issues and trading, and a corporate segment of financial-institution bonds, PSU bonds and corporate debentures; government securities trade on the RBI’s Negotiated Dealing System, while corporate bonds, mostly privately placed, are now usually listed on BSE or NSE and held in demat with NSDL or CDSL.',
+    body: [
+      { type: 'list', items: [
+        'Any legal entity may issue fixed income securities: governments, public bodies, statutory corporations, banks, institutions and companies.',
+        'Holdings of government securities of banks, primary dealers and institutions are kept by the RBI; others hold through depositories.',
+        'The Negotiated Dealing System is an electronic platform for government securities and money market dealing, including bids in RBI auctions, linked to the Securities Settlement System.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-14-t03', title: 'Regulatory framework for debt securities',
+    key: 'Debentures are governed by s.71 of the Companies Act with Rule 18 of the Share Capital and Debentures Rules; convertible debt follows ICDR disclosure norms for the equity it converts into; listed non-convertible securities follow Chapter V (Regulations 49–62) of LODR; and issue and listing follow the SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021, notified 9 August 2021, which merged the 2008 debt securities and 2013 NCRPS regulations, with a single operational circular (first 10 August 2021, revised since) and the Debenture Trustee Regulations, 1993 alongside RBI rules.',
+    body: [
+      { type: 'list', items: [
+        'The NCS Regulations cover debt securities, non-convertible redeemable preference shares, perpetual debt instruments and perpetual non-cumulative preference shares (and similar non-equity regulatory capital of banks and NBFCs), and commercial paper; together these are “non-convertible securities”.',
+        'Debt securities: non-convertible instruments with a fixed maturity that create or acknowledge debt, secured or not, but not security receipts, securitised debt, RBI-regulated money market instruments or government bonds.',
+        'The listing agreement between issuer and exchange is now replaced by LODR obligations.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-14-t04', title: 'Main reforms under the NCS Regulations',
+    key: 'The NCS Regulations let even a newly incorporated entity (other than an unlisted REIT or InvIT) list privately placed debt if it issues only to QIBs on the EBP platform; removed the AA- rating and three-year tenure floors for public NCRPS, the four-issue cap per shelf prospectus and the ₹100 crore minimum for public debt; cut the abridged prospectus to about ten pages; made debenture trustees and their due diligence mandatory even for private placements; allowed call and put options in private placements with a 12-month exercise gap; and made EBP compulsory for private placements of ₹50 crore or more a year.',
+    body: [
+      { type: 'list', items: [
+        'Earlier, an issuer needed a three-year track record to tap the listed bond market; the new route helps infrastructure SPVs, new NBFCs and listed REITs and InvITs.',
+        'Roll-over of debt securities may now be approved by e-voting as well as postal ballot.',
+        'Risk factors must follow set parameters covering risks of the issuer and the instrument.',
+        'An issuer that has cured a payment default at least 30 days before filing may file a shelf prospectus.',
+        'Security may be created over assets of the issuer, its subsidiaries, holding or associate companies, in line with the Companies Act.',
+        'NBFCs and housing finance companies give asset-liability management disclosures even in private placements.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-14-t05', title: 'Debentures under the Companies Act and their types',
+    key: 'A debenture (s.2(30)) includes debenture stock, bonds and any instrument evidencing a company’s debt, secured or not; under s.71 convertible debentures need a special resolution, debentures cannot carry votes, a debenture redemption reserve is created where the Rules require, debenture trustees are mandatory when offering to the public or more than 500 members, and the Tribunal can restrain further borrowing or order redemption; debentures are classed by security, tenure, convertibility and negotiability.',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '71', name: 'Debentures', text: '(1) A company may issue debentures with an option to convert them into shares, wholly or partly, at redemption, if approved by special resolution. (2) No debentures shall carry voting rights. (4) A debenture redemption reserve shall be created out of profits available for dividend, to be used only for redemption. (5) No prospectus or offer to the public or to more than 500 members shall be made unless debenture trustees are appointed. (7) A clause exempting a trustee from liability for breach of trust where he fails to show due care is void, subject to exemptions agreed by holders of three-fourths in value. (9) If the trustee concludes that assets are or may become insufficient, it may petition the Tribunal to restrict further liabilities. (10) On failure to redeem or pay interest, the Tribunal may order immediate redemption. (11) A contract to take up and pay for debentures may be enforced by specific performance.' },
+      { type: 'list', items: [
+        'Security: secured debentures carry a charge, usually on immovable property; unsecured (“naked”) debentures carry higher interest and higher risk.',
+        'Tenure: redeemable within 10 years under Rule 18 (up to 30 years for infrastructure companies), at par or premium; the module calls irredeemable debentures by the heading of convertibility, but Indian companies cannot issue perpetual debentures except as regulated capital of banks and NBFCs.',
+        'Convertibility: fully convertible, non-convertible, partly convertible (a convertible and a redeemable part) and optionally convertible at the holder’s choice.',
+        'Negotiability: bearer debentures pass by delivery; registered debentures pass only by registered transfer and are paid to the registered holder. Listed debentures today are held in demat.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-14-t06', title: 'Market-linked debentures',
+    key: 'Market-linked debentures return the principal with a coupon tied to equity indices, derivatives, MIBOR, inflation or other benchmarks rather than a fixed rate; only principal-protected instruments count as debt securities under the NCS Regulations, the issuer needs net worth of at least ₹100 crore, ratings carry the prefix “PP-MLD”, and the offer document must show a scenario analysis, model-risk and credit-risk warnings, annualised returns, valuation sources, distributor commissions and premature redemption terms.',
+    body: [
+      { type: 'p', text: 'A plain NCD pays a fixed coupon and repays principal at maturity. An MLD is a structured product: when the market does well it can beat an NCD; when it does badly the return can be nil, although the principal remains protected (subject to the issuer’s credit). Investors therefore take model risk, because the payoff depends on derivative hedges that may not behave as the models predict.' },
+      { type: 'p', text: 'Since the Finance Act, 2023, gains on MLDs are taxed as short-term capital gains whatever the holding period, which removed their earlier tax advantage, and SEBI has since tightened the framework further (including higher minimum ticket sizes and independent valuation). Check the current operational circular.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t07', title: 'Bonds: kinds and risks',
+    key: 'A bond is a debt instrument under which the issuer repays the face value at maturity and pays a coupon, usually half-yearly or yearly; kinds include fixed-rate, floating-rate, inflation-indexed, perpetual, callable and puttable, zero-coupon, convertible, green, municipal, secured or unsecured bonds and government securities; investors face interest rate, credit, inflation, reinvestment and liquidity risk.',
+    body: [
+      { type: 'list', items: [
+        'Callable bonds pay a higher coupon because the issuer may redeem early when rates fall; puttable bonds pay less because the investor may demand early repayment.',
+        'Zero-coupon bonds are issued at a discount and redeemed at par.',
+        'Government securities are treated as risk-free and are the benchmark for pricing other bonds.',
+        'Interest rate risk: when market rates rise, existing bond prices fall. Reinvestment risk: when rates fall, coupons and principal are reinvested at lower yields.'
+      ] },
+      { type: 'example', text: 'A company holds a 3-year bond of face value ₹1,000 with an 8% annual coupon. If market yields on similar bonds rise to 9%, the bond’s price falls to about 80/1.09 + 80/1.09² + 1,080/1.09³ ≈ ₹974.7, because a buyer can now get 9% elsewhere. If yields fall to 7%, the price rises to about ₹1,026.2. Selling before maturity therefore exposes the holder to interest rate risk; holding to maturity returns the full ₹1,000.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t08', title: 'Online bond platform providers',
+    key: 'Under SEBI’s circular of 14 November 2022 and Regulation 51A of the NCS Regulations, anyone running an electronic platform (other than an exchange or EBP) on which listed or to-be-listed debt is offered must be an Indian company registered as a stock broker in the debt segment and approved by an exchange, may offer only listed debt and debt being listed through a public issue, and must have a CS as compliance officer, two experienced KMP, SCORES access, robust technology and risk management, and redress complaints within 30 days.',
+    body: [
+      { type: 'list', items: [
+        'It must follow the advertisement code, disclose conflicts with related parties, keep data secure and retrievable, and have procedures for suspensions, cancellations and system failures.',
+        'Minimum disclosures for each bond: issuer, security name and ISIN; secured or unsecured; seniority; mode and date of issue; rating, agency, date and rationale; face value and clean and dirty price; coupon type, rate and frequency; maturity; debenture trustee; current yield and yield to maturity with calculation; offer documents.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-14-t09', title: 'Electronic Book Provider mechanism: who and what',
+    key: 'Most corporate bonds are privately placed, and before 2016 they were negotiated by telephone with little transparency; SEBI’s circular of 21 April 2016 created the Electronic Book Provider platform for online bidding and allotment, now compulsory for private placements of debt and NCRPS of ₹50 crore or more in a year (single, shelf or cumulative issues, including green shoe), for all placements by issuers under three years old, and for regulatory capital instruments of banks and NBFCs; QIBs and non-QIBs authorised by the issuer may bid.',
+    body: [
+      { type: 'list', items: [
+        'Smaller issues, municipal debt, commercial paper and certificates of deposit may use the platform voluntarily.',
+        'The issuer complies with s.42 of the Companies Act, counting non-QIBs bidding through arrangers towards the private-placement limits.',
+        'The placement memorandum and term sheet go to the EBP at least two working days before opening (five for a first-time issuer) and state the issue size and green shoe (not more than five times the base), coupon type, bid dates, minimum bid lot, open or closed bidding, uniform or multiple yield allotment, settlement route and T+1 or T+2 cycle.',
+        'An estimated cut-off yield may be given to the EBP at least an hour before bidding opens; it stays secret unless the issuer withdraws because the actual cut-off is higher.',
+        'After closing, the issuer posts allotment details by investor category.',
+        'Participants enrol once with KYC through SEBI-registered KYC agencies; no bots or algorithms; a participant may bid through arrangers up to the lower of ₹100 crore or 5% of the base issue; arrangers disclose proprietary, client and consolidated bids.'
+      ] },
+      { type: 'p', text: 'The module cites the 2021 and October 2022 operational circulars; SEBI issued a fresh master circular for NCS issues in 2024 and has amended EBP rules since. Check the current version for thresholds.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t10', title: 'EBP bidding, allotment, settlement and withdrawal',
+    key: 'Bidding runs 9 a.m. to 5 p.m. on exchange working days for at least an hour, announced a working day ahead; bids are anonymous and in price, coupon (four decimals) or spread; in the last ten minutes bids may only improve; allotment follows price-time or yield-time priority on a uniform or multiple yield basis, pro rata on ties; an anchor portion up to 30% of the base issue may be allotted at the issuer’s discretion; pay-in is T+1 or T+2 via clearing corporation or escrow; defaulting bidders are barred for 30 days, and an issuer that withdraws without good reason for seven days.',
+    body: [
+      { type: 'list', items: [
+        'Bid timing may be changed at most twice, at least a day before bidding.',
+        'Coupon fixed by issuer: bids are in price. Coupon discovered: bids are in coupon or spread.',
+        'Open bidding shows cumulative demand at each level in real time; closed bidding shows it after closing.',
+        'Issuer withdrawal is penalty-free if the base issue is not fully bid, bidders default so the base cannot be met, or the cut-off yield exceeds the disclosed estimate (which the EBP then publishes).',
+        'Escrow route: the escrow bank confirms receipts to the RTA, the RTA reconciles with the EBP and informs the issuer, the issuer initiates the corporate action, and the RTA then tells the bank to release funds. Pay-in from an unregistered account cancels the bid.',
+        'Arrangers whose clients default three times are barred for seven days.',
+        'The EBP provides the platform, publishes documents at once, keeps backups and audit trails, prevents fat-finger errors, handles bidding grievances, standardises procedures with other EBPs and is audited by a CISA at least yearly.'
+      ] },
+      { type: 'example', text: 'An NBFC places ₹200 crore of 3-year NCDs with the coupon to be discovered. Bids: A ₹80 crore at 8.10%, B ₹70 crore at 8.15%, C ₹60 crore at 8.20%. Sorted by yield, A and B fill ₹150 crore and C gets the remaining ₹50 crore, so the cut-off is 8.20%. Under uniform yield allotment, all three receive an 8.20% coupon and pay face value. Under multiple yield allotment, each pays a price adjusted to its own bid, so A, having bid 8.10%, pays a little above face value for an 8.20% coupon.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t11', title: 'Request for Quote platform for secondary trades',
+    key: 'Corporate bonds trade mostly over the counter, negotiated bilaterally and reported for settlement; since February 2020 BSE and NSE run Request for Quote platforms on which an initiator, named or anonymous, seeks quotes from one counterparty or all participants, deals are agreed on screen with an audit trail and settled straight through, and SEBI requires mutual funds, AIFs and portfolio managers (and IRDAI requires insurers) to route a set share of their corporate bond trades through RFQ.',
+    body: [
+      { type: 'list', items: [
+        'Eligible securities: non-convertible securities, securitised debt, municipal debt, commercial paper, certificates of deposit, government securities, state development loans, treasury bills and others the exchanges specify.',
+        'One-to-one mode sends a quote request to an identified counterparty; one-to-many sends it to all.',
+        'Debt-segment stock brokers may bid on behalf of clients as well as on their own account.',
+        'The aim is pre-trade transparency, pooled liquidity and better price discovery in a fragmented market.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-14-t12', title: 'Issue compliances under the NCS Regulations and the CS’s role',
+    key: 'For listed NCS issues — especially private placements, where no merchant banker is compulsory — the company secretary as compliance officer ensures in-principle approval, ISIN and depository arrangements, a debenture trustee and trust deed, a registrar, at least one credit rating, a recovery expense fund of 0.01% of the issue (up to ₹25 lakh), SEBI fees, working-day payments on an actual/actual basis, DRR or CRR, security and DLT-based covenant monitoring, EBP use, eligibility checks on promoters and directors, fair treatment of applicants, true and complete disclosures, honest advertising and no incentives.',
+    body: [
+      { type: 'list', items: [
+        'Eligibility: no promoter or director is a wilful defaulter, fugitive economic offender, debarred or disqualified.',
+        'Regulation 23: SCORES registration, fair and equitable treatment, no fraudulent device in issue or distribution.',
+        'Regulations 27, 28 and 45: all material, true and adequate disclosures; audited financials in a placement memorandum not older than six months; the compliance officer’s name and contact details on the cover.',
+        'Regulation 30: advertisements truthful and based on the offer document. Regulation 31: no incentive to apply except fees for services.',
+        'The company secretary also tracks the large-corporate borrowing framework and LODR Chapter V.'
+      ] },
+      { type: 'draft', title: 'Board resolution for private placement of listed secured NCDs through EBP', lines: [
+        '“RESOLVED THAT pursuant to sections 42, 71 and 179(3)(c) of the Companies Act, 2013, the Companies (Prospectus and Allotment of Securities) Rules, 2014, the Companies (Share Capital and Debentures) Rules, 2014, the SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021 and the operational circular issued thereunder, and [[within the limits approved by the members by special resolution passed on {{date}} under section 42 read with Rule 14(1) and section 180(1)(c)]], the Board hereby approves the issue of up to {{number}} secured, rated, listed, redeemable non-convertible debentures of face value ₹{{amount}} each, aggregating up to ₹{{amount}} crore with a green shoe option of up to ₹{{amount}} crore, on private placement basis [[through the electronic book provider platform of {{stock exchange}}]], at a coupon to be discovered through bidding.',
+        'RESOLVED FURTHER THAT the debentures shall be secured by [[a first ranking pari passu charge on the identified receivables of the Company with a security cover of at least {{number}} times]], that {{Name}} be appointed as debenture trustee and {{Name}} as registrar, and that the Company shall [[obtain a credit rating, deposit 0.01% of the issue size in the recovery expense fund and apply to the stock exchange for listing]].',
+        'RESOLVED FURTHER THAT {{Name}}, Company Secretary and Compliance Officer, be authorised to finalise the placement memorandum and term sheet, make the bidding announcement, execute the debenture trust deed and do all acts necessary to give effect to this resolution.”'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-14-t13', title: 'Green debt securities: definition',
+    key: 'Regulation 2(1)(q) of the NCS Regulations, as revised from February 2023, defines a green debt security as debt raised for renewable and sustainable energy, clean transport, climate adaptation, energy efficiency and green buildings, sustainable waste management, sustainable land use, biodiversity, pollution prevention (including India Cooling Action Plan sectors), circular economy products, blue bonds for water and the sustainable maritime economy, yellow bonds for solar energy and its supply chain, and transition bonds for moving to more sustainable operations in line with India’s NDCs.',
+    body: [
+      { type: 'p', text: 'Under the earlier framework, fifteen green issues raised about ₹4,539 crore over five years for renewable energy, low-carbon transport, sustainable land use, water and waste management, adaptation, efficiency and biodiversity.' },
+      { type: 'p', text: 'The module quotes India’s 2015 pledges (33–35% lower emissions intensity of GDP and 40% non-fossil power by 2030). India’s updated NDC of August 2022 raised these to a 45% cut in emissions intensity from 2005 levels and 50% of installed electricity capacity from non-fossil sources by 2030, with the forest carbon sink of 2.5–3 billion tonnes of CO₂ equivalent unchanged. India crossed 50% non-fossil installed capacity in 2025.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t14', title: 'Disclosures and duties for green debt issuers',
+    key: 'SEBI’s circular of 6 February 2023 requires a green debt issuer to disclose its environmental objectives, project selection process and taxonomies, tracking system, projects (including refinancing) and financing/refinancing split, temporary use of unallocated money, and environmental and social risks with mitigation; after listing it reports utilisation verified by an external auditor, unutilised proceeds, project lists, impact metrics and BRSR Principle 6 data; it appoints an independent third-party reviewer, and uses proceeds only for the stated green purposes.',
+    body: [
+      { type: 'list', items: [
+        'Transition bond issuers also show alignment with India’s NDCs.',
+        'The annual report lists funded projects and amounts, qualitative and, where feasible, quantitative impact indicators with methods and assumptions (or why impact cannot be measured), and progress on the risk mitigation plan.',
+        'Impact reporting is project by project, naming the reporting standards used.',
+        'Third-party reviewers cover pre-issue processes and post-issue use of proceeds, tracking and impact reporting. The requirement was “comply or explain” for two years from February 2023, so it is now expected in full.',
+        'The issuer keeps a decision-making process for continuing eligibility and ensures funded projects meet the stated objectives.'
+      ] },
+      { type: 'p', text: 'SEBI extended a similar framework to social bonds, sustainability bonds and sustainability-linked bonds in 2025; check the current NCS master circular.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t15', title: 'Greenwashing and transition bonds',
+    key: 'Greenwashing means false, misleading, unsupported or incomplete claims about sustainability; SEBI’s dos and don’ts of 3 February 2023 require green issuers to keep checking that their transition path actually reduces harm, never use green bond money for non-green purposes (disclosing any misuse and, if a majority of holders want, redeeming early), avoid misleading labels, hidden trade-offs and cherry-picked data, quantify negative externalities and never falsely claim third-party certification; transition bonds, under SEBI’s circular of 4 May 2023, carry the label “GB-T” and a published transition plan.',
+    body: [
+      { type: 'list', items: [
+        'The transition plan sets interim targets with timelines (including how much emissions will fall), the implementation strategy, the technology used and the mechanism (such as a committee) to oversee use of funds.',
+        'GB-T appears on the offer document cover, the term sheet and the centralised database for corporate bonds.',
+        'Revisions to the plan are disclosed to the exchanges with reasons; the annual report shows the plan and progress.',
+        'Transition finance helps carbon-intensive sectors such as steel and cement decarbonise; the module put the global market at about US$3.5 billion.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-14-t16', title: 'Municipal bonds',
+    key: 'Municipal debt securities are non-convertible debt of municipalities constituted under Article 243Q of the Constitution, issued under the SEBI (Issue and Listing of Municipal Debt Securities) Regulations, 2015, which set eligibility for public issues, listing for public and private issues, trading conditions and duties of issuers and intermediaries; since 2017 about a dozen city issues have raised roughly ₹2,000 crore for water supply, sewage treatment, waste and housing projects, and a municipality may issue a green bond if it meets the NCS green definition.',
+    body: [
+      { type: 'list', items: [
+        'Taxes, fees and grants are not enough for urban infrastructure, so bonds offer an additional source of funds.',
+        'Issuers include Pune (₹200 crore, June 2017), Greater Hyderabad, Indore, Bhopal, Visakhapatnam, Ahmedabad, Surat, Lucknow, Ghaziabad and Vadodara.',
+        'Indore Municipal Corporation’s ₹244 crore issue in February 2023 was the first municipal green bond under SEBI’s framework.',
+        'In January 2023 SEBI launched an information database for municipal issuers on its website (with a QR code): rules, FAQs, checklists, sample certificates, agreement templates and a due-diligence questionnaire for merchant bankers.'
+      ] },
+      { type: 'p', text: 'The module’s table of municipal issues has shifted rows (amounts and coupons do not line up with the issuers). Use it only as a general picture.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t17', title: 'Inter-corporate and public deposits',
+    key: 'Inter-corporate deposits are unsecured, largely unregulated loans between companies at rates above bank rates; public deposits by companies are governed by ss.73–76 of the Companies Act and the Acceptance of Deposits Rules, 2014, which define deposit widely but exclude listed categories, and allow only eligible public companies (net worth of ₹100 crore or turnover of ₹500 crore, with a special resolution filed with the ROC) to invite deposits from the public, for six to 36 months, with a deposit repayment reserve of 20% of next year’s maturities.',
+    body: [
+      { type: 'list', items: [
+        'Not deposits: money from governments or government-guaranteed sources; foreign banks, governments and multilaterals; banks, public financial institutions and insurers; other companies; commercial paper; share application money allotted within 60 days (or refunded within 15 days after); employee security deposits up to a year’s salary; non-interest amounts held in trust; money from a director declaring it is not borrowed; secured debentures and bonds; promoters’ unsecured loans stipulated by lenders; Nidhi deposits; trade advances (property, capital goods, goods or services appropriated within 365 days, security deposits, warranties, publication subscriptions); chit subscriptions; CIS money; and convertible notes of ₹25 lakh or more in one tranche received by a start-up, convertible or repayable within ten years.',
+        'Companies accepting deposits within the s.180(1)(c) borrowing limit may use an ordinary resolution.',
+        'Section 73 does not apply to banks, RBI-registered NBFCs and companies the Government notifies.',
+        'Conditions: circular to members with financial statements, credit rating, number of depositors and amounts due; filed with the ROC 30 days before issue; repayment reserve deposited in a scheduled bank by 30 April; no default (or five years since a default was cured); security for secured deposits.'
+      ] },
+      { type: 'p', text: 'The module garbles the tenure rule as “less than 6 months or more than 36 months”; Rule 3(1) actually bars deposits repayable earlier than six months or later than 36 months from acceptance or renewal (short-term deposits of three months are allowed only within a small limit).' }
+    ]
+  },
+  {
+    id: 'smcf-14-t18', title: 'NBFCs: definition, registration and RBI powers',
+    key: 'An NBFC is a company whose principal business is lending, investing in securities, leasing, hire-purchase, insurance or chits (or receiving deposits, for residuary NBFCs), not agriculture, industry, trading in goods, services or real estate; principal business means financial assets above 50% of total assets and financial income above 50% of gross income; it needs RBI registration under s.45-IA and net owned funds now being raised to ₹10 crore by March 2027; unlike banks, it cannot take demand deposits, issue cheques on itself or offer DICGC insurance.',
+    body: [
+      { type: 'list', items: [
+        'Glide path for NOF: investment and credit companies ₹5 crore by March 2025 and ₹10 crore by March 2027; microfinance and factoring companies ₹7 crore and ₹10 crore (lower in the North East).',
+        'Section 45-IA allows RBI to set NOF up to ₹100 crore, differing by category; NBFCs regulated by other regulators are exempt from registration.',
+        'RBI may remove directors of private NBFCs (s.45-ID, added in 2019), supersede boards (s.45-IE), resolve NBFCs, inspect group companies and act against auditors (s.45MAA).',
+        'Categories: investment and credit companies, microfinance institutions, infrastructure finance companies, factors, housing finance companies, core investment companies, account aggregators, peer-to-peer lending platforms, infrastructure debt funds and mortgage guarantee companies.',
+        'There were about 9,700 NBFCs with assets of some ₹43 lakh crore in January 2023; they are vital to financial inclusion and filled the gap when banks were stressed after 2015.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-14-t19', title: 'Scale-based regulation, asset classification and governance of NBFCs',
+    key: 'From 1 October 2022 RBI regulates NBFCs in four layers — base (non-deposit NBFCs under ₹1,000 crore, P2P, account aggregators, holding companies, NBFCs without public funds), middle (deposit-takers, non-deposit NBFCs of ₹1,000 crore or more, CICs, IFCs, HFCs, primary dealers, IDFs), upper (the top ten by size plus others RBI identifies) and an empty top layer — with layer-wise governance, a ₹1 crore cap per borrower on IPO financing, a risk management committee, a director with banking or NBFC experience, loan-to-director policies, ICAAP, core financial systems and NPA recognition tightened to 90 days for base-layer NBFCs by March 2026.',
+    body: [
+      { type: 'list', items: [
+        'Government-owned NBFCs sit only in the base or middle layer for now.',
+        'Provisioning (as tabled in the module): standard assets 0.40% (0.25% for smaller non-deposit NBFCs); sub-standard 10%; doubtful 100% of the unsecured part plus 20%, 30% or 50% of the secured part depending on age; loss assets written off.',
+        'NPA glide path for base-layer NBFCs: more than 150 days overdue by March 2024, 120 days by March 2025, 90 days by March 2026; other layers were already at 90 days.',
+        'Older corporate governance directions (2015) required audit, nomination and risk management committees, an IS audit every two years, fit-and-proper policies with declarations, deeds of covenant and quarterly reports, disclosure of registrations, ratings, penalties and asset-liability data, and rotation of the audit partner every three years.'
+      ] },
+      { type: 'p', text: 'RBI consolidated these rules in the Master Direction on Scale Based Regulation (October 2023), and separate 2021 guidelines now govern NBFC statutory auditors (a three-year term for the audit firm for larger NBFCs). In 2025 RBI also raised its limits on bank and NBFC lending against shares and for IPO financing; check the current directions.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t20', title: 'Bank finance: fund-based facilities',
+    key: 'Banks lend through fund-based facilities that pay out cash at once and earn interest or discount — term loans, overdrafts (clean or secured), cash credit against pledge or hypothecation of stock and receivables up to drawing power, bills purchased or discounted, and finance to leasing companies — and through non-fund facilities such as guarantees and letters of credit that earn commission; banks may give non-fund facilities to customers borrowing from no bank only with similar appraisal and reporting to credit bureaus.',
+    body: [
+      { type: 'list', items: [
+        'Overdraft: drawing beyond the credit balance in a current account; temporary overdrafts (including drawing against cheques in clearing) rest on creditworthiness, secured overdrafts on deposits, policies, NSCs or shares.',
+        'Cash credit: a running account for up to a year, renewable, limited to the lower of the sanctioned limit and drawing power (stock value less margin). Key cash credit means goods are pledged in a godown whose key the bank holds; hypothecation leaves goods with the borrower.',
+        'Bills: demand bills are purchased, usance bills discounted, bills under LC negotiated. Documentary bills are D/P (documents against payment) or D/A (documents against acceptance); D/A bills become clean once delivered, so banks look at the drawee’s credit too.',
+        'Leasing finance: banks finance leasing companies against hypothecated new equipment, repaid from rentals over up to five years or the asset’s life, for productive (not consumer) assets.',
+        'Hire purchase versus hypothecation: under hire purchase the financier owns the asset until the hirer buys it; under hypothecation (defined in the SARFAESI Act) the borrower owns and holds it subject to the bank’s charge. Banks use hypothecation because owning, say, a bus would put them in the transport business and expose them to accident claims.'
+      ] },
+      { type: 'p', text: 'The module says cash credit is about 70% of bank credit. That was true decades ago; after RBI’s 2019 loan-system rules for large borrowers, working capital demand loans now form much of large companies’ bank credit.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t21', title: 'Export and import finance',
+    key: 'Under RBI’s export credit scheme (since 1967) exporters get pre-shipment (packing) credit to buy, make and pack goods, usually for up to 360 days at concessional rates, and post-shipment credit from shipment until proceeds arrive, by purchase, discount or negotiation of export bills or advances against bills or incentives, in rupees or foreign currency (PCFC and PSCFC); deemed exports to aid-funded projects, SEZs and the like qualify too; importers may use buyers’ credit from overseas banks, suppliers’ credit from the seller, or ECBs.',
+    body: [
+      { type: 'list', items: [
+        'Packing credit not liquidated by export documents within 360 days loses the concessional rate.',
+        'Post-shipment credit repays the packing credit and is itself repaid from export proceeds, for the period FEDAI specifies.',
+        'For deemed exports the date of supply is the date of export and value is on a free-on-rail basis rather than free-on-board.',
+        'PCFC runs up to 360 days and is liquidated by discounting export bills under the Export Bills Rediscounting scheme; PSCFC usually covers usance bills up to 180 days.',
+        'Buyers’ credit costs a little more because an overseas bank lends; suppliers’ credit is cheaper because the seller lends against a down payment and instalments. Both must fit the DGFT’s foreign trade policy.'
+      ] },
+      { type: 'example', text: 'XYZ Ltd receives a UK order for 1,00,000 cotton shirts. Its bank grants packing credit to buy cloth and pay for cutting, stitching, checking, labelling and packing. After shipment XYZ submits the shipping and commercial documents; the bank purchases or discounts the export bill, uses the money to close the packing credit, and the post-shipment advance is closed when the UK importer’s bank pays.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t22', title: 'Loans against securities and property, and credit default swaps',
+    key: 'A loan against securities is a secured overdraft against pledged shares, mutual fund units, bonds, NSCs or insurance policies, usually for a year, with interest only on the amount used and the borrower keeping dividends and bonuses (equity at about 50% of value); a loan against property lends 50–65% of a property’s value under a mortgage for 10–15 years; a credit default swap transfers credit risk from a protection buyer, who pays a premium, to a protection seller, who compensates for loss on a credit event, now under RBI’s Credit Derivatives Directions, 2022.',
+    body: [
+      { type: 'list', items: [
+        'LAS features: secured, typical rates in the module 12–15%, about 2% processing fee, rarely any prepayment charge.',
+        'CDS Directions, 2022 versus 2013 guidelines: retail users may now buy protection to hedge; non-retail users (including corporates with ₹500 crore net worth) may hedge or trade; reference obligations include CP, CDs, NCDs, rated and some unrated bonds, but not ABS, MBS, credit-enhanced, convertible or option-embedded bonds, nor loans; only single-name CDS; HFCs, NABARD, SIDBI, EXIM Bank and NHB may be market makers; exchange-traded CDS are cash settled, non-retail OTC CDS physically settled, with auction settlement where the Determination Committee decides.'
+      ] },
+      { type: 'example', text: 'Zen Ltd pledges shares of Ten Ltd worth ₹10,00,000 through its depository to a bank for one year. At a 50% margin it may draw up to ₹5,00,000 as an overdraft and pays interest only on what it uses. It keeps receiving Ten Ltd’s dividends and bonus shares. If the share price falls so that the security no longer covers twice the outstanding amount, the bank will ask for more security or a repayment; at the end of the year Zen repays with interest and the pledge is released.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t23', title: 'Bill discounting, forfaiting and factoring',
+    key: 'Bill discounting turns an accepted trade bill into cash at once, less interest; forfaiting is non-recourse discounting of medium- and long-term export receivables (three to ten years), usually co-accepted (“avalised”) by the importer’s bank, which EXIM Bank facilitates; factoring is the sale of short-term receivables to a factor that typically advances 70–90% at once and pays the balance less charges on collection, with recourse, non-recourse, maturity, advance, undisclosed and invoice-discounting variants.',
+    body: [
+      { type: 'list', items: [
+        'The Indian bill market stayed shallow because of stamp duty, buyers’ reluctance to accept bills, the dominance of cash credit and paperwork; first-class bills need acceptance by reputed companies or co-acceptance by banks. RBI’s bill market scheme dates from 1942 and its rediscounting scheme from 1970.',
+        'Forfaiting steps: contract, shipment, documents in the forfaiter’s format co-accepted by the importer’s bank, discounting without recourse after commitment, discount and documentation fees, and the forfaiter collects at maturity.',
+        'Factoring parties: seller, buyer and factor. The seller notifies buyers of the factor (their consent is not needed); the factor verifies invoices, advances funds and later returns the reserve less its fee.',
+        'Factoring advantages: immediate cash, collection and paperwork handled by the factor, no added debt on the balance sheet, other assets left free, approval based on buyers’ credit.',
+        'Factoring versus forfaiting: domestic or international versus international only; receivables versus negotiable instruments; short versus medium or long term; 80–90% versus up to 100%; ordinary goods versus capital goods; recourse or non-recourse versus almost always non-recourse.'
+      ] },
+      { type: 'p', text: 'The module’s factoring process mentions “UCC filings”, a US practice; in India factors register the assignment of receivables with the Central Registry (CERSAI) under the Factoring Regulation Act, 2011, and MSME invoices are increasingly factored on RBI’s TReDS platforms.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t24', title: 'Assessing working capital needs',
+    key: 'Working capital is current assets less current liabilities, needed to finance the operating cycle from buying materials to collecting receivables; banks assess it by the operating cycle method, the Nayak Committee turnover method (25% of projected turnover for limits up to ₹5 crore for small units, of which the borrower brings 5% and the bank lends 20%), the Tandon Committee’s maximum permissible bank finance (three methods), the Chore Committee’s mandate of Tandon’s second method, and cash budgets for seasonal businesses.',
+    body: [
+      { type: 'list', items: [
+        'Operating cycle: raw material storage + conversion time + finished goods storage + collection period (often less credit received from suppliers).',
+        'Nayak: if the borrower’s net working capital exceeds 5% of turnover, bank finance is 25% of turnover less that net working capital.',
+        'Tandon method 1: bank finances 75% of the working capital gap (current assets less current liabilities other than bank borrowing). Method 2: 75% of current assets less other current liabilities, giving a minimum current ratio of 1.33:1. Method 3: as method 2 but core current assets are first financed from long-term funds.',
+        'Chore Committee (1979): method 2 compulsory except for sick units.',
+        'Cash budget: for tea, sugar, construction, film and service businesses with seasonal peaks.'
+      ] },
+      { type: 'example', text: 'XYZ Ltd projects sales of ₹20,00,000, with current assets ₹7,40,000, creditors ₹3,00,000 and bank borrowing ₹3,30,000. Nayak: requirement 25% × 20,00,000 = ₹5,00,000. Net working capital = 7,40,000 − (3,00,000 + 3,30,000) = ₹1,10,000, more than the 5% margin of ₹1,00,000, so bank finance = 5,00,000 − 1,10,000 = ₹3,90,000. Tandon, for comparison: working capital gap = 7,40,000 − 3,00,000 = ₹4,40,000; method 1 gives 75% = ₹3,30,000; method 2 gives 75% × 7,40,000 − 3,00,000 = ₹2,55,000; if core current assets were ₹1,00,000, method 3 would give 75% × 6,40,000 − 3,00,000 = ₹1,80,000.' }
+    ]
+  },
+  {
+    id: 'smcf-14-t25', title: 'Letters of credit: types, parties and documents',
+    key: 'A letter of credit is a bank’s undertaking, issued at the buyer’s request, to pay the seller against documents that strictly comply with its terms; credits may be sight or usance (acceptance), irrevocable (the default; revocable credits are no longer recognised under UCP 600), confirmed, back-to-back, transferable (once), red clause (advance before shipment), green clause (advance plus warehousing and insurance), standby or revolving; the parties are applicant, issuing, advising, confirming, negotiating and reimbursing banks and the beneficiary; banks deal only in documents.',
+    body: [
+      { type: 'list', items: [
+        'Sight credit pays on presentation; acceptance credit pays a usance bill at maturity, and documents of title are released on acceptance.',
+        'A confirming bank takes the same liability as the issuing bank; only irrevocable credits can be confirmed.',
+        'Banks have five banking days to examine documents; under UCP 600 the beneficiary must present within 21 days of shipment and within the credit’s validity.',
+        'Documents: bill of exchange drawn on the issuing bank quoting the LC number; commercial invoice matching the LC description and Incoterms; transport document (bill of lading, airway bill, lorry or railway receipt, or multimodal document), clean and properly endorsed; insurance for 110% of CIF value against all risks, in the LC currency, dated no later than shipment; certificate of origin, packing list and others required.'
+      ] },
+      { type: 'example', text: 'Pen maker DNP Ltd sells to Mr Pankaj, who gives DNP a letter of credit instead of paying cash. To make the pens, DNP buys raw material from CS Ltd and, instead of paying, arranges through its bank for a second credit in CS Ltd’s favour backed by the first. CS Ltd is assured of payment; this is a back-to-back credit. (The module describes it as “transferring” the original LC by changing the beneficiary, which is really a transferable credit; a back-to-back credit is a separate new LC.)' }
+    ]
+  },
+  {
+    id: 'smcf-14-t26', title: 'Bank guarantees, standby credits and appraising non-fund limits',
+    key: 'A bank guarantee is the bank’s promise to pay a beneficiary if its customer fails to perform — financial guarantees in place of earnest money or deposits, performance guarantees for contracts and warranties, and deferred payment guarantees for instalments on capital goods — normally for no more than ten years without a Board policy; a standby LC is a more formal, guarantee-like credit paid on proof of default; an LC makes sure a deal proceeds, while a guarantee pays only if it fails; banks appraise LC and guarantee limits like fund-based limits.',
+    body: [
+      { type: 'list', items: [
+        'Invoked guarantees must be paid at once whatever the reason; on expiry the bank notifies the beneficiary that its liability is discharged, though claims may be made while limitation runs.',
+        'Deferred payment guarantee: the buyer pays 10–15% upfront; the bank guarantees or co-accepts bills for the balance over one to five years, secured by a charge on the asset.',
+        'Guarantee appraisal looks at need and link to business, one-time or recurring, financial or performance, capacity to pay on invocation, past invocations, existing guarantees, margin and collateral.',
+        'Financial SBLCs guarantee payment (for example, a buyer’s 30-day credit); performance SBLCs guarantee work (for example, finishing construction in 90 days).'
+      ] },
+      { type: 'example', text: 'LC limit: a company consumes raw material worth ₹12 crore a year, ₹9 crore of it bought under LCs, so ₹0.75 crore a month. With a 3-month usance and 1-month lead time, total time is 4 months and the LC limit is 0.75 × 4 = ₹3 crore. Guarantee limit: guarantees outstanding per the last balance sheet ₹5 crore, plus ₹3 crore needed in the year, less ₹2 crore expiring, gives a requirement of ₹6 crore.' }
+    ]
+  }
+];
+LEARN.smcf['smcf-14'].cases = {};
+
+/* ───────────── Chapter 15 · Foreign Funding – Institutions ───────────── */
+LEARN.smcf['smcf-15'] = [
+  {
+    id: 'smcf-15-t01', title: 'International agencies and development banks',
+    key: 'Development banks and international agencies, set up by governments at national, regional and global levels, finance projects and stabilise economies; the main ones for Indian companies and the Indian state are the International Finance Corporation (private-sector lending and investment), the Asian Development Bank (regional loans, grants and equity), the International Monetary Fund (balance-of-payments support and surveillance) and the World Bank (development loans to governments).',
+    body: [
+      { type: 'list', items: [
+        'Multilateral development banks lend at long tenors and below commercial risk premiums because their shareholders are governments and their bonds are rated AAA.',
+        'They also mobilise other lenders (co-financing, syndications), give technical and policy advice, and impose environmental and social standards on what they fund.',
+        'For an Indian company, IFC and ADB’s private sector arm are the institutions that lend directly; IBRD, IDA and the IMF deal with governments.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-15-t02', title: 'IFC: history and mission',
+    key: 'The International Finance Corporation, founded in 1956 with US$100 million of capital as a member of the World Bank Group, is the largest global development institution focused exclusively on the private sector in developing countries; its mission is to advance economic development by encouraging private enterprise, it coined the term “emerging markets”, works in more than 100 countries, is owned by member governments but is financially autonomous, and invests without taking part in management.',
+    body: [
+      { type: 'p', text: 'IFC’s first investment, in September 1957, was a US$2 million, 15-year loan to the Brazilian affiliate of Siemens. Early loans followed for steel plants in India and Pakistan, textiles in El Salvador and cement in Thailand; its first African investment (1960) was a US$2.8 million package for Kilombero Sugar in Tanzania. It has since delivered roughly US$250 billion to businesses in emerging markets.', ref: 'cs-01' },
+      { type: 'casestudy', ref: 'cs-01', text: 'IFC’s first deals (Siemens Brazil 1957; Kilombero Sugar 1960) show its model: lending alongside a private sponsor to build local industrial capacity, so that a demonstration effect draws in other investors.' },
+      { type: 'list', items: [
+        'Invests in companies through loans, equity, debt securities and guarantees.',
+        'Mobilises capital from other lenders through loan participations and parallel loans.',
+        'Advises businesses and governments to improve the investment climate.',
+        'The World Bank Group’s twin goals have been ending extreme poverty and promoting shared prosperity; since its 2023 “evolution roadmap” the Group’s mission adds “on a livable planet”.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-15-t03', title: 'IFC: functions and financial products',
+    key: 'IFC offers loans for its own account (A-loans), syndicated loans in which commercial banks lend under its umbrella (B-loans), equity and quasi-equity, risk management products and partial credit guarantees, often channelled through financial intermediaries that on-lend to small and medium enterprises, plus advisory services funded with donor partners; financing and advice are tailored to each project, but most of the money and all management responsibility stay with the private owners.',
+    body: [
+      { type: 'list', items: [
+        'A-loan: IFC lends from its own balance sheet.',
+        'B-loan: IFC is lender of record, but participating banks fund the loan; they share IFC’s preferred-creditor treatment, which lowers their country risk.',
+        'Quasi-equity: subordinated loans, convertibles and preference shares that sit between debt and equity.',
+        'Since 2009 IFC has targeted sustainable agriculture, health and education, access to finance for micro and small businesses, infrastructure, small-business growth and climate.',
+        'It assesses clients’ environmental and social impact under its Sustainability Framework and Performance Standards.'
+      ] },
+      { type: 'example', text: 'An Indian renewable energy company needs US$300 million for a solar park. IFC lends US$100 million as an A-loan and arranges a US$150 million B-loan from international banks; the sponsor contributes US$50 million of equity, and IFC may also subscribe for a small equity stake. The banks rely on IFC’s due diligence and its standing with the host government, and the project must meet IFC’s environmental and social Performance Standards.' }
+    ]
+  },
+  {
+    id: 'smcf-15-t04', title: 'How IFC funds itself: bonds and notes',
+    key: 'IFC raises money as a triple-A issuer through global benchmark bonds (US dollar, SOFR floating-rate, Australian dollar, sterling, New Zealand dollar), discount notes (since June 2009, in US dollars and renminbi, for trade and short-term local-currency finance), green bonds (programme since 2010), social bonds (since 2017, aligned with ICMA’s Social Bond Principles), medium-term and structured notes (minimum US$3 million, one to 30 years), uridashi notes, private placements and local-currency bonds that help develop domestic markets.',
+    body: [
+      { type: 'list', items: [
+        'Green bond proceeds finance renewable energy and energy-efficiency projects; IFC was among the earliest green bond issuers.',
+        'Social bond proceeds fund projects under Banking on Women and Inclusive Business, reaching women and low-income communities, with no extra credit risk to investors beyond IFC’s own.',
+        'Structured notes may be linked to interest rates, currencies, equity indices or commodities, and may be callable (Bermudan or European).',
+        'Local-currency bonds, such as IFC’s rupee “masala” bonds first issued in London in 2014, finance local-currency lending and deepen domestic bond markets.',
+        'Both programmes follow the Green Bond Principles and Social Bond Principles, the most referenced market frameworks.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-15-t05', title: 'IFC and the Sustainable Development Goals',
+    key: 'IFC aims to “create markets”: show innovative business models others can copy, increase competition, improve business regulation and build skills, so its impact reaches beyond its own balance sheet; under the World Bank Group’s Maximizing Finance for Development approach, with the World Bank and MIGA, it mobilises private capital to save scarce public money, and it measures contribution to the SDGs through project outcomes (direct, indirect and environmental and social effects) and market creation.',
+    body: [
+      { type: 'list', items: [
+        'Project outcomes: effects on customers, suppliers, government and community; value added and jobs in the wider economy; environmental and social impact.',
+        'Market creation: enabling new markets or systemic improvements in how markets work.',
+        'IFC rates projects before investment for expected impact and tracks them during the investment.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-15-t06', title: 'Asian Development Bank: role and areas of work',
+    key: 'The Asian Development Bank, conceived in the early 1960s and set up in 1966 with headquarters in Manila, works for a prosperous, inclusive, resilient and sustainable Asia and the Pacific while continuing to fight extreme poverty; it gives loans, technical assistance, grants and equity investments through public and private operations, and maximises impact through policy dialogue, advisory services and co-financing from official, commercial and export credit sources; the module puts its membership at 68 (49 regional, 19 non-regional).',
+    body: [
+      { type: 'list', items: [
+        'India is a founder member and one of ADB’s largest borrowers.',
+        'Sovereign operations lend to governments; nonsovereign operations finance private and state-owned firms without a sovereign guarantee.',
+        'ADB adopted Strategy 2030 in 2018 and a revised capital framework in 2023 that sharply increased its lending capacity.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-15-t07', title: 'ADB private sector financing: loans and fees',
+    key: 'ADB’s nonsovereign operations finance private, state-owned or sub-sovereign entities without a government guarantee (or with one that does not let ADB cross-default the sovereign’s other loans) through loans, guarantees and equity; its loans may be senior, subordinated or mezzanine, in hard or (selectively) local currency, floating at a spread over SOFR or Euribor or fixed at the swap equivalent, with a front-end fee, a commitment fee on undisbursed amounts, a due-diligence fee, reimbursement of out-of-pocket costs and appropriate security.',
+    body: [
+      { type: 'list', items: [
+        'Pricing reflects market rates in the country and sector plus country and transaction risk.',
+        'ADB catalyses private investment through direct finance, credit enhancement and risk mitigation.',
+        'Political risk guarantees and partial credit guarantees improve a deal’s risk profile so that foreign and local commercial lenders join.',
+        'B-loans, complementary financing schemes and parallel loans bring in commercial banks, impact investors, institutional investors and other DFIs.'
+      ] },
+      { type: 'p', text: 'The module’s “Euro interbank rate” is Euribor; floating-rate US dollar lending moved from LIBOR to SOFR after LIBOR ended in 2023.' }
+    ]
+  },
+  {
+    id: 'smcf-15-t08', title: 'ADB equity, guarantees and blended finance',
+    key: 'ADB takes direct equity (ordinary, preferred or convertible shares, often before an IPO) without seeking control or management responsibility, but usually keeps a board nominee or observer, voting rights and detailed reporting, and exits at fair value preferably to host-country nationals; it also invests in private equity funds within exposure limits, guarantees risks lenders cannot absorb where it is already involved, syndicates loans, and blends donors’ concessional money with commercial finance under five DFI principles.',
+    body: [
+      { type: 'list', items: [
+        'Exit routes: listing on a stock exchange, trade sale or buyback agreement; ADB consults partners but keeps sole discretion.',
+        'Fund investments: a seat on the advisory board, quarterly reports on investment and divestment, monitoring of NAV, and staying invested for the fund’s life.',
+        'Blended concessional finance principles: (i) rationale for using it, (ii) crowding-in and minimum concessionality, (iii) commercial sustainability, (iv) reinforcing markets, (v) high standards.',
+        'ADB also monitors development indicators and compliance with its environmental and social safeguards.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-15-t09', title: 'IMF: purpose, mission and objectives',
+    key: 'The International Monetary Fund, created at Bretton Woods in 1944 after the Depression by 44 countries (29 at its 1945 founding) and now with 191 members, exists to keep the international monetary system of exchange rates and payments stable; since 2012 its mandate covers all macroeconomic and financial-sector issues bearing on global stability, and it works through surveillance of the global and member economies, lending to countries with balance-of-payments problems, and capacity development.',
+    body: [
+      { type: 'list', items: [
+        'Objectives: promote monetary cooperation, secure financial and exchange-rate stability, facilitate balanced trade, promote high employment and sustainable growth, and reduce poverty.',
+        'Capacity development (technical assistance and training) is one of its three core functions and takes about a third of its spending.',
+        'The module’s objective “eliminating or minimising the exchange rate stability” should read exchange rate instability.'
+      ] },
+      { type: 'p', text: 'The module counts 190 members; Liechtenstein joined in October 2024, making 191.' }
+    ]
+  },
+  {
+    id: 'smcf-15-t10', title: 'IMF lending and why countries need it',
+    key: 'IMF loans give a country breathing room to adjust in an orderly way when it faces a balance-of-payments crisis (it cannot pay for essential imports or service external debt), a financial crisis (illiquid or insolvent institutions) or a fiscal crisis (excessive deficits and debt), whether caused by domestic policy errors such as an overvalued fixed exchange rate or by external shocks such as commodity swings, disasters, capital-flow reversals or COVID-19; it also gives precautionary credit lines to prevent crises, with conditions on policy.',
+    body: [
+      { type: 'list', items: [
+        'Domestic causes: loose fiscal or monetary policy, large current account and fiscal deficits, high public debt, a misaligned exchange rate, weak banks, political instability.',
+        'External causes: natural disasters, commodity price swings, sudden shifts in market sentiment.',
+        'Policies tied to the loan depend on the cause: a country hit by a fall in export prices may need help while widening its export base; one facing capital flight may need higher rates, fiscal consolidation or bank reform.'
+      ] },
+      { type: 'example', text: 'In 1991 India had foreign exchange reserves for barely two weeks of imports. It pledged gold and borrowed from the IMF under a stand-by arrangement, and in return began reforms: devaluing the rupee, cutting the fiscal deficit, opening trade and dismantling industrial licensing. The crisis loan bought time; the reforms restored confidence. India repaid the IMF early and has not borrowed from it since.' }
+    ]
+  },
+  {
+    id: 'smcf-15-t11', title: 'IMF resources: quotas, NAB and bilateral borrowing',
+    key: 'The IMF’s money comes first from member quotas, set by each country’s relative economic weight and reviewed periodically (the 14th review, effective 2016, took quotas to SDR 477 billion; India holds about 2.75% of quotas and 2.63% of votes), then from the New Arrangements to Borrow as a second line of defence, and bilateral borrowing agreements as a third, each activated with support of 85% of participating creditors.',
+    body: [
+      { type: 'list', items: [
+        'Quotas also decide each member’s voting power and how much it can borrow.',
+        'The 15th review ended in February 2020 without an increase. The 16th review concluded in December 2023 with a 50% equal-proportion increase, which takes effect only after enough members consent; it did not realign shares, so India’s share stays unchanged for now.',
+        'NAB participants are certain members and institutions ready to lend more; bilateral agreements have been signed in rounds since the 2008 crisis.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-15-t12', title: 'The World Bank Group and its five institutions',
+    key: 'The World Bank, headquartered in Washington and affiliated with the UN, is the largest source of development finance; its Group has five parts: IBRD (market-rate loans to middle-income and creditworthy poorer countries), IDA (interest-free or very low-cost long-term credits and grants to the poorest), IFC (private sector), MIGA (guarantees for foreign investors against non-commercial risks such as expropriation, war or currency inconvertibility) and ICSID (conciliation and arbitration of investor–state disputes).',
+    body: [
+      { type: 'list', items: [
+        '“World Bank” strictly means IBRD and IDA; “World Bank Group” adds IFC, MIGA and ICSID.',
+        'With the IMF and the WTO, it shapes economic policy and institutional reform in developing countries.',
+        'India is one of IBRD’s largest borrowers and graduated from IDA in 2014.'
+      ] },
+      { type: 'p', text: 'The module says the Bank supervises “free-market reforms” on behalf of creditors. That reflects the 1980s–90s structural adjustment era; its lending today is mostly project, programme and policy finance tied to development outcomes.' }
+    ]
+  },
+  {
+    id: 'smcf-15-t13', title: 'World Bank Group priorities',
+    key: 'The Group’s priorities include climate change (it is the largest multilateral funder of climate investment in developing countries), food security (resilient food systems, nutrition-sensitive agriculture and food safety) and human capital, through the Human Capital Project, which helps countries invest in nutrition, health, education, jobs and skills (86 countries were taking part by October 2022).',
+    body: [
+      { type: 'list', items: [
+        'Human capital is the knowledge, skills and health people build over their lives, which lets them be productive members of society.',
+        'Climate, poverty and inequality are treated as linked problems.',
+        'In 2023 the Group reframed its mission as ending extreme poverty and boosting shared prosperity on a livable planet, and set a target of 45% of annual financing for climate by financial year 2025.'
+      ] }
+    ]
+  }
+];
+LEARN.smcf['smcf-15'].cases = {
+  'cs-01': {
+    title: 'IFC’s first investments: Siemens Brazil and Kilombero Sugar',
+    citation: 'IFC, 1957 and 1960',
+    text: 'In September 1957 IFC made its first investment: a US$2 million, 15-year loan to the Brazilian affiliate of the German electrical equipment maker Siemens to build Brazil’s first integrated assembly plant supplying local utilities.\nLoans followed for steel plants in India and Pakistan, textiles in El Salvador and cement in Thailand. In 1960 IFC entered Africa with a US$2.8 million loan package for the new Kilombero Sugar Company in Tanzania.\nThe pattern was set early: IFC lends or invests alongside a private sponsor, leaves management to the sponsor, and relies on the demonstration effect to draw other investors into markets they would otherwise avoid.'
+  }
+};
+
+/* ───────────── Chapter 16 · Foreign Funding – Instruments, Laws and Procedures ───────────── */
+LEARN.smcf['smcf-16'] = [
+  {
+    id: 'smcf-16-t01', title: 'Raising money abroad: euro equity and euro debt',
+    key: 'Indian companies may raise foreign currency from commercial banks, international agencies and development banks, and international capital markets; money raised abroad in foreign currency is called euro equity (shares listed abroad, usually through ADRs and GDRs) or euro debt (ECBs, FCCBs and FCEBs), and each instrument has its own Indian framework under FEMA, RBI’s ECB directions, the Depository Receipts Scheme, 2014, the FCCB Scheme, 1993, the FCEB Scheme, 2008, the Companies Act and SEBI rules.',
+    body: [
+      { type: 'list', items: [
+        'Euro issue: any mode by which an Indian company raises funds outside India in foreign currency.',
+        '“Euro” here means offshore, not the European currency; a eurobond is issued outside the jurisdiction of its currency.',
+        'Raising abroad widens the investor base, raises the company’s international profile and can be cheaper, but brings currency risk and foreign disclosure duties.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-16-t02', title: 'ECB framework: forms, borrowers and lenders',
+    key: 'External commercial borrowings are commercial loans that eligible residents raise from recognised non-residents, within limits on maturity, end-use and all-in cost that apply together; since 2019 there are two tracks — foreign currency ECB (loans, notes, bonds, non-convertible or optionally convertible preference shares, trade credit beyond three years, FCCBs, FCEBs, financial leases) and rupee ECB (the same, plus rupee-denominated “masala” bonds issued abroad); any entity eligible to receive FDI may borrow, plus port trusts, SEZ units, SIDBI and EXIM Bank, and registered microfinance entities for rupee ECB.',
+    body: [
+      { type: 'list', items: [
+        'Fully and compulsorily convertible instruments are equity (FDI), not ECB.',
+        'Recognised lenders: residents of FATF- or IOSCO-compliant countries; multilateral and regional institutions of which India is a member; individuals only if they are foreign equity holders or subscribe to bonds listed abroad; foreign branches and subsidiaries of Indian banks for foreign currency ECB (not FCCBs or FCEBs).',
+        'Indian banks’ overseas branches may arrange, underwrite or make markets in masala bonds, but may not underwrite issues by Indian banks.',
+        'Investment by registered FPIs in NCDs issued in India is portfolio investment, not ECB.'
+      ] },
+      { type: 'p', text: 'The module says LLPs cannot raise ECB because they cannot receive FDI. Since 2015 LLPs may receive FDI under the automatic route in sectors open to 100% automatic FDI without performance conditions, so this needs checking against RBI’s current ECB master direction and FAQs.' }
+    ]
+  },
+  {
+    id: 'smcf-16-t03', title: 'Minimum maturity of ECBs',
+    key: 'The minimum average maturity is 3 years, with no call or put exercisable earlier; it is 1 year for manufacturing companies borrowing up to US$50 million a year; 5 years for ECB from a foreign equity holder for working capital, general corporate purposes or repaying rupee loans, and for working capital or general corporate purposes (or NBFC on-lending for them); 7 years for repaying domestic rupee loans taken for capital expenditure; and 10 years for repaying rupee loans taken for other purposes; for the 5-, 7- and 10-year categories, foreign branches of Indian banks may not lend and the maturity is absolute.',
+    body: [
+      { type: 'example', text: 'A borrower takes a US$30 million ECB repayable in three equal instalments at the end of years 2, 4 and 6. Average maturity = (10 × 2 + 10 × 4 + 10 × 6) ÷ 30 = 4 years. That satisfies the 3-year floor for, say, capital expenditure, but not the 5-year floor if the money is for working capital, or the 7-year floor if it repays a rupee capex loan. Restructuring the repayments to years 6, 7 and 8 gives an average of 7 years, which would qualify for refinancing a rupee capex loan.' }
+    ]
+  },
+  {
+    id: 'smcf-16-t04', title: 'All-in cost, end-use and hedging',
+    key: 'The all-in-cost ceiling for new foreign currency ECBs is the benchmark rate plus 500 basis points (550 bps for older LIBOR loans moved to an alternative rate) and for rupee ECBs the benchmark plus 450 bps, with prepayment or penal charges of up to 2% outside the ceiling; ECB money may not be used for real estate, capital market or equity investment, or (except in the permitted maturity categories) working capital, general corporate purposes or rupee loan repayment; infrastructure companies must hedge 70% of ECBs with average maturity under five years, principal and coupon, from day one, with at least one-year rolling hedges.',
+    body: [
+      { type: 'list', items: [
+        'All-in cost includes interest, fees and expenses in foreign currency, but not commitment fees or withholding tax payable in rupees.',
+        'A temporary extra 100 bps for investment-grade borrowers expired on 31 December 2022.',
+        'A natural hedge counts only for projected revenues in the matching currency, net of other outflows, within the same accounting year.',
+        'Change of currency from one foreign currency to another or to rupees is free; rupee ECB cannot switch into a foreign currency.',
+        'For rupee ECB, foreign lenders may hedge their rupee exposure with AD banks in India or through overseas branches of Indian banks.'
+      ] },
+      { type: 'example', text: 'A company borrows a foreign currency ECB when the benchmark (SOFR) is 4.30%. The ceiling for a new ECB is 4.30% + 5.00% = 9.30%. A lender quoting SOFR + 3.60% with a 1% upfront fee amortised over five years (about 0.20% a year) gives an all-in cost of roughly 4.30 + 3.60 + 0.20 = 8.10%, inside the ceiling. A 2% default penalty would sit outside the ceiling.' }
+    ]
+  },
+  {
+    id: 'smcf-16-t05', title: 'ECB limits, guarantees, security and parking',
+    key: 'Under the automatic route an eligible borrower may raise up to US$750 million a year (the temporary US$1.5 billion expired with 2022), and ECB from a direct foreign equity holder is capped at seven times equity unless total ECB is within US$5 million; Indian banks, financial institutions and NBFCs may not guarantee ECBs or invest in FCCBs or FCEBs; AD banks may allow charges over immovable, movable and financial assets and guarantees for overseas lenders; proceeds for foreign spending may be parked abroad in highly rated liquid assets, and rupee spending must be repatriated, with term deposits in India allowed for up to 12 months.',
+    body: [
+      { type: 'list', items: [
+        'Charge on immovable property does not let the foreign lender acquire it; on enforcement it is sold only to a resident and the proceeds repaid.',
+        'Pledges of promoters’ shares and other securities, and charges over current assets and rupee escrow or debt service reserve accounts, are allowed; invocation follows FDI rules on sectoral caps and pricing.',
+        'Corporate guarantees need a board resolution naming the signatories; personal guarantees need a specific request from the individual; overseas guarantors must themselves be recognised lenders.',
+        'Parking abroad: deposits or CDs with banks rated AA- (or Aa3) or better, one-year treasury bills of similar rating, or deposits with overseas branches of Indian banks.'
+      ] },
+      { type: 'p', text: 'In October 2025 RBI proposed a broad revamp of the ECB rules (a borrowing limit tied to net worth, market-determined pricing in place of the cost ceiling, wider lists of borrowers and lenders and fewer end-use restrictions). Check whether the amended regulations have been notified before relying on the limits above.' }
+    ]
+  },
+  {
+    id: 'smcf-16-t06', title: 'ECB procedure, reporting and powers of AD banks',
+    key: 'ECBs within the framework go through the automatic route by filing Form ECB with the designated AD Category I bank, which forwards it to RBI for a Loan Registration Number before any drawdown; others go to RBI (via an Empowered Committee above set thresholds); changes are reported within seven days by revised Form ECB, actual transactions monthly in Form ECB 2 within seven working days of month-end, and delays are regularised by a late submission fee; the borrower is primarily responsible for compliance, and AD banks can approve changes of lender, bank, terms, refinancing and conversion to equity.',
+    body: [
+      { type: 'list', items: [
+        'Untraceable entities: borrowers unreachable for at least two quarters after six or more reminders, not operating at the registered office and without auditor certificates for two years are reported as “UNTRACEABLE ENTITY”, the debt is written off India’s external debt statistics, no fresh ECB is processed and the Directorate of Enforcement is told.',
+        'Refinancing: allowed if the borrower is still eligible, the new all-in cost is lower and residual maturity is not shortened; Indian banks may refinance only AAA corporates and Maharatna or Navratna PSUs.',
+        'Conversion to equity: lender’s consent, no extra cost, within FDI sectoral caps and pricing, exchange rate of the agreement date or lower, reported in Form FC-GPR (and ECB 2 marked “partially” or “fully converted”).',
+        'Cancellation of LRN is allowed if nothing has been drawn and all ECB 2 returns are filed.',
+        'Circumventing the guidelines through disguised structures attracts penalties under FEMA.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-16-t07', title: 'Special ECB windows: oil marketing companies and startups',
+    key: 'Public sector oil marketing companies may raise ECB for working capital with a 3-year average maturity from all recognised lenders under the automatic route, without mandatory hedging or individual limits, within an overall US$10 billion ceiling and with a board-approved forex risk policy; startups recognised by the Central Government may borrow up to US$3 million a year from lenders in FATF-compliant countries, as loans or non-convertible, optionally or partly convertible preference shares, in any convertible currency or rupees, with a 3-year minimum maturity, freely agreed cost, any business end-use, any security and free conversion into equity.',
+    body: [
+      { type: 'list', items: [
+        'For startups, foreign branches of Indian banks and overseas entities in which the Indian startup has invested cannot lend.',
+        'Indian banks, financial institutions and NBFCs may not give guarantees, standby LCs, letters of undertaking or comfort.',
+        'Leverage and ECB-to-equity ratios do not apply; startups outside the government definition may still use the general ECB route if they can receive FDI.',
+        'Startups borrowing in foreign currency carry currency risk and should have a risk management policy.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-16-t08', title: 'Depository receipts: meaning and kinds',
+    key: 'A depository receipt is a negotiable foreign-currency instrument issued abroad by a foreign depository against securities of an Indian issuer deposited with a domestic custodian — an ADR if issued in the US, a GDR more generally; DRs are sponsored (under an agreement with the issuer, either capital-raising on fresh securities or non-capital-raising on existing holders’ securities) or unsponsored (deposited by any holder without the issuer), and listed or unlisted.',
+    body: [
+      { type: 'list', items: [
+        'Capital raising: the issuer issues new shares to the custodian; the depository sells DRs and the issuer gets the money.',
+        'Non-capital raising: existing holders deposit shares; the proceeds go to them.',
+        'Unsponsored: no agreement with the issuer; proceeds go to the holders.',
+        'ADRs are dollar-denominated and trade only in the US; GDRs may trade in London, Luxembourg, New York and elsewhere.',
+        'FEMA defines an ADR as a security issued by a US bank or depository, and a GDR as one issued by a bank or depository outside India, in each case against rupee shares of an Indian company.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-16-t09', title: 'Depository Receipts Scheme, 2014',
+    key: 'The DR Scheme, notified on 21 October 2014 and in force from 15 December 2014 on the Sahoo Committee’s advice, took DRs out of the 1993 Scheme (which still governs FCCBs) and lets any Indian company, listed or unlisted, private or public, any other issuer and any holder of “permissible securities” (SCRA securities and similar demat instruments of private companies that foreigners may acquire) deposit them with a foreign depository in a “permissible jurisdiction” (FATF member with an IOSCO-member regulator, including IFSC since 2019), unless barred from the capital market.',
+    body: [
+      { type: 'list', items: [
+        'Unsponsored DRs on listed securities are allowed only if holders can give voting instructions and the DRs are listed on an international exchange.',
+        'DRs may be issued by public offer, private placement or any method allowed in the jurisdiction; holders may transfer securities to the depository on an exchange, bilaterally or by tender.',
+        'Limit: securities given to foreign depositories plus other non-resident holdings cannot exceed the FEMA foreign holding limit; DRs may be converted to shares and back within that limit.',
+        'Approval needed for issuing securities to non-residents applies equally to DRs; no other approval is needed.',
+        'DR money is treated as FDI.'
+      ] },
+      { type: 'example', text: 'Foreign investment in a company is normally allowed up to 24% but could go to 49% with shareholders’ approval, which has not been given. Foreign investors already hold 20%. DRs, sponsored or unsponsored, may therefore be created on at most 4% more of the shares until the general meeting raises the limit.' }
+    ]
+  },
+  {
+    id: 'smcf-16-t10', title: 'DR pricing, voting and duties of custodians',
+    key: 'Securities may not be issued to a foreign depository below the price for the corresponding domestic route (for a listed company, the ICDR preferential or QIP floor); the foreign depository votes on the underlying securities, on holders’ instructions or otherwise; underlying shares count as public shareholding only if DR holders can instruct voting and the DRs are listed internationally, in which case they also bear a shareholder’s obligations; the domestic custodian monitors issue and cancellation, reports to Indian depositories and regulators, and files the offer terms with SEBI, while the depositories publish the remaining headroom.',
+    body: [
+      { type: 'example', text: 'XYZ Ltd makes a QIP whose ICDR floor price is ₹60 a share. If it also issues the same class of shares to a foreign depository for GDRs, it cannot price them below ₹60, and the ICDR pricing rules for QIPs apply.' },
+      { type: 'p', text: 'The module describes reporting in Form DR within 30 days and Form DR-Quarterly. Under the current FEMA reporting master direction, issues of DRs are reported by the domestic custodian in Form DRR on RBI’s FIRMS portal within 30 days of closure; check the current form names.' }
+    ]
+  },
+  {
+    id: 'smcf-16-t11', title: 'GDRs under the Companies Act: s.41 and the 2014 Rules',
+    key: 'Section 41 lets a company issue depository receipts abroad after a special resolution (a special resolution under s.62 for the underlying shares also counts); under the Companies (Issue of Global Depository Receipts) Rules, 2014, the Board authorises the issue, an overseas depository bank issues the DRs against shares held by a domestic custodian, a merchant banker or practising CA, cost accountant or company secretary oversees compliance and reports to the Board (or a committee with an independent director), holders vote only after converting, proceeds go to an Indian bank account (or an IFSC banking unit), and Companies Act public-issue rules and prospectus rules do not apply.',
+    body: [
+      { type: 'section', act: 'Companies Act, 2013', sec: '41', name: 'Global depository receipt', text: 'A company may, after passing a special resolution in its general meeting, issue depository receipts in any foreign country in such manner, and subject to such conditions, as may be prescribed.' },
+      { type: 'list', items: [
+        'Section 2(44) defines a GDR as a depository receipt created by a foreign depository outside India and authorised by the issuing company.',
+        'Underlying shares are allotted in the name of the overseas depository bank, which is entered in the register of members until redemption (overriding s.88).',
+        'Until conversion, the depository votes as agreed among the depository, DR holders and the company.',
+        'A practising company secretary can be the compliance professional, which makes this a CS practice area.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-16-t12', title: 'Sponsored issues and fungibility',
+    key: 'In a sponsored ADR/GDR issue the company invites resident shareholders to tender their shares, on which DRs are issued abroad, and the sale proceeds come back to the tendering shareholders (who may keep them in RFC(D) accounts), which is a form of disinvestment abroad; one-way fungibility lets DR holders cancel receipts and sell the shares in India but not reconvert; limited two-way fungibility lets SEBI-registered brokers buy shares in India on overseas investors’ instructions to be reconverted into DRs, up to the number already redeemed.',
+    body: [
+      { type: 'list', items: [
+        'Fungibility links the price of DRs abroad to the share price in India, narrowing arbitrage gaps.',
+        'Under the 2014 Scheme, conversion in both directions is allowed within the FEMA foreign holding limit, which makes the old two-way fungibility cap largely historical.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-16-t13', title: 'ADR/GDR issue: approvals and intermediaries',
+    key: 'An ADR/GDR issue needs a board resolution stating purposes, size, market and timing and authorising a director or committee; a special resolution of shareholders; in-principle listing approval for the underlying shares from Indian exchanges; and consent of lending institutions under loan covenants; Ministry of Finance approval has not been needed since January 2000 (automatic route); the intermediaries are lead manager, co-managers, overseas depository bank, domestic custodian, listing agent, legal advisers, printers, auditors (with GAAP reconciliations and comfort letters) and underwriters.',
+    body: [
+      { type: 'list', items: [
+        'The lead manager structures the issue, advises on public or private placement, pricing and coupon, and charges a fee as a percentage of the issue.',
+        'The domestic custodian holds the underlying shares, which are registered in the depository’s name while beneficial interest is with investors.',
+        'Underwriters take up part of the issue and line up investors for the rest.',
+        'Government approval is still needed where the sector requires it under the FDI policy (now through the Foreign Investment Facilitation Portal, since the FIPB was abolished in 2017).'
+      ] },
+      { type: 'draft', title: 'Board resolution approving a GDR issue and constituting an issue committee', lines: [
+        '“RESOLVED THAT pursuant to sections 41, 42, 62 and 179 of the Companies Act, 2013, the Companies (Issue of Global Depository Receipts) Rules, 2014, the Depository Receipts Scheme, 2014, the Foreign Exchange Management (Non-Debt Instruments) Rules, 2019 and the SEBI (ICDR) Regulations, 2018, and [[subject to the approval of the members by special resolution and in-principle approval of the stock exchanges]], the Board hereby approves the issue of global depository receipts representing up to {{number}} equity shares of ₹{{amount}} each, for an aggregate amount not exceeding US${{amount}} million, [[to be listed on {{overseas exchange}}]], for the purposes of {{purposes}}.',
+        'RESOLVED FURTHER THAT a Euro Issue Committee comprising {{names}}, [[of whom {{Name}} is an independent director]], be constituted and authorised to appoint the lead managers, overseas depository bank, domestic custodian, listing agent, legal advisers and other intermediaries, approve the offering circular, fix the issue price in accordance with applicable pricing norms, determine the timing and size of the issue, and allot the underlying shares to the overseas depository bank.',
+        'RESOLVED FURTHER THAT {{Name}}, Practising Company Secretary, be appointed under Rule 4 to oversee compliance relating to the issue, and that the compliance report be placed before the Committee at its meeting held immediately after the closure of the issue.',
+        'RESOLVED FURTHER THAT the notice convening an extraordinary general meeting on {{date}} to approve the issue by special resolution be and is hereby approved.”'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-16-t14', title: 'Euro issue documents',
+    key: 'The main documents are the subscription agreement (managers severally agree to buy the GDRs at the offer price, subject to conditions, with a lock-up on similar issues and a green shoe for over-allotment), the depository agreement (terms of the receipts and the depository’s rights and duties; holders are bound but are not parties and have no contractual claim against the company), the custodian agreement (custodian answerable only to the depository), and, for FCCBs, an agency agreement with paying and conversion agents and a trust deed with the bondholders’ trustee.',
+    body: [
+      { type: 'list', items: [
+        'The depository has no duty to enforce the agreement for holders; holders may have to prove citizenship, residence, approvals and tax compliance.',
+        'The company usually indemnifies the depository and custodian against liabilities from the issue.',
+        'The depository keeps copies of the agreement and the company’s notices and reports for inspection.',
+        'The depository may replace the custodian after consulting the company and must tell holders.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-16-t15', title: 'Launching the issue: due diligence to investor relations',
+    key: 'A euro issue runs through a board sub-committee with full powers, syndicate selection, due diligence by the lead manager’s legal, technical and financial team, overseas listing (and Indian listing of underlying shares), a full offering circular, research reports, pre-marketing, decisions on timing, price and size (larger issues mean lower prices), roadshows and book building, closing and allotment to the overseas depository bank, and a continuing investor relations programme.',
+    body: [
+      { type: 'list', items: [
+        'Offering circular contents include company and promoter background, capital structure, use of proceeds, financial track record, group investments, investment considerations, terms of the DRs, Indian economic and regulatory policy, the Indian securities market, market prices, dividends, exchange control, tax, approvals, GAAP differences, auditor’s report, selling and transfer restrictions; copies go to the ROC, SEBI and Indian exchanges for record.',
+        'Pre-marketing tests investor appetite, valuation and geography; roadshows present the company in financial centres and book indicative orders.',
+        'Pricing depends on earnings prospects, industry and country fundamentals, investor sentiment, country rating, interest rates and exit routes.',
+        'Launch when fundamentals and the Indian share price are strong and avoid clashing with other big issues.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-16-t16', title: 'Foreign currency convertible bonds',
+    key: 'FCCBs are unsecured bonds in a convertible foreign currency, with a fixed (usually low) coupon and an option to convert into a fixed number of the issuer’s shares; they are governed by the 1993 Scheme, FEMA and, since August 2005, the ECB rules (including end-use), with a minimum five-year maturity, no call or put before five years, no warrants attached, and issue expenses capped at 4% (2% for private placements); issuers gain a cheaper coupon and delayed dilution, investors get debt protection with equity upside, but the issuer cannot be sure of conversion and may face a large redemption.',
+    body: [
+      { type: 'list', items: [
+        'Issuer benefits: lower cost than straight debt, book-value accretive on conversion, no rating or covenants usually needed, quick to raise, lower withholding tax because coupons are small.',
+        'Investor benefits: fixed coupon and guaranteed yield to maturity, upside from share price rises, and a debt floor.',
+        'Drawback: if the share price falls below the conversion price, investors redeem and the company must find cash. Many Indian FCCBs issued in 2006–07 faced exactly this after 2008.',
+        'Restructuring that changes the conversion price is not allowed; other restructuring needs RBI approval.',
+        'Refinancing outstanding FCCBs by fresh ECB or FCCB is automatic if the new amount does not exceed the redemption value, it is raised no earlier than six months before maturity, and the AD bank monitors end-use; above US$500 million it goes to RBI.'
+      ] },
+      { type: 'example', text: 'A company issues US$100 million of five-year FCCBs at a 1% coupon, convertible at ₹500 a share when the share trades at ₹400 (a 25% premium), with redemption at 130% of face value if not converted. If the share rises to ₹700, holders convert and the company issues shares instead of repaying. If the share stays at ₹350, holders redeem and the company must pay US$130 million, a 30% premium that works out to about a 6.4% annual yield, far above the coupon it budgeted for.' }
+    ]
+  },
+  {
+    id: 'smcf-16-t17', title: 'Foreign currency exchangeable bonds',
+    key: 'Under the FCEB Scheme, 2008, a promoter-group company (the issuing company) may issue foreign currency bonds to non-residents, exchangeable into shares it holds in a listed group company (the offered company), so the group raises money without diluting the offered company; the offered company must be in an FDI-eligible sector and able to raise ECB or FCCB; issuance needs RBI approval under the ECB approval route; the exchange price is not below the higher of six-month and two-week averages of weekly highs and lows; maturity is at least five years; exchange is by delivery only; and proceeds go overseas or to group companies for ECB end-uses, never capital markets or Indian real estate.',
+    body: [
+      { type: 'list', items: [
+        'Issuers barred from the securities market by SEBI cannot issue, and entities barred from dealing cannot subscribe.',
+        'Subscribers must comply with FDI policy and sectoral caps (with government approval where needed; the module still refers to the FIPB, abolished in 2017).',
+        'Interest and issue expenses must stay within the ECB all-in-cost ceiling.',
+        'The issuing company must ensure end-use and give RBI an audit trail certified by the AD bank.',
+        'The module once calls it the “2018” scheme; the scheme is of 2008.'
+      ] },
+      { type: 'example', text: 'ABC Ltd, a promoter-group company, holds shares of listed XYZ Ltd and issues FCEBs exchangeable into them. If XYZ’s average of weekly highs and lows is ₹420 over the past six months and ₹445 over the past two weeks, the exchange price cannot be below ₹445. When holders exchange, ABC delivers its XYZ shares; XYZ issues no new shares, so there is no dilution, only a change in who owns them.' }
+    ]
+  },
+  {
+    id: 'smcf-16-t18', title: 'Stock exchange formalities for GDR, ADR and FCCB issues',
+    key: 'Before the issue a listed company seeks in-principle approval under Regulation 28(1) of LODR with certified board and shareholder resolutions, the notice to shareholders, the draft offering circular, the MD’s or company secretary’s confirmation and a processing fee; after the issue (or each FCCB conversion) it applies for listing the underlying shares with the allotment resolution, list of allottees or DR holders, shareholding pattern under Regulation 31, listing fee, the overseas listing approval, the resolution opening the issue, an auditor’s certificate on floor price and receipt of funds, and the final offering circular.',
+    body: [
+      { type: 'list', items: [
+        'Documents 9–13 (overseas listing letter, opening resolution, auditor’s certificate, final offering circular, valuation report for any acquisition) are needed only on the first application for an offer document.',
+        'For FCCB conversions only the post-allotment distribution schedule is needed with the application.',
+        'Every page is numbered, stamped and certified by an authorised signatory.'
+      ] }
+    ]
+  }
+];
+LEARN.smcf['smcf-16'].cases = {};
+
+/* ───────────── Chapter 17 · Role of Intermediaries in Fund Raising ───────────── */
+LEARN.smcf['smcf-17'] = [
+  {
+    id: 'smcf-17-t01', title: 'Market intermediaries and why SEBI regulates them',
+    key: 'Intermediaries link issuers, investors and regulators and make the securities market work; SEBI registers, supervises, inspects and disciplines them in every segment under regulations made under the SEBI Act, 1992 and the Depositories Act, 1996 — including the Investment Advisers Regulations, 2013, Merchant Bankers Regulations, 1992, Portfolio Managers Regulations, 2020 and the common Intermediaries Regulations, 2008 — with three aims: protect client assets from an intermediary’s failure, ensure fair and diligent dealing, and reduce conflicts of interest.',
+    body: [
+      { type: 'list', items: [
+        'Tools: entry (qualifying) standards, prudential standards such as net worth, internal controls and risk management, and an enforceable code of conduct.',
+        'Primary market intermediaries include merchant bankers, registrars to an issue, bankers to an issue and self-certified syndicate banks, underwriters, debenture trustees, credit rating agencies, depositories and their participants, and stock brokers.',
+        'Investment advisers and portfolio managers deal mainly with investors but shape demand for new issues.',
+        'The Intermediaries Regulations, 2008 set common registration rules, the fit-and-proper test and the procedure for action on default.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-17-t02', title: 'Investment advisers: who needs registration',
+    key: 'An investment adviser is anyone who, for consideration, is in the business of advising clients on investing in, buying, selling or dealing in securities or investment products, or on portfolios containing them, including financial planning, or who holds out as an adviser; no one may act as one without SEBI registration under the 2013 Regulations, but advice in widely available newspapers or broadcasts, advice only on products regulated by other regulators, and incidental advice by regulated professionals are outside or exempt.',
+    body: [
+      { type: 'list', items: [
+        'Exempt: general comments in good faith on market trends that name no security; insurance agents and brokers, pension advisers and mutual fund distributors giving incidental advice; advocates and law firms; members of ICAI, ICSI, ICMAI, the Institute of Actuaries and similar bodies; registered stock brokers, portfolio managers and merchant bankers advising incidentally (who still follow the general obligations in Chapter III); fund managers of mutual funds and AIFs; and advisers serving only clients outside India (other than NRIs and PIOs).',
+        'An insurance agent or mutual fund distributor who expands into advice on other products or financial planning must register for that part.',
+        'Unregistered advice for a fee can lead to action under the SEBI Act; SEBI has acted repeatedly against social media “finfluencers” giving paid tips.',
+        'About 1,324 advisers were registered in June 2022.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-17-t03', title: 'Duties of an investment adviser',
+    key: 'An investment adviser is a fiduciary: it must disclose conflicts as they arise, take payment only from the client and not from product makers, keep advisory work at arm’s length from and segregated from other activities, keep client information confidential, not trade against its own advice for 15 days, not sell to or buy from clients on its own account, follow KYC and the Third Schedule code of conduct, obtain SEBI approval before a change in control, file reports, maintain qualifications and resolve grievances promptly (through SCORES, arbitration or an ombudsman where applicable).',
+    body: [
+      { type: 'list', items: [
+        'Grievances about the products bought on advice go to that product’s regulator.',
+        'SEBI warned in October 2021 that advisers dealing in unregulated products such as digital gold breach s.12(1) of the SEBI Act and the IA Regulations.',
+        'An adviser that breaks the rules, gives false information, fails to file returns, does not cooperate with inspections or fails to resolve complaints is dealt with under the Intermediaries Regulations, 2008.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-17-t04', title: 'Risk profiling, suitability and disclosure',
+    key: 'Before advising, an adviser collects the client’s age, objectives and horizon, income, assets, liabilities and risk appetite, and assesses both willingness and capacity to bear loss without over-weighting any single answer; every recommendation must suit that profile under a documented selection process, with a reasonable basis that the client can bear the risk and understand it (especially for complex products); and the adviser discloses its business, disciplinary history, terms, affiliations, holdings in recommended securities, conflicts, key product features and track record, and product warnings.',
+    body: [
+      { type: 'p', text: 'Institutional and corporate clients may be treated as sophisticated and need not be risk-profiled, except for advice on derivatives or complex structured products.' },
+      { type: 'example', text: 'A 62-year-old retired teacher with ₹40 lakh of savings, a pension covering basic expenses, no loans and a goal of funding her grandchild’s education in four years says she is “comfortable with risk”. Her capacity to absorb loss is limited (short horizon, no earned income), so a suitable adviser weights capacity over stated appetite: mostly short-duration debt and some balanced funds, not small-cap equity or structured products. Recommending a complex market-linked product would fail the suitability test however willing she sounded.' }
+    ]
+  },
+  {
+    id: 'smcf-17-t05', title: 'Investment adviser reforms: 2020 and 2024',
+    key: 'The 2020 amendments (from 30 September 2020) split advice from distribution (individual advisers may not distribute; non-individuals segregate at client and group level), allowed execution services through direct plans without any fee, made written agreements compulsory, capped fees (₹1.25 lakh a year per family fixed, or 2.5% of assets under advice), raised net worth to ₹5 lakh for individuals and ₹50 lakh for others, required a postgraduate qualification with five years’ experience, and forced individuals with more than 150 clients to become non-individuals; BSE Administration & Supervision Ltd has administered advisers since June 2021.',
+    body: [
+      { type: 'list', items: [
+        'Other rules: no free trials, fees in advance for at most two quarters, no cash fees, complaint status on the website, records of client interactions, and a principal officer for non-individual advisers.',
+        'BASL, as the Investment Adviser Administration and Supervisory Body, handles grievances, periodic reporting, administrative action and the adviser database.'
+      ] },
+      { type: 'p', text: 'SEBI amended the IA Regulations again in December 2024: graduates with NISM certification may register (experience requirement dropped for individuals), net worth was replaced by a deposit with a bank scaled to client numbers, the individual client limit before re-registering rose to 300, the fee cap of about ₹1.51 lakh per family a year applies only to individual and HUF clients, fixed fees may be taken up to a year in advance if the client agrees, and advisers must disclose any use of AI tools. Check SEBI’s current master circular for figures.' }
+    ]
+  },
+  {
+    id: 'smcf-17-t06', title: 'Merchant bankers: registration and categories',
+    key: 'A merchant banker is anyone in the business of issue management — arranging the selling, buying or subscribing of securities, or acting as manager, consultant or adviser on an issue — and must be a body corporate (an LLP qualifies, a sole proprietor does not) registered with SEBI under the 1992 Regulations; the module describes four categories (I: full issue management; II: co-manager and adviser; III: underwriter and adviser; IV: adviser only) and a ₹5 crore net worth, with SEBI’s prior approval needed for a change in control.',
+    body: [
+      { type: 'list', items: [
+        'Category I activities: preparing the prospectus, determining the financial structure, tying up financiers, final allotment and refunds, and acting as adviser, manager, underwriter or portfolio manager.',
+        'About 219 merchant bankers were registered in June 2022.'
+      ] },
+      { type: 'p', text: 'The categories are being replaced. SEBI’s Merchant Bankers (Amendment) Regulations of December 2024 create just two categories — Category I with net worth of ₹50 crore, able to manage main-board issues, and Category II with ₹10 crore, limited mainly to SME issues — add minimum revenue tests and require non-permitted business to be moved into separate entities, with existing bankers given time to comply. Check the current regulations.' }
+    ]
+  },
+  {
+    id: 'smcf-17-t07', title: 'The merchant banker’s role in an IPO',
+    key: 'In a book-built issue the merchant bankers are the book running lead managers and the nodal point for everything: overall transaction management and structure, timeline and execution, due diligence and drafting of the DRHP, RHP and prospectus, liaison with SEBI and exchanges, research briefings, pre-marketing, roadshows and marketing, running the book and advising on price and allocation, coordinating all other intermediaries and post-issue formalities; their track record is disclosed in the offer document and advertisements and strongly influences investors.',
+    body: [
+      { type: 'list', items: [
+        'Issuer’s domestic counsel: compliance advice, approvals, due diligence and drafting of offer document sections, escrow and syndicate agreements, legal opinions and closing.',
+        'Underwriters’ domestic counsel: reviews the offer document, drafts the underwriting agreement, gives opinions.',
+        'International counsel: business, MD&A and risk factor sections, international selling restrictions and “wraps”, comfort letter negotiation.',
+        'Statutory auditors: audit report, certificates and comfort letter. Printers: documents and forms.',
+        'Registrar: analyses the electronic book, settles the basis of allotment after technical rejections, handles refunds and demat credits.',
+        'Advertising agency, depositories (tripartite agreements, demat credit), escrow banks (anchor money) and SCSBs (blocking and unblocking ASBA funds, ASBA complaints).'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-17-t08', title: 'Obligations of merchant bankers',
+    key: 'Merchant bankers follow the Schedule III code of conduct, may carry on only securities-market business, keep books, records and financial statements for at least five years, file half-yearly unaudited results when SEBI asks (to monitor capital adequacy) and periodic reports, sign an underwriting agreement with each issuer they underwrite and take no benefit beyond the agreed commission, and tell SEBI of their responsibilities, changes in particulars and the issues they have managed.',
+    body: [
+      { type: 'list', items: [
+        'Due diligence certificates filed with SEBI make lead managers answerable for the accuracy and adequacy of the offer document.',
+        'SEBI has barred lead managers from new mandates for failures of due diligence, for example over disclosures in SME IPOs.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-17-t09', title: 'IPO timeline and the BRLM’s activities',
+    key: 'An indicative IPO runs about four months from the board decision (day X): appointment of the BRLM, information requests and auditor work, draft RHP and drafting sessions (weeks 1–4), shareholder approval and appointment of other intermediaries, filing the DRHP with SEBI and exchanges (about X+37), in-principle approval and SEBI observations (about X+52 to X+72), pre-marketing, filing the RHP with the ROC, roadshows, book opening and closing (about X+87 to X+96), pricing and QIB allocation, prospectus filing, basis of allotment, allotment, refunds, listing (about X+115) and the post-issue report (about X+120).',
+    body: [
+      { type: 'list', items: [
+        'The BRLM advises on pricing, timing, structure and allocation; appoints other advisers; coordinates the syndicate; prepares the prospectus with counsel; sets the price band; develops the equity story; and assists with listing applications, regulatory reports and due diligence.',
+        'The module’s timeline still includes FIPB approval (abolished in 2017; any government approval now goes through the Foreign Investment Facilitation Portal) and paper forms, CANs and refund cheques.',
+        'Since 1 December 2023 listing must happen within three working days of the issue closing (T+3), so the post-issue part of this timeline now takes days, not weeks.'
+      ] },
+      { type: 'draft', title: 'Board resolution appointing intermediaries for an IPO', lines: [
+        '“RESOLVED THAT pursuant to sections 23, 62 and 179 of the Companies Act, 2013 and the SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, and further to the resolution of the Board dated {{date}} approving the initial public offer of equity shares of the Company, the Board hereby approves the appointment of {{names}} as book running lead managers, [[{{Name}} as registrar to the offer, {{Name}} as legal counsel to the Company as to Indian law and {{Name}} as international legal counsel]], on the terms of their respective engagement letters placed before the Board.',
+        'RESOLVED FURTHER THAT the IPO Committee be authorised to appoint the bankers to the offer, sponsor bank, syndicate members, monitoring agency, advertising agency and any other intermediaries, to negotiate and execute the offer agreement, registrar agreement, cash escrow and sponsor bank agreement, syndicate agreement and underwriting agreement, and [[to approve the draft red herring prospectus, red herring prospectus and prospectus for filing]].',
+        'RESOLVED FURTHER THAT {{Name}}, Company Secretary and Compliance Officer, be authorised to coordinate with the intermediaries, SEBI, the stock exchanges and the Registrar of Companies and to sign and file all documents necessary to give effect to this resolution.”'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-17-t10', title: 'Portfolio managers: definition and registration',
+    key: 'A portfolio manager is a body corporate that, under a contract, advises, directs or manages a client’s portfolio of securities, goods or funds; a discretionary manager decides investments individually and independently for each client, while a non-discretionary manager acts on the client’s directions; it needs registration under the SEBI (Portfolio Managers) Regulations, 2020, a net worth of at least ₹5 crore, a custodian for client securities, and a minimum investment of ₹50 lakh (cash or securities) per client.',
+    body: [
+      { type: 'list', items: [
+        'Clients onboarded before 21 January 2020 (when the minimum rose from ₹25 lakh) must top up to ₹50 lakh when they next add money.',
+        'Partial withdrawals are allowed if the portfolio stays above ₹50 lakh; a fall below it from market movements does not need a top-up.',
+        'About 442 portfolio managers were registered in June 2022.',
+        'Records, including balance sheets, P&L, auditor’s reports and financial statements, are kept for at least five years.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-17-t11', title: 'Portfolio managers: investment rules, fees and reporting',
+    key: 'A portfolio manager invests only as the written agreement allows and in related-party securities only with the client’s prior consent; discretionary money goes into listed securities, money market instruments, direct plans of mutual funds and other permitted securities, while non-discretionary clients may also hold up to 25% in unlisted securities; fees may be fixed, performance-based or both, never upfront; there is no lock-in (only agreed exit fees) and no guaranteed returns; client reports are due at least every three months; and performance is reported on a time-weighted basis for three years.',
+    body: [
+      { type: 'list', items: [
+        'Unlisted securities include unlisted AIF, REIT and InvIT units, debt, shares and warrants; discretionary portfolios may not hold unlisted OTC-traded bonds.',
+        'An active breach of the 25% limit (such as subscribing to a rights issue) is non-compliance; a passive breach (such as a bonus raising value) is not.',
+        'Reports show composition and value, transactions, income and corporate benefits, expenses, risks, any defaults or downgrades in debt held, and commissions paid to distributors.',
+        'Disclosure Document: fees for each activity, risks, related-party transactions, performance and three years’ audited financials; filed with SEBI before use and within 7 working days of a material change. SEBI does not approve the services or certify the document.',
+        'General duties: fiduciary role, separate accounts for each client’s securities, client money in a separate scheduled bank account, no benefit from client assets, no borrowing for clients, no lending of client securities except as permitted, and responsibility for distributors’ conduct.'
+      ] },
+      { type: 'example', text: 'A client invests ₹1 crore with a discretionary PMS on a 1% annual fixed fee plus 15% of returns above a 10% hurdle. In a year the portfolio grows to ₹1.20 crore before fees. Fixed fee: about ₹1 lakh. Return above the hurdle: ₹20 lakh − ₹10 lakh = ₹10 lakh, so the performance fee is ₹1.5 lakh. Total fees ₹2.5 lakh leave the client with a net gain of about ₹17.5 lakh. The fee structure must be set out in the Disclosure Document and agreement; no fee can be charged upfront.' }
+    ]
+  },
+  {
+    id: 'smcf-17-t12', title: 'The company secretary in a public or rights issue',
+    key: 'Regulation 6 of LODR requires a listed entity to appoint a qualified company secretary as compliance officer, so a company planning an IPO appoints one first; the CS coordinates the merchant bankers, auditors, lawyers, rating agency, debenture trustee, bankers, registrar, printers, brokers and advertising agencies, and supports due diligence across the Companies Act, Depositories Act, SCRA, SEBI Act, ICDR, NCS, LODR, intermediaries, SBEB and insider trading rules, tax and sector laws that bear on litigation disclosure.',
+    body: [
+      { type: 'list', items: [
+        'Typical CS tasks: board and shareholder resolutions, increase in authorised capital, alteration of articles, conversion to a public company, demat of promoter shares, lock-in and promoter-contribution records, litigation and material-creditor disclosures, ROC filings, listing applications and post-issue compliance.',
+        'The CS also checks that any intermediary roles the company or its group plays (adviser, merchant banker, portfolio manager) comply with their own regulations.'
+      ] }
+    ]
+  }
+];
+LEARN.smcf['smcf-17'].cases = {};
+
+/* ───────────── Chapter 18 · Project Evaluation ───────────── */
+LEARN.smcf['smcf-18'] = [
+  {
+    id: 'smcf-18-t01', title: 'Project evaluation and why a CS needs it',
+    key: 'Project evaluation is a systematic, objective assessment of an ongoing or completed project to judge its relevance, achievement of objectives, effectiveness, efficiency, impact and sustainability, and to feed lessons back into decisions; because companies raise money for specific projects, the company secretary, as key managerial personnel, should understand cost estimation, appraisal, feasibility and risk so as to advise the Board on using the funds raised.',
+    body: [
+      { type: 'list', items: [
+        'Appraisal happens before money is committed (should we do it?); evaluation runs during and after (is it working, what did we learn?).',
+        'Projects are collaborative, so promoters, lenders, government and contractors share responsibility for outcomes.',
+        'A practising company secretary can prepare project reports, handle approvals and charges, and support lenders’ due diligence.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t02', title: 'Factors affecting the cost of a project',
+    key: 'Cost estimation forecasts every resource a project needs within its scope; for construction the main drivers are materials (steel and concrete cost more than wood), labour wages and skills, the construction method (traditional versus modular), variation orders that change scope after work starts, delays that bring overtime, storage costs and penalties, site conditions (soil, buried utilities, heritage sites, water bodies), the complexity of the structure, the quality standard, regulatory approvals and insurance, and sheer size.',
+    body: [
+      { type: 'list', items: [
+        'Delay is the commonest cause of cost overrun: interest during construction keeps running while revenue has not started.',
+        'Variation orders need a clear contractual mechanism for pricing, or they become disputes.',
+        'Contingency provisions in the project cost exist to absorb these risks, but lenders check that they are realistic, not padded.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t03', title: 'Determining the project cost',
+    key: 'Total project cost for a manufacturing unit is built up head by head — land, site development, civil works, plant and machinery (indigenous and imported separately), erection, electrification including any captive power plant, other manufacturing assets (dies, moulds, handling equipment, effluent treatment plant), technical know-how fees, deposits, other fixed assets, preliminary and pre-operative expenses and contingencies, giving total capital cost — plus margin money for working capital, each split between cost already incurred and cost still to be incurred.',
+    body: [
+      { type: 'example', text: 'A packaging unit estimates: land ₹1.00 crore, site development ₹0.20 crore, buildings ₹2.30 crore, plant and machinery ₹5.50 crore, erection and electrification ₹0.60 crore, other assets ₹0.40 crore, preliminary and pre-operative expenses (including interest during construction) ₹0.50 crore and contingencies at 5% of buildings and machinery ₹0.39 crore, giving capital cost of ₹10.89 crore. Add margin money for working capital of ₹1.11 crore and the total project cost is ₹12.00 crore. The promoters have already spent ₹1.20 crore on land and site work, so ₹10.80 crore is still to be incurred.' },
+      { type: 'p', text: 'Margin money is the promoters’ share of working capital that banks will not finance (see the Tandon methods in Chapter 14); including it ensures the unit can actually operate once built.' }
+    ]
+  },
+  {
+    id: 'smcf-18-t04', title: 'Project appraisal and its importance',
+    key: 'Project appraisal is the structured review of a proposal — defining the need, generating alternatives, selecting the most feasible one, testing its feasibility and identifying everyone affected — to approve or reject it; lenders use it to test creditworthiness and the report’s cost and profit assumptions, and they look at five things: management (can promoters run it and bring equity?), technical (are resources available?), marketing (will it sell against competition?), financial (will it earn enough to service debt?) and social benefit (does it meet society’s expectations?).',
+    body: [
+      { type: 'list', items: [
+        'Lenders also weigh the promoters’ background, suitability of technology, raw materials, market scope, cost structure, employment and environmental impact, effect on foreign exchange, compliance with government policy, political, economic, technological and legal risk, and greenfield or brownfield and ESG and tax implications.',
+        'The project report then becomes the benchmark for monitoring implementation.',
+        'Appraisal is the first step of the planning phase: going ahead without it is financially and technically unreasonable.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t05', title: 'Feasibility studies and due diligence',
+    key: 'There are five classic feasibility tests — legal (does the plan conform to law and ethics?), economic (cost-benefit), technical (can the resources turn the idea into a working system?), operational (does it solve the problem?) and scheduling (is the timeline reasonable?) — and project-finance due diligence moves through promoter background, business model, legal review, financial statements and capital structure, major risks, tax, credit analysis and loan terms, and valuation.',
+    body: [
+      { type: 'example', text: 'A hospital considering a new wing tests labour and material cost, the change in revenue, disruption to staff and patients, the local community’s views and stakeholders’ responses, then ranks pros and cons before deciding. A family restaurant tests the market (number of families, income), location (traffic, parking), competition and its saturation, industry health, the economic climate and recent closures, menu-level costs and suppliers, and the owner’s management skill, plus licences and logistics.' }
+    ]
+  },
+  {
+    id: 'smcf-18-t06', title: 'Legal feasibility and legal due diligence',
+    key: 'Legal due diligence checks that the project is procured and structured lawfully by analysing the applicable framework (enabling project law, procurement rules, foreign investment, property and labour law, land use and environment, dispute resolution, IP, transfer of public assets, revenue rights), confirming that the authority promoting it has legal power to do so, and examining the project’s main legal issues — public support and guarantees, user charges, collateral businesses, lenders’ step-in rights and security, FDI and repatriation, foreign staff, environmental clearances, tax and import regimes, and land title and rights of way.',
+    body: [
+      { type: 'list', items: [
+        'The review should list every legal requirement that feeds the technical and commercial studies, and flag any change in law needed, how it would be made and how long it would take.',
+        'Land is often the hardest issue: competing ownership claims, rights of other users (pipelines, power lines), resettlement of people in the right of way, and reclassification of public land before it can be handed to a concessionaire.',
+        'In India, land acquisition for public purposes follows the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013, whose consent and social impact requirements often drive project timelines.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t07', title: 'Technical feasibility: process, capacity and location',
+    key: 'Technical appraisal confirms that the project is properly designed, engineered to accepted standards and able to make the product with available inputs (lenders often appoint their own consultant for a techno-economic viability study); the report explains the manufacturing process with a flow chart covering every machine (and any outsourced steps), the technology and its supplier’s credentials, installed capacity matched to suppliers’ quotations and the year-wise capacity build-up, and a location chosen on raw materials, markets, infrastructure and state incentives.',
+    body: [
+      { type: 'list', items: [
+        'Technical due diligence also covers infrastructure performance, architectural peer review, compliance with standards, equipment capability, proof-of-concept tests, supporting facilities and data, operational risk and systems integration.',
+        'Capacity utilisation rises gradually (for example 60%, 70%, 80% in the first three years); revenue and costs in the profitability estimates follow that build-up.',
+        'Location is irreversible; compare transport costs of raw materials against those of finished goods.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t08', title: 'Technical feasibility: inputs, utilities, manpower and environment',
+    key: 'The report lists every raw material above 10% of consumption with source, quantity, rate, wastage and quotations (imported and indigenous separately); power demand based on machines, initial heating load and realistic maximum demand, plus water, steam and fuel; manpower by category with statutory benefits; and environmental safeguards, since a unit needs Consent to Establish from the State Pollution Control Board before construction and Consent to Operate before production.',
+    body: [
+      { type: 'list', items: [
+        'Overstating connected load raises connection charges and deposits; a captive power plant’s cost goes into project cost with a cost-benefit analysis.',
+        'Manpower cost must cover minimum wages and statutory contributions such as PF, ESI and bonus (now under the Labour Codes in force from 21 November 2025).',
+        'Large or sensitive projects also need prior environmental clearance under the EIA Notification, 2006.',
+        'Other items: carbon credits and recycling, certification costs (ISO, BIS), patents and licences, imported technicians and transfer-pricing effects.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t09', title: 'Means of finance and the debt-equity pattern',
+    key: 'The project cost is funded by promoters’ equity (lenders usually want at least 25% of the cost, not withdrawable during the loan), internal accruals, interest-free unsecured loans from promoters treated as quasi-equity (typically 15–25% of the promoters’ contribution), government capital subsidy (counted only if received during implementation), term loans repayable over 5–10 years with a moratorium, and deferred-payment credit for imported machines; lenders now look for debt-equity of 1:1 to 2:1 (3:1 was once normal) or apply a 25–40% margin on assets.',
+    body: [
+      { type: 'example', text: 'For the ₹12 crore packaging project, the bank accepts debt-equity of 2:1. Term loan ₹8 crore; promoters’ contribution ₹4 crore, of which the bank allows 25% (₹1 crore) as interest-free unsecured loans from promoters that must stay in the business until the loan is repaid, so ₹3 crore must come as share capital. A state capital subsidy of ₹0.50 crore expected two years after commissioning is mentioned in the report but not counted in the means of finance.' }
+    ]
+  },
+  {
+    id: 'smcf-18-t10', title: 'Profitability estimates, projected balance sheet and cash flows',
+    key: 'Financial feasibility rests on projections prepared, until the term loan is repaid, in the banks’ Credit Monitoring Arrangement (CMA) format: profitability estimates at each year’s capacity utilisation (sales, raw materials, power, manpower, stores, other manufacturing, depreciation, administrative and selling costs, interest on term and working capital loans, tax and net profit, cash profit, repayments and DSCR), a projected balance sheet (net worth, liabilities, assets, current ratio, TOL/TNW, net working capital) and a cash or fund flow statement showing that obligations can be met on time.',
+    body: [
+      { type: 'list', items: [
+        'Book depreciation follows Schedule II of the Companies Act; tax is computed on Income-tax Act depreciation, so a reconciliation is often attached.',
+        'Expense details go in annexures so that the bank can verify them.',
+        'Using short-term funds for long-term purposes is not always a red flag: if the current ratio stays above 1.33, surplus liquidity may fund expansion.',
+        'The module mentions MAT; companies opting for the concessional regime under s.115BAA are outside MAT, and the Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t11', title: 'Financial risk: ratios and DSCR',
+    key: 'Lenders test projections with ratio analysis — cost components against profitability, a current ratio of about 1.33 (1.20–1.25 for micro and small units) and total outside liabilities to net worth below 4 — and above all the debt service coverage ratio, (profit after tax + depreciation + interest on term loans) ÷ (interest on term loans + term loan principal), calculated each year: an average of 2 or more is comfortable, 1.5–2 depends on promoters and security, and below 1.5 means the loan must shrink or equity rise.',
+    body: [
+      { type: 'example', text: 'In year 3 a project expects profit after tax of ₹60 lakh, depreciation of ₹40 lakh and term-loan interest of ₹30 lakh, while ₹50 lakh of principal falls due. DSCR = (60 + 40 + 30) ÷ (30 + 50) = 130 ÷ 80 = 1.63. If average DSCR across the loan is similar, the bank will look hard at the promoters and collateral; restructuring the repayment to ₹40 lakh a year over a longer period would raise year 3 DSCR to 130 ÷ 70 = 1.86.' }
+    ]
+  },
+  {
+    id: 'smcf-18-t12', title: 'Break-even, sensitivity, payback, IRR and SWOT',
+    key: 'Lenders also test the break-even point (sales at which fixed and variable costs are just covered; lower means a bigger margin of safety), sensitivity of profits and DSCR to adverse changes in raw material, power and wage costs or selling price, payback period (simple but ignores time value and later cash flows, hence discounted payback and NPV), internal rate of return compared with the required return, and a SWOT analysis with mitigation for each weakness and threat.',
+    body: [
+      { type: 'example', text: 'A unit sells at ₹1,000 a unit with variable cost of ₹700, so contribution is ₹300 a unit. Fixed costs including depreciation and interest are ₹60 lakh a year. Break-even = 60,00,000 ÷ 300 = 20,000 units, or 40% of a 50,000-unit capacity. At a projected 70% utilisation (35,000 units) the margin of safety is 15,000 units. Sensitivity: if variable cost rises 10% to ₹770, contribution falls to ₹230 and break-even jumps to about 26,100 units (52% of capacity), showing how exposed the project is to input prices.' }
+    ]
+  },
+  {
+    id: 'smcf-18-t13', title: 'Role of the company secretary in project finance',
+    key: 'A practising company secretary gathers the promoters’ information through a questionnaire (general, management, technical, marketing, revenue and cost, implementation schedule, risks), urges full disclosure of negatives, drafts the project report and works through formation (DIN, name, MoA and AoA, incorporation), registration and licences (Udyam, IEM, industrial licence), fund raising (feasibility report, liaison with lenders, credit rating, capital market or venture funding), other services (collaboration and shareholders’ agreements, FEMA advice, due diligence, environmental clearance) and corporate compliance (capital increase, deposits and debentures, allotment, loan documents, charge creation and satisfaction, search reports).',
+    body: [
+      { type: 'list', items: [
+        'Activity flow: initial discussion, agree scope and fees in writing, explain financing norms, send the questionnaire, draft and discuss the report, brief promoters so their statements to lenders match the report, approach more than one lender for in-principle clearance, arrange meetings, follow the appraisal note and negotiate unfavourable terms, meet the sanctioning authority if possible, check disbursement conditions, pay processing fees, and comply with sanction terms and execute documents.',
+        'After sanction the CS ensures charges are registered with the ROC within the time allowed (s.77).'
+      ] },
+      { type: 'draft', title: 'Board resolution accepting a term loan sanction', lines: [
+        '“RESOLVED THAT pursuant to sections 179(3)(d) and 180(1)(a) and (c) of the Companies Act, 2013 [[and within the limits approved by the members by special resolution passed on {{date}}]], the Board hereby accepts the sanction letter dated {{date}} issued by {{Name of Bank}} for a rupee term loan of ₹{{amount}} crore and a working capital facility of ₹{{amount}} crore for the Company’s project at {{location}}, on the terms and conditions set out therein.',
+        'RESOLVED FURTHER THAT the Company do create [[a first charge by way of equitable mortgage on its land and buildings at {{location}} and hypothecation of its present and future movable fixed assets and current assets]] in favour of the Bank, and that the common seal, if any, be affixed to the loan documents in accordance with the Articles of Association.',
+        'RESOLVED FURTHER THAT {{Name}}, Managing Director, and {{Name}}, Director, be severally authorised to execute the loan agreement, deed of hypothecation, memorandum of entry for mortgage and other documents, and that {{Name}}, Company Secretary, be authorised to file Form CHG-1 with the Registrar of Companies within the time specified under section 77 and to do all acts necessary to give effect to this resolution.”'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t14', title: 'Project viability and social cost-benefit analysis',
+    key: 'A project is viable if it can be completed with the available time, money and resources; financially it is viable when, in present-value terms, NPV is positive, IRR exceeds the discount rate, cash balances stay positive every year and payback falls within the concession period; economic viability, judged through social cost-benefit analysis, asks whether benefits to society exceed economic costs including externalities and environmental effects.',
+    body: [
+      { type: 'list', items: [
+        'Viability check: define scope, analyse the market, prepare the financial plan, assess risks, write up the results and take stakeholders’ feedback.',
+        'The viability review covers financing, permits, engineering, procurement, construction, interconnection, commissioning, operations, fuel and water supply, discharges, labour agreements and site control.'
+      ] },
+      { type: 'example', text: 'The module’s toll road illustration: a ₹5,000 crore road built 2016–2019 by an SPV with ₹2,000 crore equity and ₹3,000 crore debt (debt-equity 3:2) at 12%, so ₹360 crore of interest a year; toll revenue starts at 8% of cost (₹400 crore) and grows 10% a year to 2028 and 5% thereafter; O&M is 2.5% of cost; tax 34%; straight-line depreciation over 20 years; the loan is repaid in five instalments from the 16th year. The module concludes that at a 12% discount rate the project is not viable (NPV negative, project IRR about 1.5%, negative equity IRR, payback of about 21.9 years). Its worked figures are internally inconsistent (the NPV line, the profitability index and a stray “₹2,500 crore” outlay do not reconcile, and the sensitivity question says maintenance rises 50% while the answer uses 20%), but the conclusion stands: toll revenue starting at 8% of cost cannot carry 12% debt.' }
+    ]
+  },
+  {
+    id: 'smcf-18-t15', title: 'Regulators and approvals for a new project',
+    key: 'India’s financial regulators are SEBI (securities), RBI (banking), IRDAI (insurance), PFRDA (pensions) and MCA (companies), with AMFI as the mutual fund industry body; a new unit typically needs incorporation by the ROC, Udyam registration or an Industrial Entrepreneurs Memorandum or licence from DPIIT, land allotment and land-use permission, pollution consents and environmental clearance, building plan and factory approvals, power connection, explosives, drugs and boiler licences where relevant, tax registration, mining approvals, BIS marking, labour registrations, weights and measures, and an Importer-Exporter Code from the DGFT.',
+    body: [
+      { type: 'list', items: [
+        'Regulators exist to check anti-competitive practice, prevent market failure, protect the public interest and support orderly industrial development.',
+        'The module’s table (from an OECD source) predates GST: state sales tax, state excise on non-alcohol goods and central excise registrations have been replaced since 1 July 2017 by GST registration (excise survives mainly for petroleum products and alcohol).',
+        'Its reference to State Financial Corporations for loans and IDBI, ICICI and IFCI for loans above ₹1.5 crore is historical; ICICI and IDBI are now banks, and project loans come mainly from banks, NBFCs and specialised lenders such as NaBFID, IREDA and PFC.',
+        'Many states now offer single-window clearance portals and the National Single Window System.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t16', title: 'Risk assessment and mitigation in projects',
+    key: 'Project risk is anything that threatens time, cost or quality, and risk level = probability × impact; risks may be external or site-related (ground conditions, weather, permits, government action), economic and financial (inflation, delayed payments, interest rates), technical and contractual (poor cost control, defective or changed design, uncompensated variations, late drawings) or managerial (defective work, low productivity, poor programming, shortages of labour, materials or equipment), and each is identified early, ranked and allocated to the party best able to bear it.',
+    body: [
+      { type: 'p', text: 'A ₹382.12 crore state highway widening on a DBFOT basis illustrates the approach.', ref: 'cs-01' },
+      { type: 'casestudy', ref: 'cs-01', text: 'Highway DBFOT project: vital risks (traffic, toll collection, construction cost, O&M, land acquisition) were mitigated by an independent traffic study and sensitivity tests, a fixed-price fixed-time EPC contract, an experienced O&M contractor and a major maintenance reserve; DSCRs stayed acceptable even with lower traffic, slower growth, higher interest and higher O&M costs.' },
+      { type: 'list', items: [
+        'Other risk types: static or dynamic, physical, personnel, safety, political and regulatory, legal.',
+        'Safety risks such as noise and manual handling are controlled through documented risk assessments, protective equipment and training records.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t17', title: 'Credit risk management in project finance',
+    key: 'Credit risk, in RBI’s words the possibility of losses from deterioration in the credit quality of borrowers or counterparties, includes default, concentration, country, downgrade and institutional risk; lenders judge it through the five Cs (character or credit history, capacity, capital, conditions, collateral), quantify expected loss as probability of default × loss given default × exposure at default, use internal and external ratings (AAA to D long term, A1 to D short term), demand due diligence, collateral and guarantees, and execute properly stamped documents and register charges.',
+    body: [
+      { type: 'list', items: [
+        'Good practice: clean data aggregation, a sound scoring model, realistic limits, streamlined onboarding, clear contracts and automated monitoring.',
+        'Higher internal ratings earn lower interest rates; external ratings from CRISIL, ICRA, CARE, India Ratings (Fitch), Acuité (formerly SMERA), Brickwork and others strengthen the borrower’s bargaining position.',
+        'Personal guarantees are usually taken from promoters and major family shareholders (often 10% and above, and holders of at least 51% together), and corporate guarantees from corporate promoters.',
+        'Due diligence may be market, technical, legal, systems, financial, tax or environmental.'
+      ] },
+      { type: 'example', text: 'A bank lends ₹100 crore to a project. Its model gives a 3% probability of default over the year and, given the collateral, expects to lose 40% of the exposure if default occurs. Expected loss = 0.03 × 0.40 × ₹100 crore = ₹1.2 crore, which it prices into the spread and provides for; unexpected loss above that is covered by capital.' },
+      { type: 'p', text: 'The module says CGTMSE covers collateral-free loans to micro and small enterprises up to ₹200 lakh. The ceiling was raised to ₹5 crore from April 2023 and to ₹10 crore from April 2025.' }
+    ]
+  },
+  {
+    id: 'smcf-18-t18', title: 'The detailed project report: purpose and first sections',
+    key: 'A detailed project report is the blueprint of a project — its programme, roles, activities, resources and the data on which it was appraised — and since sanctioning authorities often decide on the report alone, it should be complete, self-contained (with annexures summarised in the text), honest about weaknesses with a SWOT and solutions, and cover general information, promoters’ background, technical feasibility, marketing, financial feasibility, social cost-benefit, implementation schedule and risks.',
+    body: [
+      { type: 'list', items: [
+        'General information: name, address, constitution, incorporation and registration, size, licences, products and by-products (such as molasses from sugar), capacity, and the finance sought (term loans in rupees or foreign currency, fund-based working capital, LC and BG limits).',
+        'Promoters: track record, qualifications, experience in the activity, performance of associate concerns, bankers’ reports, resources, organisation and awards; none should appear in RBI defaulter lists or credit bureau reports.',
+        'Associate concerns: name, address, partners or directors, year of establishment, activity, bankers, limits, and three years’ sales, PBDIT, depreciation, interest, tax, PAT, cash accruals, capital, reserves and liabilities.',
+        'A good DPR helps control the budget, reduce risk and track progress.',
+        'Limitations: no uniform loan application, report format or appraisal process across lenders, and assumptions change as the project unfolds.'
+      ] }
+    ]
+  },
+  {
+    id: 'smcf-18-t19', title: 'DPR for infrastructure projects',
+    key: 'For public infrastructure, a DPR also covers the sector background and objective, project scope (land owned and unencumbered, physical components, EIA and environmental management plan, surveys, utility shifting, clearances, disaster risk), capital cost by component with stated assumptions, the institutional framework and private sector role, financial structure (equity, grant, debt, PPP through an SPV, BOT/BOOT, management or lease contracts, paid by user charges or annuities), phasing, O&M and tariff plans, financial viability (NPV and IRR overall and for O&M, cash flows, DSCR, debt-equity, 20-year SPV forecasts) and a social cost-benefit analysis of benefits and adverse impacts.',
+    body: [
+      { type: 'list', items: [
+        'Cost heads include land and site development, component costs, environmental compliance, surveys, utility shifting, design, supervision and quality assurance consultancy, statutory costs, interest during construction and contingency (put “0” where not applicable; O&M is shown separately).',
+        'Banks rarely lend for more than about eight years to such projects, so bonds and specialist lenders (HUDCO, LIC, IIFCL, NaBFID, state infrastructure institutions) fill the gap.',
+        'Phasing: schedules for procurement of contractors and consultants, clearances and utility shifting, shown on a bar chart.',
+        'O&M: the operating institution, billing and collection, performance metrics, scope for private, community or NGO involvement, annual manpower, energy and spares, tariff models and unit costs for 20 years.',
+        'Social benefits: access, continuity, time and cost savings, safety, environment, service quality, jobs. Adverse impacts: pollution, loss of green cover, supply interruptions during construction, displacement, lost livelihoods, haphazard development nearby.'
+      ] }
+    ]
+  }
+];
+LEARN.smcf['smcf-18'].cases = {
+  'cs-01': {
+    title: 'Risk management in a four-lane state highway on DBFOT basis',
+    citation: 'Illustrative project, ICSI module',
+    text: 'A state highway was to be widened to four lanes on a Design, Build, Finance, Operate and Transfer basis at an estimated cost of ₹382.12 crore, funded by ₹69.00 crore of equity, ₹191.03 crore of debt and a ₹122.09 crore government grant. The scope included three toll plazas, road furniture, pedestrian and cyclist facilities, landscaping and replacement planting under an environmental management plan, bus bays, vehicular underpasses for cattle crossings, lighting, an O&M base camp of at least 300 sq m, eight major bridges, twenty minor bridges and a road over bridge.\nVital risks were traffic disruption during construction, lower toll collection from thin traffic, rising material costs, higher O&M costs from delay, and delays in land acquisition. Lesser risks included utilities not being shifted in time, noise, and material and manual handling.\nMitigation: base traffic was taken from an independent Public Works Department report and stress-tested with a 5% fall; traffic growth was tested at 4% against the assumed 5%; the government had fixed toll rates for the whole concession; a fixed-price, fixed-time EPC contract shifted material-cost risk to the contractor; an experienced O&M contractor was lined up and a major maintenance reserve was to be built from internal accruals; and fuel and power backups, noise risk assessments and handling training addressed site risks.\nWith base traffic 5% lower, growth at 4%, interest 1% higher and O&M 10% higher, the minimum and average DSCRs remained acceptable. The lesson is that identifying, ranking and allocating risks early, and testing the financial model against them, is what makes a toll project bankable.'
+  }
+};
