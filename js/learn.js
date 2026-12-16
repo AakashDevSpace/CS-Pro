@@ -45,10 +45,15 @@
   const timePill = () => `<span class="learn-time">${icon('clock')}Learn today <b data-live="learn">${hm(learnToday())}</b></span>`;
 
   /* ---------- references in notes: "Sec 23", "Secs 23 and 24", "Reg 23" (box headings keep the full word) ---------- */
+  const SEC = '(?:[Ss]ection|s\\.)\\s?(\\d+[A-Z]*)';
   const refs = t => String(t)
+    // "clause (i) of sub-section (2) of section 76" → "Sec 76(2)(i)"; "sub-section (2) of section 76" → "Sec 76(2)"
+    .replace(new RegExp('\\b[Cc]lause\\s\\((\\w+)\\)\\sof\\s[Ss]ub-section\\s\\((\\w+)\\)\\sof\\s' + SEC, 'g'), 'Sec $3($2)($1)')
+    .replace(new RegExp('\\b[Ss]ub-section\\s\\((\\w+)\\)\\sof\\s' + SEC, 'g'), 'Sec $2($1)')
+    .replace(/\b[Ss]ub-section\s\((?=\w+\))/g, 'Sub-sec (')
     .replace(/\bss\.\s?(?=\d)/g, 'Secs ').replace(/\bs\.\s?(?=\d)/g, 'Sec ')
     .replace(/\b[Ss]ections\s(?=\d)/g, 'Secs ').replace(/\b[Ss]ection\s(?=\d)/g, 'Sec ')
-    .replace(/\b[Rr]egulations\s(?=\d)/g, 'Regs ').replace(/\b(?:[Rr]egulation|[Rr]eg\.)\s?(?=\d)/g, 'Reg ');
+    .replace(/\b(?:[Rr]egulations|[Rr]egs\.?)\s?(?=\d)(?!(?:19|20)\d\d\b)/g, 'Regs ').replace(/\b(?:[Rr]egulation|[Rr]eg\.?)\s?(?=\d)(?!(?:19|20)\d\d\b)/g, 'Reg ');
   const escR = t => esc(refs(t));
 
   /* ---------- highlights: the sentences closest to the key point, plus time limits, amounts and ages ----------
@@ -197,7 +202,7 @@
     const filters = '';   // Random / Subject / Pending chapters live in Settings → Learn and Practice (16 Dec 2026)
     if (!t) return `<span class="qc-label">Topic of the day</span><b>No topics here yet</b><span class="muted">${p.tod === 'subject' ? 'This subject’s topics haven’t been written yet.' : 'Topics arrive as each chapter is written.'}</span>${filters}`;
     const m = chapterMeta(chOfTopic(t.id));
-    return `<span class="qc-label">Topic of the day${isRead(t.id) ? ' · read' : ''}</span><b>${esc(t.title)}</b>
+    return `<span class="qc-label">Topic of the day${isRead(t.id) ? ' · read' : ''}</span><b>${escR(t.title)}</b>
       <span class="tod-key">${escR(t.key)}</span><span class="muted small">${esc(m.course.short)} · Ch ${m.ch.n} · ${esc(m.ch.title)}</span>
       ${filters}<button class="btn small" data-act="peek" data-tid="${t.id}">Read the topic ${icon('arrow')}</button>`;
   }
@@ -252,7 +257,7 @@
         <h1>Ch ${m.ch.n} · ${esc(m.ch.title)}</h1><p class="sub">${r} of ${ts.length} topics read${nCases ? ` · ${nCases} cases` : ''}</p>
         <span class="bar ch-bar"><i style="width:${r / ts.length * 100}%"></i></span></div>${timePill()}</header>
       <ul class="topics">${ts.map((t, i) => `<li class="t-li"><button class="trow ${isRead(t.id) ? 'read' : ''}" data-act="peek" data-tid="${t.id}">
-          <span class="t-n">${i + 1}</span><span class="t-body"><b>${esc(t.title)}</b><span class="t-kw"><span class="t-key">${escR(t.key)}</span></span></span>
+          <span class="t-n">${i + 1}</span><span class="t-body"><b>${escR(t.title)}</b><span class="t-kw"><span class="t-key">${escR(t.key)}</span></span></span>
           <span class="t-check">${isRead(t.id) ? icon('check') : ''}</span></button>
           <button class="t-tog" data-act="t-key" aria-expanded="false" aria-label="Show the key point of ${esc(t.title)}" title="Key point">${icon('next')}</button></li>`).join('')}
         ${nCases ? `<li><button class="trow cases-row" data-go="learn" data-arg="cases:${chId}"><span class="t-n">${icon('scales')}</span><span class="t-body"><b>Cases</b>
@@ -273,12 +278,12 @@
         <span>Topic ${i + 1} of ${ts.length} · ${mins} min read</span>
         <span class="tm-right"><button class="chip ${ctx.on ? 'on' : ''}" data-act="hl-toggle" title="Show or hide highlights">${icon('marker')}Highlights ${ctx.on ? 'on' : 'off'}</button>
         ${ctx.on && ctx.gone.length ? `<button class="link small" data-act="hl-restore" data-tid="${tid}">Restore ${ctx.gone.length} removed</button>` : ''}${inPeek ? '' : timePill()}</span></div>
-      <h1>${esc(t.title)}</h1>
+      <h1>${escR(t.title)}</h1>
       <div class="keypoint"><span class="qc-label">Key point</span>${escR(t.key)}</div>
       <div class="prose" data-tid="${tid}">${t.body.map((b, bi) => block(b, chId, `${i}.${bi}`, ctx)).join('')}</div>
       <div class="done-slot">${read ? doneBadge(tid) : ''}</div>
-      <nav class="topic-nav">${prev ? `<button class="btn ghost" ${nav(prev)}>${icon('back')}<span>${esc(prev.title)}</span></button>` : '<span></span>'}
-        ${next ? `<button class="btn ghost" ${nav(next)}><span>${esc(next.title)}</span>${icon('next')}</button>` : (inPeek ? '<span></span>' : `<button class="btn ghost" data-go="learn" data-arg="ch:${chId}"><span>Back to the chapter</span></button>`)}</nav>
+      <nav class="topic-nav">${prev ? `<button class="btn ghost" ${nav(prev)}>${icon('back')}<span>${escR(prev.title)}</span></button>` : '<span></span>'}
+        ${next ? `<button class="btn ghost" ${nav(next)}><span>${escR(next.title)}</span>${icon('next')}</button>` : (inPeek ? '<span></span>' : `<button class="btn ghost" data-go="learn" data-arg="ch:${chId}"><span>Back to the chapter</span></button>`)}</nav>
       ${read ? '' : `<div class="pull-space" data-tid="${tid}"><span class="pull-hint">${icon('check')}<span class="sr">Mark complete</span></span></div>`}
     </article>`;
   }
@@ -331,7 +336,7 @@
   bubble.className = 'pull-bubble glass'; bubble.setAttribute('aria-live', 'polite');
   document.body.appendChild(bubble);
   const C = 2 * Math.PI * 16;
-  const pullSpace = () => App.where().view === 'learn' ? $('#main .pull-space') : null;
+  const pullSpace = () => App.where().view === 'learn' ? $('#main .pull-space:not(.gone)') : null;
   function drawBubble(p, done) {
     bubble.innerHTML = `<svg viewBox="0 0 40 40"><circle class="pb-bg" cx="20" cy="20" r="16"/><circle class="pb-fg" cx="20" cy="20" r="16" style="stroke-dasharray:${C};stroke-dashoffset:${C * (1 - p)}"/></svg>
       <b>Completed</b>${done ? '<span class="muted">· saved</span>' : '<span class="muted">keep going</span>'}`;
@@ -344,19 +349,21 @@
     const top = sp.getBoundingClientRect().top, h = sp.offsetHeight;
     const p = Math.max(0, Math.min(1, (innerHeight - top) / h));        // how far into the empty space
     sp.style.setProperty('--pull', p);
-    if (p < .12) { bubble.classList.remove('show'); return; }
+    if (p < .08) { bubble.classList.remove('show'); return; }
+    // resistance: the first half of the ring fills over 30% of the space, the second half needs the remaining 70%
+    const q = (p - .08) / .92, ring = q <= .3 ? q / .3 * .5 : .5 + Math.pow((q - .3) / .7, 1.6) * .5;
     const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
-    if (atEnd || p >= .98) { complete(sp.dataset.tid); return; }
-    drawBubble((p - .12) / .86, false); bubble.classList.add('show');
+    if (atEnd && p >= .97) { complete(sp.dataset.tid); return; }
+    drawBubble(ring, false); bubble.classList.add('show');
   }
   function complete(tid) {
     if (isRead(tid)) return;
     S.topics[tid] = { readAt: Date.now() }; Store.save();
     drawBubble(1, true); bubble.classList.add('show');
     navigator.vibrate && navigator.vibrate(12);
-    const root = $('#main'), slot = root.querySelector('.done-slot'), sp = root.querySelector('.pull-space');
+    const root = $('#main'), slot = root.querySelector('.done-slot'), sp = root.querySelector('.pull-space:not(.gone)');
     if (slot) slot.innerHTML = doneBadge(tid);
-    if (sp) sp.remove();
+    if (sp) { sp.style.height = sp.offsetHeight + 'px'; sp.offsetHeight; sp.classList.add('gone'); sp.style.height = ''; setTimeout(() => sp.remove(), 520); }
     setTimeout(() => bubble.classList.remove('show'), 1800);
   }
   addEventListener('scroll', onScroll, { passive: true });
@@ -430,48 +437,66 @@
     if (e.target.dataset.actChange === 'todCourse') { prefs().todCourse = e.target.value; Store.save(); App.render(); }
   });
 
-  /* ---------- Ctrl K: jump to a screen, chapter or topic ---------- */
+  /* ---------- Ctrl K: actions, pages, subjects, chapters and topics ---------- */
+  const PAGES = [['today', 'Today'], ['study', 'Study'], ['learn', 'Learn'], ['practice', 'Practice'], ['review', 'Review'], ['dashboard', 'Dashboard'], ['achievements', 'Achievements'], ['settings', 'Settings']];
+  function actions() {
+    const tod = topicOfDay(), rv = Object.keys(S.review).length, out = [];
+    if (S.running) out.push({ l: 'Stop the running session', g: 'Timer', ic: 'stop', run: () => App.go('today') });
+    else out.push({ l: 'Start a study session', g: 'Timer', ic: 'play', run: () => window.Timer && Timer.start(null) });
+    if (tod) out.push({ l: 'Read the topic of the day', g: 'Learn', ic: 'bulb', v: 'learn', a: 't:' + tod.id });
+    out.push({ l: rv ? `Review every mistake (${rv})` : 'Review every mistake', g: 'Review', ic: 'review', v: 'review' });
+    out.push({ l: 'Plan a chapter on the schedule', g: 'Study', ic: 'today', v: 'study' });
+    out.push({ l: 'Change the theme', g: 'Theme', ic: 'sun', run: () => document.querySelector('[data-act="theme"]')?.click() });
+    return out.map(x => Object.assign(x, { s: x.l, act: 1 }));
+  }
   function entries() {
-    const out = [['Today', 'Screen', 'today'], ['Study', 'Screen', 'study'], ['Learn', 'Screen', 'learn'], ['Practice', 'Screen', 'practice'],
-      ['Review', 'Screen', 'review'], ['Dashboard', 'Screen', 'dashboard'], ['Achievements', 'Screen', 'achievements'], ['Settings', 'Screen', 'settings']].map(([l, g, v]) => ({ l, g, v, s: l }));
+    const out = PAGES.map(([v, l]) => ({ l, g: 'Go to', ic: v, v, s: l }));
     SYLLABUS.courses.forEach(c => {
-      out.push({ l: c.name, g: 'Subject', v: 'study', a: c.id, s: c.name + ' ' + c.short });
+      out.push({ l: c.name, g: 'Subject', ic: 'study', v: 'study', a: c.id, s: c.name + ' ' + c.short });
       c.chapters.forEach(ch => {
         const has = topicsOf(ch.id).length;
-        out.push({ l: `${c.short} · Ch ${ch.n} · ${ch.title}`, g: has ? 'Chapter · Learn' : 'Chapter · Study', v: has ? 'learn' : 'study', a: has ? 'ch:' + ch.id : c.id, s: ch.title + ' ' + c.short });
-        topicsOf(ch.id).forEach(t => out.push({ l: t.title, g: `Topic · ${c.short} Ch ${ch.n}`, v: 'learn', a: 't:' + t.id, s: t.title, k: t.key }));
+        out.push({ l: `${c.short} · Ch ${ch.n} · ${ch.title}`, g: 'Chapter', ic: has ? 'learn' : 'study', v: has ? 'learn' : 'study', a: has ? 'ch:' + ch.id : c.id, s: ch.title + ' ' + c.short });
+        topicsOf(ch.id).forEach(t => out.push({ l: refs(t.title), g: `${c.short} Ch ${ch.n}`, ic: 'marker', v: 'learn', a: 't:' + t.id, s: t.title, k: t.key }));
       });
     });
     return out;
   }
   let list = [], sel = 0;
   function jump() {
-    modal(`<div class="jump-in">${icon('search')}<input id="jq" placeholder="Search topics, chapters and screens" autocomplete="off"></div><ul class="jump-list" id="jl" role="listbox"></ul>`, 'jump-m');
+    modal(`<div class="jump-in">${icon('search')}<input id="jq" placeholder="Jump to a page, start a session, change the theme" autocomplete="off" spellcheck="false"></div>
+      <ul class="jump-list" id="jl" role="listbox" aria-label="Results"></ul>
+      <div class="jump-foot"><span><kbd>↑</kbd><kbd>↓</kbd>move</span><span><kbd>Enter</kbd>open</span><span><kbd>Esc</kbd>close</span></div>`, 'jump-m');
     const q = $('#jq'); q.focus(); filter('');
     q.oninput = () => filter(q.value);
     q.onkeydown = e => {
-      if (e.key === 'ArrowDown') { sel = Math.min(list.length - 1, sel + 1); draw(); e.preventDefault(); }
-      else if (e.key === 'ArrowUp') { sel = Math.max(0, sel - 1); draw(); e.preventDefault(); }
+      if (e.key === 'ArrowDown') { sel = Math.min(list.length - 1, sel + 1); mark(); e.preventDefault(); }
+      else if (e.key === 'ArrowUp') { sel = Math.max(0, sel - 1); mark(); e.preventDefault(); }
       else if (e.key === 'Enter' && list[sel]) open(list[sel]);
     };
-    $('#jl').onclick = e => { const li = e.target.closest('li'); if (li) open(list[+li.dataset.i]); };
+    const jl = $('#jl');
+    jl.onclick = e => { const li = e.target.closest('li[data-i]'); if (li) open(list[+li.dataset.i]); };
+    jl.onmousemove = e => { const li = e.target.closest('li[data-i]'); if (li && +li.dataset.i !== sel) { sel = +li.dataset.i; mark(true); } };
   }
   function filter(q) {
     q = q.trim().toLowerCase(); const words = q.split(/\s+/).filter(Boolean);
-    const all = entries();
-    list = !words.length ? all.slice(0, 7) : all.map(x => {
-      const hay = (x.s + ' ' + (x.k || '')).toLowerCase(), title = x.s.toLowerCase();
+    const all = actions().concat(entries());
+    list = !words.length ? all.filter(x => x.act || x.g === 'Go to') : all.map(x => {
+      const hay = (x.s + ' ' + (x.k || '') + ' ' + x.g).toLowerCase(), title = x.s.toLowerCase();
       if (!words.every(w => hay.includes(w))) return null;
-      return { x, score: (title.startsWith(q) ? 3 : 0) + (words.every(w => title.includes(w)) ? 2 : 0) + (x.g === 'Screen' ? 1 : 0) };
-    }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 30).map(r => r.x);
+      return { x, score: (title.startsWith(q) ? 3 : 0) + (words.every(w => title.includes(w)) ? 2 : 0) + (x.g === 'Go to' || x.act ? 1.5 : 0) };
+    }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 40).map(r => r.x);
     sel = 0; draw();
   }
   function draw() {
-    $('#jl').innerHTML = list.length ? list.map((x, i) => `<li role="option" data-i="${i}" aria-selected="${i === sel}"><span>${esc(x.l)}</span><em>${esc(x.g)}</em></li>`).join('')
-      : '<li class="muted">Nothing matches.</li>';
-    const s = $('#jl').children[sel]; s && s.scrollIntoView({ block: 'nearest' });
+    $('#jl').innerHTML = list.length ? list.map((x, i) => `<li role="option" data-i="${i}" aria-selected="${i === sel}">${icon(x.ic || 'next')}<span>${esc(x.l)}</span><em>${esc(x.act ? x.g : x.g === 'Go to' ? 'Go to' : x.g)}</em></li>`).join('')
+      : '<li class="jump-none">Nothing matches.</li>';
+    mark();
   }
-  function open(x) { App.closeModal(); closePeek(true); App.go(x.v, x.a); }
+  function mark(noScroll) {
+    [...$('#jl').children].forEach((li, i) => li.setAttribute('aria-selected', i === sel));
+    const s = $('#jl').children[sel]; !noScroll && s && s.scrollIntoView({ block: 'nearest' });
+  }
+  function open(x) { App.closeModal(); closePeek(true); if (x.run) x.run(); else App.go(x.v, x.a); }
 
   window.Learn = { todCard, topicOfDay, jump, isRead, topicsOf, topic, peek: openTopic, open: openTopic, closePeek, splitSent };
 })();

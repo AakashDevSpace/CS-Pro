@@ -44,7 +44,8 @@
     grid: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z', sidebar: 'M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm4 0v16',
     bulb: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z',
     scales: 'M12 4v16M8 20h8M4.5 7h15M4.5 7 2 13a2.5 2.5 0 0 0 5 0L4.5 7Zm15 0L17 13a2.5 2.5 0 0 0 5 0l-2.5-6Z',
-    shuffle: 'M4 7h3.5c2 0 3.2 1 4.5 3l1 1.5c1.3 2 2.5 3 4.5 3H20M17 4l3 3-3 3M4 17h3.5c1.2 0 2.1-.4 2.9-1.1M14.5 8.1c.8-.7 1.7-1.1 2.9-1.1M17 14l3 3-3 3'
+    shuffle: 'M4 7h3.5c2 0 3.2 1 4.5 3l1 1.5c1.3 2 2.5 3 4.5 3H20M17 4l3 3-3 3M4 17h3.5c1.2 0 2.1-.4 2.9-1.1M14.5 8.1c.8-.7 1.7-1.1 2.9-1.1M17 14l3 3-3 3',
+    eye: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Zm9.5-3a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z', eyeoff: 'M3 10c2 2.5 5 4.5 9 4.5s7-2 9-4.5M6.5 13.2 5 15.5M12 14.5V17M17.5 13.2l1.5 2.3'
   };
   const icon = (n, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${P[n]}"/></svg>`;
   const THEMES = ['auto', 'light', 'paper', 'dark'], TNAME = { auto: 'Auto', light: 'Light', paper: 'Sepia', dark: 'Dark' }, TIC = { auto: 'auto', light: 'sun', paper: 'paper', dark: 'moon' };
@@ -71,7 +72,7 @@
   /* ---------- router ---------- */
   let view = 'today', arg = null, lastKey = null;
   const VIEWS = {};
-  const NAV = [['today', 'Today'], ['dashboard', 'Dashboard'], ['study', 'Study'], ['learn', 'Learn'], ['practice', 'Practice'], ['review', 'Review'], ['achievements', 'Achievements'], ['settings', 'Settings']];
+  const NAV = [['today', 'Today'], ['study', 'Study'], ['learn', 'Learn'], ['practice', 'Practice'], ['review', 'Review'], ['dashboard', 'Dashboard'], ['achievements', 'Achievements'], ['settings', 'Settings']];
   function go(v, a) { view = v; arg = a || null; window.scrollTo(0, 0); render(); }
   const reviewN = () => Object.keys(S.review).length;
 
@@ -80,8 +81,8 @@
     const lo = 80 * (lv - 1) ** 2, hi = 80 * lv ** 2, rc = reviewN();
     const item = ([v, l]) => `<button class="navbtn" data-go="${v}" ${view === v ? 'aria-current="page"' : ''}>${icon(v)}<span>${l}</span>${v === 'review' && rc ? `<b class="count">${rc}</b>` : ''}</button>`;
     return `<div class="brand"><span class="mark"></span><b>Study Dashboard</b><button class="iconbtn side-tog" data-act="side" aria-label="Hide sidebar" title="Hide sidebar">${icon('sidebar')}</button></div>
-      <button class="jump" data-act="jump">${icon('search')}<span>Jump to…</span><kbd>Ctrl K</kbd></button>
-      <nav class="navlist">${NAV.slice(0, 6).map(item).join('')}<div class="nav-lower">${NAV.slice(6).map(item).join('')}</div></nav>
+      <button class="jump" data-act="jump" title="Jump to (Ctrl K)">${icon('search')}<span>Jump to…</span></button>
+      <nav class="navlist">${NAV.map(item).join('')}</nav>
       <div class="nav-foot">
         <div class="today-mini" title="Today’s sheet: the study target, and 50 questions with today’s misses cleared">${bub(R.bubble1(t), 'Study target')}${bub(R.bubble2(t), '50 questions + Review')}<b>Today</b><span class="muted" data-live="mins">${hm(mins)}</span></div>
         <div class="lvl"><b>Level ${lv}</b><span class="muted">${fmt(S.xp - lo)} / ${fmt(hi - lo)} XP</span></div>
@@ -121,6 +122,7 @@
     const sky = $('#sky'), src = skySrc();        // persistent frame: only reloads when its settings change
     if (!$('#skywrap').hidden && sky.dataset.src !== src) { sky.dataset.src = src; sky.src = src; }
     App.afterRender && App.afterRender();
+    enhanceSelects();
     document.querySelectorAll('.seg').forEach(placeSeg);
     document.querySelectorAll('[data-count]').forEach(countUp);
   }
@@ -429,19 +431,111 @@
       <section class="card"><h2>You</h2>
         ${row('Name', 'Used in the greeting on Today.', `<form class="row" id="nameForm" style="flex-wrap:nowrap"><input type="text" id="nm" value="${esc(S.profile.name)}" style="width:200px" autocomplete="off"><button class="btn quiet small" type="submit">Save</button></form>`)}
       </section>
+      <section class="card startover"><h2>Start over</h2><p class="muted">Deletes every session, test, streak, review and achievement. Subjects, content and settings stay. Requires the master password.</p>
+        <form class="so-row" id="wipeForm" autocomplete="off"><label class="pw"><input type="password" id="mpw" placeholder="Master password" aria-label="Master password" autocomplete="new-password">
+          <button type="button" class="pw-eye" data-act="pw-eye" aria-label="Show password" title="Show password">${icon('eyeoff')}</button></label>
+          <button class="btn danger" type="submit">Delete all progress</button></form>
+        <p class="so-msg small" id="wipeMsg" aria-live="polite"></p>
+      </section>
       <section class="card"><h2>Still to come</h2>
         <ul class="later"><li>${icon('achievements')}XP table and the full achievement set<span class="pill2 mk">Needs your answers</span></li>
-          <li>${icon('settings')}Master password and progress deletion<span class="pill2 skip">Planned</span></li>
+          <li>${icon('settings')}Freeze after lost hearts, unlocked with the master password<span class="pill2 skip">Planned</span></li>
           <li>${icon('review')}GitHub sync across devices<span class="pill2 skip">Planned</span></li>
           <li>${icon('practice')}Past-paper (PYQ) practice<span class="pill2 skip">Waits for the papers</span></li></ul>
       </section>
     </div>`;
   };
+  /* ---------- Start over: salted SHA-256 of the master password (the password itself is never stored) ---------- */
+  function sha256(s) {
+    s = unescape(encodeURIComponent(s));
+    const rr = (v, n) => (v >>> n) | (v << (32 - n)), H = [], K = [], comp = {}, W = [], bits = s.length * 8;
+    for (let c = 2, n = 0; n < 64; c++) if (!comp[c]) { for (let i = 0; i < 313; i += c) comp[i] = c; H[n] = (c ** .5 * 2 ** 32) | 0; K[n++] = (c ** (1 / 3) * 2 ** 32) | 0; }
+    let h = H.slice(0, 8); s += '\x80'; while (s.length % 64 - 56) s += '\x00';
+    for (let i = 0; i < s.length; i++) W[i >> 2] |= s.charCodeAt(i) << ((3 - i) % 4) * 8;
+    W[W.length] = (bits / 2 ** 32) | 0; W[W.length] = bits;
+    for (let j = 0; j < W.length;) {
+      const w = W.slice(j, j += 16), old = h; h = h.slice(0, 8);
+      for (let i = 0; i < 64; i++) {
+        const w15 = w[i - 15], w2 = w[i - 2], a = h[0], e = h[4];
+        const t1 = h[7] + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25)) + ((e & h[5]) ^ (~e & h[6])) + K[i]
+          + (w[i] = i < 16 ? w[i] : (w[i - 16] + (rr(w15, 7) ^ rr(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rr(w2, 17) ^ rr(w2, 19) ^ (w2 >>> 10))) | 0);
+        const t2 = (rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & h[1]) ^ (a & h[2]) ^ (h[1] & h[2]));
+        h = [(t1 + t2) | 0].concat(h); h[4] = (h[4] + t1) | 0;
+      }
+      for (let i = 0; i < 8; i++) h[i] = (h[i] + old[i]) | 0;
+    }
+    return h.slice(0, 8).map(x => (x >>> 0).toString(16).padStart(8, '0')).join('');
+  }
+  const PW_SALT = 'cfc2f47f50c92a26d4217382', PW_HASH = '3423e9ded1caace357f20165249a98d82654dae4ecf03caa181568e3b1c1c5fd';
+  App.checkMaster = pw => sha256(PW_SALT + pw) === PW_HASH;
+  // keeps the syllabus, content, settings and name; deletes sessions, streak history, XP, achievements, review, reading and practice
+  function wipeProgress() {
+    const keep = { profile: S.profile, settings: S.settings }, b = Object.assign(Store.blank(), keep);
+    Object.keys(S).forEach(k => delete S[k]); Object.assign(S, b);
+    try { localStorage.setItem(Store.KEY, JSON.stringify(S)); } catch (e) {}
+  }
+
+  /* ---------- custom select menus: a styled popover over each native <select>, which stays the source of truth ---------- */
+  function enhanceSelects(root) {
+    (root || document).querySelectorAll('select:not([data-fx]):not([multiple])').forEach(sel => {
+      sel.dataset.fx = 1; sel.classList.add('fx-native'); sel.tabIndex = -1;
+      const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'fx-sel';
+      btn.setAttribute('aria-haspopup', 'listbox'); if (sel.style.cssText) btn.style.cssText = sel.style.cssText;
+      const lab = sel.closest('label'); if (lab) { const t = lab.querySelector('span'); t && btn.setAttribute('aria-label', t.textContent); }
+      else if (sel.getAttribute('aria-label')) btn.setAttribute('aria-label', sel.getAttribute('aria-label'));
+      const sync = () => { const o = sel.options[sel.selectedIndex]; btn.innerHTML = `<span class="fx-v">${esc(o ? o.text : '')}</span>${icon('chev')}`; btn.disabled = sel.disabled; };
+      sync(); sel.after(btn);
+      new MutationObserver(sync).observe(sel, { childList: true, subtree: true, attributes: true, attributeFilter: ['disabled'] });
+      sel.addEventListener('change', sync);
+      btn.addEventListener('click', e => { e.preventDefault(); fxOpen(sel, btn); });
+      btn.addEventListener('keydown', e => { if (['ArrowDown', 'ArrowUp', 'Enter', ' '].includes(e.key)) { e.preventDefault(); fxOpen(sel, btn); } });
+    });
+  }
+  let fx = null;
+  function fxClose(focus) { if (!fx) return; fx.menu.remove(); fx.btn.classList.remove('open'); fx.btn.setAttribute('aria-expanded', 'false'); if (focus) fx.btn.focus(); fx = null; }
+  function fxOpen(sel, btn) {
+    if (fx && fx.sel === sel) return fxClose(true);
+    fxClose();
+    const menu = document.createElement('ul'); menu.className = 'fx-menu'; menu.setAttribute('role', 'listbox'); menu.tabIndex = -1;
+    const opts = [...sel.options];
+    menu.innerHTML = opts.map((o, i) => `<li role="option" data-i="${i}" aria-selected="${o.selected}" class="${o.disabled ? 'dim' : ''}">${icon('check')}<span>${esc(o.text)}</span></li>`).join('');
+    document.body.appendChild(menu);
+    const r = btn.getBoundingClientRect(), below = innerHeight - r.bottom - 12, above = r.top - 12;
+    menu.style.minWidth = r.width + 'px'; menu.style.maxWidth = Math.max(r.width, Math.min(460, innerWidth - 24)) + 'px';
+    const up = below < 240 && above > below, room = Math.min(340, (up ? above : below) - 6);
+    menu.style.maxHeight = room + 'px'; menu.classList.toggle('up', up);
+    const mw = menu.offsetWidth; menu.style.left = Math.min(r.left, innerWidth - mw - 12) + 'px';
+    if (up) menu.style.bottom = (innerHeight - r.top + 6) + 'px'; else menu.style.top = (r.bottom + 6) + 'px';
+    fx = { sel, btn, menu, act: Math.max(0, sel.selectedIndex) };
+    btn.classList.add('open'); btn.setAttribute('aria-expanded', 'true');
+    const hi = (i, scroll) => { fx.act = i; [...menu.children].forEach((li, k) => li.classList.toggle('act', k === i)); scroll && menu.children[i] && menu.children[i].scrollIntoView({ block: 'nearest' }); };
+    const pick = i => { if (opts[i] && !opts[i].disabled) { sel.selectedIndex = i; sel.dispatchEvent(new Event('change', { bubbles: true })); } fxClose(true); };
+    hi(fx.act, true); menu.focus({ preventScroll: true });
+    menu.addEventListener('mousemove', e => { const li = e.target.closest('li'); if (li && +li.dataset.i !== fx.act) hi(+li.dataset.i); });
+    menu.addEventListener('click', e => { const li = e.target.closest('li'); if (li) pick(+li.dataset.i); });
+    let typed = '', tt;
+    menu.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown') { e.preventDefault(); hi(Math.min(opts.length - 1, fx.act + 1), true); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); hi(Math.max(0, fx.act - 1), true); }
+      else if (e.key === 'Home' || e.key === 'End') { e.preventDefault(); hi(e.key === 'Home' ? 0 : opts.length - 1, true); }
+      else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(fx.act); }
+      else if (e.key === 'Escape' || e.key === 'Tab') { e.preventDefault(); e.stopPropagation(); fxClose(true); }
+      else if (e.key.length === 1) {
+        typed += e.key.toLowerCase(); clearTimeout(tt); tt = setTimeout(() => typed = '', 700);
+        const k = opts.findIndex(o => o.text.toLowerCase().startsWith(typed) || o.text.toLowerCase().includes(' ' + typed)); if (k >= 0) hi(k, true);
+      }
+    });
+  }
+  document.addEventListener('pointerdown', e => { if (fx && !fx.menu.contains(e.target) && !fx.btn.contains(e.target)) fxClose(); }, true);
+  addEventListener('resize', () => fxClose());
+  addEventListener('scroll', e => { if (fx && !fx.menu.contains(e.target)) fxClose(); }, true);
+  App.enhanceSelects = enhanceSelects;
+
   function setPath(path, v) { const ks = path.split('.'); let o = S; ks.slice(0, -1).forEach(k => o = o[k] || (o[k] = {})); o[ks.at(-1)] = v; }
   function getPath(path) { return path.split('.').reduce((o, k) => o && o[k], S); }
 
   /* ---------- modals ---------- */
-  function modal(html, cls) { $('#modal-body').innerHTML = html; $('#modal-body').className = 'sheet-m glass ' + (cls || ''); $('#modal').className = 'modal open' + (cls ? ' top' : ''); document.querySelectorAll('#modal .seg').forEach(placeSeg); }
+  function modal(html, cls) { $('#modal-body').innerHTML = html; $('#modal-body').className = 'sheet-m glass ' + (cls || ''); $('#modal').className = 'modal open' + (cls ? ' top' : ''); document.querySelectorAll('#modal .seg').forEach(placeSeg); enhanceSelects($('#modal')); }
   App.closeModal = () => { $('#modal').className = 'modal'; };
 
   App.stopSheet = function (p) {
@@ -521,6 +615,15 @@
     else if (act === 'side') { S.settings.side = S.settings.side === 'off' ? 'on' : 'off'; Store.save(); document.documentElement.classList.toggle('side-off', S.settings.side === 'off'); }
     else if (act === 'jump') window.Learn ? Learn.jump() : null;
     else if (App.ACT[act]) App.ACT[act](a, e);
+  });
+  App.ACT['pw-eye'] = b => { const i = $('#mpw'), show = i.type === 'password'; i.type = show ? 'text' : 'password'; b.innerHTML = icon(show ? 'eye' : 'eyeoff'); b.setAttribute('aria-label', show ? 'Hide password' : 'Show password'); i.focus(); };
+  document.addEventListener('submit', e => {
+    if (e.target.id !== 'wipeForm') return;
+    e.preventDefault(); const i = $('#mpw'), msg = $('#wipeMsg');
+    if (!App.checkMaster(i.value)) { msg.textContent = i.value ? 'That is not the master password.' : 'Enter the master password first.'; msg.className = 'so-msg small bad'; i.classList.remove('shake'); void i.offsetWidth; i.classList.add('shake'); i.select(); return; }
+    if (!confirm('Delete all progress? Sessions, streaks, review, reading and achievements go. This cannot be undone.')) return;
+    if (S.running && window.Timer) try { Timer.discard(); } catch (x) {}
+    wipeProgress(); render(); toast('All progress deleted. A fresh start.');
   });
   document.addEventListener('submit', e => {
     if (e.target.id !== 'nameForm') return;

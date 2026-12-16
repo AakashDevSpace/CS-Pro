@@ -32,9 +32,23 @@
     const c = conf();
     return `<header class="st-cover-wrap">
       <div class="st-title"><h1>Study</h1></div>
-      <div class="st-quote">${icon('quote')}<span contenteditable="plaintext-only" spellcheck="false" data-quote aria-label="Your quote. Click to edit">${esc(c.quote || DEFAULT_QUOTE)}</span></div>
+      <div class="st-quote">${star()}<span contenteditable="plaintext-only" spellcheck="false" data-quote aria-label="Your quote. Click to edit">${esc(c.quote || DEFAULT_QUOTE)}</span></div>
     </header>`;
   }
+  // the quote's star brightens with today's study: dim at 0, full glow at the day's target, a little more beyond it
+  function starLevel() { const t = today(), m = R.minutesOn(t), tg = R.baseTarget(t) || 240; return { m, tg, p: Math.min(1.25, m / tg) }; }
+  function star() {
+    const { m, tg, p } = starLevel();
+    return `<span class="st-star ${p >= .5 ? 'bright' : ''}" style="--p:${p.toFixed(3)}" title="Today’s star: ${hm(m)} of ${hm(tg)}" role="img" aria-label="Today’s star, ${Math.round(Math.min(1, p) * 100)}% bright">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><defs><radialGradient id="stg" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#FFF6C9"/><stop offset=".55" stop-color="#FFD25A"/><stop offset="1" stop-color="#F5A524"/></radialGradient></defs>
+        <path class="st-star-base" d="M24 5.5l5.4 11.6 12.6 1.5-9.3 8.7 2.5 12.5L24 33.6l-11.2 6.2 2.5-12.5-9.3-8.7 12.6-1.5Z"/>
+        <path class="st-star-fill" d="M24 5.5l5.4 11.6 12.6 1.5-9.3 8.7 2.5 12.5L24 33.6l-11.2 6.2 2.5-12.5-9.3-8.7 12.6-1.5Z"/></svg>
+      <i class="tw a"></i><i class="tw b"></i><i class="tw c"></i></span>`;
+  }
+  setInterval(() => {
+    const el = document.querySelector('.st-star'); if (!el) return;
+    const { m, tg, p } = starLevel(); el.style.setProperty('--p', p.toFixed(3)); el.classList.toggle('bright', p >= .5); el.title = `Today’s star: ${hm(m)} of ${hm(tg)}`;
+  }, 15000);
   // pictures are scaled down before they're kept, so localStorage stays small
   function readImage(file, maxW, cb) {
     const r = new FileReader();
