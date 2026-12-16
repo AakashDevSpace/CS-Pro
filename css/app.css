@@ -1140,3 +1140,16 @@ label .fx-sel .fx-v, .fx-sel .fx-v { flex: 1; min-width: 0; overflow: hidden; te
 .fx-menu li.dim span { color: var(--muted); } .fx-menu li.dim.act span { color: rgba(255, 255, 255, .85); }
 html[data-motion=off] .fx-menu { animation: none; }
 @media (max-width: 760px) { .jump-foot { display: none; } .startover .pw { width: 100%; } .startover .btn.danger { width: 100%; } }
+
+/* ===== Performance Day: one premium violet gradient that keeps flowing (17 Dec 2026) ===== */
+:root { --perf-grad: linear-gradient(115deg, #3b0f80 0%, #6d28d9 20%, #a855f7 38%, #f0abfc 50%, #a855f7 62%, #6d28d9 80%, #3b0f80 100%); --perf-glow: rgba(124, 58, 237, .5); }
+@keyframes perfflow { from { background-position: 0% 50%; } to { background-position: 200% 50%; } }
+.perf-tag { background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 4.5s linear infinite; box-shadow: 0 4px 14px -5px var(--perf-glow), inset 0 1px 0 rgba(255, 255, 255, .28); text-shadow: 0 1px 1px rgba(40, 0, 90, .35); }
+/* a flowing gradient ring around a card (the card keeps its own surface) */
+.qcard.primary.perf::after, .st-timer.perf::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.6px; pointer-events: none; z-index: 2;
+  background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 4.5s linear infinite;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+.qcard.primary.perf { box-shadow: var(--sh-2), 0 14px 34px -14px var(--perf-glow); }
+.qcard.primary.perf::before { background: radial-gradient(closest-side, rgba(168, 85, 247, .42), transparent); animation: perfhalo 5s ease-in-out infinite; }
+@keyframes perfhalo { 50% { transform: translate(-8%, 6%) scale(1.12); opacity: .7; } }
+html[data-motion=off] :is(.perf-tag, .qcard.primary.perf::after, .st-timer.perf::after, .qcard.primary.perf::before) { animation: none; }

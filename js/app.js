@@ -21,7 +21,7 @@
   /* ---------- icons ---------- */
   const P = {
     today: 'M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm4 9 2 2 4-4',
-    study: 'M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5v-13ZM13 4h5.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H13V4Z',
+    study: 'M12 6.5C10 5 7.2 4.5 3.5 5v13c3.7-.5 6.5 0 8.5 1.5 2-1.5 4.8-2 8.5-1.5V5c-3.7-.5-6.5 0-8.5 1.5Zm0 0v13',
     learn: 'M12 3 2 8l10 5 10-5-10-5Zm-6 7.5V15c0 1.7 2.7 3.5 6 3.5s6-1.8 6-3.5v-4.5',
     practice: 'M15.5 4.5l4 4L9 19H5v-4L15.5 4.5Z',
     review: 'M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4M12 8v4l3 2',
@@ -40,7 +40,7 @@
     check: 'm5 12.5 4.5 4.5L19 7.5', back: 'M15 5l-7 7 7 7', next: 'M9 5l7 7-7 7', chev: 'm6 9 6 6 6-6',
     close: 'M6 6l12 12M18 6 6 18', expand: 'M14 4h6v6M10 20H4v-6M20 4l-6.5 6.5M4 20l6.5-6.5',
     marker: 'M14.5 4.5l5 5L11 18H6v-5l8.5-8.5ZM4 21h16', quote: 'M7 7h4v4c0 3-1.5 5-4 6M14 7h4v4c0 3-1.5 5-4 6',
-    dashboard: 'M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z',
+    dashboard: 'M4 4v15a1 1 0 0 0 1 1h15M8.5 16v-4M12.5 16V8M16.5 16v-6',
     grid: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z', sidebar: 'M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm4 0v16',
     bulb: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z',
     scales: 'M12 4v16M8 20h8M4.5 7h15M4.5 7 2 13a2.5 2.5 0 0 0 5 0L4.5 7Zm15 0L17 13a2.5 2.5 0 0 0 5 0l-2.5-6Z',
@@ -245,7 +245,7 @@
   function timerCard() {
     const t = today(), mins = R.minutesOn(t), target = R.timerTarget(t), next = R.upNext(), nextCh = next && R.chapter(next), run = S.running;
     return `
-      <div class="qcard card primary">
+      <div class="qcard card primary ${R.markedPerformance(t) ? 'perf' : ''}">
         <span class="qc-ic blue">${icon(run ? 'clock' : 'play')}</span>
         <b>${esc(run ? chTitle(run.chapterId) : nextCh ? `Ch ${nextCh.ch.n} · ${nextCh.ch.title}` : 'Every chapter is done')}</b>
         <span class="muted">${run ? `<b class="qc-clock" data-live="elapsed">${clock(Timer.elapsed())}</b> this session · started ${tm(run.start)}`

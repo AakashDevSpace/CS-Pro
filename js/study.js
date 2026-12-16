@@ -40,9 +40,10 @@
   function star() {
     const { m, tg, p } = starLevel();
     return `<span class="st-star ${p >= .5 ? 'bright' : ''}" style="--p:${p.toFixed(3)}" title="Today’s star: ${hm(m)} of ${hm(tg)}" role="img" aria-label="Today’s star, ${Math.round(Math.min(1, p) * 100)}% bright">
-      <svg viewBox="0 0 48 48" aria-hidden="true"><defs><radialGradient id="stg" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#FFF6C9"/><stop offset=".55" stop-color="#FFD25A"/><stop offset="1" stop-color="#F5A524"/></radialGradient></defs>
+      <svg viewBox="0 0 48 48" aria-hidden="true"><defs><radialGradient id="stg" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#FFF6C9"/><stop offset=".55" stop-color="#FFD25A"/><stop offset="1" stop-color="#F5A524"/></radialGradient><linearGradient id="stsh" x1="0" y1="0" x2="1" y2="0" gradientTransform="rotate(18)"><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" additive="sum" values="-1.1 0;1.1 0;1.1 0" keyTimes="0;.42;1" dur="4.2s" repeatCount="indefinite"/></linearGradient></defs>
         <path class="st-star-base" d="M24 5.5l5.4 11.6 12.6 1.5-9.3 8.7 2.5 12.5L24 33.6l-11.2 6.2 2.5-12.5-9.3-8.7 12.6-1.5Z"/>
-        <path class="st-star-fill" d="M24 5.5l5.4 11.6 12.6 1.5-9.3 8.7 2.5 12.5L24 33.6l-11.2 6.2 2.5-12.5-9.3-8.7 12.6-1.5Z"/></svg>
+        <path class="st-star-fill" d="M24 5.5l5.4 11.6 12.6 1.5-9.3 8.7 2.5 12.5L24 33.6l-11.2 6.2 2.5-12.5-9.3-8.7 12.6-1.5Z"/>
+        <path class="st-star-sheen" d="M24 5.5l5.4 11.6 12.6 1.5-9.3 8.7 2.5 12.5L24 33.6l-11.2 6.2 2.5-12.5-9.3-8.7 12.6-1.5Z"/></svg>
       <i class="tw a"></i><i class="tw b"></i><i class="tw c"></i></span>`;
   }
   setInterval(() => {
@@ -141,8 +142,8 @@
       title = fmtD(first, { month: 'long', year: 'numeric' });
       body = `<div class="wk-grid mo-grid"><div class="wk-dow">${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(d => `<span>${d}</span>`).join('')}</div><div class="mo-cells">${[...Array(n)].map((_, i) => {
         const ds = D(start, i), mins = R.minutesOn(ds), out = ds.slice(0, 7) !== a.slice(0, 7);
-        return `<div class="mo-cell ${out ? 'out' : ''} ${i % 7 === 0 || i % 7 === 6 ? 'wkend' : ''} ${ds === t ? 'is-today' : ''} ${ds < t ? 'past' : ''}">
-          <div class="wk-top">${R.isPerformanceDay(ds) ? '<i class="wk-perf" title="Performance Day"></i>' : ''}${mins ? `<small>${hm(mins)}</small>` : ''}<span class="wk-dn">${+ds.slice(8)}</span></div>
+        return `<div class="mo-cell ${out ? 'out' : ''} ${i % 7 === 0 || i % 7 === 6 ? 'wkend' : ''} ${ds === t ? 'is-today' : ''} ${ds < t ? 'past' : ''} ${perfCls(ds)}">
+          <div class="wk-top">${perfMark(ds)}${mins ? `<small>${hm(mins)}</small>` : ''}<span class="wk-dn">${+ds.slice(8)}</span></div>
           <div class="mo-list">${chipsOn(ds)}</div>
           <button class="mo-add" data-act="st-plan" data-d="${ds}" aria-label="Plan a chapter for ${fmtD(ds, { weekday: 'long', day: 'numeric', month: 'long' })}">+</button></div>`;
       }).join('')}</div></div>`;
@@ -151,8 +152,8 @@
       title = sun.slice(0, 7) === sat.slice(0, 7) ? fmtD(sun, { month: 'long', year: 'numeric' }) : `${fmtD(sun, { month: 'short' })} – ${fmtD(sat, { month: 'short', year: 'numeric' })}`;
       const cols = [...Array(7)].map((_, i) => {
         const ds = D(sun, i), mins = R.minutesOn(ds);
-        return `<div class="wk-col ${i === 0 || i === 6 ? 'wkend' : ''} ${ds === t ? 'is-today' : ''} ${ds < t ? 'past' : ''}">
-          <div class="wk-top" data-dow="${fmtD(ds, { weekday: 'long' })}">${R.isPerformanceDay(ds) ? '<i class="wk-perf" title="Performance Day"></i>' : ''}${mins ? `<small>${hm(mins)}</small>` : ''}<span class="wk-dn">${+ds.slice(8)}</span></div>
+        return `<div class="wk-col ${i === 0 || i === 6 ? 'wkend' : ''} ${ds === t ? 'is-today' : ''} ${ds < t ? 'past' : ''} ${perfCls(ds)}">
+          <div class="wk-top" data-dow="${fmtD(ds, { weekday: 'long' })}">${perfMark(ds)}${mins ? `<small>${hm(mins)}</small>` : ''}<span class="wk-dn">${+ds.slice(8)}</span></div>
           <div class="wk-list">${cardsOn(ds)}</div>
           <button class="wk-add" data-act="st-plan" data-d="${ds}" aria-label="Plan a chapter for ${fmtD(ds, { weekday: 'long', day: 'numeric', month: 'long' })}">+ Plan</button></div>`;
       }).join('');
@@ -216,6 +217,9 @@
   const courseOpts = sel => SYLLABUS.courses.filter(c => !ON_HOLD.includes(c.id)).map(c => `<option value="${c.id}" ${c.id === sel ? 'selected' : ''}>${esc(c.name)}</option>`).join('');
   const chOpts = (cid, sel) => SYLLABUS.courses.find(c => c.id === cid).chapters.map(ch => `<option value="${ch.id}" ${ch.id === sel ? 'selected' : ''}>Ch ${ch.n} - ${esc(ch.title)}${S.chapters[ch.id].done ? ' (done)' : ''}</option>`).join('');
   const chLab = m => `Ch ${m.ch.n} - ${esc(m.ch.title)}`;
+  // Performance Days: marked (or a default Sunday) → 'perf'; reached 10 h → 'perf hit' (Akash, 17 Dec 2026: premium gradient + animation)
+  const perfCls = ds => R.isPerformanceDay(ds) ? 'perf hit' : R.markedPerformance(ds) ? 'perf' : '';
+  const perfMark = ds => perfCls(ds) ? `<i class="wk-perf" title="${R.isPerformanceDay(ds) ? 'Performance Day, 10 h reached' : 'Performance Day, 10 h target'}"><b>${R.isPerformanceDay(ds) ? '10h ✓' : '10h'}</b></i>` : '';
   function studyTimer() {
     const t = today(), run = S.running, mins = R.minutesOn(t), target = R.timerTarget(t);
     const next = R.upNext(), m = next && R.chapter(next), cid = m ? m.course.id : SYLLABUS.courses[0].id;
@@ -223,8 +227,9 @@
     const picker = run
       ? `<div class="st-now-ch" style="--hue:${live ? hue(live.course.id) : 'var(--accent)'}"><span class="st-mono sm">${live ? esc(live.course.short) : '—'}</span><div><b>${live ? chLab(live) : 'Chapter picked when you stop'}</b><span>Started ${tm(run.start)}</span></div></div>`
       : `<div class="st-pick"><label><span>Subject</span><select id="st-course">${courseOpts(cid)}</select></label><label><span>Chapter</span><select id="st-ch">${chOpts(cid, next)}</select></label></div>`;
-    return `<div class="st-card st-timer ${run ? 'is-running' : ''}">
-      <div class="st-trow"><span class="st-eyebrow">${run ? '<i class="st-dot st-run"></i>Session running' : 'Study timer'}</span><span class="tag ${run ? '' : R.kindFor(next)}" id="st-kind">${run ? 'Live' : kindName(R.kindFor(next))}</span></div>
+    const perf = R.markedPerformance(t);
+    return `<div class="st-card st-timer ${run ? 'is-running' : ''} ${perf ? 'perf' : ''}">
+      <div class="st-trow"><span class="st-eyebrow">${run ? '<i class="st-dot st-run"></i>Session running' : perf ? '<span class="perf-tag">Performance Day</span>' : 'Study timer'}</span><span class="tag ${run ? '' : R.kindFor(next)}" id="st-kind">${run ? 'Live' : kindName(R.kindFor(next))}</span></div>
       <div class="st-clock ${!run && mins >= target ? 'met' : ''}" data-live="${run ? 'elapsed' : 'left'}">${run ? clock(Timer.elapsed()) : mins >= target ? 'Target met' : hm(target - mins)}</div>
       <p class="st-clock-sub">${run ? 'this session' : `left of today’s ${hm(target)}`}</p>
       ${picker}

@@ -3,7 +3,7 @@
    sessions, attempts and review are keyed by id so two devices can be merged later. */
 (function () {
   const KEY = 'sd.state';
-  const VERSION = 1;
+  const VERSION = 2;
 
   const pad = n => String(n).padStart(2, '0');
   const dstr = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
@@ -15,12 +15,10 @@
   const uid = p => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
   function blank() {
+    // every chapter starts not done: a fresh start (or Start over) is clean (Akash, 17 Dec 2026); syllabus seeds are history only
     const chapters = {};
-    let progress = null;
-    SYLLABUS.courses.forEach(c => c.chapters.forEach(ch => {
-      chapters[ch.id] = { done: ch.seed === 'done' };
-      if (ch.seed === 'progress' && !progress) progress = ch.id;
-    }));
+    SYLLABUS.courses.forEach(c => c.chapters.forEach(ch => { chapters[ch.id] = { done: false }; }));
+    const progress = null;
     return {
       v: VERSION,
       profile: { name: 'Akash' },
@@ -52,7 +50,15 @@
   }
 
   // [fromVersion, upgrade(state) -> state] — one list, run in order
-  const MIGRATIONS = [];
+  const MIGRATIONS = [
+    // v1 → v2: undo the Notion import seeds (chapters marked done without a doneAt), so a reset start is clean (Akash, 17 Dec 2026)
+    [1, o => {
+      const seeded = new Set(SYLLABUS.courses.flatMap(c => c.chapters.filter(ch => ch.seed === 'done').map(ch => ch.id)));
+      Object.entries(o.chapters || {}).forEach(([id, c]) => { if (c && c.done && !c.doneAt && seeded.has(id)) c.done = false; });
+      if ((o.lastChapter && seeded.has(o.lastChapter)) || !(o.sessions || []).length) o.lastChapter = null;
+      o.v = 2; return o;
+    }]
+  ];
 
   function load() {
     try {
