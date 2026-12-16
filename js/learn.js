@@ -5,7 +5,7 @@
   const { $, esc, icon, hm, modal, chTitle } = App.h;
   const { today } = Store;
   const R = Rules;
-  const ON_HOLD = ['ifsca'];                                   // no material yet (Akash, 6 Dec 2026)
+  const ON_HOLD = [];                                          // IFSCA lifted 16 Dec 2026 (material arrived)
 
   /* ---------- content lookup ---------- */
   const courseOf = chId => chId.split('-')[0];

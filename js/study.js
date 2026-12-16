@@ -13,7 +13,7 @@
   const fmtD = (ds, o) => P(ds).toLocaleDateString('en-IN', o);
   const HUE = { esg: 'var(--green)', drafting: 'var(--orange)', compliance: 'var(--indigo)', ifsca: 'var(--teal)', smcf: 'var(--purple)', crvi: 'var(--pink)', ibc: 'var(--red)' };
   const hue = id => HUE[id] || 'var(--accent)';
-  const ON_HOLD = ['ifsca'];
+  const ON_HOLD = [];
   const sessMins = x => (x.end - x.start) / 60000;
   const kindName = k => k ? k[0].toUpperCase() + k.slice(1) : '';
   const conf = () => S.settings.study || (S.settings.study = {});
