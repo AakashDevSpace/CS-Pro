@@ -1170,3 +1170,1035 @@ LEARN.ifsca['ifsca-05'] = [
   }
 ];
 LEARN.ifsca['ifsca-05'].cases = {};
+
+/* ───────────── Chapter 6 · Banking Services and Finance Companies in IFSC ───────────── */
+LEARN.ifsca['ifsca-06'] = [
+  {
+    id: 'ifsca-06-t01', title: 'Framework and basic concepts',
+    key: 'Banking and non-bank finance in the IFSC rest on the IFSCA (Banking) Regulations 2020, Finance Company Regulations 2021, Payment Services Regulations 2024, the ITFS Guidelines 2024, the AML/CFT/KYC Guidelines 2022 and the treasury-centre framework; banks work through an IFSC Banking Unit (branch) or IFSC Banking Company (subsidiary), finance companies lend and invest without taking public deposits, and payment service providers move money across borders, all mainly in foreign currency.',
+    body: [
+      { type: 'list', items: [
+        'IFSC: an area in an SEZ treated, for financial services, as outside the domestic economy (approved under SEZ Act s.18).',
+        'Banking Units: an IFSC Banking Unit (IBU) is a branch of the parent bank; an IFSC Banking Company (IBC) is a subsidiary incorporated in the IFSC. “Parent bank” means an Indian or a foreign bank, or both.',
+        'Finance company: a separately incorporated institution doing permitted financial activities other than banking; it takes no public deposits and is not registered as a Banking Unit. Its activities are core (lending, credit support, securitisation, derivatives, investment, trade finance, treasury) or non-core (merchant banking, leasing, distribution, support services and similar).',
+        'Foreign currency: business is in freely convertible currencies such as USD, EUR or GBP; rupee-denominated dealings settle in foreign currency.',
+        'KYC/AML/CFT: compulsory for every bank, finance company and PSP.',
+        'Payment service providers: authorised for cross-border transfers, e-money, merchant acquiring and escrow.',
+        'ITFS platform: an electronic marketplace connecting exporters, importers and financiers for invoice financing, bill discounting and supply-chain finance.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-06-t02', title: 'Setting up an IBU or IBC',
+    key: 'A parent bank applies to IFSCA; an IBU (branch) needs USD 20 million of capital kept with the parent, a no-objection letter from the home regulator and a liquidity-support undertaking, and an IBC (subsidiary) needs USD 50 million and a home-regulator no-objection letter; IFSCA gives 30 days to answer objections before rejecting with reasons, an IBU may convert into an IBC with approval, and representative or global administrative offices are also allowed.',
+    body: [
+      { type: 'list', items: [
+        'Application by the parent bank in IFSCA’s form; it may be withdrawn any time before grant.',
+        'IBU: minimum capital USD 20 million (or more as IFSCA specifies), maintained with the parent bank as specified; no-objection letter from the home regulator for a branch in the IFSC; undertaking to provide liquidity whenever the IBU needs it.',
+        'IBC: minimum capital USD 50 million (or more); home-regulator no-objection letter for a subsidiary in the IFSC.',
+        'Foreign banks with no presence in India meet extra conditions IFSCA specifies.',
+        'Grant: licence or permission on the conditions in the Banking Regulations and any further conditions.',
+        'Refusal: IFSCA states the grounds and allows 30 days for written explanations; if still not satisfied it rejects, in writing with reasons, within 30 days.',
+        'Conversion of an existing IBU into an IBC needs IFSCA’s prior approval.',
+        'A parent bank may also open a representative office or a global administrative office in the IFSC.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-06-t03', title: 'Prudential norms for Banking Units',
+    key: 'Banking Units follow IFSCA’s prudential norms, and an IBU also its home regulator’s unless IFSCA says otherwise; they must maintain the Liquidity Coverage Ratio and, once applied, the Net Stable Funding Ratio (an IBU’s parent may keep them with approval), observe leverage and exposure limits, keep reserves only on individuals’ deposits (IBU) or under the BR and RBI Acts (IBC), and have no lender-of-last-resort support.',
+    body: [
+      { type: 'list', items: [
+        'General: IFSCA’s prudential norms apply to both IBUs and IBCs; IBUs also follow home-regulator rules unless IFSCA specifies otherwise.',
+        'Liquidity Coverage Ratio: survives a short-term (30-day) liquidity stress; an IBU’s parent may maintain it with IFSCA’s prior approval.',
+        'Net Stable Funding Ratio: stable long-term funding for assets and off-balance-sheet items, applicable from when IFSCA notifies it; parent maintenance possible with approval.',
+        'Leverage ratio: a non-risk-based cap on debt relative to capital.',
+        'Exposure ceilings: limits on credit to a single borrower or group.',
+        'Reserves: an IBU’s liabilities other than deposits from individuals (resident or not) are exempt from CRR; individuals’ deposits may attract reserve ratios set by IFSCA. An IBC keeps reserves under the Banking Regulation Act, 1949 and the RBI Act, 1934, as domestic banks do.',
+        'No lender of last resort: neither RBI nor any other central bank gives emergency liquidity to Banking Units, so they must manage liquidity themselves.'
+      ] },
+      { type: 'p', text: 'The module calls IBCs “International Branches of Indian Banks” in one place. Under the 2020 Regulations an IBC is a subsidiary company, not a branch; the IBU is the branch.' }
+    ]
+  },
+  {
+    id: 'ifsca-06-t04', title: 'Permissible activities and accounts of Banking Units',
+    key: 'A Banking Unit may do anything not prohibited by IFSCA (or, for an IBU, by its home regulator), including referral services, in foreign currency with residents and non-residents as IFSCA permits (rupee deals settle in foreign currency); it may open cashless foreign-currency current, savings and term accounts for individuals and current and term accounts for others, and residents may hold accounts for transactions permitted under the Liberalised Remittance Scheme.',
+    body: [
+      { type: 'list', items: [
+        'Currency: specified foreign currencies; INR business with eligible persons only if settled in foreign currency.',
+        'Who: persons resident in India or outside, as IFSCA specifies.',
+        'Accounts: individuals may have current, savings and term deposit accounts; corporates and institutions current and term deposit accounts.',
+        'Residents: may open foreign-currency accounts with a Banking Unit for current or capital account transactions permitted under RBI’s Liberalised Remittance Scheme.',
+        'No cash: foreign-currency accounts operate only through transfers, remittances and other non-cash modes.',
+        'Scope: any activity not expressly prohibited by IFSCA or the IBU’s home regulator, following IFSCA’s rules on design, execution and risk management. Referral services for fees are expressly allowed.'
+      ] },
+      { type: 'example', text: 'A Mumbai resident wants to hold US dollars for a child’s future university fees abroad. Under LRS (up to USD 250,000 a financial year) she remits USD 50,000 to a savings or term deposit account with an IBU in GIFT City. She cannot withdraw dollar cash there; payments go out by transfer.' }
+    ]
+  },
+  {
+    id: 'ifsca-06-t05', title: 'KYC, AML and operational requirements for banks',
+    key: 'Banking Units must follow IFSCA’s AML, CFT and KYC Guidelines, 2022 (verify customers, monitor and report suspicious transactions, assess risk, keep records), report to IFSCA in US dollars, keep books in the foreign currencies declared at application, may hold an INR account for expenses and statutory payments, and must have nostro accounts separate from those of the parent’s other Indian branches.',
+    body: [
+      { type: 'list', items: [
+        'KYC/AML/CFT: identify and verify customers before dealing; monitor transactions for unusual patterns; report suspicious activity; assess money-laundering and terrorist-financing risk; keep identity, transaction and risk records.',
+        'Reporting: information on operations in the format and frequency IFSCA specifies, in USD unless told otherwise.',
+        'Books: in the specified foreign currencies declared in the application.',
+        'INR account: for administrative expenses, statutory payments and other permitted purposes.',
+        'Nostro accounts: the Banking Unit’s own accounts with correspondent banks, separate from those of the parent’s domestic branches, so its transactions stay segregated.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-06-t06', title: 'Payment service providers: authorisation and services',
+    key: 'Anyone providing payment services in or from the IFSC needs a certificate of authorisation under the IFSCA (Payment Services) Regulations, 2024, unless it is an IBU/IBC or licensed card issuer; an IFSC-incorporated company may offer account issuance (including e-money accounts), e-money issuance, escrow, cross-border money transfer and merchant acquisition, and becomes a Significant PSP once its monthly average volume tops USD 2 million for one service or USD 4 million for two or more, or average daily e-money exceeds USD 3 million.',
+    body: [
+      { type: 'list', items: [
+        'Authorisation: application with a non-refundable fee; IFSCA tries to decide within six months; the certificate is valid until revoked or surrendered; IFSCA may require a security deposit and may modify conditions.',
+        'Exempt: IBCs and IBUs; persons licensed to issue credit cards in the IFSC; others IFSCA specifies.',
+        'Legal form: a company with its registered office in the IFSC.',
+        'Services: account issuance (including e-money accounts); e-money issuance; escrow; cross-border money transfer; merchant acquisition. One PSP may offer several.',
+        'Significant PSP: (a) monthly average over a calendar year of transactions above USD 2 million for any one service, or above USD 4 million for two or more services (excluding e-money account issuance); (b) average daily e-money stored in its payment accounts above USD 3 million; or (c) average daily e-money issued above USD 3 million. Significant PSPs face closer supervision.',
+        'Nodal bank: each PSP names an IBU or IBC as its nodal bank, with that bank’s concurrence, and reports material changes in its particulars.'
+      ] },
+      { type: 'example', text: 'A Regular PSP offers cross-border transfers and merchant acquiring. Over the calendar year its combined transactions average USD 4.6 million a month. Because it provides two services and exceeds USD 4 million, it becomes a Significant PSP and must reach USD 250,000 net worth within 90 days of designation.' }
+    ]
+  },
+  {
+    id: 'ifsca-06-t07', title: 'PSP net worth, commencement and duties',
+    key: 'A Regular PSP needs USD 100,000 net worth at commencement and USD 200,000 by the end of its third financial year, and a Significant PSP USD 250,000 within 90 days of designation and USD 500,000 by the end of the third year; it must start within six months (one extension of up to three months on a board-approved application two months ahead), safeguard and segregate customer funds, keep transaction logs for ten years, secure its IT, resolve complaints within 30 days and use online conciliation or arbitration for disputes.',
+    body: [
+      { type: 'list', items: [
+        'Net worth is continuous; any increase IFSCA prescribes on review must be met within 180 days; IFSCA may introduce prompt corrective action and require stress tests.',
+        'Commencement: within six months of authorisation; an extension application, authorised by a board resolution, at least two months before the deadline, giving reasons, duration and remedial steps; IFSCA may extend once, by up to three months.',
+        'Duty to protect “applicable funds”: safeguard them and keep them segregated from the PSP’s other funds.',
+        'AML: follow the IFSCA AML/CFT/KYC Guidelines, 2022 and the PMLA; keep an updated list of agents, include them in AML programmes and answer for their acts; keep a log of all transactions for at least ten years.',
+        'Comply with Indian law and the law of every jurisdiction where it serves users.',
+        'Co-operate with IFSCA: report significant events and major changes to products or structure; prior approval for mergers, schemes, reorganisations or amalgamations; assist audits of the PSP and its third-party service providers.',
+        'Users: clear, fair information that does not mislead; disclosure requirements.',
+        'IT security: protect systems from unauthorised access; written security policy; follow IFSCA directions and give independent compliance certificates when asked.',
+        'Grievances: staff at the IFSC office to resolve complaints within 30 days; several channels (web, IVR, app, call centre, SMS, office); unresolved disputes go to online conciliation or arbitration; records of complaints kept.',
+        'Default: enforcement action for breach of the regulations, directions or orders.'
+      ] },
+      { type: 'draft', title: 'Board resolution for extension of time to commence payment services', lines: [
+        '^{{NAME OF COMPANY}}',
+        '^CERTIFIED TRUE COPY OF THE RESOLUTION PASSED BY THE BOARD OF DIRECTORS AT ITS MEETING HELD ON {{date}}',
+        '“WHEREAS the Company was granted a Certificate of Authorisation No. {{number}} dated {{date}} by the International Financial Services Centres Authority to provide {{cross-border money transfer and merchant acquisition}} services, and is required to commence operations by {{date}};',
+        'AND WHEREAS [[the onboarding of the Company with its Nodal Bank and the security audit of its payment platform could not be completed in time owing to {{reason}}]];',
+        'RESOLVED THAT [[the Company do apply to the International Financial Services Centres Authority under the IFSCA (Payment Services) Regulations, 2024 for an extension of {{three months}} for commencing operations]], setting out the reasons for the delay, the duration of extension sought and the steps taken to overcome it.',
+        'RESOLVED FURTHER THAT {{name}}, Principal Officer, be authorised to [[sign and file the application at least two months before the last date of commencement, furnish any information the Authority may require and do all acts necessary to give effect to this resolution]].”',
+        '>For {{name of company}}',
+        '>{{signature}}',
+        '>{{name}}, Director, DIN {{number}}'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-06-t08', title: 'Finance companies: core and non-core activities',
+    key: 'A finance company or finance unit in the IFSC takes no public deposits and is not a Banking Unit; its core activities are lending and credit support (loans, guarantees, credit enhancement, securitisation, financial leasing, portfolio trades), factoring and forfaiting, investment, derivatives and global or regional treasury centres, and its non-core activities include merchant banking, advisory, PMS, operating leases, the ITFS platform, distribution and exchange membership, each run in a separate department behind firewalls.',
+    body: [
+      { type: 'list', items: [
+        'Core: loans, commitments, guarantees, credit enhancement, securitisation, financial leasing, sale and purchase of portfolios; factoring (buying short-term trade receivables) and forfaiting (financing medium and long-term export receivables, usually without recourse); subscribing to, holding and transferring securities; interest-rate, currency, credit and commodity derivatives; global or regional corporate treasury centres; others IFSCA permits.',
+        'Non-core (registration where needed): merchant banking; authorised person; registrar and share transfer agent; trusteeship; investment advisory; portfolio management; operating leases of aircraft, ships and equipment; ITFS platform; distribution of mutual funds and insurance; trading or clearing membership of IFSC exchanges; asset-management support services; facilitation; other customer-free activities with approval; SPV leasing or financing.',
+        'A non-core-only company may invest for liquidity and balance-sheet management without that counting as a core activity.',
+        'Conditions for non-core activities: each through a separately identifiable department; firewalls against conflicts; a board-approved grievance and customer compensation policy.',
+        'Residents: business with and funds from residents are allowed subject to FEMA.',
+        'Derivatives by non-core entities only for hedging; no speculative transactions by any finance company or unit.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-06-t09', title: 'Registering a finance company or finance unit',
+    key: 'A finance company (subsidiary, joint venture or new company, or for non-core work even an LLP or trust) or a finance unit (branch of an incorporated foreign or Indian entity, which for core activities must itself be a regulated financial firm with a home NOC) needs IFSCA registration, the highest owned fund its activities require, FATF-compliant promoters, a capital ratio of 8%, an LCR, a 25% single-counterparty exposure cap, and prior approval for a change in control of 20% or more.',
+    body: [
+      { type: 'list', items: [
+        'Registration before starting; a fresh registration is not needed for an activity already covered by another IFSCA registration.',
+        'Finance company: subsidiary, joint venture or new company under the Companies Act, 2013 (or another permitted form); a parent regulated at home obtains a home-regulator NOC where applicable.',
+        'Finance unit: the applicant is incorporated in its home jurisdiction; for core activities it must be a financial-services firm regulated at home with an NOC (not required for a treasury-centre unit).',
+        'Owned fund: the higher of the requirements for each activity or framework; a finance unit keeps it unimpaired at all times.',
+        'Applicant and promoters from FATF-compliant jurisdictions.',
+        'Process: provisional registration with more time to meet conditions is possible; deficiencies get 30 days to fix; refusal only after a chance of written submissions, with reasons.'
+      ] },
+      { type: 'list', items: [
+        'Capital ratio: regulatory capital at least 8% of risk-weighted assets.',
+        'Liquidity Coverage Ratio on a standalone basis (a unit’s parent may keep it with approval).',
+        'Exposure ceiling: total exposure to one counterparty or connected group not above 25% of eligible capital without IFSCA’s approval.',
+        'KYC/AML as for Banking Units; corporate governance and disclosure guidelines (finance-company governance circular of 9 August 2021).',
+        'Change in control: a merger, acquisition, takeover or management change giving control of at least 20% of share capital, or of business decisions by agreement, needs IFSCA’s prior approval; changes at a finance unit’s parent are intimated within 15 days.',
+        'Reporting to IFSCA in USD; suspension or cancellation for default after a hearing.'
+      ] },
+      { type: 'example', text: 'A finance company has eligible capital of USD 40 million and risk-weighted assets of USD 300 million. Its capital ratio is 13.3%, above the 8% minimum. Its exposure to any single borrower group may not exceed USD 10 million (25%) without IFSCA’s approval.' }
+    ]
+  },
+  {
+    id: 'ifsca-06-t10', title: 'International Trade Finance Services (ITFS) platform',
+    key: 'An ITFS platform, under IFSCA’s 2024 Guidelines, is an electronic marketplace in the IFSC where exporters and importers obtain factoring, reverse factoring, bill discounting under LCs, supply-chain finance, pre-shipment credit and forfaiting from financiers with at least USD 5 million of loans or AUM and USD 5 million of capital; the operator runs transparent anonymous bidding, takes no credit risk, needs annual IT audits, and needs payment-system authorisation to settle funds.',
+    body: [
+      { type: 'list', items: [
+        'Products: factoring, reverse factoring, bill discounting under letters of credit, supply-chain finance, pre-shipment credit, forfaiting, and secondary trading in them; other activities need IFSCA’s prior permission.',
+        'Rulebook: onboarding, suspension and exit; roles; liability for breaches; order processing; risk management and controls.',
+        'Financier eligibility: gross loans and advances (current or previous year) or AUM of at least USD 5 million; capital of at least USD 5 million; debt-recovery capability; incorporated and in the factoring business; financier and any holder above 10% not from an FATF “call for action” jurisdiction.',
+        'Bidding: transparent and competitive; other bidders see bid details but not names; participants may choose one-time bidding on their whole turnover instead of invoice-by-invoice.',
+        'Credit risk: the operator assumes none; defaults are pursued by financiers directly and legal proceedings are outside the platform.',
+        'Links with other platforms inside or outside the IFSC need prior approval; complaint handling per the IFSCA circular; compliance with Indian and foreign law and the AML Guidelines, 2022.',
+        'Technology: reliable, scalable and secure systems; business continuity and disaster recovery; IT/IS audit every year within 30 days of year end and before major changes, by a CERT-In empanelled auditor or a CISA, CISM, GSNA or CISSP holder; retrievable data.',
+        'Settlement of funds requires authorisation as a payment system operator under the IFSCA (Payment and Settlement Systems) Regulations, 2024.',
+        'Risk management framework and a board-approved corporate governance policy.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-06-t11', title: 'Ship leasing framework',
+    key: 'Under the Finance Company Regulations, an operating lease of a ship is a non-core activity needing owned funds of USD 200,000, and a financial or hybrid lease is a core activity needing USD 3 million; lessors register through SWIT, may be companies, LLPs, trusts or branches with FATF-compliant promoters, may also do charters, sale-and-leaseback and asset-management support for group assets, and must follow Indian shipping law.',
+    body: [
+      { type: 'list', items: [
+        'Ship lease: operating lease, or a hybrid of operating and financial lease, of a ship or ocean vessel, its engines or parts.',
+        'Financial lease transfers substantially all risks and rewards of ownership; an operating lease does not (classification under Ind AS 116).',
+        'Ocean vessel: any watercraft usable at sea, from ships and barges to drilling units, including inland and coastal vessels, excluding fishing and sailing craft. Ship: self-propelled watercraft, excluding fishing and sailing craft.',
+        'Lessor: a finance company or finance unit registered under the framework; set up as a company, LLP, trust or branch (including a branch of a wholly owned subsidiary); promoter, partners or trustees in FATF-compliant jurisdictions.',
+        'Registration via SWIT with fee; entities already registered for other activities apply separately.',
+        'Operating-lease activities: operating leases; voyage charters, contracts of affreightment, shipping pools and other employment of ships (if the lessor owns or leases the ship); asset-management support for its own or group assets in the IFSC; sale and leaseback, purchase, novation and assignment; other activities with approval.',
+        'Financial-lease activities: financial and hybrid leases plus the permitted activities above.',
+        'Owned fund: USD 200,000 (operating lease) or USD 3 million (financial lease), always maintained, with extra capital if IFSCA requires. Owned fund = paid-up capital + free reserves + securities premium + capital reserves from sale of assets (not revaluation reserves), less accumulated losses, intangibles and deferred revenue expenditure.',
+        '“Group entities” are linked by subsidiary, joint venture, associate or related-party relationships, a common brand, or an equity holding of 20% or more.'
+      ] },
+      { type: 'p', text: 'The module requires compliance with the Merchant Shipping Act, 1958. Parliament replaced it with the Merchant Shipping Act, 2025; check which provisions are in force.' }
+    ]
+  },
+  {
+    id: 'ifsca-06-t12', title: 'Aircraft leasing framework',
+    key: 'Aircraft, helicopter, engine, ground-support-equipment and simulator leasing in the IFSC is done by finance companies or units registered through SWIT: operating leases are non-core with owned funds of USD 200,000, financial and hybrid leases are core with USD 3 million; asset-management support for others needs a separate ancillary-services authorisation, and an IFSC entity leasing only through wholly owned subsidiaries is itself treated as a lessor.',
+    body: [
+      { type: 'list', items: [
+        'Lessor: provides aircraft or helicopters, their engines or parts, ground support equipment or aviation training simulators on operating, financial or hybrid lease.',
+        'Form: company, LLP or trust (or another permitted form); promoters, partners or trustees from FATF-compliant jurisdictions.',
+        'Registration via SWIT with fee; no lessor activity without the certificate.',
+        'Operating-lease activities: operating leases of aircraft, ground equipment and simulators; asset-management support for its own or group assets in the IFSC; sale and leaseback, purchase, novation, transfer and assignment; other activities with approval.',
+        'Financial-lease activities: financial or hybrid leases of the same assets, related transfers and permitted activities.',
+        'Owned fund: USD 200,000 for operating lessors and USD 3 million for financial lessors, plus any additional capital IFSCA requires.'
+      ] },
+      { type: 'example', text: 'An Irish lessor sets up a GIFT City subsidiary to lease two A320neo aircraft to an Indian airline on operating leases. It needs owned funds of only USD 200,000. If it later structures a finance lease, which transfers substantially all risks and rewards to the airline under Ind AS 116, it must raise its owned funds to USD 3 million.' },
+      { type: 'p', text: 'Repossession risk has held back aircraft leasing to Indian airlines (as in the Go First insolvency of 2023, when the IBC moratorium stopped lessors from taking back aircraft). Parliament passed the Protection of Interests in Aircraft Objects Act, 2025 to give the Cape Town Convention force of law in India; check its commencement before advising.' }
+    ]
+  },
+  {
+    id: 'ifsca-06-t13', title: 'Global and Regional Corporate Treasury Centres (GRCTC)',
+    key: 'A group may run its treasury from the IFSC by registering a finance company or unit as a GRCTC: a company or branch with at least five qualified IFSC-based staff (including the head of treasury and compliance officer), owned funds of USD 200,000 (which a unit may keep at parent level), a parent outside FATF call-for-action lists, serving group entities in or outside India, starting within six months, with board-approved governance, risk and activity policies.',
+    body: [
+      { type: 'list', items: [
+        'Conditions: infrastructure in the IFSC; at least five qualified IFSC-based staff before starting; ability to meet owned funds; parent not from an FATF call-for-action jurisdiction; fit and proper relevant persons; no refusal by IFSCA in the past year.',
+        'Application through SWIT with a list of service recipients (which may grow later); legal form a company or a branch of an Indian or foreign company.',
+        'Registration valid until suspended, withdrawn, cancelled or surrendered; the GRCTC must also hold a valid SEZ Letter of Approval; deficiencies get 30 days; cancellation only after a written reply opportunity.',
+        'Service recipients: group entities, the parent’s group entities and their branches, resident or non-resident, registered in their home jurisdictions; dealings with residents follow FEMA.',
+        'Activities: raising equity; borrowing, including inter-company deposits; credit arrangements; investing in instruments in or outside the IFSC; OTC and exchange derivatives; foreign exchange; factoring and forfaiting; re-invoicing; liquidity management; bank relationships; managing insurance and pension obligations; financial-risk, funding and capital-market advice; acting as a holding company.',
+        'Commencement within six months; one extension of up to three months on an application two months ahead with a board resolution.',
+        'Governance: board-approved corporate governance, risk management and activity policies (approvals, delegation, limits, oversight), reviewed periodically; change in control of 20% or more needs prior approval, and changes at a unit’s parent are intimated within 15 days.'
+      ] },
+      { type: 'example', text: 'An Indian pharmaceutical group with subsidiaries in the US, Germany and Brazil sets up a GRCTC in GIFT City. The centre pools surplus cash from subsidiaries, lends to those that need funds, hedges the group’s euro and real exposures and re-invoices exports, all in foreign currency. Its dealings with the Indian parent follow FEMA.' }
+    ]
+  }
+];
+LEARN.ifsca['ifsca-06'].cases = {};
+
+/* ───────────── Chapter 7 · BATF and TechFin and Ancillary Services (TAS) ───────────── */
+LEARN.ifsca['ifsca-07'] = [
+  {
+    id: 'ifsca-07-t01', title: 'BATF Regulations 2024: purpose and definitions',
+    key: 'The IFSCA (Book-keeping, Accounting, Taxation and Financial Crime Compliance Services) Regulations, 2024 license BATF service providers in the IFSC to build a professional-services hub while blocking round-tripping: book-keeping records transactions (not payroll or tax), accounting prepares, compiles and reviews statements without attestation or audit, taxation covers advice, planning and returns for all taxes, and FCC covers AML/CFT and FATF compliance.',
+    body: [
+      { type: 'list', items: [
+        'Aims: a regulated ecosystem for BATF services; rules on registration, operations and governance; real economic activity in the IFSC; strong AML/CFT safeguards; no round-tripping.',
+        'Book-keeping: classifying and recording transactions, including payroll ledgers, in books of account. Payroll processing and taxation are not book-keeping.',
+        'Accounting: reviewing annual and interim statements without attestation or assurance; compiling statements from client data; preparing and analysing statements; related support including valuation support. Auditing is excluded.',
+        'Taxation: tax consultation, preparation and planning, including advice and filing returns of every kind; “taxes” covers direct and indirect taxes, cesses, duties and levies.',
+        'Financial crime compliance: services for AML/CFT measures and FATF recommendations, and related activities.',
+        'Group entities: parent–subsidiary, joint venture, associate, common brand, 20% or more equity or capital contribution, or membership of a network (firms pooling resources under uniform policies and presenting as one unit, with a lead firm acting for members).'
+      ] },
+      { type: 'example', text: 'A Big Four network firm’s GIFT City entity prepares the IFRS accounts and US tax returns of a European fund. Because the work involves no audit opinion, it is “accounting” and “taxation” under the BATF Regulations and needs IFSCA registration; an audit of the same fund would be outside this framework.' }
+    ]
+  },
+  {
+    id: 'ifsca-07-t02', title: 'Registering a BATF service provider',
+    key: 'Only an IFSCA-registered company or LLP may provide BATF services in the IFSC: it applies with a fee, gets 30 days to cure deficiencies and a hearing before rejection, and holds a certificate valid until cancelled or surrendered with IFSCA’s approval; it must not be formed by splitting, reconstructing or reorganising an existing Indian business, nor take over existing contracts or work arrangements from Indian group entities.',
+    body: [
+      { type: 'list', items: [
+        'Reg 4: no BATF services in the IFSC without a certificate of registration (existing ancillary service providers follow the transition route).',
+        'Legal form: company or limited liability partnership set up in the IFSC.',
+        'Process (regs 5–6): application in the prescribed form with a non-refundable fee; incomplete applications rejected; IFSCA may approve, allow 30 days to rectify, or reject after an opportunity to reply.',
+        'Certificate: valid until surrendered or cancelled; surrender takes effect only on IFSCA’s approval; material changes in ownership, address and other particulars must be reported.',
+        'Reg 8 safeguard: the IFSC business must not be set up by splitting up, reconstructing or reorganising a business already existing in India.',
+        'Reg 9 safeguard: no BATF services by transferring or receiving existing contracts or work arrangements from group entities in India.'
+      ] },
+      { type: 'p', text: 'Regs 8 and 9 mirror the conditions for tax-holiday units in s.80LA and the SEZ rules: the IFSC should create new export business, not relabel work already done in India to get tax benefits.' }
+    ]
+  },
+  {
+    id: 'ifsca-07-t03', title: 'Transition for existing ancillary service providers',
+    key: 'Ancillary service providers already doing BATF work had 60 days from commencement to tell IFSCA they wished to continue; after a letter of continuation they may keep their existing legal form for three years, ring-fencing BATF work and complying with regs 8, 9 and 14 (but not for contracts, staff and assets deployed before commencement), and must appoint IFSC-based officers and meet office-space norms within six months.',
+    body: [
+      { type: 'list', items: [
+        'Willingness to operate under the BATF Regulations communicated within 60 days of commencement.',
+        'Until a letter of continuation: no splitting or reconstruction of Indian business; no transfer of existing contracts from Indian group entities.',
+        'Second Schedule: after the letter, continue in the existing legal form for three years from commencement; ring-fence BATF operations from other IFSC operations.',
+        'Regs 8 and 9 do not bite on contracts, manpower or assets deployed before commencement, or on migration of BATF services into a new entity incorporated under reg 5(4).',
+        'Within six months: reg 11 (Principal Officer and Compliance Officer based in the IFSC) and reg 12 (minimum office space), plus fees.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-07-t04', title: 'BATF Principal Officer, Compliance Officer, fit and proper and reporting',
+    key: 'A BATF provider names an IFSC-based Principal Officer (five years’ experience, plus an FCC qualification if it offers FCC services) and Compliance Officer (three years), each a CA, CS, CMA, CPA, CFA or holder of a relevant postgraduate or law degree; it, its officers, directors and controlling shareholders must stay fit and proper, it reports to IFSCA in US dollars, and it files a CA, CS or CMA compliance certificate covering regs 8 and 9 within 90 days of each year end.',
+    body: [
+      { type: 'list', items: [
+        'Principal Officer: responsible for overall IFSC activities.',
+        'Compliance Officer: reports to the board or head of the organisation; responsible for policies, procedures, records and compliance with the regulations and other laws.',
+        'Qualifications: CA, CS, CMA, CPA, CFA or equivalent, or a postgraduate degree in finance, accountancy, management, commerce, economics or taxation, or a law degree, from a recognised institution in India or abroad.',
+        'Experience: Principal Officer at least five years; Compliance Officer at least three years, in the relevant field.'
+      ] },
+      { type: 'h', text: 'Fit and proper (reg 7)' },
+      { type: 'list', items: [
+        'Record of integrity, reputation, character and honesty.',
+        'Disqualifications: conviction for moral turpitude or an economic offence; pending recovery proceedings by a regulator; winding-up order for malfeasance; undischarged insolvency; a debarment order, until three years after it expires; any other regulatory order, for three years; unsound mind; financial unsoundness or wilful default; fugitive economic offender; others IFSCA specifies.'
+      ] },
+      { type: 'h', text: 'Reporting (reg 14)' },
+      { type: 'list', items: [
+        'Operational information to IFSCA as specified; financial reporting in USD unless otherwise specified.',
+        'Annual certificate from an independent practising CA, CS or CMA on compliance with the regulations, including regs 8 and 9, within 90 days of the end of each financial year.'
+      ] },
+      { type: 'draft', title: 'Annual compliance certificate under regulation 14 of the BATF Regulations', lines: [
+        '^{{NAME OF PRACTISING COMPANY SECRETARY}}',
+        '^Company Secretary in Practice, Membership No. {{number}}, C.P. No. {{number}}',
+        '^{{address}}',
+        '^CERTIFICATE OF COMPLIANCE',
+        'To,',
+        'The International Financial Services Centres Authority',
+        'GIFT City, Gandhinagar, Gujarat',
+        'I have examined the books, records, registers, agreements and other documents of {{name of BATF Service Provider}}, a {{company/LLP}} registered with the Authority under Certificate of Registration No. {{number}}, for the financial year ended {{31 March 20XX}}.',
+        'Based on my examination and the information and explanations given to me, I certify that during the year the entity [[has complied with the International Financial Services Centres Authority (Book-keeping, Accounting, Taxation and Financial Crime Compliance Services) Regulations, 2024]], and in particular that:',
+        '(a) [[its business in the IFSC was not set up by splitting up, reconstructing or reorganising a business already in existence in India (regulation 8)]];',
+        '(b) [[it has not provided BATF services by transferring or receiving existing contracts or work arrangements from its Group Entities in India (regulation 9)]];',
+        '(c) [[its Principal Officer and Compliance Officer were based in the IFSC and met the qualification and experience requirements of regulation 11]]; and',
+        '(d) [[it furnished the reports required under regulation 14 within the specified time]].',
+        'This certificate is issued under regulation 14 within ninety days from the close of the financial year.',
+        'Place: {{place}}',
+        'Date: {{date}}',
+        '>{{signature}}',
+        '>{{name}}',
+        '>UDIN: {{UDIN}}'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-07-t05', title: 'TechFin and Ancillary Services Regulations 2025',
+    key: 'The IFSCA TechFin and Ancillary Services Regulations, 2025 require every provider of technology services (AI, cybersecurity, data analytics and the like) or ancillary services (legal, compliance support, fund administration, trusteeship and others) that supports IFSC financial services to register before starting, serving only non-residents from non-call-for-action jurisdictions, and residents only for setting up in the IFSC or abroad; existing providers had twelve months to register, extendable to 24 months in all.',
+    body: [
+      { type: 'list', items: [
+        'Ancillary services: services that directly or indirectly help arrange any financial service listed in s.3(1)(e)(i)–(xi) of the IFSCA Act.',
+        'TechFin services: technology solutions doing the same.',
+        'Examples given: AI and machine learning, cybersecurity, big data and analytics, compliance management support, fund administration, legal services, trusteeship.',
+        'Registration (reg 4): no operations without a certificate; existing providers within twelve months of commencement, extendable by the Chairperson in writing up to 24 months in aggregate; registration may be granted on a compliance declaration.',
+        'Legal form (reg 5): company or LLP in the IFSC; branch of a company or LLP incorporated outside the IFSC; or a partnership firm under the Indian Partnership Act, 1932 whose partners are all members of a statutory professional body. Promoters or partners must not be from FATF call-for-action jurisdictions.',
+        'Procedure (reg 6): SWIT application with fees; 30 days to fix deficiencies; hearing by written submissions before rejection; in-principle approval, then 180 days (extendable) to comply; certificate valid until suspended, cancelled or surrendered (surrender effective on acceptance); material changes reported at once.',
+        'Clients (reg 10): intermediaries or non-resident service recipients from jurisdictions not on the FATF call-for-action list; residents only for setting up their office in the IFSC or overseas.'
+      ] },
+      { type: 'p', text: 'The TAS Regulations replace the earlier ancillary-services framework and the separate TechFin framework with one registration. A firm doing a regulated activity, such as fund management or broking, still needs that activity’s own registration (reg 8(5)).' }
+    ]
+  },
+  {
+    id: 'ifsca-07-t06', title: 'TAS providers: fit and proper, conduct, officers and supervision',
+    key: 'A TAS provider, its officers, directors and controlling shareholders must be fit and proper (a stricter test that also bars pending economic-offence charge sheets and convictions under IFSCA Act laws within five years); it must report material changes, tell IFSCA within ten business days if a promoter’s or beneficial owner’s jurisdiction goes on the FATF call-for-action list, keep adequate staff in the IFSC, appoint full-time IFSC-based principal and compliance officers, report in USD and submit to inspection.',
+    body: [
+      { type: 'list', items: [
+        'Fit and proper (reg 7) adds to the BATF list: conviction under the IFSCA Act or First Schedule laws in the last five years; a pending charge sheet by an Indian or foreign enforcement agency in an economic-offence matter; charges framed in such matters; debarment orders while in force; other material orders for three years (materiality decided by IFSCA). A person declared not fit and proper cannot apply until they meet the test.',
+        'Code of conduct (reg 8): follow Central Government rules and IFSCA instructions; report material changes; notify FATF listing of a promoter’s or significant beneficial owner’s home jurisdiction within ten business days; adequate manpower and infrastructure; separate registration for regulated activities.',
+        'Officers (reg 9): a principal officer (optional, with approval, for a provider serving only its IFSC group entities) and a compliance officer reporting to the board; both full-time employees based in the IFSC.',
+        'Reporting (reg 12) in USD unless otherwise specified.',
+        'Inspection (reg 18): IFSCA may appoint inspecting authorities, suo motu or on a complaint, to inspect books, records, infrastructure and systems.',
+        'Default (reg 19): action only after a hearing by written submissions.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-07-t07', title: 'Trust and Company Services Providers (TCSPs)',
+    key: 'A TCSP is a TAS provider registered to form and administer trusts, companies and LLPs for IFSCA-permitted leasing, acting or arranging trustees, directors, company secretaries, nominee shareholders and partners and providing registered offices; it must be an IFSC company or LLP with a governing body, internal audit, complete records of every entity it administers, segregation of duties, a distinct business line, and principal and compliance officers with professional qualifications (five years’ experience for the principal officer).',
+    body: [
+      { type: 'list', items: [
+        'Services: agent for forming trusts, companies, LLPs and other bodies; acting as (or arranging) trustee, director, company secretary, nominee shareholder, partner or designated partner; providing registered office, business or correspondence addresses; other services IFSCA permits.',
+        'Form: company or LLP in the IFSC; promoters or partners not from FATF call-for-action jurisdictions.',
+        'Governance: a governing body with a framework proportionate to risk; internal audit or independent review of governance, AML/CFT/KYC, records and scope (IFSCA may order special external audits).',
+        'Records: each legal person or arrangement administered; directors, trustees, protectors, partners and nominee shareholders; trust deeds, constitutions and shareholders’ agreements; services, agreements and engagement periods.',
+        'Controls: no single function or person controls client acceptance, service delivery, execution and compliance end to end; TCSP work run as a distinct, resourced business line.',
+        'Officers: IFSC-based, full-time; professional or postgraduate qualification in finance, law, commerce or a related field; the principal officer with five years’ post-qualification financial-services experience. A compliance officer appointed under another law may be redesignated if qualified.'
+      ] },
+      { type: 'example', text: 'An aircraft lessor wants a separate IFSC SPV for each aircraft it leases. A TCSP incorporates the SPVs, provides their registered office, supplies a resident director and company secretary, and keeps their constitutional documents and director details on file for IFSCA inspection.' },
+      { type: 'p', text: 'FATF Recommendation 22 treats trust and company service providers as “designated non-financial businesses and professions” because shell structures are a common laundering route. Hence the stress on records of beneficial owners and nominees.' }
+    ]
+  },
+  {
+    id: 'ifsca-07-t08', title: 'Foreign universities in GIFT IFSC',
+    key: 'Under the IFSCA International Branch Campuses and Offshore Education Centres Regulations, 2022, a foreign university in the QS world top 500 (overall or subject) may open an International Branch Campus, and a reputed foreign educational institution an Offshore Education Centre, in GIFT IFSC for financial management, fintech and STEM courses; registration lasts five years and is renewable, and students must be protected if a course closes.',
+    body: [
+      { type: 'list', items: [
+        'Permitted subjects (reg 4): financial management, fintech, science, technology, engineering and mathematics, including research and executive education.',
+        'Eligibility (reg 5): foreign university in the top 500 of the latest QS World University Rankings (overall or subject); foreign educational institution reputed at home; financial capability; undertaking to provide infrastructure.',
+        'Application (reg 6): with a governing-body resolution; details of infrastructure, faculty, fees, academic plan and funds for at least five years; alternative arrangements for students if courses stop; undertaking that degrees awarded in GIFT IFSC are recognised and equivalent at home; latest quality-assurance audit report.',
+        'Procedure (reg 7): appraisal by GIFTCL’s Committee of Experts; in-principle approval with 180 days to set up; extension of up to 90 days by the Chairperson on an application at least seven days before expiry, beyond that only with Board approval; registration for five years, renewable for five years at a time; cancellation or refusal of renewal with reasons after a hearing.',
+        'Non-permissible (reg 9): the campus must not act as a representative office promoting the parent’s programmes elsewhere.',
+        'Students (reg 13): no closure or suspension of approved courses without IFSCA’s prior written approval; the parent must provide alternatives, including reallocation, if a course is disrupted.'
+      ] },
+      { type: 'p', text: 'Australia’s Deakin University and University of Wollongong opened the first foreign university campuses in India under this framework in GIFT City in 2024. Campuses outside GIFT IFSC come under the UGC (Setting up and Operation of Campuses of Foreign Higher Educational Institutions in India) Regulations, 2023 instead.' }
+    ]
+  },
+  {
+    id: 'ifsca-07-t09', title: 'KYC Registration Agencies: registration and people',
+    key: 'Under the IFSCA (KYC Registration Agency) Regulations, 2025 a KRA must be an IFSC company (or a SEBI-registered KRA’s subsidiary or ring-fenced branch) that is a wholly owned subsidiary of a stock exchange, depository or regulated KRA, free of conflicts, with net worth of USD 1 million at all times, and a separate IFSC-based Principal Officer (ten years’ experience) and Compliance Officer (five years), who reports non-compliance directly to IFSCA.',
+    body: [
+      { type: 'list', items: [
+        'Application (reg 3) with fees; legal form (reg 4) a company in the IFSC, or for a SEBI-registered KRA-type entity a wholly owned subsidiary or branch.',
+        'Net worth (reg 5): at least USD 1 million at all times, earmarked and ring-fenced where the KRA is a branch.',
+        'Eligible categories (reg 9): a wholly owned subsidiary of a stock exchange or depository regulated in India, the IFSC or abroad; a wholly owned subsidiary of a KRA-type entity regulated by SEBI or abroad; or a branch of a SEBI-regulated KRA-type entity. No conflict between the KRA role and other activities of the applicant or its group.',
+        'Fit and proper (reg 6): as for TAS providers.',
+        'Officers (reg 7): a Principal Officer and a separate Compliance Officer, both in the IFSC. Qualification: professional qualification (ICAI, ICSI, ICMAI or foreign equivalent), a postgraduate degree or one-year diploma in finance, law, accountancy, management, commerce, economics, capital markets, banking, insurance or actuarial science, CFA or FRM; any graduate with fifteen years in financial services; a law graduate may be Compliance Officer.',
+        'Experience: Principal Officer ten years, Compliance Officer five years, in financial services. The Compliance Officer reports non-compliance to IFSCA immediately and independently.',
+        'Process: 30 days to fix deficiencies; refusal with reasons after written submissions; withdrawal of registration after a hearing; changes in Principal Officer, Compliance Officer or KMP intimated within 15 days.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-07-t10', title: 'KRA code of conduct and duties of regulated entities',
+    key: 'A KRA must protect clients, keep KYC data confidential, give no investment advice, avoid false markets and UPSI leaks, and run automated validated systems; each regulated entity does the client’s first KYC, uploads it to the KRA within three working days, keeps the physical documents, downloads and verifies records for clients KYC’d elsewhere, updates changes, never uses KRA data for other purposes, and remains ultimately responsible for its clients’ KYC.',
+    body: [
+      { type: 'list', items: [
+        'KRA conduct (reg 12): integrity and due diligence; disclose adverse regulatory or financial changes on its website; client confidentiality except where law requires; no unfair competition; timely grievance redressal; no misleading information or false statements to IFSCA; report proceedings against it; no investment advice in public media and no recommendations to clients; fit and proper staff; internal controls against theft and fraud; responsibility for employees; independence for the Compliance Officer; an internal code of conduct; no part in false markets, price rigging or passing UPSI; mail records; automated systems with validation; no manipulation of KYC data.',
+        'Regulated entity duties (reg 25): initial KYC and due diligence; upload KYC with authentication and scanned documents within three working days; retain physical documents; for an existing KRA record, verify and download it; upload changes in KYC details; no use of KRA data for other purposes or sharing for gain, even with affiliates; enhanced KYC according to risk; system integration with the KRA.',
+        'IFSCA may exempt classes of regulated entities; breaches lead to suspension or cancellation after a hearing (reg 31).'
+      ] },
+      { type: 'example', text: 'A US investor completes KYC with a GIFT City broker, which uploads the record to the KRA on day 2. A month later the investor opens an account with an IFSC fund manager. The fund manager downloads and verifies the KRA record instead of collecting documents again, but it still applies enhanced checks if the investor is high-risk, because responsibility for KYC stays with each regulated entity.' }
+    ]
+  }
+];
+LEARN.ifsca['ifsca-07'].cases = {};
+
+/* ───────────── Chapter 8 · India International Bullion Exchange (IIBX) ───────────── */
+LEARN.ifsca['ifsca-08'] = [
+  {
+    id: 'ifsca-08-t01', title: 'IIBX and the Bullion Market Regulations 2025',
+    key: 'The IFSCA (Bullion Market) Regulations, 2025, made under the IFSCA Act with the SCRA and Depositories Act, govern bullion exchanges, bullion clearing corporations, bullion depositories and vault managers in the IFSC; IIBX, India’s first international bullion exchange in GIFT City, is the market infrastructure through which qualified jewellers, banks and global suppliers trade and import gold and silver.',
+    body: [
+      { type: 'list', items: [
+        'Aim: a transparent, efficient and globally competitive bullion market in India’s IFSCs, with fair price discovery and stronger links to global precious-metal markets.',
+        'Covers recognition, ownership, governance, net worth, clearing and settlement, vaulting, custody and consumer protection for each market institution.',
+        'IIBX began trading on 29 July 2022; it is owned through a holding company by India’s market infrastructure institutions (NSE, BSE, MCX, NSDL and CDSL).',
+        'Depository: India International Depository IFSC Ltd (IIDIL) holds bullion in electronic form as Bullion Depository Receipts (BDRs).',
+        'The 2025 Regulations replace the IFSCA (Bullion Exchange) Regulations, 2020 and the separate bullion frameworks issued under them.'
+      ] },
+      { type: 'p', text: 'The module reports that IFSCA, by press release dated 25 March 2026, gave IIBX Qualifying Central Counterparty (QCCP) status to work as both bullion exchange and bullion clearing corporation. QCCP status lets banks dealing through IIBX hold lower capital against their exposures under Basel rules. Check the press release for the details.' }
+    ]
+  },
+  {
+    id: 'ifsca-08-t02', title: 'Role and duties of IIBX',
+    key: 'IIBX must protect consumers and regulate bullion contracts, run trading, surveillance and IT with business continuity and cyber resilience, register and supervise members, handle defaults, arbitration and grievances, clear and settle trades, publish its rules and market information, keep a consumer education and protection fund, and follow IOSCO and PFMI governance principles.',
+    body: [
+      { type: 'list', items: [
+        'Consumer protection and market development: work with industry associations and global bodies for growth and transparency, and take measures IFSCA directs.',
+        'Trading infrastructure: trading facilities, IT for core and critical functions, trade records and disclosure, business continuity and disaster recovery, cyber security.',
+        'Regulatory functions: member registration, surveillance and investigation, risk management, compliance monitoring, enforcement, member defaults, admission of product issuers, arbitration and grievance redressal.',
+        'Post-trade: clearing and settlement, accurate records, the same IT and resilience standards.',
+        'Information: publish everything the regulations require, host all rules, bye-laws and guidance with amendments, and explain membership processes.',
+        'Consumer education and protection fund: for education and to compensate consumers if bullion trading members default.',
+        'Governance: IOSCO principles and the CPMI–IOSCO Principles for Financial Market Infrastructures.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-08-t03', title: 'Market participants and players',
+    key: 'Market participants are everyone the bullion ecosystem needs — trading and clearing members, qualified jewellers, banks, clearing corporations, vault managers, depositories, regulators and service providers — while “players” are the subset that trades directly (traders and brokers, qualified jewellers, bullion dealers, trading banks and market makers) and so drives liquidity and price discovery.',
+    body: [
+      { type: 'list', items: [
+        'Trading members place orders; clearing members settle trades and meet financial obligations.',
+        'Qualified jewellers buy (and import) bullion through the exchange after meeting net worth, GST and turnover tests.',
+        'Banks act as settlement banks, liquidity providers or intermediaries and give credit lines.',
+        'Clearing corporations guarantee settlement and manage counterparty risk.',
+        'Vault managers keep bullion, verify purity and weight, and deliver.',
+        'Depositories record ownership electronically, so title moves without moving metal.',
+        'Regulators ensure compliance, monitor trading and prevent manipulation.',
+        'Service providers: technology, cyber security, legal, audit and risk.'
+      ] },
+      { type: 'list', items: [
+        'Players are market participants who trade directly: traders and brokers, qualified jewellers buying for manufacture, inventory or hedging, wholesale bullion dealers, banks trading for customers, and market makers quoting continuous bids and offers.',
+        'They create liquidity, narrow bid-ask spreads, reduce arbitrage gaps and set real-time prices. All players are participants; not all participants are players.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-08-t04', title: 'Qualified Jewellers: eligibility',
+    key: 'A jeweller qualifies to import gold through IIBX if it deals in ITC(HS) Chapter 71 gold and jewellery goods, has filed all GST returns, earns at least 60% of turnover from those goods in each of the last three years and the current year (or 90% in the last full year and current year), and has net worth of ₹15 crore, each certified by a practising CS, CA or cost accountant; SEZ jewellery exporters need 35% turnover, ₹5 crore net worth and ₹5 crore of jewellery exports a year, and DGFT Advance Authorisation holders may also apply.',
+    body: [
+      { type: 'list', items: [
+        'Business: dealing in goods under ITC(HS) 7106–7108, 7113, 7114 and 7118 (gold unwrought or semi-manufactured, jewellery, goldsmiths’ and silversmiths’ wares, coins other than gold coins).',
+        'GST: all returns filed up to the month or quarter before applying.',
+        'Turnover certificate: 60% of annual turnover in each of the last three financial years and the current year to date, or 90% in the previous full year and the current year to date, from those goods.',
+        'Net worth: at least ₹15 crore on the latest audited (or audited, unaudited or reviewed interim) statements, certified by a practising professional. Net worth = paid-up capital + reserves from profits + securities premium ± profit and loss balance, less accumulated losses and unwritten-off deferred and miscellaneous expenditure; excludes revaluation, depreciation write-back and amalgamation reserves.',
+        'SEZ units with jewellery export in their Letter of Approval: 35% of turnover from 7113, 7114 and 7118 goods; net worth ₹5 crore; export turnover of at least ₹5 crore in 7113 goods in each of the last three years.',
+        'Holders of a valid DGFT Advance Authorisation may apply through IIBX to be notified as qualified jewellers.',
+        'Continuing: net worth maintained at all times and reviewed by IIBX half-yearly; SEZ units keep ₹5 crore of jewellery exports each year; all criteria met throughout; fit and proper at all times.'
+      ] },
+      { type: 'p', text: 'The module lists the codes as 7106–7108 in one place and as 7106 and 7108 (omitting 7107) in the certificate wording. Heading 7107 covers base metals clad with silver, so the certificate list is probably the operative one. Check the current IFSCA circular.' },
+      { type: 'example', text: 'A jeweller’s turnover was ₹200 crore, ₹240 crore and ₹260 crore in the last three years, of which gold and jewellery goods were ₹130 crore, ₹150 crore and ₹170 crore. Those are 65%, 62.5% and 65.4%, so it meets the 60% test, provided the current year to date is also at least 60% and its net worth is ₹15 crore or more.' }
+    ]
+  },
+  {
+    id: 'ifsca-08-t05', title: 'Qualified Jewellers: fit and proper, onboarding and reporting',
+    key: 'Qualified jewellers must stay fit and proper under the Bullion Market Regulations; IIBX verifies their dealings through the GST portal as part of KYC and onboards them under its SOPs as a client of a bullion trading member, as a trading member through an IFSC branch or subsidiary, or, without an IFSC presence, as a limited-purpose trading member trading only on its own account; IIBX reports their transactions and imports to IFSCA monthly.',
+    body: [
+      { type: 'list', items: [
+        'Fit and proper: integrity, reputation and honesty; disqualifications include conviction for moral turpitude, economic or securities offences; winding-up order; undischarged insolvency of the person or its whole-time directors or managing partners; debarment from the securities or bullion market, until three years after it ends; other orders bearing on the bullion market, for three years; pending recovery by a financial regulator; unsound mind; financial unsoundness or wilful default; fugitive economic offender.',
+        'Onboarding: IIBX checks “dealing in goods and services” on the GST portal; SOPs set out the KYC steps.',
+        'Client: register with a bullion trading member.',
+        'Trading member: set up a branch or subsidiary in the IFSC and apply under the Regulations and IIBX rules.',
+        'Limited-purpose trading member: an Indian jeweller without IFSC presence may trade only proprietarily; no clients.',
+        'IIBX reports monthly to IFSCA on qualified jewellers’ trades: products, quantity, value and gold imported.'
+      ] },
+      { type: 'draft', title: 'Certificate of turnover and net worth for notification as a Qualified Jeweller', lines: [
+        '^{{NAME OF PRACTISING COMPANY SECRETARY}}',
+        '^Company Secretary in Practice, Membership No. {{number}}, C.P. No. {{number}}',
+        '^CERTIFICATE',
+        'To,',
+        'India International Bullion Exchange IFSC Limited',
+        'GIFT City, Gandhinagar, Gujarat',
+        'At the request of {{name of applicant}}, GSTIN {{GSTIN}}, having its registered office at {{address}}, I have examined its audited financial statements, GST returns and books of account for the financial years {{20XX-XX, 20XX-XX and 20XX-XX}} and for the current financial year up to {{date}}.',
+        'On the basis of that examination and the information and explanations given to me, I certify that:',
+        '1. [[the applicant has filed all GST returns due up to the {{month/quarter}} preceding the date of this application]];',
+        '2. [[the turnover from dealing in goods falling under ITC(HS) codes 7106, 7108, 7113, 7114 and 7118 of Chapter 71 was at least sixty per cent of its annual turnover in each of the said years and in the current year to date]], as follows:',
+        '|Financial year|Total turnover (₹ crore)|Turnover in specified goods (₹ crore)|Percentage',
+        '|{{year}}|{{amount}}|{{amount}}|{{%}}',
+        '|{{year}}|{{amount}}|{{amount}}|{{%}}',
+        '|{{year}}|{{amount}}|{{amount}}|{{%}}',
+        '|{{current year to date}}|{{amount}}|{{amount}}|{{%}}',
+        '3. [[the net worth of the applicant, computed as required by the Authority and excluding reserves created out of revaluation of assets, write-back of depreciation and amalgamation, was ₹{{amount}} crore as on {{date}}]], which is not less than ₹15 crore.',
+        'This certificate is issued for submission to the India International Bullion Exchange for notification of the applicant as a Qualified Jeweller and may not be used for any other purpose.',
+        'Place: {{place}}',
+        'Date: {{date}}',
+        '>{{signature}}',
+        '>{{name}}',
+        '>UDIN: {{UDIN}}'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-08-t06', title: 'Qualified Suppliers and the BDR process',
+    key: 'A foreign company, LLC or LLP may supply bullion to IIBX as a QS-Client of a trading member (buying and selling) or as a QS-Limited Purpose Trading Member that only sells directly; a QS-LPTM needs five years in the precious-metals supply business, USD 10 million of net worth and five years’ membership of LBMA, COMEX, SGEI, DMCC or Borsa Istanbul, and its bars, once lodged in an IIDIL-linked IFSCA-registered vault, become BDRs it can sell on IIBX.',
+    body: [
+      { type: 'list', items: [
+        'QS-Client: opens a client account with a bullion trading member, supplies bullion and trades BDRs, both buy and sell; onboarding per IIBX and IIDIL processes.',
+        'QS-LPTM eligibility: five years supplying precious metals; net worth of USD 10 million on the latest audited statements; cumulative and continuous five-year membership of LBMA, CME (COMEX), Shanghai Gold Exchange International, DMCC, Borsa Istanbul or another specified body; interest-free security deposit as IIBX specifies.',
+        'Onboarding: common IIBX–IIDIL application form with fees; SOP by IIBX and IIDIL; IIDIL due diligence for the BDR account; IFSCA KYC/AML/CFT rules apply.',
+        'Participation: direct access to the trading system; clearing through a clearing member; IIBX runs live surveillance of all participants; IIBX code of conduct.'
+      ] },
+      { type: 'h', text: 'From bar to BDR and back' },
+      { type: 'list', items: [
+        'Bullion brought after customs clearance into an IIDIL-empanelled vault of an IFSCA-registered vault manager in GIFT IFSC or another SEZ, in physically segregated space.',
+        'The QS-LPTM informs IIDIL and the vault manager; bars must meet IIBX good-delivery standards.',
+        'The vault manager sends IIDIL: beneficial owner, vault, refiner, bar serial numbers, purity (e.g. 995, 999, 999.9 parts per 1000) and weight.',
+        'IIDIL creates BDRs in electronic form and tracks the beneficial owner until extinguishment.',
+        'The QS-LPTM may only sell BDRs for bullion it brought (and cancel or modify sell orders); trades settle through its clearing member; daily statements go to beneficial owners.',
+        'To take metal out unsold, the QS-LPTM surrenders BDRs; IIDIL extinguishes them and the bars are rematerialised and removed from the vault.'
+      ] },
+      { type: 'example', text: 'A Swiss refinery that is an LBMA member lodges 100 one-kilogram 999.9 bars in a GIFT City vault. IIDIL creates 100 BDRs in its account. It sells 60 on IIBX to a bank buying for an Indian qualified jeweller; the buyer takes delivery and pays import duty when the gold leaves the IFSC for India. The refinery later surrenders the other 40 BDRs and ships those bars to Dubai.' }
+    ]
+  },
+  {
+    id: 'ifsca-08-t07', title: 'The IIBX ecosystem',
+    key: 'IIBX sits at the centre of an ecosystem in which the bullion clearing corporation acts as central counterparty, vault managers store and assay metal, the bullion depository records ownership as BDRs, qualified suppliers bring global bullion, qualified jewellers and special category client banks buy it for India, members provide access, assayers and refiners guarantee quality, and IFSCA regulates the whole chain.',
+    body: [
+      { type: 'list', items: [
+        'Bullion exchange: regulated platform for gold and silver, international-standard price discovery, rules and membership, spot trading with physical delivery.',
+        'Bullion clearing corporation: central counterparty to every trade, guarantees settlement of funds and bullion, manages risk through margins and collateral.',
+        'Vault managers: receive bullion from suppliers, store it in high-security IFSC vaults, check purity through accredited assayers, deliver after trades, keep audit trails.',
+        'Bullion depository: electronic ownership records, transfer without movement, integrated with clearing and vaults.',
+        'Qualified suppliers: bullion banks, international refiners, global traders and IFSC-based suppliers bringing LBMA-standard metal.',
+        'Qualified jewellers: buy bullion for manufacture and export.',
+        'Trading members, clearing members, trading-cum-clearing members and professional clearing members.',
+        'Special category client (SCC) banks: domestic and foreign banks permitted to import bullion through IIBX for distribution.',
+        'Assayers and refineries; IFSCA; technology providers; transport, security, insurance, audit, data and payment services.'
+      ] },
+      { type: 'p', text: 'Imports of gold into India under the tariff-rate quota of the India–UAE Comprehensive Economic Partnership Agreement are routed through IIBX, which made the exchange the channel for concessional UAE gold from 2023. Check the current DGFT notification for the quota and eligible importers.' }
+    ]
+  },
+  {
+    id: 'ifsca-08-t08', title: 'Recognition of a bullion exchange',
+    key: 'IFSCA recognises a bullion exchange under s.4 of the SCRA if it is a demutualised company limited by shares with fit and proper directors and shareholders, the required ownership, governance and net worth, and the capability to run screen-based trading, real-time surveillance, BDR listing, member connectivity, grievance and arbitration mechanisms, real-time data to at least two information vendors and a disaster recovery site; renewal follows the same rules and withdrawal follows s.5 SCRA after a hearing.',
+    body: [
+      { type: 'list', items: [
+        'Application with fee, memorandum, articles, bye-laws and other documents for regulating bullion contracts.',
+        'Basic conditions: company limited by shares; demutualised; fit and proper applicant, directors and shareholders; ownership and governance norms; net worth; financial capacity, expertise and infrastructure.',
+        'Operational conditions: infrastructure for orderly trading; online screen-based trading; real-time surveillance of positions, prices and volumes; infrastructure to list BDRs; a network of trading members and the means to admit and regulate them; connectivity with members and the clearing corporation; grievance redressal and arbitration; real-time dissemination of trades and quotes to at least two information vending networks; business continuity plan and DR site; experienced staff.',
+        'Grant under s.4 SCRA with any additional conditions; renewal on the same provisions; withdrawal under s.5 SCRA after a hearing.',
+        'From the start of operations the exchange must clear and settle through a bullion clearing corporation.'
+      ] },
+      { type: 'h', text: 'Measures an exchange may adopt' },
+      { type: 'list', items: [
+        'Regulating bullion contracts and the working of trading members and other intermediaries.',
+        'Good-delivery standards; quality, quantity and verification standards; vaulting and transport standards with the depository.',
+        'Prohibiting fraudulent and unfair practices; consumer education and intermediary training.',
+        'Information calls, inspections, inquiries and audits of members; fees.',
+        'Contracts between members, or with consumers, must be in writing and are enforced under the exchange’s rules and bye-laws.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-08-t09', title: 'Net worth and ownership of a bullion exchange',
+    key: 'A bullion exchange needs net worth of USD 10 million at all times (more if IFSCA says), may pay no dividends until it has it, and files an auditor’s net-worth certificate by 30 September each year; it must be at least 26% owned by a recognised bullion or stock exchange, or at least 51% by a joint venture of market infrastructure institutions, and no other person may hold more than 25%, alone or with persons acting in concert.',
+    body: [
+      { type: 'list', items: [
+        'Net worth: minimum USD 10 million at all times; higher if IFSCA specifies as a risk measure; no profit distribution until achieved; audited certificate by the statutory auditor by 30 September for the previous financial year.',
+        'Anchor shareholder: a bullion or stock exchange recognised in India or abroad with at least 26% of paid-up equity; or',
+        'a joint venture of market infrastructure institutions recognised in India, an IFSC or abroad holding at least 51%.',
+        'Everyone else: at most 25%, directly or indirectly, individually or with persons acting in concert.'
+      ] },
+      { type: 'example', text: 'A joint venture of five Indian MIIs holds 60% of a bullion exchange. A Dubai commodity exchange wants 30%. It is not the 26% anchor (the JV already meets the 51% route) and as “any other person” it may hold only 25%, so it must cut its stake to 25%.' }
+    ]
+  },
+  {
+    id: 'ifsca-08-t10', title: 'Governing board of a bullion exchange',
+    key: 'The governing board, following IOSCO and PFMI norms, has non-independent directors (including the MD and any employee directors) and at least as many public interest directors, one of whom is elected chair with IFSCA’s approval and has a casting vote; no trading or clearing member or its associates in any IFSC may sit on it, and both quorum and valid voting need public interest directors at least equal to non-independent directors.',
+    body: [
+      { type: 'list', items: [
+        'Members: non-independent directors, public interest directors and the managing director (counted as non-independent); employees may also be directors, as non-independent directors.',
+        'Public interest directors must be at least equal in number to non-independent directors.',
+        'Chairperson elected by the board from the public interest directors, with IFSCA’s prior approval; casting vote on a tie.',
+        'Bar: no trading member, clearing member, or their associates and agents in an IFSC, whichever exchange they belong to. A person is a trading member if a director of a trading-member entity or if associates are trading members, except directors on boards of public financial institutions or scheduled commercial banks and independent directors of their majority-owned associates.',
+        'The exchange must keep checking that no director becomes associated with a trading member.',
+        'Quorum: public interest directors present at least equal to non-independent directors.',
+        'Voting: a decision is valid only if public interest directors voting are at least equal to non-independent directors voting.',
+        'Expertise on the board: bullion and securities markets, finance and accounts, law and regulation, technology, risk management and administration; at least one public interest director qualified in each of bullion markets, securities markets, finance and accountancy, law and regulation, and technology.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-08-t11', title: 'Key officers and general obligations',
+    key: 'A bullion exchange appoints a Compliance Officer (immediate independent reporting of breaches and quarterly reports within 45 days), a Chief Risk Officer (half-yearly risk reports within 90 days), a Chief Legal Officer unless an MII parent provides legal support, and a CISO separate from the CTO reporting to the MD or CEO; it must run a consumer protection fund, use profits only as IFSCA allows, give fair and equal access, and have a data-sharing policy and membership bye-laws.',
+    body: [
+      { type: 'list', items: [
+        'Compliance Officer: monitors compliance with the Act, rules, regulations and directions; handles customer grievances; reports non-compliance to IFSCA immediately and independently; quarterly compliance report within 45 days of quarter end.',
+        'Chief Risk Officer: identifies, monitors and mitigates risks; oversees the risk framework; half-yearly risk report within 90 days of each half-year.',
+        'Chief Legal Officer: required unless the exchange is a subsidiary or JV of MIIs that gives it legal support; IFSCA may require one for large exchanges. Duties: drafting and vetting bye-laws and amendments, vetting cross-border arrangements, other legal tasks.',
+        'CISO: separate from the CTO; oversees cyber security; reports directly to the MD or CEO.'
+      ] },
+      { type: 'list', items: [
+        'Consumer education and protection fund for education and compensation on trading-member defaults.',
+        'Profits and investments per IFSCA norms; no other fund deployment without approval, except treasury investments under a board-approved policy; unrelated activities only through a separate entity with approval.',
+        'Equal, unrestricted, transparent and fair access, with no bias towards associates.',
+        'Data-sharing policy: means and types of sharing, escalation matrix, a digital log of what is shared with whom and why, technology-based monitoring and audits, and individual accountability for breaches.',
+        'Membership bye-laws: organisation form and staff qualifications, financial ratios and net worth by category, disqualifications, application processing, conflicts of interest and conduct.'
+      ] }
+    ]
+  }
+];
+LEARN.ifsca['ifsca-08'].cases = {};
+
+/* ───────────── Chapter 9 · Overview of FinTech and Service Providers in IFSC ───────────── */
+LEARN.ifsca['ifsca-09'] = [
+  {
+    id: 'ifsca-09-t01', title: 'Legal structure and prerequisites for a FinTech entity',
+    key: 'A FinTech entity must have an identifiable presence in the IFSC (a company, or a branch or subsidiary of an Indian or foreign entity) and must show it is from a FATF-compliant jurisdiction, offers a genuinely innovative solution linked to IFSCA-regulated services, is technically ready, manages risk, has fit and proper management, can comply with IFSCA rules, works in foreign currency, and can scale beyond testing.',
+    body: [
+      { type: 'list', items: [
+        'Form: a company incorporated in the IFSC; a branch of an Indian or foreign entity; a subsidiary of an Indian or foreign company; or other approved forms for technology and ancillary providers.',
+        'Eligibility: Indian or foreign entity from a FATF-compliant jurisdiction, offering fintech solutions for IFSCA-regulated products and able to meet compliance and reporting duties.',
+        'Innovation: a unique solution adding value to the IFSC, a business model tied to regulated services, and clear difference from existing services.',
+        'Readiness: some prior testing or proof of concept, technical readiness, clear test objectives, adequate technology, people and money.',
+        'Risk: no threat to financial stability, consumers or market integrity; safeguards for operational, cyber and technology risks and for failures during testing.',
+        'People: promoters and key managers fit and proper — integrity, financial soundness, clean regulatory record, competence.',
+        'Compliance capability: IFSCA rules, reporting, data protection, AML/CFT and sector rules (payments, capital markets, insurance, funds).',
+        'Currency: business in freely convertible foreign currency; INR only for administrative expenses or as permitted.',
+        'Scale: ability to deploy widely, a transition and exit plan from the sandbox, and a business roadmap.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-09-t02', title: 'FinTech and TechFin entities under the FE Framework',
+    key: 'Under IFSCA’s Framework for FinTech Entities (27 April 2022), a FinTech creates new financial business models, processes or products and a TechFin supplies technology that supports financial institutions without being one; Indian applicants may be DPIIT fintech start-ups, Indian companies or LLPs, their IFSC branches or entities in the RBI, SEBI, IRDAI or PFRDA ecosystem, foreign applicants must avoid FATF call-for-action jurisdictions, and full authorisation needs revenue in one of the last three years.',
+    body: [
+      { type: 'list', items: [
+        'FinTech: financial-technology solutions that result in new business models, processes, applications or products in IFSCA-regulated financial services.',
+        'TechFin: advanced or emerging technology that aids financial products, institutions or services (e.g. technology vendors, infrastructure providers) without itself being a financial institution.',
+        'Indian applicants: DPIIT-registered fintech start-up; company or LLP incorporated in India; IFSC branch of an Indian company or LLP; entity working in the ecosystem regulated by RBI, SEBI, IRDAI or PFRDA.',
+        'Foreign applicants: from any jurisdiction not on the FATF “call for action” (black) list, doing a permissible activity.',
+        'Full authorisation (as opposed to sandbox use) requires a revenue-earning record in at least one of the last three financial years.',
+        'Grant: authorisation as a FinTech Entity on condition that it incorporates an entity, or sets up a branch or subsidiary, in the IFSC; deficiencies get 30 days, then refusal.'
+      ] },
+      { type: 'p', text: 'TechFin providers now register under the IFSCA (TechFin and Ancillary Services) Regulations, 2025 (Chapter 7). The sandbox framework asks applicants to consider those Regulations first, so the FE Framework is mainly the route for fintechs that need authorisation or sandbox testing.' }
+    ]
+  },
+  {
+    id: 'ifsca-09-t03', title: 'Permissible fintech activities',
+    key: 'The FE Framework lists fintech areas by sector: banking (remittances and payments, digital lending, BNPL, crowd lending, neo-banks, open banking), capital markets and fund management (crowdfunding, personal finance, wealth tech, robo-advice, sustainable finance, alternative trading platforms) and insurance (insurtech, underwriting and claims technology, global health cover, commercial and cyber insurance, open and embedded insurance, inter-insurer settlement platforms).',
+    body: [
+      { type: 'list', items: [
+        'Banking: remittance and payments; digital lending; buy now pay later; crowd lending; digital banks (neo or challenger banks); open banking.',
+        'Capital markets and funds: crowdfunding; personal finance; wealth tech; robo-advisory; sustainable finance; alternative trading platforms.',
+        'Insurance: insurtech; technology across the insurance life cycle (underwriting, claims for life and health); digital global health cover; commercial insurance innovation; digital settlement of balances between insurers; open insurance; embedded insurance; cyber insurance.',
+        'Any other technology-led activity across services IFSCA regulates.'
+      ] },
+      { type: 'example', text: 'A Bengaluru start-up has built a robo-advisory app for non-resident Indians that builds portfolios of IFSC-listed ETFs. Robo-advisory is a permissible capital-markets activity. If it has earned revenue in one of the last three years it can seek full authorisation; if not, it can start with a regulatory sandbox.' }
+    ]
+  },
+  {
+    id: 'ifsca-09-t04', title: 'Sandbox framework: eligibility and application',
+    key: 'A FinTech Sandbox Entity gets a Limited Use Authorisation to test in the FinTech Regulatory Sandbox (live, limited real customers, possible regulatory relaxations), the FinTech Innovation Sandbox (off-market, with data from IFSC institutions), the Inter-Operable Regulatory Sandbox (hybrid products under several regulators) or a FinTech Bridge with an overseas regulator; it files a preliminary application on SWIT (decided in 30 days), then a final application with fee, gets in-principle approval within 60 days and must meet its conditions, often including a testing partner, within 30 days.',
+    body: [
+      { type: 'list', items: [
+        'Eligibility: innovative technology in a core product, business, distribution or method for services IFSCA regulates or may regulate, or that aids them; potential to improve services significantly and a genuine need to test.',
+        'Indian applicants: company, LLP or partnership firm; IFSC branch of one; DPIIT fintech start-up; entity regulated by a domestic financial regulator; or individuals affiliated with recognised research or academic institutions, incubators or accelerators.',
+        'Foreign applicants: from a jurisdiction not on the FATF call-for-action list; a legal person or affiliated individuals.',
+        'Proposal: benefits to users or the ecosystem and risk-management strategies; check first whether the TAS Regulations, 2025 fit the product.',
+        'Process: preliminary application via SWIT, examined within 30 days; on acceptance, final application with fee; relaxations sought must be stated with documents (IFSCA may grant, refuse or modify).',
+        'In-principle approval within 60 days of the final application; conditions met within 30 days unless extended; one condition may be at least one testing partner; failure can lead to revocation after written submissions.',
+        'Limited Use Authorisation at IFSCA’s discretion, with boundary conditions.',
+        'Entities holding limited use authorisations under the 2022 framework continue under it until those authorisations expire.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-09-t05', title: 'Sandbox testing, exit and revocation',
+    key: 'Testing lasts up to 12 months, extendable by six, within boundary conditions; users must receive written risk disclosures and compensation terms and consent in writing (except in the innovation sandbox), material changes need prior approval, the authorisation and any relaxations lapse at the end of testing, early exit needs IFSCA’s permission, and revocation for false information, risk failures, insolvency, security breaches or non-compliance requires notice and written submissions, after which the entity runs its exit plan and reports within 30 days.',
+    body: [
+      { type: 'list', items: [
+        'Testing stage: operate within boundary conditions; disclose to users what is being tested and its key risks; obtain acknowledgment before onboarding; disclose compensation for losses and obtain express written consent (not for the innovation sandbox).',
+        'Duration: up to 12 months, extendable by six months on a written request.',
+        'Material changes: prior written approval.',
+        'Exit: the limited use authorisation and exemptions expire at the end of testing; early exit only with permission and reasons; obligations to users settled first.',
+        'Revocation grounds: wrong or incomplete information at application; no risk mitigation; false reports; legal breaches affecting operations; reputational damage affecting users; insolvency or liquidation order against it or its parent; compromising digital security; business detrimental to users; recurring disruptions or frauds from unfixed defects; ignoring directions; non-compliance.',
+        'Procedure: prior notice and written submissions; interim suspension without notice where public interest needs it.',
+        'After revocation: implement exit plan and stop use; notify users of exit and grievance rights; meet obligations; dispose of confidential and personal data collected; report actions to IFSCA within 30 days; follow directions.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-09-t06', title: 'Types of sandbox',
+    key: 'In the FinTech Regulatory Sandbox an entity may test remotely but must be physically present in the IFSC if it holds customer funds needing an IBU account; in the Innovation Sandbox it can test remotely with no IFSC presence; in the Inter-Operable Regulatory Sandbox IFSCA is principal regulator for hybrid products also under domestic regulators, which act as associate regulators; and FinTech Bridges run under IFSCA’s agreements with overseas regulators.',
+    body: [
+      { type: 'list', items: [
+        'FRS: live testing with real customers; remote testing allowed, but physical presence in the IFSC is needed where testing involves holding customer funds in an IFSC Banking Unit account or IFSCA so directs.',
+        'FIS: testing in isolation from the live market using market data from IFSC institutions; remote, no physical presence needed.',
+        'IoRS: for domestic fintechs going global and foreign fintechs entering India whose product falls under IFSCA and one or more domestic regulators. IFSCA is principal regulator and the others associate regulators; applications come through the IoRS co-ordination group (under the Inter-Regulatory Technical Group on FinTech) and go through the FRS screening; after exit, the entity seeks authorisation from IFSCA and/or the associate regulators.',
+        'Overseas Regulatory Referral / FinTech Bridge: governed by IFSCA’s MoUs or FinTech Co-operation Agreements with overseas regulators, helping sandbox entities enter each other’s markets.'
+      ] },
+      { type: 'p', text: 'IFSCA has signed FinTech Bridge or co-operation arrangements with regulators such as the Monetary Authority of Singapore and the UK’s Financial Conduct Authority; check the IFSCA website for the current list.' }
+    ]
+  },
+  {
+    id: 'ifsca-09-t07', title: 'IFSCA FinTech Incentive Scheme 2022',
+    key: 'The FinTech Incentive Scheme, 2022 gives grants to Indian and foreign fintechs entering or growing through the IFSC: start-up up to ₹15 lakh, proof of concept up to ₹50 lakh, sandbox up to ₹30 lakh, green fintech up to ₹75 lakh, accelerator up to ₹10 lakh and listing support up to ₹15 lakh, paid on reimbursement against milestones; recipients must operate from the IFSC, set up there after the programme, not use the solution elsewhere for three years, and refund with 8% simple interest on breach.',
+    body: [
+      { type: 'list', items: [
+        'Open to: domestic fintechs going overseas or listing on IFSC exchanges; foreign fintechs entering the IFSC or India through the IoRS; domestic fintechs extending to the IFSC by authorisation, registration or sandbox.',
+        'Indian applicants: DPIIT fintech start-up; Indian company or LLP; IFSC branch; resident citizen individual; entity in the RBI, SEBI, IRDAI or PFRDA ecosystem. Foreign: non-resident individual or entity from a FATF-compliant country; a foreign body corporate must be more than 51% held by non-resident individuals.',
+        'Technology must be core to the product or model; no earlier Central or State grant for the same scope (prize money and founder allowances do not count); separate proposals for separate projects.'
+      ] },
+      { type: 'list', items: [
+        'Start-up grant: up to ₹15 lakh to turn an idea into a minimum viable product.',
+        'Proof-of-concept grant: up to ₹50 lakh for a PoC in India or abroad.',
+        'Sandbox grant: up to ₹30 lakh for sandbox experiments.',
+        'Green FinTech grant: up to ₹75 lakh for sustainable and ESG-linked finance solutions.',
+        'Accelerator grant: up to ₹10 lakh for accelerators in the IFSC.',
+        'Listing support grant: up to ₹15 lakh for domestic fintechs listing on IFSC exchanges (road shows, travel, listing costs).'
+      ] },
+      { type: 'list', items: [
+        'Process: application with fee; due diligence (KYC-AML, disclosure, governance); Evaluation Committee recommendation; sanction letter and agreement; Internal Committee monitors milestones and end use.',
+        'Conditions: an authorised representative; team operates from the IFSC during the sandbox or accelerator period; incorporate in the IFSC and seek authorisation after the programme; no implementation of the funded solution in another jurisdiction for three years; refund with 8% simple interest on breach.',
+        'Disbursement: on reimbursement against milestones and documents, normally within 30 working days; advances only in exceptional cases.'
+      ] },
+      { type: 'example', text: 'A fintech receives a ₹40 lakh proof-of-concept grant and two years later launches the solution from Singapore instead of GIFT City. That breaks the three-year condition, so it must refund ₹40 lakh with 8% simple interest: for two years, ₹6.4 lakh, a total of ₹46.4 lakh.' }
+    ]
+  },
+  {
+    id: 'ifsca-09-t08', title: 'Ancillary services framework (2021)',
+    key: 'IFSCA’s 2021 framework for ancillary services let IFSC entities and branches or subsidiaries of Indian or foreign firms provide legal, compliance and secretarial; audit, accounting, book-keeping and tax; professional and management consulting; and administration, asset-management support and trusteeship services to IFSC units, foreign financial firms and Indian firms setting up in the IFSC or abroad, for foreign currency, with annual statements and compliance confirmations to IFSCA.',
+    body: [
+      { type: 'list', items: [
+        'Legal: opinions, drafting including pleadings, representation before IFSCA or its regulated entities, non-judicial research and post-litigation work; preparation and certification of documents; other legal advice including escrow and settlement services.',
+        'Compliance and secretarial: advice and assistance for legal compliance; secretarial services under any law, Indian or foreign.',
+        'Accounting and audit: financial audit; review (lower assurance than audit); compilation (no assurance), including bundled tax returns; attestations, valuations, pro forma statements; book-keeping; tax planning, preparation, review and representation.',
+        'Professional and management consulting: advice to IFSC entities, foreign entities on India or IFSC business, and Indian entities on business abroad or in the IFSC; general, financial and marketing management consulting.',
+        'Administration (safeguarding and administering financial assets of others), asset-management support to AMCs and physical-asset maintenance, and trusteeship (debentures, bonds, private trusts, ECBs, facility and escrow agency, safe keeping).',
+        'Recipients: IFSC entities; foreign financial firms for IFSC or related overseas work; Indian entities setting up in the IFSC or abroad, if paid in foreign currency.',
+        'Operations: foreign currency only, with an INR account for admin expenses; books in the declared currency; annual financial statements, compliance confirmation and material regulatory actions reported, in USD; action after written submissions.'
+      ] },
+      { type: 'p', text: 'This 2021 circular has been overtaken: BATF services now need registration under the BATF Regulations, 2024, and other ancillary services under the TechFin and Ancillary Services Regulations, 2025 (Chapter 7). Note that audit was an ancillary service under the 2021 framework but is excluded from “accounting services” under the BATF Regulations.' }
+    ]
+  },
+  {
+    id: 'ifsca-09-t09', title: 'Payment service providers: authorisation flow and opportunities',
+    key: 'A PSP authorisation under the Payment Services Regulations, 2024 runs from application with fee by an IFSC-incorporated company, through net worth and fit and proper checks and an evaluation of experience, infrastructure, past refusals and user protection, to in-principle approval and a certificate (target six months); refusal follows 30 days to cure and a hearing, and a fresh application may be made six months after refusal or withdrawal.',
+    body: [
+      { type: 'list', items: [
+        'Evaluation covers: relevant persons’ experience, including authorisation for similar services elsewhere; office, equipment, communications and staff; net worth and financial soundness; fit and proper status; earlier refusals of the applicant or group by IFSCA; pending IFSCA proceedings; protection of payment service users and fair terms.',
+        'In-principle approval with conditions, then a Certificate of Authorisation; nodal bank (IBU or IBC); security deposit if required; material changes reported (net worth and duties: Chapter 6).',
+        'Refusal: deficiencies notified, 30 days to fix, hearing, refusal; fresh application after six months.'
+      ] },
+      { type: 'h', text: 'Business opportunities named in the module' },
+      { type: 'list', items: [
+        'Cross-border remittances for the diaspora and trade; merchant acquiring and payment gateways; multi-currency e-money wallets; non-bank payment accounts; escrow for e-commerce, trade and investment.',
+        'Payment initiation and account information services; payment switching and routing; clearing and settlement systems; FX-linked payments; DLT rails, tokenised transfers, fraud analytics and RegTech.'
+      ] },
+      { type: 'p', text: 'Only the five services in the Regulations (account issuance, e-money issuance, escrow, cross-border money transfer and merchant acquisition) can be authorised for a PSP. Payment initiation and account information services, switching and clearing are possible future areas: clearing and settlement systems need separate authorisation under the IFSCA (Payment and Settlement Systems) Regulations, 2024.' }
+    ]
+  },
+  {
+    id: 'ifsca-09-t10', title: 'Global In-House Centres (GIC)',
+    key: 'Under the IFSCA (Global In-House Centres) Regulations, 2025 a financial institution group (or a third party it authorises) may register a GIC unit in the IFSC as a company, LLP or branch to serve its non-resident group entities outside FATF call-for-action jurisdictions, with Indian group entities capped at 10% of revenue; it may not be formed by moving existing contracts from India, needs IFSC-based full-time principal and compliance officers, works in a specified foreign currency and reports in USD.',
+    body: [
+      { type: 'list', items: [
+        'GIC: services relating to financial products and services delivered by a GIC unit to its financial institution group (banks, NBFCs, intermediaries, insurers, reinsurers, brokers, funds, exchanges, clearing corporations, depositories, custodians and the like).',
+        'Operating models: captive centre, build-operate-transfer, joint venture, hybrid or other permitted models.',
+        'Group: parent–subsidiary (Ind AS 110/AS 21), joint venture (Ind AS 28/AS 27), associate (Ind AS 28/AS 23), common brand, 20% or more equity or capital, network membership, or another permitted arrangement.',
+        'Applicant: only a financial institution group entity, or a third-party provider with the group’s written prior authorisation; a branch’s parent must not be from a FATF call-for-action jurisdiction.',
+        'Legal form: company or LLP in the IFSC, or branch of a company or LLP incorporated outside the IFSC; promoters and partners outside call-for-action jurisdictions.',
+        'Clients: non-resident group entities outside call-for-action jurisdictions; Indian group entities only up to 10% of the unit’s revenue in a year; an overseas entity already serving Indian group entities may move that work to the IFSC with approval.',
+        'No transfer of existing contracts or work arrangements from Indian group entities to set up the unit.',
+        'Fit and proper, principal officer and compliance officer as under the TAS Regulations: full-time and based in the IFSC.',
+        'Currency: operations and balance sheet in a specified foreign currency; INR account for administrative and statutory expenses; reporting in USD.'
+      ] },
+      { type: 'example', text: 'A UK bank’s GIC unit in GIFT City earns USD 20 million in a year, mostly from processing trades for its London and Hong Kong entities. Its work for the bank’s Indian branch may earn no more than USD 2 million (10%).' },
+      { type: 'p', text: 'The module says supervisory staff of up to 20% may be relocated from a domestic unit to the IFSC GIC with prior approval. Check this against the 2025 Regulations, which bar transferring existing work arrangements from Indian group entities.' }
+    ]
+  }
+];
+LEARN.ifsca['ifsca-09'].cases = {};
+
+/* ───────────── Chapter 10 · Capital Market Intermediaries ───────────── */
+LEARN.ifsca['ifsca-10'] = [
+  {
+    id: 'ifsca-10-t01', title: 'CMI Regulations 2025: scope and categories',
+    key: 'The IFSCA (Capital Market Intermediaries) Regulations, 2025 bring eleven kinds of intermediary under one registration framework — broker-dealers, clearing members, credit rating agencies, custodians, debenture trustees, depository participants, distributors, ESG ratings and data products providers, investment advisers, investment bankers and the newly added research entities — dropping account aggregators, with a unified registration for units doing several activities.',
+    body: [
+      { type: 'list', items: [
+        'Broker-dealers: trading access to IFSC exchanges and order execution.',
+        'Clearing members: clearing and settlement, margins and guarantees.',
+        'Credit rating agencies: ratings of instruments, issuers and sovereigns.',
+        'Custodians: safekeeping, settlement, corporate actions and reporting.',
+        'Debenture trustees: protect debenture holders and monitor issuers.',
+        'Depository participants: demat accounts linking investors to the depository, daily reconciliation.',
+        'Distributors: sell funds, bonds and other products for issuers for fees or commission.',
+        'ESG ratings and data products providers (ERDPPs): ESG scores and datasets.',
+        'Investment advisers: advice, asset allocation and financial planning.',
+        'Investment bankers: capital raising, IPOs and bond issues, underwriting, M&A advice.',
+        'Research entities: research reports, buy/hold/sell recommendations, price targets, sector and macro research.'
+      ] },
+      { type: 'p', text: 'The 2025 Regulations replace the IFSCA (Capital Market Intermediaries) Regulations, 2021. Distributors and ERDPPs, earlier run under circulars, are now regulated categories; research entities are new; the account aggregator category is removed. All intermediaries share common duties on conduct, records, grievances, continuity, cyber security, risk and audit.' }
+    ]
+  },
+  {
+    id: 'ifsca-10-t02', title: 'Net worth and legal form',
+    key: 'A CMI may be a company, LLP or body corporate in the IFSC, or a branch whose net worth is kept and earmarked at the parent; minimum net worth is USD 1.5 million for a debenture trustee, USD 1 million for a custodian, USD 200,000 for a credit rating agency, USD 100,000 for an investment banker, USD 50,000 for a distributor and USD 25,000 for an investment adviser, research entity or ERDPP, while broker-dealers, clearing members and DPs follow their exchange, clearing corporation or depository; a multi-category entity keeps the highest figure.',
+    body: [
+      { type: 'list', items: [
+        'Net worth: paid-up capital or capital contribution + reserves from profits + securities premium ± profit and loss, less accumulated losses and unwritten-off deferred and miscellaneous expenditure; excludes revaluation, depreciation write-back and amalgamation reserves.',
+        'For broker-dealers, clearing members and investment bankers, net worth means liquid assets: cash and bank balances, fixed deposits, government securities and other specified instruments.',
+        'Branch: net worth may be kept at the parent in its home jurisdiction, earmarked for the IFSC branch.',
+        'Net worth is separate from and additional to requirements for other activities in or outside the IFSC.',
+        'Several CMI categories: maintain the highest applicable requirement unless IFSCA specifies otherwise.'
+      ] },
+      { type: 'list', items: [
+        'Broker-dealer: as specified by the recognised stock exchange.',
+        'Clearing member: as specified by the recognised clearing corporation.',
+        'Depository participant: as specified by the depository.',
+        'Debenture trustee: USD 1.5 million.',
+        'Custodian: USD 1 million.',
+        'Credit rating agency: USD 200,000.',
+        'Investment banker: USD 100,000.',
+        'Distributor: USD 50,000.',
+        'Investment adviser, research entity, ERDPP: USD 25,000 each.'
+      ] },
+      { type: 'example', text: 'A firm registers in the IFSC as an investment adviser, a distributor and a research entity. The requirements are USD 25,000, USD 50,000 and USD 25,000; it keeps the highest, USD 50,000, not the total of USD 100,000.' }
+    ]
+  },
+  {
+    id: 'ifsca-10-t03', title: 'Fit and proper requirements',
+    key: 'A CMI, its principal officer, directors or designated partners, key managerial personnel and controlling shareholders must be fit and proper at all times: of proven integrity, reputation and honesty, and free of convictions for moral turpitude, economic or securities offences, pending economic-offence charge sheets or framed charges, pending regulatory recovery, malfeasance orders, undischarged insolvency, debarment orders in force, other material orders within three years, unsound mind, wilful default and fugitive status.',
+    body: [
+      { type: 'list', items: [
+        'Record of fairness and integrity: financial integrity, good reputation and character, honesty.',
+        'Disqualifications (reg 8): conviction for moral turpitude, an economic offence or a securities-law offence; pending charge sheet by an Indian enforcement agency in an economic-offence matter; charges framed by a court in such a matter; pending recovery by a financial regulator; malfeasance order; undischarged insolvency; debarment from financial products or services, while in force; other orders with material bearing on the securities market, for three years (materiality decided by IFSCA); unsound mind; financial unsoundness or wilful default; fugitive economic offender; others specified.',
+        'A person declared not fit and proper by a regulator cannot apply for registration until the test is met.'
+      ] },
+      { type: 'p', text: 'The test keeps dishonest or financially weak people out of positions of control, preventing fraud and misuse of client money and information.' }
+    ]
+  },
+  {
+    id: 'ifsca-10-t04', title: 'Principal Officer, Compliance Officer and staff',
+    key: 'Every CMI designates a Principal Officer and a separate Compliance Officer in the IFSC, each with a professional qualification (ICAI, ICSI, ICMAI or foreign equivalent), a postgraduate degree or one-year diploma in a relevant field, CFA or FRM (or any graduate with ten years in financial services; LLB for compliance officers; graduate plus CFP for principal officers of distributors, advisers and research entities); the principal officer needs three years’ financial-services experience and the compliance officer two.',
+    body: [
+      { type: 'list', items: [
+        'Relevant fields: finance, law, accountancy, business management, commerce, economics, capital markets, banking, insurance, actuarial science, fintech, science, technology, engineering or mathematics; from Indian government-recognised or foreign institutions.',
+        'Alternatives: any graduate with ten years in financial services; LLB for a compliance officer; for principal officers of distributors, investment advisers or research entities, any graduate with CFP certification from the Financial Planning Standards Board.',
+        'Experience: principal officer three years in financial services (one year in ESG functions suffices for an ERDPP); compliance officer two years in financial services, or two years in a corporate compliance role.',
+        'Staff certification courses as IFSCA specifies; manpower adequate to the business.',
+        'The principal officer is responsible for overall operations and for other employees’ compliance.',
+        'Multiple registrations: a separate principal officer for each, except that one person may cover broker-dealer, clearing member, DP, investment adviser, research entity, custodian and distributor registrations, or CRA and ERDPP together; a separate vertical head for distribution; one compliance officer may cover all activities.'
+      ] },
+      { type: 'p', text: 'The module expands ERDPP as “Environmental, Risk Disclosure, and Pricing Platform” in one place. In the Regulations ERDPP means ESG Ratings and Data Products Provider.' }
+    ]
+  },
+  {
+    id: 'ifsca-10-t05', title: 'General obligations of every CMI',
+    key: 'Every CMI follows the code of conduct, keeps records electronically for eight years, reports material changes and changes in key officers within 15 days, redresses grievances, uses IFSCA’s dispute resolution mechanism, keeps an annually reviewed business continuity plan, cyber resilience and risk controls, obtains prior approval for a change in control (a branch only intimates within 15 days), pays fees, and files an annual compliance audit by a CA, CS or CMA by 30 September.',
+    body: [
+      { type: 'list', items: [
+        'Records (reg 16): books, records and documents in electronically retrievable form for at least eight years.',
+        'Information (reg 17): material changes affecting registration; change of principal officer, compliance officer or KMP within 15 days; periodic reports and returns.',
+        'Grievances (reg 18) and disputes with clients (reg 19) under IFSCA’s mechanisms.',
+        'Business continuity plan (reg 20): proportionate to the business, updated on material change, reviewed every year.',
+        'Cyber security and cyber resilience framework (reg 21).',
+        'Risk management and internal controls, including over outsourced work (reg 22).',
+        'Change in control (reg 23): an IFSC-incorporated CMI needs IFSCA’s prior approval for any direct or indirect change; a branch intimates IFSCA (and its exchange or clearing corporation) within 15 days.',
+        'Fees (reg 24): annual, turnover-based and others.',
+        'Annual compliance audit (reg 25): by a member of ICAI, ICSI or ICMAI or a person authorised to audit abroad; report to IFSCA by 30 September; trading members, clearing members and DPs also send it to their exchange, clearing corporation or depository; additional audits as specified.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-10-t06', title: 'Code of conduct',
+    key: 'The common code requires every CMI to put investors first and advise in their interest, act with integrity, diligence and independent judgment, avoid manipulation, false markets, rumours and collusion, keep client information confidential, disclose and manage conflicts, compete fairly without discriminating, never exaggerate, recommend only suitable products, maintain controls and an outsourcing policy, be truthful with the regulator, and make senior management answerable for compliance.',
+    body: [
+      { type: 'list', items: [
+        'Investor first: protect investors and give the best possible advice for their needs.',
+        'Integrity, fairness, professionalism, promptness and good faith.',
+        'Due diligence and independent professional judgment.',
+        'No manipulative, fraudulent or deceptive transactions or rumours; no false markets alone or with others.',
+        'Client confidentiality except where law requires disclosure.',
+        'Conflicts avoided, or disclosed and managed.',
+        'No unfair competition; no discrimination between clients except on ethical and commercial grounds.',
+        'No exaggerated or misleading claims about qualifications, services or achievements.',
+        'Suitability: a reasonable assessment of the client’s profile before recommending.',
+        'Adequate operational and financial capability, internal controls, risk management and infrastructure.',
+        'A written outsourcing policy, especially for work outsourced outside the IFSC.',
+        'Fit and proper key persons; no suppression of material facts before the regulator.',
+        'Senior management primarily responsible for compliance; compliance officer given freedom and authority; no insider trading or misuse of privileged information; prompt disclosure of regulatory actions and adverse financial changes.'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-10-t07', title: 'Brokers, clearing members, global access, custodians and DPs',
+    key: 'Broker-dealers and clearing members follow their exchange’s or clearing corporation’s bye-laws, and any CMI dealing in foreign securities follows IFSCA’s global access norms; custodians segregate custody from other business, sign a custody agreement with each client and guard records; DPs keep a separate account for each beneficial owner, never mix client and own securities, protect data integrity and reconcile with the depository daily.',
+    body: [
+      { type: 'list', items: [
+        'Broker-dealer (reg 26): exchange bye-laws, rules and regulations. Clearing member: clearing corporation bye-laws.',
+        'Global access (reg 27): a broker-dealer or other CMI dealing in securities in foreign jurisdictions meets IFSCA’s norms on client eligibility, disclosures, transaction limits and records.',
+        'Custodian (reg 29): segregates custodial activities; mechanisms to review controls and safeguards; a written agreement with each client on custody of securities or funds; controls against manipulation, theft and natural hazards.',
+        'Depository participant (reg 31): depository bye-laws; separate account for each beneficial owner; client securities kept apart from each other’s and from the DP’s own; review of internal accounting controls; data-processing integrity; daily reconciliation with the depository.'
+      ] },
+      { type: 'example', text: 'Through an IFSC broker-dealer’s global access service, an NRI client buys US-listed shares. The broker routes the order to a US broker under IFSCA’s global access norms, and must meet IFSCA’s client-eligibility, disclosure and record requirements for the trade as well as US rules.' }
+    ]
+  },
+  {
+    id: 'ifsca-10-t08', title: 'Credit rating agencies',
+    key: 'A CRA signs a written agreement with each client, informs it of the rating, monitors and reviews ratings continuously, withdraws a rating while obligations are outstanding only on winding up or merger, non-cooperation or non-payment, the issuer’s request (unless it would avoid an imminent change) or events beyond its control, announces changes and withdrawals by press release and to exchanges, publishes definitions, rationale and process, decides through qualified rating committees, and never rates its own or its group’s securities.',
+    body: [
+      { type: 'list', items: [
+        'Written agreement with each client covering rights, liabilities and fees; the client must co-operate fully.',
+        'Inform the client of the rating; continuous monitoring and periodic review until withdrawal.',
+        'Withdrawal only: issuer wound up, merged or amalgamated; non-cooperation or unpaid fees; issuer’s request, unless it might avoid an imminent rating change; events beyond the CRA’s control. Reasons stated in the press release.',
+        'Rating changes published promptly by press release and simultaneously to IFSC exchanges where the instrument is listed.',
+        'Rating definitions and symbols published, with a statement that ratings are not recommendations to buy, hold or sell.',
+        'Rationale published, analysing the underlying factors; rating process filed with IFSCA.',
+        'Decisions only by professional rating committees of qualified members; due diligence for fair ratings.',
+        'No rating of securities issued by itself or any group entity.',
+        'Procedures against trading on UPSI obtained in assignments.'
+      ] },
+      { type: 'draft', title: 'Press release on withdrawal of a rating at the issuer’s request', lines: [
+        '^{{NAME OF CREDIT RATING AGENCY}}',
+        '^PRESS RELEASE',
+        '>{{date}}',
+        '{{Name of issuer}}: Rating withdrawn',
+        '|Instrument|Amount (USD million)|Rating action',
+        '|{{Senior unsecured notes due 20XX}}|{{amount}}|[[{{AA (Stable)}}; reaffirmed and withdrawn]]',
+        '{{Name of CRA}} has reaffirmed its rating of {{AA (Stable)}} on the {{notes}} of {{name of issuer}} and has simultaneously withdrawn it.',
+        'Reason for withdrawal: [[the rating has been withdrawn at the request of the issuer, following the redemption in full of the notes on {{date}}, as confirmed by the debenture trustee]]. [[The withdrawal is not intended to avoid any imminent change in the rating.]]',
+        'Rationale: [[The rating reflected the issuer’s strong market position, moderate leverage and adequate liquidity until redemption.]] A detailed rationale is available on our website.',
+        'Ratings are opinions on credit quality and are not recommendations to buy, hold or sell any security. Rating definitions and symbols are published at {{website}}.',
+        'This press release is being disseminated simultaneously to {{name of recognised stock exchange in IFSC}}, on which the notes were listed.',
+        'Analytical contacts: {{name, designation, email}}',
+        '>For {{name of CRA}}',
+        '>{{signature}}',
+        '>{{name}}, Chief Ratings Officer'
+      ] }
+    ]
+  },
+  {
+    id: 'ifsca-10-t09', title: 'Debenture trustees',
+    key: 'A debenture trustee must sign an agreement with the issuer before the issue opens and may not be an associate or conflicted; it accepts only a trust deed free of prejudicial covenants, monitors quarterly reports, fund use, security cover, DRR and recovery expense fund, tells holders of defaults, appoints a nominee director after two consecutive interest defaults or a security or redemption default, enforces security, checks encumbrances before charge creation, reports breaches to IFSCA and cannot quit until replaced.',
+    body: [
+      { type: 'list', items: [
+        'Agreement with the issuer before the subscription list opens; no appointment if an associate of the issuer or conflicted.',
+        'Trust deed with standard and issue-specific details, consistent with the issue terms, with no covenants prejudicial to holders.',
+        'Periodic reports from the issuer within seven days of the board meeting or 45 days of the quarter end, whichever is earlier; reports on use of funds; progress reports from the lead bank.',
+        'Communicate defaults in interest or redemption and actions taken; remedy breaches and inform holders at once.',
+        'Nominee director on the issuer’s board after two consecutive interest defaults, or default in creating security or in redemption.',
+        'Ensure: security created as agreed, debenture redemption reserve and recovery expense fund; assets of issuer and guarantors sufficient and unencumbered; debentures credited to demat accounts; interest and redemption paid; conversion or redemption per terms.',
+        'Enforce security, take possession of trust property, convene holders’ meetings, inspect issuer’s books and the trust property, report breaches to IFSCA immediately.',
+        'Independent due diligence before creating a charge: security unencumbered, or consent of existing charge-holders.',
+        'No relinquishment until the issuer appoints a successor trustee.'
+      ] },
+      { type: 'example', text: 'An IFSC-listed bond issuer misses its interest payment in March and again in June. After the second consecutive default, the trustee informs bondholders and IFSCA and appoints a nominee director on the issuer’s board, and it may enforce the security for the bondholders.' }
+    ]
+  },
+  {
+    id: 'ifsca-10-t10', title: 'Distributors and ESG ratings and data products providers',
+    key: 'A distributor may sell products of regulated entities from India, the IFSC or listed comparable jurisdictions to any client in the IFSC or abroad, and products of any issuer to sophisticated investors; into India it may sell regulated products from the IFSC or listed jurisdictions to anyone and others only to sophisticated investors; an ERDPP does only ESG ratings and data (other services need approval), follows the IOSCO-based code on a comply-or-explain basis, publishes methodology and all ratings, and segregates ESG work.',
+    body: [
+      { type: 'list', items: [
+        'Distribution to any client in the IFSC or abroad: products of regulated financial entities from India, the IFSC or jurisdictions in G.S.R. 882(E) of 28 November 2019 (or others IFSCA specifies).',
+        'To sophisticated investors in the IFSC or abroad: products of any issuer or provider from India, the IFSC or anywhere.',
+        'To any client in India: products of regulated entities from the IFSC or the listed jurisdictions.',
+        'To sophisticated investors in India: products of any issuer from the IFSC or abroad.',
+        'For retail distribution, the product must be authorised or approved for all investors by its home regulator. A “regulated financial entity” is an issuer or provider licensed for asset or fund management, investment advice, portfolio management or similar activity.',
+        'Comply with the laws of the issuer’s, provider’s and client’s jurisdictions.'
+      ] },
+      { type: 'list', items: [
+        'ERDPP scope: ESG ratings and ESG data products in an IFSC or abroad; no other service without prior approval.',
+        'Code of conduct, on a comply-or-explain basis disclosed on its website: good governance; quality through written policies; independence and management of conflicts; transparency of methodologies and processes; confidentiality of non-public information; efficient engagement with rated entities and responses to issues they flag.',
+        'Rating criteria and methodology on its website; all ESG ratings disclosed on its website; ESG activities segregated from others.'
+      ] },
+      { type: 'p', text: 'G.S.R. 882(E) notifies the jurisdictions whose investors and funds may use certain IFSC and Indian routes (broadly FATF member, IOSCO MMoU-signatory jurisdictions). The ERDPP code follows IOSCO’s November 2021 recommendations on ESG ratings and data products providers.' }
+    ]
+  },
+  {
+    id: 'ifsca-10-t11', title: 'Investment advisers',
+    key: 'An investment adviser acts as a fiduciary: it discloses its business, disciplinary history, holdings, conflicts and product features, takes pay only from the client, keeps advice at arm’s length from distribution through a separate department and client-level segregation, profiles risk and gives only suitable advice, does not trade against its advice for 15 days (unless it gives clients a revised view 24 hours ahead) or deal as principal with clients, and may offer optional implementation services with disclosed fees.',
+    body: [
+      { type: 'list', items: [
+        'Before engagement: disclose business, disciplinary history, terms, affiliations with intermediaries and other material information.',
+        'To clients: its holdings in recommended products; conflicts from links with issuers; material features and track record; warnings and disclaimers.',
+        'Fiduciary duty; conflicts disclosed as they arise.',
+        'No consideration from anyone other than the client for the products advised on.',
+        'Arm’s length from other activities; advice and distribution kept apart through a separately identifiable department with separate staff and client-level segregation.',
+        'No own-account trade contrary to advice for 15 days after it, unless the situation has changed and the revised assessment is sent to clients at least 24 hours before trading.',
+        'No knowingly selling securities to or buying them from a client on its own account.',
+        'Risk profiling: collect information, assess willingness and ability to take risk, tell the client the profile, update periodically; recommend only suitable investments consistent with objectives and finances.',
+        'Implementation services allowed with disclosed conflicts and fees under an agreement; clients need not use them.'
+      ] },
+      { type: 'example', text: 'An adviser recommends clients sell an IFSC-listed bond fund on 1 March. It cannot buy that fund for its own book until 16 March. If news on 5 March changes its view, it must send clients the revised assessment and wait at least 24 hours before buying.' }
+    ]
+  },
+  {
+    id: 'ifsca-10-t12', title: 'Investment bankers and research entities',
+    key: 'An investment banker signs an issue agreement, demarcates duties among lead bankers, only markets issues of its promoter or associate, never trades on UPSI, reports its own acquisitions of a client issuer’s securities within 15 days, and may underwrite up to twenty times its net worth; a research entity keeps research independent and conflicts managed, controls analysts’ personal trading and pay, promises no favourable coverage, and discloses financial interests, holdings of 1% or more and business links in the past twelve months.',
+    body: [
+      { type: 'list', items: [
+        'Investment banker (reg 35): agreement with the issuer on roles; clear division of responsibilities among lead bankers; if a promoter or associate of the issuer or offeror, only marketing; no dealing on UPSI by it, its officers, directors, partners, managers, associates or relatives; particulars of any acquisition of the issuer’s securities to IFSCA within 15 days.',
+        'Underwriting: agreement on amount, commission, duties and timelines; total underwriting obligations never above twenty times net worth.'
+      ] },
+      { type: 'list', items: [
+        'Research entity (reg 36): written policies on employee dealing to manage conflicts, keep research objective and prevent manipulation, proportionate to the business; independence from other businesses and robust barriers with group entities.',
+        'Personal trading of analysts and their associates monitored, recorded and approved where needed; no trading against outstanding recommendations except with prior written approval for each trade in special circumstances.',
+        'Analysts’ pay structured to avoid bias; no promise of favourable coverage for business or compensation.',
+        'Disclose in each report: material financial interest in the subject company; beneficial ownership of 1% or more by the entity, analyst, associates or relatives; material business relationship in the past twelve months; other material conflicts.',
+        'Facts from reliable sources with documentary basis; defined recommendation terms used consistently; rating systems explained with time horizon and benchmarks.'
+      ] },
+      { type: 'example', text: 'An investment banker with liquid net worth of USD 2 million may carry total underwriting obligations of up to USD 40 million across all issues. To underwrite a further USD 15 million when it already has USD 30 million outstanding, it needs net worth of at least USD 2.25 million.' }
+    ]
+  }
+];
+LEARN.ifsca['ifsca-10'].cases = {};
