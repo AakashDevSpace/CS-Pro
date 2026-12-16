@@ -42,6 +42,7 @@
     marker: 'M14.5 4.5l5 5L11 18H6v-5l8.5-8.5ZM4 21h16', quote: 'M7 7h4v4c0 3-1.5 5-4 6M14 7h4v4c0 3-1.5 5-4 6',
     grid: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z', sidebar: 'M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm4 0v16',
     bulb: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z',
+    scales: 'M12 4v16M8 20h8M5 7h14M12 4a1 1 0 1 0 0 .01M5 7l-3 6.5a3 3 0 0 0 6 0L5 7Zm14 0-3 6.5a3 3 0 0 0 6 0L19 7Z',
     shuffle: 'M4 7h3.5c2 0 3.2 1 4.5 3l1 1.5c1.3 2 2.5 3 4.5 3H20M17 4l3 3-3 3M4 17h3.5c1.2 0 2.1-.4 2.9-1.1M14.5 8.1c.8-.7 1.7-1.1 2.9-1.1M17 14l3 3-3 3'
   };
   const icon = (n, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${P[n]}"/></svg>`;
@@ -60,9 +61,8 @@
     return `<div class="hearts-box">
       <div class="hearts" role="img" aria-label="${h.left} of ${R.HEARTS} hearts left this month">
         <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${GRAD('hg', ['#4c1d95', '#7c3aed', '#c4b5fd', '#e9a8f5', '#4c1d95'])}${GRAD('hr', ['#7f1d1d', '#dc2626', '#fca5a5', '#fb7185', '#7f1d1d'])}</defs></svg>${hs}</div>
-      <span class="hearts-note"><span class="hn-i" title="Lost to half days and to weeks without a Performance Day">${h.lostPurple} <span class="bub half"></span> purple lost</span>
-        <span class="hn-i" title="Lost to blank days; 3 red deletes all progress">${h.red} of ${R.RED_MAX} <span class="bub blank"></span> red</span>
-        <span class="hn-i" title="Performance Days needed this month">${h.required} Performance Days due</span></span>
+      <span class="hearts-note"><span class="hn-i" title="Purple hearts lost this month to half days and to weeks without a Performance Day">${Math.min(h.lostPurple, R.HEARTS)} of ${R.HEARTS} <span class="bub half"></span></span><span class="hn-sep">·</span>
+        <span class="hn-i" title="Red hearts lost this month to blank days; 3 red deletes all progress">${Math.min(h.red, R.RED_MAX)} of ${R.RED_MAX} <span class="bub"></span></span></span>
       ${warn ? `<span class="heart-warn" role="alert">${warn}</span>` : ''}</div>`;
   }
   const bub = (on, label, cls = '') => `<span class="bub ${on ? 'filled' : ''} ${cls}" title="${label}"></span>`;
@@ -101,7 +101,7 @@
     $('#tabbar').innerHTML = tabbar();
     const isToday = !VIEWS[view] || view === 'today';
     $('#head').innerHTML = isToday ? todayHead() : '';
-    $('#skywrap').hidden = !isToday;
+    $('#skywrap').hidden = !(view === 'study' && !arg);   // the sky lives on Study (Akash, 16 Dec 2026)
     const m = $('#main');
     App.exam = false;
     m.innerHTML = (VIEWS[view] || VIEWS.today)(arg);
@@ -189,64 +189,66 @@
   /* ================= TODAY ================= */
   VIEWS.today = function () {
     const t = today(), mins = R.minutesOn(t), target = R.timerTarget(t), d = S.days[t] || {};
-    const perf = R.markedPerformance(t), next = R.upNext(), st = R.streak();
+    const perf = R.markedPerformance(t), st = R.streak();
     const acc = S.attempts.length ? Math.round(S.attempts.filter(a => a.ok).length / S.attempts.length * 100) : null;
     const lv = R.level(), lo = 80 * (lv - 1) ** 2, hi = 80 * lv ** 2;
-    const sess = R.sessionsOn(t), nextCh = next && R.chapter(next), rc = reviewN(), both = R.bubbles(t) === 2;
-    const qd = Math.min(d.mcq || 0, R.DAILY_Q);
+    const sess = R.sessionsOn(t), rc = reviewN(), both = R.bubbles(t) === 2, miss = todaysMisses();
     return `
     <section class="stats4">
       <div class="stat card"><span class="stat-ic orange">${icon('flame')}</span><b>${st}<small> ${st === 1 ? 'day' : 'days'}</small></b><span>Streak</span></div>
-      <div class="stat card"><span class="stat-ic blue">${icon('clock')}</span><b data-live="mins">${hm(mins)}</b><span>of ${hm(target)} today${extrasLine(t)}</span></div>
-      <div class="stat card"><span class="stat-ic green">${icon('target')}</span><b>${acc == null ? '–' : acc + '<small>%</small>'}</b><span>Practice accuracy</span></div>
+      <div class="stat card"><span class="stat-ic blue">${icon('clock')}</span><b data-live="mins">${hm(mins)}</b><span>Studied today${extrasLine(t)}</span></div>
+      <div class="stat card"><span class="stat-ic green">${icon('target')}</span><b>${acc == null ? '–' : acc + '<small>%</small>'}</b><span>Accuracy</span></div>
       <div class="stat card"><span class="stat-ic pink">${icon('star')}</span><b>Level ${lv}</b><span class="xpbar" title="${fmt(S.xp - lo)} of ${fmt(hi - lo)} XP to the next level"><i style="width:${(S.xp - lo) / (hi - lo) * 100}%"></i></span></div>
     </section>
 
     <section class="quick">
       ${timerCard()}
-      <button class="qcard card" data-go="practice"><span class="qc-ic purple">${icon('bolt')}</span><b>Practice</b><span>${qd ? `${qd} of ${R.DAILY_Q} questions today.` : `Fifty questions fill half of bubble 2.`}</span><span class="qc-go">Start a set ${icon('arrow')}</span></button>
-      <button class="qcard card" data-go="review"><span class="qc-ic red">${icon('review')}</span><b>Review</b><span>${rc ? `${rc} waiting to be answered right.` : 'Empty for now. Missed questions land here.'}</span><span class="qc-go">Open Review ${icon('arrow')}</span></button>
+      ${window.Learn ? Learn.todCard() : ''}
+      <button class="qcard card" data-go="review"><span class="qc-ic red">${icon('review')}</span><b>Review</b><span>${rc ? `${rc} ${rc === 1 ? 'question' : 'questions'} waiting to be answered right.` : 'Empty for now. Missed questions land here.'}</span><span class="qc-go">Open Review ${icon('arrow')}</span></button>
     </section>
 
-    <section class="card ${both ? 'sheet-done' : ''}">
+    <section class="card sheet ${both ? 'sheet-done' : ''}">
       <h2>Today’s sheet</h2>
-      <div class="omr-row">${bub(R.bubble1(t), 'Study target', 'pop')}<div><b>Study ${hm(R.baseTarget(t))}${perf ? ` · Performance target ${hm(target)}` : ''}</b><span class="muted"><span data-live="mins">${hm(mins)}</span> logged · <span data-live="left">${mins >= target ? 'Target met' : hm(target - mins)}</span> left</span></div>
+      <div class="omr-row">${bub(R.bubble1(t), 'Study target', 'pop')}<div><b>Study ${hm(R.baseTarget(t))}${perf ? ` · Performance target ${hm(target)}` : ''}</b><span class="muted">Today: <span data-live="mins">${hm(mins)}</span> logged, <span data-live="left">${mins >= target ? 'Target met' : hm(target - mins)}</span> left.</span></div>
         <div class="task-act">${targetControls(t)}</div></div>
-      <div class="omr-row">${bub(R.bubble2(t), '50 questions + Review', 'pop')}<div><b>Answer ${R.DAILY_Q} questions, then clear today’s misses</b><span class="muted">${d.mcq || 0} of ${R.DAILY_Q} answered${todaysMisses() ? ` · ${todaysMisses()} of today’s misses still in Review` : ''} · either order</span></div>
-        <div class="task-act">${todaysMisses() ? `<button class="btn small ghost" data-go="review">Clear misses</button>` : ''}<button class="btn small" data-go="practice">Practice</button></div></div>
+      <div class="omr-row">${bub(R.bubble2(t), '50 questions + Review', 'pop')}<div><b>Answer ${R.DAILY_Q} questions and clear today’s misses</b><span class="muted">Today: ${d.mcq || 0} of ${R.DAILY_Q} questions${miss ? `, ${miss} ${miss === 1 ? 'miss' : 'misses'} still in Review` : ''}. Either order.</span></div>
+        <div class="task-act">${miss ? `<button class="btn small ghost" data-go="review">Clear misses</button>` : ''}<button class="btn small" data-go="practice">Start a practice set</button></div></div>
     </section>
 
     <section class="two">
-      ${window.Learn ? Learn.todCard() : ''}
-      ${window.Ach ? Ach.nearestCard() : ''}
-    </section>
-
-    <section class="card">
-      <div class="sheet-h"><h2>Today’s sessions</h2>${sess.length ? `<span class="muted small">${sess.length} ${sess.length === 1 ? 'session' : 'sessions'} · tap an end time to edit it</span>` : ''}</div>
-      ${sess.length ? `<ul class="sessions">${sess.map(s => `<li>
-          <span class="s-time">${tm(s.start)} – <button class="link" data-act="edit-end" data-id="${s.id}">${tm(s.end)}</button></span>
-          <span class="s-ch">${esc(chTitle(s.chapterId))}</span>
-          <span class="tag ${s.kind}">${s.kind}</span><span class="s-min">${hm((s.end - s.start) / 60000)}</span><span class="s-prod">${s.productivity}/10</span></li>`).join('')}</ul>`
-        : '<p class="muted">No sessions yet today. Sessions under 20 minutes are not kept.</p>'}
+      ${streakCard()}
+      <section class="card recent">
+        <h2>Today’s sessions</h2>
+        ${sess.length ? `<ul class="rs">${sess.map(s => `<li>
+            <div><b>${esc(chTitle(s.chapterId))}</b><span class="muted">${tm(s.start)} – <button class="link" data-act="edit-end" data-id="${s.id}" title="Edit end time">${tm(s.end)}</button> · ${s.kind[0].toUpperCase() + s.kind.slice(1)} · ${s.productivity}/10</span></div>
+            <b class="rs-v">${hm((s.end - s.start) / 60000)}</b></li>`).join('')}</ul>`
+          : '<p class="muted">No sessions yet today. Sessions under 20 minutes are not kept.</p>'}
+        <button class="btn small ghost" data-go="study">Open Study</button>
+      </section>
     </section>`;
   };
-  // the study timer (Today and Study): countdown ring + Up next / running session
+  // the streak: the last 14 days as OMR bubbles (full, half, blank)
+  function streakCard() {
+    const t = today(), st = R.streak();
+    const days = [...Array(14)].map((_, i) => Store.addDays(t, i - 13));
+    return `<section class="card streak"><h2>Streak</h2>
+      <div class="sk-n"><b data-count="${st}">${st}</b><span>${st === 1 ? 'day' : 'days'} in a row</span></div>
+      <div class="sk-row">${days.map(ds => { const b = R.bubbles(ds);
+        return `<span class="sk-d ${ds === t ? 'today' : ''}"><span class="bub ${b === 2 ? 'filled' : b === 1 ? 'half' : ''}" title="${longDate(ds)}"></span><small>${'SMTWTFS'[Store.weekday(ds)]}</small></span>`; }).join('')}</div>
+      <p class="muted small">A filled bubble is a full day, a half-filled one a half day. Both keep the streak; a blank day breaks it.</p></section>`;
+  }
+  // Today's quick timer: a compact dark card (the full timer is on Study)
   function timerCard() {
-    const t = today(), mins = R.minutesOn(t), target = R.timerTarget(t), next = R.upNext(), nextCh = next && R.chapter(next);
+    const t = today(), mins = R.minutesOn(t), target = R.timerTarget(t), next = R.upNext(), nextCh = next && R.chapter(next), run = S.running;
     return `
       <div class="qcard card primary">
-        <div class="ring-wrap">
-          <svg viewBox="0 0 200 200" class="ring"><circle cx="100" cy="100" r="92" class="ring-bg"/><circle id="ring-fg" cx="100" cy="100" r="92" class="ring-fg" style="stroke-dasharray:${RING_C};stroke-dashoffset:${ringOffset()}"/></svg>
-          <div class="ring-in">${S.running ? `<b data-live="elapsed">${clock(Timer.elapsed())}</b><span>this session</span>` : `<b data-live="left">${mins >= target ? 'Target met' : hm(target - mins)}</b><span>to go</span>`}</div>
-        </div>
-        <div class="qc-body">
-          <span class="qc-label">${S.running ? 'Studying now' : 'Up next'}</span>
-          <b>${esc(S.running ? chTitle(S.running.chapterId) : nextCh ? `Ch ${nextCh.ch.n} · ${nextCh.ch.title}` : 'Every chapter is done')}</b>
-          <span class="muted">${nextCh && !S.running ? esc(nextCh.course.name) + ' · ' + (R.kindFor(next) === 'revision' ? 'Revision' : 'Study') : S.running ? `Started ${tm(S.running.start)}` : ''}</span>
-          <div class="qc-actions">${S.running
-            ? `<button class="btn" data-act="stop">${icon('stop')}Stop session</button>`
-            : `<button class="btn" data-act="start" data-ch="${next || ''}">${icon('play')}Start</button><button class="btn ghost" data-act="start" data-ch="">Start, pick chapter later</button>`}</div>
-        </div>
+        <span class="qc-ic blue">${icon(run ? 'clock' : 'play')}</span>
+        <b>${esc(run ? chTitle(run.chapterId) : nextCh ? `Ch ${nextCh.ch.n} · ${nextCh.ch.title}` : 'Every chapter is done')}</b>
+        <span class="muted">${run ? `<b class="qc-clock" data-live="elapsed">${clock(Timer.elapsed())}</b> this session · started ${tm(run.start)}`
+          : `${nextCh ? esc(nextCh.course.short) + ' · ' + (R.kindFor(next) === 'revision' ? 'Revision' : 'Study') + ' · ' : ''}<span data-live="left">${mins >= target ? 'Target met' : hm(target - mins)}</span>${mins >= target ? '' : ' to go'}`}</span>
+        <span class="qc-acts">${run
+          ? `<button class="qc-go" data-act="stop">Stop session ${icon('arrow')}</button>`
+          : `<button class="qc-go" data-act="start" data-ch="${next || ''}">Start now ${icon('arrow')}</button><button class="qc-later" data-act="start" data-ch="">Pick chapter later</button>`}</span>
       </div>`;
   }
   const todaysMisses = () => ((S.days[today()] || {}).mcqIds || []).filter(id => S.review[id]).length;
@@ -408,7 +410,7 @@
         ${row('Text size', 'Topics, key points, questions and options.', seg('settings.size', s.size || 'm', [['s', 'Small'], ['m', 'Default'], ['l', 'Large']]))}
         ${row('Motion', 'Entrances, page fades, count-ups and the hearts’ shimmer.', seg('settings.motion', s.motion || 'on', [['on', 'On'], ['off', 'Off']]))}
       </section>
-      <section class="card"><h2>Sky panel</h2><p class="muted">The live sky on Today. The scene itself stays as you built it.</p>
+      <section class="card"><h2>Sky panel</h2><p class="muted">The live sky at the top of Study. The scene itself stays as you built it.</p>
         ${row('Atmosphere', '', seg('settings.sky.atmosphere', sk.atmosphere, [['golden', 'Golden'], ['pastel', 'Pastel'], ['crisp', 'Crisp'], ['midnight', 'Midnight']], 1))}
         ${row('Season', 'Follow the month uses the Indian year: winter Dec–Feb, spring March, summer Apr–Sep, autumn Oct–Nov.', seg('settings.sky.season', sk.season, [['auto', 'Follow the month'], ['spring', 'Spring'], ['summer', 'Summer'], ['autumn', 'Autumn'], ['winter', 'Winter']]))}
         ${row('Weather', '', seg('settings.sky.weather', sk.weather, [['clear', 'Clear'], ['rain', 'Rain'], ['snow', 'Snow']]))}
@@ -418,6 +420,7 @@
         ${row('Sundays are Performance Days', 'Every Sunday counts toward 10 hours. Any single Sunday can still be made a normal day before its first session.', seg('settings.sundayPerformance', String(s.sundayPerformance), [['true', 'On'], ['false', 'Off']]))}
       </section>
       <section class="card"><h2>Learn and Practice</h2>
+        ${row('Topic of the day', 'Where the daily topic is picked from: any subject, one subject, or chapters you haven’t finished.', `<div class="row" style="gap:10px;flex-wrap:wrap;justify-content:flex-end">${seg('settings.learn.tod', lp.tod || 'random', [['random', 'Random'], ['subject', 'Subject'], ['pending', 'Pending chapters']])}${(lp.tod || 'random') === 'subject' ? `<select data-act-change="todCourse" aria-label="Subject for the topic of the day">${SYLLABUS.courses.filter(c => c.id !== 'ifsca').map(c => `<option value="${c.id}" ${(lp.todCourse || 'compliance') === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>` : ''}</div>`)}
         ${row('Highlights in topics', 'Marks the sentences closest to the key point, plus time limits and amounts. Tap one to remove it.', seg('settings.learn.hl', String(lp.hl !== false), [['true', 'On'], ['false', 'Off']]))}
         ${row('Show answers', 'After each question, or all together at the end of a set.', seg('settings.practice.feedback', s.practice.feedback, [['each', 'After each'], ['end', 'At the end']]))}
       </section>

@@ -194,16 +194,21 @@
   }
   function todInner(full) {
     const t = topicOfDay(), p = prefs();
-    const filters = full ? `<div class="tod-row"><div class="seg">${[['random', 'Random'], ['subject', 'Subject'], ['pending', 'Pending chapters']].map(([k, l]) =>
-        `<button class="${p.tod === k ? 'on' : ''}" data-act="tod" data-k="${k}">${l}</button>`).join('')}</div>
-        ${p.tod === 'subject' ? `<select data-act-change="todCourse">${SYLLABUS.courses.filter(c => !ON_HOLD.includes(c.id)).map(c => `<option value="${c.id}" ${p.todCourse === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>` : ''}</div>` : '';
+    const filters = '';   // Random / Subject / Pending chapters live in Settings → Learn and Practice (16 Dec 2026)
     if (!t) return `<span class="qc-label">Topic of the day</span><b>No topics here yet</b><span class="muted">${p.tod === 'subject' ? 'This subject’s topics haven’t been written yet.' : 'Topics arrive as each chapter is written.'}</span>${filters}`;
     const m = chapterMeta(chOfTopic(t.id));
     return `<span class="qc-label">Topic of the day${isRead(t.id) ? ' · read' : ''}</span><b>${esc(t.title)}</b>
       <span class="tod-key">${escR(t.key)}</span><span class="muted small">${esc(m.course.short)} · Ch ${m.ch.n} · ${esc(m.ch.title)}</span>
       ${filters}<button class="btn small" data-act="peek" data-tid="${t.id}">Read the topic ${icon('arrow')}</button>`;
   }
-  const todCard = () => `<div class="card tod">${todInner(false)}</div>`;
+  // Today's card, in the quick-card style
+  function todCard() {
+    const t = topicOfDay();
+    if (!t) return `<div class="qcard card"><span class="qc-ic purple">${icon('learn')}</span><b>Topic of the day</b><span>Topics arrive as each chapter is written.</span></div>`;
+    const m = chapterMeta(chOfTopic(t.id));
+    return `<button class="qcard card tod-q" data-act="peek" data-tid="${t.id}"><span class="qc-ic purple">${icon('learn')}</span><b>Topic of the day</b>
+      <span class="tod-key">${esc(t.title)}</span><span class="muted small">${esc(m.course.short)} · Ch ${m.ch.n}${isRead(t.id) ? ' · read' : ''}</span><span class="qc-go">Read the topic ${icon('arrow')}</span></button>`;
+  }
 
   /* ================= VIEWS ================= */
   App.VIEWS.learn = function (a) {
@@ -218,15 +223,11 @@
 
   function homeView() {
     const total = allTopics().length, read = allTopics().filter(t => isRead(t.id)).length;
-    return `<header class="page-head"><h1>Learn</h1><p class="sub">Key point first, full explanation on tap. ${total ? `${read} of ${total} topics read.` : ''}</p></header>
+    return `<header class="page-head"><h1>Learn</h1>${total ? `<p class="sub">${read} of ${total} topics read.</p>` : ''}</header>
       <section class="card tod">${todInner(true)}</section>
-      <section class="courses">${SYLLABUS.courses.map(c => {
-        if (ON_HOLD.includes(c.id)) return `<div class="card course locked"><span class="c-short">${c.short}</span><b>${esc(c.name)}</b><span class="muted">On hold</span></div>`;
+      <section class="st-classes learn-classes">${SYLLABUS.courses.map(c => {
         const ts = c.chapters.reduce((a, ch) => a + topicsOf(ch.id).length, 0), rd = c.chapters.reduce((a, ch) => a + readIn(ch.id), 0);
-        const ready = c.chapters.filter(ch => topicsOf(ch.id).length).length;
-        return `<button class="card course" data-go="learn" data-arg="${c.id}"><span class="c-short">${c.short}</span><b>${esc(c.name)}</b>
-          <span class="muted">${ts ? `${rd} of ${ts} topics read · ${ready} of ${c.chapters.length} chapters written` : 'Chapters not written yet'}</span>
-          <span class="bar"><i style="width:${ts ? rd / ts * 100 : 0}%"></i></span></button>`;
+        return Study.card(c, { go: 'learn', arg: c.id, stats: ts ? `<span><em>${rd}</em> of ${ts} topics read</span>` : '<span>Chapters not written yet</span>' });
       }).join('')}</section>`;
   }
 
@@ -250,10 +251,11 @@
     return `<header class="page-head learn-head"><div><button class="link back" data-go="learn" data-arg="${m.course.id}">${icon('back')}${esc(m.course.short)}</button>
         <h1>Ch ${m.ch.n} · ${esc(m.ch.title)}</h1><p class="sub">${r} of ${ts.length} topics read${nCases ? ` · ${nCases} cases` : ''}</p>
         <span class="bar ch-bar"><i style="width:${r / ts.length * 100}%"></i></span></div>${timePill()}</header>
-      <ul class="topics">${ts.map((t, i) => `<li><button class="trow ${isRead(t.id) ? 'read' : ''}" data-act="peek" data-tid="${t.id}">
-          <span class="t-n">${i + 1}</span><span class="t-body"><b>${esc(t.title)}</b><span class="t-key">${escR(t.key)}</span></span>
-          <span class="t-check">${isRead(t.id) ? icon('check') : ''}</span></button></li>`).join('')}
-        ${nCases ? `<li><button class="trow cases-row" data-go="learn" data-arg="cases:${chId}"><span class="t-n">§</span><span class="t-body"><b>Cases</b>
+      <ul class="topics">${ts.map((t, i) => `<li class="t-li"><button class="trow ${isRead(t.id) ? 'read' : ''}" data-act="peek" data-tid="${t.id}">
+          <span class="t-n">${i + 1}</span><span class="t-body"><b>${esc(t.title)}</b><span class="t-kw"><span class="t-key">${escR(t.key)}</span></span></span>
+          <span class="t-check">${isRead(t.id) ? icon('check') : ''}</span></button>
+          <button class="t-tog" data-act="t-key" aria-expanded="false" aria-label="Show the key point of ${esc(t.title)}" title="Key point">${icon('next')}</button></li>`).join('')}
+        ${nCases ? `<li><button class="trow cases-row" data-go="learn" data-arg="cases:${chId}"><span class="t-n">${icon('scales')}</span><span class="t-body"><b>Cases</b>
           <span class="t-key">Every case study and case law of this chapter in full.</span></span><span></span></button></li>` : ''}
         ${nRefs ? `<li><button class="trow refs-row" data-go="learn" data-arg="refs:${chId}"><span class="t-n">¶</span><span class="t-body"><b>Regulations, forms and notifications</b>
           <span class="t-key">${nRefs} from this chapter, gathered from its topics.</span></span><span></span></button></li>` : ''}</ul>`;
@@ -423,6 +425,7 @@
 
   App.ACT.unread = a => { delete S.topics[a.dataset.tid]; Store.save(); redraw(); };
   App.ACT.tod = a => { prefs().tod = a.dataset.k; Store.save(); App.render(); };
+  App.ACT['t-key'] = a => { const li = a.closest('li'), open = !li.classList.contains('open'); li.classList.toggle('open', open); a.setAttribute('aria-expanded', open); };
   document.addEventListener('change', e => {
     if (e.target.dataset.actChange === 'todCourse') { prefs().todCourse = e.target.value; Store.save(); App.render(); }
   });

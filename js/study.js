@@ -1,5 +1,5 @@
 /* study.js — the Study page (7 Dec 2026, after Akash's Notion Study Dashboard).
-   Order: Cover + quote · Classes · Week (with scheduler) · Study Timer | Sessions · Study Analytics · Study Performance.
+   Order: (live sky above, 16 Dec 2026) title + quote · Classes · Schedule (Week / Month, with scheduler) · Study Timer | Sessions · Study Analytics · Study Performance.
    Presentation only: rules live in rules.js, the timer in timing.js. Today's quick timer (app.js timerCard) is separate.
    The course page (Study → subject) is still app.js's. Stored here: S.plan (scheduler) and S.settings.study (cover, quote, picture). */
 (function () {
@@ -23,19 +23,15 @@
 
   App.VIEWS.study = function (arg) {
     if (arg) return oldStudy(arg);
-    return `<div class="st-page">${cover()}${classes()}${week()}${sec('focus', 'st-focus', studyTimer() + sessions())}${analytics()}${performance()}</div>`;
+    return `<div class="st-page">${titleBar()}${classes()}${week()}${sec('focus', 'st-focus', studyTimer() + sessions())}${analytics()}${performance()}</div>`;
   };
 
-  /* ---------- 1 · cover + quote ---------- */
+  /* ---------- 1 · title + quote (the live sky sits above the page; the cover card is gone, Akash 16 Dec 2026) ---------- */
   const DEFAULT_QUOTE = 'How Can We Fail When We’re Destined To Win!';
-  function cover() {
-    const c = conf(), p = R.pace();
-    const img = c.cover ? `<img src="${c.cover}" alt="" draggable="false" style="object-position:50% ${c.coverY == null ? 50 : c.coverY}%">` : '';
+  function titleBar() {
+    const c = conf();
     return `<header class="st-cover-wrap">
-      <div class="st-cover ${c.cover ? '' : 'empty'}" data-cover>${img}
-        <div class="st-cover-tools">${c.cover ? `<button data-act="st-repos">Reposition</button>` : ''}<label>${c.cover ? 'Change' : 'Add cover'}<input type="file" accept="image/*" data-pick="cover" hidden></label>${c.cover ? `<button data-act="st-rmimg" data-k="cover" aria-label="Remove cover">${icon('close')}</button>` : ''}</div>
-        <div class="st-repos-hint">Drag the picture to reposition · <button data-act="st-repos-done">Done</button></div></div>
-      <div class="st-title"><h1>Study</h1><p class="st-sub">${p.left} chapters left · ${p.days} days to 1 June 2027</p></div>
+      <div class="st-title"><h1>Study</h1></div>
       <div class="st-quote">${icon('quote')}<span contenteditable="plaintext-only" spellcheck="false" data-quote aria-label="Your quote. Click to edit">${esc(c.quote || DEFAULT_QUOTE)}</span></div>
     </header>`;
   }
@@ -53,47 +49,38 @@
   document.addEventListener('change', e => {
     const inp = e.target.closest('[data-pick]'); if (inp && inp.files[0]) {
       const k = inp.dataset.pick;
-      readImage(inp.files[0], k === 'cover' ? 2000 : 900, url => {
+      readImage(inp.files[0], 900, url => {
         if (k.startsWith('class:')) (conf().covers || (conf().covers = {}))[k.slice(6)] = url;
-        else { conf()[k] = url; if (k === 'cover') conf().coverY = 50; }
+        else conf()[k] = url;
         Store.save(); App.render();
       });
     }
     if (e.target.id === 'st-course') { document.getElementById('st-ch').innerHTML = chOpts(e.target.value); syncKind(); }
     if (e.target.id === 'st-ch') syncKind();
-    if (e.target.id === 'pl-course') document.getElementById('pl-ch').innerHTML = chOpts(e.target.value);
   });
   document.addEventListener('focusout', e => {
     if (!e.target.matches || !e.target.matches('[data-quote]')) return;
     const v = e.target.textContent.trim(); conf().quote = v || DEFAULT_QUOTE; if (!v) e.target.textContent = DEFAULT_QUOTE; Store.save();
   });
   document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-quote]')) { e.preventDefault(); e.target.blur(); } });
-  // reposition: drag the cover picture up or down
-  document.addEventListener('pointerdown', e => {
-    const cv = e.target.closest('.st-cover.repos'); if (!cv || e.target.closest('button,label')) return;
-    const img = cv.querySelector('img'), y0 = e.clientY, p0 = conf().coverY == null ? 50 : conf().coverY;
-    const ratio = img.naturalHeight / img.naturalWidth * cv.clientWidth - cv.clientHeight;   // px of picture hidden
-    cv.setPointerCapture(e.pointerId);
-    const mv = ev => { const p = Math.max(0, Math.min(100, p0 - (ev.clientY - y0) / Math.max(1, ratio) * 100)); conf().coverY = p; img.style.objectPosition = `50% ${p}%`; };
-    const up = () => { cv.removeEventListener('pointermove', mv); cv.removeEventListener('pointerup', up); Store.save(); };
-    cv.addEventListener('pointermove', mv); cv.addEventListener('pointerup', up);
-  });
-
-  /* ---------- 2 · classes ---------- */
+  /* ---------- 2 · classes: picture, subject name, one line of numbers (Akash, 16 Dec 2026). Learn uses the same card ---------- */
+  function classCard(c, o) {
+    const pic = (conf().covers || {})[c.id], hold = ON_HOLD.includes(c.id);
+    return `<div class="st-class-wrap" style="--hue:${hue(c.id)}"><button class="st-class ${hold ? 'hold' : ''} ${pic ? 'has-pic' : ''}" ${hold && !o.holdGo ? 'disabled' : `data-go="${o.go}" data-arg="${o.arg}"`} aria-label="${esc(c.name)}">
+        <span class="st-class-art">${pic ? `<img src="${pic}" alt="" loading="lazy">` : '<i></i><i></i><i></i>'}<span class="st-class-code">${esc(c.short)}</span></span>
+        <span class="st-class-body"><b>${esc(c.name)}</b>${hold ? '<span class="pill2 skip">On hold</span>' : `<span class="st-class-meta">${o.stats}</span>`}</span></button>
+      ${o.tools ? `<div class="st-class-tools"><label title="Change picture">${icon('marker')}<span>Picture</span><input type="file" accept="image/*" data-pick="class:${c.id}" hidden></label>${pic ? `<button data-act="st-rmcover" data-id="${c.id}" aria-label="Remove ${esc(c.short)} picture">${icon('close')}</button>` : ''}</div>` : ''}</div>`;
+  }
+  Study.card = classCard;
   function classes() {
     const card = c => {
-      const n = c.chapters.length, done = c.chapters.filter(ch => S.chapters[ch.id].done).length, hold = ON_HOLD.includes(c.id);
+      const n = c.chapters.length, done = c.chapters.filter(ch => S.chapters[ch.id].done).length;
       const ss = S.sessions.filter(x => x.chapterId && x.chapterId.startsWith(c.id + '-'));
-      const rev = ss.filter(x => x.kind === 'revision').length, test = ss.filter(x => x.kind === 'test').length, p = done / n;
-      const pic = (conf().covers || {})[c.id];
-      return `<div class="st-class-wrap" style="--hue:${hue(c.id)}"><button class="st-class ${hold ? 'hold' : ''} ${pic ? 'has-pic' : ''}" data-go="study" data-arg="${c.id}" aria-label="${esc(c.name)}">
-        <span class="st-class-art">${pic ? `<img src="${pic}" alt="" loading="lazy">` : '<i></i><i></i><i></i>'}<span class="st-class-code">${esc(c.short)}</span></span>
-        <span class="st-class-body"><b>${esc(c.name)}</b>
-          <span class="st-class-stats"><span><em>${done}<small>/${n}</small></em>Chapters</span><span><em>${rev}</em>Revision</span><span><em>${test}</em>Test</span></span>
-          ${hold ? '<span class="pill2 skip">On hold</span>' : `<span class="st-class-prog"><span><i style="width:${p * 100}%"></i></span><small>${Math.round(p * 1000) / 10}%</small></span>`}</span></button>
-        <div class="st-class-tools"><label title="Change cover">${icon('marker')}<span>Cover</span><input type="file" accept="image/*" data-pick="class:${c.id}" hidden></label>${pic ? `<button data-act="st-rmcover" data-id="${c.id}" aria-label="Remove ${esc(c.short)} cover">${icon('close')}</button>` : ''}</div></div>`;
+      const rev = ss.filter(x => x.kind === 'revision').length, test = ss.filter(x => x.kind === 'test').length;
+      return classCard(c, { go: 'study', arg: c.id, holdGo: true, tools: true,
+        stats: `<span>Chapters <em>${done}<small>/${n}</small></em></span><span>Revision <em>${rev}</em></span><span>Test <em>${test}</em></span>` });
     };
-    return sec('classes', '', `${head2('Classes', 'ICSI paper order')}<div class="st-classes">${SYLLABUS.courses.map(card).join('')}</div>`);
+    return sec('classes', '', `${head2('Classes')}<div class="st-classes">${SYLLABUS.courses.map(card).join('')}</div>`);
   }
 
   /* ---------- 3 · week + scheduler ---------- */
@@ -105,13 +92,16 @@
     if (st.done) return ['done', 'Completed'];
     return ds < today() ? ['miss', 'Not studied'] : ['plan', 'Planned'];
   }
-  function cardsOn(ds) {
+  function entriesOn(ds) {
     const out = new Map();
     plan().filter(p => p.day === ds).forEach(p => out.set(p.chapterId, p.id));
     R.sessionsOn(ds).forEach(x => { if (x.chapterId && !out.has(x.chapterId)) out.set(x.chapterId, null); });
     Object.entries(S.chapters).forEach(([id, c]) => { if (c.done && c.doneAt === ds && !out.has(id)) out.set(id, null); });
-    return [...out].map(([id, pid]) => {
-      const m = R.chapter(id); if (!m) return '';
+    return [...out].filter(([id]) => R.chapter(id));
+  }
+  function cardsOn(ds) {
+    return entriesOn(ds).map(([id, pid]) => {
+      const m = R.chapter(id);
       const [k, lab] = statusOn(id, ds), n = daysStudied(id), mins = R.sessionsOn(ds).filter(x => x.chapterId === id).reduce((a, x) => a + sessMins(x), 0);
       return `<button class="wk-card" style="--hue:${hue(m.course.id)}" data-act="st-card" data-ch="${id}" data-d="${ds}" data-pid="${pid || ''}" title="${esc(m.course.short + ' · Ch ' + m.ch.n + ' - ' + m.ch.title)}">
         <b>${icon(S.chapters[id].done ? 'check' : 'study')}<span>Chapter ${m.ch.n} - ${esc(m.ch.title)}</span></b>
@@ -120,26 +110,79 @@
         <span class="wk-meta">${mins ? hm(mins) + ' · ' : ''}${n} ${n === 1 ? 'day' : 'days'}</span></button>`;
     }).join('');
   }
+  // month view: each day carries compact chips, three at most, then "+ n more" (opens the week)
+  function chipsOn(ds) {
+    const es = entriesOn(ds), shown = es.slice(0, 3);
+    return shown.map(([id, pid]) => { const m = R.chapter(id), [k] = statusOn(id, ds);
+      return `<button class="mo-chip ${k}" style="--hue:${hue(m.course.id)}" data-act="st-card" data-ch="${id}" data-d="${ds}" data-pid="${pid || ''}" title="${esc(m.course.short + ' · Ch ' + m.ch.n + ' - ' + m.ch.title)}"><i></i><span>${esc(m.course.short)} · Ch ${m.ch.n}</span></button>`; }).join('')
+      + (es.length > 3 ? `<button class="mo-more" data-act="st-mo-week" data-d="${ds}">+ ${es.length - 3} more</button>` : '');
+  }
+  const schedMode = () => conf().sched === 'month' ? 'month' : 'week';
   function week() {
-    const t = today(), a = cal.anchor, sun = D(a, -weekday(a)), sat = D(sun, 6);
-    const title = sun.slice(0, 7) === sat.slice(0, 7) ? fmtD(sun, { month: 'long', year: 'numeric' }) : `${fmtD(sun, { month: 'short' })} – ${fmtD(sat, { month: 'short', year: 'numeric' })}`;
-    const cols = [...Array(7)].map((_, i) => {
-      const ds = D(sun, i), mins = R.minutesOn(ds);
-      return `<div class="wk-col ${i === 0 || i === 6 ? 'wkend' : ''} ${ds === t ? 'is-today' : ''} ${ds < t ? 'past' : ''}">
-        <div class="wk-top" data-dow="${fmtD(ds, { weekday: 'long' })}">${R.isPerformanceDay(ds) ? '<i class="wk-perf" title="Performance Day"></i>' : ''}${mins ? `<small>${hm(mins)}</small>` : ''}<span class="wk-dn">${+ds.slice(8)}</span></div>
-        <div class="wk-list">${cardsOn(ds)}</div>
-        <button class="wk-add" data-act="st-plan" data-d="${ds}" aria-label="Plan a chapter for ${fmtD(ds, { weekday: 'long', day: 'numeric', month: 'long' })}">+ Plan</button></div>`;
-    }).join('');
+    const t = today(), a = cal.anchor, mode = schedMode();
+    let title, body;
+    if (mode === 'month') {
+      const first = a.slice(0, 8) + '01', [yr, mo] = a.split('-').map(Number), dim = new Date(yr, mo, 0).getDate();
+      const start = D(first, -weekday(first)), n = Math.ceil((weekday(first) + dim) / 7) * 7;
+      title = fmtD(first, { month: 'long', year: 'numeric' });
+      body = `<div class="wk-grid mo-grid"><div class="wk-dow">${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(d => `<span>${d}</span>`).join('')}</div><div class="mo-cells">${[...Array(n)].map((_, i) => {
+        const ds = D(start, i), mins = R.minutesOn(ds), out = ds.slice(0, 7) !== a.slice(0, 7);
+        return `<div class="mo-cell ${out ? 'out' : ''} ${i % 7 === 0 || i % 7 === 6 ? 'wkend' : ''} ${ds === t ? 'is-today' : ''} ${ds < t ? 'past' : ''}">
+          <div class="wk-top">${R.isPerformanceDay(ds) ? '<i class="wk-perf" title="Performance Day"></i>' : ''}${mins ? `<small>${hm(mins)}</small>` : ''}<span class="wk-dn">${+ds.slice(8)}</span></div>
+          <div class="mo-list">${chipsOn(ds)}</div>
+          <button class="mo-add" data-act="st-plan" data-d="${ds}" aria-label="Plan a chapter for ${fmtD(ds, { weekday: 'long', day: 'numeric', month: 'long' })}">+</button></div>`;
+      }).join('')}</div></div>`;
+    } else {
+      const sun = D(a, -weekday(a)), sat = D(sun, 6);
+      title = sun.slice(0, 7) === sat.slice(0, 7) ? fmtD(sun, { month: 'long', year: 'numeric' }) : `${fmtD(sun, { month: 'short' })} – ${fmtD(sat, { month: 'short', year: 'numeric' })}`;
+      const cols = [...Array(7)].map((_, i) => {
+        const ds = D(sun, i), mins = R.minutesOn(ds);
+        return `<div class="wk-col ${i === 0 || i === 6 ? 'wkend' : ''} ${ds === t ? 'is-today' : ''} ${ds < t ? 'past' : ''}">
+          <div class="wk-top" data-dow="${fmtD(ds, { weekday: 'long' })}">${R.isPerformanceDay(ds) ? '<i class="wk-perf" title="Performance Day"></i>' : ''}${mins ? `<small>${hm(mins)}</small>` : ''}<span class="wk-dn">${+ds.slice(8)}</span></div>
+          <div class="wk-list">${cardsOn(ds)}</div>
+          <button class="wk-add" data-act="st-plan" data-d="${ds}" aria-label="Plan a chapter for ${fmtD(ds, { weekday: 'long', day: 'numeric', month: 'long' })}">+ Plan</button></div>`;
+      }).join('');
+      body = `<div class="wk-grid"><div class="wk-dow">${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(d => `<span>${d}</span>`).join('')}</div><div class="wk-cols">${cols}</div></div>`;
+    }
+    const unit = mode === 'month' ? 'month' : 'week';
     return sec('week', 'st-card st-week', `<div class="wk-bar"><h2 class="st-h2">Schedule</h2><span class="wk-month">${title}</span>
-        <div class="wk-nav"><button class="st-ib" data-act="st-wk" data-d="-1" aria-label="Previous week">${icon('back')}</button><button class="st-today" data-act="st-wk-today">Today</button><button class="st-ib" data-act="st-wk" data-d="1" aria-label="Next week">${icon('next')}</button></div></div>
-      <div class="wk-grid"><div class="wk-dow">${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(d => `<span>${d}</span>`).join('')}</div><div class="wk-cols">${cols}</div></div>`);
+        <div class="seg sm" data-seg="st-sched"><button class="${mode === 'week' ? 'on' : ''}" data-act="st-sched" data-v="week">Week</button><button class="${mode === 'month' ? 'on' : ''}" data-act="st-sched" data-v="month">Month</button></div>
+        <div class="wk-nav"><button class="st-ib" data-act="st-wk" data-d="-1" aria-label="Previous ${unit}">${icon('back')}</button><button class="st-today" data-act="st-wk-today">Today</button><button class="st-ib" data-act="st-wk" data-d="1" aria-label="Next ${unit}">${icon('next')}</button></div></div>
+      ${body}`);
   }
+  const pk = { course: null, ch: null, ds: null };
   function planModal(ds) {
-    const next = R.upNext(), m = next && R.chapter(next), cid = m ? m.course.id : SYLLABUS.courses[0].id;
-    modal(`<h2>Plan a chapter</h2><p class="muted">${fmtD(ds, { weekday: 'long', day: 'numeric', month: 'long' })}</p>
-      <div class="st-pick"><label><span>Subject</span><select id="pl-course">${courseOpts(cid)}</select></label><label><span>Chapter</span><select id="pl-ch">${chOpts(cid, next)}</select></label></div>
-      <div class="m-actions"><button class="btn ghost" data-act="m-close">Cancel</button><button class="btn" data-act="st-plan-add" data-d="${ds}">Add to schedule</button></div>`);
+    const next = R.upNext(), m = next && R.chapter(next);
+    pk.course = m ? m.course.id : SYLLABUS.courses[0].id; pk.ch = next || null; pk.ds = ds;
+    modal(`<div class="pk"><span class="st-eyebrow">Plan a chapter</span><h2>${fmtD(ds, { weekday: 'long', day: 'numeric', month: 'long' })}</h2>
+      <div class="pk-subj" role="tablist" aria-label="Subject">${pkSubjects()}</div>
+      <label class="pk-search">${icon('search')}<input id="pk-q" type="search" placeholder="Search chapters" autocomplete="off" spellcheck="false"></label>
+      <ul class="pk-list" id="pk-list" role="listbox" aria-label="Chapter">${pkList('')}</ul>
+      <div class="m-actions"><button class="btn ghost" data-act="m-close">Cancel</button><button class="btn" id="pk-add" data-act="st-plan-add" data-d="${ds}" ${pk.ch ? '' : 'disabled'}>Add to schedule</button></div></div>`);
+    requestAnimationFrame(() => { const on = document.querySelector('.pk-row.on'); if (on) on.scrollIntoView({ block: 'center' }); });
   }
+  const pkSubjects = () => SYLLABUS.courses.filter(c => !ON_HOLD.includes(c.id)).map(c => {
+    const done = c.chapters.filter(ch => S.chapters[ch.id].done).length;
+    return `<button class="pk-s ${c.id === pk.course ? 'on' : ''}" role="tab" aria-selected="${c.id === pk.course}" style="--hue:${hue(c.id)}" data-act="pk-s" data-id="${c.id}" title="${esc(c.name)}"><b>${esc(c.short)}</b><small>${done}/${c.chapters.length}</small></button>`;
+  }).join('');
+  function pkList(q) {
+    const c = SYLLABUS.courses.find(x => x.id === pk.course), next = R.upNext(), ql = q.trim().toLowerCase();
+    const rows = c.chapters.filter(ch => !ql || (`${ch.n} ${ch.title}`).toLowerCase().includes(ql)).map(ch => {
+      const done = S.chapters[ch.id].done, planned = plan().some(p => p.day === pk.ds && p.chapterId === ch.id), n = daysStudied(ch.id);
+      const note = planned ? 'Already on this day' : done ? 'Done · revision' : ch.id === next ? 'Up next' : n ? `Studied on ${n} ${n === 1 ? 'day' : 'days'}` : 'Not started';
+      return `<li><button class="pk-row ${ch.id === pk.ch ? 'on' : ''} ${done ? 'done' : ''}" role="option" aria-selected="${ch.id === pk.ch}" data-act="pk-ch" data-id="${ch.id}">
+        <span class="pk-n">${ch.n}</span><span class="pk-t"><b>${esc(ch.title)}</b><small class="${ch.id === next ? 'nx' : ''}">${note}</small></span><span class="pk-radio">${icon('check')}</span></button></li>`;
+    });
+    return rows.length ? rows.join('') : `<li class="pk-none">No chapter matches “${esc(q)}”.</li>`;
+  }
+  document.addEventListener('input', e => {
+    if (e.target.id !== 'pk-q') return;
+    const l = document.getElementById('pk-list'); if (l) l.innerHTML = pkList(e.target.value);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.target.id !== 'pk-q' || e.key !== 'Enter') return;
+    e.preventDefault(); const first = document.querySelector('.pk-row'); if (first) first.click();
+  });
   function cardModal(a) {
     const id = a.dataset.ch, ds = a.dataset.d, pid = a.dataset.pid, m = R.chapter(id), [, lab] = statusOn(id, ds), t = today();
     const ss = R.sessionsOn(ds).filter(x => x.chapterId === id);
@@ -268,7 +311,7 @@
     [45, 'silver', 'Silver', 'Solid grind! Keep up the momentum!'], [34, 'bronze', 'Bronze', 'Target met. Build on it.'], [0.01, 'start', 'Keep going', 'Every hour counts.']];
   const award = h => AWARDS.find(a => h >= a[0]);
   function performance() {
-    const t = today(), month = cal.anchor.slice(0, 7), [yr, mo] = month.split('-').map(Number), c = conf();
+    const t = today(), month = cal.anchor.slice(0, 7), [yr, mo] = month.split('-').map(Number), c = conf(), pm = c.pfMode === 'month' ? 'month' : 'week';
     const all = [...Array(new Date(yr, mo, 0).getDate())].map((_, i) => Store.dstr(new Date(yr, mo - 1, i + 1)));
     const suns = all.filter(d => weekday(d) === 0 && d <= t);
     const rows = suns.map((s, i) => {
@@ -280,36 +323,63 @@
         <td class="num" title="${hm(mins)}">${Math.round(mins)}<small> min</small></td>
         <td><span class="pf-bar eff"><span><i style="width:${Math.min(100, e * 100)}%"></i></span>${pct(e)}</span></td>
         <td title="${h.toFixed(1)} h of ${goal / 60} h"><span class="pf-bar score ${score >= 1 ? 'ok' : ''}"><span><i style="width:${Math.min(100, score * 100)}%"></i></span>${pct(score)}</span></td>
-        <td>${aw ? `<span class="pf-award row ${aw[1]}"><span><i></i><b>${aw[2]}</b>${cur ? '<em>so far</em>' : ''}</span><small>${aw[3]}</small></span>` : '<span class="muted">–</span>'}</td></tr>`;
+        <td>${aw ? `<span class="pf-award row ${aw[1]}" title="${aw[3]}"><span><i></i><b>${aw[2]}</b>${cur ? '<em>so far</em>' : ''}</span><small>${aw[3]}</small></span>` : '<span class="muted">–</span>'}</td></tr>`;
     }).join('');
-    const mMins = all.reduce((a, d) => a + R.minutesOn(d), 0), mGoal = all.reduce((a, d) => a + dayGoal(d), 0), mScore = mMins / mGoal;
+    // the summary: this week (the week of today, or the month's last week when looking back) or the whole month
+    const ref = all[all.length - 1] < t ? all[all.length - 1] : all[0] > t ? all[0] : t, wSun = D(ref, -weekday(ref)), wDays = [...Array(7)].map((_, k) => D(wSun, k));
+    const span = pm === 'week' ? wDays : all;
+    const sMins = span.reduce((a, d) => a + R.minutesOn(d), 0), sGoal = span.reduce((a, d) => a + dayGoal(d), 0), sScore = sMins / sGoal;
+    const sEff = pm === 'week' ? R.weekEffectiveness(wSun) : null, sAw = pm === 'week' ? award(sMins / 60) : null;
+    const sLab = pm === 'week' ? (wDays.includes(t) ? 'This week so far' : `Week of ${fmtD(wSun, { day: 'numeric', month: 'short' })}`) : `${fmtD(month + '-01', { month: 'long' })} so far`;
     const pic = c.perf ? `<img src="${c.perf}" alt="">` : `<span class="pf-ph">${icon('star')}<b>Add a picture</b><small>Something that keeps you going</small></span>`;
-    return sec('performance', 'st-perf', `${head2('Study Performance', `${fmtD(month + '-01', { month: 'long', year: 'numeric' })} · weekly score = hours ÷ 34 h week target`)}
+    return sec('performance', 'st-perf', `${head2('Study Performance', fmtD(month + '-01', { month: 'long', year: 'numeric' }))}
       <div class="pf-body"><div class="pf-pic ${c.perf ? '' : 'empty'}">${pic}<div class="pf-tools"><label>${c.perf ? 'Change' : 'Choose'}<input type="file" accept="image/*" data-pick="perf" hidden></label>${c.perf ? `<button data-act="st-rmimg" data-k="perf" aria-label="Remove picture">${icon('close')}</button>` : ''}</div></div>
         <div class="st-card pf-table">
-          <div class="pf-month"><div><span class="st-eyebrow">${fmtD(month + '-01', { month: 'long' })} so far</span><b>${pct(mScore)}</b></div>
-            <span class="pf-mbar"><i style="width:${Math.min(100, mScore * 100)}%" class="${mScore >= 1 ? 'ok' : ''}"></i></span>
-            <span class="st-cap"><b>${hm(mMins)}</b> of the month’s ${Math.round(mGoal / 60)} h target</span></div>
+          <div class="pf-sum">
+            <div class="pf-sum-n"><span class="st-eyebrow">${sLab}</span><b>${pct(sScore)}</b></div>
+            <div class="pf-sum-m"><span class="pf-mbar"><i style="width:${Math.min(100, sScore * 100)}%" class="${sScore >= 1 ? 'ok' : ''}"></i></span>
+              <div class="pf-facts"><span><b>${hm(sMins)}</b> studied</span><span><b>${Math.round(sGoal / 60)} h</b> ${pm === 'week' ? 'week' : 'month'} target</span><span><b>${sMins >= sGoal ? 'Met' : hm(sGoal - sMins)}</b> ${sMins >= sGoal ? 'target' : 'to go'}</span>${pm === 'week' ? `<span><b>${sEff == null || isNaN(sEff) ? '–' : pct(sEff)}</b> effectiveness</span>` : ''}${pm === 'week' && sAw ? `<span class="pf-award ${sAw[1]}"><i></i><b>${sAw[2]}</b></span>` : ''}</div></div>
+            <div class="seg sm" data-seg="st-pf"><button class="${pm === 'week' ? 'on' : ''}" data-act="st-pf" data-v="week">Week</button><button class="${pm === 'month' ? 'on' : ''}" data-act="st-pf" data-v="month">Month</button></div></div>
           ${rows ? `<div class="ss-wrap"><table class="ss pf"><thead><tr><th>Week No.</th><th>Timeline</th><th class="num">Week total</th><th>Effectiveness</th><th>Weekly score</th><th>Weekly award</th></tr></thead><tbody>${rows}</tbody></table></div>`
           : `<div class="st-empty">${icon('star')}<b>No weeks yet this month</b><span>Each week appears here from its Sunday.</span></div>`}</div></div>`);
   }
 
   /* ---------- actions ---------- */
   Object.assign(App.ACT = App.ACT || {}, {
-    'st-wk': a => { cal.anchor = D(cal.anchor, 7 * +a.dataset.d); App.render(); },
+    'st-wk': a => {
+      if (schedMode() === 'month') { const [y, m] = cal.anchor.split('-').map(Number), d = new Date(y, m - 1 + +a.dataset.d, 1); cal.anchor = Store.dstr(d); }
+      else cal.anchor = D(cal.anchor, 7 * +a.dataset.d);
+      App.render();
+    },
+    'st-sched': a => { conf().sched = a.dataset.v; Store.save(); App.render(); },
+    'st-mo-week': a => { conf().sched = 'week'; cal.anchor = a.dataset.d; Store.save(); App.render(); },
+    'st-pf': a => { conf().pfMode = a.dataset.v; Store.save(); App.render(); },
+    'pk-s': a => {
+      pk.course = a.dataset.id;
+      const c = SYLLABUS.courses.find(x => x.id === pk.course), next = R.upNext();
+      if (!pk.ch || !pk.ch.startsWith(pk.course + '-')) pk.ch = next && next.startsWith(pk.course + '-') ? next : (c.chapters.find(ch => !S.chapters[ch.id].done) || c.chapters[0]).id;
+      document.querySelectorAll('.pk-s').forEach(b => { const on = b.dataset.id === pk.course; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+      const q = document.getElementById('pk-q'), l = document.getElementById('pk-list');
+      if (q) q.value = '';
+      if (l) { l.innerHTML = pkList(''); l.classList.remove('swap'); void l.offsetWidth; l.classList.add('swap'); l.scrollTop = 0; const on = l.querySelector('.pk-row.on'); if (on) on.scrollIntoView({ block: 'nearest' }); }
+      document.getElementById('pk-add').disabled = !pk.ch;
+    },
+    'pk-ch': a => {
+      pk.ch = a.dataset.id;
+      document.querySelectorAll('.pk-row').forEach(b => { const on = b === a; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+      document.getElementById('pk-add').disabled = false;
+    },
     'st-wk-today': () => { cal.anchor = today(); App.render(); },
     'st-sess': a => { ui.sess = a.dataset.v; App.render(); },
     'st-start': () => { const ch = document.getElementById('st-ch'); Timer.start(ch ? ch.value : null); },
     'st-plan': a => planModal(a.dataset.d),
     'st-plan-add': a => {
-      const id = document.getElementById('pl-ch').value, ds = a.dataset.d;
+      const id = pk.ch, ds = a.dataset.d; if (!id) return;
       if (!plan().some(p => p.day === ds && p.chapterId === id)) plan().push({ id: Store.uid('p'), day: ds, chapterId: id });
       Store.save(); App.closeModal(); App.render(); toast('Added to the schedule');
     },
     'st-plan-rm': a => { S.plan = plan().filter(p => p.id !== a.dataset.pid); Store.save(); App.closeModal(); App.render(); },
     'st-card': a => cardModal(a),
-    'st-repos': () => { document.querySelector('[data-cover]').classList.add('repos'); },
-    'st-repos-done': () => { document.querySelector('[data-cover]').classList.remove('repos'); Store.save(); },
     'st-chart': a => { conf().chart = a.dataset.v; Store.save(); App.render(); },
     'st-rmcover': a => { delete (conf().covers || {})[a.dataset.id]; Store.save(); App.render(); },
     'st-rmimg': a => { delete conf()[a.dataset.k]; Store.save(); App.render(); }
