@@ -2803,3 +2803,1067 @@ LEARN.crvi['crvi-10'] = [
   }
 ];
 LEARN.crvi['crvi-10'].cases = {};
+
+/* ───────────── Chapter 11 · Cross Border Mergers ───────────── */
+LEARN.crvi['crvi-11'] = [
+  {
+    id: 'crvi-11-t01', title: 'What a cross-border merger is',
+    key: 'A cross-border merger is a merger, amalgamation or arrangement between an Indian company and a foreign company (any body corporate incorporated outside India); it is inbound if the resultant company — the one taking over the assets and liabilities — is Indian, and outbound if it is foreign; the country of the acquirer is the home country and that of the target the host country.',
+    body: [
+      { type: 'list', items: [
+        'The 1956 Act allowed only inbound mergers, because “transferee company” under s.394(4)(b) meant an Indian company.',
+        'Section 234 of the 2013 Act allows both directions; it came into force on 13 April 2017 with Rule 25A (the module elsewhere says December 2017).',
+        'The governing laws: Companies Act ss.230–234 and the CAA Rules, the FEMA (Cross Border Merger) Regulations, 2018, FEMA rules on foreign and overseas investment, the Competition Act, the SAST Regulations (listed companies), the Income-tax Act, stamp laws and the IBC.',
+        'Cross-border acquisitions (buying shares or assets) are far more common than legal mergers; most of this chapter’s rules apply only to mergers by scheme.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-11-t02', title: 'Why companies combine across borders',
+    key: 'Cross-border deals offer new markets and customers, product and geographic diversification, technology and brands, a way round entry barriers, consolidation, cheaper inputs and labour, and tax and foreign-exchange benefits; they carry risks of differing laws and accounting, complex tax even with treaties, political and currency risk, over-payment, and failure to integrate people and cultures.',
+    body: [
+      { type: 'list', items: [
+        'Diversification across products and countries spreads risk and builds a global presence.',
+        'Using an existing business in the new market is cheaper and faster than building capacity from scratch.',
+        'Each party gets access to the other’s intellectual property and distribution network.',
+        'Many cross-border deals destroy value through over-bidding and poor integration; due diligence on the host country’s regulatory and political landscape is as important as on the target.'
+      ] },
+      { type: 'casestudy', ref: 'cs-03', text: 'Tata Steel–Corus (2007): after a nine-round auction against Brazil’s CSN, Tata Steel won Corus at 608 pence a share, 34% above its first offer, becoming one of the world’s largest steelmakers; the high price and the 2008 downturn later forced large write-downs.' }
+    ]
+  },
+  {
+    id: 'crvi-11-t03', title: 'Section 234 and Rule 25A',
+    key: 'Chapter XV of the Act applies, with necessary changes, to mergers between Indian companies and companies of notified jurisdictions (s.234(1)); a foreign company may, with the RBI’s prior approval, merge into an Indian company or vice versa, and the consideration may be cash, depository receipts or both (s.234(2)); Rule 25A requires RBI approval first and then an NCLT petition under ss.230–232.',
+    body: [
+      { type: 'list', items: [
+        'Inbound (Rule 25A(1)): any foreign company may merge into an Indian company with RBI approval.',
+        'Outbound (Rule 25A(2)): the foreign transferee must be in an Annexure B jurisdiction, and its valuation must be by a valuer who is a member of a recognised professional body there, on internationally accepted principles, with a declaration to that effect attached to the RBI application.',
+        'Land-border countries (Rule 25A(4)): a declaration in Form CAA.16 is needed when applying under s.230 where the other party is incorporated in a country sharing a land border with India.',
+        'Reverse flips (Rule 25A(5), September 2024): a foreign holding company may merge into its Indian wholly owned subsidiary through the fast-track route of s.233, after RBI approval.',
+        'Rule 25A cannot be amended without consulting the RBI.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-11-t04', title: 'Annexure B jurisdictions',
+    key: 'An Indian company may merge outbound only into a company of a jurisdiction whose securities regulator signs the IOSCO multilateral MoU (Appendix A) or has a bilateral MoU with SEBI, or whose central bank is a member of the Bank for International Settlements, and which is not named by the FATF as a high-risk jurisdiction with strategic AML/CFT deficiencies or as not making sufficient progress on them.',
+    body: [
+      { type: 'list', items: [
+        'Most major financial centres — the US, UK, Singapore, the Netherlands, Mauritius, the UAE — qualify.',
+        'FATF lists change several times a year, so eligibility must be checked on the date of the RBI application and NCLT petition.',
+        'The test does not apply to inbound mergers.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-11-t05', title: 'FEMA Cross Border Merger Regulations: deemed RBI approval',
+    key: 'The FEMA (Cross Border Merger) Regulations, 2018, in force from 20 March 2018, provide that any transaction under a cross-border merger that complies with them is deemed to have the RBI’s prior approval under Rule 25A; the companies file a certificate of compliance from the managing or whole-time director and the company secretary (if any) with the NCLT application.',
+    body: [
+      { type: 'list', items: [
+        'Non-compliant transactions need specific RBI approval.',
+        'Any regulatory action for past FEMA contraventions must be completed before the merger.',
+        'Compensation to security holders is paid as the NCLT-sanctioned scheme provides, and reports are filed as the RBI prescribes.',
+        'The Regulations also cover arrangements and amalgamations, but, as the Sun Pharma case shows, whether they cover demergers is disputed.'
+      ] },
+      { type: 'draft', title: 'Certificate of compliance under regulation 9(2), FEMA (Cross Border Merger) Regulations, 2018', lines: [
+        '^CERTIFICATE',
+        'We, {{name}}, Managing Director, and {{name}}, Company Secretary, of {{indian company}} (CIN {{number}}), hereby certify that:',
+        '1. [[The proposed Scheme of Amalgamation of {{foreign company}}, a company incorporated in {{country}}, with {{indian company}} is an inbound merger within the meaning of regulation 2(v) of the Foreign Exchange Management (Cross Border Merger) Regulations, 2018]].',
+        '2. [[The securities to be issued by the Company to persons resident outside India under the Scheme comply with the entry routes, sectoral caps, pricing guidelines and reporting requirements under the Foreign Exchange Management (Non-debt Instruments) Rules, 2019]].',
+        '3. [[The overseas borrowings and guarantees of the transferor company that will become liabilities of the Company will conform to the external commercial borrowing norms within two years of the sanction of the Scheme, and no remittance for their repayment will be made from India during that period]].',
+        '4. [[Any asset or security outside India that the Company is not permitted to hold will be sold within two years of the sanction of the Scheme and the proceeds repatriated to India]].',
+        '5. No regulatory action for any contravention of the Foreign Exchange Management Act, 1999 by the companies is pending.',
+        '>{{name}}, Managing Director, DIN {{number}}',
+        '>{{name}}, Company Secretary, M. No. {{number}}',
+        'Place: {{place}}   Date: {{date}}'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-11-t06', title: 'Inbound mergers under FEMA',
+    key: 'In an inbound merger the Indian resultant company may issue or transfer securities to non-residents only within FDI entry routes, sectoral caps, pricing and reporting rules; the foreign company’s overseas offices become its branches; overseas borrowings and guarantees taken over must meet ECB or other foreign-borrowing norms within two years (with no repayment from India meanwhile and no end-use condition); overseas assets it cannot hold must be sold and the proceeds repatriated within two years; and it may keep a foreign-currency account abroad for two years.',
+    body: [
+      { type: 'list', items: [
+        'The module cites the 2017 TISPRO and 2004 foreign-security regulations; they have been replaced by the FEMA (Non-debt Instruments) Rules, 2019 and the FEMA (Overseas Investment) Rules and Regulations, 2022.',
+        'If the foreign company was a joint venture or wholly owned subsidiary of the Indian company, the transfer must also comply with the overseas investment rules, including for any step-down subsidiaries the resultant company acquires.',
+        'FDI may be made through equity shares and compulsorily convertible preference shares and debentures, under the automatic or government route depending on the sector and the investor’s country.'
+      ] },
+      { type: 'example', text: 'Foreign Co (Singapore), with a US$20 million bank loan and a small property in Dubai, merges into its Indian sister company. The Indian resultant company has two years from NCLT sanction to make the loan comply with ECB rules (for example, minimum maturity and all-in cost), cannot remit repayments from India in the meantime, and must sell the Dubai property within two years if an Indian company cannot hold it under the overseas investment rules, bringing the proceeds to India.' }
+    ]
+  },
+  {
+    id: 'crvi-11-t07', title: 'Outbound mergers under FEMA',
+    key: 'In an outbound merger Indian residents may hold securities of the foreign resultant company under the overseas investment rules (resident individuals within the Liberalised Remittance Scheme limit, currently US$250,000 a year); the Indian company’s office becomes a branch office of the foreign company; Indian borrowings and guarantees must be repaid as the scheme provides, with a no-objection certificate from Indian lenders; Indian assets the foreign company cannot hold must be sold within two years; and it may open a Special Non-Resident Rupee account for two years.',
+    body: [
+      { type: 'list', items: [
+        'The foreign resultant company cannot take over rupee liabilities to Indian lenders that do not conform to FEMA.',
+        'Proceeds of Indian assets sold may be used to repay Indian liabilities within the two years and the balance repatriated abroad.',
+        'Outbound mergers remain rare because they are not tax-neutral in India (see the tax topic).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-11-t08', title: 'Tax on cross-border mergers',
+    key: 'An inbound merger that meets s.2(1B) is tax-neutral for the foreign transferor (s.47(vi), Indian amalgamated company) and its shareholders (s.47(vii)); a merger of two foreign companies transferring shares of an Indian company is exempt if at least 25% of the shareholders continue and no tax arises abroad (ss.47(via), (viab)); but an outbound merger has no s.47 exemption, so the Indian company and its shareholders may be taxed on capital gains.',
+    body: [
+      { type: 'list', items: [
+        'Indirect transfers: shares of a foreign company that derive their value substantially from Indian assets are deemed situated in India (Explanation 5 to s.9(1)(i)); “substantially” means Indian assets worth over ₹10 crore and at least 50% of the company’s total assets.',
+        'The buyer must withhold tax on payments to a non-resident seller (s.195).',
+        'Share acquisitions on an Indian exchange attract securities transaction tax of 0.1% on delivery-based equity trades, paid by both buyer and seller.',
+        'GST does not apply to a slump sale of a going concern (exempt supply of services), but does apply to itemised asset sales.',
+        'The module says an inbound merger is tax-neutral “given that the transfer occurs through a slump sale”; the exemption depends on meeting s.2(1B), not on a slump sale.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'Vodafone International Holdings v Union of India (SC, 2012): the sale between two non-residents of shares of a Cayman company that indirectly held Hutchison Essar was not taxable in India; Parliament reversed this retrospectively in 2012, and withdrew the retrospective demands in 2021.' }
+    ]
+  },
+  {
+    id: 'crvi-11-t09', title: 'Competition, takeover and FDI approvals',
+    key: 'A cross-border merger needs CCI approval if the parties or group cross the s.5 thresholds (including the worldwide thresholds with an Indian component, or the ₹2,000 crore deal-value test), the SAST Regulations apply if a listed Indian company’s voting rights or control change hands, and shares issued to foreign holders must meet FDI conditions, including government approval for investors from land-border countries under Press Note 3 (2020).',
+    body: [
+      { type: 'list', items: [
+        'Worldwide thresholds after March 2024: parties US$1.25 billion assets or US$3.75 billion turnover; group US$5 billion or US$15 billion; in each case with a minimum Indian component (the module gives the 2016 figures).',
+        'Different countries may reach different conclusions on the same merger, because each examines its own markets.',
+        'Sector caps (insurance, defence, broadcasting, multi-brand retail) can limit how many shares foreign holders may receive in an inbound merger.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-11-t10', title: 'Valuing a cross-border target',
+    key: 'Cross-border valuation uses the same core methods — discounted cash flow (present value of free cash flows to the firm, less debt and minority interests), earnings multiples such as P/E and EV/EBITDA, and market-to-book — but adds exchange-rate forecasts, country risk, differences in accounting and tax, and the depth of the host country’s stock market; Rule 25A requires the outbound transferee’s valuation by a recognised professional on internationally accepted principles.',
+    body: [
+      { type: 'example', text: 'A US target is expected to generate free cash flow of US$10 million next year, growing at 3%, with a dollar cost of capital of 9%. Its value = 10 ÷ (0.09 − 0.03) = US$166.7 million. At ₹84 to the dollar that is about ₹1,400 crore. An Indian buyer that values it in rupees must use a rupee discount rate and rupee cash flows that reflect expected depreciation of the rupee; mixing dollar cash flows with a rupee discount rate understates the value.' },
+      { type: 'list', items: [
+        'A P/E ratio shows what the market pays for each unit of earnings and reflects views on growth and risk.',
+        'Market-to-book compares market value with the capital invested and retained.',
+        'Using several methods gives a range and shows whether the price is attractive.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-11-t11', title: 'Accounting, earn-outs and carve-outs',
+    key: 'Companies on Ind AS account for a cross-border acquisition under Ind AS 103 at fair value, with goodwill tested for impairment rather than amortised, and for common-control mergers at book values; earn-outs (contingent payments in cash or shares if targets are met) are common in technology and services deals and are measured at fair value; a carve-out sells a minority stake in a subsidiary to outside investors.',
+    body: [
+      { type: 'list', items: [
+        'Under AS 14 (non-Ind AS companies), goodwill on an amalgamation in the nature of purchase is amortised, usually over not more than five years; the module’s statement that goodwill is “normally amortized over 5 years” applies only to that regime.',
+        'Ind AS applies to listed companies and unlisted companies with net worth of ₹250 crore or more (phased in from 2016–17 and 2017–18).',
+        'Earn-out forms: cash, equity, and stock-based compensation to retained sellers (which may be an employee expense, not consideration).',
+        'Infosys–Kaleidoscope Innovation (2020, about US$42 million) is an example of an Indian buyer acquiring a US product-design firm with part of the price contingent on performance.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-11-t12', title: 'Cross-border demergers',
+    key: 'Section 234, Rule 25A and the FEMA Regulations speak only of mergers and amalgamations, so whether an Indian company can demerge an undertaking to a foreign resulting company is doubtful: the NCLT Ahmedabad refused to sanction such a demerger by Sun Pharmaceutical in December 2019, and tax neutrality would in any case fail because s.2(19AA) and s.47(vib) require an Indian resulting company.',
+    body: [
+      { type: 'list', items: [
+        'Alternatives: transfer the undertaking to an Indian subsidiary first and then move the subsidiary’s shares abroad under overseas investment rules, or sell the business for consideration.',
+        'Sun Pharma appealed the NCLT order; check the current position before advising.'
+      ] },
+      { type: 'caselaw', ref: 'cs-02', text: 'In re Sun Pharmaceutical Industries Ltd (NCLT Ahmedabad, 19 December 2019): a scheme demerging two investment undertakings to Dutch and US subsidiaries was rejected because s.234, Rule 25A and the FEMA Regulations cover only mergers and amalgamations, not demergers.' }
+    ]
+  },
+  {
+    id: 'crvi-11-t13', title: 'Reverse flipping',
+    key: 'Many Indian start-ups were set up with a foreign (often US or Singapore) holding company; “reverse flipping” brings the holding company back to India, either by a share swap (foreign holders exchange their shares for shares of the Indian company) or by merging the foreign parent into its Indian subsidiary, which since September 2024 can use the fast-track route with RBI approval.',
+    body: [
+      { type: 'list', items: [
+        'Reasons: listing in India, where valuations for consumer technology firms are high; easier regulatory compliance; and investor and government preference for Indian-domiciled companies.',
+        'Cost: the move is usually taxable for foreign shareholders (no s.47 exemption covers a share swap into an Indian company), so companies have paid large amounts of tax to redomicile; PhonePe (2022) and Groww (2024) are widely reported examples.',
+        'Steps: board and shareholder approvals in both countries, valuation, RBI approval or deemed approval, FDI compliance for issuing shares to non-residents, and NCLT or Regional Director sanction.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-11-t14', title: 'Judging success and practical checks',
+    key: 'A cross-border merger is judged by its post-merger performance — returns compared with pre-merger levels and with peers, cash flow and operating efficiency, and the stock market’s reaction to the announcement — and is best prepared for by due diligence on the other party, a cost-benefit analysis, valuation of both firms (which also signals the competition-law exposure), checking that an outbound partner is in a permitted jurisdiction, and studying the host country’s regulatory and political landscape.',
+    body: [
+      { type: 'list', items: [
+        'Short-term announcement returns can mislead: integration costs and synergies take years to show up.',
+        'Plan the two-year FEMA windows (borrowings, overseas assets, bank accounts) into the integration timetable.',
+        'Line up all approvals in parallel: RBI (or deemed approval), CCI, SEBI and exchanges, sector regulators, foreign regulators, and the NCLT.'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-11'].cases = {
+  'cs-01': {
+    title: 'Vodafone International Holdings BV v Union of India',
+    citation: '(2012) 6 SCC 613',
+    text: 'In 2007 Vodafone International Holdings (Netherlands) bought from Hutchison Telecommunications International (Cayman Islands) the single share of CGP Investments, a Cayman company which, through a chain of companies, controlled 67% of Hutchison Essar, an Indian telecom operator. The tax department said the deal was in substance a transfer of an Indian capital asset and that Vodafone should have withheld tax on the US$11.1 billion price.\nThe Supreme Court held that the transaction was a genuine sale of shares of a foreign company between non-residents, outside India, and not a sham or tax-avoidance device; the Act then did not tax such indirect transfers, so Vodafone had no duty to withhold tax. The Court said a transaction must be looked at as a whole, that the corporate veil is lifted only for sham or abusive arrangements, and that tax planning within the law is permissible.\nParliament responded in the Finance Act 2012 by inserting Explanation 5 to s.9(1)(i) with retrospective effect, taxing indirect transfers. After international arbitration awards against India in the Vodafone and Cairn disputes, the Taxation Laws (Amendment) Act, 2021 withdrew demands based on the retrospective amendment for transfers before 28 May 2012.'
+  },
+  'cs-02': {
+    title: 'In re Sun Pharmaceutical Industries Ltd',
+    citation: 'NCLT Ahmedabad Bench, order dated 19 December 2019',
+    text: 'Sun Pharmaceutical Industries, a listed company, proposed a scheme under ss.230–234 to demerge two investment undertakings (its holdings in overseas subsidiaries) to two foreign resulting companies, Sun Pharma (Netherlands) BV and Sun Pharmaceutical Holdings USA Inc. The stock exchanges and SEBI gave no-objection letters, and shareholders and unsecured creditors approved the scheme.\nThe Regional Director objected that s.234 deals with mergers and amalgamations, not demergers; that the scheme did not meet s.2(19AA) of the Income-tax Act and would not be tax-neutral; and that FEMA and RBI requirements must be met. The company argued that “arrangement” includes demerger and that it had complied with the FEMA Regulations, so RBI approval was deemed.\nThe NCLT rejected the scheme. Section 234 and Rule 25A use only the words merger and amalgamation, and the FEMA Cross Border Merger Regulations apply only to mergers and amalgamations between Indian and foreign companies, so there was no legal framework for an outbound demerger.'
+  },
+  'cs-03': {
+    title: 'Tata Steel’s acquisition of Corus Group',
+    citation: 'Scheme of arrangement under UK law; completed 2 April 2007',
+    text: 'In October 2006 Tata Steel offered 455 pence a share for Corus, the Anglo-Dutch steelmaker four times its size, valuing it at about US$7.6 billion. Brazil’s CSN made a rival bid, and the two raised their offers until the UK Takeover Panel ran an auction on 30–31 January 2007. After nine rounds Tata Steel won at 608 pence a share in cash, about 34% above its first offer, valuing Corus at about £6.2 billion (roughly US$12 billion; the module gives US$13.7 billion including debt and costs).\nThe deal made Tata–Corus one of the world’s five largest steel producers, with about 84,000 employees in 45 countries and capacity of about 27 million tonnes. The intended synergies were Tata’s low-cost production and iron-ore self-sufficiency, Corus’s European distribution and high-value products, technology transfer and a shared emphasis on ethics.\nThe acquisition, funded largely by debt through an overseas special purpose vehicle, became a lesson in overpayment and timing: the 2008 crisis, weak European demand and high UK costs led to large impairments, the sale of the Long Products business in 2016, and continuing restructuring of the UK operations.'
+  }
+};
+
+/* ───────────── Chapter 12 · Overview of Business Valuation ───────────── */
+LEARN.crvi['crvi-12'] = [
+  {
+    id: 'crvi-12-t01', title: 'Price and value',
+    key: 'Price is what a market actually pays for an asset in a given context, set by demand and supply; value is an estimate, by a valuer, of what the price ought to be for a stated purpose on a stated date and set of assumptions — an opinion, not an arithmetical fact — so a gap between price and value reflects market imperfections, the parties’ different motives or the purpose of the valuation, not necessarily a wrong valuation.',
+    body: [
+      { type: 'list', items: [
+        'Valuation is the process of estimating the economic worth of an asset, liability, security or business under certain assumptions and limiting conditions, using data available on the valuation date (IVSC).',
+        'Markets sometimes discover a “dirty” price (thin trading, manipulation, distress); valuation is used where no market price exists or the market price is unreliable.',
+        'Bad valuations do real harm: inflated security values have contributed to bank NPAs, and an inflated reference value can lead a committee of creditors to liquidate a company whose resolution plans looked inadequate by comparison.',
+        'Two competent valuers rarely reach exactly the same figure; credibility comes from a narrow range across methods and a well-reasoned report.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t02', title: 'How valuation standards arose',
+    key: 'Valuation became a regulated profession mainly in response to crises caused or amplified by poor valuations: the UK property crash of the 1970s led the Royal Institution of Chartered Surveyors to publish its Red Book, the US savings-and-loan crisis of the 1980s led to uniform appraisal standards and state licensing of appraisers, and the 2008 financial crisis renewed scrutiny; today the International Valuation Standards (IVS) of the IVSC and the RICS Red Book (which adopts IVS) are the leading global standards.',
+    body: [
+      { type: 'list', items: [
+        'IVS has General Standards (framework, scope of work, investigations and compliance, reporting, bases of value, approaches and methods, data and inputs, models) and Asset Standards (businesses and business interests, intangible assets, non-financial liabilities, plant and equipment, real property, development property, financial instruments, inventory). The module describes the older five general and six asset standards; the current edition took effect on 31 January 2025.',
+        'In India the ICAI issued ICAI Valuation Standards 2018 (VS 101 definitions, 102 bases, 103 approaches and methods, and asset-specific standards), and the ICSI RVO and other RVOs have adopted standards for their members.',
+        'Rule 18 of the Valuation Rules lets the Central Government notify Indian valuation standards on the advice of its Committee to advise on valuation matters; until it does, valuers follow internationally accepted standards or their RVO’s standards (Rule 8).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t03', title: 'Why businesses are valued',
+    key: 'Businesses are valued for mergers, acquisitions and swap ratios; joint ventures and strategic partnerships; ESOPs and other employee schemes; exits and disputes between shareholders; oppression, damages and succession cases; issues of shares under company and securities law; tax, FEMA and stamp duty; insurance; court and tribunal directions; insolvency, liquidation and winding up; IPOs and further public offers; and lending, where the security cover must be assessed.',
+    body: [
+      { type: 'list', items: [
+        'In an acquisition of a going concern the buyer values future earnings; if it wants only specific property (land, brands, rights), value tracks the market price of those assets or the income they will generate.',
+        'ESOPs: the exercise price is usually below market value; the difference between fair market value on exercise and the exercise price is taxed as salary, and the later gain on sale as capital gains.',
+        'Insurance: over-valuation means excess premium; under-valuation leaves the owner under-insured.',
+        'Under the IBC, registered valuers estimate fair value and liquidation value of the corporate debtor as reference points for the committee of creditors.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t04', title: 'Factors that influence value and the swap ratio',
+    key: 'When fixing a share-exchange ratio after due diligence, valuers look at each company’s past earnings and dividends, bonus history, share-price history before and after the announcement, net worth and net tangible assets, liquidity, whether the business is running or closed, order book and capacity utilisation, future earnings and cash-flow projections, NPV and expected returns, and the voting strength each group of shareholders will have in the merged company.',
+    body: [
+      { type: 'example', text: 'A Ltd is valued at ₹600 per share and B Ltd at ₹240 per share using a weighted blend of income, market and asset methods. The fair exchange ratio is 240 ÷ 600 = 0.4, i.e. 2 shares of A for every 5 shares of B. If B has 50 lakh shares, A issues 20 lakh new shares; B’s shareholders, who contributed ₹120 crore of value, receive shares worth 20 lakh × ₹600 = ₹120 crore.' }
+    ]
+  },
+  {
+    id: 'crvi-12-t05', title: 'General principles of valuation',
+    key: 'Six principles run through business valuation: time value of money (value is the present value of future cash flows at a suitable discount rate), risk and return (higher risk demands higher return), substitution (no informed buyer pays more than the cost of an equally desirable substitute), alternatives (compare the options available), expectation (value depends on expected future performance, not the past), and reasonableness (the result must make sense given the business, its history, brand, book value, earnings and dividends).',
+    body: [
+      { type: 'list', items: [
+        'Intangibles exist where a business earns more than the normal return on its tangible assets; capitalising those excess earnings gives a value for goodwill.',
+        'Valuation cannot be reduced to a formula: simply averaging book value, capitalised earnings and capitalised dividends without judgment is not a valid method, because it ignores the facts that make one method more relevant than another.',
+        'Different methods are not alternatives to choose from at will; several may need to be considered and reconciled.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'Hindustan Lever Employees’ Union v Hindustan Lever Ltd (SC, 1995): a share-exchange ratio fixed by a reputed independent valuer using a combination of recognised methods, and accepted by an overwhelming majority of shareholders, will not be disturbed by the court unless shown to be unfair or made on wrong principles.' }
+    ]
+  },
+  {
+    id: 'crvi-12-t06', title: 'Registered valuers under section 247',
+    key: 'Where the Companies Act requires a valuation of property, shares, securities, goodwill, other assets, net worth or liabilities, it must be done by a registered valuer who is a member of a recognised valuers organisation and is appointed by the audit committee or, if none, the board; the valuer must make an impartial, true and fair valuation with due diligence, follow the Valuation Rules, and not value assets in which they had an interest during the three years before appointment or will have one in the three years after the valuation (s.247).',
+    body: [
+      { type: 'list', items: [
+        'Penalty for contravention: fine of ₹25,000 to ₹1 lakh; with intent to defraud the company or its members, imprisonment up to one year and fine of ₹1 lakh to ₹5 lakh.',
+        'A convicted valuer must refund the fee and pay damages for loss caused by incorrect or misleading statements in the report.',
+        'The Central Government has delegated its functions under s.247 to the IBBI, which is the “authority” under the Valuation Rules; IBC valuations also require registered valuers.',
+        'A Valuers Bill (2020 draft) proposing a single statutory regulator for valuers has not been enacted.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t07', title: 'Companies (Registered Valuers and Valuation) Rules, 2017',
+    key: 'An individual may register with the IBBI as a valuer for an asset class (land and building, plant and machinery, securities or financial assets) if a valuer member of an RVO recommended by it, resident in India, fit and proper, not disqualified, has passed the IBBI’s valuation examination within three years before applying and completed the RVO’s course, and has a postgraduate qualification with three years’ experience, a graduate degree with five years’ experience, or membership of a statutory professional institute (such as ICSI, ICAI or ICMAI) with three years’ experience.',
+    body: [
+      { type: 'list', items: [
+        'Disqualifications include minority, unsound mind, undischarged insolvency, conviction for an offence with more than six months’ imprisonment or involving moral turpitude (within five years after the sentence, or ever if seven years or more), and a penalty under s.271J of the Income-tax Act within five years.',
+        'Partnerships and companies may register if set up only for professional or financial services, not subsidiaries, joint ventures or associates of another company, with at least three (or all, if fewer) partners or directors registered valuers, including one for the asset class.',
+        'RVOs must be section 8 companies or statutory professional institutes (societies and trusts had to convert within a year); they run courses, admit members, enforce a code of conduct, provide continuing education, monitor quality and handle discipline.',
+        'A valuer may use another registered valuer’s work for a different asset class but remains responsible for the whole report.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t08', title: 'What a valuation report must contain',
+    key: 'Rule 8 requires the report to state the background of the asset, the purpose of valuation and appointing authority, the identity of the valuer and other experts, any interest or conflict, the dates of appointment, valuation and report, inspections and investigations made, the nature and sources of information relied on, the procedures and standards followed, any restrictions on use, the major factors considered, the conclusion, and caveats and limitations — which may explain the valuer’s limitations but not limit responsibility.',
+    body: [
+      { type: 'draft', title: 'Valuation report — structure under rule 8', lines: [
+        '^VALUATION REPORT',
+        '^Fair value of the equity shares of {{company}} as on {{valuation date}}',
+        'To, The Audit Committee / Board of Directors, {{company}}',
+        '|Section|Contents',
+        '|1. Background|[[Brief history, business, capital structure and shareholding of the company]]',
+        '|2. Purpose and appointing authority|[[Determination of fair value for {{purpose}} under section {{section}}; appointed by the Audit Committee on {{date}}]]',
+        '|3. Identity of valuer|{{name}}, Registered Valuer (Securities or Financial Assets), IBBI Reg. No. {{number}}',
+        '|4. Disclosure of interest|[[The valuer has no present or prospective interest in the company or its assets, and had none in the three years before appointment]]',
+        '|5. Dates|Appointment {{date}}; valuation date {{date}}; report {{date}}',
+        '|6. Inspections and investigations|[[Discussions with management; review of audited accounts, projections and site visit on {{date}}]]',
+        '|7. Sources of information|[[Audited financial statements, management projections, stock exchange data, industry reports]]',
+        '|8. Procedures and standards|[[ICAI Valuation Standards / IVS; income, market and cost approaches considered]]',
+        '|9. Major factors|[[Growth, margins, cost of capital, comparable multiples, surplus assets]]',
+        '|10. Conclusion|Fair value ₹{{amount}} per equity share',
+        '|11. Restrictions, caveats and limitations|[[Report to be used only for the stated purpose; reliance on information provided by management]]',
+        '>{{name}}, Registered Valuer',
+        'Place: {{place}}   Date: {{date}}'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t09', title: 'When the Companies Act requires a valuer',
+    key: 'A registered valuer’s report is needed, among other cases, for shares allotted for non-cash consideration (s.39, Form PAS-3), sweat equity of unlisted companies (s.54), ESOP trust purchases in unlisted companies (s.62(1)(b)), preferential issues by unlisted companies (s.62(1)(c), Rule 13), assets securing deposits or certain debentures, non-cash transactions with directors (s.192), corporate debt restructuring and takeover-offer schemes (s.230), schemes of amalgamation (s.232(2)(d)), minority squeeze-outs (s.236), and a liquidator’s report on assets (s.281).',
+    body: [
+      { type: 'list', items: [
+        'Preferential issue of convertibles: the conversion price is fixed either upfront on a valuation at the time of the offer, or not earlier than 30 days before the holder becomes entitled to convert, on a valuation not more than 60 days old.',
+        'Takeover offer under s.230 (Rule 3) and squeeze-out of an unlisted company under s.236 (Rule 27): the price must consider the highest price paid in the last twelve months and a fair price based on return on net worth, book value, EPS, P/E relative to industry and other customary parameters.',
+        'Squeeze-out of a listed company: price as per SEBI regulations, with the valuer’s report addressed to the board.',
+        'Outbound cross-border merger (Rule 25A): valuation by a member of a recognised body in the foreign jurisdiction; inbound, by a registered valuer.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t10', title: 'Pricing under SEBI regulations',
+    key: 'SEBI prescribes pricing rather than leaving it to a valuer in many cases: in IPOs the price band cap may not exceed 120% of the floor (and must be at least 105%) and the price may not be below face value (ICDR regs 28–29); preferential allotments of frequently traded shares must be priced at not less than the higher of the 90-trading-day and 10-trading-day VWAP (reg 164); open-offer prices follow SAST reg 8; and delisting prices are found by reverse book building above a floor price.',
+    body: [
+      { type: 'example', text: 'X Ltd’s shares have been listed for years and are frequently traded. On the relevant date the 90-trading-day VWAP is ₹412 and the 10-trading-day VWAP is ₹436. The minimum price for a preferential allotment is ₹436, the higher of the two (unless the articles prescribe a higher floor). For a QIP-style preferential issue to up to five QIBs, only the 10-day VWAP (₹436) applies.' },
+      { type: 'list', items: [
+        'Differential pricing in public issues: retail investors and employees may get a discount of up to 10% to the price for other categories; anchor investors cannot pay less than other applicants.',
+        'Shares listed for under 90 trading days: higher of IPO or scheme price, average VWAP since listing, and 10-day VWAP over the preceding two weeks, recomputed after 90 trading days.',
+        'Frequently traded shares: trading turnover in the preceding 240 trading days of at least 10% of the class.',
+        'SBEB Regulations, 2021: ESOS and ESPS prices are free but must follow accounting standards; ESPS shares are locked in for one year. Sweat equity of listed companies is priced as a preferential issue.',
+        'Delisting Regulations: since September 2023 the floor price includes an adjusted book value and a 60-trading-day VWAP, and companies may opt for a fixed-price delisting at a premium; check the current terms.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t11', title: 'Valuation under FEMA, tax and the IBC',
+    key: 'Shares issued to or transferred to non-residents must be priced at not less than fair value — the SEBI price for listed companies, or, for unlisted companies, a value by a SEBI-registered merchant banker, chartered accountant or practising cost accountant on an internationally accepted method at arm’s length (FEMA Non-debt Instruments Rules, 2019); under the IBC the resolution professional appoints two registered valuers to estimate fair value and liquidation value, and a third if their estimates differ significantly, with the average of the two closest estimates taken.',
+    body: [
+      { type: 'example', text: 'In a CIRP, Valuer A estimates liquidation value at ₹180 crore and Valuer B at ₹260 crore. Thinking these significantly different, the RP appoints Valuer C, who estimates ₹200 crore. The two closest estimates are ₹180 crore and ₹200 crore, so liquidation value = (180 + 200) ÷ 2 = ₹190 crore.' },
+      { type: 'list', items: [
+        'CIRP Regulations, reg 27: two valuers within seven days of the RP’s appointment and not later than the 47th day from the insolvency commencement date; valuation after physical verification, on internationally accepted standards (reg 35).',
+        'Pre-packaged process: two valuers within three days of the RP’s appointment.',
+        'Liquidation: the liquidator uses the CIRP valuations or appoints two new valuers within seven days to estimate realisable value; voluntary liquidation needs a valuer’s report with the declaration of solvency (s.59).',
+        'Income-tax: Rule 11UA sets fair market value for gifts of shares and issues by closely held companies; the angel-tax provision s.56(2)(viib) was abolished from 1 April 2025 (assessment year 2025–26). The module’s reference to the FDI Policy 2020 is now covered by the NDI Rules.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t12', title: 'Bases and expressions of value',
+    key: 'Value depends on the basis chosen: fair market value (what a willing, informed buyer and seller would agree at arm’s length without compulsion), fair value (the exit price in an orderly transaction between market participants at the measurement date, Ind AS 113), book value (net worth per the balance sheet), intrinsic value (present value of future cash flows from fundamental analysis), replacement and reproduction cost, going-concern value, investment value (to a particular investor), insurable value, value-in-use and value-in-exchange, goodwill, salvage value and liquidation value.',
+    body: [
+      { type: 'list', items: [
+        'Replacement cost: cost of a modern asset of equivalent utility; reproduction cost: cost of an exact replica at current prices.',
+        'Going-concern value includes the trained workforce, brands, licences and systems: a company whose assets would fetch $10 million in liquidation may be worth $60 million as the world’s leading producer with patents and steady cash flows.',
+        'Insurable value covers only the destructible part of an asset (a building, not the land under it).',
+        'Value-in-use (as part of a going business) is usually higher than value-in-exchange (selling the asset on its own).',
+        'Liquidation value is realised on a piecemeal sale, net of disposal costs, on an orderly (normal marketing period) or forced (shortened period) basis; the valuer must say which. Under the IBC it is the estimated realisable value if the debtor were liquidated on the insolvency commencement date.'
+      ] },
+      { type: 'example', text: 'Return on an equity investment = (dividend + closing price − opening price) ÷ opening price. An investor buys a share at ₹200, receives a ₹6 dividend and the price ends the year at ₹224: return = (6 + 224 − 200) ÷ 200 = 15%.' }
+    ]
+  },
+  {
+    id: 'crvi-12-t13', title: 'How the different values relate',
+    key: 'For a business, scrap value of tangible assets is the floor and does not change with income; forced liquidation value sits just above it and orderly liquidation value higher still; value-in-use of tangible assets rises with the business’s income until it reaches replacement cost; identifiable intangibles grow with income; and goodwill, the residual between total business value and the tangible and identified intangible assets, rises fastest as earnings grow — together making up the total enterprise value.',
+    body: [
+      { type: 'example', text: 'A plant has scrap value ₹5 crore, forced-sale value ₹12 crore and orderly-sale value ₹18 crore. In a loss-making business its value-in-use may be no more than ₹18 crore. In a profitable business earning a strong return, value-in-use rises toward the replacement cost of ₹40 crore, brands and customer contracts add ₹30 crore, and the total business value of ₹110 crore implies goodwill of ₹40 crore.' }
+    ]
+  },
+  {
+    id: 'crvi-12-t14', title: 'The valuation process',
+    key: 'A valuation moves from engagement (agreeing terms, purpose and scope), through investigation, data handling and analysis, to reporting; within it the valuer defines the purpose, chooses the basis of value and premise of value (going concern, orderly or forced liquidation, highest and best use, current use), selects and applies approaches and methods, reconciles the results into a conclusion, documents the work and prepares the report.',
+    body: [
+      { type: 'list', items: [
+        'The purpose drives everything: a value prepared for one purpose may be useless or misleading for another.',
+        'Factors in choosing the basis: the asset, scope and purpose, valuation date, intended users, applicable standards and premises, assumptions and limiting conditions, and laws.',
+        'ICAI VS 102 does not apply where a statute or regulation, or the parties’ agreement, prescribes the basis (for example, SEBI’s pricing formulae or the IBC’s fair and liquidation values).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t15', title: 'The three approaches',
+    key: 'The market approach values a business by reference to prices of identical or comparable assets or companies (market price, comparable companies’ multiples, comparable transaction multiples) and needs an active market with recent, comparable data; the income approach converts future benefits into present value (capitalisation of earnings, discounted cash flow, dividend discount); and the cost (asset) approach rests on the cost of replacing or reproducing the assets, suited to asset-heavy firms, holding companies, non-income-generating assets and distressed businesses.',
+    body: [
+      { type: 'example', text: 'Capitalisation of earnings: a stable business expects maintainable post-tax earnings of ₹12 crore a year; investors require 15% for its risk. Value = 12 ÷ 0.15 = ₹80 crore. With 2% annual growth in perpetuity, value = 12 × 1.02 ÷ (0.15 − 0.02) ≈ ₹94 crore.' },
+      { type: 'list', items: [
+        'Do not use the market approach if there are few comparables, they are not actively traded, data is insufficient or stale, or differences would need large adjustments.',
+        'Future value = present value × (1 + i)^n; discounting reverses this to give present value.',
+        'Cost approach methods: replacement cost, reproduction cost, and summation (adding the values of component parts), each less depreciation and obsolescence.',
+        'The cost approach carries most weight where an asset of the same utility can be recreated quickly without legal barriers, or where the asset produces no income of its own.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-12-t16', title: 'Difficulties and the valuer’s core principles',
+    key: 'Valuation is hard because value is ambiguous and purpose-specific, judgment cannot be eliminated, projections and discount rates are contestable, comparables are hard to find and justify, and standards and reporting must be complied with; IVS-based core principles therefore require ethics (integrity, objectivity, impartiality, confidentiality), competence, compliance with stated standards, and clear disclosure of the basis and date of value, assumptions, intended use and users, scope of work, subject, data, methodology and conclusions.',
+    body: [
+      { type: 'list', items: [
+        'Sellers value on an optimistic future and buyers on present weaknesses; an independent valuer narrows the gap.',
+        'Valuation has been called a craft rather than a science or art: skill grows with practice.',
+        'Document why each assumption, comparable and method was chosen; challenges in M&A litigation usually target those choices.',
+        'A valuer acting as an advocate for one party rather than an impartial appraiser produces a figure that differs from the price for the wrong reason.'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-12'].cases = {
+  'cs-01': {
+    title: 'Hindustan Lever Employees’ Union v Hindustan Lever Ltd',
+    citation: '1995 Supp (1) SCC 499; (1995) 83 Comp Cas 30 (SC)',
+    text: 'Tata Oil Mills Company (TOMCO) was to be amalgamated with Hindustan Lever Ltd (HLL), with TOMCO shareholders receiving 2 HLL shares for every 15 TOMCO shares. The exchange ratio was fixed by a well-known firm of chartered accountants, which combined three methods — the yield (earnings) method, the asset value method and the market value method — and was approved by over 99% of the shareholders present. The employees’ union and others challenged the scheme, arguing among other things that TOMCO had been under-valued.\nThe Supreme Court upheld the scheme. It held that valuation is a matter for experts; a court sanctioning a scheme does not sit in appeal over the valuer’s figures. Unless the valuation is shown to be fraudulent, made on a wrong principle, or so unfair that no reasonable person would accept it, the court will not interfere with a ratio fixed by a reputed independent valuer using a combination of accepted methods and accepted by an overwhelming majority of informed shareholders.\nThe judgment is still cited whenever an exchange ratio in a scheme is challenged.'
+  }
+};
+
+/* ───────────── Chapter 13 · Valuation of Business and Assets for Corporate Restructuring ───────────── */
+LEARN.crvi['crvi-13'] = [
+  {
+    id: 'crvi-13-t01', title: 'Valuation in restructuring and the motive behind it',
+    key: 'In mergers, demergers and acquisitions valuation fixes the share-exchange ratio or the price, and because bases, approaches, methods and techniques all involve choice, the parties should agree them at the outset; the right method also depends on why the deal is done — for expansion the limit on the premium is the present value of the extra cash flows the deal brings, while for financial motives (tax, asset-stripping, financial restructuring) it is the expected financial gain.',
+    body: [
+      { type: 'list', items: [
+        'Financial motives: tax benefits, buying under-valued assets to sell them (asset-stripping), correcting valuation errors, enlarging the resource base, portfolio investment.',
+        'Business motives: expansion, diversification, fixing poor performance — compare building capacity yourself with buying it.',
+        'Behavioural motives: management’s ambition to grow; these deals are the most likely to overpay.',
+        'Valuation also matters in resolving debts, unlocking hidden value, bringing in risk capital and turnarounds.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t02', title: 'When shares or a business must be valued',
+    key: 'Valuation is needed for public issues and offers for sale, preferential and rights issues and strategic investment, joint-venture investments, open offers, buy-backs and delistings, schemes of merger and demerger, directions of a tribunal or authority, transfers under the articles, agreements between parties, purchase of a block of shares, dissenting shareholders’ entitlements, conversion of debt into shares, loans against shares, and wherever the Companies Act, FEMA, the Income-tax Act or SEBI regulations require it.',
+    body: [
+      { type: 'list', items: [
+        'Wider uses: investment analysis, financial reporting (fair value under Ind AS), shareholder disputes, estate and succession planning, litigation (divorce, partnership dissolution, damages), and strategic planning.',
+        'Deals take months to complete, during which values move; schemes and agreements often include collars, price-adjustment clauses or walk-away rights to deal with large swings.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t03', title: 'Factors and preliminary steps',
+    key: 'Value is driven by the business’s future earnings and their risk, so the valuer studies the debt-equity ratio, nature and growth history of the business, customer base and markets, audited accounts, management quality, litigation and related-party dealings; for a merger also the share prices before negotiations began, dividends, relative growth, gearing, net assets, post-merger voting strength and price history; and starts by fixing the purpose, studying goodwill, the industry, competitors, technology risk and listing status, forecasting cash flows, choosing the discount rate and looking for hidden liabilities in material contracts.',
+    body: [
+      { type: 'list', items: [
+        'Gearing compares preference capital and debt with ordinary share capital; a highly geared company’s equity is riskier and earns a different multiple.',
+        'Check whether the shares are listed and frequently traded: if so, market prices carry weight (and SEBI pricing rules may apply).',
+        'Look for any recent valuation of the same company: large unexplained differences will be questioned.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t04', title: 'Techniques used in merger valuation',
+    key: 'Merger valuations usually combine several techniques — comparable company analysis (P/E, P/S, EV/EBITDA of peers), discounted cash flow at the weighted average cost of capital, synergy analysis (revenue gains, cost savings, scale), asset-based net asset value, market capitalisation (price × shares, which also shows the post-merger ownership split), and transaction multiples from past deals in the industry — and weigh them according to their relevance.',
+    body: [
+      { type: 'list', items: [
+        'Synergies belong to the combined company; how much of their value is paid to the target’s shareholders is a matter of negotiation, and paying all of it leaves the acquirer no gain.',
+        'Market capitalisation is reliable only for liquid, frequently traded shares unaffected by takeover speculation.',
+        'Weights should be justified in the report: for an asset-heavy holding company the asset method may dominate; for a growing service company, income and market methods.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t05', title: 'Asset approach',
+    key: 'The asset approach values a business at the fair value of its assets less its liabilities — book value, adjusted book value (assets and liabilities restated to current values) or net realisable value on liquidation — and suits asset-intensive businesses, investment and holding companies and distressed firms, but understates businesses whose value lies in unrecorded intangibles such as brands, customer relationships and know-how.',
+    body: [
+      { type: 'example', text: 'ABC Ltd’s books (₹ thousand): land and building 300, plant 200, inventory 200, investments 100, receivables 300, cash 100 (total 1,200); current liabilities 300, term loans 200. Land will fetch 500 more, plant 100 less, inventory 50 less, receivables 50 less, and 50 of current liabilities will not be payable. Realisable assets = 800 + 100 + 150 + 100 + 250 + 100 = 1,500; liabilities = 250 + 200 = 450. Net realisable value = 1,500 − 450 = ₹1,050 thousand.' },
+      { type: 'list', items: [
+        'Simple net asset value: total assets less total liabilities (for example ₹16 lakh − ₹6.5 lakh = ₹9.5 lakh).',
+        'Recorded intangibles such as patents are included at fair value; internally generated goodwill is not on the balance sheet and must be valued separately if relevant.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t06', title: 'Earnings capitalisation and P/E',
+    key: 'The income approach values a business on its future earnings: maintainable earnings can be capitalised at the required rate of return, or multiplied by the price-earnings ratio of comparable listed companies; because unlisted shares cannot be sold easily, a discount for lack of marketability — often in the range of 20% to 50% depending on facts — is usually applied to values derived from listed peers.',
+    body: [
+      { type: 'example', text: 'Company A (FMCG) has EPS of ₹5.50. Listed FMCG peers trade at P/E ratios of 39, 45 and 33, an average of 39. Value per share = 5.50 × 39 = ₹214.50. If A’s total earnings are ₹2 crore, equity value = 2 × 39 = ₹78 crore (the module’s ₹68 crore is an arithmetic slip). If A is unlisted, a 30% marketability discount gives about ₹55 crore.' },
+      { type: 'list', items: [
+        'Use normalised earnings: remove one-off items, owner-specific costs and non-operating income.',
+        'Multiples move with market sentiment; in volatile markets, check against an intrinsic (DCF) value.',
+        'Excess-earnings method: capitalise earnings above a normal return on tangible assets to value goodwill, and add it to net tangible assets.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t07', title: 'Discounted cash flow',
+    key: 'DCF values a business as the present value of its projected free cash flows plus a terminal value for the years beyond the forecast, discounted at a rate reflecting risk (usually the WACC for enterprise value); the steps are to project cash flows (operating cash after tax, capital expenditure and working-capital changes), choose the discount rate, discount each year’s flow, estimate and discount the terminal value (perpetuity growth or exit multiple), add them, test sensitivity, and compare the result with market evidence.',
+    body: [
+      { type: 'example', text: 'Projected cash flows ₹5, 6, 7, 8 and 9 lakh over five years; discount rate 10%; terminal value at the end of year 5 ₹1 crore. Present values: 4,54,545 + 4,95,868 + 5,25,920 + 5,46,411 + 5,58,829 = ₹25,81,573. PV of terminal value = 1,00,00,000 ÷ 1.10⁵ = ₹62,09,213. Value ≈ ₹87.9 lakh. (The module’s worked figures for years 3–5 and the terminal value contain arithmetic errors; its total of ₹87.36 lakh should be about ₹87.91 lakh.)' },
+      { type: 'list', items: [
+        'Enterprise value less net debt gives equity value; divide by shares for value per share.',
+        'The terminal value often makes up most of the total, so its growth rate and the discount rate need the most scrutiny.',
+        'Sensitivity tables showing value at different discount and growth rates belong in the report.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t08', title: 'Market approach',
+    key: 'The market approach values the target from prices of similar businesses: the guideline public company method (multiples of listed peers), the guideline transaction method (multiples paid in recent acquisitions in the industry, adjusted for size, product and quality differences), and the back-solve method (deriving value from the target’s own recent equity transactions with unrelated investors in the past twelve months); it is easiest for listed companies and for asset types with frequent comparable sales, such as real estate.',
+    body: [
+      { type: 'example', text: 'XYZ Tech had net income of $2.5 million and revenue of $10 million in its latest year; peers trade at 15× earnings and 2.5× revenue. Earnings-based equity value = 2.5 × 15 = $37.5 million; revenue-based enterprise value = 10 × 2.5 = $25 million (less any net debt for equity value). The valuer reconciles the two — for example weighting the earnings multiple more for a profitable company — rather than adding them. The module’s case adds a five-year-average earnings value and a revenue value and then discounts both, which double counts and mixes current multiples with future dates.' },
+      { type: 'list', items: [
+        'Transaction multiples include a control premium; trading multiples of minority shares do not.',
+        'Avoid the method when comparables are few, inactive, poorly documented, stale or materially different.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t09', title: 'Offer price under the SAST Regulations',
+    key: 'For frequently traded shares the open-offer price under regulation 8(2) must be at least the highest of the negotiated price in the agreement triggering the offer, the volume-weighted average price paid by the acquirer and persons acting in concert in the 52 weeks before the public announcement, the highest price they paid in the 26 weeks before it, and the 60-trading-day volume-weighted average market price; for infrequently traded shares the acquirer and the manager to the offer determine the price using valuation parameters such as book value, comparable trading multiples and other customary measures.',
+    body: [
+      { type: 'list', items: [
+        'Indirect acquisitions have their own rules (reg 8(3)–(5)), including interest for delay and, where the Indian company is a large part of the deal, a price based on the value attributable to it.',
+        'SEBI may require the price to be supported by a valuation by an independent merchant banker or chartered accountant (reg 8(16)).',
+        'The module’s statements that reg 20, 22 and 35 require a registered valuer and a valuation report to SEBI are not correct: reg 20 deals with competing offers and reg 22 with completion of acquisitions.',
+        'Discovered price in a delisting: found by reverse book building — the price at which the acquirer’s holding reaches 90% — and not lower than the floor price.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t10', title: 'Valuation in an amalgamation',
+    key: 'In an amalgamation each company is valued on comparable bases — usually a weighted blend of income, market and asset methods — and the share-exchange ratio is the target’s value per share divided by the acquirer’s value per share; per-share values, not total net worth, must be compared, and the ratio, methods and weights are approved by the board (on the audit committee’s recommendation for listed companies) and the shareholders.',
+    body: [
+      { type: 'example', text: 'Company A: assets ₹20 crore, liabilities ₹5 crore, 1 crore shares → NAV ₹15 crore, ₹150 per share. Company B: assets ₹25 crore, liabilities ₹8 crore, 2 crore shares → NAV ₹17 crore, ₹85 per share. On a net-asset basis alone, B’s holders get 85 ÷ 150 = 0.567 A shares per B share, or 1,13,33,333 new A shares in all; after the merger B’s former holders own 1.133 ÷ 2.133 = 53% of A. (The module divides total equity figures that do not even match assets less liabilities, which gives a meaningless ratio.)' },
+      { type: 'draft', title: 'Summary of share-exchange ratio (format used in schemes of listed companies)', lines: [
+        '^COMPUTATION OF FAIR SHARE EXCHANGE RATIO',
+        '|Valuation approach|A Ltd value per share (₹)|Weight|B Ltd value per share (₹)|Weight',
+        '|Asset approach (NAV)|{{amount}}|{{weight}}%|{{amount}}|{{weight}}%',
+        '|Income approach (DCF)|{{amount}}|{{weight}}%|{{amount}}|{{weight}}%',
+        '|Market approach (market price / comparable multiples)|{{amount}}|{{weight}}%|{{amount}}|{{weight}}%',
+        '|Relative value per share|{{amount}}| |{{amount}}| ',
+        '[[Fair share exchange ratio: {{number}} equity shares of A Ltd of ₹{{amount}} each fully paid up for every {{number}} equity shares of B Ltd of ₹{{amount}} each fully paid up]].',
+        '[[Reasons for weights: the asset approach has been given lower weight as both companies are going concerns whose value lies in their earnings; market prices have been considered as both companies’ shares are frequently traded]].',
+        '>{{name}}, Registered Valuer, IBBI Reg. No. {{number}}'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t11', title: 'Relative valuation and the swap ratio',
+    key: 'Relative valuation values a company by applying multiples (P/E, P/S, EV/EBITDA) of comparable companies to its own earnings, sales or EBITDA; the swap ratio — the number of the acquirer’s shares given for each share (or each block of shares) of the target — follows from the relative values and is then negotiated in light of synergies, strategy, regulation and the ownership split each side wants.',
+    body: [
+      { type: 'example', text: 'If peers trade at 15× earnings and the target earns ₹10 per share while the acquirer earns ₹20 per share and also merits 15×, the values are ₹150 and ₹300, and the swap ratio is 1:2 — one acquirer share for every two target shares.' },
+      { type: 'casestudy', ref: 'cs-02', text: 'IDFC Bank–Capital First (2018): IDFC Bank issued 139 shares for every 10 Capital First shares, i.e. 13.9 IDFC Bank shares per Capital First share (the module writes it as 1:13.9, which reverses the order). The merged bank was renamed IDFC First Bank.' }
+    ]
+  },
+  {
+    id: 'crvi-13-t12', title: 'Valuing a slump sale',
+    key: 'In a slump sale the undertaking is sold as a going concern for a lump sum without values assigned to individual assets, so the price is set by valuing the business (usually by income or market methods, cross-checked with net assets), while the tax computation under s.50B uses the undertaking’s net worth as cost and, since 2021, the fair market value of the consideration under Rule 11UAE where that is higher than the price.',
+    body: [
+      { type: 'list', items: [
+        'Typical reasons: divesting non-core divisions, focusing on core business, cutting overheads, reducing debt.',
+        'Process: identify the undertaking, value it, buyer’s due diligence, business transfer agreement (assets, contracts, employees, liabilities), completion and transition.',
+        'The buyer allocates the price across assets for its own books and tax depreciation, typically on a purchase price allocation by a valuer.',
+        'A s.180(1)(a) special resolution is needed if the undertaking meets the 20% tests.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t13', title: 'Valuing a demerger',
+    key: 'In a demerger the transferred undertaking is valued to fix the share entitlement ratio — the number of resulting-company shares each shareholder of the demerged company receives — and where the resulting company is newly formed and owned by the same shareholders in the same proportions (a mirror-image demerger) any ratio leaves each holder’s economic interest unchanged, so valuation matters most where the resulting company has other shareholders; for tax, s.2(19AA) requires shares to be issued proportionately and s.49(2C)–(2D) splits the shareholders’ original cost by net book values.',
+    body: [
+      { type: 'example', text: 'XYZ Ltd (1 crore shares) demerges its real-estate division, valued at ₹150 crore, into NewCo, an existing listed company whose shares are worth ₹300 each. NewCo issues 50 lakh shares (₹150 crore ÷ ₹300), i.e. 1 NewCo share for every 2 XYZ shares. If NewCo were a new company owned only by XYZ’s shareholders, a 1:1 ratio (1 crore NewCo shares) would serve equally well, since each holder keeps the same proportion. The module’s illustration divides market capitalisations of two unrelated listings and misstates which way the ratio runs.' }
+    ]
+  },
+  {
+    id: 'crvi-13-t14', title: 'Contents of a summarised valuation report',
+    key: 'An MCA expert group recommended that a valuation report for corporate transactions cover background (company, transaction, key financials, capital and shareholding before and after, six-month price and volume data, related-party issues), purpose and appointing authority, identity of the valuer and experts, conflicts and fee arrangements, dates, sources, procedures, methodology with reasons and weights, major factors, a clear conclusion, and caveats that do not disclaim the valuer’s duty of care — closely matching Rule 8 of the Valuation Rules.',
+    body: [
+      { type: 'list', items: [
+        'Where the valuer’s firm also advises on the deal, the report should describe the Chinese walls and confirm that the valuation team shared no advisory perspective and did not advocate management’s position.',
+        'Procedures typically include review of past financials and projections, industry and SWOT analysis, comparison with similar transactions and listed companies, management discussions and review of key agreements.',
+        'The report should affirm that management’s assumptions were reviewed and that information and time were adequate, or say what was missing.',
+        'Major factors: size and materiality of the holding, minority or controlling interest, changes in control, dividends, past profits, asset–liability mix and marketability.',
+        'Keep working papers: they support the conclusion if it is challenged.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-13-t15', title: 'Start-up valuation and economic value added',
+    key: 'Young, high-growth companies are valued mostly on future prospects through successive funding rounds, so their valuations can rise and fall sharply with competition and market conditions; economic value added (EVA) measures whether a business earns more than its cost of capital — net operating profit after tax less a charge for the capital employed at the WACC — and is used to judge whether a restructuring creates value.',
+    body: [
+      { type: 'example', text: 'A division earns NOPAT of ₹36 crore on capital employed of ₹250 crore; its WACC is 12%. EVA = 36 − 12% × 250 = 36 − 30 = ₹6 crore: it creates value. If a merger lifts NOPAT to ₹42 crore but requires ₹100 crore of extra capital, EVA = 42 − 12% × 350 = 0: the extra profit just covers the cost of the added capital.' },
+      { type: 'casestudy', ref: 'cs-01', text: 'Flipkart (2007–2018): from small seed and venture rounds, through a 2014 round at about US$7 billion and a peak near US$15 billion in 2015, a 2017 SoftBank investment at a lower valuation of about US$11.6 billion, to Walmart’s 2018 purchase of about 77% for US$16 billion, valuing it at about US$20.8 billion.' },
+      { type: 'list', items: [
+        'Sweat equity is issued for non-cash consideration such as know-how, brands, designs or patents contributed by directors or employees, and must be valued by a registered valuer.'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-13'].cases = {
+  'cs-01': {
+    title: 'Flipkart’s valuation journey',
+    citation: 'Funding rounds 2009–2017; Walmart acquisition announced 9 May 2018',
+    text: 'Flipkart was founded in 2007 by Sachin Bansal and Binny Bansal as an online bookseller. It raised small early rounds from Accel and then Tiger Global from 2009, and its valuation rose quickly with growth in Indian e-commerce. By 2014 it raised US$1 billion at a valuation of about US$7 billion (it had passed US$1 billion earlier; the module wrongly calls the 2014 round its first billion-dollar valuation), and in 2015 it reached a peak of about US$15 billion.\nIntense competition from Amazon and heavy losses led investors to mark down their holdings, and in 2017 SoftBank’s Vision Fund invested about US$2.5 billion at a valuation of roughly US$11.6 billion — below the peak. In May 2018 Walmart agreed to buy about 77% of Flipkart for about US$16 billion, valuing it at about US$20.8 billion and giving many early investors an exit.\nThe case shows that start-up valuations are set by negotiated funding rounds that reflect growth, competition and investor sentiment rather than current earnings, and can move down as well as up. The Walmart deal also led to tax withholding and FEMA questions for the selling non-resident investors.'
+  },
+  'cs-02': {
+    title: 'IDFC Bank–Capital First merger',
+    citation: 'Announced 13 January 2018; effective 18 December 2018',
+    text: 'IDFC Bank, a young universal bank with a largely wholesale loan book, agreed to merge Capital First, a profitable retail-focused NBFC led by V. Vaidyanathan, into itself. The combined entity was expected to have assets under management of about ₹88,000 crore, around 194 branches and over 5 million customers.\nThe agreed share-exchange ratio was 139 IDFC Bank shares for every 10 Capital First shares, i.e. 13.9 IDFC Bank shares for each Capital First share, reflecting Capital First’s much higher earnings and market value per share. The scheme needed approvals from the RBI, SEBI and the stock exchanges, the CCI, shareholders and the NCLT. It took effect in December 2018, the bank was renamed IDFC First Bank, and Vaidyanathan became its managing director and CEO.\nThe case illustrates how a swap ratio is expressed and the importance of stating which company’s shares are issued for which.'
+  }
+};
+
+/* ───────────── Chapter 14 · Insolvency ───────────── */
+LEARN.crvi['crvi-14'] = [
+  {
+    id: 'crvi-14-t01', title: 'Insolvency, bankruptcy and liquidation',
+    key: 'Insolvency is a state — a debtor’s inability to pay debts as they fall due, or liabilities exceeding assets; bankruptcy is a legal status declared by an order (under the IBC, a bankruptcy order under s.126 against an individual or firm, s.79(3)–(4)); liquidation is the legal process of winding up a corporate person by selling its assets through a liquidator, which is what follows for a company when insolvency is not resolved.',
+    body: [
+      { type: 'list', items: [
+        '“Bankruptcy” is traced to the Italian banca rotta — the broken bench of a medieval money-changer who could not pay.',
+        'A debtor may fail financially (cash inflows and outflows mismatched though the business earns) or as a business (the model no longer generates enough revenue); a good process helps creditors tell the two apart and keep viable businesses alive.',
+        'The role of insolvency law is to channel creditors’ competing claims into an orderly, time-bound negotiation, reducing information gaps and the “common pool” rush to grab assets.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-14-t02', title: 'Insolvency law in the UK and the USA',
+    key: 'English bankruptcy law began as a creditor-friendly, near-criminal statute in 1542 and softened from the Statutes of Anne (1705, 1711), which allowed discharge; the UK Insolvency Act 1986, following the Cork Report (1982), consolidated corporate and personal insolvency and introduced a rescue culture through company voluntary arrangements, administration and administrative receivership; in the US, the Bankruptcy Code (title 11, 1978) provides Chapter 7 liquidation, Chapter 9 municipalities, Chapter 11 debtor-in-possession reorganisation, Chapter 12 family farmers and fishermen, Chapter 13 individuals with regular income and Chapter 15 cross-border cases.',
+    body: [
+      { type: 'list', items: [
+        'CVA: binding arrangement with creditors approved by 75% in value of those voting.',
+        'Administration: an administrator runs the company under a moratorium to rescue it or sell the business for a better result than liquidation.',
+        'Administrative receivership has been largely abolished for floating charges created after 15 September 2003 (Enterprise Act 2002); the Corporate Insolvency and Governance Act 2020 added a standalone moratorium and the Part 26A restructuring plan with cross-class cram-down. The Insolvency Rules 1986 were replaced by the Insolvency (England and Wales) Rules 2016.',
+        'US: the Constitution (Art I, s.8, cl.4) gives Congress power over bankruptcy; temporary Acts of 1800, 1841 and 1867 preceded the permanent 1898 Act; Chapter 15 (2005) adopts the UNCITRAL Model Law on Cross-Border Insolvency.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-14-t03', title: 'History of insolvency law in India',
+    key: 'Indian insolvency law grew from English law — sections 23–24 of the Government of India Act 1800, the 1828 statute creating insolvency courts in the Presidency towns, the Indian Insolvency Act 1848, the Presidency Towns Insolvency Act 1909 and the Provincial Insolvency Act 1920 for individuals and firms — while corporate distress was spread across SICA 1985 (BIFR), the RDDBFI Act 1993 (DRTs), SARFAESI 2002 and the winding-up provisions of the Companies Acts; bankruptcy and insolvency are in Entry 9 of the Concurrent List.',
+    body: [
+      { type: 'list', items: [
+        'Committees: Third Law Commission (1964); Tiwari Committee (1981) → SICA; Narasimham I (1991) → RDDBFI Act; Narasimham II (1998) and Andhyarujina → SARFAESI; Eradi Committee (1999) → NCLT and repeal of SICA; N.L. Mitra (2001) → bankruptcy code idea; J.J. Irani (2005) → company law changes and faster restructuring; Raghuram Rajan (2008) and FSLRC (2013) → financial sector reform; Bankruptcy Law Reforms Committee under T.K. Viswanathan (2014–15) → the IBC.',
+        'Problems before the IBC: overlapping laws and forums (BIFR, DRT, High Courts), debtor-in-possession abuse under SICA, and long delays — World Bank data put resolution at about 4.3 years in India against about 1 year in the UK.',
+        'SICA was repealed from 1 December 2016, when the IBC’s corporate provisions began.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-14-t04', title: 'The Insolvency and Bankruptcy Code, 2016',
+    key: 'The IBC, drafted on the BLRC’s report, received assent on 28 May 2016 and consolidates the law on reorganisation and insolvency resolution of corporate persons, partnership firms and individuals in a time-bound manner, to maximise the value of assets, promote entrepreneurship and availability of credit, and balance all stakeholders’ interests (including changing the priority of government dues), with the IBBI as regulator.',
+    body: [
+      { type: 'list', items: [
+        'Introduced in the Lok Sabha on 21 December 2015, examined by a Joint Committee, passed by the Lok Sabha on 5 May and the Rajya Sabha on 11 May 2016; provisions commenced in stages (corporate insolvency from 1 December 2016).',
+        'Applies (s.2) to companies, special-Act companies, LLPs, other notified bodies, personal guarantors to corporate debtors, partnership and proprietorship firms, and individuals.',
+        'Part III (individuals and firms) is in force only for personal guarantors to corporate debtors (from 1 December 2019); the rest awaits notification, so the old Presidency Towns and Provincial Insolvency Acts still apply to other individuals until it does.',
+        'Major amendments: 2017–18 (s.29A ineligibility, homebuyers as financial creditors, voting thresholds lowered to 66%), 2019 (330-day cap, binding effect on governments), 2020 (₹1 crore threshold power and minimum numbers for allottee and bondholder applications, s.32A immunity for new owners), 2021 (pre-packaged process for MSMEs).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-14-t05', title: 'How the Code is organised',
+    key: 'The Code has 255 sections in five Parts — I Preliminary (ss.1–3); II corporate persons: CIRP (6–32), liquidation (33–54), pre-packaged process (54A–54P), fast track (55–58), voluntary liquidation (59), adjudicating authority (60–67), offences (68–77); III individuals and firms: fresh start (80–93), insolvency resolution (94–120), bankruptcy (121–148), administration of the estate (149–178), adjudicating authority (179–187); IV regulation of IPs, IPAs and IUs (188–223); V miscellaneous (224–255) — with schedules amending other Acts.',
+    body: [
+      { type: 'list', items: [
+        'Schedules 1–11 amend the Partnership Act, Central Excise Act, Income-tax Act, Customs Act, RDDBFI Act, Finance Act 1994, SARFAESI, SICA Repeal Act, Payment and Settlement Systems Act, LLP Act and Companies Act 2013; a Twelfth Schedule lists the Acts relevant to s.29A(d) disqualification.',
+        'Section 238 gives the Code overriding effect over inconsistent laws.',
+        'Section 1(3) allows different commencement dates for different provisions.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-14-t06', title: 'Salient features of the Code',
+    key: 'The Code separates the commercial decision (taken by creditors, run by an insolvency professional) from the judicial one (the NCLT or DRT ensuring due process); a CIRP may be started by a financial creditor, an operational creditor or the corporate debtor itself on a default of at least ₹1 crore; the process runs 180 days extendable once by 90, within an outer limit of 330 days including litigation; and if no resolution plan is approved, the company is liquidated and the proceeds distributed by a statutory waterfall.',
+    body: [
+      { type: 'list', items: [
+        'Minimum default raised from ₹1 lakh to ₹1 crore from 24 March 2020; ₹10 lakh for the MSME pre-packaged process (notification of 9 April 2021).',
+        'Financial service providers are excluded from “corporate person”; under s.227 and the FSP Rules 2019 the government has notified NBFCs (including housing finance companies) with assets of ₹500 crore or more for a modified process started by the RBI (DHFL was the first).',
+        'Section 10A barred applications for defaults arising between 25 March 2020 and 24 March 2021 (COVID-19).',
+        'Offences: for example, concealing property or fraudulent transactions by officers attract imprisonment of three to five years and fine of ₹1 lakh to ₹1 crore (s.68–69).',
+        'An Insolvency and Bankruptcy Fund under s.224 receives grants and contributions; a contributor in proceedings may withdraw up to its contribution for workmen’s dues or protecting assets.',
+        'Cross-border insolvency: ss.234–235 allow reciprocal agreements and letters of request; a draft Part Z based on the UNCITRAL Model Law has not yet been enacted.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'Swiss Ribbons v Union of India (SC, 2019): the Code’s constitutionality was upheld, including the distinction between financial and operational creditors, s.12A withdrawal, s.29A ineligibility and the CoC’s commercial wisdom; the Court noted that the Code is a beneficial law for the corporate debtor’s revival, not a recovery statute.' }
+    ]
+  },
+  {
+    id: 'crvi-14-t07', title: 'Who cannot apply, and the timeline',
+    key: 'Under s.11 a corporate debtor cannot start a CIRP against itself if it is already in a CIRP or pre-pack, completed a CIRP (or had a pre-pack plan approved) in the preceding twelve months, violated a resolution plan approved in the past twelve months, or is under a liquidation order — though it may still file against its own debtors — and the 330-day outer limit is directory, not absolute: the Supreme Court in Essar Steel struck down the word “mandatorily” and allows extension in exceptional cases.',
+    body: [
+      { type: 'example', text: 'X Ltd’s CIRP was admitted on 1 April. The 180-day period ends on 27 September; with a 90-day extension, 26 December. If an appeal stayed the process for 60 days, the NCLT may exclude that period (Quinn Logistics, NCLAT 2018), but the total including litigation should ordinarily end within 330 days of 1 April.' },
+      { type: 'list', items: [
+        'Financial and operational creditors of a debtor in a pre-pack cannot file a CIRP (s.11(aa)).',
+        'Exclusions recognised by NCLAT: stays by courts, no RP functioning, delay between admission and RP taking charge, reserved orders, restoration after appeal, and other justified circumstances.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-14-t08', title: 'Priority of payments in liquidation',
+    key: 'Section 53 distributes liquidation proceeds in this order: CIRP and liquidation costs; then workmen’s dues for 24 months and secured creditors who relinquished their security, equally; then employees’ wages for 12 months; then unsecured financial creditors; then government dues for two years and the unpaid balance of secured creditors who enforced their security; then remaining debts; then preference shareholders; and lastly equity shareholders — moving government dues well below where they ranked under the Companies Act.',
+    body: [
+      { type: 'example', text: 'Liquidation realises ₹100 crore. Costs ₹5 crore → balance ₹95 crore. Workmen’s dues (24 months) ₹10 crore and relinquishing secured creditors ₹110 crore rank equally: ₹95 crore is shared 10 : 110, so workmen get about ₹7.9 crore and secured creditors about ₹87.1 crore. Nothing is left for employees, unsecured financial creditors, government dues or shareholders.' },
+      { type: 'list', items: [
+        'The module’s order (“unsecured creditors” fourth, then government dues) is broadly right, but only unsecured financial creditors rank fourth; unsecured operational creditors are among “remaining debts”.',
+        'Any contractual or inter-creditor arrangement that disturbs equal ranking within a class is disregarded (s.53(2)).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-14-t09', title: 'The Insolvency and Bankruptcy Board of India',
+    key: 'The IBBI, established on 1 October 2016 under s.188, regulates both the profession (insolvency professionals, IPAs, information utilities and, under the Companies Act, registered valuers) and the processes under the Code: it registers and supervises intermediaries, sets standards and curricula, inspects and investigates, makes regulations after public consultation, and has civil-court powers for discovery, summons, inspection and commissions (s.196).',
+    body: [
+      { type: 'list', items: [
+        'Board: chairperson, three ex officio members from the Ministries of Finance, Corporate Affairs and Law, one RBI nominee, and five others appointed by the Central Government (at least three whole-time).',
+        'Term: five years or until 65, whichever is earlier, with reappointment possible (s.189(4)); removal on grounds in s.190 (undischarged bankrupt, incapacity, moral turpitude, abuse of position — the last only after a hearing).',
+        'Section 196(2): model bye-laws for IPAs covering competence, ethics, non-discriminatory membership, governance, grievance redressal and discipline.',
+        'Key regulations: CIRP Regulations 2016, Liquidation Process Regulations 2016, Voluntary Liquidation Regulations 2017, Insolvency Professionals Regulations 2016, Information Utilities Regulations 2017, Pre-packaged Process Regulations 2021.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-14-t10', title: 'Insolvency professionals and their agencies',
+    key: 'An insolvency professional (s.3(19)) is enrolled with an IPA and registered with the IBBI (ss.206–207) and acts as interim resolution professional, resolution professional, liquidator, bankruptcy trustee or resolution professional in individual cases; IPAs (s.3(20)) — the ICSI Institute of Insolvency Professionals, the Indian Institute of Insolvency Professionals of ICAI and the IPA of the Institute of Cost Accountants — enrol IPs, set conduct standards, issue the authorisation for assignment, monitor members and discipline them (s.204).',
+    body: [
+      { type: 'list', items: [
+        'Code of conduct (s.208(2)): reasonable care and diligence, comply with IPA bye-laws, allow inspection of records, file records of proceedings with the IBBI and IPA, and act as specified.',
+        'In a CIRP the IP takes over management, verifies claims, constitutes the committee of creditors, runs the business as a going concern, prepares the information memorandum and invites resolution plans.',
+        'Insolvency professional entities (companies, LLPs, partnerships of IPs) may provide support services.',
+        'An authorisation for assignment, valid up to five years, is needed to accept an assignment (since 2020).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-14-t11', title: 'Adjudicating authorities and information utilities',
+    key: 'For corporate persons and their personal guarantors the adjudicating authority is the NCLT (s.5(1), s.60), with appeals to the NCLAT and then the Supreme Court; for individuals and firms it is the DRT (s.79(1), s.179), with appeals to the DRAT; civil courts are barred (ss.63, 180); information utilities (s.3(21)) store authenticated financial information — debts, defaults, security — so that default can be proved quickly, and must keep it in a universally accessible format, authenticate it with all parties and give access as specified (s.214).',
+    body: [
+      { type: 'list', items: [
+        'Section 60(5): the NCLT decides any application or claim by or against the corporate debtor and any question of priorities, law or fact arising out of or in relation to the insolvency — but not disputes merely incidental to it (Gujarat Urja v Amit Gupta, SC 2021).',
+        'Where a CIRP of the corporate debtor is pending, insolvency of its personal guarantor goes to the same NCLT (s.60(2)).',
+        'National E-Governance Services Ltd (NeSL) is the only registered IU; its record of default is accepted as evidence, and since 2022 the CIRP Regulations expect financial creditors to file it.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-14-t12', title: 'Key general definitions (s.3)',
+    key: 'A claim is a right to payment, or to a remedy for breach of contract giving rise to payment, whether or not reduced to judgment, fixed or disputed, secured or unsecured; a debt is a liability in respect of a claim that is due; a default is non-payment of any part or instalment of a debt once due and payable; a creditor includes financial, operational, secured and unsecured creditors and decree-holders; a corporate debtor is a corporate person owing a debt to anyone; and a corporate person excludes financial service providers.',
+    body: [
+      { type: 'list', items: [
+        'Security interest includes mortgage, charge, hypothecation and assignment, but not a performance guarantee.',
+        'Person (s.3(23)) includes individuals, HUFs, companies, trusts, firms, LLPs, statutory entities and non-residents; a trade union is a person (JK Jute Mill Mazdoor Morcha, SC 2019), but a proprietorship cannot sue in its own name (NCLT rulings).',
+        'NHAI is not a corporate person under s.3(7) (Hindustan Construction Co., SC 2019).',
+        'A corporate guarantor for a non-corporate borrower is still a corporate debtor (Laxmi Pat Surana, SC 2021).',
+        'A decree-holder is a creditor under s.3(10) but cannot use s.7 merely to execute a decree (Sushil Ansal v Ashok Tripathi, NCLAT 2020).'
+      ] },
+      { type: 'caselaw', ref: 'cs-02', text: 'Innoventive Industries v ICICI Bank (SC, 2017): default under s.3(12) is very wide — non-payment of even part or an instalment of a due debt — and once the NCLT is satisfied that a financial debt is in default, it must admit a s.7 application.' }
+    ]
+  },
+  {
+    id: 'crvi-14-t13', title: 'Financial creditors and financial debt',
+    key: 'A financial debt (s.5(8)) is a debt disbursed against consideration for the time value of money — loans with interest, acceptance credits, bonds and debentures, finance leases, receivables discounted with recourse, transactions with the commercial effect of a borrowing (including amounts raised from real-estate allottees), derivatives at market value, counter-indemnities for bank guarantees and letters of credit, and guarantees of any of these — and a financial creditor (s.5(7)) is anyone to whom it is owed, including an assignee.',
+    body: [
+      { type: 'list', items: [
+        'Homebuyers are financial creditors (Explanation to s.5(8)(f), 2018; upheld in Pioneer Urban); since 2020 an allottee application needs at least 100 allottees or 10% of them in the same project.',
+        'A joint development agreement with reciprocal obligations is not a financial debt (Vipul v Solitaire Buildmart, NCLAT 2020); an interest-bearing security deposit can be (Magicon Impex, NCLT 2021).',
+        'Voting share in the CoC is proportional to each financial creditor’s financial debt (s.5(28)).',
+        'Related-party financial creditors are excluded from the CoC (s.21(2)).'
+      ] },
+      { type: 'caselaw', ref: 'cs-04', text: 'Pioneer Urban Land v Union of India (SC, 2019): treating allottees as financial creditors is constitutional; the 2018 Explanation only clarified that amounts raised from allottees always had the commercial effect of borrowing.' },
+      { type: 'caselaw', ref: 'cs-06', text: 'Phoenix ARC v Spade Financial (SC, 2021): collusive arrangements between a lender and the debtor are not financial debt, and a creditor that stops being a related party only to enter the CoC can still be excluded.' }
+    ]
+  },
+  {
+    id: 'crvi-14-t14', title: 'Operational creditors, operational debt and dispute',
+    key: 'An operational debt (s.5(21)) is a claim for goods or services, including employment, or a statutory due payable to central, state or local government, and an operational creditor (s.5(20)) is the person owed it; an operational creditor must first serve a demand notice, and a CIRP cannot be admitted if there is a real pre-existing dispute (s.5(6): a suit or arbitration on the existence or amount of the debt, quality of goods or services, or breach of warranty, read broadly).',
+    body: [
+      { type: 'list', items: [
+        'Workmen individually are operational creditors (Tayo Rolls, NCLAT 2018); a trade union can file on their behalf as a person (JK Jute Mill, SC 2019).',
+        'An advance paid for goods or services that were not supplied is an operational debt (Chipsan Aviation v Punj Lloyd Aviation, NCLAT 2022).',
+        'A dispute between rival shareholder groups, or a unilateral transfer of liability, is not a dispute with the operational creditor (Chetan Sharma, NCLAT 2018).'
+      ] },
+      { type: 'caselaw', ref: 'cs-03', text: 'Mobilox Innovations v Kirusa Software (SC, 2017): the NCLT only checks whether a plausible dispute existed before the demand notice — not a feeble argument or bluster — without deciding who will win; if one exists, the application must be rejected.' }
+    ]
+  },
+  {
+    id: 'crvi-14-t15', title: 'Other corporate definitions (s.5)',
+    key: 'Section 5 defines the CIRP vocabulary: corporate applicant (the debtor, an authorised member or partner, the person managing its operations, or one controlling its finances), insolvency commencement date (date of admission), initiation date (date of filing), insolvency resolution process costs (interim finance, RP’s fees, running the business, government costs), related party (directors, KMP, their relatives and connected entities, 20% voting links, common control), resolution applicant, resolution plan (which may include merger, amalgamation or demerger) and resolution professional.',
+    body: [
+      { type: 'list', items: [
+        'Personal guarantor (s.5(22)): an individual surety for a corporate debtor; corporate guarantor (s.5(5A)): a corporate surety.',
+        'A creditor may proceed against a corporate guarantor without first starting a CIRP against the borrower; approval of the borrower’s resolution plan does not discharge guarantors (Lalit Kumar Jain, SC 21 May 2021, which upheld the 2019 notification on personal guarantors — the module cites only the 2020 transfer order).',
+        'Dues for essential supplies during the moratorium count as resolution process costs.',
+        'Information memorandum: prepared by the RP under s.29 for prospective resolution applicants.'
+      ] },
+      { type: 'caselaw', ref: 'cs-05', text: 'State Tax Officer v Rainbow Papers (SC, 2022): a state’s statutory first charge under the Gujarat VAT Act made it a secured creditor ranking under s.53(1)(b), and a plan ignoring those dues could be rejected. The IBC (Amendment) Bill, 2025 proposes to clarify that security interest must arise by agreement, not merely by law — check whether it has been enacted.' }
+    ]
+  },
+  {
+    id: 'crvi-14-t16', title: 'Individuals and firms: key definitions (s.79)',
+    key: 'Part III uses its own terms: the DRT is the adjudicating authority; a bankrupt is a person adjudged bankrupt under s.126 (and each partner of a bankrupt firm); excluded assets (tools of trade, basic household goods, ornaments of religious use, life policies and pensions, and one dwelling up to a prescribed value) stay with the debtor; excluded debts (fines, damages for negligence or breach, maintenance, student loans) are not discharged; and qualifying debt for the fresh start process excludes secured and excluded debts and debts incurred in the three months before applying.',
+    body: [
+      { type: 'list', items: [
+        'Fresh start (when notified): gross annual income up to ₹60,000, assets up to ₹20,000, qualifying debts up to ₹35,000, no owned dwelling, and no previous fresh start in five years.',
+        'Immediate family: spouse, dependent children and dependent parents.',
+        'Associate of the debtor: family and relatives, partners, employer or employee, trustees for the debtor and companies the debtor controls.',
+        'Repayment plan: prepared by the debtor with the resolution professional for the creditors’ approval; if it fails, a bankruptcy order may follow.'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-14'].cases = {
+  'cs-01': {
+    title: 'Swiss Ribbons Pvt Ltd v Union of India',
+    citation: '(2019) 4 SCC 17 (SC, 25 January 2019)',
+    text: 'Several corporate debtors challenged key parts of the IBC under Articles 14, 19 and 21: the difference in treatment between financial and operational creditors (only financial creditors vote in the CoC), the NCLT and NCLAT’s administration under the Ministry of Corporate Affairs, s.12A (withdrawal with 90% CoC approval), s.29A (ineligible resolution applicants) and s.53 (the liquidation waterfall).\nThe Supreme Court upheld the Code. It held that financial creditors, usually banks and institutions involved from the start in assessing viability, are intelligibly different from operational creditors, whose contracts are mostly for supplies; the classification has a rational link to the Code’s object of reviving the debtor. Section 29A is aimed at keeping out those whose conduct contributed to default, and “related party” in s.29A(j) must be read to cover only persons connected with the business. It directed that NCLAT benches be set up and that the tribunals be administered by the Ministry of Law.\nThe Court described the Code as a beneficial law that puts the corporate debtor back on its feet, not a mere recovery statute, and noted the change from a “debtor in possession” to a “creditor in control” regime.'
+  },
+  'cs-02': {
+    title: 'Innoventive Industries Ltd v ICICI Bank',
+    citation: '(2018) 1 SCC 407 (SC, 31 August 2017)',
+    text: 'ICICI Bank filed a s.7 application against Innoventive. The company argued that the Maharashtra Relief Undertakings (Special Provisions) Act, 1958 had suspended its liabilities, so no debt was due.\nThe Supreme Court, in its first detailed judgment on the Code, explained its scheme. Default means non-payment of debt when even part or an instalment has become due and payable. For a financial creditor’s application, the NCLT must only see whether a default has occurred from the records of an information utility or other evidence; if it has, the application must be admitted unless incomplete. For operational creditors, the debtor can point to a pre-existing dispute. The state law could not prevail because the IBC, a later parliamentary law on a concurrent subject, overrides it under Article 254.'
+  },
+  'cs-03': {
+    title: 'Mobilox Innovations Pvt Ltd v Kirusa Software Pvt Ltd',
+    citation: '(2018) 1 SCC 353 (SC, 21 September 2017)',
+    text: 'Kirusa, an operational creditor, sent a demand notice for unpaid invoices. Mobilox replied that it had withheld payment because Kirusa had breached a non-disclosure agreement. The NCLAT read “dispute” narrowly, requiring a pending suit or arbitration, and admitted the CIRP.\nThe Supreme Court reversed. The word “and” in s.8(2)(a) is to be read as “or”, and “dispute” in s.5(6) is inclusive: it covers any real dispute about the debt, not only pending proceedings. At the admission stage the NCLT does not decide the merits; it asks whether there is a plausible contention requiring further investigation, which is not a patently feeble legal argument or an assertion of fact unsupported by evidence. Since Mobilox had raised a real dispute before the demand notice, the application had to be rejected.\nThe test is applied in almost every operational-creditor application.'
+  },
+  'cs-04': {
+    title: 'Pioneer Urban Land and Infrastructure Ltd v Union of India',
+    citation: '(2019) 8 SCC 416 (SC, 9 August 2019)',
+    text: 'Real-estate developers challenged the 2018 amendment that treated amounts raised from homebuyers as having the commercial effect of borrowing, making allottees financial creditors with seats on the CoC.\nThe Supreme Court upheld the amendment. Homebuyers fund construction in instalments over time in exchange for a flat later; the time value of money is present in the arrangement, often expressly through payment plans and interest. The Explanation only clarified what s.5(8)(f) already covered. The Court rejected arguments that the RERA Act was the exclusive remedy: the two laws can operate together, and the IBC prevails in case of conflict. It also noted safeguards against speculative or frivolous applications by homebuyers.\nIn 2020 the Code was amended to require at least 100 allottees or 10% of the allottees of a project to apply jointly, which the Court upheld in Manish Kumar v Union of India (2021).'
+  },
+  'cs-05': {
+    title: 'State Tax Officer v Rainbow Papers Ltd',
+    citation: '(2023) 9 SCC 545 (SC, 6 September 2022)',
+    text: 'Rainbow Papers was in CIRP. The State of Gujarat claimed VAT dues, relying on s.48 of the Gujarat VAT Act, 2003, which gives the state a first charge on the dealer’s property. The RP treated the state as an operational creditor and the approved resolution plan paid it little.\nThe Supreme Court held that a security interest under the IBC may be created by operation of law; the state’s statutory charge made it a secured creditor, ranking with other secured creditors under s.53(1)(b), and a plan that ignored those dues did not meet s.30(2) and could be rejected by the NCLT.\nThe judgment caused concern because it seemed to restore government dues to a priority Parliament had removed; later decisions confined it to its facts, and the IBC (Amendment) Bill, 2025 proposes to provide that security interest must be created by agreement, not merely by law.'
+  },
+  'cs-06': {
+    title: 'Phoenix ARC Pvt Ltd v Spade Financial Services Ltd',
+    citation: '(2021) 3 SCC 475 (SC, 1 February 2021)',
+    text: 'In the CIRP of AAA Landmark, Spade Financial and AAA Landmark Ltd claimed to be financial creditors. Evidence showed they were connected with the corporate debtor’s promoters and that their “loans” were collusive arrangements, and they had ceased to be related parties shortly before the CIRP.\nThe Supreme Court held that collusive transactions dressed up as loans are not financial debt. The purpose of excluding related parties from the CoC under the first proviso to s.21(2) is to stop insiders from controlling the process; the bar depends on the relationship with the debtor, not the debt itself. A creditor that is not a related party at the time is generally entitled to sit in the CoC, but one that shed its related-party status only to get in and influence the CIRP can be excluded.'
+  }
+};
+
+/* ───────────── Chapter 15 · Application for Corporate Insolvency Resolution Process ───────────── */
+LEARN.crvi['crvi-15'] = [
+  {
+    id: 'crvi-15-t01', title: 'What the CIRP is for',
+    key: 'The corporate insolvency resolution process is a time-bound, creditor-driven process in which, on a default of at least ₹1 crore, the NCLT admits an application, a moratorium freezes claims, an insolvency professional takes over management, and the committee of financial creditors decides — within 180 days, extendable once by 90, and ordinarily within 330 days in all — whether to approve a resolution plan that keeps the company alive as a going concern, failing which it is liquidated.',
+    body: [
+      { type: 'list', items: [
+        'The BLRC’s design: early, easy entry on default; a calm period under moratorium; a “creditor in control” regime replacing debtor in possession; decisions on viability left to creditors’ commercial judgment; and the NCLT supervising process, not merits.',
+        'Resolution is the aim, not recovery: the Code seeks to maximise the value of the debtor’s assets, so liquidation is the last resort.',
+        'Before the IBC, SICA protected promoters through BIFR references that lasted years while the business decayed.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-15-t02', title: 'Who may start a CIRP',
+    key: 'A CIRP can be started by a financial creditor, alone or jointly, including on behalf of all creditors of a class (s.7); by an operational creditor after serving a demand notice (ss.8–9); or by the corporate applicant — the debtor itself through an authorised member, partner, manager or person controlling its finances (s.10); and, for notified financial service providers, only by the appropriate regulator, such as the RBI for large NBFCs (s.227).',
+    body: [
+      { type: 'list', items: [
+        'Financial creditor applications for allottees of a real-estate project or holders of securities need at least 100 of them or 10% of the class, whichever is less (s.7(1), provisos added 2020).',
+        'A foreign creditor can apply; an operational creditor need not produce a certificate from an Indian financial institution under s.9(3)(c), which is directory (Macquarie Bank v Shilpi Cable, SC 2017).',
+        'Debtors within s.11 (already in CIRP, recently resolved, under liquidation, plan violated) cannot be the subject of a fresh application in that period.',
+        'For defaults between 25 March 2020 and 24 March 2021 no application can ever be filed (s.10A).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-15-t03', title: 'Application by a financial creditor (s.7)',
+    key: 'A financial creditor files Form 1 with the NCLT, with the record of default from an information utility or other evidence, the name of a proposed interim resolution professional with that IP’s written consent in Form 2, and the prescribed fee; the NCLT ascertains within 14 days whether a default has occurred, and admits the application if there is a default, the application is complete and no disciplinary proceedings are pending against the proposed IRP, or otherwise rejects it after giving seven days to cure defects.',
+    body: [
+      { type: 'list', items: [
+        'Form 1 parts: particulars of the applicant, the corporate debtor, the proposed IRP, the financial debt (amount, date of default, security, documents) and evidence of default.',
+        'Default may be on a debt owed to any financial creditor, not only the applicant (Explanation to s.7(1)).',
+        'Copy of the application must be sent to the corporate debtor and the IBBI (NCLT Rules, rule 4).',
+        'The insolvency commencement date is the date of admission (s.5(12)); the initiation date is the date of filing (s.5(11)).',
+        'Fee: originally ₹25,000 for Form 1; the Schedule to the Application Rules has since been revised, so check the current fee.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'B.K. Educational Services v Parag Gupta (SC, 2018): the Limitation Act applies to applications under ss.7 and 9; Article 137 gives three years from the date of default, so time-barred debts cannot be used to start a CIRP.' }
+    ]
+  },
+  {
+    id: 'crvi-15-t04', title: 'Admission: discretion and the 14-day period',
+    key: 'The 14-day periods for admitting or rejecting applications under ss.7, 9 and 10 are directory, not mandatory; and although s.7(5)(a) says the NCLT “may” admit, the Supreme Court has held that once a debt and a default are established the NCLT should admit, the narrow discretion recognised in Vidarbha Industries (2022) being confined to its facts (M. Suresh Kumar Reddy v Canara Bank, 2023).',
+    body: [
+      { type: 'list', items: [
+        'Delay in disposing of applications is common; reasons must be recorded where the NCLT does not decide within 14 days (s.64).',
+        'The IBC (Amendment) Bill, 2025 proposes to make admission on proof of default and a complete application mandatory and to fix a 14-day timeline more firmly — check whether it has been enacted.',
+        'Limitation: an acknowledgment of debt in the debtor’s balance sheet can extend limitation under s.18 of the Limitation Act (Asset Reconstruction Co v Bishal Jaiswal, SC 2021).',
+        'Malicious or fraudulent initiation for purposes other than resolution attracts a penalty of ₹1 lakh to ₹1 crore (s.65).'
+      ] },
+      { type: 'caselaw', ref: 'cs-02', text: 'Surendra Trading Co v Juggilal Kamlapat Jute Mills (SC, 2017): the seven-day period to remove defects and the 14-day admission period are directory; the NCLT can allow defects to be cured later for reasons recorded.' }
+    ]
+  },
+  {
+    id: 'crvi-15-t05', title: 'Operational creditor: demand notice (s.8)',
+    key: 'On default an operational creditor must first deliver a demand notice in Form 3, or a copy of an invoice demanding payment with Form 4, to the corporate debtor; the debtor then has 10 days to show a pre-existing dispute (a pending suit or arbitration, or any genuine dispute raised earlier) or proof of payment, and only if it does neither may the creditor apply under s.9.',
+    body: [
+      { type: 'draft', title: 'Demand notice under section 8 (Form 3)', lines: [
+        '^FORM 3',
+        '^[See clause (a) of sub-rule (1) of rule 5 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016]',
+        '^FORM OF DEMAND NOTICE BY OPERATIONAL CREDITOR UNDER SECTION 8 OF THE INSOLVENCY AND BANKRUPTCY CODE, 2016',
+        '>Date: {{date}}',
+        'To, The Managing Director, {{corporate debtor}}, {{registered office address}}',
+        'Subject: Demand notice for unpaid operational debt due from {{corporate debtor}}',
+        'Madam/Sir,',
+        '[[This letter is a demand notice by {{operational creditor}} for payment of the unpaid operational debt due from {{corporate debtor}}.]]',
+        '|Particulars of operational debt|Details',
+        '|1. Total amount of debt and date of default|[[₹{{amount}} for supplies under invoices dated {{dates}}; due on {{date}} and unpaid since]]',
+        '|2. Particulars of security, if any|[[None]]',
+        '|3. Record of default with information utility, if any|[[Not applicable]]',
+        '|4. Provision of law, contract or document under which debt has become due|[[Purchase orders dated {{dates}} and invoices referred to above]]',
+        '|5. List of documents attached|[[Copies of purchase orders, invoices, delivery challans and ledger statement]]',
+        '[[If you dispute the existence or amount of the unpaid operational debt, please provide the operational creditor, within ten days of receipt of this letter, the record of the pendency of a suit or arbitration proceedings relating to the dispute filed before receipt of this letter.]]',
+        '[[If you believe that the debt has been repaid, please provide within ten days evidence of payment, such as a bank statement showing the amount debited, or a cheque encashed by the operational creditor.]]',
+        '[[If you do neither within ten days, the operational creditor will initiate a corporate insolvency resolution process under section 9 of the Code.]]',
+        '>For {{operational creditor}}',
+        '>{{name}}, {{designation}} (authorised signatory)'
+      ] },
+      { type: 'list', items: [
+        'Since 2017 an operational creditor need not file an affidavit of no dispute; the debtor’s reply decides.',
+        'A dispute raised for the first time after the demand notice does not count (Mobilox, SC 2017).',
+        'Delivery to the registered office or an email address of the debtor or its officer is valid (rule 5).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-15-t06', title: 'Application by an operational creditor (s.9)',
+    key: 'If the debtor neither pays nor shows a dispute within 10 days, the operational creditor may apply in Form 5 with a copy of the invoice or demand notice, an affidavit that no notice of dispute was received, and, optionally, a proposed IRP; the NCLT admits within 14 days if the application is complete, the debt is unpaid, notice was delivered, no notice of dispute was received or recorded with an information utility, and no disciplinary proceedings are pending against any proposed IRP.',
+    body: [
+      { type: 'list', items: [
+        'If the operational creditor proposes no IRP, the NCLT asks the IBBI to recommend one within 10 days (s.16(3)).',
+        'The ₹1 crore minimum applies to the operational creditor’s own debt; several creditors may file jointly to cross it, though tribunals have differed on joint filings by unrelated operational creditors.',
+        'An operational creditor has no vote in the CoC, but representatives of operational creditors with aggregate dues of at least 10% may attend without voting.'
+      ] },
+      { type: 'caselaw', ref: 'cs-03', text: 'Macquarie Bank v Shilpi Cable (SC, 2017): a demand notice may be sent by the creditor’s lawyer, and the certificate from a financial institution under s.9(3)(c) is not mandatory, so a foreign operational creditor without an Indian bank account can apply.' }
+    ]
+  },
+  {
+    id: 'crvi-15-t07', title: 'Application by the corporate applicant (s.10)',
+    key: 'A corporate debtor that has defaulted may itself apply in Form 6 with its books of account, a proposed resolution professional (mandatory) with his consent in Form 2, and, since 2020, a special resolution of its shareholders or a resolution of at least three-fourths of its partners approving the filing; the NCLT admits or rejects within 14 days, and may reject only if the application is incomplete or there is a disciplinary proceeding against the proposed RP.',
+    body: [
+      { type: 'draft', title: 'Special resolution approving a section 10 application', lines: [
+        '^{{COMPANY NAME}}',
+        '^CIN: {{cin}}   Registered office: {{address}}',
+        '^EXTRACT OF THE MINUTES OF THE EXTRA-ORDINARY GENERAL MEETING HELD ON {{date}} AT {{time}} AT {{venue}}',
+        '^Item No. {{number}}: Initiation of corporate insolvency resolution process',
+        '[[RESOLVED AS A SPECIAL RESOLUTION THAT pursuant to section 10 of the Insolvency and Bankruptcy Code, 2016 and rule 7 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016, the consent of the members be and is hereby accorded to the Company to file an application before the National Company Law Tribunal, {{bench}} Bench, for initiation of the corporate insolvency resolution process of the Company, the Company having committed a default of ₹{{amount}} in repayment of its debts.]]',
+        '[[RESOLVED FURTHER THAT {{name}}, a registered insolvency professional (Registration No. {{number}}), who has given written consent in Form 2, be proposed as the interim resolution professional.]]',
+        '[[RESOLVED FURTHER THAT {{name}}, Director (DIN {{din}}), be and is hereby authorised to sign and file the application in Form 6, verify affidavits, furnish the books of account and other documents, and do all acts necessary to give effect to this resolution.]]',
+        '>Certified true copy',
+        '>For {{company}}',
+        '>{{name}}, Company Secretary, Membership No. {{number}}'
+      ] },
+      { type: 'list', items: [
+        'Documents: audited financial statements and books for two years, list of assets and liabilities, list of creditors and debtors with amounts, information on any information-utility records, and the RP’s consent.',
+        'Furnishing false information in the application is an offence (s.77): fine of ₹1 lakh to ₹1 crore.',
+        'A debtor cannot use s.10 merely to defeat proceedings by creditors; the NCLT checks the bona fides.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-15-t08', title: 'Withdrawal of an admitted application (s.12A)',
+    key: 'After admission the applicant may withdraw only with the approval of 90% of the voting share of the committee of creditors, through the resolution professional in Form FA, and before the RP invites resolution plans unless reasons are given (CIRP reg 30A); before the CoC is constituted, the applicant applies to the NCLT through the IRP — and the Supreme Court has held that once a CoC exists, settlements must follow this route, not the NCLT’s or NCLAT’s inherent powers.',
+    body: [
+      { type: 'example', text: 'A Ltd’s CIRP was admitted on a ₹3 crore default to an operational creditor. The promoters pay that creditor in full. The CoC consists of four banks with voting shares of 40%, 30%, 22% and 8%. The 8% bank objects, so 92% approve and withdrawal succeeds; if the 22% bank had objected, only 78% would approve and the CIRP would continue.' },
+      { type: 'list', items: [
+        'Section 12A was added in 2018 after Uttara Foods (SC, 2017), where the Supreme Court had to use Article 142 to allow settlements.',
+        'GLAS Trust v Byju Raveendran (SC, 2024): after the CoC is constituted, withdrawal must follow s.12A and reg 30A; the NCLAT could not approve a settlement under its inherent powers bypassing the CoC.',
+        'The 90% threshold was upheld in Swiss Ribbons as giving the creditors, who bear the cost, the final word.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-15-t09', title: 'Time limit for completion (s.12)',
+    key: 'The CIRP must be completed within 180 days of the insolvency commencement date; on a resolution of the CoC passed by 66% of voting share, the RP applies and the NCLT may extend it once by up to 90 days; and the whole process, including extension and litigation, should be completed within 330 days, with cases pending on the 2019 amendment given 90 days from it.',
+    body: [
+      { type: 'list', items: [
+        'In CoC of Essar Steel v Satish Kumar Gupta (SC, 2019) the word “mandatorily” in the 330-day proviso was struck down: delay caused by the tribunal or litigation may be excluded in exceptional cases.',
+        'The NCLT and NCLAT exclude periods during stays, when no RP was functioning, or while orders were reserved (Quinn Logistics, NCLAT 2018).',
+        'Fast track CIRP (s.55–58): 90 days plus up to 45, for small companies, start-ups and others notified.',
+        'Average actual time to resolution has been well above 330 days, according to IBBI data.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-15-t10', title: 'Order on admission and public announcement (ss.13, 15)',
+    key: 'On admission the NCLT by order declares a moratorium, directs a public announcement of the CIRP and calls for claims, and appoints an interim resolution professional (s.13); the announcement (Form A) is made within three days of the IRP’s appointment, in one English and one regional newspaper and on the debtor’s and IBBI’s websites, and gives the debtor’s details, the last date for claims (14 days from the IRP’s appointment), the IRP’s details and penalties for false claims (s.15, CIRP reg 6).',
+    body: [
+      { type: 'list', items: [
+        'The IRP is appointed on the insolvency commencement date (s.16(1)); his term continues until an RP is appointed (the 30-day cap was removed in 2019).',
+        'The IRP takes over management, collects information, receives and collates claims and constitutes the CoC (ss.17–18, 21); the powers of the board of directors are suspended.',
+        'Claims: financial creditors in Form C, operational creditors in Form B, workmen in Form D or E, other creditors in Form F; late claims may be submitted until the plan is approved, but cannot be admitted afterwards.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-15-t11', title: 'Moratorium (s.14)',
+    key: 'From the insolvency commencement date until the plan is approved or a liquidation order is made, s.14 bars the institution or continuation of suits and proceedings against the corporate debtor (including execution of decrees and arbitration), transfer or encumbrance of its assets, enforcement of security (including under SARFAESI), and recovery of property it occupies by owners or lessors; essential supplies may not be cut off, and since 2020 licences, permits and other government grants cannot be terminated or suspended on the ground of insolvency if current dues are paid.',
+    body: [
+      { type: 'list', items: [
+        'Exceptions (s.14(3)): notified transactions with financial regulators, and the surety’s liability under a guarantee — a creditor can still sue personal or corporate guarantors.',
+        'Supplies of goods or services critical to the business may not be stopped during the moratorium, except where the debtor fails to pay for them (s.14(2A)).',
+        'The moratorium covers proceedings against the corporate debtor, not criminal proceedings against directors (P. Mohanraj v Shah Brothers, SC 2021, held that s.138 NI Act proceedings against the company are stayed, but not those against its officers).',
+        'It does not stop tax assessments, but recovery is barred; PMLA attachments are not covered according to NCLAT in Varrsana Ispat (2019), a position the Code’s 2020 s.32A immunity partly addresses for new owners.'
+      ] },
+      { type: 'caselaw', ref: 'cs-04', text: 'Alchemist ARC v Hotel Gaudavan (SC, 2017): arbitration proceedings started after the moratorium was declared are non est in law; the moratorium is a calm period during which no proceedings may be started or continued against the debtor.' },
+      { type: 'caselaw', ref: 'cs-05', text: 'State Bank of India v V. Ramakrishnan (SC, 2018): the moratorium protects only the corporate debtor, not its personal guarantors, whose liability creditors may enforce separately.' }
+    ]
+  },
+  {
+    id: 'crvi-15-t12', title: 'Limits of the moratorium and the NCLT’s jurisdiction',
+    key: 'The moratorium protects the debtor’s assets but not property it does not own, statutory public-law decisions, or matters outside insolvency: the NCLT can decide questions arising out of the insolvency under s.60(5), but it cannot sit in judgment over decisions of governments in the exercise of public-law powers, such as forfeiture of a mining lease, which must be challenged in a High Court under Article 226.',
+    body: [
+      { type: 'list', items: [
+        'A lessor cannot recover premises occupied by the debtor during the moratorium (s.14(1)(d)), even under a statutory lease (Rajendra Bhutta v MHADA, SC 2020).',
+        'Termination of a contract solely because of insolvency is suspect; where termination has nothing to do with insolvency, the NCLT cannot interfere (Gujarat Urja v Amit Gupta, SC 2021).',
+        'Third parties’ assets in the debtor’s possession (for example goods held under a retention-of-title clause, or a performance bank guarantee) are outside the moratorium.'
+      ] },
+      { type: 'caselaw', ref: 'cs-06', text: 'Embassy Property Developments v State of Karnataka (SC, 2019): the NCLT could not set aside the state government’s refusal to extend a mining lease of a company in CIRP; such public-law decisions are reviewable only by a High Court under Article 226.' }
+    ]
+  },
+  {
+    id: 'crvi-15-t13', title: 'NCLT procedure for insolvency applications',
+    key: 'Applications under the Code are filed before the NCLT bench having jurisdiction over the debtor’s registered office, following the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016 and, where those are silent, the NCLT Rules, 2016 (rules 20–26 on form, verification, filing in triplicate, advance service on the respondent, and documents to be attached), with e-filing on the NCLT portal.',
+    body: [
+      { type: 'list', items: [
+        'Rule 20: applications in the prescribed form, typed and paginated; rule 21: party-in-person or authorised representative; rule 22: applications to be verified by affidavit; rule 23: documents to accompany; rule 24: fees; rule 26: defects to be rectified within seven days of being pointed out by the registry.',
+        'Advance copy of the petition must be served on the respondent and proof filed.',
+        'The ₹1 crore threshold is judged on the date of filing; interest is included only if contractually payable.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-15-t14', title: 'Checklist: CS’s role on a CIRP application',
+    key: 'For a creditor client, a company secretary checks that the debt is financial or operational, in default, above ₹1 crore and within limitation; obtains the IU record of default or other evidence; serves a proper demand notice (for operational debt) and waits 10 days; proposes an IRP with consent in Form 2; and files a complete Form 1, 5 or 6 with fee and affidavit — and for a debtor client, prepares the special resolution, books and lists for s.10, or a prompt, documented reply to a demand notice.',
+    body: [
+      { type: 'list', items: [
+        'Verify that the debtor is a corporate person, not a financial service provider, and not barred by s.11 or s.10A.',
+        'Calculate limitation from the date of default, allowing for acknowledgments.',
+        'Ensure that authorisation for the person signing is in place (board resolution or power of attorney).',
+        'Plan for costs: the applicant creditor may have to fund the IRP’s initial costs until the CoC is formed.',
+        'After admission: the debtor’s personnel must cooperate with the IRP (s.19); non-cooperation can be taken to the NCLT.'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-15'].cases = {
+  'cs-01': {
+    title: 'B.K. Educational Services Pvt Ltd v Parag Gupta and Associates',
+    citation: '(2019) 11 SCC 633 (SC, 11 October 2018)',
+    text: 'A financial creditor filed a s.7 application relying on defaults that had occurred many years earlier. The NCLAT had held that the Limitation Act did not apply to the Code before s.238A was inserted in 2018.\nThe Supreme Court held that the Limitation Act, 1963 applies to applications under ss.7 and 9 from the Code’s commencement; s.238A only clarified this. Since the application is an application not otherwise provided for, Article 137 applies: three years from the date the right to apply accrues, which is the date of default. The Code is not meant to revive time-barred debts; the purpose is resolution of a live default, not recovery of stale claims.\nLater, in Babulal Vardharji Gurjar (2020) and Bishal Jaiswal (2021), the Court confirmed that limitation runs from the date of default and that acknowledgments of debt, including in balance sheets, can extend it under s.18 of the Limitation Act.'
+  },
+  'cs-02': {
+    title: 'Surendra Trading Co v Juggilal Kamlapat Jute Mills Co Ltd',
+    citation: '(2017) 16 SCC 143 (SC, 19 September 2017)',
+    text: 'The NCLAT had held that the seven-day period in the proviso to s.9(5) for removing defects in an application was mandatory, so an application whose defects were not cured within seven days had to be rejected.\nThe Supreme Court disagreed. The time limits for removing defects and for the NCLT to admit or reject an application are procedural and directory. Their purpose is to ensure speed, but treating them as mandatory would make applicants suffer for delays they could not control, including delays by the registry or the tribunal. The NCLT may allow defects to be cured beyond seven days for sufficient reasons, which should be recorded. The overall time limit for the CIRP is a different matter.'
+  },
+  'cs-03': {
+    title: 'Macquarie Bank Ltd v Shilpi Cable Technologies Ltd',
+    citation: '(2018) 2 SCC 674 (SC, 15 December 2017)',
+    text: 'Macquarie Bank, a foreign bank, held by assignment an operational debt owed by Shilpi Cable for supplies. It served a demand notice through its lawyer and applied under s.9, but could not produce a certificate from an Indian financial institution confirming non-payment, as s.9(3)(c) required, because it had no account in India.\nThe Supreme Court held that s.9(3)(c) is directory: the certificate is one way of proving non-payment, not a condition of filing, and other evidence such as foreign bank records may be used. It also held that a demand notice may be sent by an advocate on the creditor’s behalf, since the forms contemplate an authorised person signing. The case opened the Code to foreign creditors on equal terms.'
+  },
+  'cs-04': {
+    title: 'Alchemist Asset Reconstruction Co Ltd v Hotel Gaudavan Pvt Ltd',
+    citation: '(2018) 16 SCC 94 (SC, 23 October 2017)',
+    text: 'After a CIRP was admitted against Hotel Gaudavan and a moratorium was declared, the company’s promoters started arbitration proceedings and sought orders from a court on an arbitration matter relating to its assets.\nThe Supreme Court held that the moratorium under s.14 prohibits the institution or continuation of any proceedings against the corporate debtor, and arbitration is expressly included. Proceedings started in breach of the moratorium are non est — they have no legal existence. The Court also noted that once a CIRP is under way, the board is suspended and the IRP manages the company, so the promoters cannot act for it.'
+  },
+  'cs-05': {
+    title: 'State Bank of India v V. Ramakrishnan',
+    citation: '(2018) 17 SCC 394 (SC, 14 August 2018)',
+    text: 'SBI sought to proceed against the personal guarantor of a company in CIRP under the SARFAESI Act. The guarantor argued that the s.14 moratorium also protected him, since his liability was linked to the company’s.\nThe Supreme Court held that the moratorium applies only to the corporate debtor. The words “corporate debtor” cannot be read to include its guarantors, and the 2018 amendment adding s.14(3)(b) — the moratorium does not apply to a surety in a contract of guarantee — only clarified the existing position. Creditors may therefore pursue personal guarantors in parallel, and approval of the company’s resolution plan does not automatically discharge them.'
+  },
+  'cs-06': {
+    title: 'Embassy Property Developments Pvt Ltd v State of Karnataka',
+    citation: '(2020) 13 SCC 308 (SC, 3 December 2019)',
+    text: 'Tiffins Barytes Asbestos & Paints Ltd, in CIRP, held a mining lease from the Government of Karnataka. The state refused the resolution professional’s request for a deemed extension of the lease. The NCLT set aside the state’s decision, treating it as a matter arising out of the insolvency under s.60(5).\nThe Supreme Court held that the NCLT had no jurisdiction. A decision of the government or a statutory authority in the exercise of public-law powers, such as the grant or extension of a mining lease under the Mines and Minerals Act, is not a matter “arising out of” the insolvency; it can be challenged only before a High Court under Article 226. The NCLT and NCLAT cannot assume the powers of judicial review. The judgment marks the outer limit of the NCLT’s s.60(5) jurisdiction, later confirmed in Gujarat Urja (2021).'
+  }
+};
