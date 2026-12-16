@@ -1719,3 +1719,1087 @@ LEARN.crvi['crvi-05'].cases = {
     text: 'Indian Sugar Company amalgamated with Saraswati Industrial Syndicate. After the amalgamation, an amount that the transferor had earlier claimed as a deduction was written back, and the tax department sought to tax it in the transferee’s hands under s.41(1) as a remission of liability.\nThe Supreme Court held that on amalgamation the transferor company ceases to exist: the two companies are blended and the transferor loses its identity, while the transferee is a different person. Since s.41(1) applied only to the same assessee that had obtained the deduction, the remission could not be taxed in the transferee’s hands.\nThe case is cited for the nature of amalgamation as the merger of identities, and it led to later legislative amendments extending such provisions to successors in amalgamation.'
   }
 };
+
+/* ───────────── Chapter 6 · Accounting in Corporate Restructuring ───────────── */
+LEARN.crvi['crvi-06'] = [
+  {
+    id: 'crvi-06-t01', title: 'Which accounting standard applies',
+    key: 'Restructuring is accounted for under AS 14 (Accounting for Amalgamations) by companies following the Companies (Accounting Standards) Rules, and under Ind AS 103 (Business Combinations) by companies following the Companies (Indian Accounting Standards) Rules, 2015; whichever applies, NCLT will not sanction a scheme without the auditor’s certificate that its accounting treatment conforms to the standards notified under s.133.',
+    body: [
+      { type: 'list', items: [
+        'The AS framework is now the Companies (Accounting Standards) Rules, 2021, which replaced the 2006 Rules (the module cites the 2016 amendment rules).',
+        'AS 14 deals only with amalgamations; Ind AS 103 covers every business combination, including the purchase of a controlling stake where both entities survive.',
+        'Related standards: Ind AS 110 (consolidation and control), 111 (joint arrangements), 112 (disclosure of interests), 28 (associates and JVs); under AS: AS 13, 21, 23 and 27.',
+        'Listed companies file the same auditor’s certificate with the stock exchanges with the draft scheme.',
+        'Before 2013, courts sometimes sanctioned schemes with treatments contrary to the standards (for example, writing off expenses against reserves); the provisos to ss.230(7) and 232(3) end that.'
+      ] },
+      { type: 'draft', title: 'Auditor’s certificate on the accounting treatment in a scheme', lines: [
+        '^INDEPENDENT AUDITOR’S CERTIFICATE ON THE PROPOSED ACCOUNTING TREATMENT',
+        'To the Board of Directors, {{transferee company}}, {{registered office}}',
+        '1. We, the statutory auditors of {{transferee company}} (“the Company”), have examined the proposed accounting treatment specified in clause {{number}} of the draft Scheme of Amalgamation of {{transferor company}} with the Company and their respective shareholders (“the Scheme”), approved by the Board of Directors at its meeting held on {{date}}.',
+        '2. Management is responsible for preparing the Scheme and for ensuring that its accounting treatment complies with the applicable accounting standards. Our responsibility is to examine whether the proposed treatment complies with [[the Indian Accounting Standards notified under section 133 of the Companies Act, 2013 read with the Companies (Indian Accounting Standards) Rules, 2015]].',
+        '3. We conducted our examination in accordance with the Guidance Note on Reports or Certificates for Special Purposes issued by the Institute of Chartered Accountants of India.',
+        '4. Based on our examination, [[the proposed accounting treatment in clause {{number}} of the Scheme is in conformity with the accounting standards prescribed under section 133 of the Companies Act, 2013 and other generally accepted accounting principles]].',
+        '5. This certificate is issued at the request of the Company for submission to the National Company Law Tribunal and the stock exchanges, and should not be used for any other purpose.',
+        '>For {{firm name}}, Chartered Accountants',
+        '>Firm Registration No. {{number}}',
+        '>{{name}}, Partner, Membership No. {{number}}',
+        'Place: {{place}}   Date: {{date}}   UDIN: {{number}}'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t02', title: 'Scope and exclusions',
+    key: 'AS 14 does not apply to acquisitions where the acquired company continues to exist (a share or asset purchase), which fall under consolidation standards; Ind AS 103 does not apply to the formation of a joint venture (or joint arrangement), to the acquisition of assets that do not form a business (cost is allocated to the assets on relative fair values with no goodwill), or to combinations of entities under common control, which follow Appendix C of Ind AS 103.',
+    body: [
+      { type: 'list', items: [
+        'Asset acquisition: an entity buys a factory building and machinery with no workforce or processes; the price is spread over the assets on relative fair values, no goodwill or bargain gain arises, and deferred tax is not recognised on initial recognition.',
+        'Courts have held that AS 14 does not apply to demergers; under Ind AS, a demerger into a group company is a common control transaction.',
+        'IFRS 3 simply excludes common control combinations; India filled the gap with Appendix C.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t03', title: 'AS 14: merger or purchase',
+    key: 'Under AS 14 an amalgamation is in the nature of merger only if all five conditions are met — all assets and liabilities pass, holders of at least 90% of the face value of the transferor’s equity (excluding shares already held by the transferee or its subsidiaries) become the transferee’s equity holders, their consideration is only equity shares of the transferee (cash only for fractions), the business is to be continued, and book values are not adjusted except to align accounting policies; failing any condition it is in the nature of purchase.',
+    body: [
+      { type: 'example', text: 'X Ltd holds 5% of Y Ltd. Y Ltd merges into X Ltd, and holders of 86% (by face value) of the shares not held by X Ltd become X Ltd’s shareholders under a 1:1 swap. The 90% test is applied to the 95% of shares X Ltd does not hold: 86% of that is below the required 90%, so the amalgamation is in the nature of purchase and must use the purchase method. (The module reaches the opposite answer by multiplying 90% by 95% and comparing the 85.5% result with 86%; the standard compares the proportion of the remaining holders who become shareholders — 86% — with 90%.)' },
+      { type: 'list', items: [
+        'Paying any shareholder in debentures or cash (other than for fractions) breaks the merger conditions.',
+        'An intention to close the transferor’s business after the merger also makes it a purchase.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t04', title: 'AS 14: pooling of interests method',
+    key: 'In a merger the transferor’s assets, liabilities and reserves (capital, revenue and revaluation) are recorded at existing carrying amounts and in the same form; accounting policies are aligned (effects reported under AS 5); the transferor’s profit and loss balance is aggregated with the transferee’s or moved to general reserve; and the difference between the share capital issued (plus any other consideration) and the transferor’s share capital is adjusted in reserves.',
+    body: [
+      { type: 'list', items: [
+        'If consideration is less than the transferor’s share capital, the difference is credited to capital reserve.',
+        'If consideration exceeds it, the excess is adjusted first against capital reserves, then revenue reserves, then by appropriation from profit and loss; never by a direct debit to profit and loss; any remainder is shown separately on the assets side.',
+        'Reserves available for dividend before the merger remain available after it.'
+      ] },
+      { type: 'example', text: 'Z Ltd is formed to take over X Ltd (share capital ₹20 lakh) and Y Ltd (share capital ₹30 lakh) for ₹25 lakh and ₹28 lakh, paid in Z Ltd’s shares, with assets and liabilities taken at carrying amounts. For X Ltd the ₹5 lakh excess of consideration over its share capital is adjusted against Z Ltd’s reserves (X Ltd’s reserves, which come across intact). For Y Ltd the consideration is ₹2 lakh less than its share capital, so ₹2 lakh is credited to capital reserve.' }
+    ]
+  },
+  {
+    id: 'crvi-06-t05', title: 'AS 14: purchase method and statutory reserves',
+    key: 'In a purchase the transferor’s assets and liabilities are recorded at fair value (or the consideration is allocated to them on fair values); its reserves do not come across except statutory reserves; the excess of consideration over net assets is goodwill and any shortfall is capital reserve; and statutory reserves that a law requires to be kept (such as investment allowance reserve under the Income-tax Act) are recorded with a matching debit to an Amalgamation Adjustment Reserve.',
+    body: [
+      { type: 'list', items: [
+        'The debit balance is shown as a separate line item; the module’s “miscellaneous expenditure” heading no longer exists in the Schedule III format, and the Guidance Note on Schedule III presents it under reserves and surplus as a deduction (Amalgamation Adjustment Reserve).',
+        'When the identity of the statutory reserve no longer needs to be kept, both entries are reversed.',
+        'The transferor’s profit and loss balance, whether debit or credit, loses its identity.'
+      ] },
+      { type: 'example', text: 'T Ltd’s net assets at fair value are ₹90 crore and it has an investment allowance reserve of ₹4 crore that the tax law requires to be kept for three more years. A Ltd pays ₹100 crore in shares. A Ltd records the assets and liabilities at fair value, goodwill of ₹10 crore, and the statutory reserve: Amalgamation Adjustment Reserve Dr ₹4 crore, Investment Allowance Reserve Cr ₹4 crore. After three years both are reversed.' }
+    ]
+  },
+  {
+    id: 'crvi-06-t06', title: 'Consideration for amalgamation',
+    key: 'Consideration is the total of shares and other securities issued and cash or other assets paid by the transferee to the transferor’s shareholders, with non-cash items at fair value (securities at value fixed by statutory authorities or market value; other assets at market value, or net book value if that cannot be reliably assessed); contingent adjustments are included if payment is probable and can be reasonably estimated; payments to debenture holders and other creditors are not part of it.',
+    body: [
+      { type: 'example', text: 'A Ltd acquires B Ltd and (a) issues 42,000 equity shares of ₹10 at par to B Ltd’s equity holders, (b) issues 15% preference shares of ₹100 at a 10% premium to settle B Ltd’s preference shares of ₹1,70,000, and (c) converts B Ltd’s ₹50,000 debentures into A Ltd’s 13% debentures. Consideration = ₹4,20,000 + (₹1,70,000 × 110% =) ₹1,87,000 = ₹6,07,000. The debentures are a liability taken over, not consideration.' }
+    ]
+  },
+  {
+    id: 'crvi-06-t07', title: 'AS 14: goodwill, disclosures and events after the balance sheet',
+    key: 'Goodwill on an amalgamation in the nature of purchase is a payment for future income, amortised over its useful life — not more than five years unless a longer period is justified — considering the business’s foreseeable life, obsolescence and demand, key people, competitors and legal limits; the first financial statements after an amalgamation disclose the companies, effective date, method and scheme, plus shares issued (pooling) or consideration and goodwill treatment (purchase); an amalgamation after the balance sheet date is disclosed under AS 4 but not recorded.',
+    body: [
+      { type: 'list', items: [
+        'Goodwill: excess of the price over the fair value of net identifiable assets; capital reserve: the reverse.',
+        'An amalgamation after the year end may still affect the accounts, for instance by supporting the going-concern assumption.',
+        'Tax: since the Finance Act, 2021, goodwill of a business is not a depreciable asset, so amortisation gives no tax deduction (from assessment year 2021–22).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t08', title: 'Ind AS 103: business and business combination',
+    key: 'A business combination is a transaction in which an acquirer obtains control of one or more businesses — whether by merger, purchase of assets or purchase of shares — so control is enough and both entities may survive; a business is an integrated set of activities and assets with inputs and processes that can create outputs, and since the 2020 amendment it must include at least an input and a substantive process that together contribute significantly to the ability to create outputs, with an optional concentration test.',
+    body: [
+      { type: 'list', items: [
+        'Inputs: non-current assets, intellectual property, access to materials, employees. Processes: systems, standards, protocols, organised workforce. Outputs: goods and services to customers, investment income.',
+        'Concentration test: if substantially all the fair value of gross assets acquired is in one identifiable asset or group of similar assets, the set is not a business and is accounted for as an asset acquisition.',
+        'Buying 70% of Y Ltd is a business combination in X Ltd’s consolidated accounts even though Y Ltd continues to exist.',
+        'Ind AS 110 governs consolidation procedure; Ind AS 103 governs measuring what is acquired (identifiable assets, NCI, goodwill), so Ind AS 103 is applied first and then the consolidation is done under Ind AS 110.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t09', title: 'Acquisition method: identifying the acquirer',
+    key: 'Every business combination outside common control is accounted for by the acquisition method: identify the acquirer, determine the acquisition date, measure the consideration, recognise and measure identifiable assets, liabilities and non-controlling interest, and recognise goodwill or a bargain purchase gain; the acquirer is the entity that obtains control under Ind AS 110 (power, exposure to variable returns, and ability to use power to affect returns).',
+    body: [
+      { type: 'list', items: [
+        'Control depends on potential voting rights, rights of other holders and substantive contractual rights, not only on voting rights.',
+        'When Ind AS 110 is not conclusive: the acquirer is usually the entity that pays cash or incurs liabilities; in a share exchange, the issuer of shares; the side whose owners can appoint or remove the majority of the board; whose management dominates; that pays a premium; or that is significantly larger.',
+        'In a “merger of equals” one entity must still be identified as acquirer.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t10', title: 'Acquisition date',
+    key: 'The acquisition date is the date the acquirer obtains control, generally the closing date when consideration is paid and assets and liabilities are taken over, but it may be earlier or later depending on the facts; it fixes when assets, liabilities and consideration are measured and from when the acquiree’s results are consolidated; a substantive regulatory approval such as CCI clearance usually means control cannot pass before it is received.',
+    body: [
+      { type: 'example', text: 'ABC Ltd buys 51% of XYZ Ltd for cash. Agreement signed 1 June 2022, “appointed date” in the agreement 1 April 2022, ABC gains control of XYZ’s board on 1 July 2022, consideration paid 15 July 2022. The acquisition date is 1 July 2022, when ABC obtains control of financial and operating policies; the contractual appointed date is irrelevant because ABC had no control then.' },
+      { type: 'example', text: 'Two film producers agree the terms and price of an acquisition, subject to CCI approval of the combination. Because CCI approval is a substantive condition for the acquirer to obtain control, the acquisition date cannot be earlier than the date of CCI approval, even though the price was agreed before. (The module uses Sony and Zee as the parties; their proposed 2021 merger was in fact called off in January 2024.)' },
+      { type: 'list', items: [
+        'Tension in practice: MCA General Circular 9/2019 says the appointed date in a scheme is deemed to be the acquisition date for Ind AS 103, which may differ from the date control actually passes; auditors and ICAI’s Ind AS Transition Facilitation Group guidance should be checked for the specific scheme.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t11', title: 'Consideration transferred and contingent consideration',
+    key: 'Consideration transferred is the acquisition-date fair value of assets given, liabilities incurred to the former owners and equity issued; assets given whose carrying amount differs from fair value are remeasured with the gain or loss in profit or loss; contingent consideration is included at fair value on the acquisition date and classified as a liability or equity under Ind AS 32; acquisition-related costs (advisers, valuers, legal fees) are expensed, except issue costs of debt or equity.',
+    body: [
+      { type: 'example', text: 'Company A acquires Company B and agrees to pay a further ₹20 crore in cash if B’s profits exceed ₹100 crore in each of the next two years. A estimates the fair value of this obligation at ₹12 crore on the acquisition date and includes it in consideration, increasing goodwill. Being payable in cash, it is a financial liability, remeasured at fair value at each reporting date with changes in profit or loss; the goodwill is not adjusted for those later changes (except measurement-period adjustments).' },
+      { type: 'list', items: [
+        'If the acquirer transfers land carried at ₹5 crore with a fair value of ₹8 crore as part of the price, ₹8 crore is consideration and ₹3 crore gain goes to profit or loss.',
+        'Transactions that are not part of the exchange — settling a pre-existing relationship, paying employees for future services — are accounted for separately.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t12', title: 'Recognising identifiable assets and liabilities',
+    key: 'At the acquisition date the acquirer recognises, separately from goodwill, the identifiable assets acquired and liabilities assumed at fair value — including intangibles the acquiree never recorded (brands, patents, customer relationships) if separable or arising from contract or law, and contingent liabilities that are present obligations measurable reliably — but not future restructuring costs it is not obliged to incur; limited exceptions apply to deferred tax (Ind AS 12), employee benefits, indemnification assets, share-based payments (Ind AS 102) and assets held for sale (Ind AS 105, fair value less costs to sell).',
+    body: [
+      { type: 'example', text: 'A pharmaceutical company acquires another on 1 April 2021. The target is being sued by a customer for ₹25 lakh over side effects of a medicine, and the sellers agree to reimburse any loss above ₹10 lakh. The acquirer recognises the contingent liability at its fair value of ₹25 lakh and an indemnification asset of ₹15 lakh (₹25 lakh − ₹10 lakh), measured on the same basis and subject to collectability. (The module names Sun Pharma and Ranbaxy; that acquisition actually completed in March 2015, so treat the example as illustrative.)' },
+      { type: 'list', items: [
+        'Deferred tax is recognised on fair value adjustments and on the acquiree’s carry-forward losses as Ind AS 12 allows, which in turn changes goodwill.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t13', title: 'Goodwill, bargain purchase and non-controlling interest',
+    key: 'Goodwill is the excess of (consideration transferred + non-controlling interest + fair value of any previously held interest) over the fair value of net identifiable assets; it is not amortised but tested for impairment at least annually; if net assets exceed that total after reassessment, the bargain purchase gain goes to OCI and is accumulated as capital reserve (or directly to capital reserve if there is no clear evidence of the reason); non-controlling interest may be measured, deal by deal, at fair value or at its share of net identifiable assets.',
+    body: [
+      { type: 'example', text: 'Amber Ltd buys 60% of Natural Ltd for ₹150 crore; Natural’s net identifiable assets are worth ₹120 crore. NCI at its share of net assets = 40% × ₹120 crore = ₹48 crore, so goodwill = ₹150 + ₹48 − ₹120 = ₹78 crore (only Amber’s share). NCI at fair value: the module grosses up the price (₹150 ÷ 60% × 40% = ₹100 crore), giving goodwill of ₹150 + ₹100 − ₹120 = ₹130 crore (full goodwill). In practice the NCI fair value would be lower than this gross-up because Amber’s price includes a control premium that minority shares do not carry.' }
+    ]
+  },
+  {
+    id: 'crvi-06-t14', title: 'Step acquisitions and the measurement period',
+    key: 'When control is reached in stages, the earlier holding is accounted for under Ind AS 109 or Ind AS 28 until control; on the acquisition date it is remeasured to fair value, with the gain or loss in profit or loss (or OCI for equity designated at fair value through OCI, not recycled), and that fair value enters the goodwill calculation; provisional amounts can be adjusted for facts that existed at the acquisition date during a measurement period of up to one year.',
+    body: [
+      { type: 'example', text: 'P Ltd bought 30% of S Ltd for ₹60 crore and accounted for it as an associate; its carrying amount is now ₹75 crore. P Ltd buys another 40% for ₹140 crore and gains control. On that date the 30% stake has a fair value of ₹105 crore, so P Ltd recognises a gain of ₹30 crore in profit or loss. If S Ltd’s net identifiable assets are ₹250 crore and NCI is measured at its share (30% × ₹250 crore = ₹75 crore), goodwill = ₹140 + ₹75 + ₹105 − ₹250 = ₹70 crore.' }
+    ]
+  },
+  {
+    id: 'crvi-06-t15', title: 'Common control combinations (Appendix C)',
+    key: 'A combination of entities ultimately controlled by the same party or parties before and after, where control is not transitory, is accounted for by the pooling of interests method: carrying amounts, no new assets or fair value changes (only policy alignment), prior periods restated as if combined from the start of the earliest period presented (or from when common control began), reserves keeping their identity, and the difference between the share capital issued plus other consideration and the transferor’s share capital taken to capital reserve, shown separately.',
+    body: [
+      { type: 'list', items: [
+        'Securities issued are recorded at nominal value; other non-cash consideration at fair value.',
+        'The size of non-controlling interests in the combining entities does not matter; a partly owned subsidiary is still under the parent’s control.',
+        'Correction: the module says any excess of consideration over the transferor’s share capital is recognised as goodwill. Appendix C allows no goodwill: the difference (debit or credit) is transferred to capital reserve, presented separately from other capital reserves.',
+        'Disclosures: the combining entities, the date of common control, shares issued and percentage exchanged, and the difference and its treatment.',
+        'Restating comparatives may not match tax law, which looks only to the appointed date.'
+      ] },
+      { type: 'example', text: 'P Ltd owns 100% of S1 Ltd, which owns 60% of S2 Ltd. P Ltd buys S1’s 60% stake in S2 for ₹10 crore so that both S1 and S2 become direct subsidiaries. Since P controls S2 before and after, the transfer is a common control transaction: in P’s and S1’s books it is recorded at carrying amounts with differences in equity, not as an acquisition at fair value.' }
+    ]
+  },
+  {
+    id: 'crvi-06-t16', title: 'Reverse acquisitions',
+    key: 'In a reverse acquisition the entity that legally issues shares (legal acquirer) is the acquiree for accounting purposes, and the entity whose shares are acquired is the accounting acquirer, typically when a private operating company becomes listed by having a listed shell acquire it in exchange for the shell’s shares; the accounting acquiree must itself be a business, and the full acquisition method, including goodwill, applies.',
+    body: [
+      { type: 'list', items: [
+        'Consolidated statements are issued in the legal parent’s name but continue the financial statements of the accounting acquirer.',
+        'Consideration is measured as the number of shares the accounting acquirer would have had to issue to give the legal parent’s owners the same percentage.',
+        'If the listed shell is not a business, the transaction is a share-based payment (listing expense), not a business combination.',
+        'The module’s examples — Godrej Soaps with Gujarat Godrej Innovative Chemicals (1994) and ICICI with ICICI Bank (2002) — are reverse mergers in the legal sense (a larger company merging into a smaller one), which is not the same as an Ind AS reverse acquisition.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t17', title: 'Ind AS 103 disclosures',
+    key: 'For each combination the acquirer discloses the acquiree, acquisition date, percentage acquired, reasons and how control was obtained, factors making up goodwill, fair value of consideration by class, contingent consideration and indemnification assets with ranges, acquired receivables (fair and gross amounts), amounts for each class of assets and liabilities, contingent liabilities, tax-deductible goodwill, separately recognised transactions and acquisition costs, bargain gains and reasons, NCI and its basis, step-acquisition remeasurement, and the acquiree’s revenue and profit since acquisition and pro forma full-year figures.',
+    body: [
+      { type: 'list', items: [
+        'Combinations after the reporting date but before approval of the financial statements are disclosed under Ind AS 10, not recorded.',
+        'Disclosures can be aggregated for individually immaterial combinations.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t18', title: 'Ind AS 103 compared with AS 14 and IFRS 3',
+    key: 'Ind AS 103 is wider than AS 14 (any acquisition of control, not only amalgamations), allows only the acquisition method outside common control (AS 14 has pooling and purchase), requires fair values (AS 14 allows book values), forbids goodwill amortisation in favour of annual impairment tests, and deals with NCI, contingent consideration, reverse acquisitions and common control; its carve-outs from IFRS 3 are Appendix C for common control and recognition of a bargain purchase gain in OCI/capital reserve instead of profit or loss.',
+    body: [
+      { type: 'list', items: [
+        'Rationale for the bargain purchase carve-out: the gain rests on fair values and is unrealised, so it should not inflate profit.',
+        'Practical effects: goodwill impairment makes profits more volatile; common control mergers can no longer use the purchase method to create goodwill.',
+        'Under the old regime goodwill amortisation reduced book profit for MAT; MAT matters less now that most companies have opted for the s.115BAA rate, and goodwill is no longer depreciable for tax.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-06-t19', title: 'Accounting for demergers',
+    key: 'AS 14 does not apply to demergers (Sony India, Delhi High Court; Gallops Realty, Gujarat High Court); for tax neutrality s.2(19AA) of the Income-tax Act requires the resulting company to record the demerged undertaking’s assets and liabilities at the demerged company’s book values, but a 2019 proviso relaxes this where a different value is recorded to comply with Ind AS; between group companies a demerger is a common control transaction under Appendix C.',
+    body: [
+      { type: 'list', items: [
+        'In the demerged company’s books, the net assets transferred are usually adjusted against reserves; where Ind AS applies and the demerger is a distribution to owners outside common control, Appendix A of Ind AS 10 (distribution of non-cash assets) may require fair value — check ITFG guidance for the facts.',
+        'The resulting company issues shares to the demerged company’s shareholders; the difference between net assets received and shares issued goes to capital reserve (or general reserve where AS 14 does not bind, as the courts held).',
+        'Equivalent provisions apply under the Income-tax Act, 2025 from 1 April 2026.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'Sony India / Sony Software Centre (Delhi HC, 2012): the court rejected the Regional Director’s objection that excess net assets on a demerger must go to capital reserve under AS 14, because AS 14 applies only to amalgamations.' },
+      { type: 'caselaw', ref: 'cs-02', text: 'Gallops Realty (Gujarat HC, 2010): a capital profit on the demerger of a hotel business could be credited to general reserve; the RD’s AS 14 objection failed because AS 14 does not govern demergers.' }
+    ]
+  },
+  {
+    id: 'crvi-06-t20', title: 'Internal reconstruction',
+    key: 'A company that has made losses for years carries overstated assets, fictitious assets and accumulated losses, so its balance sheet overstates net worth; in an internal reconstruction the company survives but writes off losses and overvalued assets by reducing paid-up capital (s.66, with NCLT confirmation) or varying class rights, revalues assets, renegotiates liabilities, and often rationalises operations (closing units, redundancy programmes, decentralising management).',
+    body: [
+      { type: 'example', text: 'A company has 10 lakh equity shares of ₹100 fully paid (₹10 crore), a debit balance in profit and loss of ₹5.5 crore, and preliminary expenses of ₹0.5 crore; plant is overvalued by ₹1 crore. Under a scheme confirmed by NCLT, each share is reduced to ₹30. Entries: Equity Share Capital (₹100) Dr ₹10 crore to Equity Share Capital (₹30) Cr ₹3 crore and Capital Reduction Account Cr ₹7 crore; then Capital Reduction Account Dr ₹7 crore to Profit and Loss Cr ₹5.5 crore, Preliminary Expenses Cr ₹0.5 crore and Plant Cr ₹1 crore. The balance sheet now shows ₹3 crore of capital backed by real assets.' },
+      { type: 'list', items: [
+        'Any balance left in the capital reduction account after write-offs is transferred to capital reserve.',
+        'Creditors may agree to accept shares or reduced amounts; these sacrifices are also credited to the capital reduction account.'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-06'].cases = {
+  'cs-01': {
+    title: 'In re Sony India Pvt Ltd and Sony Software Centre Pvt Ltd',
+    citation: 'Delhi High Court, 2012 (scheme under ss.391–394, Companies Act, 1956)',
+    text: 'Sony India proposed to transfer its software undertaking to Sony Software Centre under a scheme of arrangement. The scheme provided that any excess of the value of net assets transferred over the consideration would be credited to the resulting company’s general reserve, available for distribution.\nThe Regional Director (Northern Region) objected that the excess must go to capital reserve under AS 14. The petitioners argued that AS 14, by its own terms, deals only with amalgamations.\nThe High Court agreed with the petitioners: on a plain reading AS 14 applies only to amalgamations and not to demergers, following the Gujarat High Court in Gallops Realty. The scheme was sanctioned with the proposed treatment. After 2013 the auditor must still certify that a demerger scheme’s accounting complies with the s.133 standards, which, under Ind AS, include Appendix C for common control demergers.'
+  },
+  'cs-02': {
+    title: 'In re Gallops Realty (P) Ltd',
+    citation: '[2010] Gujarat High Court (K.A. Puj J), (2010) 1 CLJ 351',
+    text: 'The petitioners sought sanction of a composite scheme involving a purchase of shares, the demerger of a hotel business into a resulting company, and a reduction of the demerged company’s paid-up capital and use of its share premium account, under ss.391, 394, 78 and 100 of the Companies Act, 1956.\nThe Regional Director objected that the capital profit arising to the resulting company on the demerger should be credited to capital reserve, as AS 14 and general accounting principles treat profits on capital transactions as capital profits, and not to general reserve as the scheme proposed.\nThe High Court held that the objection was not consistent with AS 14, which applies only to amalgamations, not demergers, and sanctioned the scheme.'
+  }
+};
+
+/* ───────────── Chapter 7 · Taxation & Stamp Duty aspects of Corporate Restructuring ───────────── */
+LEARN.crvi['crvi-07'] = [
+  {
+    id: 'crvi-07-t01', title: 'Why tax and stamp duty shape the deal',
+    key: 'Tax and stamp duty often decide the form of a restructuring: a scheme designed to meet the Income-tax Act’s definitions of amalgamation or demerger is tax-neutral for the companies and their shareholders and carries losses and other benefits across, while stamp duty, levied by each state at its own rates on the transfer of property, can add a large cost that planning (choice of structure, jurisdiction, valuation basis and exemptions) tries to keep down.',
+    body: [
+      { type: 'list', items: [
+        'The Companies Act does not define amalgamation or demerger; the Income-tax Act does (ss.2(1B) and 2(19AA)), and the scheme is drafted to meet those definitions.',
+        'Section references in this chapter are to the Income-tax Act, 1961, which applies to transactions up to 31 March 2026. The Income-tax Act, 2025 applies from 1 April 2026 and carries the same concepts under renumbered sections; check the new numbering before citing it in a current scheme.',
+        'Stamp duty is a cost to the transferee and is usually borne by it under the scheme’s costs clause.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t02', title: '“Amalgamation” under section 2(1B)',
+    key: 'For tax purposes an amalgamation is the merger of one or more companies with another, or of two or more into a new company, such that all the property and all the liabilities of the amalgamating company become the amalgamated company’s, and holders of at least three-fourths in value of the amalgamating company’s shares (ignoring shares already held by the amalgamated company or its subsidiary or nominee) become its shareholders — otherwise than by a purchase of property or a distribution on winding up.',
+    body: [
+      { type: 'example', text: 'Company B holds 20% of Company A, and A merges into B. The three-fourths test is applied to the 80% B does not hold: holders of at least 3/4 × 80% = 60% of A’s shares (in value) must become B’s shareholders. If holders of 65% do so and the rest take cash, the merger qualifies; if only 55% do, it is not an amalgamation for tax and the exemptions are lost.' },
+      { type: 'list', items: [
+        'Retaining even one asset or liability in the amalgamating company breaks the definition.',
+        'Compare AS 14’s 90% test for a merger in the accounting sense: a scheme can be an amalgamation for tax but a purchase for accounts.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t03', title: 'Capital gains: transfers by the amalgamating company',
+    key: 'Capital gains tax arises only on the transfer of a capital asset (s.2(14), s.2(47)), and s.47 excludes from “transfer” the transfer of capital assets by an amalgamating company to an Indian amalgamated company (s.47(vi)), transfers of Indian shares between foreign companies in an amalgamation where at least 25% of the shareholders continue and no tax arises abroad (s.47(via), and (viab) for foreign shares deriving value from India), and bank amalgamations under s.45(7) of the Banking Regulation Act (s.47(viaa)).',
+    body: [
+      { type: 'list', items: [
+        'Capital asset: property of any kind, including rights of management or control in an Indian company; excludes stock-in-trade, personal effects (but not jewellery and art) and rural agricultural land.',
+        'Transfer includes sale, exchange, relinquishment, extinguishment of rights, compulsory acquisition, conversion into stock-in-trade and part-performance transactions under s.53A of the Transfer of Property Act.',
+        'The amalgamated company takes over the assets at the amalgamating company’s cost and written down value; its period of holding includes the amalgamating company’s.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t04', title: 'Capital gains: shareholders of the amalgamating company',
+    key: 'A shareholder who gives up shares in the amalgamating company in exchange only for shares of an Indian amalgamated company is not treated as transferring them (s.47(vii)), whatever the market values; the new shares take the cost and holding period of the old (s.49(2), s.2(42A)); the exemption is lost to the extent the shareholder receives anything other than shares, such as cash, bonds or debentures.',
+    body: [
+      { type: 'example', text: 'Mr X holds 2,000 shares in XYZ Ltd, bought for ₹1,00,000 in 2018. XYZ merges into ABC Ltd and he receives 1,500 ABC shares worth ₹1,50,000 more than his XYZ holding. The assessing officer cannot tax ₹1,50,000 as a gain on exchange: s.47(vii) applies. When Mr X later sells the 1,500 ABC shares, his cost is ₹1,00,000 and his holding period runs from 2018.' },
+      { type: 'list', items: [
+        'Even before s.47(vii), the Supreme Court held in CIT v Rasiklal Maneklal (HUF) that receiving shares on amalgamation was neither an exchange nor a relinquishment (the module cites the Bombay High Court’s earlier report of the case).',
+        'CIT v Gautam Sarabhai Trust (Gujarat HC, 1988): where shareholders received bonds or debentures in addition to shares, the protection did not extend to them.',
+        'The exclusion does not apply where the shareholder is itself the amalgamated company (its shares in the amalgamating company are simply cancelled).'
+      ] },
+      { type: 'caselaw', ref: 'cs-04', text: 'CIT v Rasiklal Maneklal (HUF) (SC, 1989): on amalgamation the shareholder’s shares are extinguished and new shares allotted by operation of the scheme; this is not an “exchange” or “relinquishment”, so no capital gain arises.' }
+    ]
+  },
+  {
+    id: 'crvi-07-t05', title: 'Carry-forward of losses on amalgamation (s.72A)',
+    key: 'Ordinarily only the assessee who suffered a loss can carry it forward, but s.72A deems the accumulated business loss and unabsorbed depreciation of the amalgamating company to be the amalgamated company’s for the year of amalgamation (so it gets a fresh eight-year life for the loss) where a company owning an industrial undertaking, a ship or a hotel merges with another company, a banking company merges with a specified bank, public sector companies merge with each other, or an erstwhile public sector company merges within five years after a strategic-disinvestment restriction ends.',
+    body: [
+      { type: 'list', items: [
+        'Industrial undertaking: manufacture or processing of goods, computer software, power generation or distribution, telecom services, mining, and construction of ships, aircraft or rail systems.',
+        'Accumulated loss excludes speculation losses and is limited to what the amalgamating company could itself have carried forward under s.72.',
+        'Service, trading and financial companies (other than banks merging with specified banks) are outside s.72A; their losses lapse on amalgamation.',
+        'For strategic-disinvestment mergers, the loss carried over cannot exceed the PSU’s loss on the date it ceased to be a PSU.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t06', title: 'Conditions under s.72A and their breach',
+    key: 'The loss passes only if the amalgamating company has been in the loss-making business for three or more years and has held at least three-fourths of the book value of its fixed assets held two years before the amalgamation, and the amalgamated company holds at least three-fourths of the book value of the fixed assets it acquired, and continues the business, for five years, and meets prescribed revival conditions (Rule 9C: achieving at least half the installed capacity within four years and keeping it to the end of five); on any breach, the loss already set off becomes taxable income of that year.',
+    body: [
+      { type: 'example', text: 'L Ltd, a manufacturer with an accumulated loss of ₹40 crore, merges into P Ltd on 1 April 2022. P Ltd sets off ₹25 crore of it against its profits in 2022–23 and 2023–24. In 2025–26, within five years of the merger, P Ltd sells L Ltd’s main plant, leaving less than three-fourths of the book value of fixed assets acquired. The ₹25 crore set off is deemed P Ltd’s income for 2025–26, and the remaining ₹15 crore cannot be used.' }
+    ]
+  },
+  {
+    id: 'crvi-07-t07', title: 'Banks, insurers and other carried-over benefits',
+    key: 'Section 72AA carries forward losses and unabsorbed depreciation when a banking company is amalgamated with another banking institution under a government scheme (s.45(7) of the Banking Regulation Act) or after a strategic disinvestment, when nationalised banks merge under the Bank Nationalisation Acts, and when public general insurance companies merge under the GIBNA; other benefits also pass to the amalgamated company — preliminary expenses (s.35D), scientific research assets (s.35), telecom licence and spectrum costs (ss.35ABB, 35ABA), mineral prospecting costs (s.35E) — and its own merger expenses are deductible in five equal yearly instalments (s.35DD).',
+    body: [
+      { type: 'list', items: [
+        's.80-IA(12) and s.80-IB(12) let the profit-linked deduction continue in the amalgamated or resulting company, but s.80-IA(12A) denies it for undertakings transferred on or after 1 April 2007; most profit-linked deductions have since expired anyway.',
+        'Example of s.35DD: a company spends ₹50 lakh on legal, valuation and NCLT costs for a merger effective in 2024–25; it deducts ₹10 lakh a year from 2024–25 to 2028–29.',
+        'The large public sector bank mergers of 2019–20 (for example, Oriental Bank of Commerce and United Bank into Punjab National Bank) relied on s.72AA.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t08', title: 'Slump sale: meaning',
+    key: 'A slump sale is the transfer of one or more undertakings, by any means, for a lump-sum consideration without values being assigned to individual assets and liabilities (s.2(42C)); since the Finance Act 2021 “by any means” covers exchange and every other form of transfer, not only sale; values fixed only for stamp duty or registration do not count as assigning values; a sale of a going concern differs from a realisation sale in winding up, which is piecemeal.',
+    body: [
+      { type: 'list', items: [
+        'A company needs a special resolution under s.180(1)(a) to sell the whole or substantially the whole of an undertaking (an undertaking with investment above 20% of net worth or generating 20% of total income; “substantially the whole” means 20% or more of its value).',
+        'Undertaking includes a unit, division or business activity taken as a whole, but not individual assets or a combination that is not a business.',
+        'A sale with itemised prices is an itemised sale: each asset is taxed under its own rules (s.50 for depreciable blocks, stock-in-trade as business income).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t09', title: 'Taxing a slump sale (s.50B)',
+    key: 'The gain on a slump sale is a capital gain — long-term if the undertaking was held for more than 36 months — computed as full value of consideration (since 2021, the fair market value of the consideration under Rule 11UAE if higher) less transfer expenses less the undertaking’s net worth, with no indexation; net worth is assets less liabilities ignoring revaluation, taking depreciable assets at tax written-down value, s.35AD assets at nil, self-generated goodwill at nil and other assets at book value; a negative net worth is treated as nil cost.',
+    body: [
+      { type: 'example', text: 'A company sells its packaging division, held for eight years, for ₹120 crore, with ₹2 crore of transfer costs. Division assets: plant (tax WDV) ₹45 crore, debtors and stock ₹30 crore, a revaluation reserve of ₹15 crore on land (book value of land after revaluation ₹25 crore, original cost ₹10 crore); liabilities ₹20 crore. Net worth = ₹45 + ₹30 + ₹10 − ₹20 = ₹65 crore (revaluation ignored). Long-term capital gain = ₹120 − ₹2 − ₹65 = ₹53 crore, taxed at 12.5% plus surcharge and cess.' },
+      { type: 'list', items: [
+        'Rate: the module gives 20%; for transfers on or after 23 July 2024 the long-term rate is 12.5% without indexation (Finance (No. 2) Act, 2024). Short-term gains are taxed at normal rates.',
+        'A CA’s report in Form 3CEA must be filed with the return, certifying the net worth computation.',
+        'The buyer allocates the price to the assets acquired for its own depreciation, usually based on a valuation.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t10', title: 'Slump sale in the courts',
+    key: 'Courts have long held that the sale of a whole business for a single unapportioned price yields a capital receipt, not trading profit, even if stock forms a large part, because what is sold is the business as a capital asset (Doughty v Commissioner of Taxes; CIT v West Coast Chemicals; CIT v Mugneeram Bangur; Sarabhai M. Chemicals; Killick Nixon); and in CIT v Equinox Solution (2017) the Supreme Court held that the sale of an entire running business with all assets and liabilities in one go is a slump sale taxable under s.50B, not under s.50(2).',
+    body: [
+      { type: 'caselaw', ref: 'cs-05', text: 'Doughty v Commissioner of Taxes (Privy Council, 1927): where a whole concern is sold with all its assets for one unapportioned price, no revenue profit can be attributed to the stock-in-trade included in the sale.' },
+      { type: 'caselaw', ref: 'cs-03', text: 'CIT v Equinox Solution (SC, 2017): the sale of a running business as a whole for a lump sum is a slump sale taxed as a long-term capital gain under s.50B; s.50(2), dealing with transfer of a block of depreciable assets, does not apply.' },
+      { type: 'list', items: [
+        'CIT v Mugneeram Bangur & Co (SC, 1965): merely stating the price of land in a schedule does not mean part of a slump price is attributable to it.',
+        'Since the business itself is a capital asset, an increase in its value over cost is a capital gain (Sarabhai M. Chemicals, Gujarat HC; Killick Nixon, Bombay HC).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t11', title: '“Demerger” under section 2(19AA)',
+    key: 'A demerger is the transfer of one or more undertakings of a demerged company to a resulting company under a scheme under ss.230–232, such that all the undertaking’s property and liabilities pass, at book values (unless Ind AS requires different values), the resulting company issues its shares proportionately to the demerged company’s shareholders, holders of at least three-fourths in value of those shares become its shareholders, the transfer is on a going-concern basis, and any notified conditions are met.',
+    body: [
+      { type: 'list', items: [
+        'Liabilities transferred: those arising from the undertaking’s activities, specific loans used solely for it, and a share of general borrowings in the ratio of assets transferred to total assets.',
+        'Revaluations are ignored in deciding book value.',
+        'Splits of statutory bodies, local authorities and public sector companies, and of companies that ceased to be PSUs after government disinvestment, are deemed demergers if notified conditions are met.',
+        'The book-value condition was relaxed by a 2019 proviso for resulting companies that record different values to comply with Ind AS.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t12', title: 'Tax concessions on demerger',
+    key: 'The demerged company’s transfer to an Indian resulting company is not a transfer (s.47(vib)), nor are similar transfers between foreign companies of Indian shares where three-fourths of shareholders continue (ss.47(vic), (vicc)); the issue of shares by the resulting company to the demerged company’s shareholders is not a transfer (s.47(vid)) or a dividend (s.2(22)(v)); losses and unabsorbed depreciation relating directly to the undertaking pass to the resulting company and common ones are split in the ratio of assets (s.72A(4)); and the resulting company gets the deductions that the demerged company would have had (ss.35D, 35DD, 35E, 35ABA, 35ABB, and bad debts of debts taken over).',
+    body: [
+      { type: 'example', text: 'X Ltd has net worth (paid-up capital + general reserve) of ₹200 crore and demerges an undertaking with net book value of ₹50 crore into Y Ltd. A shareholder bought X Ltd shares for ₹8,00,000. Cost of the Y Ltd shares received = ₹8,00,000 × 50/200 = ₹2,00,000 (s.49(2C)); the cost of the X Ltd shares is reduced to ₹6,00,000 (s.49(2D)). The period of holding of the Y Ltd shares includes the period the X Ltd shares were held (s.2(42A)).' },
+      { type: 'example', text: 'X Ltd has an unabsorbed loss of ₹30 crore, of which ₹12 crore relates directly to the demerged undertaking; the rest is common. Assets transferred are 25% of X Ltd’s total. Y Ltd carries forward ₹12 crore + 25% × ₹18 crore = ₹16.5 crore; X Ltd keeps ₹13.5 crore.' },
+      { type: 'list', items: [
+        'Bad debts: the resulting (or amalgamated) company may write off debts it took over (CIT v T. Veerabhadra Rao, K. Koteswara Rao & Co, SC, 1985).',
+        'A ship acquired out of the tonnage tax reserve may be transferred in a demerger within eight years without deemed profits.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t13', title: 'Business reorganisations: firm, proprietorship and LLP',
+    key: 'Succession of a firm by a company (s.47(xiii)) or of a sole proprietorship by a company (s.47(xiv)) is not a transfer if all assets and liabilities pass, the partners or proprietor receive only shares, and they hold at least 50% of the company’s voting power for five years; conversion of a private or unlisted public company into an LLP (s.47(xiiib)) is exempt if all assets and liabilities pass, shareholders become partners in the same proportion, no other consideration is paid, the company’s turnover was ₹60 lakh or less and its total assets ₹5 crore or less in the three preceding years, and no partner withdraws accumulated profits for three years; s.72A(6) and (6A) carry losses forward, reversed if conditions are breached.',
+    body: [
+      { type: 'list', items: [
+        'ACIT v Madan Mohan Chandak (2011): a proprietor who transferred the business to a company as a going concern for shares and kept more than 51% for five years was exempt under s.47(xiv), and s.50B did not apply.',
+        'Breach of the conditions makes the exempted gain taxable in the successor’s hands in the year of breach (s.47A).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t14', title: 'Dividend and deemed dividend',
+    key: 'Section 2(22) treats as dividend distributions of accumulated profits that release company assets, distributions of debentures or bonus preference shares, liquidation and capital-reduction distributions to the extent of accumulated profits, and — under s.2(22)(e) — loans or advances by a closely held company to a shareholder holding at least 10% of voting power (or to a concern in which that shareholder has a substantial interest) to the extent of accumulated profits; it excludes shares issued by a resulting company in a demerger and, until 30 September 2024, buy-back payments.',
+    body: [
+      { type: 'list', items: [
+        'Explanation 2A: the accumulated profits of an amalgamated company include those of the amalgamating company, so a merger cannot wash out profits for deemed-dividend purposes.',
+        'Loans in the ordinary course by a company whose substantial business is lending are excluded.',
+        'Taxation has changed repeatedly: deemed dividends were brought under DDT at 30% from 2018; DDT was abolished from 1 April 2020 (Finance Act 2020, not the 2021 Budget as the module says), and dividends, including deemed dividends, are now taxed in the shareholders’ hands at normal rates, with TDS.',
+        'From 1 October 2024 buy-back proceeds are deemed dividend under s.2(22)(f), taxed in the shareholders’ hands, with the cost of the shares bought back treated as a capital loss.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t15', title: 'Constitutional basis of stamp duty',
+    key: 'No tax can be levied except by law (Art. 265); Parliament fixes rates of stamp duty on bills of exchange, cheques, promissory notes, bills of lading, letters of credit, insurance policies, transfer of shares, debentures, proxies and receipts (List I Entry 91); states fix rates on all other documents (List II Entry 63); and stamp duties other than judicial stamps, excluding rates, are a concurrent subject (List III Entry 44) — so the duty on an amalgamation order, a document conveying property, is a state matter and varies from state to state.',
+    body: [
+      { type: 'list', items: [
+        'The Indian Stamp Act, 1899 continues under Art. 372, as amended by each state, and many states have their own Acts (for example, the Maharashtra Stamp Act, formerly the Bombay Stamp Act, 1958).',
+        'Since 1 July 2020, after the Finance Act 2019 amendments, duty on issue and transfer of securities is collected centrally through exchanges, depositories and registrars at uniform rates (for example 0.005% on issue, 0.015% on delivery-based transfer).',
+        'The module’s glossary refers to Entry 44 of List II; the levy power is in List III Entry 44 and the rate power in List II Entry 63.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t16', title: 'Is the NCLT order an instrument?',
+    key: 'Yes: property vests in the transferee by virtue of the order sanctioning the scheme, without any other deed, and that order — founded on the companies’ consensual arrangement — is an “instrument” by which property is transferred and, under state laws that say so, a “conveyance”; so states can levy stamp duty on it (Li Taka Pharmaceuticals, Bombay HC 1996; Hindustan Lever v State of Maharashtra, SC 2003; Delhi Towers, Delhi HC; Emami Biotech, Calcutta HC 2012).',
+    body: [
+      { type: 'list', items: [
+        'Instrument: every document by which any right or liability is created, transferred, limited, extended, extinguished or recorded.',
+        'Maharashtra amended the definition of conveyance in 1985 to include orders under s.394 of the 1956 Act (now s.232) for amalgamation, and later added reconstruction and demerger orders.',
+        'Duty is payable only where the state law provides for it; the copy of the order is stamped and then registered with the sub-registrar where the land lies.',
+        'Hindustan Steel v Dilip Construction (SC, 1969): an arbitral award is an instrument requiring stamp duty.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'Hindustan Lever v State of Maharashtra (SC, 2003): an order sanctioning amalgamation is an instrument transferring property inter vivos between juristic persons; the transfer is a voluntary act with the trappings of a sale, so the state may levy stamp duty.' },
+      { type: 'caselaw', ref: 'cs-02', text: 'Li Taka Pharmaceuticals v State of Maharashtra (Bombay HC, 1996): the amalgamation order is an instrument; duty is on the undertaking transferred as a going concern (assets less liabilities), effectively the value of shares allotted plus other consideration.' }
+    ]
+  },
+  {
+    id: 'crvi-07-t17', title: 'Valuing and paying the duty',
+    key: 'Because the transfer is of an undertaking as a going concern, duty is generally assessed on the consideration — the market value of shares allotted plus any other consideration — or, where the state law says so, on the market value of immovable property in the state, subject to any cap; the company applies to the Collector of Stamps for adjudication of the order, with proof of the market value of the shares on the appointed date and a valuer’s certificate for the immovable property, pays the duty fixed, and registers the duty-paid order.',
+    body: [
+      { type: 'list', items: [
+        'Maharashtra (Article 25(da) of Schedule I): duty on amalgamation and demerger orders is the higher of a percentage of the market value of immovable property in the state and a percentage of the shares issued plus consideration, subject to caps — reportedly 5% of the property value and an absolute cap of ₹25 crore. Check the current schedule before advising.',
+        'Where property lies in several states, each state’s law applies to the property in it; companies sometimes file the order for stamping in each state.',
+        'Other documents executed in a merger (indemnities, agreements, undertakings, share-purchase agreements) are stamped according to their own nature.'
+      ] },
+      { type: 'draft', title: 'Application to the Collector of Stamps for adjudication of an amalgamation order', lines: [
+        'To, The Collector of Stamps, {{office}}, {{city}}',
+        'Subject: Application under section 31 of the {{state}} Stamp Act for adjudication of stamp duty on the order of the National Company Law Tribunal, {{city}} Bench, dated {{date}} in Company Petition No. {{number}} of {{year}}',
+        'Sir/Madam,',
+        '1. By the above order, the Hon’ble Tribunal sanctioned the Scheme of Amalgamation of {{transferor company}} (“Transferor Company”) with {{transferee company}} (“Transferee Company”), with effect from the appointed date of {{date}}. A certified copy of the order and of the Scheme is enclosed.',
+        '2. Under the Scheme, [[the Transferee Company has allotted {{number}} equity shares of ₹{{amount}} each to the shareholders of the Transferor Company, and no other consideration is payable]].',
+        '3. [[The immovable properties of the Transferor Company situated in the State, described in the enclosed schedule, have a market value of ₹{{amount}} as per the report of {{valuer}}, Registered Valuer, dated {{date}}]].',
+        '4. We enclose: (a) the market price of the Transferee Company’s shares on the appointed date as certified by {{stock exchange}}; (b) the valuer’s report; (c) the audited balance sheet of the Transferor Company as on the appointed date; and (d) the board resolution authorising the undersigned.',
+        '5. We request you to adjudicate the stamp duty payable on the order and to certify it as duly stamped on payment, so that it may be registered with the Sub-Registrar.',
+        '>For {{transferee company}}',
+        '>{{name}}, Company Secretary',
+        'Place: {{place}}   Date: {{date}}'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-07-t18', title: 'Holding–subsidiary exemption and other planning points',
+    key: 'A central notification of 1937 under the Indian Stamp Act exempts instruments transferring property between companies where one holds at least 90% of the issued share capital of the other, or both are at least 90% owned by a common parent, on a certificate from the officer appointed by the state (usually the Registrar of Companies); but since rates on conveyances are a state matter, the exemption works only in states that apply it, and several state Acts levy duty on such mergers regardless.',
+    body: [
+      { type: 'list', items: [
+        'Delhi Towers Ltd v GNCT of Delhi (Delhi HC) referred to the 1937 exemption while holding amalgamation orders dutiable.',
+        'Planning levers: where the registered offices are, where immovable property lies, whether to transfer property by scheme or by a separate conveyance, and whether shares (centrally stamped at low rates) can be transferred instead of assets.',
+        'Avoid structures whose main purpose is to avoid duty; states increasingly cover demergers, reconstructions and arrangements expressly.'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-07'].cases = {
+  'cs-01': {
+    title: 'Hindustan Lever v State of Maharashtra',
+    citation: '(2004) 9 SCC 438; (2003) 117 Comp Cas 758 (SC)',
+    text: 'Tata Oil Mills Company (TOMCO) was amalgamated with Hindustan Lever under a scheme sanctioned by the Bombay High Court, and Maharashtra demanded stamp duty on the order. Hindustan Lever argued that the state had no legislative competence to tax a court order and that the order was neither an instrument nor a document transferring property.\nThe Supreme Court rejected both arguments. Companies are “living persons” for the Transfer of Property Act, so a transfer between them is inter vivos. The scheme is a voluntary arrangement with all the trappings of a sale, and the court’s role in sanctioning it is supervisory, not an adjudication on the merits. The order by which property passes is therefore an instrument under the Bombay Stamp Act, and the state can levy duty under List III Entry 44 at rates fixed under List II Entry 63.\nThe case settles that stamp duty on amalgamation orders is valid wherever a state’s law provides for it.'
+  },
+  'cs-02': {
+    title: 'Li Taka Pharmaceuticals Ltd v State of Maharashtra',
+    citation: 'AIR 1997 Bom 7; (1996) 22 CLA 154 (Bombay HC)',
+    text: 'Companies challenged the levy of stamp duty under the Bombay Stamp Act on orders of the High Court sanctioning amalgamations under s.394 of the Companies Act, 1956, and the 1985 amendment that brought such orders within the definition of “conveyance”.\nThe Bombay High Court upheld the levy. An amalgamation order under s.394 is an instrument under the Bombay Stamp Act, and the state legislature is competent to levy duty on it. But because the transfer is of an undertaking as a going concern, duty is to be computed not on gross assets but on the value of the undertaking — assets less liabilities — which in practice is the value of the shares allotted plus any other consideration.\nThe Bombay Act was later amended to reflect this basis, and the reasoning has been followed by other High Courts.'
+  },
+  'cs-03': {
+    title: 'CIT v Equinox Solution (P) Ltd',
+    citation: '(2017) 393 ITR 566 (SC)',
+    text: 'The assessee sold its entire running business, with all its assets and liabilities, in one go for a lump-sum consideration. The revenue sought to tax the gain under s.50(2) as a transfer of depreciable assets, which would have made it short-term.\nThe Supreme Court held that the transaction was a slump sale of a long-term capital asset, the business as a whole, and that the gain was taxable under s.50B, which deals specifically with slump sales. Section 50(2) applies only where a block of depreciable assets is transferred, not where the undertaking itself is sold as a going concern.'
+  },
+  'cs-04': {
+    title: 'CIT v Rasiklal Maneklal (HUF)',
+    citation: '(1989) 177 ITR 198 (SC)',
+    text: 'The assessee held shares in a company that was amalgamated with another, and received shares in the amalgamated company in place of its old shares. The revenue claimed that the assessee had exchanged or relinquished its shares and so made a taxable capital gain.\nThe Supreme Court held that there was no exchange, because in an exchange both parties transfer property to each other, while here the old shares were extinguished by the scheme and new shares allotted by the amalgamated company. Nor was there a relinquishment, since the shareholder did not give up its rights in favour of anyone; the amalgamating company simply ceased to exist. No capital gain arose.\nParliament later made the position explicit in s.47(vii).'
+  },
+  'cs-05': {
+    title: 'Doughty v Commissioner of Taxes',
+    citation: '[1927] AC 327 (Privy Council, on appeal from New Zealand)',
+    text: 'Two partners in a business of buying and selling cloth converted the partnership into a company, transferring the business with its stock to the company for shares at an agreed overall value. The tax authority sought to tax a profit on the stock-in-trade transferred.\nThe Privy Council held that the sale of a whole concern engaged in production, such as dairy or sheep farming or manufacturing, does not give rise to revenue profit even if stock forms a large part. Where the business consists purely of buying and selling, a realisation sale may yield a taxable profit if part of the price can be traced to the stock; but where the whole concern is sold with all its assets for a single unapportioned price, no revenue profit on stock can be said to arise.\nIndian courts relied on it in West Coast Chemicals and Mugneeram Bangur, and the principle underlies the capital gains treatment of slump sales.'
+  }
+};
+
+/* ───────────── Chapter 8 · Regulation of Combinations ───────────── */
+LEARN.crvi['crvi-08'] = [
+  {
+    id: 'crvi-08-t01', title: 'From the Sherman Act to the Competition Act',
+    key: 'Competition law began with the US Sherman Act, 1890, followed by the Clayton Act and the Federal Trade Commission in 1914; India’s MRTP Act, 1969 targeted monopolies, and after the 1991 reforms and the Raghavan Committee (2000) it was replaced by the Competition Act, 2002, which prohibits anti-competitive agreements (s.3), abuse of dominance (s.4) and combinations that cause an appreciable adverse effect on competition (ss.5–6), enforced by the Competition Commission of India with appeals to the NCLAT.',
+    body: [
+      { type: 'list', items: [
+        'Sections 3 and 4 came into force on 20 May 2009; the merger-control provisions, ss.5 and 6, on 1 June 2011.',
+        'The CCI has a Chairperson and two to six other Members (reduced from ten by the 2007 amendment; the module still says ten).',
+        'The Competition Appellate Tribunal (COMPAT) was merged into the NCLAT with effect from 26 May 2017; appeals from the NCLAT lie to the Supreme Court.',
+        'The Competition (Amendment) Act, 2023 brought the deal-value threshold, shorter review timelines, settlements and commitments, and a new definition of control; its merger provisions and the CCI (Combinations) Regulations, 2024 took effect on 10 September 2024, replacing the 2011 Regulations the module describes.'
+      ] },
+      { type: 'p', text: 'Mergers are not presumed harmful: most are approved, often within the first phase. The law looks only at those large enough to cross the thresholds and, among those, at the few that may harm competition in an Indian market.' }
+    ]
+  },
+  {
+    id: 'crvi-08-t02', title: 'What is a combination',
+    key: 'Under s.5 a combination is an acquisition of control, shares, voting rights or assets of an enterprise (s.5(a)), an acquisition of control over an enterprise by a person who already controls a competing enterprise (s.5(b)), a merger or amalgamation (s.5(c)), or — since 2024 — any such transaction whose value exceeds ₹2,000 crore where the target has substantial business operations in India (s.5(d)), provided the asset, turnover or deal-value thresholds are crossed.',
+    body: [
+      { type: 'list', items: [
+        'Horizontal combinations join competitors producing the same goods or services; they reduce the number of rivals and raise the most concern.',
+        'Vertical combinations join firms at different levels of the supply chain, such as a manufacturer and its supplier or distributor; the concern is foreclosure of rivals.',
+        'Conglomerate combinations join firms in unrelated businesses; concerns are rare (portfolio effects, tying).',
+        'Cross-border combinations are caught only if they have a local nexus, that is, if the Indian thresholds are crossed and no exemption applies.'
+      ] },
+      { type: 'caselaw', ref: 'cs-01', text: 'CCI v Thomas Cook (India) Ltd (SC, 2018): s.5(a) covers acquisitions, s.5(b) acquisitions of control by a person already controlling a competing enterprise, and s.5(c) mergers; inter-connected steps of one transaction must be notified together, and the CCI rightly penalised the failure to notify a market purchase that formed part of the scheme.' }
+    ]
+  },
+  {
+    id: 'crvi-08-t03', title: 'Asset and turnover thresholds',
+    key: 'A transaction is notifiable if the parties, or the group the target will belong to, cross any of the s.5 asset or turnover thresholds as revised by the Central Government on 7 March 2024 (₹2,500 crore assets or ₹7,500 crore turnover in India for the parties; ₹10,000 crore or ₹30,000 crore for the group; or the worldwide equivalents with an Indian component), and the target is not covered by the de minimis exemption.',
+    body: [
+      { type: 'list', items: [
+        'Parties, India: combined assets above ₹2,500 crore or combined turnover above ₹7,500 crore.',
+        'Parties, worldwide: assets above US$1.25 billion with at least ₹1,250 crore in India, or turnover above US$3.75 billion with at least ₹3,750 crore in India.',
+        'Group, India: assets above ₹10,000 crore or turnover above ₹30,000 crore.',
+        'Group, worldwide: assets above US$5 billion with at least ₹1,250 crore in India, or turnover above US$15 billion with at least ₹3,750 crore in India.',
+        'The module gives the 2016 figures (₹2,000/₹6,000 crore and ₹8,000/₹24,000 crore); these were raised by about 25% in March 2024. The Government can revise them every two years under s.20(3).'
+      ] },
+      { type: 'example', text: 'A Ltd (India assets ₹1,800 crore, turnover ₹4,000 crore) acquires 60% of B Ltd (India assets ₹900 crore, turnover ₹1,500 crore). Combined: assets ₹2,700 crore (above ₹2,500 crore). The parties test is met. B’s Indian assets (₹900 crore) exceed the ₹450 crore de minimis limit and its turnover (₹1,500 crore) exceeds ₹1,250 crore, so the small-target exemption does not apply. The deal must be notified before completion.' }
+    ]
+  },
+  {
+    id: 'crvi-08-t04', title: 'The deal-value threshold',
+    key: 'Since 10 September 2024, s.5(d) also catches any acquisition, merger or amalgamation whose value of transaction exceeds ₹2,000 crore where the target has substantial business operations in India, even if the asset and turnover tests are not met; value of transaction includes every valuable consideration, direct or indirect, immediate or deferred, and the de minimis exemption does not apply to such deals.',
+    body: [
+      { type: 'list', items: [
+        'Aimed at “killer acquisitions” in digital and pharmaceutical markets, where a target with low revenue (WhatsApp, for example) can be bought for a high price.',
+        'Substantial business operations in India (Combinations Regulations, 2024): for digital services, at least 10% of the target’s global users, subscribers, visitors or gross merchandise value is in India; for any target, at least 10% of its global turnover is from India, in each case with minimum absolute levels set in the Regulations.',
+        'Value includes non-compete fees, consideration for interconnected steps within two years, call options valued at the highest exercise price, and payments for services or technology licences linked to the deal.',
+        'If the value cannot be established with reasonable certainty, the deal is treated as exceeding ₹2,000 crore.'
+      ] },
+      { type: 'example', text: 'A global software group pays ₹2,600 crore for an AI start-up with Indian turnover of ₹40 crore and assets of ₹60 crore. The asset and turnover thresholds are not met and the target would be de minimis; but 25% of the start-up’s monthly active users are in India, so it has substantial business operations in India, and the deal must be notified under s.5(d).' }
+    ]
+  },
+  {
+    id: 'crvi-08-t05', title: 'De minimis (small target) exemption',
+    key: 'Acquisitions, mergers and amalgamations are exempt from notification where the target (or the transferor in a merger, or the division being acquired) has assets in India of not more than ₹450 crore or turnover in India of not more than ₹1,250 crore (notification of 7 March 2024, raising the earlier ₹350 crore/₹1,000 crore limits); the exemption does not apply to deals caught by the deal-value threshold.',
+    body: [
+      { type: 'list', items: [
+        'Either test is enough: a target with assets of ₹200 crore but turnover of ₹5,000 crore is still exempt, because its assets are within the limit.',
+        'When only a division or business is acquired, its own assets (book value in the last audited accounts, net of depreciation, including brands, goodwill and intellectual property) and its own turnover (certified by the statutory auditor) are used, not those of the seller as a whole.',
+        'The 2017 notification gave five years; it was extended in March 2022 to March 2027 (as the module says) and then replaced by the 2024 notification. The 2024 exemption was granted for two years; check whether it has been renewed before relying on it.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-08-t06', title: 'Control and group',
+    key: 'Since the 2023 amendment, control means the ability to exercise material influence, in any manner, over the management, affairs or strategic commercial decisions of an enterprise or group, singly or jointly — a lower bar than the earlier “decisive influence” — and two enterprises form a group if one can exercise 26% or more of the voting rights in the other, appoint more than half its board, or control its management or affairs.',
+    body: [
+      { type: 'list', items: [
+        'Material influence is the lowest level of control and can arise from shareholding, special rights (vetoes over the business plan, budget, senior appointments), board representation, or commercial and financial arrangements.',
+        'The CCI distinguishes investor-protection rights (vetoes over changes to share capital or the charter) from rights over strategic commercial decisions, which confer control.',
+        'Control may be sole, joint, negative (veto-based) or indirect; a move from joint to sole control is a new acquisition of control.',
+        'The module’s glossary still gives the old 50% voting test for group; the Act now uses 26%.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-08-t07', title: 'Turnover and how it is counted',
+    key: 'Turnover means the turnover certified by the statutory auditor from the last available audited accounts of the financial year before the notice is filed, and Indian turnover excludes intra-group sales, indirect taxes, trade discounts and amounts generated from customers outside India; assets are the book value in the audited accounts, including brand value, goodwill and intellectual property.',
+    body: [
+      { type: 'example', text: 'T Ltd’s audited accounts show gross sales of ₹1,600 crore, of which ₹120 crore is GST, ₹40 crore trade discounts, ₹90 crore sales to its own subsidiary and ₹100 crore exports. Indian turnover for s.5 = 1,600 − 120 − 40 − 90 − 100 = ₹1,250 crore. At ₹1,250 crore it is not more than the de minimis limit, so an acquisition of T Ltd (if not caught by the deal-value test) need not be notified.' }
+    ]
+  },
+  {
+    id: 'crvi-08-t08', title: 'When notice must be given and the standstill',
+    key: 'Notice must be given after the board approves a merger or amalgamation, or after an agreement or “other document” for an acquisition is executed, but before the combination is consummated (s.6(2)); the combination cannot take effect until the CCI approves it or 150 days pass from the notice, whichever is earlier (s.6(2A)); the old 30-day filing deadline was dropped in 2017.',
+    body: [
+      { type: 'list', items: [
+        '“Other document” includes any document conveying an agreement or decision to acquire and, in a hostile acquisition, the acquirer’s document recording its decision; for listed targets, the public announcement under the SAST Regulations.',
+        'For a merger the parties file jointly; for an acquisition the acquirer files.',
+        'Consummating any part of the transaction before approval — paying consideration, transferring shares, acquiring voting rights or board seats — is gun-jumping.',
+        'The 150-day period replaced the 210 days in the module (2023 amendment).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-08-t09', title: 'Exempt transactions',
+    key: 'Some deals need no notice: those listed in Schedule I to the Combinations Regulations as ordinarily not likely to harm competition (such as minority acquisitions below 25% made solely as an investment or in the ordinary course of business without control, intra-group restructurings, and acquisitions of stock-in-trade or current assets), lending-related acquisitions by banks, PFIs, FPIs and Category I AIFs (s.6(9)), and classes exempted by the Government under s.54, such as certain bank and oil-and-gas PSU reorganisations.',
+    body: [
+      { type: 'list', items: [
+        'Schedule I is read narrowly: it does not cover deals that change control or are strategic, such as between competitors or vertically related firms (SCM Soilfert/Deepak Fertilisers).',
+        'Section 6A lets an open offer or on-market purchases from several sellers go ahead before approval if notice is given as prescribed and the acquirer exercises no ownership rights (voting, dividends) until approval.',
+        'Government exemptions in the module: regional rural banks (August 2017), nationalised bank reconstitutions and amalgamations (August 2017), and oil and gas CPSEs (November 2017), each for five years; several have since been renewed.',
+        'An exempt deal remains subject to s.6(1): if it harms competition it is void, and the CCI can examine it suo motu within one year.'
+      ] },
+      { type: 'caselaw', ref: 'cs-02', text: 'SCM Soilfert / Deepak Fertilisers (CCI, 2015): Deepak bought over 24% of Mangalore Chemicals and Fertilizers in the market, claiming the Schedule I investment exemption, while openly seeking control. The CCI held the exemption unavailable to strategic acquisitions and penalised the failure to notify.' }
+    ]
+  },
+  {
+    id: 'crvi-08-t10', title: 'Green channel',
+    key: 'Where the parties, their groups and affiliates have no horizontal, vertical or complementary overlaps, the combination can be notified through the green channel in Form I with a declaration (s.6(4)); it is deemed approved on the CCI’s acknowledgement and can close at once, but the approval is void ab initio if the CCI later finds the declaration incorrect or the deal not eligible (s.6(6)).',
+    body: [
+      { type: 'list', items: [
+        'Introduced by regulation in August 2019 and given statutory footing by the 2023 amendment.',
+        'If the approval is voided, the parties get 30 days to file a regular notice before penalties under s.43A apply.',
+        'Suited to private equity investments in businesses where the fund and its portfolio companies have no overlap.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-08-t11', title: 'Filing the notice: forms, fee and documents',
+    key: 'Notice is ordinarily given in the short Form I; Form II, the long form, is used where the parties’ combined share in a horizontal overlap exceeds 15% or their share in vertically related markets exceeds 25%; the notice must be complete and correct (or it is invalid), carry the prescribed fee and board resolution, and include a non-confidential summary for publication; parties may seek an informal pre-filing consultation.',
+    body: [
+      { type: 'list', items: [
+        'Fees under the 2024 Regulations: ₹30 lakh for Form I and ₹90 lakh for Form II (the module’s figures are older).',
+        'Attachments: certified board resolution authorising the signatory (or a KMP authorisation letter for foreign bodies corporate), the transaction documents, audited accounts, and English translations of foreign-language documents.',
+        'Confidentiality may be claimed only for trade secrets or information whose disclosure would seriously harm the business, with reasons and an affidavit; a bare claim is not enough.',
+        'Pre-filing consultation is informal, verbal and non-binding; it helps fix the relevant market and data the CCI will want.'
+      ] },
+      { type: 'draft', title: 'Board resolution authorising notice to the Competition Commission of India', lines: [
+        '^CERTIFIED TRUE COPY OF THE RESOLUTION PASSED BY THE BOARD OF DIRECTORS OF {{company}} AT ITS MEETING HELD ON {{date}} AT {{place}}',
+        'RESOLVED THAT [[pursuant to section 6(2) of the Competition Act, 2002 and the Competition Commission of India (Combinations) Regulations, 2024, the Company do give notice to the Competition Commission of India of the proposed acquisition of {{percentage}}% of the equity share capital of {{target}}]] under the share purchase agreement dated {{date}}.',
+        'RESOLVED FURTHER THAT [[the notice be filed in Form I together with the prescribed fee, and that the transaction shall not be completed until the Commission approves it or the period under section 6(2A) has expired]].',
+        'RESOLVED FURTHER THAT {{name}}, Director, and {{name}}, Company Secretary, be and are hereby severally authorised to sign the notice and its declarations, to request confidential treatment of information, to attend pre-filing consultations and hearings, to respond to requests for information, and to do all acts necessary to give effect to this resolution.',
+        '>Certified true copy',
+        '>For {{company}}',
+        '>{{name}}, Company Secretary, M. No. {{number}}'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-08-t12', title: 'Appreciable adverse effect on competition',
+    key: 'The CCI decides whether a combination causes or is likely to cause an appreciable adverse effect on competition (AAEC) in the relevant market in India by weighing the fourteen factors in s.20(4) — imports, entry barriers, concentration, countervailing power, ability to raise prices, effective competition, substitutes, market shares, removal of a vigorous competitor, vertical integration, failing business, innovation, contribution to economic development, and whether the benefits outweigh the harm.',
+    body: [
+      { type: 'list', items: [
+        'The analysis runs: define the relevant market, identify overlaps (horizontal, vertical, complementary), then assess competitive effects under s.20(4).',
+        'Clause (n) requires a balancing exercise: a combination with some adverse effect can still be approved if its benefits outweigh it.',
+        'The failing-firm factor lets a merger with a business that would otherwise exit be approved even if concentration rises.',
+        'The Commission may also look at unilateral effects (the merged firm raising prices alone) and coordinated effects (easier tacit collusion).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-08-t13', title: 'Relevant market',
+    key: 'The relevant market combines the relevant product market — products or services that consumers regard as interchangeable by characteristics, price and intended use and, since 2023, those suppliers can switch to producing easily and cheaply in response to small, lasting price changes — and the relevant geographic market, the area in which conditions of competition are distinctly homogeneous and different from neighbouring areas (s.2(r), (s), (t)).',
+    body: [
+      { type: 'list', items: [
+        'Product factors (s.19(7)): physical characteristics, end use, price, consumer preferences, in-house production, specialised producers, industrial classification.',
+        'Geographic factors (s.19(6)): regulatory barriers, local requirements, tariffs, transport costs, language, consumer preferences, need for after-sales service.',
+        'The CCI often leaves the exact market open where the deal raises no concern on any plausible definition.'
+      ] },
+      { type: 'example', text: 'Two cement makers merge. Cement is a distinct product (no close substitute in construction), and because it is heavy and costly to transport, the CCI looks at regional markets (for example, the East or South) rather than all of India. In Holcim–Lafarge (2015) this regional view led the CCI to require the sale of Lafarge’s plants in the East.' }
+    ]
+  },
+  {
+    id: 'crvi-08-t14', title: 'Review timeline and Phase II',
+    key: 'The CCI must form a prima facie opinion within 30 calendar days of the notice (Phase I); if it thinks the deal may cause AAEC it issues a show-cause notice, may seek a Director General’s report, and directs the parties to publish details of the combination so affected persons can object (Phase II); the whole review must finish within 150 days of the notice, failing which the combination is deemed approved (s.31(11)).',
+    body: [
+      { type: 'list', items: [
+        'Phase II steps in s.29: show-cause notice, reply within 30 days, DG report if called, direction to publish within 7 days (in newspapers or as the CCI thinks fit), objections from affected persons within 10 days, further information from the parties within 10 days, and a decision within 45 working days of receiving it.',
+        'Clock stops: time taken by the parties to supply information or cure defects does not count toward the CCI’s period.',
+        'The module gives the old figures (30 working days, 210 days); the 2023 amendment and 2024 Regulations moved to 30 calendar days and 150 days.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-08-t15', title: 'Objections, modifications and orders',
+    key: 'If after Phase II the CCI still sees AAEC, it issues a statement of objections and the parties explain within 25 days why the deal should go ahead, and may offer modifications (s.29A); the CCI then approves the combination (s.31(1)), approves it with modifications to be carried out within a set time (s.31(3)–(4)), or directs that it shall not take effect (s.31(2)), and may declare a combination void or frame a scheme to undo it if modifications are not carried out (s.31(5)).',
+    body: [
+      { type: 'list', items: [
+        'If the CCI does not accept the parties’ modification, it says why within 7 days and the parties may offer a revised one within 12 days; the CCI evaluates it within 12 days, and may itself propose modifications.',
+        'Modifications are structural (sale of plants, brands or businesses) or behavioural (supply commitments, non-discrimination, firewalls).',
+        'The CCI has never blocked a merger outright; it has required modifications in a small number of cases.'
+      ] },
+      { type: 'casestudy', ref: 'cs-03', text: 'Sun Pharma–Ranbaxy (CCI, 2014): the first merger the CCI cleared only after a Phase II review with structural remedies — the sale of seven overlapping products where the combined share would have been high.' }
+    ]
+  },
+  {
+    id: 'crvi-08-t16', title: 'Gun-jumping and penalties',
+    key: 'Failing to notify a notifiable combination, closing it before approval or before the standstill ends, or failing to supply information in a suo motu inquiry attracts a penalty under s.43A of up to 1% of the total turnover, assets or (since 2024) deal value, whichever is higher; false statements or omissions in the notice attract penalties under s.44 and s.45.',
+    body: [
+      { type: 'list', items: [
+        'Typical gun-jumping: completing part of a deal (paying for shares, taking board seats, integrating operations) before approval, or splitting one transaction into separate steps and notifying only some.',
+        'If a green-channel approval is voided, no s.43A action is taken for 30 days while the parties file a regular notice.',
+        'The CCI can also examine an un-notified combination suo motu within one year of its taking effect (s.20(1)).'
+      ] },
+      { type: 'caselaw', ref: 'cs-04', text: 'Amazon–Future Coupons (CCI, December 2021; NCLAT, June 2022): Amazon’s 2019 notice described its investment in Future Coupons without disclosing its strategic interest in Future Retail. The CCI held this a suppression of facts, suspended its approval and imposed penalties of about ₹202 crore; the NCLAT upheld the order.' }
+    ]
+  },
+  {
+    id: 'crvi-08-t17', title: 'Extra-territorial reach',
+    key: 'Under s.32 the CCI can inquire into and pass orders on a combination that has, or is likely to have, an appreciable adverse effect on competition in a relevant market in India even if the combination took place outside India or every party to it is outside India.',
+    body: [
+      { type: 'list', items: [
+        'The same reach applies to anti-competitive agreements and abuse of dominance (the effects doctrine).',
+        'Global deals that cross the Indian thresholds are notified in India alongside other jurisdictions; examples include Bayer–Monsanto (2018, approved with divestments and commitments on data sharing and licensing) and Dow–DuPont (2017, approved with modifications).',
+        'In practice the local-nexus tests (thresholds, de minimis, substantial business operations) decide which foreign deals need Indian notice.'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-08'].cases = {
+  'cs-01': {
+    title: 'Competition Commission of India v Thomas Cook (India) Ltd',
+    citation: '(2018) 6 SCC 549; Civil Appeal No. 13578 of 2015 (SC)',
+    text: 'Thomas Cook (India), Quess Corp and Sterling Holiday Resorts entered into a composite scheme of demerger and amalgamation, and notified it to the CCI. Before notifying, Thomas Cook bought Sterling shares on the market. Thomas Cook argued that the market purchase was a separate transaction exempt under Schedule I as an investment below 25%.\nThe CCI held that the market purchase was an inter-connected step of the same combination that should have been notified with it, and imposed a penalty of ₹1 crore under s.43A. COMPAT set the penalty aside, but the Supreme Court restored it.\nThe Court explained the three limbs of s.5 (acquisition, acquisition of control by a person already controlling a competitor, and merger or amalgamation), held that the substance of a transaction, not its form, decides whether steps are inter-connected, and held that s.43A requires no intention: failure to notify is itself the breach.'
+  },
+  'cs-02': {
+    title: 'SCM Soilfert Ltd / Deepak Fertilisers and Petrochemicals Corporation Ltd',
+    citation: 'CCI order under s.43A, Combination Registration No. C-2014/05/175 (2015)',
+    text: 'Deepak Fertilisers, through its subsidiary SCM Soilfert, bought over 24% of Mangalore Chemicals and Fertilizers (MCFL) through market purchases while publicly competing with another group for control of MCFL. It claimed the purchases were exempt under Item 1 of Schedule I to the Combinations Regulations as acquisitions below 25% made solely as an investment.\nThe CCI held that Schedule I must be read in light of the Act’s purpose and the intent behind Regulation 4: acquisitions that envisage or are likely to lead to a change in control, or are strategic — between competitors or vertically related firms — are not “solely as an investment” and must be notified. Deepak was penalised under s.43A for failing to notify before acquiring the shares.'
+  },
+  'cs-03': {
+    title: 'Sun Pharmaceutical Industries–Ranbaxy Laboratories',
+    citation: 'CCI order under s.31(7), Combination Registration No. C-2014/05/170 (5 December 2014)',
+    text: 'Sun Pharma proposed to acquire Ranbaxy by a scheme of amalgamation, combining two of India’s largest drug makers. Because the parties overlapped in many formulations, the CCI opened a Phase II investigation, issued a show-cause notice and directed publication of the deal for public comment.\nThe CCI found that in seven relevant markets (formulations defined by molecule and dosage) the combined entity would have a high share and the merger could harm competition. It approved the merger subject to the divestment of the products in those markets to a buyer approved by the CCI, under an independent monitoring agency. It was the first combination in India approved with structural divestment remedies.'
+  },
+  'cs-04': {
+    title: 'Amazon.com NV Investment Holdings LLC / Future Coupons Pvt Ltd',
+    citation: 'CCI order dated 17 December 2021 under ss.43A, 44 and 45; NCLAT, 13 June 2022',
+    text: 'In 2019 Amazon notified its acquisition of 49% of Future Coupons, the promoter entity of Future Retail, describing it as an investment in the gift-card business, and the CCI approved it. Later disputes revealed that Amazon’s purpose was a strategic interest in Future Retail, which Amazon’s own internal documents described.\nThe CCI held that Amazon had suppressed the real purpose and scope of the combination and made false statements in its notice. It held its 2019 approval in abeyance, directed Amazon to re-notify, and imposed penalties of about ₹202 crore (₹200 crore under s.43A and ₹1 crore each under ss.44 and 45). The NCLAT upheld the order in June 2022.\nThe case shows that the CCI treats incomplete or misleading notices as seriously as failure to notify.'
+  }
+};
+
+/* ───────────── Chapter 9 · Regulatory Approvals of Scheme ───────────── */
+LEARN.crvi['crvi-09'] = [
+  {
+    id: 'crvi-09-t01', title: 'Which regulators must see a scheme',
+    key: 'Under s.230(5) notice of the scheme, with the valuation report and explanatory statement, must be sent in Form CAA.3 to the Central Government (Regional Director), the Registrar of Companies, the income-tax authorities, the RBI, SEBI, the stock exchanges, the Official Liquidator, the CCI (where applicable) and any other sectoral regulator likely to be affected; each may make representations within 30 days, failing which it is presumed to have none.',
+    body: [
+      { type: 'list', items: [
+        'The notice goes out after the NCLT’s order convening (or dispensing with) meetings, at the same time as the notices to members and creditors.',
+        'Representations are made to the NCLT, with a copy to the companies; the NCLT considers them at the sanction hearing.',
+        'Some approvals are not just representations but conditions precedent: the stock exchanges’ no-objection letter (listed companies), CCI approval (notifiable combinations), RBI or sector-regulator approval (banks, NBFCs, insurers, telecom licensees) and RBI approval for cross-border mergers.',
+        'A well-drafted scheme makes its effectiveness conditional on all such approvals and lists them in a conditions clause.'
+      ] },
+      { type: 'draft', title: 'Notice to a regulator under section 230(5) (Form CAA.3)', lines: [
+        '^BEFORE THE NATIONAL COMPANY LAW TRIBUNAL, {{city}} BENCH',
+        '^Company Application No. {{number}} of {{year}}',
+        '^In the matter of the Companies Act, 2013 and the Scheme of Amalgamation of {{transferor company}} with {{transferee company}} and their respective shareholders and creditors',
+        'To, {{authority}}, {{address}}',
+        'Notice is hereby given that [[by an order dated {{date}}, the Hon’ble Tribunal has directed that notice of the above Scheme be given to you under section 230(5) of the Companies Act, 2013]].',
+        'Copies of the Scheme, the explanatory statement under section 230(3), the valuation report dated {{date}} and the latest audited financial statements of the companies are enclosed.',
+        '[[If you wish to make any representation on the Scheme, it may be sent to the Tribunal within thirty days of receipt of this notice, with a copy to the undersigned. If no representation is received within that period, it shall be presumed that you have no representation to make on the Scheme]].',
+        '>For {{transferee company}}',
+        '>{{name}}, Authorised Signatory',
+        'Date: {{date}}   Place: {{place}}'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-09-t02', title: 'Competition Commission approval in a scheme',
+    key: 'A merger or amalgamation that crosses the s.5 thresholds (asset, turnover or deal value) and is not exempt must be notified to the CCI after the boards approve the scheme and before it takes effect, and cannot be implemented until the CCI approves it or 150 days pass; intra-group mergers (one party holding more than 50% of the other, or both more than 50% held within the same group) are ordinarily exempt under Schedule I, unless they move joint control to sole control.',
+    body: [
+      { type: 'list', items: [
+        'The parties to a merger file jointly, signed by authorised persons (a company may authorise any person by board resolution).',
+        'If assets are moved into an enterprise in related steps to set up a later merger, the transferred assets and turnover are counted in that enterprise’s figures, so a deal cannot be shrunk below the thresholds by preliminary transfers.',
+        'The notice must enclose the board resolutions approving the scheme.',
+        'Most schemes go to the NCLT and the CCI in parallel; the NCLT order usually notes that CCI approval has been obtained or is a condition.',
+        'See the previous chapter for thresholds, the green channel, timelines and penalties.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-09-t03', title: 'Income-tax department',
+    key: 'The jurisdictional income-tax authorities receive notice under s.230(5) and may object, typically where the scheme seems designed to avoid tax, to transfer losses or to shift profits through the choice of appointed date; the NCLT considers their objections, but tax consequences are generally left to be decided in assessment, and the scheme must meet the Income-tax Act definitions (ss.2(1B), 2(19AA)) for the companies and shareholders to get the exemptions in s.47.',
+    body: [
+      { type: 'list', items: [
+        'The Finance Act, 1999 laid down the main amalgamation and demerger definitions and exemptions, making genuine reorganisations tax-neutral.',
+        'Courts and tribunals have refused to sanction schemes whose sole or main purpose is tax avoidance, but have held that obtaining a tax benefit through a lawful structure is not by itself a ground to refuse sanction.',
+        'Since 1 April 2017 the general anti-avoidance rule (GAAR, Chapter X-A) lets the tax authorities deny benefits of an impermissible avoidance arrangement; an NCLT sanction does not bind the assessing officer on tax.',
+        'A transfer of a capital asset to a non-resident, or of an asset situated in India, in a cross-border reorganisation can be taxable unless a s.47 exemption applies.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-09-t04', title: 'Listed companies: stock exchanges and SEBI',
+    key: 'A listed entity must ensure that its scheme does not violate securities laws (LODR reg 11), must file the draft scheme with the stock exchanges with the documents SEBI prescribes and obtain their no-objection (observation) letter before filing it with the NCLT (reg 37), and must place that letter before the NCLT; the exchanges forward the draft to SEBI and issue their letter after SEBI’s comments (reg 94).',
+    body: [
+      { type: 'list', items: [
+        'Applies to schemes under ss.230–234 and to capital reductions under s.66.',
+        'The no-objection letter is valid for six months, within which the scheme must be filed with the NCLT.',
+        'Exceptions: a scheme solely for merging a wholly owned subsidiary into its listed parent needs no observation letter, only filing for disclosure (reg 37(6)); restructurings approved in an IBC resolution plan are outside reg 37 if disclosed within one day (reg 37(7)).',
+        'The exchanges raise any objections before the NCLT, and after sanction the company files the sanctioned scheme and compliance report with them.',
+        'SEBI may relax rule 19(2)(b) of the SCRR (minimum public offer for listing) under rule 19(7) so that shares issued under a scheme can be listed without an IPO.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-09-t05', title: 'SEBI’s requirements for schemes',
+    key: 'SEBI’s Master Circular on schemes of arrangement by listed entities (20 June 2023, as amended) requires a valuation report from a registered valuer, a fairness opinion from a SEBI-registered merchant banker, reports of the audit committee and the committee of independent directors recommending the scheme, an auditor’s certificate that the accounting treatment complies with accounting standards, complaints reports, and — where the scheme benefits the promoter group — approval by a majority of public shareholders voting.',
+    body: [
+      { type: 'list', items: [
+        'Public-shareholder majority (votes of public shareholders in favour exceed those against) is required where, for example, additional shares are allotted to the promoter group, the scheme involves an entity of the promoter group or a related party, or a listed company merges with or demerges into an unlisted group entity.',
+        'An unlisted company merging into a listed company: its shares can be listed only if it meets the conditions (at least 25% public shareholding after the scheme, disclosures as in an abridged prospectus) and the pre-scheme holders’ shares are locked in.',
+        'In a demerger, the resulting company’s shares are listed only if the same shareholders hold them in the same proportion and public shareholding is at least 25%; listing must be completed within the time SEBI sets.',
+        'Valuation: the circular requires a registered valuer’s report for schemes involving a change in shareholding pattern, and the pricing of shares issued to unlisted holders must follow ICDR norms.'
+      ] },
+      { type: 'example', text: 'Timeline for a listed company: board approves scheme (week 0) → files with BSE and NSE with valuation, fairness opinion and committee reports (week 1) → exchanges forward to SEBI and seek clarifications (weeks 2–8) → SEBI comments → exchanges issue observation letters (around week 10–14) → first-motion application to NCLT within six months → meetings, notices to regulators, sanction → post-sanction filings with the exchanges and listing of new shares.' }
+    ]
+  },
+  {
+    id: 'crvi-09-t06', title: 'Bank amalgamations under section 44A',
+    key: 'Two banking companies may amalgamate voluntarily only under s.44A of the Banking Regulation Act: the draft scheme is approved by a majority in number representing two-thirds in value of the shareholders of each bank present and voting, after notice to every shareholder and publication once a week for three consecutive weeks in two newspapers; the RBI then sanctions it by written order, which vests the property and liabilities and may dissolve the transferor bank; dissenting shareholders get the value of their shares as fixed by the RBI.',
+    body: [
+      { type: 'list', items: [
+        'The RBI’s sanction order is conclusive evidence that all requirements were met; the NCLT does not sanction s.44A schemes.',
+        'The Central Government may also order an amalgamation under s.396 of the 1956 Act (now s.237), but only after consulting the RBI.',
+        'Compulsory amalgamation or reconstruction of a troubled bank is under s.45: the RBI prepares a scheme, and the Central Government sanctions it (for example, Lakshmi Vilas Bank with DBS Bank India in 2020).',
+        'Public sector banks merge under the Bank Nationalisation Acts by Central Government scheme (the 2019–20 mergers).'
+      ] },
+      { type: 'casestudy', ref: 'cs-03', text: 'Lakshmi Vilas Bank–DBS Bank India (2020): after a moratorium, the RBI drafted a s.45 scheme amalgamating the failing bank with DBS Bank India; the Central Government sanctioned it and it took effect on 27 November 2020, writing off LVB’s share capital.' }
+    ]
+  },
+  {
+    id: 'crvi-09-t07', title: 'RBI rules for private bank and NBFC mergers',
+    key: 'The RBI’s Master Direction on Amalgamation of Private Sector Banks (2016) requires the scheme to be approved by two-thirds of the total strength of each bank’s board, valuation by an independent valuer, and RBI approval before a bank merges with another bank or with an NBFC; an NBFC merging into a bank needs RBI’s prior approval before the scheme goes to the NCLT, and an NBFC’s amalgamation or change in control (26% or more, or change in more than 30% of directors) needs the RBI’s prior written permission under its NBFC directions.',
+    body: [
+      { type: 'list', items: [
+        'Board approval of the scheme should consider the swap ratio, the valuation, the impact on capital adequacy, and the treatment of employees; members of the board should not have an interest in the transferor.',
+        'Where an NBFC merges into a bank, the bank must ensure that the NBFC’s activities are permissible for banks and that it meets cash reserve, statutory liquidity and priority-sector requirements on the merged book (with any transition relief the RBI grants).',
+        'The RBI also approves acquisitions of 5% or more in a bank (s.12B, Banking Regulation Act).',
+        'Housing finance companies, now under RBI regulation, follow similar prior-approval rules.'
+      ] },
+      { type: 'casestudy', ref: 'cs-01', text: 'HDFC Ltd–HDFC Bank (effective 1 July 2023): the merger of India’s largest housing finance company into its bank subsidiary needed approvals from the RBI, SEBI and the exchanges, the CCI, IRDAI and PFRDA (for the group’s insurance and pension subsidiaries), the NHB, shareholders and creditors, and the NCLT.' }
+    ]
+  },
+  {
+    id: 'crvi-09-t08', title: 'Regional Director, Registrar and Official Liquidator',
+    key: 'In a scheme under ss.230–232, the Regional Director (for the Central Government) and the Registrar of Companies examine the scheme for compliance and public interest and report or object to the NCLT, and the Official Liquidator reports on whether the transferor company’s affairs were conducted in a manner prejudicial to its members or the public before it is dissolved without winding up; in a fast-track merger under s.233 they review the scheme instead of the NCLT.',
+    body: [
+      { type: 'list', items: [
+        'Common RD/ROC observations: appointed date and accounting treatment, authorised capital and fees, pending prosecutions or inspections, compliance with FEMA, treatment of the transferor’s statutory dues, and whether the transferee should undertake to comply with s.2(1B).',
+        'Companies usually respond to the RD’s report with an undertaking recorded in the NCLT’s order.',
+        'After sanction, the order is filed with the ROC in Form INC-28 within 30 days, and the transferor is dissolved.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-09-t09', title: 'Fast-track approvals by the Central Government',
+    key: 'For mergers under s.233 (small companies, holding and wholly owned subsidiary, start-ups, and other prescribed classes), the companies invite objections from the ROC and OL in Form CAA.9, file declarations of solvency (CAA.10), get approval of members holding 90% of shares and creditors holding nine-tenths in value, and file the scheme with the Central Government (Regional Director) in CAA.11; the RD confirms it in CAA.12 or refers it to the NCLT in CAA.13.',
+    body: [
+      { type: 'list', items: [
+        'If the ROC and OL raise no objections within 30 days, the Central Government may confirm the scheme; if it neither confirms nor refers it to the NCLT within 60 days, it is deemed to have no objection.',
+        'Amendments of September 2024 tightened the timelines so that the RD must decide within set periods (deemed confirmation if no decision), and extended s.233 to certain mergers of a foreign holding company into its Indian wholly owned subsidiary.',
+        'Companies eligible under s.233 may still use ss.230–232 (s.233(14)).',
+        'The next chapter covers the fast-track procedure in detail.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-09-t10', title: 'Cross-border mergers: RBI and FEMA',
+    key: 'A merger between an Indian company and a foreign company is permitted by s.234 and Rule 25A of the Compromises, Arrangements and Amalgamations Rules, with the RBI’s prior approval, which is deemed given if the merger complies with the FEMA (Cross Border Merger) Regulations, 2018; for outbound mergers the foreign transferee must be in a jurisdiction listed in Annexure B, and valuation must be done by a recognised professional there on internationally accepted principles.',
+    body: [
+      { type: 'list', items: [
+        'The scheme then goes to the NCLT under ss.230–232 like any other scheme.',
+        'Where the other company is incorporated in a country sharing a land border with India, a declaration in Form CAA.16 is required at the time of the application, and Press Note 3 (2020) requires government approval for investment from such countries.',
+        'Consideration to shareholders may be in cash, depository receipts or both.',
+        'Inbound mergers: securities issued to non-residents must comply with FDI rules (sectoral caps, pricing, government route where applicable); the Indian company may hold foreign assets for two years and must then sell or bring the money home.',
+        'A later chapter covers cross-border mergers in detail.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-09-t11', title: 'Insurance companies: IRDAI',
+    key: 'No insurance business may be transferred to or amalgamated with another insurer except under a scheme approved by IRDAI (s.35, Insurance Act, 1938): the application is notified to policyholders with a statement of its terms, IRDAI hears the directors and objectors and approves the scheme with consequential orders (s.36), and within three months of completion the insurer files the scheme and a declaration of all payments made (s.37); IRDAI may also prepare a compulsory amalgamation scheme for sanction by the Central Government (s.37A).',
+    body: [
+      { type: 'list', items: [
+        'Detailed procedure is in IRDAI’s regulations on schemes of amalgamation and transfer of life and of general insurance business (actuarial reports, policyholder notices, in-principle and final approval).',
+        'Under s.37A, policyholders and shareholders keep the same interests and rights; anyone whose rights are reduced gets compensation assessed by IRDAI, appealable to the Securities Appellate Tribunal within 30 days.',
+        'Employees transferred under a s.37A scheme continue on the same terms, and must be brought to the transferee’s terms for equivalent ranks within three years.',
+        'Examples: Bharti AXA General into ICICI Lombard (2021) and Exide Life into HDFC Life (2022), each approved by IRDAI and the NCLT.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-09-t12', title: 'Telecom licensees: DoT guidelines',
+    key: 'The Department of Telecommunications (the licensor, not TRAI, which only recommends) must be notified of any scheme involving telecom licensees and may object within 30 days; under its 2014 merger guidelines, licences are transferred within a year of the NCLT’s approval, the merged entity’s access market share must be brought to 50% or less within a year, spectrum above the caps must be surrendered, all dues must be cleared (or secured by undertaking) before permission, and spectrum assigned without auction attracts a one-time charge.',
+    body: [
+      { type: 'list', items: [
+        'Market share is measured on both subscriber base and adjusted gross revenue across the whole access market (wireline and wireless).',
+        'The merged entity takes the later of the two licence validity dates; spectrum validity is unchanged.',
+        'Disputes go to the Telecom Disputes Settlement and Appellate Tribunal (TDSAT).',
+        'Since the module was written, the 2021 telecom reforms changed spectrum caps and charges, and the Telecommunications Act, 2023 is replacing licences under the Indian Telegraph Act, 1885 with authorisations; check the current rules before advising.'
+      ] },
+      { type: 'casestudy', ref: 'cs-02', text: 'Vodafone India–Idea Cellular (2018): the DoT approved the licence merger in July 2018 only after Idea paid about ₹3,926 crore in cash and gave a bank guarantee of about ₹3,342 crore toward one-time spectrum charges, under protest.' }
+    ]
+  },
+  {
+    id: 'crvi-09-t13', title: 'Other sectoral and foreign-investment approvals',
+    key: 'Depending on the business, a scheme may also need the approval or prior permission of other regulators — SEBI for a change in control of a registered intermediary, PFRDA for pension fund managers, electricity commissions for licensees, the DGCA and Civil Aviation Ministry for airlines, and the Government under FDI policy where shares issued to foreign holders fall under the approval route — and approval of lenders and counterparties whose contracts require consent.',
+    body: [
+      { type: 'list', items: [
+        'SEBI (Intermediaries) Regulations, 2008: a change in control of a registered intermediary, including by scheme, needs SEBI’s prior approval.',
+        'FDI: brownfield pharmaceuticals beyond 74%, defence above 74%, and any investment from a land-border country need government approval; schemes issuing shares to such investors cannot proceed without it.',
+        'The SAST Regulations exempt acquisitions under a scheme sanctioned by the NCLT from the open-offer requirement (reg 10(1)(d)), subject to conditions where the listed company is not itself a party.',
+        'Contracts: change-of-control and anti-assignment clauses in loan agreements, leases and licences require consents, usually listed as conditions precedent in the implementation agreement.'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-09'].cases = {
+  'cs-01': {
+    title: 'HDFC Ltd–HDFC Bank merger',
+    citation: 'Scheme sanctioned by NCLT Mumbai, 17 March 2023; effective 1 July 2023',
+    text: 'In April 2022 Housing Development Finance Corporation (HDFC Ltd), India’s largest housing finance company, announced a composite scheme under which its subsidiaries HDFC Investments and HDFC Holdings would merge into it, and it would then merge into HDFC Bank, in which it held about 21%. Shareholders of HDFC Ltd received 42 HDFC Bank shares for every 25 HDFC shares.\nBecause the merging group spanned banking, housing finance, insurance, asset management and pensions, the scheme needed approvals from the RBI (as banking regulator, and on transition relief for reserve, liquidity and priority-sector requirements and for the group’s holdings in insurance and other subsidiaries), the National Housing Bank, SEBI and the stock exchanges, the CCI, IRDAI and PFRDA, shareholders and creditors, and finally the NCLT.\nThe merger took effect on 1 July 2023, making HDFC Bank owned entirely by public shareholders and one of the world’s largest banks by market value. The case shows how many regulators a single scheme can touch.'
+  },
+  'cs-02': {
+    title: 'Vodafone India–Idea Cellular merger',
+    citation: 'DoT approval, 26 July 2018; NCLT Ahmedabad sanction, January 2018',
+    text: 'Vodafone India and Vodafone Mobile Services agreed in March 2017 to merge with Idea Cellular, creating India’s largest telecom operator by subscribers at the time. The scheme was approved by shareholders, creditors, the CCI and SEBI, and sanctioned by the NCLT.\nUnder the DoT’s 2014 merger guidelines, the licences could be merged only after the DoT’s permission. The DoT demanded about ₹7,268 crore toward one-time spectrum charges for spectrum originally assigned without auction, and the clearance of outstanding dues. Idea paid about ₹3,926 crore in cash and gave a bank guarantee of about ₹3,342 crore, under protest, and the DoT approved the merger on 26 July 2018. The merged company, Vodafone Idea, began operations on 31 August 2018.\nThe case illustrates that sectoral regulators can impose conditions, especially financial ones, that decide when a sanctioned scheme can take effect.'
+  },
+  'cs-03': {
+    title: 'Lakshmi Vilas Bank–DBS Bank India amalgamation',
+    citation: 'Scheme under s.45, Banking Regulation Act, 1949; effective 27 November 2020',
+    text: 'Lakshmi Vilas Bank (LVB), a Tamil Nadu-based private bank, suffered years of losses and capital erosion, and an earlier proposed merger with a non-bank lender fell through. On 17 November 2020 the Central Government, on the RBI’s application, placed LVB under a moratorium, and the RBI superseded its board and published a draft scheme amalgamating it with DBS Bank India, the Indian subsidiary of Singapore’s DBS Bank.\nThe Central Government sanctioned the scheme under s.45, and it took effect on 27 November 2020. All deposits and assets passed to DBS Bank India, and LVB’s entire paid-up capital and reserves were written off, so its shareholders received nothing; shareholders challenged the write-off in court.\nThe case shows a compulsory amalgamation, where the RBI and Central Government act in place of the members and the NCLT.'
+  }
+};
+
+/* ───────────── Chapter 10 · Fast Track Mergers ───────────── */
+LEARN.crvi['crvi-10'] = [
+  {
+    id: 'crvi-10-t01', title: 'Why a fast track',
+    key: 'Under the 1956 Act every merger, however small, went through the High Court under ss.391–394; s.233 of the 2013 Act created a simpler route for small companies, holding companies and their wholly owned subsidiaries and other prescribed classes, in which the scheme is approved by members and creditors and confirmed by the Central Government (the Regional Director) after the ROC and Official Liquidator have had their say, without going to the NCLT.',
+    body: [
+      { type: 'list', items: [
+        'No application to the NCLT, no court-convened meetings, no newspaper advertisement and no special audit of the transferor by the Official Liquidator.',
+        'Lower cost and, in practice, three to six months instead of a year or more.',
+        'The trade-off is higher approval thresholds: 90% of the total shares and nine-tenths in value of creditors, against the 75% in value present and voting under s.230.',
+        'The legal framework is s.233 with Rule 25 of the Companies (Compromises, Arrangements and Amalgamations) Rules, 2016.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-10-t02', title: 'Who can use section 233',
+    key: 'The fast track is available for mergers between two or more small companies, between a holding company and its wholly owned subsidiary, between two or more start-ups or start-ups and small companies (Rule 25(1A), 2021), and, since September 2024, for the merger of a foreign holding company into its Indian wholly owned subsidiary; it also applies to compromises, arrangements and demergers between such companies (s.233(12)), and eligible companies may still choose the NCLT route (s.233(14)).',
+    body: [
+      { type: 'list', items: [
+        'Start-up means a private company recognised by DPIIT under its notification of 19 February 2019.',
+        'Foreign holding into Indian wholly owned subsidiary (Rule 25A(5), September 2024): needs RBI approval under the cross-border merger rules and compliance with s.233.',
+        'In September 2025 the MCA reportedly widened Rule 25 further, to include certain unlisted companies with limited borrowings and no defaults, mergers of a holding company with unlisted subsidiaries that are not wholly owned, and mergers between subsidiaries of the same holding company; check the current Rule 25(1A) before advising.',
+        'Listed companies (other than as permitted by the rules), section 8 companies and companies under special Acts generally cannot use the route.',
+        'Rule 25(8) lets companies opt for ss.230–232 even where s.233 applies, for example where nine-tenths of creditors cannot be obtained.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-10-t03', title: 'What is a small company',
+    key: 'A small company is a private company (not a public company) whose paid-up capital does not exceed the prescribed limit (₹4 crore since 15 September 2022) and whose turnover in the previous year does not exceed the prescribed limit (₹40 crore), the Act allowing these to be raised to at most ₹10 crore and ₹100 crore; holding and subsidiary companies, section 8 companies and companies governed by a special Act cannot be small companies (s.2(85)).',
+    body: [
+      { type: 'list', items: [
+        'History: ₹50 lakh and ₹2 crore in the Act as enacted (the figures the module gives), raised to ₹2 crore and ₹20 crore in 2021 and to ₹4 crore and ₹40 crore in 2022. A further increase toward the statutory ceilings was reported in December 2025; check the current Companies (Specification of Definitions Details) Rules before relying on these figures.',
+        'Both tests must be met: a private company with paid-up capital of ₹1 crore and turnover of ₹55 crore is not a small company.',
+        'Other relaxations for small companies: two board meetings a year, no cash flow statement, no auditor rotation, annual return signed by a director alone, lower filing fees and penalties.',
+        'The module’s round-up refers to paid-up capital under ₹2 lakh; that is not and never was the test.'
+      ] },
+      { type: 'example', text: 'P Pvt Ltd (paid-up ₹3 crore, turnover ₹35 crore) and Q Pvt Ltd (paid-up ₹50 lakh, turnover ₹8 crore) are both unrelated private companies, neither a holding nor a subsidiary. Both are small companies, so Q can merge into P under s.233. If P owned 60% of Q, neither would be a small company (holding–subsidiary pairs are excluded), and since Q is not wholly owned, the holding–WOS limb would not apply either; they would need the NCLT route unless the newer rules cover them.' }
+    ]
+  },
+  {
+    id: 'crvi-10-t04', title: 'Board approval and the scheme',
+    key: 'The process begins with each company checking that its articles permit amalgamation (amending them if needed) and its board approving the draft scheme, the valuation and share-exchange ratio (if any), the notice to the ROC and OL, the declaration of solvency and the calling of members’ and creditors’ meetings; the scheme states the appointed date, transfer of assets and liabilities, capital before and after, consideration, employees, tax treatment, combination of authorised capital and dissolution without winding up.',
+    body: [
+      { type: 'list', items: [
+        'A holding–wholly owned subsidiary merger usually needs no valuation or consideration: the subsidiary’s shares are cancelled under s.233(10).',
+        'Between unrelated small companies, a registered valuer’s report supports the exchange ratio.',
+        'The appointed date may be a past or future date (MCA General Circular 9/2019 applies to fast-track schemes too).',
+        'Prepare a statement of assets and liabilities and an auditor’s report on it; both go with the declaration of solvency.'
+      ] },
+      { type: 'draft', title: 'Board resolution approving a fast-track merger (transferee company)', lines: [
+        '^EXTRACT OF THE MINUTES OF THE MEETING OF THE BOARD OF DIRECTORS OF {{transferee company}} HELD ON {{date}} AT {{place}}',
+        'RESOLVED THAT [[pursuant to section 233 and other applicable provisions of the Companies Act, 2013 read with rule 25 of the Companies (Compromises, Arrangements and Amalgamations) Rules, 2016, the draft Scheme of Amalgamation of {{transferor company}}, the wholly owned subsidiary of the Company, with the Company, with effect from the appointed date of {{date}}, as placed before the Board, be and is hereby approved]].',
+        'RESOLVED FURTHER THAT [[notice of the Scheme in Form CAA.9 inviting objections or suggestions be sent to the Registrar of Companies, {{state}}, the Official Liquidator attached to the High Court of {{state}}, and persons affected by the Scheme]].',
+        'RESOLVED FURTHER THAT [[the declaration of solvency in Form CAA.10, with the statement of assets and liabilities as on {{date}} and the auditor’s report thereon, be filed with the Registrar of Companies before the meetings are convened]].',
+        'RESOLVED FURTHER THAT a general meeting of the members be held on {{date}} at {{time}} at {{venue}}, and a meeting of the creditors on {{date}} at {{time}}, to consider the Scheme, and that {{name}}, Director, and {{name}}, Company Secretary, be severally authorised to issue the notices, file Forms CAA.11, GNL-1 and INC-28, and do all acts necessary to give effect to this resolution.',
+        '>Certified true copy',
+        '>For {{transferee company}}',
+        '>{{name}}, Director, DIN {{number}}'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-10-t05', title: 'Notice to the Registrar and Official Liquidator',
+    key: 'Each company issues a notice of the proposed scheme in Form CAA.9 to the Registrar and the Official Liquidator where its registered office is situated, and to persons affected by the scheme, inviting objections or suggestions within 30 days; the objections and suggestions received are placed before the members’ meeting.',
+    body: [
+      { type: 'list', items: [
+        'Attachments usually sent with CAA.9: copy of the scheme, pre- and post-merger shareholding of the transferee, three years’ audited financial statements, memorandum and articles, board resolutions and the valuation report (if any).',
+        'The CAA.9 notice is filed with the ROC as an attachment to Form GNL-1 and sent to the OL by hand, registered post or speed post.',
+        'Because objections must be considered in general meeting, the members’ meeting is held only after the 30-day window closes.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-10-t06', title: 'Declaration of solvency',
+    key: 'Each company files a declaration of solvency in Form CAA.10 with its Registrar before convening the members’ and creditors’ meetings, in which the directors state that they have made a full inquiry into the company’s affairs and that the company is able to pay its debts as they fall due, supported by a board resolution, a statement of assets and liabilities, and an auditor’s report on it.',
+    body: [
+      { type: 'list', items: [
+        'The declaration is sent to members and creditors with the meeting notices.',
+        'A company that cannot honestly declare solvency cannot use the fast track; the merger must go to the NCLT, where creditors are protected by the court process.',
+        'Directors who make a declaration without reasonable grounds risk liability for fraud and false statements (ss.447–448).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-10-t07', title: 'Members’ approval: 90% of total shares',
+    key: 'The scheme must be approved by members or each class of members at a general meeting by those holding at least 90% of the total number of shares of the company — not 90% of those present and voting — after considering the objections and suggestions received; the notice must enclose the explanatory statement under s.230(3) (as far as applicable), the declaration of solvency and the scheme.',
+    body: [
+      { type: 'example', text: 'R Pvt Ltd has 10,00,000 equity shares. At the meeting, holders of 8,60,000 shares vote for the scheme, 20,000 against and the rest are absent. Approval = 86% of the total shares, below 90%, so the scheme fails under s.233 even though 97.7% of the votes cast were in favour. R can try to secure more support or take the scheme to the NCLT under s.232, where 75% in value of those present and voting is enough.' },
+      { type: 'list', items: [
+        'In a holding–wholly owned subsidiary merger the subsidiary’s members are the holding company and its nominees, so the 90% test is easily met there; the holding company’s members still have to approve.',
+        'Members may vote by postal ballot or electronic means where available; the members’ meeting can be held at short notice only with consent as allowed by s.101.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-10-t08', title: 'Creditors’ approval: nine-tenths in value',
+    key: 'The scheme must be approved by a majority representing nine-tenths in value of the creditors or each class of creditors of each company, either at a meeting called on 21 days’ notice with the scheme, the explanatory statement and the declaration of solvency, or by their written approval without a meeting.',
+    body: [
+      { type: 'example', text: 'S Pvt Ltd owes ₹5 crore in all: ₹3.5 crore to a bank (secured), ₹1.2 crore to trade creditors and ₹30 lakh to a director. The bank and creditors owed ₹1.05 crore give written consent. Approval = ₹4.55 crore of ₹5 crore = 91%, above nine-tenths. If the bank refused, approval would be at most 30%, and the company would have to use the NCLT route (which Rule 25(8) expressly allows).' },
+      { type: 'list', items: [
+        'Written consents are common for small companies with few creditors and avoid the need to hold a meeting.',
+        'A single large creditor, usually the bank, can block a fast-track merger, so its consent is obtained early.'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-10-t09', title: 'Filing the approved scheme',
+    key: 'Within seven days after the meetings, the transferee company files the scheme as approved, with a report on the result of each meeting, in Form CAA.11 with the Central Government (the Regional Director), with the Registrar in Form GNL-1, and with the Official Liquidator by hand, registered post or speed post, each with the prescribed fee.',
+    body: [
+      { type: 'list', items: [
+        'Only the transferee company files CAA.11; each company files its own CAA.9 and CAA.10.',
+        'The filing starts the clock for the ROC and OL (30 days to object to the Central Government) and for the Central Government (60 days to confirm or refer to the NCLT).'
+      ] }
+    ]
+  },
+  {
+    id: 'crvi-10-t10', title: 'Confirmation by the Regional Director',
+    key: 'If the ROC and OL raise no objection within 30 days and the Central Government thinks the scheme is in the public or creditors’ interest, it issues a confirmation order in Form CAA.12 within 15 days after those 30 days; if objections are received but are not sustainable, it confirms within 30 days after the 30 days; if it thinks the scheme is against the public or creditors’ interest, it applies to the NCLT in Form CAA.13 within 60 days asking that the scheme be considered under s.232; if it does nothing within 60 days, it is deemed to have no objection and a confirmation order is issued.',
+    body: [
+      { type: 'list', items: [
+        'The NCLT, on the Central Government’s application or that of any person, may either direct that the scheme follow the full s.232 procedure or confirm it by order (s.233(6)).',
+        'The module says the Regional Director applies to the NCLT in Form CAA.12; CAA.12 is the confirmation order, and the application is in CAA.13.',
+        'The 2024 amendment to Rule 25 was meant to make the deemed-confirmation outcome real: the confirmation order “shall be issued” once the 60 days pass, ending delays where Regional Directors sat on schemes.',
+        'Whether the Regional Director can suggest changes, rather than confirm or refer, is not settled; in practice RDs seek clarifications and undertakings before confirming.'
+      ] },
+      { type: 'example', text: 'CAA.11 filed on 1 March. ROC and OL do not respond by 31 March. The RD should confirm by 15 April (15 days after the 30 days). If the RD neither confirms nor applies to the NCLT by 30 April (60 days from receipt), the scheme is deemed confirmed and the confirmation order follows.' }
+    ]
+  },
+  {
+    id: 'crvi-10-t11', title: 'Registration and its effects',
+    key: 'The confirmation order (of the Central Government or the NCLT) is filed in Form INC-28 within 30 days with the Registrars of both companies; registration of the scheme dissolves the transferor without winding up, vests its property and liabilities in the transferee, makes charges on its property enforceable against the transferee, continues pending legal proceedings by or against the transferee, and makes the transferee liable for any unpaid amounts due to dissenting shareholders or creditors under the scheme (s.233(8)–(9)).',
+    body: [
+      { type: 'list', items: [
+        'The transferee cannot hold its own shares after the merger, directly or through a trust; any such shares (including those held by the transferor in the transferee) are cancelled (s.233(10)).',
+        'The transferee files its revised authorised capital with the ROC, and the fee the transferor paid on its own authorised capital is set off against the fee on the increase (s.233(11)).',
+        'Employees’ social security obligations pass to the transferee.',
+        'Stamp duty on the confirmation order and tax under the Income-tax Act apply as for any merger; the fast track does not change them.'
+      ] },
+      { type: 'example', text: 'Transferee’s authorised capital ₹5 crore; transferor’s ₹2 crore, on which it paid ROC fees. The scheme combines them, making the transferee’s authorised capital ₹7 crore. The transferee files the revised capital with the ROC; the fee on the ₹2 crore increase is set off by the fee the transferor already paid, so little or no further fee is due (stamp duty on the increase is a separate state matter).' }
+    ]
+  },
+  {
+    id: 'crvi-10-t12', title: 'Fast track compared with the NCLT route',
+    key: 'The fast track trades court supervision for higher consent thresholds and a solvency declaration: it suits solvent, closely held companies with cooperative members and creditors, while the NCLT route under ss.230–232 suits listed companies, larger or contested schemes, schemes needing class meetings or dissent mechanisms, and cases where 90% of shares or nine-tenths of creditors cannot be obtained.',
+    body: [
+      { type: 'list', items: [
+        'Approving authority: Regional Director (fast track) v NCLT.',
+        'Members: 90% of total shares v three-fourths in value of those present and voting (majority in number too, for creditors and members).',
+        'Creditors: nine-tenths in value, meeting or in writing v three-fourths in value present and voting, with the NCLT able to dispense with meetings where 90% consent by affidavit.',
+        'Notice: ROC, OL and affected persons v the full list of regulators in s.230(5).',
+        'Practical issues: Form INC-28 and the MCA portal do not always handle s.233 cases neatly; combining authorised capital may be impractical; and some ROCs and RDs raise objections that send the scheme to the NCLT anyway.',
+        'Practical tips: check eligibility (both companies must qualify), carry out due diligence, settle the bank’s consent first, plan the timeline, and anticipate the ROC’s usual queries (statutory dues, pending prosecutions, FEMA compliance).'
+      ] }
+    ]
+  }
+];
+LEARN.crvi['crvi-10'].cases = {};
