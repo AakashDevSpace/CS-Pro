@@ -31,9 +31,20 @@ html.orange-theme[data-theme] {
   --g-sh: 0 1px 2px rgba(120, 60, 10, .05), 0 20px 44px -24px rgba(150, 70, 10, .34);
   --ink-bg: #1e1a17; --ink-fg: #fbf5ee; --ink-mu: #b5a99c; --ink-te: #8d8176; --ink-line: rgba(255, 255, 255, .1); --ink-fill: rgba(255, 255, 255, .1); --ink-link: #ffab6b;
 }
+/* Performance Day markers in Orange's own colours: ember and gold */
+html.orange-theme[data-theme] {
+  --perf-grad: linear-gradient(110deg, #3a0d02 0%, #a3260a 18%, #ff6a1a 36%, #ffd27a 50%, #ff6a1a 64%, #a3260a 82%, #3a0d02 100%);
+  --perf-solid: linear-gradient(135deg, #b3300a, #ff6a1a 55%, #ffc46b); --perf-glow: rgba(255, 106, 26, .45); --perf-ink: #c2410c;
+  --legend-1: #a3260a; --legend-2: #ff6a1a; --legend-3: #ffc46b; --legend-glow: rgba(255, 106, 26, .35);
+}
+html.orange-theme[data-theme="dark"] { --perf-ink: #ffb27a; }
+html.orange-theme .bub.perf.is-today { box-shadow: 0 0 0 2px var(--card), 0 0 0 4px #ff6a1a; }
+html.orange-theme :is(.wk-col, .mo-cell).perf { background: linear-gradient(180deg, rgba(255, 106, 26, .1), transparent 70%); }
+html.orange-theme .pf-days i.sun { background: rgba(255, 106, 26, .16); }
+
 /* ================= tokens: Dark (the same light in a warm dark room) ================= */
 html.orange-theme[data-theme="dark"] {
-  --bg: #120e0b; --side: rgba(30, 22, 17, .55); --card: #231a14; --card-2: #2e231b; --surface: #2e231b;
+  --bg: #120e0b; --side: rgba(30, 22, 17, .3); --card: #231a14; --card-2: #2e231b; --surface: #2e231b;
   --line: rgba(255, 200, 150, .08); --line-2: rgba(255, 200, 150, .15); --card-line: rgba(255, 200, 150, .07);
   --ink: #f6eee6; --muted: #b9aa9b; --tertiary: #8d7e70;
   --accent: #ff8a3d; --accent-hover: #ff9a55; --accent-ink: #ffffff; --link: #ffab6b; --wash: rgba(255, 122, 42, .16); --hover: #2a2019;
@@ -48,23 +59,24 @@ html.orange-theme[data-theme="dark"] {
   --o-grad: linear-gradient(100deg, #e5560b 0%, #ff862c 48%, #ffb867 100%);
   --o-glow: rgba(255, 106, 26, .4); --o-card: rgba(46, 34, 26, .55); --o-rim: rgba(255, 210, 170, .1);
   --o-pill: #f6eee6; --o-pill-ink: #1a1410;
-  --o-l1: rgba(255, 106, 26, .34); --o-l2: rgba(196, 72, 20, .4); --o-l3: rgba(255, 140, 50, .22); --o-l4: rgba(255, 120, 40, .16);
-  --g-fill: linear-gradient(180deg, rgba(62, 46, 34, .58), rgba(38, 28, 21, .46)); --g-solid: rgba(60, 44, 33, .6); --g-hi: rgba(255, 220, 190, .1);
+  --o-l1: rgba(255, 106, 26, .46); --o-l2: rgba(210, 76, 20, .5); --o-l3: rgba(255, 140, 50, .3); --o-l4: rgba(255, 150, 60, .24);
+  --g-fill: linear-gradient(180deg, rgba(70, 50, 36, .34), rgba(40, 28, 20, .22)); --g-solid: rgba(70, 50, 36, .32); --g-hi: rgba(255, 220, 190, .12);
   --g-sh: 0 22px 46px -24px rgba(0, 0, 0, .8);
   --ink-bg: #f6eee6; --ink-fg: #1a1410; --ink-mu: #6f645a; --ink-te: #8d8176; --ink-line: rgba(0, 0, 0, .08); --ink-fill: rgba(0, 0, 0, .06); --ink-link: #c2510a;
 }
 
-/* ================= the light ================= */
+/* ================= the light: two layers of orange drifting past each other ================= */
+html.orange-theme body::before, html.orange-theme body::after { content: ""; position: fixed; inset: -22vmax; z-index: -1; pointer-events: none; will-change: transform; }
 html.orange-theme body::before {
-  content: ""; position: fixed; inset: -12vmax; z-index: -1; pointer-events: none;
-  background:
-    radial-gradient(34vmax 30vmax at 88% 10%, var(--o-l1), transparent 70%),
-    radial-gradient(44vmax 30vmax at 48% 100%, var(--o-l2), transparent 70%),
-    radial-gradient(24vmax 24vmax at 8% 46%, var(--o-l3), transparent 70%),
-    radial-gradient(22vmax 20vmax at 70% 58%, var(--o-l4), transparent 70%);
-  will-change: transform; animation: o-drift 44s ease-in-out infinite alternate;
+  background: radial-gradient(38vmax 32vmax at 76% 24%, var(--o-l1), transparent 70%), radial-gradient(28vmax 26vmax at 18% 44%, var(--o-l3), transparent 70%);
+  animation: o-flow-a 28s ease-in-out infinite alternate;
 }
-@keyframes o-drift { to { transform: translate(2.5vmax, 1.8vmax) scale(1.05); } }
+html.orange-theme body::after {
+  background: radial-gradient(46vmax 32vmax at 48% 84%, var(--o-l2), transparent 70%), radial-gradient(26vmax 22vmax at 72% 60%, var(--o-l4), transparent 70%);
+  animation: o-flow-b 34s ease-in-out infinite alternate;
+}
+@keyframes o-flow-a { 0% { transform: translate(0, 0) rotate(0deg) scale(1); } 50% { transform: translate(-9vmax, 6vmax) rotate(8deg) scale(1.12); } 100% { transform: translate(6vmax, 10vmax) rotate(-6deg) scale(.96); } }
+@keyframes o-flow-b { 0% { transform: translate(0, 0) scale(1); } 50% { transform: translate(10vmax, -7vmax) scale(1.14); } 100% { transform: translate(-8vmax, -4vmax) scale(1.04); } }
 
 /* ================= glass ================= */
 html.orange-theme :is(.card, .st-card, .adv, .rvc):not(.primary):not(.st-timer):not(.recent) {
@@ -141,8 +153,8 @@ html.orange-theme .st-card.st-timer { background: radial-gradient(80% 34% at 85%
 html.orange-theme .st-card.st-timer::before { bottom: 11%; right: -80px; width: 200px; height: 200px; }
 
 /* ================= motion and transparency ================= */
-@media (prefers-reduced-motion: reduce) { html.orange-theme body::before, html.orange-theme :is(.qcard, .st-card)::before { animation: none; } }
-html.orange-theme[data-motion="off"] body::before, html.orange-theme[data-motion="off"] :is(.qcard, .st-card)::before { animation: none; }
+@media (prefers-reduced-motion: reduce) { html.orange-theme :is(body, .main, .qcard, .st-card)::before, html.orange-theme body::after, html.orange-theme #main.pg-in > *, html.o-perf :is(.btn, .bub, .xpbar i, .today-head h1 b) { animation: none !important; } }
+html.orange-theme[data-motion="off"] :is(body, .main, .qcard, .st-card)::before, html.orange-theme[data-motion="off"] body::after, html.orange-theme[data-motion="off"] #main.pg-in > *, html.o-perf[data-motion="off"] :is(.btn, .bub, .xpbar i, .today-head h1 b) { animation: none !important; }
 @media (prefers-reduced-transparency: reduce) {
   html.orange-theme :is(.card, .st-card, .topic.panel, .adv, .rvc, .side):not(.primary):not(.st-timer):not(.recent) { background: var(--card); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
@@ -193,3 +205,40 @@ html.orange-theme .seg.seg-bool > button.on { pointer-events: none; }
 html.orange-theme .seg.seg-bool::after { content: ""; position: absolute; top: 3px; left: 3px; width: 25px; height: 25px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .22); pointer-events: none; }
 html.orange-theme .seg.seg-bool.is-on::after { transform: translateX(21px); }
 html.orange-theme .seg.seg-bool:has(button:focus-visible) { box-shadow: 0 0 0 4px var(--focus-ring); }
+
+/* ================= smoothness ================= */
+html.orange-theme :is(.card, .st-card, .chip, .navbtn, .jump, .seg button, .iconbtn, .link, .qc-go, .qc-later, .stat-ic, .qc-ic) {
+  transition: background-color .35s var(--ease), color .25s var(--ease), border-color .35s var(--ease), box-shadow .35s var(--ease), transform .3s var(--spring), opacity .3s var(--ease);
+}
+/* pages arrive in a soft cascade (transform only, so the glass keeps its blur while it moves) */
+html.orange-theme #main.pg-in { animation: none; }
+html.orange-theme #main.pg-in > * { animation: o-rise .6s cubic-bezier(.22, 1, .36, 1) both; }
+html.orange-theme #main.pg-in > :nth-child(2) { animation-delay: 50ms; } html.orange-theme #main.pg-in > :nth-child(3) { animation-delay: 100ms; }
+html.orange-theme #main.pg-in > :nth-child(4) { animation-delay: 150ms; } html.orange-theme #main.pg-in > :nth-child(n+5) { animation-delay: 200ms; }
+@keyframes o-rise { from { transform: translateY(14px); } }
+
+/* ================= Performance Day, Orange's way: more light, more fire ================= */
+/* the light moves faster, with a gold pool */
+html.o-perf body::before { animation-duration: 16s; }
+html.o-perf body::after {
+  background: radial-gradient(46vmax 32vmax at 48% 84%, var(--o-l2), transparent 70%), radial-gradient(30vmax 24vmax at 70% 50%, rgba(255, 196, 90, .42), transparent 70%), radial-gradient(22vmax 20vmax at 30% 20%, rgba(255, 80, 30, .3), transparent 70%);
+  animation-duration: 20s;
+}
+/* an ember line flowing along the top of the screen */
+html.o-perf .main::before { content: ""; position: fixed; left: 0; right: 0; top: 0; height: 3px; z-index: 60; pointer-events: none; background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 6s linear infinite; box-shadow: 0 0 16px rgba(255, 120, 40, .65); }
+/* your name in fire */
+html.o-perf .today-head h1 b { background: var(--perf-grad); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: perfflow 8s linear infinite; }
+/* glass with an ember rim */
+html.o-perf :is(.card, .st-card, .adv, .rvc):not(.primary):not(.st-timer):not(.recent) { border-color: rgba(255, 150, 70, .34); box-shadow: inset 0 1px 0 var(--g-hi), 0 0 0 1px rgba(255, 120, 40, .06), 0 24px 50px -26px rgba(255, 106, 26, .45); }
+/* the orange flows on the main buttons, bubbles and the XP bar */
+html.o-perf :is(.btn:not(.ghost):not(.quiet):not(.danger):not(.st-btn):not(:disabled), .bub.filled, .xpbar i) { background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 7s linear infinite; }
+/* the sun blazes: bigger, with slow turning rays */
+html.o-perf :is(.qcard.card.primary, .st-card.st-timer)::before {
+  width: 400px; height: 400px; right: -130px; bottom: -200px; filter: none;
+  background: radial-gradient(circle, #fff3d6 0%, #ffc067 13%, #ff7a2a 24%, rgba(255, 94, 26, .6) 28%, rgba(255, 94, 26, 0) 46%), repeating-conic-gradient(from 0deg, rgba(255, 214, 150, .28) 0deg 5deg, transparent 5deg 15deg);
+  -webkit-mask: radial-gradient(circle, #000 28%, transparent 68%); mask: radial-gradient(circle, #000 28%, transparent 68%);
+  animation: o-rays 48s linear infinite;
+}
+html.o-perf .st-card.st-timer::before { bottom: calc(11% - 100px); right: -160px; }
+@keyframes o-rays { to { transform: rotate(360deg); } }
+html.o-perf :is(.qcard.card.primary, .st-card.st-timer) { box-shadow: 0 2px 6px rgba(60, 20, 0, .14), 0 30px 60px -24px rgba(255, 106, 26, .8), 0 0 0 1px rgba(255, 170, 90, .25); }

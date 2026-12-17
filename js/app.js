@@ -62,7 +62,7 @@
     const warn = h.red === R.RED_MAX - 1 ? 'One more red heart deletes all progress.' : h.left === 1 ? 'Losing this heart deletes all progress.' : '';
     return `<div class="hearts-box">
       <div class="hearts" role="img" aria-label="${h.left} of ${R.HEARTS} hearts left this month">
-        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${GRAD('hg', ['#4c1d95', '#7c3aed', '#c4b5fd', '#e9a8f5', '#4c1d95'])}${GRAD('hr', ['#7f1d1d', '#dc2626', '#fca5a5', '#fb7185', '#7f1d1d'])}</defs></svg>${hs}</div>
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${S.settings.accent === 'orange' ? GRAD('hg', ['#b8400a', '#ff6a1a', '#ffb867', '#ffd9a8', '#b8400a']) + GRAD('hr', ['#4a0e04', '#a3260a', '#e8481c', '#ff8a5c', '#4a0e04']) : GRAD('hg', ['#4c1d95', '#7c3aed', '#c4b5fd', '#e9a8f5', '#4c1d95']) + GRAD('hr', ['#7f1d1d', '#dc2626', '#fca5a5', '#fb7185', '#7f1d1d'])}</defs></svg>${hs}</div>
       <span class="hearts-note"><span class="hn-i" title="Purple hearts lost this month to half days and to weeks without a Performance Day">${Math.min(h.lostPurple, R.HEARTS)} of ${R.HEARTS} <span class="bub half"></span></span><span class="hn-sep">·</span>
         <span class="hn-i" title="Red hearts lost this month to blank days; 3 red deletes all progress">${Math.min(h.red, R.RED_MAX)} of ${R.RED_MAX} <span class="bub"></span></span></span>
       ${warn ? `<span class="heart-warn" role="alert">${warn}</span>` : ''}</div>`;
@@ -117,7 +117,9 @@
     document.documentElement.dataset.view = view;
     document.documentElement.classList.toggle('side-off', S.settings.side === 'off');
     // Performance Day theme (experimental, Akash 17 Dec 2026): css/perf-theme.css, off switch in Settings → Study day
-    document.documentElement.classList.toggle('perf-day', S.settings.perfTheme !== 'off' && S.settings.accent !== 'orange' && R.markedPerformance(today()));   // the Orange accent wins over it
+    document.documentElement.classList.toggle('perf-day', S.settings.perfTheme !== 'off' && S.settings.accent !== 'orange' && R.markedPerformance(today()));
+    // with the Orange accent, a Performance Day turns up Orange's own effects instead (css/orange.css, html.o-perf)
+    document.documentElement.classList.toggle('o-perf', S.settings.perfTheme !== 'off' && S.settings.accent === 'orange' && R.markedPerformance(today()));
     afterRender();
   }
   function afterRender() {
