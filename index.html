@@ -7,13 +7,13 @@
 <title>Study Dashboard</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&family=Google+Sans:wght@400;500;600;700&family=Google+Sans+Code:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@300;400;500;600;700&family=Google+Sans:wght@400;500;600;700&family=Google+Sans+Code:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/study.css">
 <link rel="stylesheet" href="css/timers.css">
 <link rel="stylesheet" href="css/orange.css">
 <link rel="stylesheet" href="css/perf-theme.css">
-<script>(function(){var d=document.documentElement;setTimeout(function(){d.classList.remove('m-enter')},1400);try{var s=JSON.parse(localStorage.getItem('sd.state')||'{}').settings||{},t=s.theme,dk=matchMedia('(prefers-color-scheme: dark)').matches,om=s.orangeMode||'auto';if(t==='orange'){d.classList.add('orange-theme');t=om==='night'?'dark':om==='day'?'light':'auto'}d.dataset.theme=t&&t!=='auto'?t:(dk?'dark':'light');d.dataset.size=s.size||'m';if(s.motion==='off')d.dataset.motion='off';if(s.side==='off')d.classList.add('side-off');}catch(e){}})()</script>
+<script>(function(){var d=document.documentElement;setTimeout(function(){d.classList.remove('m-enter')},1400);try{var s=JSON.parse(localStorage.getItem('sd.state')||'{}').settings||{},t=s.theme,dk=matchMedia('(prefers-color-scheme: dark)').matches;if(s.accent==='orange')d.classList.add('orange-theme');d.dataset.theme=t&&t!=='auto'?t:(dk?'dark':'light');d.dataset.size=s.size||'m';if(s.motion==='off')d.dataset.motion='off';if(s.side==='off')d.classList.add('side-off');}catch(e){}})()</script>
 </head>
 <body>
   <aside id="side" class="side" aria-label="Main"></aside>

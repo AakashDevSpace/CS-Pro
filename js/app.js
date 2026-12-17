@@ -35,7 +35,6 @@
     play: 'M8 5v14l11-7L8 5Z', stop: 'M7 7h10v10H7z', arrow: 'M5 12h14m-5-5 5 5-5 5', bolt: 'M13 3 5 14h6l-1 7 8-11h-6l1-7Z',
     sun: 'M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z',
     moon: 'M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10Z',
-    sunset: 'M3 17h18M7 21h10M7 17a5 5 0 0 1 10 0M12 4v3M4.9 9.9l1.4 1.4M19.1 9.9l-1.4 1.4',
     paper: 'M3.5 5.5c2.8-1 5.7-1 8.5.8 2.8-1.8 5.7-1.8 8.5-.8v13c-2.8-1-5.7-1-8.5.8-2.8-1.8-5.7-1.8-8.5-.8v-13ZM12 6.3v13',
     auto: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16Zm0 0v16',
     check: 'm5 12.5 4.5 4.5L19 7.5', back: 'M15 5l-7 7 7 7', next: 'M9 5l7 7-7 7', chev: 'm6 9 6 6 6-6',
@@ -49,7 +48,7 @@
     eye: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Zm9.5-3a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z', eyeoff: 'M3 10c2 2.5 5 4.5 9 4.5s7-2 9-4.5M6.5 13.2 5 15.5M12 14.5V17M17.5 13.2l1.5 2.3'
   };
   const icon = (n, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${P[n]}"/></svg>`;
-  const THEMES = ['auto', 'light', 'paper', 'dark', 'orange'], TNAME = { auto: 'Auto', light: 'Light', paper: 'Sepia', dark: 'Dark', orange: 'Orange' }, TIC = { auto: 'auto', light: 'sun', paper: 'paper', dark: 'moon', orange: 'sunset' };
+  const THEMES = ['auto', 'light', 'paper', 'dark'], TNAME = { auto: 'Auto', light: 'Light', paper: 'Sepia', dark: 'Dark' }, TIC = { auto: 'auto', light: 'sun', paper: 'paper', dark: 'moon' };
   const themeBtn = () => `<button class="iconbtn" data-act="theme" aria-label="Theme: ${TNAME[S.settings.theme] || 'Auto'}. Switch theme" title="Theme: ${TNAME[S.settings.theme] || 'Auto'}">${icon(TIC[S.settings.theme] || 'auto')}</button>`;
 
   /* ---------- hearts: the logo's animated purple gradient; a heart lost to a blank day turns red, one lost to a half day is an outline ---------- */
@@ -264,7 +263,7 @@
     const t = today(), perf = R.markedPerformance(t), b = R.bubbles(t);
     return `<header class="today-head">
       <div><span class="eyebrow">${longDate(t)}${perf ? ' &nbsp;<span class="perf-tag">Performance Day</span>' : ''}</span>
-        <h1>${greeting()}, ${esc(S.profile.name)}</h1>
+        <h1>${greeting()}, <b>${esc(S.profile.name)}</b></h1>
         <p class="sub">${b === 2 ? 'Both bubbles filled. The day is yours.' : b === 1 ? 'One more bubble to fill today.' : 'Two bubbles to fill today.'}</p></div>
       ${heartsHTML()}
     </header>`;
@@ -413,8 +412,8 @@
     return `<header class="page-head"><h1>Settings</h1><p class="sub">Comfort for long sessions, the sky, and the rules your day is judged by.</p></header>
     <div class="settings" style="display:flex;flex-direction:column;gap:20px">
       <section class="card"><h2>Comfort</h2><p class="muted">Set the room up for long sessions. These choices stay on this device.</p>
-        ${row('Theme', 'Sepia is warmer for long reading. Dark suits late nights. Orange is cream with warm light. Auto follows this device.', seg('settings.theme', s.theme, THEMES.map(t => [t, TNAME[t]]), 1))}
-        ${s.theme === 'orange' ? row('Orange', 'Day is cream with warm light behind the cards; Night is the same light in a dark room. Auto follows this device.', seg('settings.orangeMode', s.orangeMode || 'auto', [['auto', 'Auto'], ['day', 'Day'], ['night', 'Night']])) : ''}
+        ${row('Theme', 'Sepia is warmer for long reading. Dark suits late nights. Auto follows this device.', seg('settings.theme', s.theme, THEMES.map(t => [t, TNAME[t]]), 1))}
+        ${row('Accent', 'Orange brings warm light behind glass cards, in Light and in Dark.', seg('settings.accent', s.accent === 'orange' ? 'orange' : 'blue', [['blue', 'Blue'], ['orange', 'Orange']], 1))}
         ${row('Text size', 'Topics, key points, questions and options.', seg('settings.size', s.size || 'm', [['s', 'Small'], ['m', 'Default'], ['l', 'Large']]))}
         ${row('Motion', 'Entrances, page fades, count-ups and the hearts’ shimmer.', seg('settings.motion', s.motion || 'on', [['on', 'On'], ['off', 'Off']]))}
       </section>
@@ -652,15 +651,15 @@
     const s = S.settings, t = THEMES.includes(s.theme) ? s.theme : 'auto', d = document.documentElement;
     d.dataset.size = s.size || 'm';
     if (s.motion === 'off') d.dataset.motion = 'off'; else delete d.dataset.motion;
-    // Orange (Akash, 18 Dec 2026): a skin over Light (Day) or Dark (Night), css/orange.css under html.orange-theme
-    const o = t === 'orange', om = s.orangeMode || 'auto';
-    const want = (t === 'auto' || (o && om === 'auto')) ? (darkMQ.matches ? 'dark' : 'light') : o ? (om === 'night' ? 'dark' : 'light') : t;
+    // Orange accent (Akash, 18 Dec 2026): css/orange.css under html.orange-theme, over Light, Sepia or Dark
+    const o = s.accent === 'orange';
+    const want = t === 'auto' ? (darkMQ.matches ? 'dark' : 'light') : t;
     if (d.dataset.theme === want && d.classList.contains('orange-theme') === o && applyTheme.ran) return;
     const doIt = () => { d.dataset.theme = want; d.classList.toggle('orange-theme', o); const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = getComputedStyle(document.body).backgroundColor; };
     if (document.startViewTransition && applyTheme.ran && !calm()) { const v = document.startViewTransition(doIt); v.ready.catch(() => {}); } else doIt();
     applyTheme.ran = true;
   }
-  darkMQ.addEventListener && darkMQ.addEventListener('change', () => { if (S.settings.theme === 'auto' || (S.settings.theme === 'orange' && (S.settings.orangeMode || 'auto') === 'auto')) applyTheme(); });
+  darkMQ.addEventListener && darkMQ.addEventListener('change', () => { if (S.settings.theme === 'auto') applyTheme(); });
 
   /* ---------- shared with js/learn.js, js/practice.js, js/achievements.js ---------- */
   App.ACT = App.ACT || {};
