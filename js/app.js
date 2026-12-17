@@ -62,7 +62,7 @@
     const warn = h.red === R.RED_MAX - 1 ? 'One more red heart deletes all progress.' : h.left === 1 ? 'Losing this heart deletes all progress.' : '';
     return `<div class="hearts-box">
       <div class="hearts" role="img" aria-label="${h.left} of ${R.HEARTS} hearts left this month">
-        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${S.settings.accent === 'orange' ? GRAD('hg', ['#b8400a', '#ff6a1a', '#ffb867', '#ffd9a8', '#b8400a']) + GRAD('hr', ['#4a0e04', '#a3260a', '#e8481c', '#ff8a5c', '#4a0e04']) : GRAD('hg', ['#4c1d95', '#7c3aed', '#c4b5fd', '#e9a8f5', '#4c1d95']) + GRAD('hr', ['#7f1d1d', '#dc2626', '#fca5a5', '#fb7185', '#7f1d1d'])}</defs></svg>${hs}</div>
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${GRAD('hg', ['#4c1d95', '#7c3aed', '#c4b5fd', '#e9a8f5', '#4c1d95']) + GRAD('hr', ['#7f1d1d', '#dc2626', '#fca5a5', '#fb7185', '#7f1d1d'])}</defs></svg>${hs}</div>
       <span class="hearts-note"><span class="hn-i" title="Purple hearts lost this month to half days and to weeks without a Performance Day">${Math.min(h.lostPurple, R.HEARTS)} of ${R.HEARTS} <span class="bub half"></span></span><span class="hn-sep">·</span>
         <span class="hn-i" title="Red hearts lost this month to blank days; 3 red deletes all progress">${Math.min(h.red, R.RED_MAX)} of ${R.RED_MAX} <span class="bub"></span></span></span>
       ${warn ? `<span class="heart-warn" role="alert">${warn}</span>` : ''}</div>`;
@@ -72,6 +72,7 @@
   /* ---------- router ---------- */
   let view = 'today', arg = null, lastKey = null;
   const VIEWS = {};
+  App.ACT = App.ACT || {};
   const NAV = [['today', 'Today'], ['study', 'Study'], ['learn', 'Learn'], ['practice', 'Practice'], ['review', 'Review'], ['dashboard', 'Dashboard'], ['achievements', 'Achievements'], ['settings', 'Settings']];
   function go(v, a) { view = v; arg = a || null; window.scrollTo(0, 0); render(); }
   const reviewN = () => Object.keys(S.review).length;
@@ -112,14 +113,9 @@
     const key = view + ':' + (arg || '');
     if (lastKey && key !== lastKey && !document.documentElement.classList.contains('m-enter')) { m.classList.remove('pg-in'); void m.offsetWidth; m.classList.add('pg-in'); clearTimeout(render.pg); render.pg = setTimeout(() => m.classList.remove('pg-in'), 1000); }
     lastKey = key;
-    $('#pill').hidden = true;   // the floating mini player is gone (Akash, 7 Dec 2026)
     $('#sideopen').innerHTML = icon('sidebar');
     document.documentElement.dataset.view = view;
     document.documentElement.classList.toggle('side-off', S.settings.side === 'off');
-    // Performance Day theme (experimental, Akash 17 Dec 2026): css/perf-theme.css, off switch in Settings → Study day
-    document.documentElement.classList.toggle('perf-day', S.settings.perfTheme !== 'off' && S.settings.accent !== 'orange' && R.markedPerformance(today()));
-    // with the Orange accent, a Performance Day turns up Orange's own effects instead (css/orange.css, html.o-perf)
-    document.documentElement.classList.toggle('o-perf', S.settings.perfTheme !== 'off' && S.settings.accent === 'orange' && R.markedPerformance(today()));
     afterRender();
   }
   function afterRender() {
@@ -167,12 +163,6 @@
     setTimeout(() => { n.classList.add('out'); setTimeout(() => n.remove(), 320); }, 3600);
   }
 
-  /* ---------- running-timer pill (glass, floats on every screen) ---------- */
-  function pill() {
-    if (!S.running) return '';
-    return `<span class="pulse"></span><span class="pill-ch">${esc(chTitle(S.running.chapterId))}</span>
-      <b data-live="elapsed">${clock(Timer.elapsed())}</b><button class="pill-stop" data-act="stop">${icon('stop')}Stop</button>`;
-  }
   // updated every second by timing.js — touches text only, never re-renders
   App.tick = function () {
     const t = today();
@@ -180,12 +170,8 @@
     document.querySelectorAll('[data-live="mins"]').forEach(e => e.textContent = hm(R.minutesOn(t)));
     const left = R.timerTarget(t) - R.minutesOn(t);
     document.querySelectorAll('[data-live="left"]').forEach(e => e.textContent = left > 0 ? hm(left) : 'Target met');
-    document.querySelectorAll('[data-live="left-clock"]').forEach(e => e.textContent = left > 0 ? clock(left * 60000) : 'Target met');
-    const ring = $('#ring-fg'); if (ring) ring.style.strokeDashoffset = ringOffset();
     (App.onTick || []).forEach(f => f());
   };
-  const RING_C = 2 * Math.PI * 92;
-  const ringOffset = () => { const t = today(); return RING_C * (1 - Math.min(1, R.minutesOn(t) / R.timerTarget(t))); };
 
   /* ---------- sky panel ---------- */
   function skySeason() {
@@ -255,7 +241,6 @@
         <b>${esc(run ? chTitle(run.chapterId) : nextCh ? `Ch ${nextCh.ch.n} · ${nextCh.ch.title}` : 'Every chapter is done')}</b>
         <span class="muted">${run ? `<b class="qc-clock" data-live="elapsed">${clock(Timer.elapsed())}</b> this session · started ${tm(run.start)}`
           : `${nextCh ? esc(nextCh.course.short) + ' · ' + (R.kindFor(next) === 'revision' ? 'Revision' : 'Study') + ' · ' : ''}<span data-live="left">${mins >= target ? 'Target met' : hm(target - mins)}</span>${mins >= target ? '' : ' to go'}`}</span>
-        <b class="qc-big" data-live="left-clock" aria-hidden="true">${mins >= target ? 'Target met' : clock((target - mins) * 60000)}</b>
         <span class="qc-acts">${run
           ? `<button class="qc-go" data-act="stop">Stop session ${icon('arrow')}</button>`
           : `<button class="qc-go" data-act="start" data-ch="${next || ''}">Start now ${icon('arrow')}</button><button class="qc-later" data-act="start" data-ch="">Pick chapter later</button>`}</span>
@@ -284,115 +269,9 @@
       ${started ? '' : `<button class="btn small ghost" data-act="perf">${perf ? 'Make normal day' : 'Make Performance Day'}</button>`}`;
   }
 
-  /* ================= STUDY ================= */
-  VIEWS.study = function (courseId) {
-    if (courseId) return studyCourse(courseId);
-    const p = R.pace(), t = today();
-    return `<header class="page-head"><h1>Study</h1><p class="sub">${p.left} chapters left · ${p.days} days to 1 June 2027 · about ${p.perChapter.toFixed(1)} days a chapter</p></header>
-    <section class="courses">${SYLLABUS.courses.map(c => {
-      const done = c.chapters.filter(ch => S.chapters[ch.id].done).length, mins = courseMinutes(c);
-      return `<button class="card course" data-go="study" data-arg="${c.id}"><span class="c-short">${c.short}</span><b>${esc(c.name)}</b>
-        <span class="muted">${done} of ${c.chapters.length} chapters · ${hm(mins)} studied</span><span class="bar"><i style="width:${done / c.chapters.length * 100}%"></i></span></button>`;
-    }).join('')}</section>
-    ${calendar()}
-    <section class="study-top">${timerCard()}${timeTracker()}</section>
-    ${cal.mode === 'week' ? dayEffectiveness() : weeklyEffectiveness(cal.anchor.slice(0, 7))}`;
-  };
+  /* ================= STUDY: course page (Study → subject); the Study page itself is js/study.js ================= */
+  VIEWS.study = courseId => studyCourse(courseId);
 
-  /* Time Tracker: every session of the last 14 days as a table, newest first, with a total per day */
-  function timeTracker() {
-    const t = today(), from = Store.addDays(t, -13);
-    const days = [...new Set(S.sessions.map(x => Store.dayOf(x.start)).filter(d => d >= from && d <= t))].sort().reverse();
-    const wk = S.sessions.filter(x => Store.dayOf(x.start) >= Store.addDays(t, -weekday(t))).reduce((a, x) => a + (x.end - x.start), 0) / 60000;
-    const rows = days.map(d => {
-      const ss = R.sessionsOn(d).slice().sort((x, y) => y.start - x.start), tot = ss.reduce((a, x) => a + (x.end - x.start), 0) / 60000;
-      return `<tr class="tt-day"><th colspan="4">${d === t ? 'Today' : Store.parse(d).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' })}</th><th class="num">${hm(tot)}</th><th class="num">${R.sessionsOn(d).length && d !== t ? pct(R.effectiveness(d)) : ''}</th></tr>`
-        + ss.map(x => { const m = x.chapterId && R.chapter(x.chapterId); return `<tr><td class="tt-time">${tm(x.start)}–${tm(x.end)}</td><td class="tt-ch">${m ? `<span class="c-tag">${m.course.short}</span>Ch ${m.ch.n} · ${esc(m.ch.title)}` : '<span class="muted">No chapter</span>'}</td>
-          <td><span class="tag ${x.kind}">${x.kind}</span></td><td></td><td class="num">${hm((x.end - x.start) / 60000)}</td><td class="num">${x.productivity}/10</td></tr>`; }).join('');
-    }).join('');
-    return `<section class="card tracker"><div class="sheet-h"><h2>Time Tracker</h2><span class="muted small">This week ${hm(wk)} · last 14 days</span></div>
-      ${rows ? `<div class="tt-wrap"><table class="tt"><thead><tr><th>Time</th><th>Chapter</th><th>Type</th><th></th><th class="num">Hours</th><th class="num">Prod.</th></tr></thead><tbody>${rows}</tbody></table></div>`
-        : '<p class="muted">No sessions in the last two weeks. Start the timer and every session lands here.</p>'}</section>`;
-  }
-
-  /* Calendar: month or week, and a scheduler — each chapter's first session (started) and the day it was marked done (finished) */
-  const cal = { mode: 'month', anchor: Store.today() };
-  function schedule() {
-    const out = {}, add = (d, x) => (out[d] || (out[d] = [])).push(x);
-    SYLLABUS.courses.forEach(c => c.chapters.forEach(ch => {
-      const ss = S.sessions.filter(x => x.chapterId === ch.id); if (!ss.length && !S.chapters[ch.id].done) return;
-      const lab = `${c.short} ${ch.n}`, title = `${c.short} Ch ${ch.n} · ${ch.title}`;
-      if (ss.length) add(Store.dayOf(Math.min(...ss.map(x => x.start))), { k: 'start', lab, title });
-      if (S.chapters[ch.id].done) { const d = S.chapters[ch.id].doneAt || (ss.length ? Store.dayOf(Math.max(...ss.map(x => x.end))) : null); d && add(d, { k: 'end', lab, title }); }
-    }));
-    return out;
-  }
-  const chip = x => `<span class="sch ${x.k}" title="${esc(x.title)} · ${x.k === 'start' ? 'started' : 'finished'}">${x.k === 'start' ? '▸' : '✓'} ${esc(x.lab)}</span>`;
-  function dayCls(ds) { const t = today(); return ds > t || ds < S.startedOn ? 'future' : ds === t ? 'today ' + (R.bubbles(t) === 2 ? 'full' : '') : R.dayClass(ds); }
-  function calendar() {
-    const t = today(), sch = schedule(), a = cal.anchor, wk = cal.mode === 'week';
-    const sun = Store.addDays(a, -weekday(a)), month = a.slice(0, 7);
-    const title = wk ? `${Store.parse(sun).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })} – ${Store.parse(Store.addDays(sun, 6)).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}`
-      : Store.parse(month + '-01').toLocaleDateString('en-IN', { month: 'long', year: 'numeric' });
-    const h = R.hearts(month);
-    const head = `<div class="cal-bar"><h2>${title}</h2><div class="cal-nav"><button class="icon-btn" data-act="cal-move" data-d="-1" aria-label="Previous">${icon('back')}</button><button class="btn small ghost" data-act="cal-today">Today</button><button class="icon-btn" data-act="cal-move" data-d="1" aria-label="Next">${icon('next')}</button></div>
-      <div class="seg" data-seg="cal"><button class="${wk ? '' : 'on'}" data-act="cal-mode" data-v="month">Month</button><button class="${wk ? 'on' : ''}" data-act="cal-mode" data-v="week">Week</button></div></div>
-      <p class="muted small cal-sub">Performance Days due: ${h.required} · Hearts won back: ${h.wonBack} of ${R.WIN_BACK_MAX} · ▸ chapter started · ✓ chapter finished</p>`;
-    let body;
-    if (wk) {
-      body = `<div class="wk">${[...Array(7)].map((_, i) => {
-        const ds = Store.addDays(sun, i), ss = R.sessionsOn(ds).slice().sort((x, y) => x.start - y.start), past = R.judged(ds) || ds === t, mins = R.minutesOn(ds);
-        return `<div class="wk-d ${ds === t ? 'is-today' : ''}"><div class="wk-h cal-d ${dayCls(ds)} ${R.isPerformanceDay(ds) ? 'perf' : ''}"><span>${'SMTWTFS'[i]}</span><b>${+ds.slice(8)}</b>${past && ss.length ? `<i>${pct(R.effectiveness(ds))}</i>` : ''}</div>
-          ${(sch[ds] || []).map(chip).join('')}
-          ${ss.map(x => { const m = x.chapterId && R.chapter(x.chapterId); return `<div class="wk-s ${x.kind}"><span>${tm(x.start)}–${tm(x.end)}</span><b>${m ? `${m.course.short} Ch ${m.ch.n}` : 'No chapter'}</b><small>${hm((x.end - x.start) / 60000)} · ${x.productivity}/10</small></div>`; }).join('')}
-          ${mins ? `<span class="wk-tot">${hm(mins)}</span>` : ''}</div>`;
-      }).join('')}</div>`;
-    } else {
-      const [y, m] = month.split('-').map(Number), n = new Date(y, m, 0).getDate(), lead = weekday(month + '-01');
-      body = `<div class="cal">${['S', 'M', 'T', 'W', 'T', 'F', 'S'].map(x => `<span class="cal-h">${x}</span>`).join('')}${[...Array(lead)].map(() => '<span></span>').join('')}${[...Array(n)].map((_, i) => {
-        const ds = Store.dstr(new Date(y, m - 1, i + 1)), past = R.judged(ds) || ds === t, it = sch[ds] || [];
-        return `<span class="cal-d ${dayCls(ds)} ${R.isPerformanceDay(ds) ? 'perf' : ''} ${it.length ? 'has-sch' : ''}" title="${ds}${past ? ' · ' + pct(R.effectiveness(ds)) + ' effective' : ''}"><b>${i + 1}</b>${past && R.sessionsOn(ds).length ? `<i>${pct(R.effectiveness(ds))}</i>` : ''}${it.length ? `<span class="sch-list">${it.slice(0, 2).map(chip).join('')}${it.length > 2 ? `<span class="sch more">+${it.length - 2}</span>` : ''}</span>` : ''}</span>`;
-      }).join('')}</div>`;
-    }
-    return `<section class="card calendar">${head}${body}
-      <div class="cal-key"><span><i style="background:var(--accent)"></i>Full day</span><span><i style="background:linear-gradient(var(--fill) 50%,color-mix(in srgb,var(--accent) 30%,var(--card)) 50%)"></i>Half day</span><span><i style="background:repeating-linear-gradient(135deg,var(--fill) 0 3px,var(--bad-wash) 3px 5px)"></i>Blank day</span><span><i style="background:linear-gradient(135deg,var(--legend-2),var(--legend-3));border-radius:50%;width:8px;height:8px"></i>Performance Day</span><span>% = effectiveness</span></div></section>`;
-  }
-  const sundaysOf = month => { const [y, m] = month.split('-').map(Number); return [...Array(new Date(y, m, 0).getDate())].map((_, i) => Store.dstr(new Date(y, m - 1, i + 1))).filter(ds => weekday(ds) === 0); };
-  function weeklyEffectiveness(month) {
-    const t = today(), ws = sundaysOf(month).filter(s => s <= t);
-    return `<section class="card"><div class="sheet-h"><h2>Weekly effectiveness</h2><span class="muted small">Average of each week’s days · Sunday to Saturday</span></div>
-      ${ws.length ? `<div class="weff">${ws.map((s, i) => { const e = R.weekEffectiveness(s) || 0; return `<div class="weff-r"><span>Week ${i + 1}<small>${Store.parse(s).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })} – ${Store.parse(Store.addDays(s, 6)).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}</small></span>
-        <span class="weff-bar"><i style="width:${Math.min(100, e * 100 / 1.2)}%" class="${e >= 1 ? 'ok' : ''}"></i><em style="left:${100 / 1.2}%"></em></span><b>${pct(R.weekEffectiveness(s))}</b></div>`; }).join('')}</div>`
-        : '<p class="muted">No weeks to show for this month yet.</p>'}</section>`;
-  }
-  // week view: each day's effectiveness for the week on the calendar
-  function dayEffectiveness() {
-    const t = today(), sun = Store.addDays(cal.anchor, -weekday(cal.anchor));
-    return `<section class="card"><div class="sheet-h"><h2>Day’s effectiveness</h2><span class="muted small">Hours ÷ target × productivity ÷ 9 · week of ${Store.parse(sun).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}</span></div>
-      <div class="weff">${[...Array(7)].map((_, i) => { const ds = Store.addDays(sun, i), has = ds <= t && R.sessionsOn(ds).length, e = has ? R.effectiveness(ds) : 0;
-        return `<div class="weff-r"><span>${Store.parse(ds).toLocaleDateString('en-IN', { weekday: 'long' })}<small>${Store.parse(ds).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}${R.isPerformanceDay(ds) ? ' · Performance Day' : ''}</small></span>
-        <span class="weff-bar"><i style="width:${Math.min(100, e * 100 / 1.2)}%" class="${e >= 1 ? 'ok' : ''}"></i><em style="left:${100 / 1.2}%"></em></span><b>${has ? pct(e) : '–'}</b></div>`; }).join('')}</div></section>`;
-  }
-  function monthSummary(month) {
-    const t = today(), [y, m] = month.split('-').map(Number), all = [...Array(new Date(y, m, 0).getDate())].map((_, i) => Store.dstr(new Date(y, m - 1, i + 1)));
-    const judged = all.filter(d => d <= t && d >= S.startedOn && R.judged(d)), mins = all.reduce((a, d) => a + R.minutesOn(d), 0);
-    const cnt = k => judged.filter(d => R.dayClass(d) === k).length, worked = all.filter(d => d <= t && R.sessionsOn(d).length);
-    const eff = worked.length ? worked.reduce((a, d) => a + R.effectiveness(d), 0) / worked.length : null, h = R.hearts(month);
-    const done = SYLLABUS.courses.flatMap(c => c.chapters).filter(ch => (S.chapters[ch.id].doneAt || '').startsWith(month)).length;
-    const box = (v, l) => `<div class="ms"><b>${v}</b><span>${l}</span></div>`;
-    return `<section class="card"><div class="sheet-h"><h2>${Store.parse(month + '-01').toLocaleDateString('en-IN', { month: 'long' })} at a glance</h2></div>
-      <div class="msum">${box(hm(mins), 'Studied')}${box(eff == null ? '–' : pct(eff), 'Average effectiveness')}${box(cnt('full'), 'Full days')}${box(cnt('half'), 'Half days')}${box(cnt('blank'), 'Blank days')}
-        ${box(all.filter(d => d <= t && R.isPerformanceDay(d) && R.minutesOn(d) >= S.settings.performanceTarget).length + ' / ' + h.required, 'Performance Days')}${box(done, 'Chapters finished')}</div></section>`;
-  }
-  App.ACT = App.ACT || {};
-  App.ACT['cal-mode'] = a => { cal.mode = a.dataset.v; render(); };
-  App.ACT['cal-today'] = () => { cal.anchor = today(); render(); };
-  App.ACT['cal-move'] = a => {
-    const d = +a.dataset.d;
-    if (cal.mode === 'week') cal.anchor = Store.addDays(cal.anchor, 7 * d);
-    else { const [y, m] = cal.anchor.split('-').map(Number); cal.anchor = Store.dstr(new Date(y, m - 1 + d, 1)); }
-    render();
-  };
   const courseMinutes = c => S.sessions.filter(s => s.chapterId && s.chapterId.startsWith(c.id + '-')).reduce((a, s) => a + (s.end - s.start), 0) / 60000;
   const chapterMinutes = (id, kind) => S.sessions.filter(s => s.chapterId === id && (!kind || s.kind === kind)).reduce((a, s) => a + (s.end - s.start), 0) / 60000;
 
@@ -409,8 +288,7 @@
   }
 
   /* ================= SETTINGS ================= */
-  const BOOL = ['on', 'off', 'true', 'false'];
-  const seg = (k, cur, opts, sw) => `<div class="seg${opts.length === 2 && opts.every(([v]) => BOOL.includes(String(v))) ? ' seg-bool' + (['on', 'true'].includes(String(cur)) ? ' is-on' : '') : ''}" data-seg="${k}">${opts.map(([v, l]) => `<button class="${String(cur) === String(v) ? 'on' : ''}" data-act="set" data-k="${k}" data-v="${v}">${sw ? `<i class="sw sw-${v}"></i>` : ''}${l}</button>`).join('')}</div>`;
+  const seg = (k, cur, opts, sw) => `<div class="seg" data-seg="${k}">${opts.map(([v, l]) => `<button class="${String(cur) === String(v) ? 'on' : ''}" data-act="set" data-k="${k}" data-v="${v}">${sw ? `<i class="sw sw-${v}"></i>` : ''}${l}</button>`).join('')}</div>`;
   const row = (title, desc, ctl) => `<div class="setrow"><div><b>${title}</b>${desc ? `<span>${desc}</span>` : ''}</div>${ctl}</div>`;
   VIEWS.settings = function () {
     const s = S.settings, sk = s.sky, lp = s.learn || {};
@@ -418,7 +296,6 @@
     <div class="settings" style="display:flex;flex-direction:column;gap:20px">
       <section class="card"><h2>Comfort</h2><p class="muted">Set the room up for long sessions. These choices stay on this device.</p>
         ${row('Theme', 'Sepia is warmer for long reading. Dark suits late nights. Auto follows this device.', seg('settings.theme', s.theme, THEMES.map(t => [t, TNAME[t]]), 1))}
-        ${row('Accent', 'Orange brings warm light behind glass cards, in Light and in Dark.', seg('settings.accent', s.accent === 'orange' ? 'orange' : 'blue', [['blue', 'Blue'], ['orange', 'Orange']], 1))}
         ${row('Text size', 'Topics, key points, questions and options.', seg('settings.size', s.size || 'm', [['s', 'Small'], ['m', 'Default'], ['l', 'Large']]))}
         ${row('Motion', 'Entrances, page fades, count-ups and the hearts’ shimmer.', seg('settings.motion', s.motion || 'on', [['on', 'On'], ['off', 'Off']]))}
       </section>
@@ -430,7 +307,6 @@
       <section class="card"><h2>Study day</h2>
         ${row('Default day target', 'Changes apply from tomorrow. Today can still be raised, or lowered twice a month.', `<div class="stepper"><button data-act="step" data-k="settings.defaultTarget" data-d="-30" ${s.defaultTarget <= 120 ? 'disabled' : ''} aria-label="Less">−</button><b>${hoursLabel(s.defaultTarget)}</b><button data-act="step" data-k="settings.defaultTarget" data-d="30" ${s.defaultTarget >= 960 ? 'disabled' : ''} aria-label="More">+</button></div>`)}
         ${row('Sundays are Performance Days', 'Every Sunday counts toward 10 hours. Any single Sunday can still be made a normal day before its first session.', seg('settings.sundayPerformance', String(s.sundayPerformance), [['true', 'On'], ['false', 'Off']]))}
-        ${row('Performance Day theme', 'On a Performance Day the whole app takes on a violet look. Experimental.', seg('settings.perfTheme', s.perfTheme === 'off' ? 'off' : 'on', [['on', 'On'], ['off', 'Off']]))}
       </section>
       <section class="card"><h2>Learn and Practice</h2>
         ${row('Topic of the day', 'Where the daily topic is picked from: any subject, one subject, or chapters you haven’t finished.', `<div class="row" style="gap:10px;flex-wrap:wrap;justify-content:flex-end">${seg('settings.learn.tod', lp.tod || 'random', [['random', 'Random'], ['subject', 'Subject'], ['pending', 'Pending chapters']])}${(lp.tod || 'random') === 'subject' ? `<select data-act-change="todCourse" aria-label="Subject for the topic of the day">${SYLLABUS.courses.map(c => `<option value="${c.id}" ${(lp.todCourse || 'compliance') === c.id ? 'selected' : ''} title="${esc(c.name)}">${esc(c.short)}</option>`).join('')}</select>` : ''}</div>`)}
@@ -656,11 +532,9 @@
     const s = S.settings, t = THEMES.includes(s.theme) ? s.theme : 'auto', d = document.documentElement;
     d.dataset.size = s.size || 'm';
     if (s.motion === 'off') d.dataset.motion = 'off'; else delete d.dataset.motion;
-    // Orange accent (Akash, 18 Dec 2026): css/orange.css under html.orange-theme, over Light, Sepia or Dark
-    const o = s.accent === 'orange';
     const want = t === 'auto' ? (darkMQ.matches ? 'dark' : 'light') : t;
-    if (d.dataset.theme === want && d.classList.contains('orange-theme') === o && applyTheme.ran) return;
-    const doIt = () => { d.dataset.theme = want; d.classList.toggle('orange-theme', o); const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = getComputedStyle(document.body).backgroundColor; };
+    if (d.dataset.theme === want && applyTheme.ran) return;
+    const doIt = () => { d.dataset.theme = want; const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = getComputedStyle(document.body).backgroundColor; };
     if (document.startViewTransition && applyTheme.ran && !calm()) { const v = document.startViewTransition(doIt); v.ready.catch(() => {}); } else doIt();
     applyTheme.ran = true;
   }

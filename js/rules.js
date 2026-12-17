@@ -43,7 +43,6 @@
     if (markedPerformance(ds)) return 'No lowering on a Performance Day.';
     if (!peek(ds).reduced && reductionsUsed(ds) >= R.REDUCE_PER_MONTH) return 'Both reductions for this month are used.';
     if (mins < R.REDUCE_FLOOR) return 'The lowest a day can go is 2 hours.';
-    if (mins >= S.settings.defaultTarget) return null;
     return null;
   }
   function setTarget(ds, mins) {
@@ -133,17 +132,12 @@
     return null;
   }
 
-  /* ---------- pace, XP ---------- */
-  function pace() {
-    const left = Object.values(S.chapters).filter(c => !c.done).length;
-    const days = Math.max(0, Math.round((Store.parse(SYLLABUS.exam) - Store.parse(today())) / 864e5));
-    return { left, days, perChapter: left ? days / left : 0 };
-  }
+  /* ---------- level ---------- */
   const level = () => Math.floor(Math.sqrt(S.xp / 80)) + 1;   // XP table: Section 5, still open
 
   window.Rules = Object.assign(R, {
     sessionsOn, minutesOn, baseTarget, timerTarget, markedPerformance, isPerformanceDay, startedToday,
     reductionsUsed, canLower, setTarget, setPerformance, bubble1, bubble2, bubbles, dayClass, judged,
-    streak, avgProductivity, effectiveness, weekEffectiveness, hearts, kindFor, chapter, upNext, pace, level
+    streak, avgProductivity, effectiveness, weekEffectiveness, hearts, kindFor, chapter, upNext, level
   });
 })();

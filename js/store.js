@@ -3,7 +3,7 @@
    sessions, attempts and review are keyed by id so two devices can be merged later. */
 (function () {
   const KEY = 'sd.state';
-  const VERSION = 4;
+  const VERSION = 5;
 
   const pad = n => String(n).padStart(2, '0');
   const dstr = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
@@ -61,7 +61,9 @@
     // v2 → v3: Liquid Glass removed (Akash, 18 Dec 2026): drop its settings and the background picture
     [2, o => { const s = o.settings || {}; delete s.glass; delete s.lgx; if (s.study) delete s.study.glassBg; o.v = 3; return o; }],
     // v3 → v4: Orange became an accent over Light/Dark (Akash, 18 Dec 2026)
-    [3, o => { const s = o.settings || {}; if (s.theme === 'orange') { s.theme = s.orangeMode === 'night' ? 'dark' : s.orangeMode === 'day' ? 'light' : 'auto'; s.accent = 'orange'; } delete s.orangeMode; o.v = 4; return o; }]
+    [3, o => { const s = o.settings || {}; if (s.theme === 'orange') { s.theme = s.orangeMode === 'night' ? 'dark' : s.orangeMode === 'day' ? 'light' : 'auto'; s.accent = 'orange'; } delete s.orangeMode; o.v = 4; return o; }],
+    // v4 → v5: Orange accent and the Performance Day theme removed (Akash, 17 Dec 2026)
+    [4, o => { const s = o.settings || {}; delete s.accent; delete s.perfTheme; o.v = 5; return o; }]
   ];
 
   function load() {

@@ -5,7 +5,7 @@
 (function () {
   const { esc, icon, hm, clock, tm, pct, modal, toast } = App.h;
   const R = Rules, today = () => Store.today(), P = Store.parse, D = Store.addDays, weekday = Store.weekday;
-  const oldStudy = App.VIEWS.study;                      // keeps the course page
+  const coursePage = App.VIEWS.study;                    // app.js: Study → subject
   const cal = { anchor: Store.today() };
   const ui = { sess: 'today' };
   window.Study = { cal, ui };
@@ -22,7 +22,7 @@
   const head2 = (title, cap, right) => `<div class="st-h"><div><h2 class="st-h2">${title}</h2>${cap ? `<p class="st-cap">${cap}</p>` : ''}</div>${right || ''}</div>`;
 
   App.VIEWS.study = function (arg) {
-    if (arg) return oldStudy(arg);
+    if (arg) return coursePage(arg);
     return `<div class="st-page">${titleBar()}${classes()}${week()}${sec('focus', 'st-focus', studyTimer() + sessions())}${analytics()}${performance()}</div>`;
   };
 
