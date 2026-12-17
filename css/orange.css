@@ -1,0 +1,107 @@
+/* ===== Orange theme (Akash, 18 Dec 2026): Settings → Comfort → Theme → Orange, html.orange-theme =====
+   A skin over Light (Day) or Dark (Night): Orange → Day / Night / Auto (S.settings.orangeMode).
+   Cream ground with soft pools of orange light behind everything; cards are translucent so the light shows through
+   (no backdrop blur on cards: the light is already soft, so it costs nothing); one orange, used as a gradient on the
+   main buttons, bubbles and bars; white pill selections; the timers become a sunset. Performance Days keep their
+   violet (perf-theme.css loads after this file and wins). Design preview: design/orange-theme-preview.html. */
+
+/* ================= tokens: Day ================= */
+html.orange-theme[data-theme] {
+  --bg: #f8f3ec; --side: rgba(255, 251, 245, .55); --card: #fffdfa; --card-2: #fbf3e9; --surface: #f1e6d8;
+  --line: rgba(120, 70, 20, .08); --line-2: rgba(120, 70, 20, .15); --card-line: rgba(120, 70, 20, .06);
+  --ink: #1f1a16; --muted: #6f645a; --tertiary: #998a7c;
+  --accent: #e2560a; --accent-hover: #ef6414; --accent-ink: #ffffff; --link: #b84a08; --wash: #ffeedd; --hover: #fffaf4;
+  --fill: rgba(140, 90, 40, .07); --fill-2: rgba(140, 90, 40, .13); --seg-ind: #ffffff; --badge-bg: #ffeccc;
+  --feature-bg: #1e1a17; --feature-ink: #fbf5ee; --feature-muted: #b5a99c; --ring: #ff8a2a;
+  --inv-bg: #1e1a17; --inv-surface: #342b24; --inv-ink: #fbf5ee; --inv-muted: #b5a99c;
+  --material: rgba(255, 251, 246, .8); --glass: rgba(255, 251, 246, .76); --glass-line: rgba(255, 255, 255, .85);
+  --sh-1: 0 1px 2px rgba(120, 60, 10, .04), 0 12px 30px -20px rgba(150, 70, 10, .28);
+  --sh-2: 0 2px 6px rgba(120, 60, 10, .05), 0 18px 40px -18px rgba(150, 70, 10, .3);
+  --sh-3: 0 30px 80px -20px rgba(120, 60, 10, .32), 0 2px 6px rgba(120, 60, 10, .06);
+  --shadow: var(--sh-1); --shadow-2: var(--sh-2);
+  --scrim: rgba(40, 25, 10, .24); --focus-ring: rgba(226, 86, 10, .24);
+  --mark: #a84a06; --mark-fill: #f59e0b; --mark-wash: #fdf0d8;
+  --hl: rgba(255, 170, 60, .3); --hl-2: rgba(255, 170, 60, .42);
+  /* orange's own */
+  --o-grad: linear-gradient(100deg, #e9580c 0%, #ff862c 48%, #ffb867 100%);
+  --o-glow: rgba(255, 106, 26, .45); --o-card: rgba(255, 253, 250, .62); --o-rim: rgba(255, 255, 255, .8);
+  --o-pill: #ffffff; --o-pill-ink: #1f1a16;
+  --o-l1: rgba(255, 140, 70, .58); --o-l2: rgba(255, 196, 120, .6); --o-l3: rgba(255, 120, 60, .34);
+}
+/* ================= tokens: Night (the same light in a dark room) ================= */
+html.orange-theme[data-theme="dark"] {
+  --bg: #120e0b; --side: rgba(30, 22, 17, .55); --card: #231a14; --card-2: #2e231b; --surface: #2e231b;
+  --line: rgba(255, 200, 150, .08); --line-2: rgba(255, 200, 150, .15); --card-line: rgba(255, 200, 150, .07);
+  --ink: #f6eee6; --muted: #b9aa9b; --tertiary: #8d7e70;
+  --accent: #ff8a3d; --accent-hover: #ff9a55; --accent-ink: #ffffff; --link: #ffab6b; --wash: rgba(255, 122, 42, .16); --hover: #2a2019;
+  --fill: rgba(255, 200, 150, .08); --fill-2: rgba(255, 200, 150, .14); --seg-ind: #4a3a2e; --badge-bg: #3a2a1a;
+  --feature-bg: #2e231b; --feature-ink: #f6eee6; --feature-muted: #b9aa9b; --ring: #ff8a3d;
+  --inv-bg: #f6eee6; --inv-surface: #e9ddd0; --inv-ink: #1a1410; --inv-muted: #6f645a;
+  --material: rgba(35, 26, 20, .8); --glass: rgba(35, 26, 20, .76); --glass-line: rgba(255, 210, 170, .1);
+  --sh-1: 0 14px 34px -22px rgba(0, 0, 0, .75); --sh-2: 0 18px 40px -18px rgba(0, 0, 0, .7); --sh-3: 0 30px 80px -20px rgba(0, 0, 0, .75);
+  --scrim: rgba(0, 0, 0, .5); --focus-ring: rgba(255, 138, 61, .36);
+  --mark: #ffb340; --mark-fill: #ff9f0a; --mark-wash: rgba(255, 159, 10, .14);
+  --hl: rgba(255, 150, 50, .22); --hl-2: rgba(255, 150, 50, .32);
+  --o-grad: linear-gradient(100deg, #e5560b 0%, #ff862c 48%, #ffb867 100%);
+  --o-glow: rgba(255, 106, 26, .4); --o-card: rgba(46, 34, 26, .55); --o-rim: rgba(255, 210, 170, .1);
+  --o-pill: #f6eee6; --o-pill-ink: #1a1410;
+  --o-l1: rgba(255, 106, 26, .2); --o-l2: rgba(184, 70, 26, .26); --o-l3: rgba(255, 154, 60, .12);
+}
+
+/* ================= the light ================= */
+html.orange-theme body::before {
+  content: ""; position: fixed; inset: -12vmax; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(40vmax 34vmax at 90% 6%, var(--o-l1), transparent 70%),
+    radial-gradient(48vmax 36vmax at 45% 98%, var(--o-l2), transparent 70%),
+    radial-gradient(28vmax 26vmax at 2% 42%, var(--o-l3), transparent 70%);
+  will-change: transform; animation: o-drift 44s ease-in-out infinite alternate;
+}
+@keyframes o-drift { to { transform: translate(2.5vmax, 1.8vmax) scale(1.05); } }
+
+/* ================= surfaces ================= */
+html.orange-theme .side { background: var(--side); -webkit-backdrop-filter: blur(24px) saturate(1.3); backdrop-filter: blur(24px) saturate(1.3); border-right-color: var(--o-rim); }
+html.orange-theme :is(.card, .st-card, .topic.panel, .adv, .rvc):not(.primary):not(.st-timer) {
+  background: var(--o-card); border-color: var(--o-rim); box-shadow: var(--sh-1);
+}
+/* things that sit on a card stay solid, so text never floats on two layers of tint */
+html.orange-theme :is(.card, .st-card) :is(.card, .st-card) { background: var(--card); }
+
+/* selections: white pills */
+html.orange-theme .navbtn { border-radius: var(--r-btn); }
+html.orange-theme .navbtn[aria-current] { background: var(--o-pill); color: var(--o-pill-ink); box-shadow: 0 1px 2px rgba(0, 0, 0, .06), 0 6px 16px -8px rgba(150, 70, 10, .32); }
+html.orange-theme .navbtn[aria-current] .ic { color: #e2560a; }
+html.orange-theme .seg-ind { border-radius: var(--r-btn); }
+html.orange-theme[data-theme="light"] .seg-ind { box-shadow: 0 1px 3px rgba(120, 60, 10, .12), 0 4px 10px -4px rgba(150, 70, 10, .2); }
+
+/* the brand mark */
+html.orange-theme .mark { background: var(--o-grad); background-size: 200% 200%; box-shadow: 0 6px 14px -6px var(--o-glow); }
+
+/* ================= the orange, as a gradient (Performance Days keep violet) ================= */
+html.orange-theme:not(.perf-day) .btn:not(.ghost):not(.quiet):not(.danger):not(.st-btn):not(:disabled) {
+  background: var(--o-grad); background-size: 140% 100%; background-position: 0 0;
+  box-shadow: 0 10px 22px -12px var(--o-glow), inset 0 1px 0 rgba(255, 255, 255, .3);
+  transition: background-position .4s var(--ease), box-shadow .3s var(--ease), transform .2s var(--ease);
+}
+html.orange-theme:not(.perf-day) .btn:not(.ghost):not(.quiet):not(.danger):not(.st-btn):not(:disabled):hover { background-position: 40% 0; }
+html.orange-theme .bub.filled { background: var(--o-grad); border-color: transparent; box-shadow: 0 3px 10px -4px var(--o-glow); }
+html.orange-theme .xpbar i { background: var(--o-grad); }
+
+/* icons: one family of warm washes instead of the system colours; the featured one wears the gradient */
+html.orange-theme .stat-ic, html.orange-theme .qcard:not(.primary) .qc-ic { background: var(--wash); color: var(--link); box-shadow: none; }
+html.orange-theme .qcard:not(.primary) .qc-ic.tod-ic { background: var(--o-grad); color: #fff; box-shadow: 0 8px 18px -8px var(--o-glow), inset 0 1px 0 rgba(255, 255, 255, .3); }
+
+/* ================= timers: a sunset instead of the blue horizon ================= */
+html.orange-theme .qcard.card.primary:not(.perf), html.orange-theme .st-card.st-timer:not(.perf) {
+  --hz0: #0f0805; --hz1: #1e120b; --hz2: #3b1c0d; --hz3: #a63f0b; --hz4: #ff7a2a; --hz5: #ffe1bf;
+  --hz-glow: rgba(255, 196, 130, .78); --hz-ink: #fff8f1; --hz-muted: rgba(255, 236, 218, .74); --hz-faint: rgba(255, 236, 218, .52);
+  --hz-hi: #ffb27a; --hz-btn-ink: #9a3a0a;
+}
+
+/* ================= motion and transparency ================= */
+@media (prefers-reduced-motion: reduce) { html.orange-theme body::before { animation: none; } }
+html.orange-theme[data-motion="off"] body::before { animation: none; }
+@media (prefers-reduced-transparency: reduce) {
+  html.orange-theme :is(.card, .st-card, .topic.panel, .adv, .rvc):not(.primary):not(.st-timer) { background: var(--card); }
+  html.orange-theme .side { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
