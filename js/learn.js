@@ -221,7 +221,7 @@
     if (!t) return `<div class="qcard card"><span class="qc-ic tod-ic">${icon('bulb')}</span><b>Topic of the day</b><span>Topics arrive as each chapter is written.</span></div>`;
     const m = chapterMeta(chOfTopic(t.id));
     return `<button class="qcard card tod-q" data-act="peek" data-tid="${t.id}"><span class="qc-ic tod-ic">${icon('bulb')}</span><b>Topic of the day</b>
-      <span class="tod-key">${esc(t.title)}</span><span class="muted small">${esc(m.course.short)} · Ch ${m.ch.n}${isRead(t.id) ? ' · read' : ''}</span><span class="qc-go">Read the topic ${icon('arrow')}</span></button>`;
+      <span class="tod-key">${esc(m.course.short)} Ch ${m.ch.n}${isRead(t.id) ? ' (read)' : ''} · ${esc(t.title)}</span><span class="qc-go">Read the topic ${icon('arrow')}</span></button>`;
   }
 
   /* ================= VIEWS ================= */

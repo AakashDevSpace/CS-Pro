@@ -81,7 +81,7 @@
     const t = today(), mins = R.minutesOn(t), lv = R.level();
     const lo = 80 * (lv - 1) ** 2, hi = 80 * lv ** 2, rc = reviewN();
     const item = ([v, l]) => `<button class="navbtn" data-go="${v}" ${view === v ? 'aria-current="page"' : ''}>${icon(v)}<span>${l}</span>${v === 'review' && rc ? `<b class="count">${rc}</b>` : ''}</button>`;
-    return `<div class="brand"><span class="mark"></span><b>Study Dashboard</b><button class="iconbtn side-tog" data-act="side" aria-label="Hide sidebar" title="Hide sidebar">${icon('sidebar')}</button></div>
+    return `<div class="brand"><span class="mark" role="img" aria-label="Catalyst"></span><b>Catalyst</b><button class="iconbtn side-tog" data-act="side" aria-label="Hide sidebar" title="Hide sidebar">${icon('sidebar')}</button></div>
       <button class="jump" data-act="jump" title="Jump to (Ctrl K)">${icon('search')}<span>Jump to…</span></button>
       <nav class="navlist">${NAV.map(item).join('')}</nav>
       <div class="nav-foot">
@@ -92,12 +92,12 @@
       </div>`;
   }
   // phone: a frosted top bar carries what the tab bar has no room for
-  const mtop = () => `<div class="brand"><span class="mark"></span><b>Study Dashboard</b></div><span class="lvl-chip">Level ${R.level()}</span>${themeBtn()}
+  const mtop = () => `<div class="brand"><span class="mark" role="img" aria-label="Catalyst"></span><b>Catalyst</b></div><span class="lvl-chip">Level ${R.level()}</span>
     <button class="iconbtn" data-act="jump" aria-label="Search">${icon('search')}</button>
-    <button class="iconbtn" data-go="dashboard" aria-label="Dashboard" ${view === 'dashboard' ? 'aria-current="page"' : ''}>${icon('dashboard')}</button>
     <button class="iconbtn" data-go="achievements" aria-label="Achievements" ${view === 'achievements' ? 'aria-current="page"' : ''}>${icon('achievements')}</button>
     <button class="iconbtn" data-go="settings" aria-label="Settings" ${view === 'settings' ? 'aria-current="page"' : ''}>${icon('settings')}</button>`;
-  const tabbar = () => NAV.slice(0, 6).filter(([v]) => v !== 'dashboard').map(([v, l]) => `<button data-go="${v}" ${view === v ? 'aria-current="page"' : ''}>${icon(v)}<span>${l}</span>${v === 'review' && reviewN() ? `<b class="count">${reviewN()}</b>` : ''}</button>`).join('');
+  // phone: six tabs, docked and solid like Ascension's (17 Dec 2026); Dashboard is "Stats" here
+  const tabbar = () => NAV.slice(0, 6).map(([v, l]) => `<button data-go="${v}" ${view === v ? 'aria-current="page"' : ''}>${icon(v)}<span>${v === 'dashboard' ? 'Stats' : l}</span>${v === 'review' && reviewN() ? `<b class="count">${reviewN()}</b>` : ''}</button>`).join('');
 
   function render() {
     $('#side').innerHTML = nav();
@@ -207,7 +207,7 @@
       <div class="omr-row">${bub(R.bubble1(t), 'Study target', 'pop')}<div><b>Study ${hm(R.baseTarget(t))}${perf ? ` · Performance target ${hm(target)}` : ''}</b><span class="muted">Today: <span data-live="mins">${hm(mins)}</span> logged, <span data-live="left">${mins >= target ? 'Target met' : hm(target - mins)}</span> left.</span></div>
         <div class="task-act">${targetControls(t)}</div></div>
       <div class="omr-row">${bub(R.bubble2(t), '50 questions + Review', 'pop')}<div><b>Answer ${R.DAILY_Q} questions and clear today’s misses</b><span class="muted">Today: ${d.mcq || 0} of ${R.DAILY_Q} questions${miss ? `, ${miss} ${miss === 1 ? 'miss' : 'misses'} still in Review` : ''}. Either order.</span></div>
-        <div class="task-act">${miss ? `<button class="btn small ghost" data-go="review">Clear misses</button>` : ''}<button class="btn small" data-go="practice">Start a practice set</button></div></div>
+        <div class="task-act">${miss ? `<button class="btn ghost" data-go="review">Clear misses</button>` : ''}<button class="btn" data-go="practice">Start a practice set</button></div></div>
     </section>
 
     <section class="two">
@@ -264,9 +264,9 @@
   }
   function targetControls(t) {
     const used = R.reductionsUsed(t), perf = R.markedPerformance(t), started = R.startedToday(t);
-    return `${perf ? '' : `<button class="btn small ghost" data-act="lower">Lower · ${R.REDUCE_PER_MONTH - used} left</button>`}
-      <button class="btn small ghost" data-act="raise">Raise</button>
-      ${started ? '' : `<button class="btn small ghost" data-act="perf">${perf ? 'Make normal day' : 'Make Performance Day'}</button>`}`;
+    return `${perf ? '' : `<button class="link-act" data-act="lower">Lower · ${R.REDUCE_PER_MONTH - used} left</button>`}
+      <button class="link-act" data-act="raise">Raise</button>
+      ${started ? '' : `<button class="link-act" data-act="perf">${perf ? 'Make normal day' : 'Make Performance Day'}</button>`}`;
   }
 
   /* ================= STUDY: course page (Study → subject); the Study page itself is js/study.js ================= */

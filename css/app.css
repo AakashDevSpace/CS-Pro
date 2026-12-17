@@ -112,8 +112,8 @@ kbd { display: inline-block; min-width: 22px; text-align: center; font: 500 11.5
 }
 .brand { display: flex; align-items: center; gap: 10px; padding: 0 12px 24px; }
 .brand b { font: 600 19px/1 var(--font); letter-spacing: -.025em; }
-.mark { width: 26px; height: 26px; border-radius: 8px; flex: none; background: linear-gradient(135deg, var(--legend-1), var(--legend-2) 45%, var(--legend-3)); background-size: 200% 200%; animation: markflow 9s ease-in-out infinite; box-shadow: 0 4px 12px -4px var(--legend-glow); }
-@keyframes markflow { 50% { background-position: 100% 100%; } }
+/* the Catalyst mark (icons/logo.svg): C and S with the same flowing purple as the hearts */
+.mark { width: 36px; height: 22px; flex: none; background: url(../icons/logo.svg) center/contain no-repeat; }
 .jump { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 38px; padding: 0 8px 0 12px; margin-bottom: 20px; border-radius: var(--r-sm); background: var(--fill); color: var(--muted); font-size: 14px; transition: background var(--m-out) var(--ease), color var(--m-out) var(--ease); }
 .jump .ic { width: 16px; height: 16px; } .jump span { flex: 1; text-align: left; }
 .jump kbd { background: var(--card); border-color: var(--line); border-bottom-width: 1px; }
@@ -280,8 +280,12 @@ input:focus, select:focus, .fx-sel:focus-visible, .fx-sel.open { outline: none; 
 .qc-go .ic { width: 16px; height: 16px; transition: transform 150ms var(--ease); }
 
 button.qcard:active { transform: scale(.99); }
-.qcard.primary { background: var(--feature-bg); color: var(--feature-ink); border-color: transparent; box-shadow: var(--sh-2); position: relative; overflow: hidden; }
-.qcard.primary::before { content: ""; position: absolute; inset: -40% -10% auto auto; width: 60%; height: 140%; background: radial-gradient(closest-side, color-mix(in srgb, var(--ring) 22%, transparent), transparent); pointer-events: none; }
+/* Today's quick timer: plain ink, one bright icon, white text (after Ascension's Quick 10 card, 17 Dec 2026) */
+.qcard.primary { background: var(--feature-bg); color: var(--feature-ink); border-color: transparent; box-shadow: var(--sh-1); position: relative; }
+.qcard.primary .qc-ic { background: var(--accent); color: #fff; }
+.qcard.primary.perf .qc-ic { background: var(--perf-grad); background-size: 200% 100%; }
+.qcard.primary .qc-go { color: var(--feature-ink); }
+.qcard.primary .qc-later { color: var(--feature-muted); }
 .qcard.primary b { color: inherit; position: relative; }
 .qcard.primary .muted { color: var(--feature-muted); }
 .qcard.primary .qc-label { color: var(--ring); }
@@ -297,7 +301,12 @@ button.qcard:active { transform: scale(.99); }
 .omr-row .bub { --d: 34px; }
 .omr-row b { font-weight: 600; display: block; }
 .omr-row .muted { font-size: 15px; }
-.task-act { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.task-act { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; align-items: center; }
+/* quiet day adjustments, so each sheet row has at most one filled button (17 Dec 2026) */
+.link-act { min-height: 44px; padding: 0 8px; font: 500 14px/1 var(--font); color: var(--link); border-radius: var(--r-sm); transition: background .14s var(--ease); }
+.link-act:hover { background: var(--fill); }
+.link-act:active { background: var(--line); }
+.qcard > span:not([class]), .tod-key, .muted, p { text-wrap: pretty; }
 .sheet-done { border-color: color-mix(in srgb, var(--ok-fill) 35%, transparent); }
 .sheet-done h2::after { content: "Complete"; margin-left: 10px; font-size: 12px; font-weight: 600; color: var(--ok); background: var(--ok-wash); padding: 3px 10px; border-radius: 99px; vertical-align: 3px; }
 .tod { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
@@ -766,7 +775,8 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
   body { grid-template-columns: minmax(0, 1fr); }
   .side { display: none; }
   .mtop { display: flex; align-items: center; gap: 2px; position: sticky; top: 0; z-index: 30; height: 56px; padding: 0 6px 0 16px; margin: 0 -16px; background: var(--material); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--line); }
-  .mtop .brand { padding: 0; margin-right: auto; } .mtop .brand b { font-size: 17px; } .mtop .mark { width: 22px; height: 22px; }
+  .mtop .iconbtn { width: 44px; height: 44px; }
+  .mtop .brand { padding: 0; margin-right: auto; } .mtop .brand b { font-size: 17px; } .mtop .mark { width: 31px; height: 19px; }
   .lvl-chip { font-size: 13px; font-weight: 500; color: var(--muted); padding: 0 8px; }
   .main { padding: 0 16px calc(120px + env(safe-area-inset-bottom)); gap: 16px; }
   #main { gap: 16px; }
@@ -781,10 +791,10 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
   .omr-row { grid-template-columns: auto minmax(0, 1fr); gap: 12px 16px; } .omr-row .task-act { grid-column: 1 / -1; justify-content: flex-start; }
   .sessions li { grid-template-columns: minmax(0, 1fr) auto auto; }  .trow { grid-template-columns: 38px minmax(0, 1fr) 24px; gap: 12px; padding: 16px; }
   .chapters li { flex-wrap: wrap; } .ch-t { flex-basis: calc(100% - 52px); }
-  .tabbar { display: flex; position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); border-radius: 26px; padding: 6px; z-index: 40; justify-content: space-around; }
-  .tabbar button { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 11px; font-weight: 500; padding: 6px 4px; border-radius: 18px; color: var(--tertiary); transition: color .2s, background .2s; }
+  .tabbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; padding: 4px 4px env(safe-area-inset-bottom); z-index: 40; justify-content: space-around; background: var(--card); border-top: 1px solid var(--line); }
+  .tabbar button { position: relative; flex: 1; min-width: 0; min-height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: 11px; font-weight: 500; padding: 6px 2px; border-radius: 14px; color: var(--tertiary); transition: color .2s, background .2s; }
   .tabbar button .ic { width: 23px; height: 23px; }
-  .tabbar button[aria-current] { color: var(--accent); background: var(--wash); }
+  .tabbar button[aria-current] { color: var(--accent); }
   .tabbar .count { position: absolute; top: 2px; left: calc(50% + 6px); min-width: 18px; padding: 0 5px; font-size: 11px; line-height: 18px; }
   .pull-bubble { bottom: calc(100px + env(safe-area-inset-bottom)); }
   .modal { place-items: end center; padding: 12px 12px calc(12px + env(safe-area-inset-bottom)); }
@@ -862,7 +872,7 @@ html.side-off[data-view=study] .main { padding-left: 84px; }
 .qcard.primary .qc-go { color: var(--feature-ink); }
 .qc-later { font-size: 14px; color: var(--feature-muted); transition: color .16s var(--ease); }
 .qc-later:hover, .qcard.primary .qc-go:hover { color: var(--ring); }
-.tod-q .tod-key { color: var(--muted); font-size: 15px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tod-q .tod-key { color: var(--muted); font-size: 15px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .sheet .omr-row .btn { white-space: nowrap; }
 .streak .sk-n { display: flex; align-items: baseline; gap: 10px; margin: -4px 0 18px; }
 .streak .sk-n b { font-size: 52px; font-weight: 560; letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums; }
@@ -1047,7 +1057,7 @@ html[data-motion=off] :is(.perf-tag, .qcard.primary.perf::after, .st-timer.perf:
 .db-day.perf.today small, .db-day.today small { color: var(--ink); font-weight: 700; }
 
 /* Topic of the day: a lamp on deep teal (violet now belongs to Performance Days) */
-.qc-ic.tod-ic { background: linear-gradient(140deg, #2dd4bf, #0d9488 55%, #0f766e); box-shadow: 0 8px 18px -8px rgba(13, 148, 136, .7), inset 0 1px 0 rgba(255, 255, 255, .25); }
+.qc-ic.tod-ic { background: var(--teal); }
 
 /* Open-book aids (IBC): quick-reference tables, past exam questions, tips */
 :root { --pyq: #d97706; --pyq-ink: #b45309; --tip: #0d9488; --tip-ink: #0f766e; --ot: #475569; }
@@ -1100,3 +1110,11 @@ html[data-motion=off] .topic.panel.opening, html[data-motion=off] .topic.panel.o
 
 /* toggles: the Settings row rule for descriptions (.setrow > div > span) was pushing the sliding pill 2px down */
 .seg > .seg-ind { margin: 0; }
+
+/* phone: Today's three cards become compact rows, icon on the left, like Ascension's (17 Dec 2026) */
+@media (max-width: 760px) {
+  .quick .qcard { min-height: 0; display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: 16px; row-gap: 4px; align-items: start; padding: 20px; }
+  .quick .qcard > * { grid-column: 2; }
+  .quick .qcard > .qc-ic { grid-column: 1; grid-row: 1 / span 4; margin: 0; }
+  .quick .qcard .qc-go, .quick .qcard .qc-acts { padding-top: 8px; }
+}

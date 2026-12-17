@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 112 470 288">
+  <!-- Catalyst mark: the letters C and S as one stroke each, on a transparent background. Colour flows through them:
+       the gradient repeats every 320 units and slides exactly one period per loop, so the loop has no seam.
+       Every layer strokes the same paths, so nothing paints outside the letters. -->
+  <defs>
+    <linearGradient id="flow" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#4c1d95"/>
+      <stop offset=".25" stop-color="#7c3aed"/>
+      <stop offset=".5" stop-color="#c4b5fd"/>
+      <stop offset=".72" stop-color="#e9a8f5"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="320 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset=".58" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-320 0" to="320 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="118" x2="0" y2="394" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".3"/>
+      <stop offset=".4" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="cs" fill="none" stroke-width="62" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M238 186 A104 104 0 1 0 238 326"/>
+      <path d="M436 186 C 424 160, 400 150, 376 150 C 342 150, 318 172, 318 200 C 318 232, 344 244, 377 254 C 412 264, 438 278, 438 312 C 438 342, 412 362, 378 362 C 352 362, 326 350, 316 322"/>
+    </g>
+  </defs>
+  <use href="#cs" stroke="url(#flow)"/>
+  <use href="#cs" stroke="url(#sheen)"/>
+  <use href="#cs" stroke="url(#glint)"/>
+</svg>
