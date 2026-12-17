@@ -2202,3 +2202,589 @@ LEARN.ifsca['ifsca-10'] = [
   }
 ];
 LEARN.ifsca['ifsca-10'].cases = {};
+
+/* ───────────── Open-book aids (Paper 4.6 is an open-book elective) ─────────────
+   Adds quick-reference tables, past-question boxes and tips to existing topics,
+   an answering-strategy topic at the start of Chapter 1 and an “Open-book kit”
+   at the end of every chapter. Past questions: ICSI guideline answers, June 2026
+   (the first sitting of this elective). */
+(function () {
+  var L = LEARN.ifsca;
+  function add(id, blocks) {
+    var ch = id.slice(0, 8);
+    var t = (L[ch] || []).filter(function (x) { return x.id === id; })[0];
+    if (t) t.body = t.body.concat(blocks);
+  }
+  function J26(marks, q, a) { return { type: 'pyq', session: 'June 2026', marks: marks, q: q, a: a }; }
+
+  /* ── Chapter 1 ── */
+  L['ifsca-01'].unshift({
+    id: 'ifsca-01-t00', title: 'The open-book exam: how to prepare and how to answer',
+    key: 'Paper 4.6 is an open-book elective built almost entirely on case studies, so marks come from naming the exact IFSCA regulation and its number, quoting the limit or timeline, applying it to every fact in the question and ending with a clear advice; carry the IFSCA Act, the sector regulations and your own one-page finders, and answer as issue → regulation → requirement → application → conclusion.',
+    body: [
+      { type: 'p', text: 'The June 2026 paper (the first sitting of this elective) had six questions, each a case study split into 5-mark parts, with alternatives at Questions 4A and 6A. Almost every part asked you to test facts against a number: a net worth of USD 380,000 against USD 500,000, a filing on the 75th day against a 60-day window, 65 investors against a cap of 50, an upload after eight days against three working days. The guideline answers reward the regulation’s name and number, the exact threshold, and a line-by-line comparison with the facts.' },
+      { type: 'h', text: 'What to carry and how to tab it' },
+      { type: 'list', items: [
+        'International Financial Services Centres Authority Act, 2019 (ss.4, 5, 12, 13 and the First Schedule) and SEZ Act, 2005 s.18.',
+        'Companies Act relaxations for IFSC companies: G.S.R. 08(E) and 09(E) of 4 January 2017 (and later amendments) under s.462.',
+        'Sector regulations, one tab each: Banking 2020; Finance Company 2021; Payment Services 2024; Fund Management 2025; Listing 2024; Capital Market Intermediaries 2025; Market Infrastructure Institutions 2021; Registration of Insurance Business 2021 and Re-insurance 2023; Bullion Market 2025; BATF 2024; TechFin and Ancillary Services 2025; KYC Registration Agency 2025; Global In-House Centres 2025; International Branch Campuses and Offshore Education Centres 2022.',
+        'Frameworks and circulars: FinTech Entity framework 2022 and Incentive Scheme 2022; ITFS Guidelines 2024; AML/CFT/KYC Guidelines 2022; complaint-handling circular (2 December 2024); ESG-labelled debt, greenwashing (21 November 2024) and transition bonds (29 July 2025); Direct Listing Scheme with the Companies (Listing of Equity Shares in Permissible Jurisdictions) Rules, 2024.',
+        'The “Open-book kit” at the end of each chapter in this app: provision finder, numbers and past questions, ready to print and put at the front of your file.'
+      ] },
+      { type: 'h', text: 'A five-step answer frame' },
+      { type: 'list', items: [
+        'Issue: one line (“Whether SFML meets the net worth required for a Registered FME (Non-Retail)”).',
+        'Regulation: name it with its year and number (“Regulation 5 read with the net worth table, IFSCA (Fund Management) Regulations, 2025”).',
+        'Requirement: state the threshold, time limit or condition exactly — a small table helps where there are several.',
+        'Application: compare each fact with each condition and show any arithmetic (USD 500,000 − 380,000 = shortfall of USD 120,000).',
+        'Conclusion and advice: compliant or not, the consequence, and what the entity should do now (top up net worth, refile, stop the activity, seek approval).'
+      ] },
+      { type: 'tip', label: 'Which law applies', text: 'ICSI applies amendments up to 30 November of the previous year for June exams and up to 31 May for December exams. IFSCA replaces its regulations often (Fund Management 2022 → 2025, CMI 2021 → 2025, Bullion 2020 → 2025), so check the cut-off date and cite the version in force then. The June 2026 guideline answer on compliance audits still cited the CMI Regulations, 2021; the rule is the same in reg 25 of the 2025 Regulations.' },
+      { type: 'tip', label: 'Computation questions', text: 'Net worth questions turn on what is left out: revaluation reserves, write-back of depreciation and amalgamation reserves are excluded; accumulated losses, deferred expenditure and miscellaneous expenditure not written off are deducted. Set the working out as a two-column table and state the threshold underneath.' }
+    ]
+  });
+
+  add('ifsca-01-t11', [
+    { type: 'table', label: 'Quick reference', title: 'Relaxations most often tested', rows: [
+      ['Provision', 'General rule', 'IFSC company'],
+      ['s.173(1) first Board meeting', 'Within 30 days of incorporation; four a year', 'Within 60 days; then one in each half of the calendar year'],
+      ['s.135 CSR', 'Applies once thresholds are met', 'Not applicable for the first five years from commencement of business'],
+      ['s.168(1) director’s resignation', 'Director may forward a copy to the Registrar', 'Filing by the director is optional'],
+      ['s.92(3) extract of annual return', 'Applies', 'Does not apply'],
+      ['s.12 registered office filings', '30 / 15 days', '60 days; shift within the IFSC on a Board resolution'],
+      ['s.42(6) private placement allotment', '60 days', '90 days'],
+      ['s.82(1) charge registration', '30 days (extendable)', 'Registrar may allow up to 300 days with additional fees'],
+      ['s.118 minutes', 'Within 30 days', 'At or before the next meeting']
+    ] },
+    J26(5, 'Skybridge Capital IFSC Ltd, licensed by IFSCA and commenced on 1 April 2023, held its first Board meeting 72 days after commencement, set up a CSR committee and policy in its first year believing CSR was mandatory, and its CS filed an independent director’s resignation with the ROC as a mandatory compliance. Explain the governance relaxations the Board and CS overlooked.', [
+      'Conditions for the exemptions: company licensed by IFSCA, located in an IFSC in an SEZ, engaged in permitted financial services, and its MoA/AoA disclose that it is an IFSC entity.',
+      's.173(1): first Board meeting within 60 days, then at least one in each half of the calendar year.',
+      's.135: CSR not applicable for the first five years from commencement of business.',
+      's.168(1): filing of a director’s resignation (DIR-11) is optional for the director, not a mandatory compliance.',
+      'Conclusion: the company acted with excess caution; none of the three steps was compulsory.'
+    ])
+  ]);
+
+  L['ifsca-01'].push({
+    id: 'ifsca-01-t12', title: 'Open-book kit: Chapter 1',
+    key: 'A one-page finder for GIFT City, IFSC set-up, tax benefits and Companies Act relaxations.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Where to look', rows: [
+        ['Issue', 'Provision'],
+        ['Setting up an IFSC in an SEZ', 's.18 SEZ Act, 2005; SEZ Rules, 2006'],
+        ['Unified regulator', 'IFSCA Act, 2019'],
+        ['IFSC unit approval', 'Form FA through the SWIT portal; Unit Approval Committee'],
+        ['Non-IFSC (SEZ) unit', 'Form F; Development Commissioner'],
+        ['Tax holiday for IFSC units', 's.80LA Income-tax Act'],
+        ['SEZ unit holiday (closed to new units)', 's.10AA (units starting by 31 March 2020)'],
+        ['Companies Act relaxations', 's.462; G.S.R. 08(E) (private) and 09(E) (public), 4 January 2017, as amended']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Tax holiday', '100% for any 10 consecutive years out of 15'],
+        ['MAT for IFSC units', '9% of book profit'],
+        ['First Board meeting (IFSC company)', 'Within 60 days'],
+        ['CSR holiday', 'First 5 years from commencement'],
+        ['Private placement allotment', '90 days'],
+        ['Charge registration', 'Up to 300 days with fees'],
+        ['Registered office filings', '60 days']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Chapter 1 in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2026', 'Companies Act relaxations for an IFSC company (Board meeting, CSR, resignation filing)', '5']
+      ] }
+    ]
+  });
+
+  /* ── Chapter 2 ── */
+  add('ifsca-02-t02', [
+    { type: 'table', label: 'Section 5', title: 'Composition of IFSCA (nine members)', rows: [
+      ['Member', 'Number', 'How appointed'],
+      ['Chairperson', '1', 'Central Government, on Selection Committee recommendation'],
+      ['Nominees of RBI, SEBI, IRDAI, PFRDA', '4', 'Ex officio, one each'],
+      ['Ministry of Finance officers', '2', 'Ex officio'],
+      ['Other members (whole-time or part-time)', '2', 'On Selection Committee recommendation']
+    ] }
+  ]);
+  add('ifsca-02-t12', [
+    J26(5, 'Vantage Trade Finance IFSC Ltd had investor complaints alleging mis-selling pending for over 60 days without acknowledgment and had never framed a Board-approved grievance redressal or customer compensation policy. Explain the core elements of IFSCA’s investor protection framework and its time-bound grievance redressal mechanism.', [
+      'Protection framework: disclosure norms; fit and proper criteria; corporate governance standards; risk management and compliance requirements; codes of conduct for institutions and intermediaries.',
+      'Grievance mechanism: investors may complain against regulated entities (mis-selling, non-disclosure, delays, unfair practices); entities must resolve within prescribed timelines; IFSCA monitors resolution (complaint-handling circular of 2 December 2024, effective 1 April 2025).',
+      'Application: 60-day pendency without acknowledgment breaches the time-bound mandate; Vantage must adopt a Board-approved policy at once or face enforcement and a fit and proper review.'
+    ])
+  ]);
+  L['ifsca-02'].push({
+    id: 'ifsca-02-t14', title: 'Open-book kit: Chapter 2',
+    key: 'A one-page finder for the IFSCA Act, the Authority, its powers and market infrastructure.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'IFSCA Act, 2019', rows: [
+        ['Issue', 'Section'],
+        ['Establishment of the Authority', 's.4'],
+        ['Composition', 's.5'],
+        ['Term, resignation, removal, meetings', 'ss.6–10 (check numbering in your bare act)'],
+        ['Powers of the Authority (appropriate regulator’s powers)', 's.12'],
+        ['Functions of the Authority', 's.13'],
+        ['Acts whose powers IFSCA exercises', 'First Schedule (RBI Act, BR Act, SEBI Act, SCRA, Depositories Act, Insurance Act, PFRDA Act, FEMA and others)']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Members of IFSCA', '9'],
+        ['Term of office', '3 years, reappointment allowed'],
+        ['Age limit', '65 (Chairperson), 62 (whole-time members)'],
+        ['Resignation notice', '3 months'],
+        ['Cooling-off for non-ex-officio members', '2 years'],
+        ['IFSCA established', '27 April 2020'],
+        ['Complaint-handling circular', '2 December 2024, effective 1 April 2025']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Chapter 2 in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2026', 'Investor protection framework and time-bound grievance redressal', '5']
+      ] }
+    ]
+  });
+
+  /* ── Chapter 3 ── */
+  add('ifsca-03-t03', [
+    { type: 'table', label: 'FM Regulations 2025', title: 'FME categories at a glance', rows: [
+      ['Category', 'Net worth', 'May run'],
+      ['Authorised FME', 'USD 75,000', 'Venture capital schemes; family investment funds'],
+      ['Registered FME (Non-Retail)', 'USD 500,000', 'Above + restricted schemes, portfolio management, privately placed REITs and InvITs'],
+      ['Registered FME (Retail)', 'USD 1,000,000', 'Above + retail schemes, ETFs, public REITs and InvITs (track record needed)']
+    ] },
+    J26(5, 'Skybridge Fund Management IFSC Pvt Ltd applied for registration as a Registered FME (Non-Retail), disclosing net worth of USD 380,000, which its management believed comfortably exceeded the threshold. Evaluate whether it meets the requirement.', [
+      'Define an FME and its three categories under the IFSCA (Fund Management) Regulations, 2025.',
+      'Net worth table: Authorised USD 75,000; Registered (Non-Retail) USD 500,000; Registered (Retail) USD 1,000,000; maintained at all times.',
+      'Application: USD 380,000 falls short of USD 500,000 by USD 120,000; the application is ineligible until net worth is raised.'
+    ])
+  ]);
+  add('ifsca-03-t11', [
+    { type: 'table', label: 'Compare', title: 'Investment trust private placements', rows: [
+      ['Point', 'Listed private placement', 'Unlisted private placement'],
+      ['Exchange approval', 'In-principle approval (valid 6 months)', 'Not applicable'],
+      ['Draft memorandum to IFSCA', 'At least 5 working days before opening', 'At least 5 working days before opening'],
+      ['Opening deadline', '—', 'Within 3 months of IFSCA taking the memorandum on record'],
+      ['Investors', 'Accredited or at least USD 150,000 (USD 1 million if under 80% in completed assets)', 'Accredited or at least USD 250,000; not more than 50'],
+      ['Final memorandum', '—', 'Within 10 working days of allotment']
+    ] },
+    J26(5, 'SFML planned an unlisted InvIT in the IFSC: 65 investors of USD 250,000 each; draft placement memorandum filed three working days before opening; issue to open four months after IFSCA took the memorandum on record; final memorandum within fifteen working days of allotment. Outline the procedural compliances it has missed.', [
+      'Unlisted private placement conditions: draft memorandum with fee at least 5 working days before opening; opening within 3 months of IFSCA’s communication; investors of at least USD 250,000 or accredited; not more than 50 investors; final memorandum within 10 working days of allotment.',
+      'Failures: 3 working days instead of 5; 4 months instead of 3; 65 investors instead of at most 50; 15 working days instead of 10.',
+      'Also note the FME itself fails the USD 500,000 net worth test, so it cannot yet manage a privately placed InvIT.'
+    ])
+  ]);
+  L['ifsca-03'].push({
+    id: 'ifsca-03-t17', title: 'Open-book kit: Chapter 3',
+    key: 'A one-page finder for fund management: categories, schemes, limits and timelines.',
+    body: [
+      { type: 'table', label: 'Numbers', title: 'Schemes compared', rows: [
+        ['Point', 'Venture capital', 'Restricted', 'Retail'],
+        ['Who may launch', 'Any FME', 'Registered FMEs', 'Registered FME (Retail)'],
+        ['Filing', 'Green channel', 'Green channel', 'Draft offer document 21 working days before launch'],
+        ['Investors', 'Max 50', 'Max 1,000', 'Min 20; none above 25%'],
+        ['Minimum ticket', 'USD 250,000 (USD 60,000 own staff)', 'USD 150,000 (USD 40,000 own staff)', 'None (USD 10,000 if close-ended holds >15% unlisted)'],
+        ['Corpus', 'USD 3–200 million', 'USD 3 million', 'USD 3 million'],
+        ['Tenure', 'Close-ended, ≥3 years', 'Close-ended ≥1 year, or open-ended', 'Close-ended ≥3 years, or open-ended'],
+        ['Key limit', '80% in companies ≤10 years old', '25% unlisted (open-ended); 20% physical assets (close-ended)', '15% unlisted (open-ended); 10%/15% per company; 25% per sector']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Other figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Fund-management KMP compulsory', 'AUM ≥ USD 1 billion (appoint within 6 months)'],
+        ['Independent custodian compulsory', 'Retail, open-ended restricted, or AUM > USD 70 million'],
+        ['Annual report to IFSCA', 'Within 4 months of year end'],
+        ['Books / records after winding up', '8 years / 5 years'],
+        ['Winding up by investors', '75% by value'],
+        ['Tenure extension', 'Up to 2 years with two-thirds by value'],
+        ['Third-party fund management', 'Extra USD 500,000 net worth; schemes up to USD 50 million'],
+        ['ESG governance policy', 'AUM > USD 3 billion'],
+        ['Investment trust sponsor', '≥5% units; USD 15 million net worth'],
+        ['Investment trust initial offer', 'Assets ≥ USD 75 million; offer ≥ USD 35 million']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Chapter 3 in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2026', 'Net worth of a Registered FME (Non-Retail)', '5'],
+        ['June 2026', 'Unlisted InvIT private placement: timelines and investor cap', '5']
+      ] },
+      { type: 'tip', text: 'Fund questions usually hide two or three breaches in one paragraph (net worth, investor count, filing days, opening deadline). List each condition as a numbered line and mark it met or not met before writing the conclusion.' }
+    ]
+  });
+
+  /* ── Chapter 4 ── */
+  add('ifsca-04-t13', [
+    J26(5, 'Vantage’s Board explored issuing transition bonds for steel and cement but found little institutional interest; a study blamed the absence of a final Indian climate finance taxonomy and of sector roadmaps. Identify the main barriers to using IFSCA’s Transition Bond framework.', [
+      'Taxonomy: India’s draft Climate Finance Taxonomy (May 2025) names hard-to-abate sectors but was still a draft, creating regulatory uncertainty.',
+      'Sector roadmaps: no defined transition pathways, technical screening criteria or sunset dates; investors used to binary green/non-green labels hesitate.',
+      'Risk perception: technology risk (CCS, green hydrogen), stranded-asset risk and long payback periods.',
+      'Conclusion: regulatory ambiguity and investor caution limit uptake until definitions are standardised; green bonds still dominate (over 60% of ESG-labelled issuance).'
+    ])
+  ]);
+  add('ifsca-04-t15', [
+    J26(5, 'Zulfik Fintech Solutions Ltd, a Singapore company listed on NSE IFSC, appointed a CFA charterholder as compliance officer because no company secretary was available. Shareholding-pattern filings he authorised had errors, and he did not escalate a creeping acquisition by the controlling shareholder. Evaluate the appointment and the obligations breached.', [
+      'IFSCA (Listing) Regulations, 2024: a listed entity must appoint a qualified company secretary as compliance officer; a foreign-incorporated entity a company secretary or equivalent.',
+      'Compliance officer’s duties: conformity with the regulations in letter and spirit; coordination with and reporting to IFSCA, exchanges and depositories; correct procedures for accurate, authentic and complete filings.',
+      'Application: a CFA is not a company secretary or equivalent, so the appointment is invalid; inaccurate shareholding filings and failure to disclose the creeping acquisition are breaches by the entity.'
+    ])
+  ]);
+  add('ifsca-04-t17', [
+    J26(5, 'Bharat Precision Engineering Ltd, an unlisted public company, wants a direct listing on NSE IFSC. It has ₹4.2 crore of public deposits outstanding; a promoter is also a promoter of a company under a SEBI debarment order; it cleared a bank loan default 18 months ago; net worth is positive and filings are current. Advise on eligibility.', [
+      'Direct Listing Scheme para 3: issuer, promoters, promoter group, directors not debarred; no promoter or director is a promoter or director of another debarred company; no wilful defaulter; not under inspection or investigation; no fugitive economic offender.',
+      'Companies (Listing of Equity Shares in Permissible Jurisdictions) Rules, 2024, rule 5: not section 8 or Nidhi; not limited by guarantee with share capital; no outstanding public deposits; no negative net worth; no default to banks, FIs, NCD holders or secured creditors unless made good and two years have passed; no winding-up or IBC proceedings; no default in filing annual return or financial statements.',
+      'Application: three bars — outstanding deposits; promoter linked to a debarred company; only 18 of the required 24 months since the default was made good. Advise deferring the listing.'
+    ])
+  ]);
+  L['ifsca-04'].push({
+    id: 'ifsca-04-t18', title: 'Open-book kit: Chapter 4',
+    key: 'A one-page finder for listing in the IFSC: eligibility, timelines, SPACs, debt and continuing obligations.',
+    body: [
+      { type: 'table', label: 'Numbers', title: 'Issue-stage figures', rows: [
+        ['Item', 'Figure'],
+        ['IPO eligibility', 'Revenue ≥ USD 20 million, pre-tax profit ≥ USD 1 million (last year or 3-year average), post-issue market cap ≥ USD 25 million'],
+        ['SR shares / offer for sale holding', 'Held 3 months / 1 year before filing'],
+        ['Exchange in-principle decision', '15 days'],
+        ['Public comments (issue > USD 50 million)', '7 working days'],
+        ['IFSCA observations', '21 working days'],
+        ['Offer must open', 'Within 12 months of observations'],
+        ['Offer period / allotment', '1–10 working days / 8 working days'],
+        ['Foreign issuer public float', '10%'],
+        ['Green shoe', 'Up to 15%; stabilisation 90 days'],
+        ['Promoter lock-in', '180 days'],
+        ['Fast-track FPO', 'Listed 18 months; 3 years’ clean compliance'],
+        ['SPAC', 'Issue ≥ USD 50 million; application ≥ USD 100,000; sponsors 15–20%; combination ≤ 36 months; target ≥ 80% of escrow'],
+        ['Depository receipts', 'Offer ≥ USD 700,000'],
+        ['Direct listing: default cooling-off', '2 years after making good'],
+        ['LEAP-1 to Registrar', 'Within 7 days']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Continuing obligations', rows: [
+        ['Item', 'Figure'],
+        ['Material events', 'Immediately (within 24 hours)'],
+        ['Notice of specified Board meetings', '2 working days'],
+        ['Auditor resignation reasons', '1 working day'],
+        ['Encumbrance disclosure', '2 working days'],
+        ['Shareholding pattern', 'Quarterly, 15 working days'],
+        ['Half-yearly / annual results', '45 days / 3 months'],
+        ['Sustainability report', 'Within 6 months, if market cap ≥ USD 50 million'],
+        ['Voting results', '2 working days']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Chapter 4 in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2026', 'Barriers to the Transition Bond framework', '5'],
+        ['June 2026', 'Compliance officer of a listed entity (CFA appointed)', '5'],
+        ['June 2026', 'Direct listing eligibility of an Indian public company', '5']
+      ] },
+      { type: 'tip', text: 'Direct listing has two sets of bars: para 3 of the scheme (debarment, wilful defaulter, investigation, fugitive offender) and rule 5 of the 2024 Rules (deposits, net worth, defaults with a two-year cooling-off, winding up, filing defaults). Check the facts against both.' }
+    ]
+  });
+
+  /* ── Chapter 5 ── */
+  add('ifsca-05-t03', [
+    J26(5, 'Viksol Re IFSC Ltd began reinsurance underwriting in GIFT City without IFSCA registration, relying on its Singapore parent’s standing. Apex MGA Services IFSC gave Hartwell Re (Bermuda) binding authority to underwrite IFSC risks through Apex without checking any registration need. Advise both.', [
+      'Reg 4, IFSCA (Registration of Insurance Business) Regulations, 2021: no insurance or reinsurance business in the IFSC without IFSCA registration.',
+      'Applications (including by Lloyd’s) in the specified forms; Second Schedule — Lloyd’s, Lloyd’s IFSC and its service company; Third Schedule — MGAs and the foreign insurers or reinsurers they act for.',
+      'Advice: Viksol Re must stop and apply for registration (penalties possible); the Apex–Hartwell binding authority is not valid until both are registered under the Third Schedule — suspend it and file the forms.'
+    ])
+  ]);
+  L['ifsca-05'].push({
+    id: 'ifsca-05-t10', title: 'Open-book kit: Chapter 5',
+    key: 'A one-page finder for IFSC insurance offices: who may apply, registration, capital and reinsurance.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Where to look', rows: [
+        ['Issue', 'Source'],
+        ['Registration required', 'Reg 4, Registration of Insurance Business Regulations, 2021'],
+        ['Lloyd’s and Lloyd’s IFSC', 'Second Schedule'],
+        ['MGAs and their foreign insurers or reinsurers', 'Third Schedule'],
+        ['Intermediaries', 'IFSCA (Insurance Intermediary) Regulations, 2021'],
+        ['Re-insurance strategy and programme', 'IFSCA (Re-insurance) Regulations, 2023']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Assigned capital (branch-type IIO)', 'USD 1.5 million'],
+        ['Credit rating of foreign applicant', 'At least “good” for 3 years'],
+        ['Time to cure deficiencies', '30 days'],
+        ['Commencement', '12 months; extension applied for ≥30 days before; outer limit 18 months'],
+        ['Shareholding change needing approval', 'Above 5% of paid-up equity'],
+        ['Solvency certification', 'Quarterly, by appointed actuary']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Chapter 5 in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2026 (Q 4A)', 'Unregistered reinsurer; MGA binding authority with a foreign reinsurer', '5']
+      ] }
+    ]
+  });
+
+  /* ── Chapter 6 ── */
+  add('ifsca-06-t02', [
+    { type: 'table', label: 'Compare', title: 'IFSC Banking Unit vs IFSC Banking Company', rows: [
+      ['Point', 'IBU', 'IBC'],
+      ['Form', 'Branch of parent bank', 'Subsidiary'],
+      ['Minimum capital', 'USD 20 million (kept with parent)', 'USD 50 million'],
+      ['Home regulator', 'No-objection letter', 'No-objection letter'],
+      ['Parent support', 'Undertaking to provide liquidity', '—'],
+      ['Prudential norms', 'IFSCA’s, and home regulator’s unless IFSCA says otherwise', 'IFSCA’s']
+    ] },
+    { type: 'pyq', session: 'June 2026 (Q 6A)', marks: 15, q: 'XYZ International Ltd, a Singapore financial services company, plans an IFSC Banking Unit in GIFT City offering multi-currency accounts and trade finance to overseas corporates, with digital KYC through a KYC Registration Agency and clients from high-risk countries. Advise on (i) steps to set up, (ii) capital and governance, (iii) AML/CFT, (iv) KRA integration, (v) foreign currency reporting (3 marks each).', a: [
+      '(i) Meet minimum capital, home-regulator no-objection letter and parent undertaking; apply with profile, business plan, capital and risk systems and governance; IFSCA reviews readiness; comply with the Banking Regulations 2020, PMLA and IFSCA KYC guidelines.',
+      '(ii) Capital: parent provides at least USD 20 million. Governance: risk management framework, internal control and assurance (compliance, internal audit), governing body, Chief Compliance Officer and AML officer.',
+      '(iii) AML/CFT/KYC Guidelines, 2022: risk-based approach, customer risk rating, CDD, enhanced due diligence and monitoring for high-risk clients, suspicious transaction reporting.',
+      '(iv) KRA: customer consent; fetch and verify records; digital onboarding records; risk categorisation; trigger-based updates; extra checks for cross-border clients.',
+      '(v) Foreign currency operations subject to IFSCA prudential and AML rules and applicable FEMA provisions; records and periodic returns to IFSCA; STRs to FIU-IND; wire-transfer and KYC records kept for the prescribed period.'
+    ] }
+  ]);
+  add('ifsca-06-t04', [
+    J26(5, 'Skybridge Banking Unit IFSC proposed to Flience Air Group: leasing three aircraft, issuing ODIs to foreign investors for synthetic exposure to Flience, post-shipment export credit in foreign currency to its cargo arm, and investing as an FPI in its listed debt abroad. Flience’s counsel doubted these were within an IBU’s mandate. Advise.', [
+      'IFSCA (Banking) Regulations, 2020 permit: loans, trade finance, guarantees, credit enhancement; inter-bank borrowing and lending; investments; post-shipment export credit in foreign currency, factoring and forfaiting; equipment leasing including aircraft leasing; derivatives; acting as an FPI; issuing ODIs.',
+      'Application: all four limbs are permissible; ensure fit and proper checks on ODI subscribers and observe exposure limits.',
+      'Recommendation: proceed with the term sheet, with ODIs backed by permissible underlying assets.'
+    ])
+  ]);
+  add('ifsca-06-t08', [
+    J26(5, 'Vantage, a finance company, launched forex advisory and investment advisory (non-core activities) through one shared team with no firewalls or conflict protocols, and had no Board-approved grievance redressal or compensation policy. Examine the structural requirements for non-core activities.', [
+      'Finance Company Regulations, 2021: an entity registered only for non-core activities may invest for liquidity and balance-sheet management without that being treated as a core activity.',
+      'Conditions for non-core activities: (a) each through a separately identifiable department; (b) firewalls between non-core activities so no conflict of interest arises; (c) Board-approved grievance redressal and customer compensation policy; plus the framework IFSCA specifies for each activity.',
+      'Application: the unified desk breaches (a) and (b), and the missing policy breaches (c).'
+    ])
+  ]);
+  add('ifsca-06-t10', [
+    J26(5, 'Vantage, an ITFS operator, had not started its annual IT/IS audit for the year ended 31 March 2026, upgraded its transaction-matching engine in February 2026 without any audit, left its DR site untested for 18 months and archived data in a proprietary format readable only by discontinued software. Outline the audit timelines and auditor eligibility and Vantage’s failures.', [
+      'Technology: robust, reliable, scalable and secure systems; BCP with contingency and disaster recovery.',
+      'IT/IS audit of the ITFS platform every year within 30 days of the close of the financial year, and before major technical changes.',
+      'Auditor: CERT-In empanelled, or holding CISA, CISM, GSNA or CISSP; all transaction data kept in easily retrievable form.',
+      'Failures: annual audit missed; no audit before the February upgrade; untested DR and stale BCP; data not easily retrievable. Appoint an eligible auditor at once.'
+    ])
+  ]);
+  L['ifsca-06'].push({
+    id: 'ifsca-06-t14', title: 'Open-book kit: Chapter 6',
+    key: 'A one-page finder for banking units, payment service providers, finance companies, ITFS, leasing and treasury centres.',
+    body: [
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['IBU / IBC capital', 'USD 20 million / USD 50 million'],
+        ['Reply to IFSCA’s objections', '30 days'],
+        ['LRS limit for resident accounts', 'USD 250,000 a year'],
+        ['Significant PSP', 'Monthly average > USD 2 million (one service) or > USD 4 million (two or more)'],
+        ['PSP net worth', 'Regular USD 100,000 → 200,000 by year 3; Significant USD 250,000 in 90 days → 500,000 by year 3'],
+        ['PSP commencement', '6 months; one extension up to 3 months (apply 2 months ahead)'],
+        ['PSP complaints / transaction logs', '30 days / 10 years'],
+        ['Finance company capital ratio', '8% of risk-weighted assets'],
+        ['Single counterparty exposure', '25% of eligible capital'],
+        ['Change in control needing approval', '20%'],
+        ['ITFS financier', 'Loans or AUM ≥ USD 5 million; capital ≥ USD 5 million'],
+        ['ITFS IT/IS audit', 'Within 30 days of year end and before major changes'],
+        ['Ship or aircraft leasing owned fund', 'USD 200,000 (operating) / USD 3 million (financial)'],
+        ['GRCTC', '≥5 IFSC staff; owned fund USD 200,000; start within 6 months']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Chapter 6 in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2026', 'Permissible activities of an IFSC Banking Unit (aircraft leasing, ODIs, export credit, FPI)', '5'],
+        ['June 2026', 'ITFS IT/IS audit timelines and auditor eligibility', '5'],
+        ['June 2026', 'Non-core activities of a finance company: departments and firewalls', '5'],
+        ['June 2026 (Q 6A)', 'Setting up an IBU: approval, capital, AML, KRA, foreign currency', '15']
+      ] },
+      { type: 'tip', text: 'For “can a banking unit do X?” questions, start from the list of permitted activities in the Banking Regulations, 2020 and the rule that a unit may do anything IFSCA (or, for an IBU, its home regulator) does not prohibit; then add conditions such as exposure limits and KYC.' }
+    ]
+  });
+
+  /* ── Chapter 7 ── */
+  add('ifsca-07-t01', [
+    J26(5, 'Clearwater Audit Associates IFSC LLP was engaged by an IFSC fund to audit its annual accounts, review interim statements, compile annual statements with the business tax return for one fee, and do daily book-keeping. An independent director doubted the bundled arrangement. Classify each assignment and assess her concern.', [
+      'Ancillary services framework — accounting and auditing services: financial auditing (opinion on true and fair view); accounting review (lower assurance than audit); compilation of financial statements (no assurance), which includes preparing business tax returns when bundled for a single fee; other accounting services.',
+      'Book-keeping services (except tax returns): classifying and recording transactions in the books.',
+      'Conclusion: all four are permissible; the bundle is expressly covered by “compilation”, so the concern is unfounded. (Under the BATF Regulations, 2024, attestation and audit are outside “accounting”; check which framework the question cites.)'
+    ])
+  ]);
+  add('ifsca-07-t03', [
+    J26(5, 'Trident Ancillary Services IFSC Ltd, an existing ancillary service provider, told IFSCA it wished to continue BATF services on the 75th day after the BATF Regulations began, and onboarded clients by transferring existing contracts from its Indian parent LLP. Examine compliance.', [
+      'Reg 4: no BATF services without registration, except an existing ancillary service provider that communicates willingness within 60 days of commencement.',
+      'Until it gets a letter of continuation it must not set up by splitting, reconstructing or reorganising an existing Indian business (reg 8), and must not take over existing contracts or work arrangements from Indian group entities (reg 9).',
+      'Application: 75 days exceeds the 60-day window; transferring the parent’s contracts breaches reg 9; Trident has no valid letter of continuation.'
+    ])
+  ]);
+  add('ifsca-07-t08', [
+    { type: 'pyq', session: 'June 2026 (Q 6)', marks: 15, q: 'Deakin University opened an IBC in GIFT City in 2023 for business analytics, cyber security and fintech master’s programmes. In 2026 it launched a BA in Sociology and Media Studies without approval, charged fees in US dollars, taught a Master of FinTech curriculum thinner than at its Australian campus, and had foreign faculty on business visas. Discuss (a) IBCs, eligibility and unrelated programmes, (b) foreign-currency fees and academic equivalence, (c) visas and promotion of the parent’s courses (5 marks each).', a: [
+      '(a) IBC: a branch campus of a foreign university in GIFT IFSC delivering accredited courses in permitted subjects. Eligibility: QS top 500 (overall or subject) for universities; reputed at home for institutions; financial capability; infrastructure undertaking. Only financial management, fintech and STEM are permitted, so the sociology programme without approval is non-compliant; IFSCA may require approval or discontinuance.',
+      '(b) All IBC/OEC transactions are in freely convertible foreign currency, so dollar fees are lawful if disclosed before admission. Courses must be identical in all respects to the parent’s, with the same degree conferred by the parent; substantial differences need curriculum revision and may draw a quality audit.',
+      '(c) The 2022 Regulations do not displace immigration law; faculty on business visas must be regularised on employment visas. Reg 9: an IBC or OEC must not act as a representative office promoting the parent’s programmes outside GIFT IFSC.'
+    ] }
+  ]);
+  add('ifsca-07-t10', [
+    J26(5, 'Peridian Securities IFSC Ltd completed a client’s KYC on 14 March 2025 but uploaded it to the KRA only on 22 March (eight working days later) owing to a system migration, and shared his KYC data with its associate for cross-selling without his knowledge. Polaris Clearing later downloaded his record from the KRA. Examine Peridian’s conduct.', [
+      'IFSCA (KYC Registration Agency) Regulations, 2025 — regulated entity duties: initial KYC; upload with authentication and scanned documents within 3 working days; retain physical documents; later entities download and verify; upload changes; never use KRA data for other purposes or share it for commercial gain, including with affiliates or associates; ultimate responsibility with enhanced KYC by risk; system integration with the KRA.',
+      'Application: upload after 8 working days breaches the 3-day rule (system migration is no excuse); sharing with the associate breaches the data-use bar. Polaris acted correctly in downloading from the KRA.'
+    ])
+  ]);
+  L['ifsca-07'].push({
+    id: 'ifsca-07-t11', title: 'Open-book kit: Chapter 7',
+    key: 'A one-page finder for BATF, TechFin and ancillary services, TCSPs, foreign universities and KRAs.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Where to look', rows: [
+        ['Issue', 'Source'],
+        ['BATF registration; splitting bar; contract-transfer bar', 'BATF Regulations 2024, regs 4, 8, 9'],
+        ['BATF fit and proper; officers; annual certificate', 'Regs 7, 11, 14'],
+        ['Existing providers', 'Second Schedule, BATF Regulations'],
+        ['TechFin and ancillary services', 'TAS Regulations 2025, regs 4–10, 12, 18, 19'],
+        ['IBC/OEC subjects, eligibility, non-permissible activities, students', 'IBC/OEC Regulations 2022, regs 4, 5, 9, 13'],
+        ['KRA registration; net worth; officers; duties of regulated entities', 'KRA Regulations 2025, regs 3–7, 12, 25']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Existing BATF provider: willingness', 'Within 60 days of commencement'],
+        ['Continue in existing legal form', '3 years'],
+        ['Officers in IFSC (transition)', 'Within 6 months'],
+        ['BATF Principal / Compliance Officer experience', '5 / 3 years'],
+        ['Annual compliance certificate', 'Within 90 days of year end (CA, CS or CMA)'],
+        ['Existing TAS providers to register', '12 months (up to 24 in all)'],
+        ['FATF listing of promoter’s jurisdiction', 'Tell IFSCA within 10 business days'],
+        ['Foreign university ranking', 'QS top 500'],
+        ['IBC in-principle approval / extension', '180 days / up to 90 days'],
+        ['KRA net worth', 'USD 1 million'],
+        ['KRA Principal / Compliance Officer experience', '10 / 5 years'],
+        ['KYC upload to KRA', '3 working days']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Chapter 7 in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2026', 'BATF transition: 60-day window and transfer of group contracts', '5'],
+        ['June 2026', 'KYC upload delay and sharing KRA data with an associate', '5'],
+        ['June 2026', 'Classifying audit, review, compilation and book-keeping services', '5'],
+        ['June 2026 (Q 6)', 'Foreign university campus: subjects, fees, equivalence, visas, promotion', '15']
+      ] },
+      { type: 'tip', text: 'Group-entity rules recur across BATF, TAS and GIC: no splitting or reconstructing an Indian business, and no transfer of contracts from Indian group entities. Learn the “group” definition once (20% holding, common brand, network) and reuse it.' }
+    ]
+  });
+
+  /* ── Chapter 8 ── */
+  add('ifsca-08-t04', [
+    { type: 'table', label: 'Worked computation', title: 'Net worth for a Qualified Jeweller (June 2026)', rows: [
+      ['Item', '₹ crore', 'Treatment'],
+      ['Paid-up share capital', '8.00', 'Included'],
+      ['General reserves', '9.00', 'Included (out of profits)'],
+      ['Securities premium', '2.00', 'Included'],
+      ['Revaluation reserve', '—', 'Excluded (not out of profits)'],
+      ['Debit balance of profit and loss (accumulated losses)', '(1.50)', 'Deducted'],
+      ['Deferred expenditure not written off', '(0.50)', 'Deducted'],
+      ['Net worth', '17.00', 'Above ₹15 crore: eligible']
+    ] },
+    J26(5, 'Kurentis Jewels Pvt Ltd, a gold-jewellery exporter (ITC(HS) 7113), seeks to trade on IIBX. Its balance sheet shows share capital ₹8 crore, general reserves ₹9 crore, securities premium ₹2 crore, revaluation reserve ₹3 crore, accumulated losses ₹1.50 crore and deferred expenditure ₹0.50 crore. Compute net worth and assess eligibility.', [
+      'Eligibility: deals in ITC(HS) 7108, 7113, 7114 or 7118 goods; net worth at least ₹15 crore on latest audited statements, certified by a practising CS, CA or cost accountant; maintained at all times and reviewed half-yearly by IIBX.',
+      'Definition: paid-up capital + reserves out of profits + securities premium ± P&L balance, less accumulated losses, deferred and miscellaneous expenditure not written off; excludes revaluation, write-back of depreciation and amalgamation reserves.',
+      'Computation: 8 + 9 + 2 − 1.5 − 0.5 = ₹17 crore (revaluation reserve ignored) — eligible; the PCS may certify.'
+    ])
+  ]);
+  add('ifsca-08-t06', [
+    J26(5, 'Goldstream International DMCC, a Dubai supplier with nine years in bullion, net worth USD 8.2 million and six years’ DMCC membership, applied as a QS-LPTM on IIBX but gave no evidence of the interest-free security deposit. Assess eligibility.', [
+      'QS-LPTM conditions: 5 years supplying precious metals; net worth of USD 10 million on latest audited statements; 5 years’ cumulative and continuous membership of LBMA, COMEX, SGEI, DMCC, Borsa Istanbul or another specified body; minimum interest-free security deposit as IIBX specifies; further documents on request.',
+      'Onboarding: common application form to IIBX and IIDIL; SOPs; IIDIL due diligence for the BDR account with a linked vault manager; IFSCA KYC/AML rules apply.',
+      'Application: experience and membership met; net worth short (USD 8.2 million < 10 million) and no security deposit — not eligible yet.'
+    ])
+  ]);
+  add('ifsca-08-t11', [
+    J26(5, 'Aurex Bullion Exchange IFSC Ltd, independent of any MII, decided against a Chief Legal Officer on cost grounds and sent bye-law amendments to IFSCA without legal review; IFSCA questioned its legal governance. Is a director’s view that no CLO is required correct?', [
+      'Reg 33, IFSCA (Bullion Market) Regulations, 2025: a bullion exchange or clearing corporation that is not a subsidiary of an MII or a joint venture of MIIs must appoint a Chief Legal Officer.',
+      'CLO functions: manage legal risk; draft and vet bye-laws and amendments before submission to IFSCA; vet cross-border legal documents; other functions set by the board or IFSCA.',
+      'Conclusion: the view is wrong; Aurex must appoint a CLO.'
+    ])
+  ]);
+  L['ifsca-08'].push({
+    id: 'ifsca-08-t12', title: 'Open-book kit: Chapter 8',
+    key: 'A one-page finder for IIBX: qualified jewellers, suppliers, exchange ownership and officers.',
+    body: [
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Qualified jeweller HS codes', '7108, 7113, 7114, 7118'],
+        ['Qualified jeweller turnover test', '60% in each of last 3 years and current year, or 90% in last year and current year'],
+        ['Qualified jeweller net worth', '₹15 crore (SEZ units ₹5 crore, 35% turnover, ₹5 crore exports)'],
+        ['Net worth review by IIBX', 'Half-yearly'],
+        ['QS-LPTM', '5 years’ business; USD 10 million net worth; 5 years’ membership; security deposit'],
+        ['Bullion exchange net worth', 'USD 10 million; auditor’s certificate by 30 September'],
+        ['Ownership', 'Anchor ≥26% (exchange) or ≥51% (MII JV); others ≤25%'],
+        ['Compliance Officer report', 'Quarterly, within 45 days'],
+        ['Chief Risk Officer report', 'Half-yearly, within 90 days'],
+        ['Chief Legal Officer', 'Compulsory unless MII subsidiary or MII joint venture (reg 33)']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Chapter 8 in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2026', 'Chief Legal Officer of an independent bullion exchange', '5'],
+        ['June 2026', 'Net worth computation for a jeweller trading on IIBX', '5'],
+        ['June 2026 (Q 4A)', 'QS-LPTM eligibility (net worth, security deposit)', '5']
+      ] },
+      { type: 'tip', text: 'Eligibility tests in this chapter are cumulative: a supplier meeting experience and membership still fails on net worth or a missing security deposit. State each condition, then say which ones fail.' }
+    ]
+  });
+
+  /* ── Chapter 9 ── */
+  add('ifsca-09-t06', [
+    J26(5, 'NewPay IFSC Ltd asked IFSCA to refer it to the UK FCA under a FinTech Bridge; PaySphere (Singapore) was referred to IFSCA by MAS. Do the terms of the outbound and inbound referrals mirror each other?', [
+      'FinTech Bridge: a formal partnership between IFSCA and an overseas regulator giving access to each other’s ecosystems, knowledge sharing, cross-border testing and regulatory support.',
+      'Overseas Regulatory Referral Mechanism: IFSCA refers IFSC fintechs abroad or receives referrals from abroad.',
+      'Any applicant is governed strictly by the MoU or special arrangement between IFSCA and that regulator; each bridge has its own terms.',
+      'Conclusion: they do not mirror — NewPay follows the IFSCA–FCA arrangement, PaySphere the IFSCA–MAS one.'
+    ])
+  ]);
+  add('ifsca-09-t10', [
+    J26(5, 'Crestline IFSC Services Ltd, a subsidiary of a UK-regulated financial group, applied for a captive GIC unit serving its non-resident group entities, but its plan also offered data processing to an Indian associate that is not a group entity. Advise.', [
+      'GIC unit: set up in the IFSC by an entity of a financial institution group (directly or through a third party) under a permitted model — captive, build-operate-transfer, joint venture, hybrid or other.',
+      'Eligibility: group regulated in a FATF-compliant jurisdiction; support services for financial products; serves non-resident entities; SEZ approvals.',
+      'Application: serving a resident entity outside the group breaches the GIC scope; remove the domestic service from the business plan. (The 2025 Regulations allow Indian group entities up to 10% of revenue, but an associate outside the group definition is not covered.)'
+    ])
+  ]);
+  L['ifsca-09'].push({
+    id: 'ifsca-09-t11', title: 'Open-book kit: Chapter 9',
+    key: 'A one-page finder for fintech entities, sandboxes, incentives, PSPs and GICs.',
+    body: [
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Full FE authorisation', 'Revenue in at least 1 of last 3 years'],
+        ['Sandbox preliminary application examined', 'Within 30 days'],
+        ['In-principle approval / conditions', '60 days / 30 days'],
+        ['Testing period', '12 months + 6'],
+        ['Report after revocation', 'Within 30 days'],
+        ['Grants (₹ lakh)', 'Start-up 15; PoC 50; sandbox 30; green 75; accelerator 10; listing 15'],
+        ['Grant condition', 'No use in another jurisdiction for 3 years; refund with 8% simple interest'],
+        ['Grant disbursement', 'About 30 working days'],
+        ['PSP fresh application after refusal', '6 months'],
+        ['GIC: Indian group entities', 'Up to 10% of revenue']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Chapter 9 in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2026', 'FinTech Bridge and overseas referrals: separate MoU terms', '5'],
+        ['June 2026 (Q 4A)', 'GIC unit serving a domestic non-group associate', '5']
+      ] }
+    ]
+  });
+
+  /* ── Chapter 10 ── */
+  add('ifsca-10-t05', [
+    J26(5, 'Meridian Capital Markets IFSC Ltd, a CMI and trading member, had its FY 2024-25 compliance audit done by a practising advocate, filed the report with IFSCA on 15 October 2025, and did not file it with its exchange. Assess the lapses.', [
+      'Reg 25 (CMI Regulations; the guideline answer cites the 2021 Regulations): annual compliance audit by a member of ICAI, ICSI or ICMAI or a person authorised to audit abroad; report to IFSCA by 30 September; trading members, clearing members and DPs also file with their exchange, clearing corporation or depository.',
+      'Lapses: ineligible auditor (advocate); late filing (15 October); no copy to the exchange.'
+    ])
+  ]);
+  L['ifsca-10'].push({
+    id: 'ifsca-10-t13', title: 'Open-book kit: Chapter 10',
+    key: 'A one-page finder for capital market intermediaries: net worth, officers, obligations and category rules.',
+    body: [
+      { type: 'table', label: 'Numbers', title: 'Net worth by category', rows: [
+        ['Category', 'Net worth'],
+        ['Debenture trustee', 'USD 1.5 million'],
+        ['Custodian', 'USD 1 million'],
+        ['Credit rating agency', 'USD 200,000'],
+        ['Investment banker', 'USD 100,000'],
+        ['Distributor', 'USD 50,000'],
+        ['Investment adviser, research entity, ERDPP', 'USD 25,000'],
+        ['Several registrations', 'Highest single requirement, not the total']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Other figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Principal Officer / Compliance Officer experience', '3 / 2 years'],
+        ['Records', '8 years'],
+        ['Change of key officers; branch change in control', 'Intimate within 15 days'],
+        ['Compliance audit report', 'By 30 September (also to exchange, CC or depository if a member/DP)'],
+        ['Investment adviser contrary trade bar', '15 days (revised view to clients 24 hours before)'],
+        ['Underwriting limit', '20 × net worth'],
+        ['Research disclosure', 'Holding of 1% or more'],
+        ['Issuer reports to debenture trustee', '7 days of Board meeting or 45 days of quarter end']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Chapter 10 in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2026', 'Annual compliance audit: auditor, deadline, filing with exchange', '5']
+      ] }
+    ]
+  });
+})();
