@@ -8,8 +8,9 @@
    Applied through backdrop-filter: url(), which only Chromium supports; elsewhere the CSS blur stays. */
 (function () {
   const OK = window.CSS && CSS.supports('backdrop-filter', 'url(#x)');
-  const NAV = '.side, .tabbar, .mtop, .side-open, .pull-bubble, .fx-menu, #modal-body';
-  const SEL = NAV;   // Liquid Glass belongs to the navigation layer only (HIG)
+  const NAV = '#lg-window, .side, .tabbar, .mtop, .side-open, .pull-bubble, .fx-menu, #modal-body';
+  const PANES = '#lg-window, .side';   // big panes warp across their whole surface, like the sample's glass
+  const SEL = NAV;
   const STRENGTH = { glass: 1, frosted: .4 };
   let defs = null, cache = {}, lensed = new Set(), ro = null, queued = new Set(), raf = 0;
 
@@ -22,7 +23,7 @@
     return defs;
   }
   // signed distance to a rounded rectangle → push samples along the edge normal inside the bezel
-  function lensMap(W, H, R, bezel) {
+  function lensMap(W, H, R, bezel, warp) {
     const w = Math.max(2, Math.round(W / 2)), h = Math.max(2, Math.round(H / 2)), r0 = R / 2, bz = bezel / 2;
     const c = document.createElement('canvas'); c.width = w; c.height = h;
     const x = c.getContext('2d'), img = x.createImageData(w, h), d = img.data;
@@ -31,19 +32,22 @@
       const px = i + .5 - hw, py = j + .5 - hh, qx = Math.abs(px) - (hw - r), qy = Math.abs(py) - (hh - r);
       const sdf = Math.hypot(Math.max(qx, 0), Math.max(qy, 0)) + Math.min(Math.max(qx, qy), 0) - r, dist = -sdf;
       const k = (j * w + i) * 4; d[k + 2] = 128; d[k + 3] = 255;
-      if (dist >= bz) { d[k] = 128; d[k + 1] = 128; continue; }
+      // a slow, uneven ripple across the pane (cast glass is never perfectly flat)
+      const wx = warp ? warp * (Math.sin(i * .031 + 1.3) * Math.cos(j * .027 + .4) + .5 * Math.sin((i * .7 + j * .5) * .045 + 2.1)) : 0;
+      const wy = warp ? warp * (Math.cos(i * .029 + .7) * Math.sin(j * .033 + 1.9) + .5 * Math.cos((i * .4 - j * .8) * .041 + .3)) : 0;
+      if (dist >= bz) { d[k] = 128 + wx; d[k + 1] = 128 + wy; continue; }
       let nx = 0, ny = 0;
       if (qx > 0 && qy > 0) { const l = Math.hypot(qx, qy) || 1; nx = qx / l * Math.sign(px); ny = qy / l * Math.sign(py); }
       else if (qx > qy) nx = Math.sign(px); else ny = Math.sign(py);
       const t = Math.max(0, 1 - dist / bz), m = t * t * (3 - 2 * t);
-      d[k] = 128 - nx * m * 127; d[k + 1] = 128 - ny * m * 127;
+      d[k] = 128 - nx * m * 127 + wx * (1 - m); d[k + 1] = 128 - ny * m * 127 + wy * (1 - m);
     }
     x.putImageData(img, 0, 0); return c.toDataURL();
   }
-  function filterFor(w, h, r, scale, fringe) {
-    const key = [w, h, r, scale, fringe].join('_');
+  function filterFor(w, h, r, scale, fringe, warp) {
+    const key = [w, h, r, scale, fringe, warp].join('_');
     if (cache[key]) return cache[key];
-    const id = 'lgl' + Object.keys(cache).length, map = lensMap(w, h, r, Math.min(28, Math.min(w, h) / 3));
+    const id = 'lgl' + Object.keys(cache).length, map = lensMap(w, h, r, Math.min(warp ? 40 : 28, Math.min(w, h) / 3), warp);
     const disp = (s, ch, res) => `<feDisplacementMap in="SourceGraphic" in2="map" scale="${s}" xChannelSelector="R" yChannelSelector="G" result="d${res}"/>` +
       `<feColorMatrix in="d${res}" type="matrix" values="${ch}" result="${res}"/>`;
     const body = fringe
@@ -61,13 +65,20 @@
     if (!w || !h || w * h > 3e6) return clear(el);
     const cs = getComputedStyle(el), fx = cs.getPropertyValue('--lg-fx').trim();
     if (!fx) return clear(el);
-    const r = parseFloat(cs.borderTopLeftRadius) || 0, nav = el.matches(NAV);
-    const id = filterFor(w, h, Math.round(r), Math.round(60 * STRENGTH[mode]), mode === 'glass' && nav);
+    const r = parseFloat(cs.borderTopLeftRadius) || 0, pane = el.matches(PANES);
+    const id = filterFor(w, h, Math.round(r), Math.round((pane ? 70 : 56) * STRENGTH[mode]), mode === 'glass', pane ? 34 : 0);
     const v = mode === 'frosted' ? fx.replace(/(blur\([^)]*\))/, `$1 url(#${id})`) : `url(#${id}) ${fx}`;
     el.style.setProperty('backdrop-filter', v); el.style.setProperty('-webkit-backdrop-filter', v);
     if (!lensed.has(el)) { lensed.add(el); ro && ro.observe(el); }
   }
+  function windowPane() {   // the big glass window behind the content (css/glass.css shows it only in glass modes)
+    if (document.getElementById('lg-window')) return;
+    const d = document.createElement('div'); d.id = 'lg-window'; d.setAttribute('aria-hidden', 'true');
+    document.body.prepend(d);
+    ['t', 'b'].forEach(k => { const e = document.createElement('div'); e.className = 'lg-edge ' + k; e.setAttribute('aria-hidden', 'true'); document.body.appendChild(e); });
+  }
   function apply() {
+    windowPane();
     if (!OK) return;
     const mode = document.documentElement.dataset.glass;
     lensed.forEach(el => { if (!el.isConnected || !STRENGTH[mode]) clear(el); });
