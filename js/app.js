@@ -99,6 +99,9 @@
   // phone: six tabs, docked and solid like Ascension's (17 Dec 2026); Dashboard is "Stats" here
   const tabbar = () => NAV.slice(0, 6).map(([v, l]) => `<button data-go="${v}" ${view === v ? 'aria-current="page"' : ''}>${icon(v)}<span>${v === 'dashboard' ? 'Stats' : l}</span>${v === 'review' && reviewN() ? `<b class="count">${reviewN()}</b>` : ''}</button>`).join('');
 
+  // level and XP in the sidebar and phone top bar, refreshed when an achievement adds XP
+  App.refreshChrome = () => { $('#side').innerHTML = nav(); $('#mtop').innerHTML = mtop(); };
+
   function render() {
     $('#side').innerHTML = nav();
     $('#mtop').innerHTML = mtop();
@@ -125,6 +128,7 @@
     enhanceSelects();
     document.querySelectorAll('.seg').forEach(placeSeg);
     document.querySelectorAll('[data-count]').forEach(countUp);
+    App.checkAch && App.checkAch();   // achievements unlock after the screen has painted (js/achievements.js)
   }
 
   /* ---------- segmented controls: the indicator slides from where it was to the new choice, even across re-renders ---------- */
@@ -323,7 +327,7 @@
         <p class="so-msg small" id="wipeMsg" aria-live="polite"></p>
       </section>
       <section class="card"><h2>Still to come</h2>
-        <ul class="later"><li>${icon('achievements')}XP table and the full achievement set<span class="pill2 mk">Needs your answers</span></li>
+        <ul class="later"><li>${icon('achievements')}Daily XP: full days, Performance Days, chapters and topics (only achievements give XP now)<span class="pill2 mk">Needs your answers</span></li>
           <li>${icon('settings')}Freeze after lost hearts, unlocked with the master password<span class="pill2 skip">Planned</span></li>
           <li>${icon('review')}GitHub sync across devices<span class="pill2 skip">Planned</span></li>
           <li>${icon('practice')}Past-paper (PYQ) practice<span class="pill2 skip">Waits for the papers</span></li></ul>

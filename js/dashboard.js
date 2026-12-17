@@ -122,9 +122,9 @@
   }
 
   function ach() {
-    const all = window.Ach ? Ach.evaluate() : [], got = all.filter(a => a.done).length;
+    const all = window.Ach ? Ach.evaluate() : [], got = all.filter(a => a.when).length;
     return `<section class="card db-ach"><h2>Achievements</h2>
-      <p>${all.length ? `${got} of ${all.length} unlocked. ` : 'The achievement set is still to be decided. '}Level ${R.level()}, ${fmt(S.xp)} XP.</p>
+      <p>${got} of ${all.length} unlocked. Level ${R.level()}, ${fmt(S.xp)} XP.</p>
       <button class="btn small ghost" data-go="achievements">Open achievements</button></section>`;
   }
 

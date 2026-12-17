@@ -313,10 +313,6 @@ button.qcard:active { transform: scale(.99); }
 .tod b { font-size: 19px; font-weight: 600; letter-spacing: -.015em; }
 .tod .tod-key { color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .tod .btn { margin-top: 6px; }
-.nearest { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; align-items: center; }
-.nearest .icon { width: 56px; height: 56px; border-radius: 14px; background: var(--badge-bg); display: grid; place-items: center; }
-.nearest .icon svg { width: 36px; height: 36px; }
-.nearest b { display: block; font-size: 17px; font-weight: 600; margin: 2px 0; }
 
 /* sessions */
 .sessions { list-style: none; }
@@ -1118,3 +1114,14 @@ html[data-motion=off] .topic.panel.opening, html[data-motion=off] .topic.panel.o
   .quick .qcard > .qc-ic { grid-column: 1; grid-row: 1 / span 4; margin: 0; }
   .quick .qcard .qc-go, .quick .qcard .qc-acts { padding-top: 8px; }
 }
+
+/* achievements: the unlock pop-up (a badge card in #toasts, after Ascension) and the level bar (17 Dec 2026) */
+#toasts .adv-toast { width: 340px; background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--sh-3); }
+#toasts .adv-toast.tier-legendary { border: 2px solid transparent; background: linear-gradient(var(--card), var(--card)) padding-box, linear-gradient(135deg, var(--legend-1), var(--legend-2) 45%, var(--legend-3)) border-box; }
+#toasts .adv-toast .adv-xp { margin: 0 0 2px; }
+@media (max-width: 760px) { #toasts .adv-toast { width: auto; } }
+.ach-sum h2 { margin-bottom: 10px; }
+.ach-lv { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.ach-lv .advbar { flex: 1; max-width: 320px; margin: 0; }
+.ach-lv small { font-size: 13px; color: var(--muted); white-space: nowrap; }
+@media (max-width: 760px) { .ach-sum > div:last-child { text-align: center; } .ach-lv { justify-content: center; } }
