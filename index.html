@@ -13,17 +13,9 @@
 <link rel="stylesheet" href="css/timers.css">
 <link rel="stylesheet" href="css/perf-theme.css">
 <link rel="stylesheet" href="css/glass.css">
-<script>(function(){var d=document.documentElement;setTimeout(function(){d.classList.remove('m-enter')},1400);try{var s=JSON.parse(localStorage.getItem('sd.state')||'{}').settings||{},t=s.theme;d.dataset.theme=t&&t!=='auto'?t:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.dataset.size=s.size||'m';if(s.motion==='off')d.dataset.motion='off';if(s.side==='off')d.classList.add('side-off');if(['glass','frosted','blur'].indexOf(s.glass)>-1)d.dataset.glass=s.glass}catch(e){}})()</script>
+<script>(function(){var d=document.documentElement;setTimeout(function(){d.classList.remove('m-enter')},1400);try{var s=JSON.parse(localStorage.getItem('sd.state')||'{}').settings||{},t=s.theme;d.dataset.theme=t&&t!=='auto'?t:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.dataset.size=s.size||'m';if(s.motion==='off')d.dataset.motion='off';if(s.side==='off')d.classList.add('side-off');if(['glass','frosted','blur'].indexOf(s.glass)>-1)d.dataset.glass=s.glass;var bg=s.study&&s.study.glassBg;if(bg){d.classList.add('lg-pic');d.style.setProperty('--lg-pic','url("'+bg+'")')}}catch(e){}})()</script>
 </head>
 <body>
-<svg class="lg-defs" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
-  <!-- Liquid Glass refraction: a soft displacement of what is behind a control (Chromium applies it via backdrop-filter: url()) -->
-  <filter id="lg-refract" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="2" seed="11" result="n"/>
-    <feGaussianBlur in="n" stdDeviation="3" result="nb"/>
-    <feDisplacementMap in="SourceGraphic" in2="nb" scale="34" xChannelSelector="R" yChannelSelector="G"/>
-  </filter>
-</svg>
   <aside id="side" class="side" aria-label="Main"></aside>
 
   <main class="main">
@@ -62,6 +54,7 @@
   <script src="js/practice.js"></script>
   <script src="js/achievements.js"></script>
   <script src="js/dashboard.js"></script>
+  <script src="js/glass.js"></script>
   <script>App.boot();</script>
 </body>
 </html>
