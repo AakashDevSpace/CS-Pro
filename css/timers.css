@@ -1,0 +1,99 @@
+/* ===== Timers: the horizon (Akash, 17 Dec 2026) =====
+   Today's quick timer and Study's timer are the focal points. Both wear the same gradient, after Akash's
+   space-blue reference: deep space at the top, a blue horizon that glows near the bottom, a few stars.
+   On a Performance Day the same horizon turns to his purple palette (#190B2E → #4A1D78 → #8B4AE3 → #C2A4F4 → #F0E8FF).
+   Slow motion only: the horizon breathes, the stars drift. The same in every Liquid Glass mode. */
+
+.qcard.card.primary, :root .st-card.st-timer {
+  --hz0: #00020a; --hz1: #020a2c; --hz2: #052070; --hz3: #0b4cc0; --hz4: #3f8ef2; --hz5: #cfe6ff;
+  --hz-glow: rgba(175, 214, 255, .7); --hz-ink: #f4f8ff; --hz-muted: rgba(222, 234, 255, .72); --hz-faint: rgba(222, 234, 255, .5);
+  --hz-hi: #8cc4ff; --hz-btn-ink: #0a3fa6;
+  --feature-ink: var(--hz-ink); --feature-muted: var(--hz-muted); --ring: var(--hz-hi);
+  position: relative; overflow: hidden; isolation: isolate; color: var(--hz-ink); border: 0;
+  background:
+    radial-gradient(1px 1px at 12% 18%, rgba(255, 255, 255, .9), transparent 60%),
+    radial-gradient(1px 1px at 36% 9%, rgba(255, 255, 255, .7), transparent 60%),
+    radial-gradient(1.2px 1.2px at 61% 24%, rgba(255, 255, 255, .85), transparent 60%),
+    radial-gradient(1px 1px at 83% 12%, rgba(255, 255, 255, .6), transparent 60%),
+    radial-gradient(1px 1px at 72% 40%, rgba(255, 255, 255, .45), transparent 60%),
+    radial-gradient(1px 1px at 24% 44%, rgba(255, 255, 255, .5), transparent 60%),
+    radial-gradient(1px 1px at 92% 31%, rgba(255, 255, 255, .55), transparent 60%),
+    linear-gradient(180deg, var(--hz0) 0%, var(--hz1) 24%, var(--hz2) 48%, var(--hz3) 70%, color-mix(in srgb, var(--hz3) 35%, var(--hz4)) 100%);
+  background-size: 260px 220px, 260px 220px, 260px 220px, 260px 220px, 260px 220px, 260px 220px, 260px 220px, 100% 100%;
+  box-shadow: 0 2px 6px rgba(2, 10, 40, .16), 0 24px 48px -22px color-mix(in srgb, var(--hz3) 70%, transparent);
+  animation: hz-stars 90s linear infinite;
+}
+/* the horizon glow, breathing */
+.qcard.card.primary::before, :root .st-card.st-timer::before {
+  content: ""; position: absolute; z-index: -1; left: -25%; right: -25%; bottom: -26%; height: 82%; top: auto; width: auto; pointer-events: none;
+  background: radial-gradient(52% 40% at 50% 66%, var(--hz-glow), color-mix(in srgb, var(--hz4) 60%, transparent) 42%, transparent 76%);
+  filter: blur(6px); transform-origin: 50% 70%; animation: hz-breathe 9s ease-in-out infinite;
+}
+/* a specular rim that catches the light at the top edge */
+.qcard.card.primary::after, :root .st-card.st-timer::after {
+  content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(170deg, rgba(255, 255, 255, .42), rgba(255, 255, 255, .06) 28%, rgba(255, 255, 255, 0) 55%, color-mix(in srgb, var(--hz5) 45%, transparent) 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+}
+@keyframes hz-breathe { 0%, 100% { opacity: .78; transform: scale(1, 1) translateX(0); } 50% { opacity: 1; transform: scale(1.12, 1.06) translateX(3%); } }
+@keyframes hz-stars { to { background-position: 260px 0, 260px 0, 260px 0, 260px 0, 260px 0, 260px 0, 260px 0, 0 0; } }
+
+/* Performance Day: the same horizon in the purple palette */
+.qcard.card.primary.perf, :root .st-card.st-timer.perf {
+  --hz0: #07030f; --hz1: #190B2E; --hz2: #33124f; --hz3: #4A1D78; --hz4: #8B4AE3; --hz5: #F0E8FF;
+  --hz-glow: rgba(214, 192, 250, .7); --hz-muted: rgba(240, 232, 255, .72); --hz-faint: rgba(240, 232, 255, .5); --hz-hi: #C2A4F4; --hz-btn-ink: #4A1D78;
+}
+
+/* ---- contents: white on the horizon ---- */
+.qcard.card.primary > *, :root .st-card.st-timer > * { position: relative; z-index: 1; }
+.qcard.card.primary b, .qcard.card.primary .qc-clock { color: var(--hz-ink); text-shadow: 0 1px 12px rgba(0, 10, 40, .35); }
+.qcard.card.primary :is(.qc-go, .qc-later, .muted), :root .st-card.st-timer :is(.st-ticks, .st-goaltx, .st-later) { text-shadow: 0 1px 8px color-mix(in srgb, var(--hz0) 55%, transparent); }
+.qcard.card.primary .muted, .qcard.card.primary > span:not([class]) { color: var(--hz-muted); }
+.qcard.card.primary .qc-ic { background: rgba(255, 255, 255, .14); color: #fff; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), inset 0 0 0 1px rgba(255, 255, 255, .12); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.qcard.card.primary .qc-go { color: #fff; }
+.qcard.card.primary .qc-go .ic { color: var(--hz-hi); }
+.qcard.card.primary .qc-later { color: var(--hz-muted); }
+.qcard.card.primary .qc-later:hover, .qcard.card.primary .qc-go:hover { color: var(--hz-hi); }
+.qcard.card.primary .perf-tag { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3); }
+
+:root .st-card.st-timer .st-eyebrow { color: var(--hz-faint); }
+:root .st-card.st-timer .st-clock { color: var(--hz-ink); font-weight: 400; letter-spacing: -.05em;
+  background: linear-gradient(180deg, #fff 30%, color-mix(in srgb, var(--hz5) 80%, var(--hz4))); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 18px color-mix(in srgb, var(--hz4) 55%, transparent)); }
+:root .st-card.st-timer .st-clock.met { -webkit-text-fill-color: #b8f5c8; background: none; filter: drop-shadow(0 2px 14px rgba(48, 209, 88, .35)); }
+:root .st-card.st-timer .st-clock-sub { color: var(--hz-muted); }
+:root .st-card.st-timer .tag { background: rgba(255, 255, 255, .14); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .14); }
+:root .st-card.st-timer .st-pick label span { color: var(--hz-faint); }
+:root .st-card.st-timer .st-pick :is(select, .fx-sel) { background: rgba(255, 255, 255, .09); color: #fff; border-color: rgba(255, 255, 255, .16);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4); backdrop-filter: blur(10px) saturate(1.4); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14); }
+:root .st-card.st-timer .st-pick :is(select:focus, .fx-sel:focus-visible, .fx-sel.open) { border-color: var(--hz-hi); box-shadow: 0 0 0 4px color-mix(in srgb, var(--hz-hi) 30%, transparent); }
+:root .st-card.st-timer .st-now-ch { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .16); }
+:root .st-card.st-timer .st-now-ch span:not(.st-mono) { color: var(--hz-muted); }
+/* the start button: a bright capsule, the one thing to press */
+:root .st-card.st-timer .st-btn:not(.stop) { background: linear-gradient(180deg, #fff, color-mix(in srgb, var(--hz5) 70%, #fff)); color: var(--hz-btn-ink); font-weight: 600;
+  box-shadow: 0 10px 28px -10px color-mix(in srgb, var(--hz4) 90%, transparent), inset 0 -1px 0 rgba(0, 0, 0, .08); }
+:root .st-card.st-timer .st-btn:not(.stop) .ic { color: var(--hz-btn-ink); }
+:root .st-card.st-timer .st-btn.stop { background: rgba(255, 255, 255, .14); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .2); }
+:root .st-card.st-timer .st-later { color: var(--hz-hi); }
+:root .st-card.st-timer .st-strip { border-top-color: rgba(255, 255, 255, .12); }
+:root .st-card.st-timer :is(.st-track, .st-goalbar) { background: rgba(255, 255, 255, .12); }
+:root .st-card.st-timer .st-track i { background: var(--hz-hi); opacity: .95; }
+:root .st-card.st-timer .st-track i.live { background: #ff6b6b; }
+:root .st-card.st-timer .st-goalbar i { background: linear-gradient(90deg, var(--hz4), var(--hz5)); background-size: 200% 100%; animation: perfflow 8s linear infinite; }
+:root .st-card.st-timer :is(.st-ticks, .st-goaltx) { color: var(--hz-faint); }
+:root .st-card.st-timer .st-goaltx b { color: #fff; }
+:root .st-card.st-timer.is-running .st-clock { animation: hz-tick 2s ease-in-out infinite; }
+@keyframes hz-tick { 50% { filter: drop-shadow(0 2px 26px color-mix(in srgb, var(--hz4) 80%, transparent)); } }
+
+html[data-motion=off] :is(.qcard.card.primary, .st-card.st-timer, .qcard.card.primary::before, .st-card.st-timer::before, .st-timer .st-goalbar i, .st-timer .st-clock) { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { :is(.qcard.card.primary, .st-card.st-timer, .qcard.card.primary::before, .st-card.st-timer::before) { animation: none !important; } }
+
+/* Study's timer is tall: the horizon sits behind the clock and the button, and the day strip below returns to deep blue */
+:root .st-card.st-timer { background-image:
+    radial-gradient(1px 1px at 12% 18%, rgba(255, 255, 255, .9), transparent 60%), radial-gradient(1px 1px at 36% 9%, rgba(255, 255, 255, .7), transparent 60%),
+    radial-gradient(1.2px 1.2px at 61% 24%, rgba(255, 255, 255, .85), transparent 60%), radial-gradient(1px 1px at 83% 12%, rgba(255, 255, 255, .6), transparent 60%),
+    radial-gradient(1px 1px at 72% 40%, rgba(255, 255, 255, .45), transparent 60%), radial-gradient(1px 1px at 24% 44%, rgba(255, 255, 255, .5), transparent 60%),
+    radial-gradient(1px 1px at 92% 31%, rgba(255, 255, 255, .55), transparent 60%),
+    linear-gradient(180deg, var(--hz0) 0%, var(--hz1) 20%, var(--hz2) 40%, var(--hz3) 58%, color-mix(in srgb, var(--hz3) 45%, var(--hz4)) 68%, var(--hz2) 86%, var(--hz1) 100%); }
+:root .st-card.st-timer::before { bottom: 14%; height: 62%; }
+:root .st-card.st-timer :is(.st-ticks, .st-goaltx) { color: var(--hz-muted); }

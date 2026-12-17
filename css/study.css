@@ -134,7 +134,6 @@ html:not([data-motion=off]) .st-star.bright .tw { animation: st-twinkle 2.8s eas
 .st-focus { display: grid; grid-template-columns: minmax(300px, 4fr) minmax(0, 8fr); gap: 20px; align-items: stretch; }
 .st-timer { display: flex; flex-direction: column; gap: 6px; position: relative; overflow: hidden;
   background: radial-gradient(120% 80% at 0% 0%, color-mix(in srgb, var(--accent) 9%, var(--card)), var(--card) 60%); }
-.st-timer.is-running { background: radial-gradient(120% 80% at 0% 0%, color-mix(in srgb, var(--accent) 18%, var(--card)), var(--card) 65%); }
 .st-trow { display: flex; justify-content: space-between; align-items: center; }
 .st-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--bad-fill); display: inline-block; }
 .st-clock { margin-top: 18px; font-size: 64px; font-weight: 500; letter-spacing: -.045em; line-height: 1; font-variant-numeric: tabular-nums; color: var(--ink); }
@@ -507,15 +506,11 @@ html[data-motion=off] .st-star-sheen { display: none; }
 [data-theme="dark"] .st-star::before { background: radial-gradient(circle, rgba(255, 206, 92, calc(.2 + var(--q) * .3)) 0%, transparent 66%); }
 
 /* ===== Performance Day on Study (17 Dec 2026) ===== */
-.st-timer.perf { border-color: transparent; background: radial-gradient(130% 85% at 0% 0%, color-mix(in srgb, #8b5cf6 17%, var(--card)), color-mix(in srgb, #c4b5fd 5%, var(--card)) 45%, var(--card) 70%); box-shadow: var(--sh-1), 0 18px 40px -20px var(--perf-glow); }
-.st-timer.perf .st-clock:not(.met) { background: var(--perf-grad); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: perfflow 10s linear infinite; }
-.st-timer.perf .st-btn:not(.stop) { background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 9s linear infinite; box-shadow: 0 10px 24px -10px var(--perf-glow); }
-.st-timer.perf .st-goalbar i { background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 9s linear infinite; }
 .st-eyebrow .perf-tag { letter-spacing: .04em; text-transform: none; font-size: 12px; }
 /* calendar: marked Performance Days get a soft violet wash and a flowing 10h pill; reached ones a gradient day number */
 .wk-perf { width: auto; height: auto; display: inline-flex; padding: 4px 7px; border-radius: 980px; background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 9s linear infinite; box-shadow: 0 3px 10px -4px var(--perf-glow); }
 .wk-perf b { font: 700 10px/1 var(--font); color: #fff; letter-spacing: .02em; white-space: nowrap; }
-:is(.wk-col, .mo-cell).perf { background: linear-gradient(180deg, color-mix(in srgb, #8b5cf6 9%, transparent), transparent 70%); }
+:is(.wk-col, .mo-cell).perf { background: linear-gradient(180deg, color-mix(in srgb, #8B4AE3 9%, transparent), transparent 70%); }
 :is(.wk-col, .mo-cell).perf.hit:not(.is-today) .wk-dn { background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 9s linear infinite; color: #fff; font-weight: 600; box-shadow: 0 4px 12px -4px var(--perf-glow); }
 .mo-cell .wk-perf { padding: 3px 6px; } .mo-cell .wk-perf b { font-size: 9.5px; }
 html[data-motion=off] :is(.wk-perf, .st-timer.perf .st-clock, .st-timer.perf .st-btn, .st-timer.perf .st-goalbar i, .wk-dn) { animation: none; }
@@ -531,8 +526,8 @@ html[data-motion=off] :is(.wk-perf, .st-timer.perf .st-clock, .st-timer.perf .st
 .pf-days i { position: relative; width: 9px; height: 100%; border-radius: 4px; background: var(--fill); overflow: hidden; display: block; }
 .pf-days i b { position: absolute; left: 0; right: 0; bottom: 0; background: var(--accent); border-radius: inherit; transition: height .6s var(--ease); }
 .pf-days i.ok b { background: var(--ok-fill); }
-.pf-days i.sun { background: color-mix(in srgb, #8b5cf6 16%, var(--fill)); }
-.pf-days i.sun b { background: var(--perf-solid, #8b5cf6); }
+.pf-days i.sun { background: color-mix(in srgb, #8B4AE3 16%, var(--fill)); }
+.pf-days i.sun b { background: var(--perf-solid, #8B4AE3); }
 .pf-days i.f { opacity: .45; }
 .pf-days i.now { box-shadow: 0 0 0 1.5px var(--card), 0 0 0 3px color-mix(in srgb, var(--accent) 55%, transparent); }
 .ss.pf tr.up td { color: var(--tertiary); }

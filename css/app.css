@@ -1134,23 +1134,13 @@ html[data-motion=off] .fx-menu { animation: none; }
 @media (max-width: 760px) { .jump-foot { display: none; } .startover .pw { width: 100%; } .startover .btn.danger { width: 100%; } }
 
 /* ===== Performance Day: an amethyst gradient with a slow pearl sheen (17 Dec 2026, refined the same day) ===== */
-:root { --perf-grad: linear-gradient(110deg, #4c1d95 0%, #6d28d9 26%, #8b5cf6 44%, #d8ccff 51%, #8b5cf6 58%, #6d28d9 76%, #4c1d95 100%);
-  --perf-solid: linear-gradient(135deg, #5b21b6, #7c3aed 55%, #a78bfa); --perf-glow: rgba(109, 40, 217, .34); --perf-ink: #6d28d9; }
-:root[data-theme="dark"] { --perf-ink: #c4b5fd; }
+:root { --perf-grad: linear-gradient(110deg, #190B2E 0%, #4A1D78 20%, #8B4AE3 40%, #C2A4F4 50%, #8B4AE3 60%, #4A1D78 80%, #190B2E 100%);
+  --perf-solid: linear-gradient(135deg, #4A1D78, #8B4AE3 55%, #C2A4F4); --perf-glow: rgba(139, 74, 227, .38); --perf-ink: #7638d0;
+  --p1: #190B2E; --p2: #4A1D78; --p3: #8B4AE3; --p4: #C2A4F4; --p5: #F0E8FF; }
+:root[data-theme="dark"] { --perf-ink: #C2A4F4; }
 @keyframes perfflow { from { background-position: 0% 50%; } to { background-position: 200% 50%; } }
 .perf-tag { background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 9s linear infinite; letter-spacing: .01em;
   box-shadow: 0 6px 16px -8px var(--perf-glow), inset 0 1px 0 rgba(255, 255, 255, .3), inset 0 0 0 1px rgba(255, 255, 255, .08); text-shadow: 0 1px 1px rgba(30, 0, 70, .3); }
-/* Today's quick timer on a Performance Day: a deep amethyst card, a hairline that catches the light, a slow aurora */
-.qcard.primary.perf { --feature-ink: #f5f3ff; --feature-muted: rgba(237, 233, 254, .66); --ring: #c4b5fd;
-  background: radial-gradient(120% 90% at 100% 0%, rgba(167, 139, 250, .26), transparent 55%), radial-gradient(90% 80% at 0% 100%, rgba(91, 33, 182, .5), transparent 62%), linear-gradient(160deg, #170d2b, #22113f 55%, #2d1560);
-  box-shadow: 0 2px 6px rgba(30, 10, 70, .18), 0 22px 44px -20px rgba(76, 29, 149, .55); }
-.qcard.primary.perf::before { inset: -30% -20% auto auto; width: 75%; height: 130%; background: radial-gradient(closest-side, rgba(196, 181, 253, .22), transparent); animation: perfaurora 14s ease-in-out infinite; }
-@keyframes perfaurora { 0%, 100% { transform: translate(0, 0) scale(1); opacity: .9; } 50% { transform: translate(-22%, 14%) scale(1.18); opacity: .55; } }
-.qcard.primary.perf::after, .st-timer.perf::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none; z-index: 2;
-  background: linear-gradient(120deg, rgba(216, 204, 255, .75), rgba(139, 92, 246, .18) 30%, rgba(139, 92, 246, .12) 60%, rgba(216, 204, 255, .6) 85%, rgba(139, 92, 246, .2)); background-size: 220% 100%; animation: perfflow 12s linear infinite;
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
-.qcard.primary.perf .qc-ic.blue { background: var(--perf-solid); box-shadow: 0 8px 20px -8px rgba(139, 92, 246, .8), inset 0 1px 0 rgba(255, 255, 255, .28); }
-.qcard.primary.perf .qc-go .ic { color: #c4b5fd; }
 html[data-motion=off] :is(.perf-tag, .qcard.primary.perf::after, .st-timer.perf::after, .qcard.primary.perf::before) { animation: none; }
 
 /* Dashboard: Performance Days (marked or default Sundays) wear the gradient */
@@ -1158,7 +1148,7 @@ html[data-motion=off] :is(.perf-tag, .qcard.primary.perf::after, .st-timer.perf:
 .bub.perf.filled { background: var(--perf-solid) border-box; }
 .bub.perf.half { background: linear-gradient(var(--card) 50%, transparent 50%) padding-box, var(--perf-solid) border-box; }
 .bub.perf.future, .bub.perf.before { opacity: .75; }
-.bub.perf.is-today { box-shadow: 0 0 0 2px var(--card), 0 0 0 4px #8b5cf6; }
+.bub.perf.is-today { box-shadow: 0 0 0 2px var(--card), 0 0 0 4px #8B4AE3; }
 .db-day.perf small { color: var(--perf-ink); font-weight: 600; }
 .db-day.sun small { color: var(--tertiary); font-weight: 400; }
 .db-day.perf.today small, .db-day.today small { color: var(--ink); font-weight: 700; }

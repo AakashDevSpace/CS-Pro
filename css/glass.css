@@ -1,0 +1,172 @@
+/* ===== Liquid Glass (Akash, 17 Dec 2026) =====
+   html[data-glass="glass" | "frosted" | "blur"], set by applyTheme from S.settings.glass (Settings → Comfort).
+   Following Apple's "Adopting Liquid Glass":
+   · glass is the floating layer for navigation and controls (sidebar, top bar, tab bar, toggles, menus, sheets);
+     content sits on quieter "content material" below it, so text stays legible;
+   · no glass stacked on glass: inner parts of a card get a tint, never a second backdrop;
+   · rounded, concentric shapes; colour used sparingly (the gradient lives in the background and the timers);
+   · honours Reduce Transparency, Increase Contrast and Reduce Motion.
+   The background gradient and the timers (css/timers.css) are identical in all three modes. */
+
+/* ---------- the background: one gradient for every mode ---------- */
+html[data-glass] {
+  --wall: radial-gradient(120% 60% at 50% 112%, #d6ebff 0%, #8cc2ff 18%, #2f7ae6 38%, transparent 62%),
+          linear-gradient(180deg, #eef5ff 0%, #e2eeff 40%, #c4dcff 72%, #7cb4fb 100%);
+  --wall-base: #e8f1ff;
+}
+html[data-glass][data-theme="dark"] {
+  --wall: radial-gradient(120% 55% at 50% 115%, rgba(190, 225, 255, .85) 0%, #3f8ef2 16%, #0b4cc0 32%, transparent 60%),
+          linear-gradient(180deg, #000208 0%, #01061a 38%, #031447 66%, #072a86 88%, #0b45b2 100%);
+  --wall-base: #01061a;
+}
+html[data-glass].perf-day {
+  --wall: radial-gradient(70% 55% at -5% 72%, #F0E8FF 0%, #C2A4F4 16%, #8B4AE3 36%, transparent 66%),
+          radial-gradient(60% 50% at 105% 110%, rgba(139, 74, 227, .55), transparent 70%),
+          linear-gradient(160deg, #F0E8FF 0%, #e6dafb 45%, #d3bdf6 100%);
+  --wall-base: #F0E8FF;
+}
+html[data-glass].perf-day[data-theme="dark"] {
+  --wall: radial-gradient(70% 55% at -5% 72%, rgba(240, 232, 255, .8) 0%, #C2A4F4 12%, #8B4AE3 30%, transparent 62%),
+          radial-gradient(60% 50% at 105% 110%, rgba(139, 74, 227, .5), transparent 70%),
+          linear-gradient(160deg, #190B2E 0%, #23103f 40%, #4A1D78 100%);
+  --wall-base: #190B2E;
+}
+html[data-glass] body { background-color: var(--wall-base); background-image: var(--wall); background-attachment: fixed; background-repeat: no-repeat; background-size: 100% 100%; }
+/* faint stars and a slow drift of light over the background (replaces the Performance Day aurora) */
+html[data-glass][data-glass] body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; transform: none;
+  background:
+    radial-gradient(1px 1px at 10% 14%, rgba(255, 255, 255, .7), transparent 60%), radial-gradient(1px 1px at 47% 8%, rgba(255, 255, 255, .55), transparent 60%),
+    radial-gradient(1px 1px at 78% 20%, rgba(255, 255, 255, .6), transparent 60%), radial-gradient(1px 1px at 30% 33%, rgba(255, 255, 255, .4), transparent 60%),
+    radial-gradient(1px 1px at 88% 41%, rgba(255, 255, 255, .45), transparent 60%), radial-gradient(1px 1px at 63% 47%, rgba(255, 255, 255, .35), transparent 60%);
+  background-size: 420px 360px; opacity: 0; animation: lg-drift 120s linear infinite;
+}
+html[data-glass][data-glass][data-theme="dark"] body::before { opacity: 1; }
+@keyframes lg-drift { to { background-position: 420px 60px; } }
+
+/* ---------- the materials ----------
+   n = navigation and controls (the glass layer), c = content (cards), shared edge and specular highlight */
+html[data-glass="glass"] {
+  --lg-n-bg: rgba(255, 255, 255, .26); --lg-n-fx: blur(3px) saturate(1.9) brightness(1.06);
+  --lg-n-fx-refract: url(#lg-refract) blur(2px) saturate(1.9) brightness(1.06);
+  --lg-c-bg: rgba(255, 255, 255, .58); --lg-c-fx: blur(22px) saturate(1.8);
+  --lg-edge: linear-gradient(140deg, rgba(255, 255, 255, .95), rgba(255, 255, 255, .25) 30%, rgba(255, 255, 255, .08) 60%, rgba(255, 255, 255, .7));
+  --lg-spec: inset 0 1px 0 rgba(255, 255, 255, .9), inset 0 -1px 0 rgba(255, 255, 255, .25), inset 1px 0 0 rgba(255, 255, 255, .35);
+  --lg-sh: 0 1px 2px rgba(10, 30, 80, .06), 0 14px 34px -16px rgba(10, 30, 80, .28);
+  --lg-grain: none;
+}
+html[data-glass="glass"][data-theme="dark"] {
+  --lg-n-bg: rgba(255, 255, 255, .07); --lg-c-bg: rgba(8, 14, 36, .46);
+  --lg-edge: linear-gradient(140deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, .1) 30%, rgba(255, 255, 255, .03) 60%, rgba(255, 255, 255, .32));
+  --lg-spec: inset 0 1px 0 rgba(255, 255, 255, .28), inset 0 -1px 0 rgba(255, 255, 255, .06), inset 1px 0 0 rgba(255, 255, 255, .1);
+  --lg-sh: 0 18px 40px -18px rgba(0, 0, 0, .7);
+}
+html[data-glass="frosted"] {
+  --lg-n-bg: rgba(255, 255, 255, .66); --lg-n-fx: blur(26px) saturate(1.35); --lg-n-fx-refract: var(--lg-n-fx);
+  --lg-c-bg: rgba(255, 255, 255, .74); --lg-c-fx: blur(30px) saturate(1.3);
+  --lg-edge: linear-gradient(180deg, rgba(255, 255, 255, .8), rgba(255, 255, 255, .4));
+  --lg-spec: inset 0 1px 0 rgba(255, 255, 255, .7), inset 0 0 24px rgba(255, 255, 255, .25);
+  --lg-sh: 0 1px 2px rgba(10, 30, 80, .05), 0 12px 30px -18px rgba(10, 30, 80, .22);
+  --lg-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+html[data-glass="frosted"][data-theme="dark"] {
+  --lg-n-bg: rgba(40, 46, 66, .62); --lg-c-bg: rgba(30, 36, 56, .7);
+  --lg-edge: linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .05));
+  --lg-spec: inset 0 1px 0 rgba(255, 255, 255, .1), inset 0 0 30px rgba(255, 255, 255, .03);
+  --lg-sh: 0 16px 36px -18px rgba(0, 0, 0, .65);
+}
+html[data-glass="blur"] {
+  --lg-n-bg: rgba(255, 255, 255, .42); --lg-n-fx: blur(48px) saturate(1.15); --lg-n-fx-refract: var(--lg-n-fx);
+  --lg-c-bg: rgba(255, 255, 255, .56); --lg-c-fx: blur(56px) saturate(1.1);
+  --lg-edge: linear-gradient(rgba(255, 255, 255, .35), rgba(255, 255, 255, .35));
+  --lg-spec: inset 0 0 0 0 transparent;
+  --lg-sh: 0 2px 6px rgba(10, 30, 80, .06), 0 26px 56px -24px rgba(10, 30, 80, .38);
+  --lg-grain: none;
+}
+html[data-glass="blur"][data-theme="dark"] {
+  --lg-n-bg: rgba(14, 18, 34, .42); --lg-c-bg: rgba(14, 18, 34, .52);
+  --lg-edge: linear-gradient(rgba(255, 255, 255, .07), rgba(255, 255, 255, .07));
+  --lg-sh: 0 30px 60px -26px rgba(0, 0, 0, .85);
+}
+/* Performance Day tints the glass a little toward the purple */
+html[data-glass].perf-day { --lg-tint: rgba(139, 74, 227, .07); }
+html[data-glass]:not(.perf-day) { --lg-tint: transparent; }
+
+/* solid stand-ins for inner parts (inputs, sticky table heads) so nothing stacks a second backdrop */
+html[data-glass] { --card: #f4f8ff; --card-2: #e8f0fd; --side: transparent; --material: transparent; --glass: var(--lg-n-bg); --glass-line: rgba(255, 255, 255, .5); }
+html[data-glass][data-theme="dark"] { --card: #0f1730; --card-2: #18223f; --glass-line: rgba(255, 255, 255, .14); }
+html[data-glass].perf-day[data-theme="dark"] { --card: #1d1233; --card-2: #2a1a47; }
+html[data-glass].perf-day:not([data-theme="dark"]) { --card: #f7f2ff; --card-2: #eee4fd; }
+
+/* ---------- content material: cards ---------- */
+html[data-glass] :is(.card, .st-card, .topic.panel):not(.primary):not(.st-timer) {
+  border: 1px solid transparent;
+  background: linear-gradient(var(--lg-tint), var(--lg-tint)) padding-box, var(--lg-grain) padding-box, linear-gradient(var(--lg-c-bg), var(--lg-c-bg)) padding-box, var(--lg-edge) border-box;
+  -webkit-backdrop-filter: var(--lg-c-fx); backdrop-filter: var(--lg-c-fx);
+  box-shadow: var(--lg-spec), var(--lg-sh);
+}
+html[data-glass="frosted"] :is(.card, .st-card, .topic.panel):not(.primary):not(.st-timer) { background-size: auto, 160px 160px, auto, auto; }
+/* inner surfaces of a card: a tint, never a second backdrop (no glass on glass) */
+html[data-glass] :is(.trow, .st-class, .st-quote, .rvc, .adv, .wk-card, .chp, .opt, .sol, .bx, .draft-doc) { background-color: color-mix(in srgb, var(--card) 55%, transparent); }
+html[data-glass] .card :is(.card, .st-card) { -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* ---------- the glass layer: navigation and controls ---------- */
+html[data-glass] .side {
+  background: linear-gradient(var(--lg-tint), var(--lg-tint)), var(--lg-n-bg); border-right: 0;
+  -webkit-backdrop-filter: var(--lg-n-fx); backdrop-filter: var(--lg-n-fx);
+  box-shadow: inset -1px 0 0 rgba(255, 255, 255, .22), 8px 0 30px -20px rgba(0, 0, 0, .35);
+}
+html[data-glass][data-theme="dark"] .side { box-shadow: inset -1px 0 0 rgba(255, 255, 255, .08), 8px 0 30px -20px rgba(0, 0, 0, .8); }
+html[data-glass] .navbtn[aria-current] { background: color-mix(in srgb, #fff 55%, transparent); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), 0 4px 14px -8px rgba(10, 30, 80, .4); }
+html[data-glass][data-theme="dark"] .navbtn[aria-current] { background: rgba(255, 255, 255, .1); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), 0 6px 16px -10px rgba(0, 0, 0, .8); }
+html[data-glass] .jump { background: color-mix(in srgb, var(--fill) 70%, transparent); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18); }
+
+/* floating controls: refraction in Glass mode, where the browser supports it */
+html[data-glass] :is(.tabbar, .mtop, .side-open, .pull-bubble, .seg, .fx-menu, .modal .sheet-m, #toasts > *) {
+  background: linear-gradient(var(--lg-tint), var(--lg-tint)) padding-box, var(--lg-grain) padding-box, linear-gradient(var(--lg-n-bg), var(--lg-n-bg)) padding-box, var(--lg-edge) border-box;
+  border: 1px solid transparent;
+  -webkit-backdrop-filter: var(--lg-n-fx); backdrop-filter: var(--lg-n-fx);
+  box-shadow: var(--lg-spec), var(--lg-sh);
+}
+html[data-glass] .mtop { border-width: 0 0 1px; border-radius: 0; }
+html[data-glass] .seg { box-shadow: var(--lg-spec); }
+html[data-glass] .seg-ind { background: color-mix(in srgb, #fff 80%, transparent); box-shadow: inset 0 1px 0 #fff, 0 3px 10px -2px rgba(10, 30, 80, .25); }
+html[data-glass][data-theme="dark"] .seg-ind { background: rgba(255, 255, 255, .16); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 4px 12px -4px rgba(0, 0, 0, .7); }
+html[data-glass] .modal .sheet-m { background-color: transparent; }
+html[data-glass="frosted"] :is(.tabbar, .mtop, .side-open, .pull-bubble, .seg, .fx-menu, .modal .sheet-m, #toasts > *) { background-size: auto, 160px 160px, auto, auto; }
+@supports (backdrop-filter: url(#lg-refract)) {
+  html[data-glass="glass"] :is(.tabbar, .side-open, .pull-bubble, .modal .sheet-m) { -webkit-backdrop-filter: var(--lg-n-fx-refract); backdrop-filter: var(--lg-n-fx-refract); }
+}
+/* buttons in the glass layer: capsules of clear glass; the main action keeps its colour */
+html[data-glass] :is(.chip, .btn.ghost, .btn.quiet) { background: color-mix(in srgb, var(--lg-n-bg) 100%, transparent); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), inset 0 0 0 1px rgba(255, 255, 255, .16); -webkit-backdrop-filter: blur(8px) saturate(1.5); backdrop-filter: blur(8px) saturate(1.5); }
+html[data-glass][data-theme="dark"] :is(.chip, .btn.ghost, .btn.quiet) { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), inset 0 0 0 1px rgba(255, 255, 255, .08); }
+html[data-glass] .chip.on { background: var(--ink); color: var(--card); }
+/* the scrim behind sheets: blur is the depth cue */
+html[data-glass] .modal { background: color-mix(in srgb, var(--wall-base) 30%, transparent); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); }
+/* the timers keep their own horizon; their glass rim comes from css/timers.css */
+html[data-glass] .qcard.card.primary, html[data-glass] .st-card.st-timer { border: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* text on the background itself (page titles) stays legible */
+html[data-glass][data-theme="dark"] :is(.page-head, .today-head, .st-head, .sec-h) { text-shadow: 0 1px 18px rgba(0, 0, 0, .45); }
+
+/* ---------- switching modes: surfaces cross-fade ---------- */
+html.lg-swap :is(body, .card, .st-card, .topic.panel, .side, .tabbar, .mtop, .seg, .chip, .btn) {
+  transition: background .55s var(--ease), background-color .55s var(--ease), -webkit-backdrop-filter .55s var(--ease), backdrop-filter .55s var(--ease), box-shadow .55s var(--ease), border-color .55s var(--ease) !important;
+}
+
+/* ---------- accessibility ---------- */
+@media (prefers-reduced-transparency: reduce) {
+  html[data-glass] { --lg-n-bg: rgba(255, 255, 255, .94); --lg-c-bg: rgba(255, 255, 255, .96); --lg-n-fx: blur(20px); --lg-n-fx-refract: blur(20px); --lg-c-fx: blur(20px); }
+  html[data-glass][data-theme="dark"] { --lg-n-bg: rgba(20, 24, 40, .95); --lg-c-bg: rgba(20, 24, 40, .96); }
+}
+@media (prefers-contrast: more) {
+  html[data-glass] { --lg-edge: linear-gradient(var(--ink), var(--ink)); }
+  html[data-glass] :is(.card, .st-card, .topic.panel) { --lg-c-bg: color-mix(in srgb, var(--card) 94%, transparent); }
+}
+html[data-glass][data-motion=off] body::before { animation: none; }
+@media (prefers-reduced-motion: reduce) { html[data-glass] body::before { animation: none; } }
+/* light: the sidebar's foot sits over the bright horizon, so its glass thickens toward the bottom */
+html[data-glass]:not([data-theme="dark"]) .side { background: linear-gradient(180deg, transparent 45%, rgba(255, 255, 255, .5)), linear-gradient(var(--lg-tint), var(--lg-tint)), var(--lg-n-bg); }
+/* bars that content scrolls under (top bar, tab bar) need more body to stay legible, like Apple's scroll edge effect */
+html[data-glass] :is(.tabbar, .mtop) { --lg-n-bg: var(--lg-c-bg); --lg-n-fx: blur(20px) saturate(1.8); --lg-n-fx-refract: url(#lg-refract) blur(16px) saturate(1.8); }
+html[data-glass="blur"] :is(.tabbar, .mtop) { --lg-n-fx: blur(48px) saturate(1.15); }

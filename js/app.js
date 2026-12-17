@@ -415,6 +415,7 @@
         ${row('Theme', 'Sepia is warmer for long reading. Dark suits late nights. Auto follows this device.', seg('settings.theme', s.theme, THEMES.map(t => [t, TNAME[t]]), 1))}
         ${row('Text size', 'Topics, key points, questions and options.', seg('settings.size', s.size || 'm', [['s', 'Small'], ['m', 'Default'], ['l', 'Large']]))}
         ${row('Motion', 'Entrances, page fades, count-ups and the hearts’ shimmer.', seg('settings.motion', s.motion || 'on', [['on', 'On'], ['off', 'Off']]))}
+        ${row('Liquid Glass', 'Glass is clear, with bright edges that bend the light. Frosted is soft and matte. Blur lets a deep blur carry the depth. The background and the timers stay the same in every mode.', seg('settings.glass', ['glass', 'frosted', 'blur'].includes(s.glass) ? s.glass : 'off', [['off', 'Off'], ['glass', 'Glass'], ['frosted', 'Frosted'], ['blur', 'Blur']]))}
       </section>
       <section class="card"><h2>Sky panel</h2><p class="muted">The live sky at the top of Study. The scene itself stays as you built it.</p>
         ${row('Atmosphere', '', seg('settings.sky.atmosphere', sk.atmosphere, [['golden', 'Golden'], ['pastel', 'Pastel'], ['crisp', 'Crisp'], ['midnight', 'Midnight']], 1))}
@@ -650,6 +651,12 @@
     const s = S.settings, t = THEMES.includes(s.theme) ? s.theme : 'auto', d = document.documentElement;
     d.dataset.size = s.size || 'm';
     if (s.motion === 'off') d.dataset.motion = 'off'; else delete d.dataset.motion;
+    // Liquid Glass (Akash, 17 Dec 2026): css/glass.css, html[data-glass=glass|frosted|blur]; surfaces cross-fade on a switch
+    const g = ['glass', 'frosted', 'blur'].includes(s.glass) ? s.glass : '';
+    if ((d.dataset.glass || '') !== g) {
+      if (applyTheme.ran && !calm()) { d.classList.add('lg-swap'); clearTimeout(applyTheme.sw); applyTheme.sw = setTimeout(() => d.classList.remove('lg-swap'), 700); }
+      if (g) d.dataset.glass = g; else delete d.dataset.glass;
+    }
     const want = t === 'auto' ? (darkMQ.matches ? 'dark' : 'light') : t;
     if (d.dataset.theme === want && applyTheme.ran) return;
     const doIt = () => { d.dataset.theme = want; const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = getComputedStyle(document.body).backgroundColor; };
