@@ -44,7 +44,7 @@ html.orange-theme .pf-days i.sun { background: rgba(255, 106, 26, .16); }
 
 /* ================= tokens: Dark (the same light in a warm dark room) ================= */
 html.orange-theme[data-theme="dark"] {
-  --bg: #120e0b; --side: rgba(30, 22, 17, .3); --card: #231a14; --card-2: #2e231b; --surface: #2e231b;
+  --bg: #0c0a09; --side: rgba(22, 18, 15, .45); --card: #231a14; --card-2: #2e231b; --surface: #2e231b;
   --line: rgba(255, 200, 150, .08); --line-2: rgba(255, 200, 150, .15); --card-line: rgba(255, 200, 150, .07);
   --ink: #f6eee6; --muted: #b9aa9b; --tertiary: #8d7e70;
   --accent: #ff8a3d; --accent-hover: #ff9a55; --accent-ink: #ffffff; --link: #ffab6b; --wash: rgba(255, 122, 42, .16); --hover: #2a2019;
@@ -57,26 +57,32 @@ html.orange-theme[data-theme="dark"] {
   --mark: #ffb340; --mark-fill: #ff9f0a; --mark-wash: rgba(255, 159, 10, .14);
   --hl: rgba(255, 150, 50, .22); --hl-2: rgba(255, 150, 50, .32);
   --o-grad: linear-gradient(100deg, #e5560b 0%, #ff862c 48%, #ffb867 100%);
-  --o-glow: rgba(255, 106, 26, .4); --o-card: rgba(46, 34, 26, .55); --o-rim: rgba(255, 210, 170, .1);
+  --o-glow: rgba(255, 106, 26, .32); --o-card: rgba(46, 34, 26, .55); --o-rim: rgba(255, 225, 200, .08);
   --o-pill: #f6eee6; --o-pill-ink: #1a1410;
-  --o-l1: rgba(255, 106, 26, .46); --o-l2: rgba(210, 76, 20, .5); --o-l3: rgba(255, 140, 50, .3); --o-l4: rgba(255, 150, 60, .24);
-  --g-fill: linear-gradient(180deg, rgba(70, 50, 36, .34), rgba(40, 28, 20, .22)); --g-solid: rgba(70, 50, 36, .32); --g-hi: rgba(255, 220, 190, .12);
+  --o-l1: rgba(255, 112, 40, .22); --o-l2: rgba(190, 70, 20, .24); --o-l3: rgba(255, 150, 70, .12); --o-l4: rgba(120, 50, 20, .2);
+  --g-fill: linear-gradient(180deg, rgba(34, 28, 24, .5), rgba(20, 16, 14, .4)); --g-solid: rgba(255, 235, 215, .04); --g-hi: rgba(255, 236, 220, .07);
   --g-sh: 0 22px 46px -24px rgba(0, 0, 0, .8);
-  --ink-bg: #f6eee6; --ink-fg: #1a1410; --ink-mu: #6f645a; --ink-te: #8d8176; --ink-line: rgba(0, 0, 0, .08); --ink-fill: rgba(0, 0, 0, .06); --ink-link: #c2510a;
+  --ink-bg: linear-gradient(160deg, #241b15, #15110e); --ink-fg: #f6eee6; --ink-mu: #b9aa9b; --ink-te: #8d7e70; --ink-line: rgba(255, 225, 200, .08); --ink-fill: rgba(255, 225, 200, .08); --ink-link: #ffab6b;
 }
 
-/* ================= the light: two layers of orange drifting past each other ================= */
-html.orange-theme body::before, html.orange-theme body::after { content: ""; position: fixed; inset: -22vmax; z-index: -1; pointer-events: none; will-change: transform; }
+/* ================= the light: a slow aurora that visibly flows =================
+   body::before turns a wide ring of warm colour around the page (it never stops while Motion is on in Settings);
+   body::after carries pools of light that drift across it. Only Settings → Motion off stops them: Windows' own
+   "show animations" switch is often off on PCs, and Akash wants this to move. */
+html.orange-theme body::before, html.orange-theme body::after { content: ""; position: fixed; z-index: -1; pointer-events: none; will-change: transform; }
 html.orange-theme body::before {
-  background: radial-gradient(38vmax 32vmax at 76% 24%, var(--o-l1), transparent 70%), radial-gradient(28vmax 26vmax at 18% 44%, var(--o-l3), transparent 70%);
-  animation: o-flow-a 28s ease-in-out infinite alternate;
+  left: 50%; top: 50%; width: 170vmax; height: 170vmax; margin: -85vmax 0 0 -85vmax; border-radius: 50%;
+  background: conic-gradient(from 0deg, var(--o-l1), transparent 16%, var(--o-l3) 30%, transparent 46%, var(--o-l2) 62%, transparent 78%, var(--o-l4) 90%, var(--o-l1));
+  -webkit-mask: radial-gradient(circle, #000 18%, rgba(0, 0, 0, .55) 42%, transparent 66%); mask: radial-gradient(circle, #000 18%, rgba(0, 0, 0, .55) 42%, transparent 66%);
+  filter: blur(40px); animation: o-turn 60s linear infinite;
 }
 html.orange-theme body::after {
-  background: radial-gradient(46vmax 32vmax at 48% 84%, var(--o-l2), transparent 70%), radial-gradient(26vmax 22vmax at 72% 60%, var(--o-l4), transparent 70%);
-  animation: o-flow-b 34s ease-in-out infinite alternate;
+  inset: -20vmax;
+  background: radial-gradient(34vmax 28vmax at 78% 18%, var(--o-l1), transparent 70%), radial-gradient(40vmax 28vmax at 30% 90%, var(--o-l2), transparent 70%), radial-gradient(22vmax 20vmax at 12% 36%, var(--o-l3), transparent 70%);
+  animation: o-drift 18s ease-in-out infinite alternate;
 }
-@keyframes o-flow-a { 0% { transform: translate(0, 0) rotate(0deg) scale(1); } 50% { transform: translate(-9vmax, 6vmax) rotate(8deg) scale(1.12); } 100% { transform: translate(6vmax, 10vmax) rotate(-6deg) scale(.96); } }
-@keyframes o-flow-b { 0% { transform: translate(0, 0) scale(1); } 50% { transform: translate(10vmax, -7vmax) scale(1.14); } 100% { transform: translate(-8vmax, -4vmax) scale(1.04); } }
+@keyframes o-turn { to { transform: rotate(360deg); } }
+@keyframes o-drift { 0% { transform: translate(0, 0) scale(1); } 33% { transform: translate(-12vmax, 8vmax) scale(1.12); } 66% { transform: translate(9vmax, 12vmax) scale(.94); } 100% { transform: translate(12vmax, -8vmax) scale(1.08); } }
 
 /* ================= glass ================= */
 html.orange-theme :is(.card, .st-card, .adv, .rvc):not(.primary):not(.st-timer):not(.recent) {
@@ -153,7 +159,17 @@ html.orange-theme .st-card.st-timer { background: radial-gradient(80% 34% at 85%
 html.orange-theme .st-card.st-timer::before { bottom: 11%; right: -80px; width: 200px; height: 200px; }
 
 /* ================= motion and transparency ================= */
-@media (prefers-reduced-motion: reduce) { html.orange-theme :is(body, .main, .qcard, .st-card)::before, html.orange-theme body::after, html.orange-theme #main.pg-in > *, html.o-perf :is(.btn, .bub, .xpbar i, .today-head h1 b) { animation: none !important; } }
+/* Windows' "show animations" switch (prefers-reduced-motion) is off on Akash's PC, and app.css then freezes every
+   animation. Orange's ambient motion is slow and large, so it keeps running there; only Settings → Motion off stops it. */
+@media (prefers-reduced-motion: reduce) {
+  html.orange-theme:not([data-motion="off"]) body::before { animation: o-turn var(--o-t1, 60s) linear infinite !important; }
+  html.orange-theme:not([data-motion="off"]) body::after { animation: o-drift var(--o-t2, 18s) ease-in-out infinite alternate !important; }
+  html.orange-theme:not([data-motion="off"]) :is(.qcard.card.primary, .st-card.st-timer)::before { animation: o-sun 9s ease-in-out infinite !important; }
+  html.o-perf:not([data-motion="off"]) :is(.qcard.card.primary, .st-card.st-timer)::before { animation: o-rays 48s linear infinite !important; }
+  html.o-perf:not([data-motion="off"]) .main::before { animation: perfflow 6s linear infinite !important; }
+  html.o-perf:not([data-motion="off"]) .today-head h1 b { animation: perfflow 8s linear infinite !important; }
+  html.o-perf:not([data-motion="off"]) :is(.btn:not(.ghost):not(.quiet):not(.danger):not(.st-btn):not(:disabled), .bub.filled, .xpbar i) { animation: perfflow 7s linear infinite !important; }
+}
 html.orange-theme[data-motion="off"] :is(body, .main, .qcard, .st-card)::before, html.orange-theme[data-motion="off"] body::after, html.orange-theme[data-motion="off"] #main.pg-in > *, html.o-perf[data-motion="off"] :is(.btn, .bub, .xpbar i, .today-head h1 b) { animation: none !important; }
 @media (prefers-reduced-transparency: reduce) {
   html.orange-theme :is(.card, .st-card, .topic.panel, .adv, .rvc, .side):not(.primary):not(.st-timer):not(.recent) { background: var(--card); -webkit-backdrop-filter: none; backdrop-filter: none; }
@@ -219,10 +235,11 @@ html.orange-theme #main.pg-in > :nth-child(4) { animation-delay: 150ms; } html.o
 
 /* ================= Performance Day, Orange's way: more light, more fire ================= */
 /* the light moves faster, with a gold pool */
-html.o-perf body::before { animation-duration: 16s; }
+html.o-perf { --o-t1: 30s; --o-t2: 11s; }
+html.o-perf body::before { animation-duration: 30s; }
 html.o-perf body::after {
   background: radial-gradient(46vmax 32vmax at 48% 84%, var(--o-l2), transparent 70%), radial-gradient(30vmax 24vmax at 70% 50%, rgba(255, 196, 90, .42), transparent 70%), radial-gradient(22vmax 20vmax at 30% 20%, rgba(255, 80, 30, .3), transparent 70%);
-  animation-duration: 20s;
+  animation-duration: 11s;
 }
 /* an ember line flowing along the top of the screen */
 html.o-perf .main::before { content: ""; position: fixed; left: 0; right: 0; top: 0; height: 3px; z-index: 60; pointer-events: none; background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 6s linear infinite; box-shadow: 0 0 16px rgba(255, 120, 40, .65); }
@@ -242,3 +259,22 @@ html.o-perf :is(.qcard.card.primary, .st-card.st-timer)::before {
 html.o-perf .st-card.st-timer::before { bottom: calc(11% - 100px); right: -160px; }
 @keyframes o-rays { to { transform: rotate(360deg); } }
 html.o-perf :is(.qcard.card.primary, .st-card.st-timer) { box-shadow: 0 2px 6px rgba(60, 20, 0, .14), 0 30px 60px -24px rgba(255, 106, 26, .8), 0 0 0 1px rgba(255, 170, 90, .25); }
+
+/* Dark glass: less colour pulled through, more depth (saturation amplified the orange into mud) */
+html.orange-theme[data-theme="dark"] :is(.card, .st-card, .adv, .rvc):not(.primary):not(.st-timer):not(.recent),
+html.orange-theme[data-theme="dark"] .topic.panel { -webkit-backdrop-filter: blur(30px) saturate(1.05) brightness(.92); backdrop-filter: blur(30px) saturate(1.05) brightness(.92); }
+html.orange-theme[data-theme="dark"] .side { -webkit-backdrop-filter: blur(32px) saturate(1.05) brightness(.9); backdrop-filter: blur(32px) saturate(1.05) brightness(.9); }
+html.orange-theme[data-theme="dark"] .card.recent { border: 1px solid var(--o-rim); }
+
+/* ================= subject colours in Orange's family (still seven distinct colours, all warm) ================= */
+html.orange-theme[data-theme] { --green: #7f9b45; --orange: #e8890c; --indigo: #9c3d54; --teal: #b8902a; --purple: #a0607e; --pink: #d9607a; --red: #c2410c; --blue: #b4652e; }
+html.orange-theme[data-theme="dark"] { --green: #a3bf66; --orange: #ffb340; --indigo: #d0697f; --teal: #e0bb55; --purple: #c98aa8; --pink: #f08aa0; --red: #ff7a45; --blue: #e0915a; }
+html.orange-theme .trow.cases-row .t-n { background: var(--o-grad); }
+
+/* ================= floating layers: palette, sheets, menus ================= */
+html.orange-theme .jump-list li[aria-selected="true"] { background: var(--o-grad); box-shadow: 0 8px 20px -12px var(--o-glow); }
+html.orange-theme .glass, html.orange-theme .modal.top .sheet-m.jump-m { border: 1px solid var(--o-rim); box-shadow: inset 0 1px 0 var(--g-hi), 0 40px 80px -30px rgba(40, 14, 0, .45); }
+html.orange-theme[data-theme="dark"] .glass, html.orange-theme[data-theme="dark"] .modal.top .sheet-m.jump-m {
+  background: rgba(24, 19, 16, .78); -webkit-backdrop-filter: blur(30px) saturate(1.1); backdrop-filter: blur(30px) saturate(1.1); box-shadow: inset 0 1px 0 var(--g-hi), 0 40px 80px -30px rgba(0, 0, 0, .7);
+}
+html.orange-theme .sheet-m { border-radius: 26px; }
