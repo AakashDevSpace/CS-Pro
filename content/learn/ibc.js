@@ -2991,3 +2991,1210 @@ LEARN.ibc['ibc-10'].cases = {
   'cl-yenidje': { title: 'In re Yenidje Tobacco Co Ltd', citation: '[1916] 2 Ch 426 (Court of Appeal)', text: 'Weinberg and Rothman, two tobacco and cigarette manufacturers, merged their businesses into a private company. They were its only shareholders and directors, with equal voting power, and the articles provided for arbitration of disputes. After an arbitration that Rothman resented, the two stopped speaking and communicated only through the secretary; each accused the other of fraud, and the business could not be managed by agreement, although it was earning large profits. The Court of Appeal ordered the company wound up on the just and equitable ground. The company was in substance a partnership; had it been a partnership, the deadlock and loss of confidence would justify dissolution, and the same principle applied to a company formed by partners. That the company was prosperous did not prevent winding up. In India the ground now sits in s.271(e) of the Companies Act, 2013, subject to s.273(2): the Tribunal may refuse if another remedy, such as relief for oppression and mismanagement under ss.241–242, is available and the petitioner is acting unreasonably in not using it.' },
   'cl-indiabulls': { title: 'Indiabulls Housing Finance Ltd v Shree Ram Urban Infrastructure Ltd', citation: 'NCLAT, Company Appeal (AT) (Insolvency); following Forech India Pvt Ltd v Edelweiss ARC (NCLAT)', text: 'Indiabulls Housing Finance, a financial creditor, applied under s.7 to start CIRP against Shree Ram Urban Infrastructure. The NCLT Mumbai dismissed the application on 18 May 2018 as not maintainable, because the Bombay High Court had already ordered the company to be wound up and the Official Liquidator had taken charge. On appeal, the NCLAT upheld the dismissal. Winding up or liquidation is the second stage of the insolvency process and CIRP the first; once the second stage has begun under a court order, there is no going back to resolution or a resolution plan against the same debtor. The proper course for creditors is to lodge claims with the Official Liquidator. The NCLAT relied on Forech India, which held that a fresh s.7 or s.9 application cannot be entertained once CIRP or liquidation is under way. The Supreme Court later clarified, in Action Ispat v Shyam Metalics (2020) and A. Navinchandra Steels v SREI (2021), that a merely pending winding-up petition does not bar a s.7 application; the bar applies where winding up has reached an advanced stage, as in Indiabulls.' }
 };
+
+/* ───────────── Chapter 11 · Insolvency Resolution of Individuals and Partnership Firms ───────────── */
+LEARN.ibc['ibc-11'] = [
+  {
+    id: 'ibc-11-t01', title: 'Part III: who it covers, what is in force, and the forum',
+    key: 'Part III of the Code (ss.78–187) covers individuals and partnership firms with a default of at least ₹1,000 through three processes — fresh start, insolvency resolution and bankruptcy — but so far only the provisions for personal guarantors to corporate debtors are in force (from 1 December 2019); the Adjudicating Authority is the DRT, except that a personal guarantor’s case goes to the NCLT where the corporate debtor’s CIRP or liquidation is pending there.',
+    body: [
+      { type: 'table', label: 'Part III', title: 'Three processes for individuals and firms', rows: [
+        ['Process', 'Sections', 'For whom', 'Status'],
+        ['Fresh start', 'ss.80–93', 'Very poor individuals: income ≤₹60,000, assets ≤₹20,000, debts ≤₹35,000, no home', 'Not notified'],
+        ['Insolvency resolution (repayment plan)', 'ss.94–120', 'Individuals and partnership firms', 'In force only for personal guarantors to corporate debtors'],
+        ['Bankruptcy', 'ss.121–148 (estate: ss.149–178)', 'After failed resolution', 'In force only for personal guarantors'],
+        ['Adjudicating Authority, appeals, offences', 'ss.179–187', 'All of Part III', 'In force for personal guarantors']
+      ] },
+      { type: 'list', items: [
+        'Phased roll-out (IBBI): phase 1 — personal guarantors to corporate debtors (notification of 15 November 2019, effective 1 December 2019); phase 2 — partnership and proprietorship firms; phase 3 — other individuals. Phases 2 and 3 have not been notified (check for later notifications).',
+        's.78: Part III applies where the default is at least ₹1,000; the Central Government may raise it up to ₹1 lakh.',
+        's.79 definitions to tab: associate (s.79(2)), bankrupt (s.79(3)), bankruptcy commencement date (s.79(4)), excluded assets (s.79(14)), excluded debt (s.79(15)), qualifying debt (s.79(19)), repayment plan (s.79(20)).',
+        'Excluded debts (cannot be resolved or discharged): fines imposed by a court or tribunal; damages for negligence, nuisance or breach of a statutory, contractual or other legal obligation; maintenance under any law; student loans; any other notified debt.',
+        'Forum (s.179, s.60(1)–(2)): DRT with territorial jurisdiction; but if CIRP or liquidation of the corporate debtor is pending before an NCLT, the personal guarantor’s insolvency or bankruptcy goes to that NCLT (s.60(2)); if the guarantor’s process is pending in a DRT, it is transferred to that NCLT (s.60(3)).',
+        'Rules and regulations: Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019; IBBI (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019; and the parallel Bankruptcy Process Rules and Regulations, 2019.'
+      ] },
+      { type: 'tip', text: 'Any Part III answer should start with the status line: “Part III is in force only for personal guarantors to corporate debtors from 1 December 2019.” Then answer the question on the sections as written, adding that for firms and other individuals they are not yet notified.' }
+    ]
+  },
+  {
+    id: 'ibc-11-t02', title: 'Personal guarantors: Lalit Kumar Jain and Dilip B. Jiwrajka',
+    key: 'The Supreme Court upheld the 15 November 2019 notification in Lalit Kumar Jain (2021): a surety’s liability is co-extensive with the principal debtor’s under s.128 of the Contract Act, and approval of the corporate debtor’s resolution plan does not discharge the personal guarantor; in Dilip B. Jiwrajka (2023) it upheld ss.95–100, holding that the resolution professional only facilitates and recommends, no hearing is needed before appointment, and the interim moratorium arises automatically on filing.',
+    body: [
+      { type: 'caselaw', text: 'Lalit Kumar Jain v Union of India (SC, 21 May 2021): promoters who were personal guarantors challenged the notification bringing them under Part III. The Court held that the Central Government could use s.1(3) to bring provisions into force in a staggered way for a distinct class; personal guarantors are intimately linked to corporate debtors, so treating them together before the same NCLT (s.60(2)) is reasonable. A guarantor’s liability is co-extensive (s.128 Contract Act); the release of the principal debtor by operation of law — an approved resolution plan under s.31 — does not discharge the guarantor. Creditors may proceed against both.', ref: 'cl-lalit' },
+      { type: 'caselaw', text: 'Dilip B. Jiwrajka v Union of India (SC, 9 November 2023): ss.95–100 are constitutional. The resolution professional under s.97 is a facilitator who collects facts and recommends acceptance or rejection (s.99); he does not adjudicate, so no hearing is due before his appointment. The Adjudicating Authority’s role begins at s.100, where it decides after hearing the debtor. The interim moratorium under s.96 applies from filing and protects the debtor; the debtor is not deprived of property by the RP’s report.' },
+      { type: 'list', items: [
+        'State Bank of India v V. Ramakrishnan (SC, 2018): the s.14 moratorium in CIRP does not protect a personal guarantor (Chapter 9).',
+        'Mahendra Kumar Jajodia v SBI (NCLAT, 2022): a creditor may proceed against a personal guarantor under s.95 even if no CIRP of the corporate debtor is pending; the application is then filed before the NCLT having jurisdiction over the corporate debtor.',
+        'Laxmi Pat Surana v Union Bank (SC, 2021): a corporate guarantor’s liability on default is a financial debt and CIRP can be started against it — the corporate counterpart.',
+        'The guarantor can be pursued in parallel: SARFAESI or DRT action against the guarantor’s assets continues unless the guarantor’s own interim moratorium (s.96) or moratorium (s.101) applies.'
+      ] },
+      { type: 'pyq', session: 'June 2025', marks: 6, q: 'Kapil Kumar, promoter of KK Enterprises, gave personal guarantees; the banks invoked them and started insolvency against him. (i) Significance of s.1(3)? (ii) Nature of a personal guarantor’s liability and the validity of the 15 November 2019 notification? (iii) Effect on banks? (iv) Implications for corporate debtors? (v) Which commercial-law provision bore on the decision?', a: [
+        '(i) s.1(3) lets the Central Government bring different provisions into force on different dates; it was used to notify Part III for personal guarantors alone.',
+        '(ii) Lalit Kumar Jain v UoI (SC, 21 May 2021): notification valid; liability co-extensive; release of the corporate debtor under an approved plan does not discharge the guarantor.',
+        '(iii) Banks and FIs can start insolvency or bankruptcy against personal guarantors while the corporate debtor is in CIRP or liquidation.',
+        '(iv) Promoters face pressure and scrutiny; likely more careful borrowing and lending.',
+        '(v) s.128 of the Indian Contract Act, 1872 (surety’s liability co-extensive).'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-11-t03', title: 'Starting the process: debtor’s and creditor’s applications (ss.94–96)',
+    key: 'A debtor in default may apply under s.94, personally or through a resolution professional, but a partner may apply for the firm only jointly with all or a majority of partners, and not for excluded debts or while undischarged bankrupt, in a fresh start or earlier process within 12 months; a creditor may apply under s.95 after serving a demand notice that is not met within 14 days; filing triggers an interim moratorium (s.96) that stays all legal actions on any debt until admission or rejection.',
+    body: [
+      { type: 'table', label: 'Applications', title: 'Debtor vs creditor applications', rows: [
+        ['Point', 'Debtor (s.94)', 'Creditor (s.95)'],
+        ['Who', 'Debtor in default, personally or through an RP; for a firm, all or a majority of partners jointly', 'One or more creditors, jointly or through an RP; for a partnership debt, against the firm or one or more partners (consolidated)'],
+        ['Bar', 'Undischarged bankrupt; fresh start process in the last 12 months; IRP in the last 12 months; repayment plan approved in the last 12 months', 'Excluded debts cannot be the basis'],
+        ['Contents', 'Debts owed, creditors, assets, income; prescribed form and fee', 'Details of the debt, the demand notice served and the debtor’s failure to pay within 14 days'],
+        ['Personal guarantor forms (Rules 2019)', 'Form C', 'Demand notice in Form B; application in Form A'],
+        ['Effect', 'Interim moratorium (s.96)', 'Interim moratorium (s.96)']
+      ] },
+      { type: 'list', items: [
+        's.96(1): the interim moratorium starts on the date of filing and ends on admission or rejection. Any legal action or proceeding pending in respect of any debt is deemed stayed, and creditors may not start legal action on any debt.',
+        's.96(2): for a firm, the interim moratorium operates against all partners as well.',
+        's.96(3): it does not apply to transactions notified by the Central Government in consultation with a financial-sector regulator.',
+        'Contrast CIRP: the s.14 moratorium starts only on admission; under Part III protection starts at filing (s.96) and a second moratorium starts on admission (s.101).'
+      ] },
+      { type: 'tip', text: 'Two moratoria in Part III resolution — s.96 (filing to admission) and s.101 (180 days from admission). Bankruptcy has its own interim moratorium (s.124) and the bankruptcy order freezes actions (s.128). Fresh start has s.81 and s.85. Keep these five sections on one tab.' }
+    ]
+  },
+  {
+    id: 'ibc-11-t04', title: 'Resolution professional, report and admission (ss.97–100)',
+    key: 'If the application names a resolution professional, the Adjudicating Authority asks the IBBI to confirm within seven days that no disciplinary proceedings are pending, otherwise the Board nominates one within ten days; the RP examines the application and within ten days reports to the Authority recommending acceptance or rejection, and the Authority must admit or reject within fourteen days of the report — rejection on a creditor’s application can open the door to bankruptcy.',
+    body: [
+      { type: 'list', items: [
+        's.97(1)–(4): where the application is through an RP, the AA directs the IBBI within seven days to confirm no disciplinary proceedings are pending against him; the Board confirms or rejects within seven days; the AA appoints him. Where no RP is proposed, the AA directs the Board within seven days to nominate one, which it does within ten days.',
+        's.98: replacement — the debtor or creditor may apply to the AA to replace the RP; the AA refers it to the IBBI within seven days and the Board recommends a new RP (against whom no disciplinary proceedings are pending) within ten days. Creditors may also apply where their meeting decides to replace the RP for implementing the repayment plan.',
+        's.99: the RP examines the application and, within ten days of appointment, submits a report recommending approval or rejection. He may require the debtor to prove repayment of the debt claimed (for a creditor’s application) or the creditor to give information. Where the debtor proves repayment or a disputed debt, the RP records it.',
+        's.99(9): if the RP recommends rejection of a creditor’s application, he records the reasons, e.g. the application was made to deceive or the debt was repaid.',
+        's.100: the AA passes an order within fourteen days of the report, admitting or rejecting the application; on admission it may issue instructions for negotiations between debtor and creditors towards a repayment plan.',
+        's.100(3): copies of the order, the RP’s report and the application go to the creditors within seven days.',
+        's.100(4): where a debtor’s application is rejected on the RP’s report because it was made with intent to defraud creditors or the RP, the order records that the creditor is entitled to file for a bankruptcy order (ss.121–148).'
+      ] },
+      { type: 'table', label: 'Timeline', title: 'Resolution process — key days', rows: [
+        ['Step', 'Section', 'Days'],
+        ['Board confirms or nominates RP', 's.97', '7 / 10'],
+        ['RP’s report on the application', 's.99', '10 days of appointment'],
+        ['AA admits or rejects', 's.100', '14 days of the report'],
+        ['Moratorium', 's.101', '180 days from admission (or earlier plan order)'],
+        ['Public notice', 's.102', '7 days of admission'],
+        ['Claims', 's.102–103', '21 days of the notice'],
+        ['List of creditors', 's.104', '30 days of the notice'],
+        ['RP report on repayment plan', 's.106', '21 days of the last date for claims'],
+        ['Notice of creditors’ meeting', 's.107', 'At least 14 days'],
+        ['Completion report', 's.117', '14 days of completion']
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-11-t05', title: 'Moratorium, public notice and claims (ss.101–104)',
+    key: 'On admission a 180-day moratorium stays all pending and new legal actions on any debt and bars the debtor from transferring or encumbering assets, and creditors may not enforce, but it does not stop the debtor’s business partners’ obligations or notified transactions; the Authority issues a public notice within seven days, creditors file claims within 21 days, and the RP prepares the list of creditors within 30 days.',
+    body: [
+      { type: 'list', items: [
+        's.101(1): moratorium from admission for 180 days or until an order on the repayment plan under s.114, whichever is earlier.',
+        's.101(2): during it — pending legal actions on any debt are deemed stayed; creditors cannot start actions; the debtor may not transfer, alienate, encumber or dispose of assets or legal rights.',
+        's.101(3): for a firm, the moratorium operates against all its partners. s.101(4): notified transactions are excluded.',
+        's.102: the AA issues a public notice within seven days of admission, inviting claims within 21 days and giving the date of the creditors’ meeting and the date for the repayment plan.',
+        's.103: creditors register claims with the RP within 21 days of the notice, with details as prescribed.',
+        's.104: the RP prepares a list of creditors within 30 days of the public notice, based on the debtor’s records and the claims received.'
+      ] },
+      { type: 'tip', text: 'The Part III moratorium is wider than s.14 in one respect: it stays proceedings “in respect of any debt”, including legal proceedings not about recovery. And unlike s.14, the debtor himself is restrained from disposing of assets — it binds both sides.' }
+    ]
+  },
+  {
+    id: 'ibc-11-t06', title: 'Repayment plan and creditors’ meeting (ss.105–111)',
+    key: 'The debtor, with the resolution professional, prepares a repayment plan proposing how creditors will be paid or the debtor’s affairs restructured; the RP reports on it within 21 days of the last date for claims and, if he recommends a meeting, gives creditors at least 14 days’ notice; voting is by value of debt on the admission date, and the plan is approved by more than three-fourths in value of creditors present and voting — secured creditors who vote give up their right to enforce security while the plan runs.',
+    body: [
+      { type: 'list', items: [
+        's.105(1)–(2): the plan may authorise the RP to carry on the debtor’s business or trade, realise assets, administer or dispose of funds.',
+        's.105(3): it must include the justification for the plan and reasons why creditors may agree to it, provision for the RP’s fee, and other matters specified by regulations (assets and their use, duration, payments, guarantees). Excluded debts stay outside the plan.',
+        's.106: the RP submits the plan with his report to the AA within 21 days of the last date for claims, stating whether the plan complies with law, has a reasonable prospect of approval and implementation, and whether a creditors’ meeting is needed. If no meeting is needed, reasons are recorded.',
+        's.107: the RP issues notice for the meeting not less than 14 days before it, to every creditor in the notice and every creditor known; it states the date, time and venue and includes the plan, the debtor’s statement of affairs and a form of proxy.',
+        's.108: at the meeting creditors may approve, modify or reject the plan; any modification needs the debtor’s consent; it may be adjourned for up to seven days.',
+        's.109: each creditor votes by value of the debt on the date of admission (s.100); a creditor not notified cannot vote; debts with unliquidated or unascertained amounts may be valued by the RP.',
+        's.110: a secured creditor may participate and vote; if he votes on the plan, he forfeits his right to enforce the security during the period of the repayment plan (from the AA’s approval to the RP’s notice of completion or premature end). One who keeps his right to enforce files an affidavit to that effect with the RP at the meeting.',
+        's.111: approval by more than three-fourths in value of creditors present in person or by proxy and voting.',
+        's.112: the RP reports the meeting’s outcome to the AA; s.113: the RP sends copies of the report to the debtor and all creditors.'
+      ] },
+      { type: 'table', label: 'Compare', title: 'Voting thresholds under the Code', rows: [
+        ['Decision', 'Threshold', 'Section'],
+        ['Repayment plan (individuals and firms)', '>75% in value of creditors present and voting', 's.111'],
+        ['Replacing a bankruptcy trustee', '75% of voting share', 's.145'],
+        ['CIRP resolution plan', '≥66% of voting share of CoC', 's.30(4)'],
+        ['CIRP — routine decisions', '≥51%', 's.21(8)'],
+        ['Withdrawal of CIRP', '≥90%', 's.12A']
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-11-t07', title: 'Approval, implementation and discharge (ss.114–120)',
+    key: 'The Adjudicating Authority approves or rejects the repayment plan by order; an approved plan binds the debtor and every creditor entitled to vote, and the RP supervises it; on completion the RP reports within 14 days and the Authority passes a discharge order; if the plan fails or ends early, the debtor or creditors may apply for bankruptcy within three months.',
+    body: [
+      { type: 'list', items: [
+        's.114(1): the AA approves the plan as approved by creditors, or rejects it. s.114(2): the approval order may give directions for implementation, and the AA may modify it where it is needed for implementation.',
+        's.115(1): the approved plan takes effect and binds the debtor and creditors entitled to vote (whether or not they voted) as if the debtor proposed it at the meeting. s.115(2): if the plan is rejected, the debtor and creditors may apply for bankruptcy (Chapter IV).',
+        's.116: the RP supervises implementation and may apply to the AA for directions.',
+        's.117: on completion, the RP sends the AA, debtor and creditors within 14 days a notice and a report of receipts and payments, explaining any difference from the plan.',
+        's.118: if the plan ends prematurely, the RP reports to the AA, which records it; the debtor or creditors may then apply for bankruptcy (s.121(1)(c)); the debtor is not discharged of debts not paid under the plan.',
+        's.119: the RP applies for a discharge order for the debts in the plan, which the AA may pass; the plan may provide for early discharge or discharge on full implementation. The order goes to the IBBI for its register (s.196) and does not discharge any other person (such as a co-debtor or surety) from liability.',
+        's.120: the RP must perform his functions in accordance with the IBBI’s code of conduct (s.208).',
+        'Offences (Chapter VII of Part III, ss.184–187): false information or concealment by the debtor, and contraventions by the resolution professional or bankruptcy trustee, are punishable — tab the four sections and quote their penalties from the bare Act.'
+      ] },
+      { type: 'example', text: 'A personal guarantor files under s.94 on 1 March; the interim moratorium starts that day. The IBBI confirms the proposed RP, who is appointed on 10 March and reports on 20 March (ten days). The NCLT admits on 3 April (within 14 days); the 180-day moratorium runs to 30 September. Public notice issues by 10 April; claims close on 1 May (21 days); the list of creditors is ready by 10 May (30 days). The RP submits the repayment plan with his report by 22 May (21 days after claims closed) and calls a meeting for 7 June (≥14 days’ notice). Creditors holding 78% in value of those voting approve it; the NCLT approves it under s.114 before 30 September. If the guarantor later defaults on the plan and it ends early (s.118), a creditor can file for bankruptcy within three months.' }
+    ]
+  },
+  {
+    id: 'ibc-11-t08', title: 'Open-book kit: Chapter 11',
+    key: 'A one-page finder for insolvency resolution of individuals and firms: sections, time limits, thresholds and the personal-guarantor cases.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Insolvency resolution (Part III, Chapter III)', rows: [
+        ['Issue', 'Section'],
+        ['Threshold ₹1,000; definitions', 'ss.78, 79'],
+        ['Application by debtor; by creditor', 'ss.94, 95'],
+        ['Interim moratorium', 's.96'],
+        ['Appointment and replacement of RP', 'ss.97, 98'],
+        ['RP’s report; admission or rejection', 'ss.99, 100'],
+        ['Moratorium', 's.101'],
+        ['Public notice; claims; list of creditors', 'ss.102–104'],
+        ['Repayment plan; RP’s report', 'ss.105, 106'],
+        ['Creditors’ meeting; voting; secured creditors; approval', 'ss.107–111'],
+        ['Report of meeting; AA order; effect', 'ss.112–115'],
+        ['Implementation; completion; premature end; discharge', 'ss.116–119'],
+        ['Standard of conduct', 's.120'],
+        ['Forum for personal guarantors', 's.60(2)–(3), s.179'],
+        ['Appeals', 'ss.181 (DRAT), 182 (SC); NCLAT (s.61) where the NCLT decided']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Minimum default', '₹1,000 (raisable to ₹1 lakh)'],
+        ['Board confirms / nominates RP', '7 / 10 days'],
+        ['RP report on application', '10 days'],
+        ['AA order on application', '14 days'],
+        ['Moratorium', '180 days'],
+        ['Public notice / claims / list', '7 / 21 / 30 days'],
+        ['RP report on plan', '21 days after last date for claims'],
+        ['Meeting notice', '≥14 days; adjournment ≤7 days'],
+        ['Plan approval', '>75% in value present and voting'],
+        ['Completion report', '14 days'],
+        ['Bar on repeat applications', '12 months'],
+        ['Part III in force for personal guarantors', '1 December 2019']
+      ] },
+      { type: 'table', label: 'Case finder', title: 'Cite this for that', rows: [
+        ['Issue', 'Case'],
+        ['Notification valid; guarantor not discharged by plan', 'Lalit Kumar Jain v UoI (SC 2021)'],
+        ['ss.95–100 valid; RP only facilitates', 'Dilip B. Jiwrajka v UoI (SC 2023)'],
+        ['CIRP moratorium does not cover guarantors', 'SBI v V. Ramakrishnan (SC 2018)'],
+        ['s.95 against guarantor without CIRP of CD', 'Mahendra Kumar Jajodia v SBI (NCLAT 2022)'],
+        ['Corporate guarantor is a corporate debtor', 'Laxmi Pat Surana v Union Bank (SC 2021)']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Personal insolvency in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2025', 'Personal guarantor liability, s.1(3), Lalit Kumar Jain, s.128 Contract Act', '6'],
+        ['June 2024', 'Bankrupt’s estate, undervalued transaction, restrictions, distribution (Chapters 12–13)', '20']
+      ] }
+    ]
+  }
+];
+LEARN.ibc['ibc-11'].cases = {
+  'cl-lalit': { title: 'Lalit Kumar Jain v Union of India', citation: '(2021) 9 SCC 321; Supreme Court, 21 May 2021', text: 'By notification of 15 November 2019, the Central Government brought into force, from 1 December 2019, the provisions of Part III and related sections so far as they relate to personal guarantors to corporate debtors. Promoters and directors who had guaranteed company loans, and against whom creditors had begun proceedings, challenged it in many writ petitions, which the Supreme Court transferred to itself. They argued that the government had legislated by selectively notifying parts of sections, and that once a resolution plan was approved for the company, the guarantee was extinguished. The Court rejected both arguments. Section 1(3) permits different dates for different provisions, and Parliament itself (by the 2018 amendment of s.60) had treated personal guarantors as a class tied to corporate debtors, to be heard by the same NCLT; the notification therefore was not legislative overreach. On discharge, the Court relied on s.128 of the Contract Act (the surety’s liability is co-extensive with the principal debtor’s) and on earlier rulings that release of the principal debtor by operation of law — such as an approved resolution plan under s.31 — does not discharge the surety, whose contract of guarantee is independent. Creditors may therefore pursue the guarantor for the shortfall. The ruling cleared the way for the many s.95 applications by banks against promoter-guarantors pending before NCLTs.' }
+};
+
+/* ───────────── Chapter 12 · Bankruptcy Order for Individuals and Partnership Firms ───────────── */
+LEARN.ibc['ibc-12'] = [
+  {
+    id: 'ibc-12-t01', title: 'When bankruptcy can be sought (s.121)',
+    key: 'Bankruptcy under the Code is not a first step: a debtor or creditor may apply only after the insolvency resolution process has failed — the application was rejected with a s.100(4) order, the repayment plan was rejected (s.115(2)), or the plan ended prematurely (s.118(3)) — and must apply within three months of that order; for a firm any partner may apply.',
+    body: [
+      { type: 'list', items: [
+        'Bankruptcy is for individuals and partnership firms whose position is unlikely to improve; companies and LLPs go to liquidation instead.',
+        's.121(1): application by a creditor (individually or jointly) or by the debtor, in the prescribed form and fee, where the AA has passed an order under s.100(4), s.115(2) or s.118(3).',
+        's.121(2): within three months of that order.',
+        's.121(3): for a firm, any of its partners may apply.',
+        'Forum: DRT; NCLT for a personal guarantor where the corporate debtor’s CIRP or liquidation is pending there (s.60(2)). Appeals to the DRAT (s.181) or NCLAT, and then the Supreme Court (s.182).',
+        'Status: in force only for personal guarantors to corporate debtors (from 1 December 2019), with the IBBI (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019.'
+      ] },
+      { type: 'table', label: 'Gateway', title: 'Orders that open the bankruptcy route', rows: [
+        ['Order', 'Section', 'Situation'],
+        ['Rejection recording creditor’s right to file for bankruptcy', 's.100(4)', 'Debtor’s application rejected because made to defraud creditors or the RP'],
+        ['Repayment plan not approved', 's.115(2)', 'Creditors or AA reject the plan'],
+        ['Repayment plan ended prematurely', 's.118(3)', 'Plan not implemented as approved']
+      ] },
+      { type: 'tip', text: 'If an exam fact pattern jumps straight to “a creditor filed for bankruptcy”, check whether a resolution process came first. Under the Code there is no direct bankruptcy petition — this is a common trap.' }
+    ]
+  },
+  {
+    id: 'ibc-12-t02', title: 'Applications, interim moratorium and the bankruptcy trustee (ss.122–127)',
+    key: 'The debtor’s application carries the records of the failed resolution process, a statement of affairs and the gateway order, and cannot be withdrawn without leave; a creditor’s carries the same records plus details of the debt; filing triggers an interim moratorium until the bankruptcy commencement date; the Board confirms or nominates a bankruptcy trustee within ten days of the Authority’s direction (given within seven days), and the Authority passes the bankruptcy order within fourteen days, valid until discharge.',
+    body: [
+      { type: 'table', label: 'Applications', title: 'Debtor vs creditor bankruptcy application', rows: [
+        ['Point', 'Debtor (s.122)', 'Creditor (s.123)'],
+        ['Attachments', 'Records of the insolvency resolution process; statement of affairs on the date of application; copy of the AA’s gateway order', 'Records of the resolution process; the AA’s order permitting the creditor to apply; details of debts owed as on the application date; other prescribed information'],
+        ['Secured debt', '—', 'Must state whether the creditor will give up the security for the benefit of all creditors, or apply only for the unsecured part (s.123(2)–(3))'],
+        ['Trustee', 'May propose an IP', 'May propose an IP'],
+        ['Withdrawal', 'Only with the AA’s leave', '—']
+      ] },
+      { type: 'list', items: [
+        's.124: interim moratorium from filing until the bankruptcy commencement date — pending legal actions against the debtor’s property in respect of his debts are stayed, and creditors cannot start new ones; for a firm it covers all partners; notified transactions are excluded.',
+        's.125: where an IP is proposed, the AA directs the IBBI within seven days to confirm there are no disciplinary proceedings; the Board confirms or rejects and nominates another within ten days. Where none is proposed, the AA directs the Board within seven days to nominate one, which it does within ten days.',
+        's.126: the AA passes the bankruptcy order within 14 days of the confirmation or nomination; copies go to the bankrupt and creditors within seven days, and to the IBBI.',
+        's.127: the order remains in force until the bankrupt is discharged under s.138.',
+        '“Bankruptcy commencement date” (s.79(4)) is the date of the bankruptcy order.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-12-t03', title: 'Effect of the bankruptcy order (s.128)',
+    key: 'The bankruptcy order vests the bankrupt’s estate in the bankruptcy trustee for division among creditors, and bars creditors from acting against the bankrupt’s property or suing on bankruptcy debts without the Authority’s leave, but a secured creditor may still realise its security unless it chose to give it up when applying.',
+    body: [
+      { type: 'list', items: [
+        's.128(1)(a): the estate vests in the bankruptcy trustee (s.154). (b): it is divided among the creditors. (c): a creditor with a bankruptcy debt may not initiate action against the bankrupt’s property, or start a suit or legal proceeding, except with the AA’s leave and on its terms.',
+        's.128(2): subject to s.123, the order does not affect a secured creditor’s right to realise or otherwise deal with its security interest as it could have without the order.',
+        's.128(3): where the bankrupt is a firm, the order operates against every partner.',
+        'Contrast the moratoria: s.124 (interim, filing to order) stays everything automatically; after the order, s.128 lets suits proceed only with leave.'
+      ] },
+      { type: 'tip', text: 'Secured creditors in bankruptcy have a choice made at the application stage (s.123): stay outside and realise the security, proving only for any shortfall, or surrender the security to the estate and rank as unsecured for the whole. Mention both options when a question asks about a secured creditor’s rights.' }
+    ]
+  },
+  {
+    id: 'ibc-12-t04', title: 'Statement of position, claims and creditors’ meetings (ss.129–135)',
+    key: 'On a creditor’s application the bankrupt files a statement of financial position within seven days of the bankruptcy commencement date; the Authority notifies known creditors within ten days and issues a public notice; creditors register claims within seven days of publication; the trustee lists creditors within fourteen days and calls a meeting within twenty-one days, which may set up a committee of creditors; voting is by voting share fixed by the trustee under IBBI rules, and associates and unliquidated debts cannot vote.',
+    body: [
+      { type: 'list', items: [
+        's.129: statement of financial position to the trustee within seven days of the bankruptcy commencement date (on a creditor’s application); for a firm, by its partners.',
+        's.130: the AA sends notices within ten days of the commencement date to creditors named in the statement of affairs or application, and issues a public notice inviting claims (in newspapers and the IBBI website).',
+        's.131: creditors register claims within seven days of publication of the public notice.',
+        's.132: the trustee prepares a list of creditors within 14 days of the commencement date, from the bankrupt’s disclosures and the claims.',
+        's.133: within 21 days of the commencement date the trustee sends notice of a creditors’ meeting (held not later than 21 days from that date), with proxy forms.',
+        's.134: the trustee convenes and chairs it, fixes the quorum, and may hold it only with quorum; business — establishing a committee of creditors and any other business; minutes recorded; adjournment not more than seven days at a time.',
+        's.135: creditors on the list vote by voting share determined by the trustee as the IBBI specifies. Not entitled: creditors not on the list or not given notice; associates of the bankrupt; debts of an unliquidated amount.'
+      ] },
+      { type: 'table', label: 'Timeline', title: 'Bankruptcy — key days from the commencement date', rows: [
+        ['Step', 'Section', 'Time'],
+        ['Statement of financial position', 's.129', '7 days'],
+        ['Notice to known creditors; public notice', 's.130', '10 days'],
+        ['Claims', 's.131', '7 days of public notice'],
+        ['List of creditors', 's.132', '14 days'],
+        ['Notice of and meeting of creditors', 's.133', 'Within 21 days'],
+        ['Adjournment', 's.134', '≤7 days at a time'],
+        ['CoC approves trustee’s final report', 's.137', '7 days of receipt'],
+        ['Discharge application', 's.138', '1 year from commencement, or 7 days of CoC approval']
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-12-t05', title: 'Completion, discharge and its effect (ss.136–139)',
+    key: 'The trustee administers and distributes the estate under Chapter V of Part III, then reports to the committee of creditors, which approves the report within seven days and decides on his release; the trustee applies for a discharge order on the expiry of one year from the bankruptcy commencement date or within seven days of that approval, and discharge releases the bankrupt from all bankruptcy debts except excluded debts and debts incurred by fraud or breach of trust.',
+    body: [
+      { type: 'list', items: [
+        's.136: administration and distribution under Chapter V (ss.149–178) — Chapter 13.',
+        's.137: on completion, the trustee convenes a meeting of the committee of creditors with a report of the administration; the committee approves it within seven days and decides whether the trustee should be released (s.148); the trustee keeps enough funds for this meeting.',
+        's.138: the trustee applies for a discharge order on the expiry of one year from the commencement date, or within seven days of the committee’s approval of completion; the AA passes the order; a copy goes to the IBBI for its register (s.196).',
+        's.139: discharge releases the bankrupt from all bankruptcy debts, but does not (a) affect the trustee’s functions, (b) affect Chapters IV and V, (c) release any debt incurred by fraud or breach of trust to which he was a party, or (d) discharge excluded debts.'
+      ] },
+      { type: 'example', text: 'A guarantor’s bankruptcy order is passed on 1 April 2026 (the commencement date). He must give his statement of financial position by 8 April; notices go out by 11 April; the trustee lists creditors by 15 April and holds the first creditors’ meeting by 22 April. If the estate is realised and distributed by January 2027, the committee approves the trustee’s report within seven days and the trustee applies for discharge within seven days after that. If not, he may apply on 1 April 2027 (one year), whichever comes first. A ₹30 lakh court fine and a debt obtained by fraud survive the discharge.' }
+    ]
+  },
+  {
+    id: 'ibc-12-t06', title: 'Disqualifications and restrictions on a bankrupt (ss.140–141)',
+    key: 'From the bankruptcy commencement date a bankrupt is disqualified from being a trustee of any trust or estate, a public servant, an elected public office-holder or a local-authority member, and is restricted from acting as or being concerned with a company director, borrowing or charging the estate without the trustee’s sanction, suing on bankruptcy debts without the Authority’s sanction and travelling abroad without its permission, and must tell business partners and counterparties of the bankruptcy; all end on discharge or on modification or recall of the order.',
+    body: [
+      { type: 'table', label: 'Sections 140–141', title: 'Disqualifications vs restrictions', rows: [
+        ['s.140 Disqualified from', 's.141 Restricted from / required to'],
+        ['(a) Being appointed or acting as a trustee or representative of any trust, estate or settlement', '(a) Acting as a director of any company or taking part in its promotion, formation or management'],
+        ['(b) Being appointed or acting as a public servant (s.21 IPC, now s.2(28) BNS)', '(b) Creating a charge on the estate or taking further debt without the trustee’s prior sanction'],
+        ['(c) Being elected to any public office filled by election', '(c) Must inform business partners of the bankruptcy'],
+        ['(d) Being elected or sitting or voting as a member of a local authority', '(d) Must inform counterparties before financial or commercial transactions above a prescribed value'],
+        ['—', '(e) Maintaining legal action on bankruptcy debts without the AA’s prior sanction'],
+        ['—', '(f) Travelling overseas without the AA’s permission']
+      ] },
+      { type: 'list', items: [
+        'Both cease if the bankruptcy order is modified or recalled (s.142) or he is discharged (s.138).',
+        'These are in addition to disqualifications under other laws (for example s.164(1)(b) of the Companies Act, 2013: an undischarged insolvent cannot be appointed a director).'
+      ] },
+      { type: 'pyq', session: 'June 2024', marks: 5, q: 'Alok Gupta, adjudged bankrupt, continues as a director of two private companies and takes part in forming and managing a new company, Kids Paradise Pvt Ltd. Is this valid?', a: [
+        'Quote s.141(a): from the bankruptcy commencement date a bankrupt shall not act as a director of any company, or directly or indirectly take part in or be concerned in the promotion, formation or management of a company.',
+        'List the other s.141 restrictions briefly (charge or debt without trustee’s sanction; inform partners and counterparties; no legal action on bankruptcy debts without AA sanction; no overseas travel without permission).',
+        'Conclude: continuing as director of Padmavat Solutions and Shekhawat Solutions, and forming and managing Kids Paradise, is not valid; the restriction ends only on discharge (s.138) or recall (s.142).'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-12-t07', title: 'Recall of the order; the bankruptcy trustee’s fee, replacement and release (ss.142–148)',
+    key: 'The Authority may, on application or on its own, modify or recall a bankruptcy order for an error apparent on its face or where the bankruptcy debts and expenses have been paid or secured; the trustee follows the s.208 code of conduct and his fee is fixed by the committee of creditors; the committee may replace him by a 75% vote through the Authority and the Board, he may resign, vacancies are filled the same way, and he is released when a successor is appointed or on completion.',
+    body: [
+      { type: 'list', items: [
+        's.142(1): modification or recall, whether or not the bankrupt is discharged, if (a) there is an error apparent on the face of the order, or (b) the bankruptcy debts and expenses have since been paid or secured to the AA’s satisfaction. s.142(2): on modification or recall, sales, payments and other acts duly done by the trustee remain valid, but the bankrupt’s property vests in a person the AA appoints or, failing that, reverts to the bankrupt on terms the AA directs.',
+        's.143: the trustee performs his functions in compliance with the code of conduct under s.208.',
+        's.144: the trustee’s fee is decided by the committee of creditors, in proportion to the value of the estate as specified.',
+        's.145: the committee may, by 75% of voting share at a meeting, propose replacing the trustee; it applies to the AA, which within seven days directs the IBBI to recommend; the Board recommends within ten days; the AA then appoints. The outgoing trustee hands over records.',
+        's.146: the trustee may resign if he intends to stop practising, has a conflict of interest, or a change in personal circumstances prevents him continuing; within seven days of accepting the resignation the AA directs the IBBI, which recommends a replacement within ten days.',
+        's.147: vacancy on death, disqualification etc. — the AA directs the Board to recommend a replacement.',
+        's.148: release from the date the AA appoints a successor on replacement, resignation or vacancy; a released trustee shares all information with the new one and cooperates. On completion, the committee decides on release under s.137.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-12-t08', title: 'Open-book kit: Chapter 12',
+    key: 'A one-page finder for bankruptcy orders: gateway, timelines, effects, disqualifications and the trustee.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Bankruptcy order (Part III, Chapter IV)', rows: [
+        ['Issue', 'Section'],
+        ['Who may apply; gateway orders; 3 months', 's.121'],
+        ['Application by debtor; by creditor', 'ss.122, 123'],
+        ['Interim moratorium', 's.124'],
+        ['Bankruptcy trustee appointment', 's.125'],
+        ['Bankruptcy order; validity', 'ss.126, 127'],
+        ['Effect of the order', 's.128'],
+        ['Statement of financial position', 's.129'],
+        ['Notice; claims; list of creditors', 'ss.130–132'],
+        ['Meeting; conduct; voting', 'ss.133–135'],
+        ['Administration; completion', 'ss.136, 137'],
+        ['Discharge; effect', 'ss.138, 139'],
+        ['Disqualification; restrictions', 'ss.140, 141'],
+        ['Modification or recall', 's.142'],
+        ['Trustee: conduct, fee, replacement, resignation, vacancy, release', 'ss.143–148']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Apply for bankruptcy after gateway order', '3 months'],
+        ['AA directs Board / Board acts', '7 / 10 days'],
+        ['Bankruptcy order', '14 days of confirmation'],
+        ['Statement of financial position', '7 days'],
+        ['Notices by AA', '10 days'],
+        ['Claims', '7 days of public notice'],
+        ['List of creditors', '14 days'],
+        ['Creditors’ meeting', 'Within 21 days'],
+        ['Adjournment', '≤7 days'],
+        ['CoC approves completion report', '7 days'],
+        ['Discharge application', '1 year, or 7 days of approval'],
+        ['Replace trustee', '75% of voting share']
+      ] },
+      { type: 'table', label: 'Compare', title: 'Resolution vs bankruptcy for individuals', rows: [
+        ['Point', 'Insolvency resolution (ss.94–120)', 'Bankruptcy (ss.121–148)'],
+        ['Aim', 'Repayment plan; debtor keeps assets', 'Estate vests in trustee and is distributed'],
+        ['Professional', 'Resolution professional', 'Bankruptcy trustee'],
+        ['Moratoria', 's.96 interim; s.101 180 days', 's.124 interim; s.128 bar with leave'],
+        ['Creditors decide', 'Plan: >75% in value', 'Committee of creditors; replacement 75%'],
+        ['Personal disabilities', 'None by statute', 'ss.140–141'],
+        ['Discharge', 's.119 on the plan', 's.138 after 1 year or completion']
+      ] }
+    ]
+  }
+];
+LEARN.ibc['ibc-12'].cases = {};
+
+/* ───────────── Chapter 13 · Bankruptcy for Individuals and Partnership Firms (administration of the estate) ───────────── */
+LEARN.ibc['ibc-13'] = [
+  {
+    id: 'ibc-13-t01', title: 'Trustee and bankrupt: functions, duties, rights and powers (ss.149–153)',
+    key: 'The bankruptcy trustee investigates the bankrupt’s affairs, realises the estate and distributes it; the bankrupt must give him information, attend when required and report any new property, devolution or rise in income within seven days; the trustee may hold property, contract, sue and be sued in his official name, sell the estate and redeem pledges, but needs the committee of creditors’ approval to carry on business, litigate, sell on deferred terms, mortgage, exercise options or compromise.',
+    body: [
+      { type: 'list', items: [
+        's.149: the trustee investigates the affairs of the bankrupt, realises the estate and distributes it under s.178; he may involve the bankrupt in administering the estate.',
+        's.150: the bankrupt assists the trustee by giving information about his affairs, attending when required, and notifying within seven days any acquisition or devolution of property or increase in income after the commencement date; these duties (except the notification duty) continue even after discharge.',
+        's.151: in his official name the trustee may hold property of every description, make contracts, sue and be sued, enter engagements binding himself and his successors, employ agents, and execute documents.',
+        's.152: he may sell any part of the estate, give receipts, prove and draw dividends for debts owed to the bankrupt, redeem pledged or hypothecated property, transfer securities, and deal with property as the bankrupt could.',
+        's.153: with the committee of creditors’ approval, he may (a) carry on the bankrupt’s business for a beneficial winding up, (b) bring or defend legal actions about the estate, (c) accept deferred consideration on a sale, (d) mortgage or pledge property to pay debts, (e) make payments or incur liabilities to obtain property subject to a right or option, (f) refer disputes to arbitration or compromise debts.'
+      ] },
+      { type: 'tip', text: 'Two lists students confuse: s.152 (general powers — no approval needed) and s.153 (needs committee approval). A quick test: anything that risks the estate (running a business, borrowing, litigating, compromising) needs approval.' }
+    ]
+  },
+  {
+    id: 'ibc-13-t02', title: 'The estate of the bankrupt and excluded assets (ss.154–158, 79(14))',
+    key: 'The estate vests in the trustee on the bankruptcy order and includes all property of the bankrupt at the commencement date, the power to exercise rights over property, and property brought in under Chapter V, but excludes excluded assets (basic tools, furniture, religious ornaments, life insurance and a single modest dwelling, within prescribed limits), property held in trust for others, and workmen’s and employees’ provident, pension and gratuity funds.',
+    body: [
+      { type: 'table', label: 'Section 155', title: 'What is in, what is out', rows: [
+        ['In the estate (s.155(1))', 'Not in the estate (s.155(2))'],
+        ['All property belonging to or vested in the bankrupt at the commencement date', 'Excluded assets (s.79(14))'],
+        ['The capacity to exercise, and start proceedings to exercise, powers over property the bankrupt could use for his own benefit, until discharge', 'Property held by the bankrupt on trust for another person'],
+        ['Property brought into the estate under Chapter V (after-acquired property, avoided transactions)', 'Sums due to workmen or employees from provident, pension and gratuity funds'],
+        ['—', 'Assets notified by the Central Government with a financial-sector regulator']
+      ] },
+      { type: 'list', items: [
+        'Excluded assets (s.79(14)): (a) unencumbered tools, books, vehicles and other equipment needed for the debtor’s or bankrupt’s personal use or employment, business or vocation; (b) unencumbered furniture, household equipment and provisions for basic domestic needs of the bankrupt and his immediate family; (c) unencumbered personal ornaments of religious sentiment; (d) unencumbered life insurance policy or pension plan in the name of the debtor or his immediate family; (e) an unencumbered single dwelling unit owned by the debtor, up to a prescribed value; (f) other notified assets. The prescribed value limits are in the Bankruptcy Process Rules — quote them from the rules.',
+        's.154: the estate vests in the trustee on the order, without conveyance or transfer.',
+        's.156: the bankrupt, his banker, agent or anyone holding property, books or records must deliver them to the trustee. s.157: the trustee takes possession and control of all property, books and records; actionable claims are deemed assigned to him without notice.',
+        's.158: any disposition of property by the debtor between filing of the bankruptcy application and the commencement date is void; a person who received property in good faith, for value and without notice of the application is protected.'
+      ] },
+      { type: 'pyq', session: 'June 2024', marks: 5, q: 'Alok Gupta’s assets: he looks after a friend’s ₹1 crore Delhi property; ₹50 lakh is employees’ PF, pension and gratuity money; a residential flat worth ₹2 crore; antiques, silverware and valuables worth ₹50 lakh (unencumbered); an unencumbered insurance policy worth ₹50 lakh; inherited property worth ₹5 crore. What forms his estate?', a: [
+        'Quote s.155(1) (included) and s.155(2) (excluded): excluded assets under s.79(14), property held on trust, and PF, pension and gratuity sums of workmen and employees.',
+        'Out: the friend’s property (held on trust); the ₹50 lakh employees’ funds; the unencumbered insurance policy (excluded asset).',
+        'In: residential flat ₹2 crore (beyond the single-dwelling limit), inherited property ₹5 crore, antiques and silver ₹50 lakh (not needed for basic domestic needs).',
+        'Estate = ₹7.5 crore.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-13-t03', title: 'After-acquired and onerous property (ss.159–163)',
+    key: 'The trustee may claim property the bankrupt acquires or inherits after the commencement date by notice within fifteen days of learning of it (not excluded assets or property acquired after discharge), and may disclaim onerous property — unprofitable contracts or unsaleable property that would create liabilities — by notice, ending the bankrupt’s rights and liabilities in it; leaseholds need notice to every interested person and no objection within fourteen days, and anyone with an interest may challenge a disclaimer before the Authority.',
+    body: [
+      { type: 'list', items: [
+        's.159: claim to after-acquired property by notice to the bankrupt within 15 days of it coming to the trustee’s knowledge; knowledge of a predecessor is attributed to the successor; no claim against a person who acquired rights in good faith for value without notice of the bankruptcy.',
+        's.160: onerous property = (i) any unprofitable contract, and (ii) property in the estate that is unsaleable or not readily saleable, or may give rise to a claim. Disclaimer by notice, even after taking possession or trying to sell; it ends the bankrupt’s rights, interests and liabilities from the date of notice, but affects others only so far as necessary to release the bankrupt; anyone who suffers loss is a creditor for that loss.',
+        's.161: if an interested person applies in writing asking the trustee to decide whether to disclaim, and he does not decide within seven days, he cannot later disclaim that property; it is deemed part of the estate.',
+        's.162: a leasehold interest can be disclaimed only after notice to every interested person and either no objection within 14 days, or the AA allows the disclaimer despite an objection.',
+        's.163: anyone claiming an interest in, or under a liability for, disclaimed property — or an occupier of a disclaimed dwelling house — may apply to the AA, which may vest the property in or deliver it to him.'
+      ] },
+      { type: 'tip', text: 'Questions often give a lease or a loss-making contract in a bankrupt’s estate. Answer: s.160 lets the trustee disclaim; s.162 adds the 14-day objection window for leaseholds; s.161 stops him if he ignored a 7-day request to decide.' }
+    ]
+  },
+  {
+    id: 'ibc-13-t04', title: 'Avoidable transactions: undervalued, preference and extortionate credit (ss.164–167)',
+    key: 'On the trustee’s application the Authority can undo undervalued transactions in the two years before the bankruptcy application (any such transaction with an associate is deemed undervalued, and the ordinary-business defence does not apply to it), preferences given in the six months before (two years for associates) if the bankrupt was influenced by a desire to prefer, and extortionate credit transactions in the two years before the commencement date.',
+    body: [
+      { type: 'table', label: 'Avoidance', title: 'Bankruptcy avoidance provisions', rows: [
+        ['Transaction', 'Section', 'Look-back', 'Test', 'Defence'],
+        ['Undervalued (gift, or consideration significantly less than value)', 's.164', '2 years ending on filing of bankruptcy application; must have triggered bankruptcy', 'Transfer for no or inadequate consideration', 'Ordinary course of business (s.164(5)) — not available for associates'],
+        ['Undervalued with an associate', 's.164(3)', '2 years', 'Deemed undervalued', 'None'],
+        ['Preference to an associate', 's.165(2)', '2 years ending on filing of bankruptcy application', 'Puts creditor or surety in better position; bankrupt influenced by a desire to prefer (s.165(6))', 'No desire to prefer'],
+        ['Preference to others', 's.165(3)', '6 months', 'Same', 'Same'],
+        ['Extortionate credit', 's.167', '2 years ending on the bankruptcy commencement date', 'Exorbitant payments or grossly unfair terms', 'Credit by a regulated lender in compliance with law (s.167(6))']
+      ] },
+      { type: 'list', items: [
+        'Orders (s.164(4), s.165(5)): declare the transaction void; vest property transferred in the trustee; any other order to restore the position. Orders may also require repayment, release security or revive a surety’s obligations, while protecting good-faith purchasers for value.',
+        's.167(3): set aside the debt in whole or part, vary terms, require repayment to the trustee, or surrender of security; sums recovered form part of the estate.',
+        'Associate (s.79(2)): includes relatives (spouse, children, parents, siblings and their spouses), partners, employers and employees, companies under the person’s control, and trustees for the person.',
+        'Compare the CIRP look-backs: preferential (s.43) 1 year / 2 years for related parties; undervalued (s.45) 1 year / 2 years; extortionate (s.50) 2 years; fraudulent (s.49) no limit.'
+      ] },
+      { type: 'pyq', session: 'June 2024', marks: 5, q: 'Alok applied for bankruptcy on 1 April 2022 (admitted 10 April). On 7 April 2022 he sold his shop to Kapil Kalra for ₹50 lakh and gifted the proceeds to his major son. Is the trustee’s doubt about this transaction relevant?', a: [
+        's.164(1)–(2): the trustee may apply for an order on an undervalued transaction made within two years ending on the filing of the bankruptcy application that caused bankruptcy.',
+        's.164(3): a transaction with an associate in the two years before the application is deemed undervalued; a son is a relative and so an associate (s.79(2)); the ordinary-course defence in s.164(5) does not apply to associates.',
+        's.164(4): the AA may declare it void, vest the property in the trustee, and restore the position.',
+        'Conclusion: the gift to the son is an undervalued transaction and the trustee’s doubt is well founded.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-13-t05', title: 'Contracts, set-off, deceased bankrupts and proof of debt (ss.168–173)',
+    key: 'A counterparty to a pre-bankruptcy contract may ask the Authority to discharge obligations and award damages, which are provable as a bankruptcy debt; mutual credits and debts are set off; a deceased bankrupt’s estate is administered the same way after funeral and testamentary expenses; creditors prove debts within fourteen days of the trustee’s notice, with interest only up to the commencement date, and secured creditors prove only for the unsecured balance unless they surrender their security.',
+    body: [
+      { type: 'list', items: [
+        's.168: a party to a contract with the bankrupt (other than the bankrupt) may apply for an order discharging obligations and for damages; damages are a bankruptcy debt; a joint contracting party may sue or be sued without joining the bankrupt.',
+        's.169: if the bankrupt dies, the bankruptcy proceedings continue as if he were alive.',
+        's.170: Chapter V applies to a deceased bankrupt’s estate; the trustee has regard to the legal representatives’ claims for proper funeral and testamentary expenses, which are paid in priority; any surplus after debts, costs and interest goes to the legal representatives.',
+        's.171: the trustee asks each creditor to submit proof of debt within 14 days of preparing the list of creditors (s.132), with particulars of the debt and any security; a decree is valid proof; interest is provable only up to the commencement date; the trustee values debts without a specific value; future debts are provable at a discounted value; he may accept or reject proofs, with reasons.',
+        's.172: a secured creditor may realise the security and prove for the balance, or surrender the security and prove for the whole; if he values the security in his proof, the trustee may redeem it at that value.',
+        's.173: where there are mutual credits, mutual debts or other mutual dealings, an account is taken and sums due set off.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-13-t06', title: 'Dividends and the order of priority (ss.174–178)',
+    key: 'The trustee may pay interim dividends when he has enough funds, reserving for distant, disputed and undetermined claims, and declares a final dividend after notice fixing a last date for claims; late provers cannot disturb dividends already paid but get arrears first; the estate is paid in order — trustee’s costs; workmen’s dues for 24 months and secured debts equally; other employees’ dues for 12 months; government dues for 2 years; then all other debts — with surplus applied to post-commencement interest.',
+    body: [
+      { type: 'table', label: 'Section 178', title: 'Priority of payment from a bankrupt’s estate', rows: [
+        ['Rank', 'Debt'],
+        ['1', 'Costs and expenses of the bankruptcy trustee for the bankruptcy process, in full'],
+        ['2', 'Workmen’s dues for 24 months before the commencement date, and debts owed to secured creditors, equally'],
+        ['3', 'Wages and unpaid dues of employees other than workmen for 12 months before the commencement date'],
+        ['4', 'Amounts due to the Central and State Governments (including to the Consolidated Funds) for the whole or part of 2 years before the commencement date'],
+        ['5', 'All other debts and dues, including unsecured debts'],
+        ['Then', 'Surplus: interest on the debts for the period after the commencement date, ranking equally (s.178(5)–(6))']
+      ] },
+      { type: 'list', items: [
+        's.178(2): each class is paid in full before the next; within a class debts rank equally and abate proportionately if funds are short. s.178(3): a creditor who indemnified or paid to recover or protect an asset may be given an advantage over that asset. s.178(4): unsecured creditors rank equally unless they agree otherwise.',
+        's.178(7)–(8) partnerships: partnership property pays partnership debts first, and each partner’s separate property pays his separate debts first; surplus separate property joins partnership property, and surplus partnership property is shared into partners’ separate estates by their interests.',
+        's.174: interim dividend with notice, keeping provision for creditors far away who had no time to prove, undetermined and disputed claims, and expenses.',
+        's.175: with the committee’s approval, property not readily realisable may be divided among creditors in kind.',
+        's.176: final dividend after notice fixing a final date for claims (which the AA may postpone); after that date the trustee pays expenses, declares the dividend without regard to unproved claims, and any surplus goes to the bankrupt.',
+        's.177: a creditor who proves late cannot disturb dividends already paid, but is paid arrears out of remaining money first; no action lies against the trustee for a dividend, but the AA may order him to pay it with interest.'
+      ] },
+      { type: 'pyq', session: 'June 2024', marks: 5, q: 'Explain the provisions for distribution of the estate of the bankrupt Alok.', a: [
+        's.136: the trustee administers and distributes under Chapter V.',
+        'Set out s.178(1) in five ranks (as in the table) and s.178(2) (equal ranking, abatement).',
+        'Add s.178(3) creditor’s advantage, s.178(4) unsecured equal unless agreed, s.178(5)–(6) surplus to interest, s.178(7)–(8) partnership property.'
+      ] },
+      { type: 'tip', text: 'Do not write the s.53 waterfall for an individual. Section 178 differs: secured creditors share rank 2 with 24 months of workmen’s dues, other employees get 12 months, and government dues (2 years) rank above unsecured creditors.' }
+    ]
+  },
+  {
+    id: 'ibc-13-t07', title: 'Adjudicating Authority, appeals and offences for individuals (ss.179–187)',
+    key: 'The DRT is the Adjudicating Authority for individuals and partnership firms (the NCLT for personal guarantors where the corporate debtor’s case is pending there), civil courts are barred, appeals lie to the DRAT within 30 days (plus 15) and then to the Supreme Court on questions of law within 45 days (plus 15), and false information, concealment and contraventions by debtors, creditors and professionals are punishable.',
+    body: [
+      { type: 'list', items: [
+        's.179(1): the DRT with territorial jurisdiction over the place where the individual ordinarily resides or the firm carries on business is the AA, subject to s.60. s.179(2): it can decide any suit or proceeding by or against the debtor, claims, questions of priority and law or fact arising out of Part III.',
+        's.180: no civil court has jurisdiction over matters the DRT or DRAT can decide; no injunction against their actions.',
+        's.181: appeal from the DRT to the DRAT within 30 days; up to 15 more for sufficient cause.',
+        's.182: appeal from the DRAT to the Supreme Court on a question of law within 45 days; up to 15 more for sufficient cause.',
+        's.183: no civil court has jurisdiction over matters under ss.179–182.',
+        'Offences (ss.184–187): false information or concealment of property by the debtor, wilful contravention by a creditor, and contravention of the Code by a resolution professional or bankruptcy trustee — read the penalty in each section (fines and imprisonment) before quoting.',
+        'Personal guarantors: where the NCLT is the AA (s.60(2)), appeals go to the NCLAT (s.61) and then the Supreme Court (s.62).'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-13-t08', title: 'Open-book kit: Chapter 13',
+    key: 'A one-page finder for administering a bankrupt’s estate: estate, avoidance, proof, priority and appeals, with the June 2024 caselet mapped.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Administration and distribution (Part III, Chapter V)', rows: [
+        ['Issue', 'Section'],
+        ['Trustee’s functions; bankrupt’s duties', 'ss.149, 150'],
+        ['Trustee’s rights; powers; acts needing creditors’ approval', 'ss.151–153'],
+        ['Vesting; estate; delivery; control; void dispositions', 'ss.154–158'],
+        ['After-acquired property', 's.159'],
+        ['Onerous property; disclaimer; leaseholds; challenge', 'ss.160–163'],
+        ['Undervalued; preference; effect; extortionate credit', 'ss.164–167'],
+        ['Contracts; deceased bankrupt', 'ss.168, 170'],
+        ['Proof of debt; secured creditors; mutual credit', 'ss.171–173'],
+        ['Interim dividend; property in kind; final dividend; late claims', 'ss.174–177'],
+        ['Priority', 's.178'],
+        ['DRT; civil court bar; appeals', 'ss.179–183'],
+        ['Offences', 'ss.184–187'],
+        ['Excluded assets; associate', 's.79(14), s.79(2)']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Bankrupt notifies new property or income', '7 days'],
+        ['Trustee claims after-acquired property', '15 days of knowledge'],
+        ['Decide on disclaimer after request', '7 days'],
+        ['Objection to leasehold disclaimer', '14 days'],
+        ['Proof of debt', '14 days of list of creditors'],
+        ['Undervalued look-back', '2 years'],
+        ['Preference look-back', '6 months; 2 years for associates'],
+        ['Extortionate credit', '2 years'],
+        ['Workmen’s dues in priority', '24 months'],
+        ['Other employees', '12 months'],
+        ['Government dues', '2 years'],
+        ['Appeal to DRAT / SC', '30 + 15 / 45 + 15 days']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'June 2024 Question 1 (Alok Gupta) mapped', rows: [
+        ['Part', 'Issue', 'Go to'],
+        ['(a)', 'Sale and gift to son — undervalued transaction', 's.164(3), s.79(2)'],
+        ['(b)', 'Bankrupt acting as director', 's.141(a) (Chapter 12)'],
+        ['(c)', 'Distribution of estate', 's.136, s.178'],
+        ['(d)', 'Assets in the estate', 's.155, s.79(14)'],
+        ['(e)', 'Fresh start process', 's.80 (Chapter 14)']
+      ] }
+    ]
+  }
+];
+LEARN.ibc['ibc-13'].cases = {};
+
+/* ───────────── Chapter 14 · Fresh Start Process ───────────── */
+LEARN.ibc['ibc-14'] = [
+  {
+    id: 'ibc-14-t01', title: 'What a fresh start is and who qualifies (ss.80, 79(19))',
+    key: 'The fresh start process is a debt-waiver route for very poor individuals: a debtor unable to pay may apply to the DRT for discharge of qualifying debts if his gross annual income is at most ₹60,000, assets at most ₹20,000, qualifying debts at most ₹35,000, he owns no dwelling unit, is not an undischarged bankrupt, has no fresh start, insolvency or bankruptcy process pending, and had no fresh start order in the previous twelve months; the provisions are not yet in force.',
+    body: [
+      { type: 'table', label: 'Section 80(2)', title: 'Eligibility conditions', rows: [
+        ['Condition', 'Limit'],
+        ['Gross annual income', '≤ ₹60,000'],
+        ['Aggregate value of assets', '≤ ₹20,000'],
+        ['Aggregate qualifying debts', '≤ ₹35,000'],
+        ['Undischarged bankrupt?', 'Must not be'],
+        ['Dwelling unit', 'Must not own one, encumbered or not'],
+        ['Pending fresh start, insolvency resolution or bankruptcy process', 'None'],
+        ['Previous fresh start order', 'None in the 12 months before the application']
+      ] },
+      { type: 'list', items: [
+        'Qualifying debt (s.79(19)): an amount due, including interest, for a liquidated sum owed under a contract, payable now or later — but not (a) an excluded debt, (b) a debt to the extent it is secured, or (c) a debt incurred within three months before the application.',
+        'Excluded debts never qualify: court fines, damages for negligence, nuisance or breach of obligation, maintenance, student loans, notified debts (s.79(15)).',
+        'Forum: the DRT. The application may be filed personally or through a resolution professional (s.81(1)).',
+        'The BLRC designed it for microfinance borrowers and the very poor, as a “one-time” write-off of small unsecured debts.',
+        'Status: Part III is in force only for personal guarantors to corporate debtors; ss.80–93 have not been notified, so the process is not yet available (check for later notifications).'
+      ] },
+      { type: 'pyq', session: 'June 2024', marks: 5, q: 'What is the fresh start process and what conditions must be met to apply for it?', a: [
+        's.80(1): a debtor unable to pay his debt, meeting the conditions, may apply (personally or through an RP) to the AA for a fresh start for discharge of his qualifying debts.',
+        'List the seven s.80(2) conditions: income ≤₹60,000; assets ≤₹20,000; qualifying debts ≤₹35,000; not an undischarged bankrupt; no dwelling unit; no pending fresh start, IRP or bankruptcy; no fresh start order in the preceding 12 months.',
+        'Define qualifying debt (s.79(19)) with its three exclusions.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-14-t02', title: 'Application and interim moratorium (s.81)',
+    key: 'The application, on affidavit, lists all debts with interest rates and creditors, any security, the debtor’s and his family’s financial information for two years, personal details, reasons, pending legal proceedings and confirmation that no fresh start order was made in the past twelve months; filing starts an interim moratorium that stays all proceedings on his debts until admission or rejection.',
+    body: [
+      { type: 'list', items: [
+        's.81(4) contents (supported by affidavit): (a) list of all debts on the date of application, with amounts, interest and creditors; (b) interest payable and rate; (c) list of security held for any debts; (d) financial information of the debtor and his immediate family for up to two years before the application; (e) personal details; (f) reasons for the application; (g) any legal proceedings commenced against him; (h) confirmation that no fresh start order was made for his qualifying debts in the preceding twelve months.',
+        's.81(2)–(3): the interim moratorium starts on filing and ends on admission or rejection; pending legal actions on any debt are stayed and creditors may not start new ones.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-14-t03', title: 'Resolution professional and admission (ss.82–84)',
+    key: 'If the debtor applies through a resolution professional, the Authority asks the Board within seven days to confirm no disciplinary proceedings are pending, otherwise the Board nominates one; the RP examines the application within ten days, can demand information to be given within seven days, and recommends acceptance or rejection listing qualifying debts and dischargeable amounts; the Authority admits or rejects within fourteen days and sends copies to creditors within two days.',
+    body: [
+      { type: 'list', items: [
+        's.82: RP through whom the application is made is confirmed by the IBBI (direction within seven days of receipt); if the debtor applies personally, the AA directs the Board to nominate an RP.',
+        's.83(1): the RP examines the application within ten days of appointment and reports, recommending acceptance or rejection, with details of amounts he considers qualifying debts and liabilities eligible for discharge under s.92(3).',
+        's.83(3)–(4): he may call for information or explanation from the debtor or others, to be given within seven days.',
+        's.83: he presumes the debtor is unable to pay if the information supports it and there are no reasonable grounds to think otherwise; he must reject it if (a) the debtor does not meet the s.80 conditions, (b) the debts disclosed are not qualifying debts, or (c) the debtor deliberately made a false representation or omission. Reasons are recorded and a copy goes to the debtor.',
+        's.84: the AA admits or rejects within 14 days of the report; an admission order states the qualifying debts and other amounts eligible for discharge; copies to creditors within two days.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-14-t04', title: 'Moratorium and restrictions on the debtor (s.85)',
+    key: 'From admission a 180-day moratorium stays all actions on the debtor’s debts, and during it the debtor may not act as or be concerned with a company director, dispose of or alienate assets, or travel abroad without the Authority’s permission, and must tell business partners and counterparties above a prescribed value about the process.',
+    body: [
+      { type: 'list', items: [
+        's.85(1)–(2): moratorium from admission for 180 days, unless the admission order is revoked under s.91(2); pending actions in respect of any debt are stayed; creditors cannot start actions.',
+        's.85(3) restrictions on the debtor during the moratorium: (a) not act as a director or take part in promotion, formation or management of a company; (b) not dispose of or alienate any asset; (c) inform business partners; (d) inform counterparties before financial or commercial transactions above a notified value; (e) disclose the name under which he does business if different from the application; (f) not travel outside India without the AA’s permission.'
+      ] },
+      { type: 'table', label: 'Compare', title: 'Personal restrictions across Part III', rows: [
+        ['Restriction', 'Fresh start (s.85(3))', 'Insolvency resolution', 'Bankruptcy (s.141)'],
+        ['Act as company director', 'Barred', 'No statutory bar', 'Barred'],
+        ['Dispose of assets', 'Barred', 'Barred during moratorium (s.101(2)(c))', 'Estate vests in trustee'],
+        ['Inform partners and counterparties', 'Yes', '—', 'Yes'],
+        ['Overseas travel', 'Needs AA permission', '—', 'Needs AA permission'],
+        ['Borrow or charge', '—', '—', 'Needs trustee’s sanction']
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-14-t05', title: 'Creditors’ objections and challenges (ss.86–91)',
+    key: 'A creditor named in the admission order may object to the resolution professional within ten days, only that a debt was wrongly included as qualifying or its details are wrong; the RP decides within ten days and amends the list; the debtor or a creditor may challenge the RP’s decision before the Authority within ten days for lack of hearing, collusion or non-compliance; the RP can be replaced, and the admission revoked within fourteen days if the debtor becomes ineligible, breaches the restrictions or acts mala fide.',
+    body: [
+      { type: 'list', items: [
+        's.86(1): objection within ten days of receipt of the s.84 order, only on (a) inclusion of a debt as a qualifying debt, or (b) incorrect details of a qualifying debt.',
+        's.86(2)–(4): by application to the RP with documents; the RP examines and accepts or rejects within ten days and prepares an amended list of qualifying debts, applying to the AA for directions if needed.',
+        's.87: application to the AA within ten days of the RP’s decision, on grounds that (a) no opportunity to make a representation was given, (b) the RP colluded with the other party, or (c) the RP did not comply with s.86.',
+        's.88: general duties of the debtor — make available information and attend meetings as required, inform the RP as soon as reasonably possible of any material error or omission, or any change in financial circumstances that affects the process.',
+        's.89: replacement of the RP — application by debtor or creditor; the AA refers to the Board within seven days and the Board recommends within ten days.',
+        's.90: the RP may apply to the AA for directions.',
+        's.91: the RP may seek revocation of the admission order if (a) the debtor becomes ineligible due to changed circumstances, (b) the debtor breaches s.85(3) restrictions, or (c) the debtor acts mala fide and wilfully fails to comply; the AA decides within 14 days; on revocation the moratorium and fresh start end.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-14-t06', title: 'Discharge order and standard of conduct (ss.92–93)',
+    key: 'At least seven days before the 180-day moratorium ends, the resolution professional files the final list of qualifying debts, and at the end of the moratorium the Authority discharges the debtor from those debts and from penalties, interest and other contractual sums on them from the date of application; discharge does not release excluded or non-qualifying debts or other persons liable for the same debts, and the RP must follow the IBBI code of conduct.',
+    body: [
+      { type: 'list', items: [
+        's.92(1): final list of qualifying debts to the AA at least seven days before the end of the moratorium.',
+        's.92(2): discharge order at the end of the moratorium, discharging the debtor from qualifying debts.',
+        's.92(3): also discharged — (a) penalties on qualifying debts, (b) interest including penal interest, and (c) other contractual sums, in each case from the date of application to the date of the discharge order.',
+        'The discharge order does not discharge any other person (co-debtor, guarantor) from liability for the qualifying debts; excluded and non-qualifying debts survive.',
+        'A further fresh start is barred for 12 months after this order (s.80(2)(g)).',
+        's.93: the RP performs his functions under the code of conduct (s.208).'
+      ] },
+      { type: 'example', text: 'A street vendor earning ₹48,000 a year, with assets of ₹12,000 and no home, owes ₹30,000 to two microfinance lenders (unsecured, borrowed eight months ago) and ₹4,000 in a court fine. He applies through an RP on 1 June; the interim moratorium starts. The RP reports by 11 June; the DRT admits on 20 June; the 180-day moratorium runs to 16 December. A lender objects within ten days of receiving the order, arguing that ₹6,000 was borrowed in March (less than three months before the application) and is not a qualifying debt — the RP agrees and amends the list. The RP files the final list by 9 December; on 16 December the DRT discharges ₹24,000 plus penalties and interest since 1 June. The ₹6,000 recent loan and the ₹4,000 fine remain payable.' }
+    ]
+  },
+  {
+    id: 'ibc-14-t07', title: 'Open-book kit: Chapter 14',
+    key: 'A one-page finder for the fresh start process: limits, timelines and the June 2024 question.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Fresh start (Part III, Chapter II)', rows: [
+        ['Issue', 'Section'],
+        ['Eligibility', 's.80'],
+        ['Application; interim moratorium', 's.81'],
+        ['Appointment of RP', 's.82'],
+        ['RP’s examination and report', 's.83'],
+        ['Admission or rejection', 's.84'],
+        ['Moratorium; restrictions on debtor', 's.85'],
+        ['Creditors’ objections', 's.86'],
+        ['Challenge to RP’s decision', 's.87'],
+        ['Debtor’s duties; replacement of RP; directions', 'ss.88–90'],
+        ['Revocation of admission', 's.91'],
+        ['Discharge order', 's.92'],
+        ['Standard of conduct', 's.93'],
+        ['Qualifying debt; excluded debt', 's.79(19), s.79(15)']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Income / assets / debts', '₹60,000 / ₹20,000 / ₹35,000'],
+        ['Debts incurred recently excluded', '3 months before application'],
+        ['Bar on repeat', '12 months'],
+        ['Board direction / RP report', '7 / 10 days'],
+        ['Information to RP', '7 days'],
+        ['AA order / copies to creditors', '14 / 2 days'],
+        ['Moratorium', '180 days'],
+        ['Creditor objection / RP decision / challenge', '10 / 10 / 10 days'],
+        ['Revocation decision', '14 days'],
+        ['Final list before end of moratorium', '7 days']
+      ] },
+      { type: 'tip', text: 'Ten-day rules dominate this chapter (RP report, objections, RP decision, challenge). If an answer needs a time limit for any step after admission and you cannot find it, check s.86–87 first.' }
+    ]
+  }
+];
+LEARN.ibc['ibc-14'].cases = {};
+
+/* ───────────── Chapter 15 · Professional and Ethical Practices for Insolvency Practitioners ───────────── */
+LEARN.ibc['ibc-15'] = [
+  {
+    id: 'ibc-15-t01', title: 'Insolvency professionals in the Code’s architecture',
+    key: 'Insolvency professionals are one of four pillars of the Code’s institutions — with the IBBI as regulator, information utilities and the Adjudicating Authorities — and act as interim resolution professional, resolution professional, liquidator and bankruptcy trustee; they are regulated in two tiers, by their insolvency professional agency as front-line regulator and by the IBBI, which registers them and takes disciplinary action.',
+    body: [
+      { type: 'table', label: 'Roles', title: 'One profession, four hats', rows: [
+        ['Role', 'Process', 'Appointed by', 'Core task'],
+        ['Interim resolution professional', 'CIRP (s.16)', 'NCLT on applicant’s proposal or IBBI recommendation', 'Take over management; collate claims; constitute CoC'],
+        ['Resolution professional', 'CIRP (s.22), PPIRP, Part III resolution', 'CoC (≥66%) / NCLT', 'Run the CD as a going concern; invite and check plans'],
+        ['Liquidator', 'Liquidation (s.34), voluntary liquidation (s.59)', 'NCLT / members', 'Realise and distribute assets'],
+        ['Bankruptcy trustee', 'Bankruptcy (s.125)', 'AA on IBBI confirmation', 'Administer and distribute the bankrupt’s estate']
+      ] },
+      { type: 'list', items: [
+        'Definition (s.3(19)): a person enrolled with an insolvency professional agency as its member and registered with the IBBI as an insolvency professional under s.207.',
+        'Insolvency professional agencies (s.3(20), ss.199–206): Indian Institute of Insolvency Professionals of ICAI, ICSI Institute of Insolvency Professionals, and the Insolvency Professional Agency of Institute of Cost Accountants of India. They enrol members, set bye-laws, monitor, issue authorisations for assignment and take first-level disciplinary action.',
+        'Insolvency professional entities: companies, LLPs or partnerships whose majority of partners or directors are IPs, recognised by the IBBI to provide support services to IPs (an IPE cannot itself be appointed).',
+        'Regulatory framework: the Code; IBBI (Insolvency Professionals) Regulations, 2016; IBBI (Model Bye-Laws and Governing Board of IPAs) Regulations, 2016; CIRP, Liquidation and other process regulations; IBBI (Grievance and Complaint Handling Procedure) Regulations, 2017; IBBI (Inspection and Investigation) Regulations, 2017.',
+        'The BLRC described the IP as the pillar that makes the Code work without an over-burdened court: the IP is an officer of the AA who runs the process, while creditors decide the commercial questions.'
+      ] },
+      { type: 'caselaw', text: 'Manish Kumar v Union of India (SC, 19 January 2021): the RP examines each resolution plan against s.30(2); the IRP may or may not continue as RP, but an RP must be appointed; “the show is run by the Resolution Professional, subject to the control of the Committee of Creditors.”' }
+    ]
+  },
+  {
+    id: 'ibc-15-t02', title: 'Registration, fitness and authorisation for assignment',
+    key: 'To register, an individual must pass the Limited Insolvency Examination, complete the pre-registration educational course and meet an experience route in the IP Regulations, enrol with an IPA and be fit and proper — judged on integrity, reputation and character, absence of convictions and restraint orders, and competence including financial solvency and net worth; to take any assignment an IP also needs a valid authorisation for assignment from his IPA.',
+    body: [
+      { type: 'list', items: [
+        'Registration (s.207; IP Regulations, Chapter III): application to the IBBI through the IPA after enrolment; certificate of registration issued with conditions in reg 7(2).',
+        'Qualification routes (reg 5, amended several times — check the current text): passing the Limited Insolvency Examination within the prescribed period before applying, completing the pre-registration educational course, and either professional experience (e.g. 10 years as a member of ICAI, ICSI, ICMAI or the Bar Council), management experience after graduation, or the Graduate Insolvency Programme.',
+        'Ineligible (reg 4): a minor; a non-resident; a person of unsound mind; an undischarged insolvent or applicant to be adjudged insolvent; a person convicted by a competent court of an offence with imprisonment of six months or more, or involving moral turpitude, within the specified period; one whose registration has been suspended or cancelled; and a person who is not fit and proper.',
+        'Fit and proper (Explanation to reg 4(g)): the IBBI may consider any factor, including (i) integrity, reputation and character, (ii) absence of convictions and restraint orders, and (iii) competence, including financial solvency and net worth.',
+        'Conditions of registration (reg 7(2)): abide by the Code, regulations, guidelines and IPA bye-laws; follow the Code of Conduct in the First Schedule (reg 7(2)(h)); undergo continuing professional education; display the registration number; pay the IBBI a fee based on professional fees earned (check the current rate).',
+        'Authorisation for assignment (reg 7A): an IP may not accept or undertake any assignment after 31 December 2019 without a valid AFA issued by his IPA; it is issued for a limited period and renewable; IPA bye-laws bar issuing it in specified cases, such as to an IP who has reached 70 years of age (check the bye-laws).'
+      ] },
+      { type: 'pyq', session: 'June 2026', marks: 3, q: 'Mr. Bikram Kumar applied to the IBBI for registration as an IP. He had a prior conviction for financial fraud, was under an existing restraint order of a regulator, and had negative net worth and doubtful solvency. On what criteria would the IBBI reject the application?', a: [
+        'Reg 4(g) of the IBBI (Insolvency Professionals) Regulations, 2016: an individual who is not fit and proper is ineligible.',
+        'Explanation to reg 4(g): the Board may consider any factor, including (i) integrity, reputation and character; (ii) absence of convictions and restraint orders; (iii) competence, including financial solvency and net worth.',
+        'Apply: conviction for financial fraud and a restraint order fail (i) and (ii); negative net worth fails (iii); registration would be rejected.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-15-t03', title: 'Independence: who can be IRP or RP (CIRP reg 3)',
+    key: 'An insolvency professional may act as IRP or RP only if he and every partner or director of his insolvency professional entity are independent of the corporate debtor — eligible to be its independent director under s.149, not a related party, and not an employee, proprietor or partner of its auditors, secretarial or cost auditors, or of a legal or consulting firm whose dealings with it reached five per cent of that firm’s turnover in the last three financial years — and he must disclose any conflict and refuse appointments that compromise his independence.',
+    body: [
+      { type: 'list', items: [
+        'CIRP reg 3(1) Explanation — independent if he: (a) is eligible to be appointed independent director of the corporate debtor under s.149 of the Companies Act, 2013 (if a company); (b) is not a related party; (c) is not an employee, proprietor or partner of (i) its firm of auditors, secretarial auditors or cost auditors, or (ii) a legal or consulting firm whose transactions with the corporate debtor amounted to 5% or more of that firm’s gross turnover in the last three financial years.',
+        'Disclosure: the IRP or RP discloses relationships with the corporate debtor, creditors and professionals to the IPA within the specified time, and the IPA publishes them (reg 3 and IBBI circulars).',
+        'Code of conduct cl. 7: an IP shall not take up an assignment if he, a relative, a partner or director of his IPE, or the IPE itself is not independent of the debtor.',
+        'Code cl. 8: he must disclose any conflict of interest promptly, and refrain from acting if it arises.',
+        'Code cl. 6: in liquidation or bankruptcy, he or his relatives must not knowingly acquire the debtor’s assets, unless there was no impairment of objectivity and the IBBI approves.'
+      ] },
+      { type: 'tip', text: 'For a question on whether an IP can be appointed, run reg 3(1)’s three-limb test (s.149 independence, not related party, not auditor or 5%-turnover adviser) and then the code’s cl. 7 (relatives, IPE partners). A related-party or auditor link is fatal even if the IP personally gains nothing.' }
+    ]
+  },
+  {
+    id: 'ibc-15-t04', title: 'The Code of Conduct (First Schedule to the IP Regulations)',
+    key: 'Every IP must follow the First Schedule code: integrity and objectivity, independence and impartiality, professional competence, representing correct facts, timeliness, information management, confidentiality, limits on occupation and employment (no more than ten CIRP assignments at once, at most three with admitted claims above ₹1,000 crore, and a one-year cooling-off with major stakeholders), transparent and reasonable remuneration with full disclosure, and no gifts or hospitality that could compromise independence.',
+    body: [
+      { type: 'table', label: 'First Schedule', title: 'Code of Conduct at a glance', rows: [
+        ['Head', 'Clauses (approx.)', 'Core rule'],
+        ['Integrity and objectivity', '1–4', 'Honest, straightforward and forthright; no misrepresentation; no influence by others’ interests; impartial'],
+        ['Independence and impartiality', '5–8', 'Independent of external influence; no acquisition of debtor’s assets in liquidation or bankruptcy; no assignment where he, relatives or IPE are not independent; disclose conflicts'],
+        ['Professional competence', '9–10', 'Maintain competence; continuing professional education'],
+        ['Representation of correct facts', '11–12', 'Inform stakeholders accurately; correct misapprehensions'],
+        ['Timeliness', '13–14', 'Adhere to time limits; avoid delay'],
+        ['Information management', '15–19', 'Records of decisions with reasons; no private communication with stakeholders; cooperate with inspections; provide information to IBBI and IPA'],
+        ['Confidentiality', '21', 'Do not disclose confidential information without authority'],
+        ['Occupation, employability and restrictions', '22–24', 'Not too many assignments (≤10 CIRPs, ≤3 above ₹1,000 crore claims); no employment while holding AFA or assignment; 1-year cooling-off; no engaging relatives or related parties'],
+        ['Remuneration and costs', '25–27', 'Transparent, reasonable fee; disclose fees of IP, IPE and professionals to IPA; bills in own name through banking channel; no undisclosed fees; no sharing of fees with appointees; disclose all process costs'],
+        ['Gifts and hospitality', '28', 'No gifts or hospitality that undermine or appear to undermine independence; no offers to obtain work']
+      ] },
+      { type: 'list', items: [
+        'Cl. 22 clarification (22 July 2021): an IP may not at any time hold more than ten assignments as RP in CIRP, of which not more than three may have admitted claims exceeding ₹1,000 crore each.',
+        'Cl. 23: no employment while holding a valid AFA or undertaking an assignment.',
+        'Cl. 23A: after conducting a CIRP, the IP and his relatives may not take employment (other than through open competitive recruitment) with, or render non-Code professional services to, a creditor with more than 10% voting power, the successful resolution applicant, the corporate debtor or their related parties, for one year from cessation.',
+        'Cl. 23B–23C: no engaging relatives or related parties for work on his assignment, and no services on an assignment run by a relative or related party.',
+        'IDBI Bank v Lanco Infratech (NCLT Hyderabad, 7 August 2017): the Bench declined to appoint an IP already handling three large assignments, because he could not devote adequate time — an early instance of what cl. 22 now caps.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-15-t05', title: 'Fees, costs and excessive charges',
+    key: 'An IP’s fee must be transparent, a reasonable reflection of work properly done and consistent with the regulations; he must disclose his own, his entity’s and engaged professionals’ fees to his IPA, invoice through banking channels, accept nothing undisclosed or unapproved and share nothing with appointees; tribunals and the IBBI have cut exorbitant fees and suspended IPs whose support costs bore no relation to the work.',
+    body: [
+      { type: 'list', items: [
+        'Cl. 25: remuneration charged transparently, reasonably reflecting work necessarily and properly undertaken, consistent with regulations. Cl. 25A: disclose to the IPA the fee of the IP, the IPE and professionals engaged; the IPA publishes it. Cl. 25B–25C: bills in own name, paid through banking channels; same for the IPE and professionals.',
+        'Cl. 26: no fees or charges other than those disclosed to and approved by those fixing remuneration. Cl. 26A: no accepting or sharing fees from professionals or support-service providers appointed in the process. Cl. 27: disclose all process costs to stakeholders.',
+        'Fee setting: in CIRP, the applicant proposes and the AA fixes the IRP’s fee; the CoC fixes the RP’s fee and costs (CIRP reg 34); since 2022 reg 34B prescribes a minimum fixed monthly fee scale by claim size and allows a performance-linked fee (check current amounts). Insolvency resolution process costs are paid first in a resolution plan and in the s.53 waterfall.',
+        'Anurag Nirbhaya v Anuj Maheshwari (NCLT, 14 October 2019): an RP claimed ₹12 lakh for the first month and ₹11 lakh a month thereafter; the Bench called the claim exorbitant, noting it generally allowed about ₹1 lakh a month.',
+        'Punjab National Bank v Divyajyoti Sponge Iron (NCLT, 13 March 2018): the Bench criticised a lump-sum RP fee fixed by the CoC without regard to the corporate debtor’s fate and the volume, nature and complexity of the work.'
+      ] },
+      { type: 'pyq', session: 'June 2024', marks: 10, q: 'Sanjay Garg, IRP and later RP of Saturn Toys Ltd, was chosen through a financial creditor’s bidding process along with H & M to provide infrastructure, personnel and back-office support, at 19 times his own fee. He did not disclose separately the payments to himself, H & M and other professionals, and raised invoices above the approved amounts. The IBBI Disciplinary Committee found the support cost not a reasonable reflection of work and his conduct not straightforward. Is he liable?', a: [
+        'Framework: reg 7(2)(h) IP Regulations — registration conditional on following the First Schedule Code of Conduct; list its heads.',
+        'Breaches: cl. 1 (integrity — honest, straightforward, forthright); cl. 25 (fee a reasonable reflection of work); cl. 25A (disclosure of IP, IPE and professionals’ fees to the IPA); cl. 26 (no fee beyond what is disclosed and approved); cl. 27 (disclose all costs).',
+        'Authorities: Anurag Nirbhaya v Anuj Maheshwari (exorbitant fee), PNB v Divyajyoti Sponge Iron (lump-sum fee without application of mind); IBBI DC orders suspending IPs for abnormal fees (e.g. two-year suspension with re-training).',
+        'Conclusion: Sanjay Garg is liable under the Code of Conduct and can face suspension or cancellation and penalties under s.220.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-15-t06', title: 'Duties in practice: what the courts expect of the IRP/RP',
+    key: 'The Supreme Court treats the RP as an administrator and facilitator, not an adjudicator: he examines and confirms that plans comply with s.30(2) but does not decide their legality (ArcelorMittal), needs CoC approval for s.28 matters (Sandeep Khaitan), must explain delays when filing the final forms (V. Nagarajan), and can seek the Adjudicating Authority’s help, including police protection, when promoters obstruct him.',
+    body: [
+      { type: 'list', items: [
+        'ArcelorMittal India v Satish Kumar Gupta (SC, 4 October 2018): the RP only “examines” and “confirms” that each plan conforms to s.30(2); s.30(2)(e) does not empower him to “decide” whether a plan contravenes law; he should attach his due-diligence report to each plan for the CoC.',
+        'Sandeep Khaitan v JSVM Plywood (SC, 22 April 2021): the RP has the IRP’s powers (s.23(2)) and must seek prior CoC approval for s.28 matters; IRP/RP decisions must be guided purely by the Code’s object.',
+        'V. Nagarajan v SKS Ispat (SC, 22 October 2021): the RP is responsible for timeliness and must file the forms under CIRP reg 40B, explaining delays, when submitting Form H with the successful plan.',
+        'Powers to obtain cooperation: s.19 — personnel and promoters must cooperate; the IRP/RP may apply to the AA for directions (s.19(3)); s.70 punishes misconduct during CIRP.',
+        'Information rights (CIRP reg 4): access to books held with depositories, professional advisers, information utilities, registries, promoters and directors, and contractual counterparties; personnel must provide information within the time specified.',
+        'Records (cl. 16): written contemporaneous records of decisions, reasons and evidence; cl. 17: no private communication with stakeholders.'
+      ] },
+      { type: 'pyq', session: 'June 2025', marks: 5, q: 'An RP or liquidator faces possible physical assault and non-cooperation from participants. Can he seek police protection through the Adjudicating Authority? Cite a case and explain the AA’s powers.', a: [
+        'Punjab National Bank v Mintri Tea Co. (NCLT Kolkata, 2018): the NCLT directed the Superintendent of Police to give adequate protection so the RP could take over management.',
+        'The Bench expected the corporate debtor to cooperate fully, failing which action would follow under s.70.',
+        'Powers: s.19(2)–(3) (application to the AA for directions where personnel do not cooperate); s.60(5) (AA’s wide jurisdiction over matters in the insolvency); s.34(3)/s.35 for liquidators; NCLT Rules rule 11 (inherent powers).'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-15-t07', title: 'Inspection, discipline and penalties (ss.208, 217–220)',
+    key: 'An IP must take reasonable care, follow the code, permit inspection and furnish records (s.208); complaints go to the IBBI, which may inspect or investigate, issue a show-cause notice and refer the matter to its Disciplinary Committee, which can suspend or cancel registration, issue directions such as re-training, and impose penalties up to three times the loss caused or gain made, or ₹1 crore where neither can be quantified.',
+    body: [
+      { type: 'list', items: [
+        's.208(1)–(2): functions — taking on assignments as IRP, RP, liquidator, bankruptcy trustee; obligations — reasonable care and diligence, comply with the Code, regulations and IPA bye-laws, allow inspection, submit records, and perform functions as specified.',
+        's.217: any aggrieved person may complain to the IBBI against an IP, IPA or IU.',
+        's.218: investigation by an investigating authority, which reports within the specified time. s.219: show-cause notice after investigation.',
+        's.220: the Disciplinary Committee may suspend or cancel registration, impose monetary penalty, or direct other measures; penalty up to three times the loss caused or unlawful gain made, or up to ₹1 crore where not quantifiable (check s.220(2)–(2A)); it may also order disgorgement and refer offences for prosecution.',
+        'IPA level: monitoring, grievance redressal and first-level disciplinary action under its bye-laws, including against AFA holders.',
+        'Typical IBBI DC orders: suspension for charging abnormal fees, using stale information, signing term sheets with persons not competent to fix fees; suspension for failing to file Form H explanations; cancellation for misrepresentation in registration.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-15-t08', title: 'Open-book kit: Chapter 15',
+    key: 'A one-page finder for IP ethics: regulations, code clauses, numbers and cases.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Where the rules are', rows: [
+        ['Issue', 'Provision'],
+        ['IP and IPA defined', 's.3(19), s.3(20)'],
+        ['Registration; functions and obligations', 'ss.207, 208'],
+        ['IPAs', 'ss.199–206'],
+        ['Complaints; investigation; show cause; DC', 'ss.217–220'],
+        ['Ineligibility; fit and proper', 'IP Regs reg 4'],
+        ['Qualifications', 'IP Regs reg 5'],
+        ['Conditions of registration; code of conduct', 'IP Regs reg 7(2), (2)(h); First Schedule'],
+        ['Authorisation for assignment', 'IP Regs reg 7A'],
+        ['Independence for IRP/RP', 'CIRP Regs reg 3'],
+        ['IRP/RP access to information', 'CIRP Regs reg 4'],
+        ['Fees and costs', 'CIRP Regs regs 33, 34, 34B'],
+        ['Cooperation and directions', 's.19(2)–(3)'],
+        ['Punishment for misconduct in CIRP', 's.70']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Max CIRP assignments at a time', '10'],
+        ['Of which, admitted claims > ₹1,000 crore', '≤3'],
+        ['Cooling-off after CIRP', '1 year (creditors >10% vote, SRA, CD, related parties)'],
+        ['Adviser turnover test for independence', '5% of firm’s gross turnover in last 3 FYs'],
+        ['AFA age bar (bye-laws)', '70 years'],
+        ['DC penalty', '3× loss or gain; ₹1 crore if not quantifiable']
+      ] },
+      { type: 'table', label: 'Case finder', title: 'Cite this for that', rows: [
+        ['Issue', 'Case'],
+        ['RP examines, CoC decides', 'ArcelorMittal v Satish Kumar Gupta (SC 2018)'],
+        ['RP runs the show under CoC control', 'Manish Kumar v UoI (SC 2021)'],
+        ['RP needs CoC approval for s.28', 'Sandeep Khaitan v JSVM Plywood (SC 2021)'],
+        ['RP responsible for timelines; reg 40B', 'V. Nagarajan v SKS Ispat (SC 2021)'],
+        ['Too many assignments', 'IDBI Bank v Lanco Infratech (NCLT 2017)'],
+        ['Exorbitant fee', 'Anurag Nirbhaya v Anuj Maheshwari (NCLT 2019)'],
+        ['Lump-sum fee without application of mind', 'PNB v Divyajyoti Sponge Iron (NCLT 2018)'],
+        ['Police protection for RP', 'PNB v Mintri Tea (NCLT Kolkata 2018)']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'IP ethics in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2024', 'Code of conduct and excessive support-service fees', '10'],
+        ['June 2025', 'Police protection for RP / liquidator', '5'],
+        ['June 2026', 'Fit and proper criteria for registration', '3']
+      ] }
+    ]
+  }
+];
+LEARN.ibc['ibc-15'].cases = {};
+
+/* ───────────── Chapter 16 · Group Insolvency ───────────── */
+LEARN.ibc['ibc-16'] = [
+  {
+    id: 'ibc-16-t01', title: 'Why group insolvency matters and where the Code stands',
+    key: 'Businesses run through groups of companies whose finances, assets and operations interlock, but the Code treats each corporate debtor separately; apart from sending a debtor and its guarantor to the same NCLT (s.60(2)–(3)), it has no group framework, so tribunals have built procedural and substantive consolidation case by case, while committees have recommended a voluntary, phased domestic framework.',
+    body: [
+      { type: 'list', items: [
+        'Problem: separate CIRPs for interlinked companies lead to conflicting orders, duplicated costs, piecemeal sale of assets that are worth more together, and value shifted between group members.',
+        'What the Code has: s.60(2)–(3) (corporate debtor, corporate guarantor and personal guarantor before the same NCLT); avoidance and fraudulent-trading provisions (ss.43–51, 66) that reach intra-group transfers; related-party rules (s.5(24), s.21, s.29A).',
+        'Advantages of a group framework: information symmetry; lower costs; value maximisation by selling the business as a whole; lower cost of capital; certainty for stakeholders; saving judicial time.',
+        'Challenges: possibly higher cost of capital for groups; framework costs that reduce recovery; unfair capture of value by some stakeholders (e.g. creditors of a weak member gaining at the expense of a strong one).',
+        'Two techniques: procedural coordination — separate estates, coordinated administration (joint hearing, common IP, shared information); substantive consolidation — assets and liabilities of members pooled as one estate (exceptional, because it overrides separate legal personality).',
+        'Reports: IBBI Working Group on Group Insolvency (report 23 September 2019); Cross Border Insolvency Rules/Regulations Committee (CBIRC) report on group insolvency (December 2021). An IBC amendment to enable a group framework was proposed in 2025 — check whether it has been enacted.'
+      ] },
+      { type: 'tip', text: 'Open any group-insolvency answer by saying the Code has no group provisions except s.60(2)–(3), then show how tribunals filled the gap (Videocon, Sachet, Amrapali) and what committees recommend. That structure covers the usual “discuss” question.' }
+    ]
+  },
+  {
+    id: 'ibc-16-t02', title: 'UNCITRAL Model Law on Enterprise Group Insolvency (2019)',
+    key: 'The 2019 UNCITRAL Model Law on Enterprise Group Insolvency promotes cooperation between courts and insolvency representatives across group members and states, a group insolvency solution for all or part of a group developed in a planning proceeding led by a group representative, and cross-border recognition of that solution, while protecting each member’s creditors; India has not adopted it.',
+    body: [
+      { type: 'list', items: [
+        'Objectives: (a) cooperation between courts of this and foreign states; (b) cooperation between insolvency representatives; (c) a group insolvency solution for the whole or part of a group and its recognition in several states; (d) fair and efficient administration protecting all creditors and the debtors; (e) protecting and maximising combined value; (f) rescuing financially troubled groups, protecting investment and jobs; (g) adequate protection of creditors of each participating member.',
+        'Key concepts: enterprise group (two or more enterprises interconnected by control or significant ownership); control (capacity to determine, directly or indirectly, operating and financial policies); planning proceeding (a main proceeding in which a group representative develops the group solution); group representative; synthetic proceedings (treating foreign creditors as if a local non-main proceeding had been opened, to avoid opening one).',
+        'Relationship: it builds on the 1997 Model Law on Cross-Border Insolvency (single entity) and the 2018 Model Law on Recognition and Enforcement of Insolvency-Related Judgments.',
+        'CBIRC (2021): do not adopt the MLEGI now; consider it after single-entity cross-border law is enacted and has been tested.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-16-t03', title: 'Working Group on Group Insolvency (2019)',
+    key: 'The IBBI Working Group recommended an enabling, voluntary framework introduced in phases — first procedural coordination of domestic group companies in default plus rules against perverse behaviour, later cross-border group insolvency and substantive consolidation — with cooperation and information sharing mandatory, and a group defined as holding, subsidiary and associate companies plus others the tribunal finds intrinsically linked.',
+    body: [
+      { type: 'list', items: [
+        '(1) Enabling and voluntary; only communication, cooperation and information sharing mandatory for IPs, AAs and CoCs of group companies in CIRP.',
+        '(2) Phased: phase 1 — procedural coordination of domestic companies and rules against perverse behaviour; later — cross-border group insolvency and substantive consolidation, based on experience.',
+        '(3) “Corporate group” = holding, subsidiary and associate companies under the Companies Act, 2013; the AA may add companies so intrinsically linked as to be part of a group in commercial understanding. Coordination applies only to members in default covered by the Code; perverse-behaviour rules apply to all members, solvent or not.',
+        '(4) Elements of procedural coordination: joint application; communication, cooperation and information sharing; a single IP and a single AA; a group creditors’ committee; group coordination proceedings.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-16-t04', title: 'CBIRC report on group insolvency (December 2021)',
+    key: 'The CBIRC recommended a voluntary, flexible domestic group framework for companies and LLPs in CIRP or liquidation (not financial service providers or solvent members): a broad definition of group based on control and significant ownership of 26% or more; joint applications; a single NCLT; an optional common IP; an advisory group CoC; mandatory cooperation; and group coordination proceedings with a group coordinator whose group strategy needs 66% approval in each participating CoC — but no statutory substantive consolidation yet.',
+    body: [
+      { type: 'table', label: 'CBIRC 2021', title: 'Twenty recommendations in brief', rows: [
+        ['Theme', 'Recommendation'],
+        ['Nature', 'Voluntary, flexible, enabling; phased; domestic first (i)'],
+        ['MLEGI', 'Not adopted now (ii)'],
+        ['Substantive consolidation', 'Left to case law; exceptional remedy (iii)'],
+        ['Definition of group', 'Two or more corporate debtors interconnected by control or significant ownership; companies and LLPs; not FSPs under s.227 (iv)'],
+        ['Scope', 'Only members in CIRP or liquidation; not solvent members (v)'],
+        ['Joint application', 'Allowed before an NCLT with jurisdiction over any member; separate form per debtor (vii)'],
+        ['Single AA', 'All proceedings transferred to the NCLT that first admitted a group member (viii)'],
+        ['Common IP', 'May be appointed; must refuse if conflicted (ix)'],
+        ['Group CoC (outside coordination)', 'Discretionary; procedural assistance only, no decisions on substantive rights (x)'],
+        ['Cooperation', 'Mandatory among CoCs and IPs of group members (xi)'],
+        ['Group coordination proceeding', 'Opened by NCLT on application of two or more CoCs (or liquidators); group coordinator appointed (xii)'],
+        ['Opt-in / opt-out', 'Voluntary; opt in within 30 days (later with 50% approval of each participating CoC); opt out until group strategy approved (xiii)'],
+        ['Group CoC (in coordination)', 'Functions delegated by member CoCs; cannot approve resolution plans (xiv)'],
+        ['Group strategy', 'Developed by coordinator; approved by 66% of voting share of each participating CoC; liquidator decides for a member in liquidation; binding once filed (xv–xvi)'],
+        ['Termination', 'Strategy implemented; requisite majority approves; or no strategy feasible (xvii)'],
+        ['Costs and time', 'Part of each member’s process costs; additional 90 days for CIRP (xviii)'],
+        ['Perverse behaviour', 'Existing avoidance and wrongful-trading rules suffice for now (xix)'],
+        ['Capacity', 'Capacity building and technology (xx)']
+      ] },
+      { type: 'list', items: [
+        'Control: the right to appoint a majority of directors or key managerial personnel, or to control management or policy decisions, exercisable by a person or persons acting individually or in concert, directly or indirectly, by shareholding, management rights, shareholders’ or voting agreements, articles, LLP agreements or otherwise.',
+        'Significant ownership: the right to exercise 26% or more of voting rights.'
+      ] },
+      { type: 'pyq', session: 'Dec 2024', marks: 6, q: 'MN Ltd holds 51% equity of OP Ltd; OP holds 26% equity of QR Pvt Ltd and 52% of redeemable preference shares of RS Ltd; RS holds 18% equity of MN (no other control); QS Auto LLP holds 26% equity of RS; EF Mauritius Ltd holds 75% of QS Auto LLP and ₹50 crore of RS’s NCDs. Applying the CBIRC definition of “group”, which entities form group companies?', a: [
+        'Quote the CBIRC definition: two or more corporate debtors interconnected by control or significant ownership; give the meanings of control and significant ownership (26% or more of voting rights).',
+        'Group 1: MN Ltd → OP Ltd (51%, control) → QR Pvt Ltd (26%, significant ownership).',
+        'Group 2: EF Mauritius Ltd → QS Auto LLP (75%) → RS Ltd (26%).',
+        'Not linking the two: OP’s redeemable preference shares in RS normally carry no voting rights; RS’s 18% in MN is below 26% and gives no control; EF’s NCDs in RS are debt, not ownership. On the facts given, there is no connection between the two groups.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-16-t05', title: 'How Indian tribunals handled groups: the cases',
+    key: 'Without statutory rules, the NCLT consolidated the CIRPs of 13 of 15 Videocon companies on a set of factors such as common control, common assets and liabilities, interlaced finance and common creditors; the Principal Bench first sent all Videocon cases to one bench; the NCLAT ordered simultaneous CIRPs under one RP for five Sachet companies building one township; and the Supreme Court dealt with the Amrapali and Jaypee groups as wholes to protect homebuyers.',
+    body: [
+      { type: 'caselaw', text: 'State Bank of India v Videocon Industries Ltd (NCLT Mumbai, 8 August 2019): the Bench ordered substantive consolidation of 13 of 15 Videocon group companies (leaving out two that were not intertwined), relying on US and UK jurisprudence because the Code was silent. Factors: common control; common directors; common assets; common liabilities; interdependence; interlacing of finance; pooling of resources; co-existence for survival; intricate links; intertwined accounts; inter-looping of debts; singleness of economic units; common financial creditors. A consolidated resolution plan (Twin Star Technologies) was approved by the NCLT on 8 June 2021; it was later challenged before the NCLAT — check its current status.', ref: 'cl-videocon' },
+      { type: 'list', items: [
+        'Venugopal Dhoot v State Bank of India (NCLT Principal Bench, 24 October 2018): all Videocon group CIRP matters were transferred to one bench to avoid conflicting orders and facilitate hearing; that bench could decide whether to consolidate.',
+        'Edelweiss ARC v Sachet Infrastructure (NCLAT, 2019): five companies developing one residential plotted colony as a consortium — group insolvency proceedings were required; simultaneous CIRPs under the same RP, completed together through consolidated resolution plans for total development.',
+        'Chitra Sharma v Union of India (SC, 11 September 2017): in Jaypee Infratech’s CIRP, where homebuyers had dealt with both Jaypee Infratech and its parent Jaiprakash Associates (not in CIRP), the Court ordered the parent to deposit ₹2,000 crore.',
+        'Bikram Chatterji v Union of India (SC, from 2019): in the Amrapali group’s collapse the Court treated the group as a whole, attaching properties of about forty group companies and freezing bank accounts of companies and directors, and directing completion of projects.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-16-t06', title: 'Group insolvency in other countries',
+    key: 'Most insolvency laws also lack a general group regime: US courts order substantive consolidation under their equitable power in s.105(a) of the Bankruptcy Code using factor tests; the EU Insolvency Regulation 2015/848 provides group coordination proceedings and cooperation duties; others rely on joint administration and court-to-court protocols.',
+    body: [
+      { type: 'table', label: 'Comparison', title: 'Approaches abroad', rows: [
+        ['Jurisdiction', 'Approach'],
+        ['USA', 'Substantive consolidation under the court’s equitable power (s.105(a) Bankruptcy Code); “factor test” or checklist (Augie/Restivo, Owens Corning); joint administration of related cases (Rule 1015)'],
+        ['European Union', 'Recast Insolvency Regulation 2015/848: cooperation and communication among practitioners and courts of group members; optional group coordination proceedings with a coordinator and group plan'],
+        ['United Kingdom', 'No statutory group regime; joint appointments, schemes and restructuring plans across group members; pooling only by agreement'],
+        ['Australia', 'Statutory pooling in liquidation (Corporations Act ss.571–579) by court order or creditor resolution'],
+        ['Others (Austria, Brazil, Canada etc.)', 'Mostly no group concept; coordination case by case; Brazil courts allow procedural and sometimes substantive consolidation in judicial reorganisation']
+      ] },
+      { type: 'tip', text: 'Compare substantive consolidation with lifting the corporate veil: both disregard separate personality, but consolidation pools whole estates for creditors, while veil-lifting fixes liability on a particular person for fraud or sham. Tribunals cite both strands.' }
+    ]
+  },
+  {
+    id: 'ibc-16-t07', title: 'Open-book kit: Chapter 16',
+    key: 'A one-page finder for group insolvency: sources, definitions, numbers and cases.',
+    body: [
+      { type: 'table', label: 'Finder', title: 'Where to look', rows: [
+        ['Issue', 'Source'],
+        ['Same AA for debtor and guarantors', 's.60(2)–(3)'],
+        ['Related party; related-party voting', 's.5(24); s.21(2)'],
+        ['Avoidance; fraudulent trading', 'ss.43–51, 66'],
+        ['Model law', 'UNCITRAL MLEGI 2019'],
+        ['Working Group', 'IBBI WG report, 23 September 2019'],
+        ['CBIRC group report', 'December 2021, recommendations i–xx'],
+        ['Definition of group (control, significant ownership 26%)', 'CBIRC rec. iv']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Significant ownership', '26% of voting rights'],
+        ['Opt-in window to coordination', '30 days; later with 50% of each CoC'],
+        ['Group strategy approval', '66% of voting share of each participating CoC'],
+        ['Extra time for CIRP', '90 days'],
+        ['Videocon consolidation', '13 of 15 companies'],
+        ['Jaypee deposit', '₹2,000 crore (Chitra Sharma)'],
+        ['Amrapali', 'About 40 group companies attached']
+      ] },
+      { type: 'table', label: 'Case finder', title: 'Cite this for that', rows: [
+        ['Issue', 'Case'],
+        ['Substantive consolidation; 13 factors', 'SBI v Videocon Industries (NCLT Mumbai 2019)'],
+        ['One bench for group matters', 'Venugopal Dhoot v SBI (NCLT PB 2018)'],
+        ['Simultaneous CIRPs, one RP, one plan', 'Edelweiss ARC v Sachet Infrastructure (NCLAT 2019)'],
+        ['Parent ordered to deposit for homebuyers', 'Chitra Sharma v UoI (SC 2017)'],
+        ['Group treated as a whole for homebuyers', 'Bikram Chatterji v UoI (SC)']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Group insolvency in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['Dec 2024', 'Which entities are “group companies” under the CBIRC definition', '6']
+      ] }
+    ]
+  }
+];
+LEARN.ibc['ibc-16'].cases = {
+  'cl-videocon': { title: 'State Bank of India v Videocon Industries Ltd', citation: 'MA 1306/2018 in CP 02/2018, NCLT Mumbai, 8 August 2019', text: 'The Videocon group’s companies had borrowed jointly from a consortium led by SBI, under common loan agreements in which each company was jointly and severally liable and assets were pooled as common security; funds moved freely between them and their accounts were intertwined. When fifteen group companies entered CIRP, the lenders and the RP asked the NCLT to consolidate the processes. With no provision in the Code, the Bench drew on US and UK case law on substantive consolidation and set out the factors that justify it: common control, common directors, common assets and liabilities, inter-dependence, interlacing of finance, pooling of resources, co-existence for survival, intricate links, intertwined accounts, inter-looping of debts, singleness of economic units and common financial creditors. It found these present for 13 companies and ordered their CIRPs consolidated, with one CoC and one resolution process; two companies with separate businesses and creditors (reported as Kail Ltd and Trend Electronics) were left out. The consolidated process produced a plan from Twin Star Technologies that the NCLT approved on 8 June 2021, recovering only a small fraction of claims, which drew criticism and an appeal to the NCLAT — check its current outcome. The case is the leading Indian example of substantive consolidation and shows why committees prefer procedural coordination as the default, keeping consolidation for exceptional cases.' }
+};
+
+/* ───────────── Chapter 17 · Cross Border Insolvency ───────────── */
+LEARN.ibc['ibc-17'] = [
+  {
+    id: 'ibc-17-t01', title: 'The cross-border problem and India’s present law (ss.234–235)',
+    key: 'When a debtor has assets, creditors or proceedings in more than one country, the questions are which court leads, whether foreign proceedings are recognised and how courts cooperate; India answers only through ss.234–235 of the Code — bilateral agreements the Central Government may make, and letters of request the Adjudicating Authority may send to reciprocating countries — plus the CPC’s rules on foreign judgments, and no such agreement has been notified.',
+    body: [
+      { type: 'list', items: [
+        's.234(1): the Central Government may enter into an agreement with any foreign government to enforce the Code. s.234(2): it may direct by notification that the Code’s application to assets of a corporate debtor or debtor (including a personal guarantor) in a reciprocating country is subject to conditions.',
+        's.235(1): if the RP, liquidator or bankruptcy trustee thinks assets are in a country with which reciprocal arrangements exist, he may apply to the AA that evidence or action relating to those assets is needed. s.235(2): the AA may issue a letter of request to a competent court or authority there.',
+        'Limits: depends on slow, case-by-case bilateral treaties; no treaty has been notified, so ss.234–235 are largely unused; no provision lets foreign representatives seek recognition in India.',
+        'Foreign judgments: s.13 CPC (conclusive unless e.g. not on merits, against natural justice, obtained by fraud) and s.44A CPC (decrees of superior courts of notified reciprocating territories executable as Indian decrees); otherwise a suit on the foreign judgment is needed.',
+        'Companies Act, 2013: s.375–378 provide for winding up of unregistered companies, including foreign companies carrying on business in India — a separate route the ILC asked the MCA to review.'
+      ] },
+      { type: 'tip', text: 'Begin a cross-border answer with “India has not adopted the UNCITRAL Model Law; the Code has only ss.234–235, which depend on bilateral agreements, none notified.” Then discuss Jet Airways and the draft Part Z.' }
+    ]
+  },
+  {
+    id: 'ibc-17-t02', title: 'UNCITRAL Model Law on Cross-Border Insolvency (1997): four pillars',
+    key: 'The 1997 Model Law, adopted by about sixty States including the US, UK, Singapore, Japan and Australia, rests on four pillars — access for foreign representatives and creditors to local courts, recognition of foreign proceedings as main (where the debtor’s centre of main interests is) or non-main (where it has an establishment), relief following recognition, and cooperation and coordination between courts and practitioners — with a public-policy exception.',
+    body: [
+      { type: 'table', label: 'Model Law', title: 'The four pillars', rows: [
+        ['Pillar', 'Articles', 'What it gives'],
+        ['Access', 'Arts 9–14', 'Foreign representative may apply directly to local court and commence or join local proceedings; foreign creditors have the same rights as local creditors to commence and participate'],
+        ['Recognition', 'Arts 15–18', 'Simple application with proof; foreign main proceeding (COMI) or foreign non-main proceeding (establishment); presumption that the registered office is the COMI'],
+        ['Relief', 'Arts 19–24', 'Interim relief after application; automatic stay and suspension of transfers on recognition of a main proceeding (art 20); discretionary relief for main or non-main (art 21); protection of creditors (art 22); avoidance actions (art 23)'],
+        ['Cooperation and coordination', 'Arts 25–32', 'Courts and representatives cooperate directly (protocols, communication); coordination of concurrent proceedings; hotchpot rule so no creditor recovers more than its share (art 32)']
+      ] },
+      { type: 'list', items: [
+        'COMI (centre of main interests): the place where the debtor conducts the administration of its interests on a regular basis and which is ascertainable by third parties; for a company, presumed to be its registered office unless proved otherwise.',
+        'Establishment: any place of operations where the debtor carries out a non-transitory economic activity with human means and goods or services.',
+        'Public policy (art 6): a court may refuse action manifestly contrary to its public policy.',
+        'The Model Law is procedural: it does not unify substantive insolvency law; each state keeps its own priority rules.',
+        'Related UNCITRAL texts: Legislative Guide on Insolvency Law (2004; parts on directors’ obligations and groups added later); Model Law on Recognition and Enforcement of Insolvency-Related Judgments (2018); Model Law on Enterprise Group Insolvency (2019); Practice Guide on Cross-Border Insolvency Cooperation (2009).',
+        'Purpose (preamble): cooperation between courts; greater legal certainty for trade and investment; fair and efficient administration protecting all creditors and the debtor; protecting and maximising value; rescuing troubled businesses.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-17-t03', title: 'Insolvency Law Committee (2018) and draft Part Z',
+    key: 'The Insolvency Law Committee’s report of 16 October 2018 recommended adopting the Model Law as a new Part Z of the Code, initially for corporate debtors only and on a reciprocity basis, with the NCLT as authority, indicative COMI factors by rules, Central Government guidelines on court-to-court cooperation, provisions on concurrent proceedings, and a public-policy carve-out requiring notice to the Central Government; a Cross Border Insolvency Rules/Regulations Committee then drafted rules, but Part Z has not been enacted.',
+    body: [
+      { type: 'table', label: 'ILC 2018', title: 'Key recommendations for draft Part Z', rows: [
+        ['Issue', 'Recommendation'],
+        ['Applicability', 'Corporate debtors only, for now (not individuals or firms; financial service providers excluded)'],
+        ['Duplicate regimes', 'MCA to study Companies Act provisions on winding up foreign companies'],
+        ['Reciprocity', 'Adopt initially on a reciprocity basis; dilute later'],
+        ['Access', 'Foreign creditors already have access; Central Government to devise a mechanism for foreign insolvency professionals'],
+        ['COMI', 'Recognition as main or non-main; indicative COMI factors (books and records, location of financing etc.) by rules; look-back to prevent COMI shifting (3 months)'],
+        ['Relief', 'Automatic relief for main proceedings, discretionary for non-main, aligned with the Code’s moratorium'],
+        ['Cooperation', 'AA–foreign court cooperation subject to Central Government guidelines'],
+        ['Concurrent proceedings', 'Adopt Model Law provisions'],
+        ['Public policy', 'AA may refuse; must issue notice to the Central Government where public policy may be involved; Government may apply directly'],
+        ['Forum', 'NCLT (initially selected benches, e.g. the Principal Bench)']
+      ] },
+      { type: 'list', items: [
+        'The Standing Committee on Finance (32nd Report, 2021) urged early adoption of the Model Law.',
+        'CBIRC (constituted 2020): recommended rules and regulations for Part Z (2020) and, separately, the group insolvency framework (2021, Chapter 16).',
+        'Status: draft Part Z remains unenacted; an IBC amendment proposed in 2025 was reported to enable cross-border insolvency rules — check whether it has been passed and notified.',
+        'Advantages the ILC listed: precedence of domestic proceedings and protection of public interest under the Model Law; confidence for foreign investors; flexibility to fit the domestic law; a robust cooperation mechanism.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-17-t04', title: 'Jet Airways: India’s first cross-border insolvency',
+    key: 'In Jet Airways the NCLT Mumbai, finding no cross-border regime, declared a parallel Dutch bankruptcy null and void, but the NCLAT allowed the Dutch trustee’s appeal and approved a cross-border insolvency protocol agreed between the Indian RP and the Dutch trustee, recognising India as the centre of main interests and the Dutch case as non-main, so the Indian CIRP led with the Dutch trustee cooperating.',
+    body: [
+      { type: 'caselaw', text: 'Jet Airways (India) Ltd v State Bank of India (NCLAT, Company Appeal (AT)(Ins) 707 of 2019, 2019): a Dutch court opened bankruptcy proceedings against Jet’s assets in the Netherlands on a creditor’s petition and appointed a trustee before SBI’s s.7 application was admitted in India. The NCLT Mumbai (20 June 2019) held it could not recognise the Dutch proceedings because ss.234–235 were not notified and there was no reciprocal arrangement, and called them null and void. On the Dutch trustee’s appeal, the NCLAT set aside that observation and, with the parties’ agreement, approved a cross-border insolvency protocol modelled on the UNCITRAL Model Law: India was the COMI and the Indian CIRP the main proceeding; the Dutch proceeding was non-main; the Dutch trustee could attend CoC meetings without voting rights and cooperate with the RP; and the two would coordinate the sale of assets. The joint CIRP continued under the Code.', ref: 'cl-jet' },
+      { type: 'list', items: [
+        'Aftermath: the Jalan–Kalrock plan approved in 2021 was never implemented; the Supreme Court used Article 142 to order Jet’s liquidation on 7 November 2024 (State Bank of India v Consortium of Murari Lal Jalan and Florian Fritsch).',
+        'Other example: Videocon, where the consolidated CIRP had to deal with the group’s overseas oil and gas assets, showed the same gap — Indian orders over foreign assets depend on recognition abroad.'
+      ] },
+      { type: 'pyq', session: 'June 2025', marks: 6, q: 'Violet Corp Ltd was admitted to CIRP on a bank’s s.7 application. Before that, a European court opened bankruptcy proceedings against its overseas assets and appointed a trustee, who asked the NCLT to recognise them and halt the Indian proceedings. The NCLT declared the foreign proceedings null and void. State the NCLT’s reasons and the NCLAT’s decision, citing case law.', a: [
+        'Facts mirror Jet Airways (India) Ltd v SBI.',
+        'NCLT: ss.234–235 not notified; no reciprocal arrangement or sure legal regime for cross-border insolvency; therefore the Dutch proceeding was null and void.',
+        'NCLAT: set aside that part of the order; approved a cross-border insolvency protocol between the Indian RP and the Dutch trustee based on the Model Law; COMI in India (incorporated and primarily operating there) so Indian CIRP is main; Dutch trustee cooperates and may give suggestions to the RP; admission of SBI’s s.7 application not disturbed; joint CIRP continues under the Code.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-17-t05', title: 'Cross-border insolvency abroad: US Chapter 15, EU, UK, Singapore',
+    key: 'The US adopted the Model Law as Chapter 15 of its Bankruptcy Code in 2005 (alongside Chapters 7, 9, 11, 12 and 13); the EU uses its own Insolvency Regulation (recast 2015/848) based on COMI with automatic recognition among member states; after Brexit the UK relies on its Cross-Border Insolvency Regulations 2006 and common law; and Singapore adopted the Model Law in 2017 and consolidated its law in the IRDA 2018 (in force 2020).',
+    body: [
+      { type: 'table', label: 'Comparison', title: 'Regimes abroad', rows: [
+        ['Jurisdiction', 'Framework', 'Notes'],
+        ['USA', 'Bankruptcy Code (Title 11, 1978); Chapter 15 (2005) adopts the Model Law', 'Chapters: 7 liquidation, 9 municipalities, 11 reorganisation (debtor in possession), 12 family farmers and fishermen, 13 individuals with regular income, 15 ancillary and cross-border; recognition gives automatic stay for main proceedings'],
+        ['European Union', 'Regulation (EU) 2015/848 (recast EIR)', 'Main proceedings in COMI state, automatically recognised EU-wide; secondary proceedings where an establishment exists; insolvency registers; group coordination'],
+        ['United Kingdom', 'Cross-Border Insolvency Regulations 2006 (Model Law); s.426 Insolvency Act 1986 (Commonwealth countries); common law', 'EIR ceased to apply to proceedings opened after 31 December 2020; UK proceedings no longer automatically recognised in the EU; Gibbs rule (English-law debts discharged only under English law) still applied'],
+        ['Singapore', 'Model Law adopted 2017; Insolvency, Restructuring and Dissolution Act 2018 (in force 30 July 2020)', 'SICC handles international insolvency cases; 2022 rules let foreign counsel appear; aims to be a restructuring hub'],
+        ['Others', 'Model Law adopted in Japan, Australia, Canada, South Korea, South Africa (not yet in force) and others', 'Recognition commonly requires COMI or establishment']
+      ] },
+      { type: 'list', items: [
+        'EIR five principles: COMI decides jurisdiction for main proceedings; automatic recognition of main proceedings across member states; law of the opening state governs; secondary proceedings limited to local assets; duties of cooperation among practitioners and courts.',
+        'Universalism vs territorialism: modified universalism (one main proceeding, recognised abroad, with local protections) is the Model Law’s approach; territorialism (each country handles local assets for local creditors) is India’s current default.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-17-t06', title: 'Effective insolvency law: UNCITRAL Legislative Guide objectives',
+    key: 'UNCITRAL’s Legislative Guide lists the key objectives of an effective insolvency law: maximise asset value, treat similar creditors equally, resolve insolvency in a timely, efficient and impartial way, preserve the estate for fair distribution, be transparent and predictable with incentives to share information, recognise existing creditor rights and clear priority rules, and provide a cross-border framework.',
+    body: [
+      { type: 'list', items: [
+        '1. Maximisation of the value of assets (by allowing reorganisation as well as liquidation).',
+        '2. Equitable treatment of similarly situated creditors.',
+        '3. Timely, efficient and impartial resolution of insolvency.',
+        '4. Preservation of the insolvency estate for equitable distribution (stay on creditor actions).',
+        '5. A transparent and predictable law with incentives for gathering and dispensing information.',
+        '6. Recognition of existing creditor rights and clear rules on ranking of priority claims.',
+        '7. A framework for cross-border insolvency (ideally the Model Law).',
+        'UNCITRAL: a subsidiary body of the UN General Assembly, established by resolution 2205 (XXI) of 17 December 1966; Working Group V handles insolvency.',
+        'Map to the Code: value maximisation and timeliness (Preamble, ss.12, 30); equal treatment (s.30(2), s.53); estate preservation (s.14); information (IUs, information memorandum); priority (s.53); cross-border (ss.234–235, draft Part Z) — the last remains India’s gap.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-17-t07', title: 'Open-book kit: Chapter 17',
+    key: 'A one-page finder for cross-border insolvency: sections, Model Law articles, committees and cases.',
+    body: [
+      { type: 'table', label: 'Finder', title: 'Where to look', rows: [
+        ['Issue', 'Source'],
+        ['Agreements with foreign countries', 's.234 IBC'],
+        ['Letter of request', 's.235 IBC'],
+        ['Foreign judgments and decrees', 'ss.13, 44A CPC'],
+        ['Winding up foreign/unregistered companies', 'ss.375–378 Companies Act 2013'],
+        ['Access', 'Model Law arts 9–14'],
+        ['Recognition; COMI presumption', 'arts 15–17; art 16(3)'],
+        ['Relief', 'arts 19–24 (art 20 automatic, art 21 discretionary)'],
+        ['Cooperation; concurrent proceedings; hotchpot', 'arts 25–32'],
+        ['Public policy', 'art 6'],
+        ['Draft Part Z', 'ILC report, 16 October 2018'],
+        ['US / EU / UK / Singapore', 'Chapter 15 (2005) / Reg 2015/848 / CBIR 2006 / IRDA 2018']
+      ] },
+      { type: 'table', label: 'Compare', title: 'Main vs non-main proceeding', rows: [
+        ['Point', 'Foreign main proceeding', 'Foreign non-main proceeding'],
+        ['Where', 'State of debtor’s COMI', 'State where debtor has an establishment'],
+        ['Relief on recognition', 'Automatic stay of actions and execution; suspension of right to transfer assets', 'Discretionary relief only'],
+        ['Scope', 'All assets (worldwide intent)', 'Assets that should be administered in the non-main proceeding']
+      ] },
+      { type: 'table', label: 'Case finder', title: 'Cite this for that', rows: [
+        ['Issue', 'Case'],
+        ['First Indian cross-border protocol; COMI in India', 'Jet Airways v SBI (NCLAT 2019)'],
+        ['Article 142 liquidation of Jet', 'SBI v Consortium of Murari Lal Jalan (SC, 7 Nov 2024)'],
+        ['Foreign assets in consolidated CIRP', 'SBI v Videocon Industries (NCLT 2019)']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Cross-border insolvency in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2025', 'Foreign trustee seeking recognition; NCLT vs NCLAT in Jet Airways', '6']
+      ] },
+      { type: 'tip', text: 'CRVI Chapter 21 covers the same ground from the restructuring side (s.234, s.235 letter-of-request draft, Videocon). Use either set of notes; the sections and cases match.' }
+    ]
+  }
+];
+LEARN.ibc['ibc-17'].cases = {
+  'cl-jet': { title: 'Jet Airways (India) Ltd v State Bank of India', citation: 'Company Appeal (AT)(Insolvency) No. 707 of 2019, NCLAT; NCLT Mumbai order of 20 June 2019', text: 'Jet Airways stopped flying in April 2019. On 20 June 2019 the NCLT Mumbai admitted the s.7 application of a consortium led by SBI. Earlier, on 10 May 2019, a court in Noord-Holland had declared Jet bankrupt in the Netherlands on the petition of two European creditors (over unpaid dues for aircraft) and appointed an administrator (trustee), who sought to take part in the Indian proceedings and to have the Dutch case recognised. The NCLT held that ss.234–235 of the Code were not in force for the Netherlands and there was no reciprocal arrangement, so it could not take cognisance of the Dutch order, which it described as a nullity, and it told the RP to ignore it. The Dutch trustee appealed. The NCLAT stayed the NCLT’s directions and encouraged the two practitioners to cooperate; they signed a cross-border insolvency protocol, which the NCLAT approved on 26 September 2019. Drawing on the UNCITRAL Model Law, the protocol recognised India as Jet’s COMI and the Indian CIRP as the main proceeding, treated the Dutch case as non-main, let the Dutch trustee attend CoC meetings without vote, required both to share information and coordinate, and dealt with the Dutch assets (mainly aircraft-related) in a way that maximised value. The case is India’s first cross-border insolvency and shows that, even without enacted Model Law provisions, Indian tribunals can approve protocols by consent. The later CIRP ended badly: the approved Jalan–Kalrock plan was not implemented and the Supreme Court ordered liquidation on 7 November 2024.' }
+};
