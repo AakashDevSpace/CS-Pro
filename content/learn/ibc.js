@@ -1533,3 +1533,1461 @@ LEARN.ibc['ibc-05'].cases = {
   'cl-precision': { title: 'Provident fund, pension and gratuity dues in liquidation', text: 'Section 36(4)(a)(iii) excludes from the liquidation estate “all sums due to any workman or employee from the provident fund, the pension fund and the gratuity fund”. In decisions the module cites (including Precision Fasteners v EPFO), tribunals held that these dues are not part of the estate and must be paid to the employees in full, outside the s.53 waterfall, because the money belongs to them. In Sunil Kumar Jain v Sundaresh Bhatt (SC, 19 April 2022) the Supreme Court refined this: the exclusion applies to sums lying in the provident, pension and gratuity funds; where the employer had not created or contributed to such funds, there is nothing to exclude, and unpaid salaries for the CIRP period are CIRP costs only if the employees actually worked during that period. Workmen’s dues for the 24 months before liquidation rank under s.53(1)(b), and employees’ wages for 12 months under s.53(1)(c).' }
 };
 
+
+/* ───────────── Chapter 6 · Voluntary Liquidation of Companies ───────────── */
+LEARN.ibc['ibc-06'] = [
+  {
+    id: 'ibc-06-t01', title: 'Voluntary liquidation: who can use it and why (s.59(1)–(2))',
+    key: 'A corporate person that intends to liquidate itself and has not committed any default may start voluntary liquidation under s.59 and the IBBI (Voluntary Liquidation Process) Regulations, 2017; it is a members’ process for solvent entities — the company must have no debt or be able to pay all its debts in full from the sale of its assets, and must not be liquidated to defraud anyone.',
+    body: [
+      { type: 'p', text: 'Voluntary liquidation is the exit route for a healthy company, LLP or other corporate person that simply wants to close: its purpose is over, its business has become unviable, the promoters cannot manage it any more, a contract it existed for has ended, or it has had no operations for years and compliance costs are pointless. Unlike CIRP or insolvent liquidation, creditors do not start it and are not in control; the members decide, an insolvency professional is appointed as liquidator, and creditors only approve where the company owes them money.' },
+      { type: 'list', items: [
+        's.59(1): a corporate person “who intends to liquidate itself voluntarily and has not committed any default” may initiate voluntary liquidation proceedings under Chapter V of Part II.',
+        's.59(2): it must meet the conditions and procedural requirements specified by the IBBI — the Voluntary Liquidation Process Regulations, 2017 (in force 1 April 2017).',
+        'Corporate person includes a company, an LLP and any other body with limited liability (s.3(7)); s.59(3) sets conditions for companies, reg 3 for other corporate persons.',
+        'The old voluntary winding-up provisions of the Companies Act, 2013 (ss.304–323) were omitted when s.59 came into force; voluntary winding up of companies is now only under the Code.',
+        'Two mandatory conditions: (i) no debt, or ability to pay all debts in full from the proceeds of the assets sold in the liquidation; (ii) the company is not being liquidated to defraud any person.'
+      ] },
+      { type: 'table', label: 'Compare', title: 'Voluntary liquidation vs liquidation after CIRP', rows: [
+        ['Point', 'Voluntary liquidation (s.59)', 'Liquidation (ss.33–54)'],
+        ['Who starts it', 'Members (special resolution); creditors approve if debt exists', 'NCLT order after CIRP fails or CoC decides'],
+        ['Solvency', 'Must be solvent; no default', 'Insolvent'],
+        ['Liquidator', 'IP appointed by members', 'RP or IP appointed by NCLT'],
+        ['NCLT’s role', 'Only at the end: dissolution order (s.59(8))', 'Orders liquidation, supervises, dissolves'],
+        ['Regulations', 'Voluntary Liquidation Process Regulations, 2017', 'Liquidation Process Regulations, 2016'],
+        ['Completion', '270 days (creditors approved) or 90 days (others) — reg 37', 'One year (reg 44)'],
+        ['Provisions applied', 'ss.35–53 and Chapter VII “with such modifications as may be necessary” (s.59(6))', 'Directly']
+      ] },
+      { type: 'tip', text: 'If a voluntary liquidation question mentions any default on a debt, flag it first: s.59(1) is only for a person that “has not committed any default”. A company in default cannot use s.59; its route is CIRP (s.10 for the company itself).' }
+    ]
+  },
+  {
+    id: 'ibc-06-t02', title: 'Conditions for a company: declaration, resolution, creditors (s.59(3))',
+    key: 'A majority of directors must declare on affidavit that they made a full inquiry and the company has no debt or will pay its debts in full, and that it is not being liquidated to defraud anyone — with two years’ audited accounts and a registered valuer’s report — then within four weeks the members pass a special resolution (or an ordinary resolution where the articles fix its duration or a dissolving event) appointing an IP as liquidator, and if the company owes any debt, creditors holding two-thirds in value approve within seven days.',
+    body: [
+      { type: 'table', label: 'Section 59(3)', title: 'Three steps for a company', rows: [
+        ['Step', 'What', 'Time'],
+        ['(a) Declaration', 'Majority of directors, verified by affidavit: full inquiry made; no debt or able to pay in full from asset sale; not liquidated to defraud any person', 'T (start)'],
+        ['(b) Attachments', 'Audited financial statements and record of business operations for the previous two years (or since incorporation, whichever is later); registered valuer’s report on the assets, if any', 'With the declaration'],
+        ['(c) Members’ resolution', 'Special resolution to liquidate voluntarily and appoint an IP as liquidator; or a resolution (ordinary) where the articles’ fixed duration has expired or a dissolving event has occurred, also appointing an IP', 'Within four weeks of the declaration'],
+        ['Proviso: creditors', 'If the company owes any debt, creditors representing two-thirds in value of its debt approve the resolution', 'Within seven days of the resolution']
+      ] },
+      { type: 'list', items: [
+        'Reg 3(2) adds: the declaration must list each debt of the corporate person on that date and state that it will be able to pay all of them in full from the proceeds of the assets sold.',
+        'Other corporate persons (reg 3(1)): the declaration comes from a majority of designated partners (LLP) or of the governing body; the resolution is by a special majority of the partners or contributories, again within four weeks, with creditor approval within seven days.',
+        'Creditor approval is by value, not by number: two-thirds of the total debt, counting all creditors.',
+        'The declaration is a serious statement: making it without reasonable grounds can attract a penalty under s.65 (initiating liquidation fraudulently or with malicious intent: ₹1 lakh to ₹1 crore) and the offences in Chapter VII — the module stresses that the process must not be used “to defraud any person”.'
+      ] },
+      { type: 'draft', title: 'Declaration of solvency by the directors', lines: [
+        '^DECLARATION OF SOLVENCY',
+        '^[Under section 59(3)(a) of the Insolvency and Bankruptcy Code, 2016 read with regulation 3 of the IBBI (Voluntary Liquidation Process) Regulations, 2017]',
+        '^{{Name of Company}} Private Limited (CIN {{CIN}})',
+        'We, {{Director 1}} (DIN {{DIN}}) and {{Director 2}} (DIN {{DIN}}), being the majority of the directors of {{Name of Company}} Private Limited (“the Company”), do solemnly affirm and declare that:',
+        '1. [[We have made a full inquiry into the affairs of the Company and, having done so, have formed the opinion that the Company has no debt, or that it will be able to pay its debts in full from the proceeds of the assets to be sold in the voluntary liquidation.]]',
+        '2. [[The debts of the Company as on this date are listed in the Annexure, and the Company will be able to pay all of them in full from the proceeds of its assets.]]',
+        '3. [[The Company is not being liquidated to defraud any person.]]',
+        '4. We enclose the audited financial statements and record of business operations of the Company for the financial years {{year}} and {{year}}, and the report on the valuation of its assets prepared by {{name}}, Registered Valuer (Reg. No. {{number}}), dated {{date}}.',
+        '|Annexure: Debts of the Company as on {{date}}|Amount (₹)',
+        '|{{Creditor}}|{{amount}}',
+        '|Total|{{amount}}',
+        'We make this solemn declaration believing it to be true.',
+        '>{{Director 1}}, Director, DIN {{DIN}}',
+        '>{{Director 2}}, Director, DIN {{DIN}}',
+        'Solemnly affirmed at {{place}} on {{date}} before me.',
+        '>Notary / Oath Commissioner'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-06-t03', title: 'Commencement, notice to ROC and IBBI, and effect (s.59(4)–(6); reg 4)',
+    key: 'The company must notify the Registrar of Companies and the IBBI within seven days of the resolution (or of the creditors’ approval); voluntary liquidation is deemed to commence on the date of the special resolution, subject to creditor approval; from then the company stops business except what is needed for a beneficial winding up but continues to exist until the NCLT dissolves it, and ss.35–53 and Chapter VII apply with necessary modifications.',
+    body: [
+      { type: 'list', items: [
+        's.59(4): notify the ROC and the IBBI about the resolution within seven days of the resolution or the subsequent creditors’ approval, as the case may be.',
+        's.59(5): subject to creditors’ approval, proceedings are deemed to commence from the date of passing the special resolution — this is the liquidation commencement date (LCD) from which every other timeline runs.',
+        's.59(6): ss.35–53 (liquidator’s powers, estate, claims, avoidance, secured creditors, waterfall) and Chapter VII (offences and penalties) apply with such modifications as may be necessary.',
+        'Reg 4: from the LCD the corporate person ceases to carry on business except as required for its beneficial winding up; it continues to exist until dissolved under s.59(8).',
+        'On the LCD the board’s powers effectively pass to the liquidator for the purposes of the liquidation; the members become contributories.'
+      ] },
+      { type: 'table', label: 'MCA filings', title: 'What the company files with the Registrar', rows: [
+        ['Event', 'Form', 'Time'],
+        ['Special resolution for voluntary liquidation', 'MGT-14', 'Code: notify within 7 days (s.59(4)); Companies Act s.117 allows 30 days, but the Code’s 7 days governs the notice'],
+        ['Declaration of solvency and other declarations; later the liquidator’s reports', 'GNL-2', 'With or soon after the resolution; reports as they are made'],
+        ['Status on MCA master data after these are taken on record', '“Under Liquidation”', '—'],
+        ['NCLT dissolution order', 'INC-28', 's.59(9): copy forwarded within 14 days of the order; status then shows “Dissolved”']
+      ] },
+      { type: 'pyq', session: 'June 2025', marks: 7, q: 'Bhuj Tools Co. (P) Ltd is voluntarily liquidated. (iii) What forms are filed with the ROC at commencement, within what period, and what does MCA master data show? (iv) Must annual forms be filed before the NCLT’s final order? (v) What is filed after the NCLT order, and when does “dissolved” appear?', a: [
+        '(iii) Special resolution in MGT-14 and the declaration of solvency with other declarations in GNL-2, within seven days (s.59(4)); status changes to “Under Liquidation”.',
+        '(iv) Guideline answer: no — the board no longer has powers and members become contributories; instead the liquidator files reports (preliminary, annual status, final). Mention that the liquidator’s audited liquidation accounts replace the annual financial statements.',
+        '(v) The certified copy of the NCLT order is filed in INC-28; s.59(9) requires the copy within 14 days (the guideline answer cites NCLT Rule 161’s 30-day default — quote s.59(9) first, as the Code is specific). On approval of INC-28 the status becomes “Dissolved”.'
+      ] },
+      { type: 'tip', text: 'Questions on ROC forms reward exact names: MGT-14 (resolution), GNL-2 (declarations, reports), INC-28 (NCLT order). Tab s.59(4), (5) and (9) together; they give the three statutory time limits (7 days, deemed commencement, 14 days).' }
+    ]
+  },
+  {
+    id: 'ibc-06-t04', title: 'The liquidator: eligibility, independence, fee and duties (regs 5–8)',
+    key: 'Only an insolvency professional who, with every partner or director of his insolvency professional entity, is independent of the corporate person may be appointed; independence means eligibility to be an independent director under s.149 of the Companies Act, not being a related party, and not having been in the last three years an employee, proprietor or partner of its audit firm, or of a legal or consulting firm earning 10% or more of its turnover from it; the fee is fixed by the members’ resolution and is a liquidation cost.',
+    body: [
+      { type: 'list', items: [
+        'Eligibility (reg 6): the IP must be independent of the corporate person, and so must every partner or director of the insolvency professional entity of which he is a partner or director; he must not be under a restriction by the IBBI and must hold an Authorisation for Assignment.',
+        'Independence (Explanation to reg 6) — he (a) is eligible to be an independent director under s.149 of the Companies Act, where the corporate person is a company; (b) is not a related party; and (c) has not, at any time in the last three years, been an employee, proprietor or partner of (i) its statutory, secretarial or cost audit firm, or (ii) a legal or consulting firm whose transactions with the corporate person made up 10% or more of the firm’s gross turnover.',
+        'Fee (reg 7): fixed by the resolution appointing him; it forms part of the liquidation cost, paid before any distribution.',
+        'Powers (s.35 applied by s.59(6)): verify claims, take custody of assets, carry on the business for beneficial liquidation, sell assets, raise interim finance, engage professionals, file and defend suits in the name of the corporate person, investigate its affairs, apply for avoidance of transactions.',
+        'Duties: act with integrity and independence, keep proper books and records, open a separate bank account, consult stakeholders where needed, prepare reports, and complete the process within the time in reg 37.'
+      ] },
+      { type: 'draft', title: 'Special resolution: voluntary liquidation and appointment of liquidator', lines: [
+        '^{{NAME OF COMPANY}} PRIVATE LIMITED',
+        '^CIN: {{CIN}} · Registered office: {{address}}',
+        '^Extract of the special resolution passed at the Extraordinary General Meeting held on {{date}} at {{time}} at {{place}}',
+        'Item 1: Voluntary liquidation of the Company',
+        'RESOLVED THAT [[pursuant to section 59 of the Insolvency and Bankruptcy Code, 2016 read with the Insolvency and Bankruptcy Board of India (Voluntary Liquidation Process) Regulations, 2017 and the applicable provisions of the Companies Act, 2013, and subject to the approval of creditors representing two-thirds in value of the debts of the Company within seven days of this resolution,]] the Company be liquidated voluntarily.',
+        'Item 2: Appointment of liquidator',
+        'RESOLVED FURTHER THAT {{Name}}, Insolvency Professional (Registration No. {{IBBI/IPA-…}}), [[who has given written consent, holds a valid Authorisation for Assignment and is independent of the Company within regulation 6 of the said Regulations,]] be and is hereby appointed as the liquidator of the Company on a remuneration of ₹{{amount}} (Rupees {{in words}}) [[exclusive of the costs of engaging other professionals, statutory expenses, publication of notices, other incidental expenses and applicable taxes]].',
+        'RESOLVED FURTHER THAT [[the directors of the Company and the liquidator be and are hereby severally authorised to file the necessary forms with the Registrar of Companies, intimate the Insolvency and Bankruptcy Board of India within seven days, and do all acts necessary to give effect to these resolutions.]]',
+        '>Certified true copy',
+        '>For {{Name of Company}} Private Limited',
+        '>{{Name}}, Director, DIN {{DIN}}',
+        'Date: {{date}} · Place: {{place}}'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-06-t05', title: 'Public announcement and reports (regs 9, 14; reporting)',
+    key: 'Within five days of the liquidation commencement date the liquidator makes a public announcement in Form A — in one English and one regional newspaper with wide circulation where the registered and principal offices are, on the corporate person’s website and on the IBBI website — calling for claims by a last date 30 days from commencement; he files a Preliminary Report within 45 days of commencement, an Annual Status Report if the process runs beyond a year, minutes of consultations, and a Final Report.',
+    body: [
+      { type: 'list', items: [
+        'Public announcement (reg 14): Form A; within five days of the LCD; last date for claims 30 days from the LCD; in one English and one regional language newspaper with wide circulation at the registered office, principal office and any place of material business operations; also on the website of the corporate person and the IBBI (public.ann@ibbi.gov.in in practice).',
+        'Preliminary Report (reg 9), within 45 days of the LCD, to the corporate person: capital structure; estimates of assets and liabilities as on the LCD based on its books; whether he intends to inquire further into the promotion, formation or failure of the corporate person or the conduct of its business; and the proposed plan of action, with timeline and estimated liquidation costs.',
+        'Annual Status Report (reg 37(2)–(3)): if the process continues beyond 12 months, he holds a meeting of contributories within 15 days of the end of each 12 months and presents a report on the list of stakeholders, unsold assets and distributions, material litigation and avoidance applications, with audited liquidation accounts.',
+        'Minutes of consultations with stakeholders, and the Final Report (reg 38).',
+        'Reports are available to a stakeholder on written application, payment of the cost and an undertaking to keep them confidential and not use them for undue gain or loss.'
+      ] },
+      { type: 'tip', text: 'The voluntary preliminary report is due in 45 days; the insolvent-liquidation preliminary report is due in 75 days (Chapter 5). Examiners like this contrast.' }
+    ]
+  },
+  {
+    id: 'ibc-06-t06', title: 'Claims and their proof (regs 15–30)',
+    key: 'Every stakeholder proves its claim, with interest, as on the liquidation commencement date; financial creditors must file only by electronic means in Form C, while operational creditors (Form B), workmen and employees (Form D) and other stakeholders (Form F) may file in person, by post or electronically; a secured creditor proves its security from information-utility records, the ROC’s charge certificate, CERSAI registration or other documents; the liquidator verifies claims within 30 days of the last date and a creditor may appeal to the NCLT under s.42.',
+    body: [
+      { type: 'table', label: 'Claim forms', title: 'Voluntary Liquidation Regulations, Schedule I', rows: [
+        ['Claimant', 'Regulation', 'Form', 'Mode'],
+        ['Operational creditor (not workman/employee)', 'reg 16', 'Form B', 'In person, by post or electronically'],
+        ['Financial creditor', 'reg 17', 'Form C', 'Electronic means only'],
+        ['Workman or employee', 'reg 18', 'Form D', 'In person, by post or electronically'],
+        ['Authorised representative of workmen/employees', 'reg 18(2)', 'Form E', 'In person, by post or electronically'],
+        ['Any other stakeholder', 'reg 19', 'Form F', 'In person, by post or electronically']
+      ] },
+      { type: 'list', items: [
+        'Proof (reg 15): claims for debts or dues, including interest, as on the LCD.',
+        'Security interest (reg 20): records of an information utility; certificate of registration of charge issued by the ROC; proof of registration with CERSAI; or other relevant documents that adequately establish it.',
+        'Negotiable instruments (reg 21): the bill, note or security must be produced before the claim is admitted.',
+        'Substantiation (reg 22): the liquidator may call for more evidence or clarification. Unascertained claims (reg 24): he makes the best estimate after consulting the claimant and the corporate person.',
+        'Verification (reg 29): within 30 days from the last date for receipt of claims; admit or reject in whole or part under s.40; appeal to the NCLT under s.42 (14 days).',
+        'List of stakeholders (reg 30): within 45 days from the last date for claims.',
+        'Viyes Consultancy v Registrar of Companies (NCLT): where no claims were received after the public announcement and all s.59 compliances were made, the company was ordered dissolved.'
+      ] },
+      { type: 'pyq', session: 'June 2024', marks: 5, q: 'In a voluntary liquidation, both operational and financial creditors filed their claims by post. Is the financial creditors’ mode valid? Which forms apply to each stakeholder?', a: [
+        'Regs 16–19 of the Voluntary Liquidation Regulations: OC — Form B, in person/post/electronic; FC — Form C, electronic only; workmen/employees — Form D; others — Form F.',
+        'Conclusion: the financial creditors’ claims by post are not in the prescribed mode; they must file electronically. The operational creditors’ postal claims are valid.',
+        'The printed guideline answer gives Form D for “other stakeholders”; the module and regulations give Form F — write Form F.'
+      ] },
+      { type: 'pyq', session: 'June 2026', marks: 2, q: 'ABC Bank’s charge is not recorded in any information utility; it produces the ROC’s certificate of registration of charge, the mortgage deed and the sanction letter. How can a security interest be proved in voluntary liquidation?', a: [
+        'Reg 20: by IU records, the ROC charge certificate, CERSAI registration, or other relevant documents that adequately establish it.',
+        'The ROC certificate alone suffices; the deed and sanction letter are “other relevant documents” supporting it. The absence of an IU record is not fatal.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-06-t07', title: 'Sale, bank account and distribution (regs 31–35)',
+    key: 'The liquidator values and sells assets in the manner and mode approved by the corporate person, pays every receipt into a scheduled-bank account “in voluntary liquidation” by the next working day, makes payments above ₹5,000 only by cheque or online transfer, deducts liquidation costs and distributes the proceeds within six months of receipt in the s.53 order, and may, with the corporate person’s approval, distribute in kind an asset that cannot readily be sold.',
+    body: [
+      { type: 'list', items: [
+        'Sale (reg 31): assets are valued and sold in the manner and mode approved by the corporate person, complying with any applicable statute. “Assets” include an asset, all assets, a set or a parcel of assets.',
+        'Bank account (reg 34): opened in a scheduled bank in the name of the corporate person followed by “in voluntary liquidation”; all receipts deposited without deduction not later than the next working day; money used only under s.53(1); payments above ₹5,000 by cheque or online banking.',
+        'Distribution (reg 35): within six months from receipt of the amount; liquidation costs deducted first; with the corporate person’s approval, an asset that cannot readily or advantageously be sold may be distributed among stakeholders in kind.',
+        'Order of payment: s.53 applies (s.59(6)) — in practice creditors are paid in full, and the surplus goes to preference and then equity shareholders in proportion to their holdings and rights.',
+        'Tax on distribution to shareholders: under the Income-tax Act, 1961 the amount up to the company’s accumulated profits is a deemed dividend (s.2(22)(c)) taxable in the shareholder’s hands, and the balance is a capital receipt for capital gains (s.46(2)); dividend distribution tax, mentioned in older case papers such as Nippei Toyama, was abolished from 1 April 2020. The Income-tax Act, 2025 (from 1 April 2026) renumbers these provisions — check the equivalent sections.'
+      ] },
+      { type: 'pyq', session: 'June 2025', marks: 9, q: 'Bhuj Tools Co. (P) Ltd: 20,00,000 equity shares of ₹10 (Tessilis Technology, Italy 15,80,000; P Dave 2,00,000; Shah 2,00,000; Girija Kapadia 20,000). Bank and cash ₹94,48,300; short-term advances ₹2,03,977 not realisable; expenses ₹14,48,300 (liquidation fee ₹11,62,000 and others ₹2,86,300). (i) Amount available for shareholders? (ii) Shareholder-wise distribution schedule with percentages.', a: [
+        '(i) Realised: only cash and bank ₹94,48,300 (advances not realisable). Less liquidation fee ₹11,62,000 and other expenses ₹2,86,300 = ₹14,48,300. Available: ₹80,00,000.',
+        '(ii) ₹80,00,000 ÷ 20,00,000 shares = ₹4 per share. Tessilis ₹63,20,000 (79%); P Dave ₹8,00,000 (10%); Shah ₹8,00,000 (10%); Girija Kapadia ₹80,000 (1%); total ₹80,00,000 (100%).',
+        'Presentation: show the computation as a table, and note that the remittance to the Italian shareholder needs FEMA compliance and tax deduction at source.'
+      ] },
+      { type: 'example', text: 'A dormant company realises ₹1.2 crore. Liquidator’s fee and costs ₹6 lakh; a trade creditor of ₹4 lakh is paid in full; ₹1.10 crore remains. Its capital is 10 lakh equity shares of ₹10 (₹1 crore) and accumulated profits are ₹15 lakh. Each shareholder receives ₹11 per share. Of the ₹1.10 crore, ₹15 lakh is deemed dividend (accumulated profits) and ₹95 lakh is the capital receipt for computing capital gains against the cost of the shares.' }
+    ]
+  },
+  {
+    id: 'ibc-06-t08', title: 'Completion, unclaimed amounts, suspension and dissolution (regs 37–41; s.59(7)–(9))',
+    key: 'The liquidator should complete the process and file the Final Report within 270 days of commencement where creditors approved the resolution, and within 90 days in other cases; unclaimed dividends and undistributed proceeds go into the Corporate Voluntary Liquidation Account maintained by the IBBI before the dissolution application (late deposit carries 12% interest); if he finds the person cannot pay its debts in full or the liquidation is meant to defraud, he applies to the NCLT to suspend the process; on completion the NCLT dissolves the person and the order goes to the registrar within 14 days.',
+    body: [
+      { type: 'table', label: 'Numbers', title: 'Completion and closure', rows: [
+        ['Item', 'Rule'],
+        ['Completion where creditors approved', '270 days from LCD (reg 37(1)(a))'],
+        ['Completion in other cases', '90 days from LCD (reg 37(1)(b))'],
+        ['Process beyond 12 months', 'Contributories’ meeting within 15 days after each 12 months + Annual Status Report'],
+        ['Unclaimed dividends / undistributed proceeds', 'Into the Corporate Voluntary Liquidation Account before the s.59(7) application (reg 39)'],
+        ['Late deposit', '12% a year interest from the due date'],
+        ['Statement of amounts deposited', 'Form G, to the registrar and the IBBI'],
+        ['Withdrawal by a stakeholder', 'Form I — to the liquidator before dissolution; to the IBBI after'],
+        ['Final Report with compliance certificate', 'Form H, with the s.59(7) application'],
+        ['Copy of dissolution order to registrar', '14 days (s.59(9))'],
+        ['Records', 'Electronic copies 8 years; physical copies 3 years after dissolution (reg 41)']
+      ] },
+      { type: 'list', items: [
+        'Final Report (reg 38): audited liquidation accounts (receipts and payments since the LCD); a statement that the assets have been disposed of, the debt discharged to the creditors’ satisfaction, and no litigation is pending or sufficient provision has been made for it; a sale statement showing realised value, cost of realisation, manner of sale, and an explanation if realisation fell short of the registered valuer’s value. It goes to the registrar and the IBBI, and with Form H to the NCLT.',
+        'Suspension (reg 40): if the liquidator believes the liquidation is being done to defraud a person, or that the corporate person will not be able to pay its debts in full from the sale of its assets, he applies to the NCLT to suspend the process and for appropriate orders.',
+        'Dissolution (s.59(7)–(8)): when the affairs are completely wound up and assets completely liquidated, the liquidator applies to the NCLT; it orders that the corporate person is dissolved from the date of the order.',
+      ] },
+      { type: 'caselaw', text: 'Central Inland Water Transport Corporation Ltd (NCLT Kolkata, 28 September 2018): the voluntary liquidation was suspended because the debts had not been discharged to the creditors’ satisfaction and litigation was pending — the twin requirements of the Final Report under reg 38.', ref: 'cl-ciwtc' },
+      { type: 'caselaw', text: 'Nippei Toyama India Pvt Ltd (NCLT Mumbai): dissolution ordered once the liquidator’s final report and the auditor’s certificate showed all assets liquidated, creditors satisfied, no pending litigation and nothing due to the IEPF; the order to be served on the ROC within 14 days.', ref: 'cl-nippei' },
+      { type: 'pyq', session: 'Dec 2025', marks: 5, q: 'Bharti Gym Equipment Ltd, a dividend-paying company, is in voluntary liquidation; some shareholders never claimed dividends declared earlier, which lie in the Unclaimed Dividend Account. Advise the liquidator.', a: [
+        's.59(1): a solvent person with no default may liquidate voluntarily.',
+        'Reg 39: deposit unclaimed dividends and undistributed proceeds, with income earned, into the Corporate Voluntary Liquidation Account (Public Account of India, operated by the IBBI) before applying under s.59(7); late deposit carries 12% interest.',
+        'Submit evidence of deposit and Form G (nature of the amount, names and last known addresses of those entitled) to the registrar and the IBBI; take the IBBI’s receipt.',
+        'A shareholder may later claim in Form I — to the liquidator before dissolution (he seeks release from the IBBI and reports the distribution to the NCLT), or to the IBBI after dissolution.',
+        'Mention: dividends already transferred to the IEPF under s.124 of the Companies Act follow that law; amounts still lying in the company’s Unclaimed Dividend Account at liquidation follow reg 39.'
+      ] },
+      { type: 'pyq', session: 'June 2024', marks: 4, q: 'What is the liquidator’s role if the corporate person will not be able to pay its debts in full from the sale of its assets?', a: [
+        'Reg 40(2): apply to the NCLT to suspend the voluntary liquidation and for such orders as it deems fit.',
+        'Reason: s.59 is only for solvent persons; an insolvent person belongs in CIRP or liquidation under Chapters II–III.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-06-t09', title: 'Step-by-step timeline of voluntary liquidation',
+    key: 'Board meeting and declaration (T) → EGM special resolution within four weeks (T+28 = liquidation commencement) → creditors’ approval within seven days → ROC and IBBI notice within seven days → public announcement within five days → claims by 30 days → preliminary report by 45 days → verification in 30 days and stakeholder list in 45 days from the last claim date → distribution within six months of each receipt → Final Report and dissolution application within 270 or 90 days → dissolution order sent to the registrar within 14 days.',
+    body: [
+      { type: 'table', label: 'Timeline', title: 'From board meeting to dissolution', rows: [
+        ['Day', 'Step', 'Authority'],
+        ['T', 'Board meeting: approve voluntary liquidation, declaration of solvency, propose liquidator and valuer, call EGM', 's.59(3)(a)–(b)'],
+        ['T+28 (max)', 'EGM: special resolution; appoint IP and fix fee — liquidation commencement date', 's.59(3)(c), (5)'],
+        ['LCD+7', 'Creditors holding two-thirds in value approve (if debt exists)', 'Proviso, s.59(3)'],
+        ['+7 of resolution/approval', 'Notify ROC (MGT-14, GNL-2) and IBBI', 's.59(4)'],
+        ['LCD+5', 'Public announcement in Form A', 'reg 14'],
+        ['LCD+30', 'Last date for claims', 'reg 14'],
+        ['LCD+45', 'Preliminary Report', 'reg 9'],
+        ['Last date+30', 'Verification of claims', 'reg 29'],
+        ['Last date+45', 'List of stakeholders', 'reg 30'],
+        ['Within 6 months of receipt', 'Distribution', 'reg 35'],
+        ['LCD+270 / LCD+90', 'Final Report; deposit unclaimed amounts; apply for dissolution', 'regs 37–39; s.59(7)'],
+        ['Order+14', 'Copy of dissolution order to the registrar (INC-28)', 's.59(9)']
+      ] },
+      { type: 'tip', text: 'Draw this timeline from memory in your bare act’s margin beside s.59. In a long case question, put the dates of the facts against it: most marks come from spotting the one step that was late or skipped.' }
+    ]
+  },
+  {
+    id: 'ibc-06-t10', title: 'Open-book kit: Chapter 6',
+    key: 'A one-page finder for voluntary liquidation: the Code and Regulation numbers, the timelines, the forms and the cases to cite.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Where to look', rows: [
+        ['Issue', 'Code', 'Voluntary Liquidation Regulations'],
+        ['Who may initiate', 's.59(1)–(2)', '—'],
+        ['Conditions (company)', 's.59(3)', 'reg 3(2) (list of debts)'],
+        ['Conditions (LLP, others)', '—', 'reg 3(1)'],
+        ['Notice; commencement', 's.59(4)–(5)', '—'],
+        ['Effect of liquidation', 's.59(6)', 'reg 4'],
+        ['Liquidator: eligibility, fee', 's.35 (applied)', 'regs 6–7'],
+        ['Preliminary report', '—', 'reg 9'],
+        ['Public announcement', '—', 'reg 14, Form A'],
+        ['Claims; forms; security', 'ss.38–42 (applied)', 'regs 15–30'],
+        ['Sale; bank account; distribution', 's.53 (applied)', 'regs 31, 34, 35'],
+        ['Completion; annual report', '—', 'reg 37'],
+        ['Final report', 's.59(7)', 'reg 38, Form H'],
+        ['Unclaimed amounts', '—', 'reg 39, Forms G and I'],
+        ['Fraud or insolvency found', '—', 'reg 40'],
+        ['Dissolution; copy to registrar', 's.59(8)–(9)', 'reg 41 (records)']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Accounts with declaration', 'Two years (or since incorporation)'],
+        ['Resolution after declaration', 'Four weeks'],
+        ['Creditor approval', 'Two-thirds in value, within seven days'],
+        ['Notice to ROC and IBBI', 'Seven days'],
+        ['Public announcement', 'Five days from LCD'],
+        ['Last date for claims', '30 days from LCD'],
+        ['Preliminary Report', '45 days from LCD'],
+        ['Verification / stakeholder list', '30 / 45 days from last date'],
+        ['Cash payments', 'Above ₹5,000 by cheque or online only'],
+        ['Distribution', 'Six months of receipt'],
+        ['Completion', '270 days (creditors approved) / 90 days'],
+        ['Late deposit interest', '12% a year'],
+        ['Copy of dissolution order', '14 days'],
+        ['Independence look-back', 'Three years; 10% turnover test']
+      ] },
+      { type: 'table', label: 'Case finder', title: 'Cite this for that', rows: [
+        ['Issue', 'Case'],
+        ['Debts unpaid or litigation pending → suspension', 'Central Inland Water Transport Corporation (NCLT Kolkata 2018)'],
+        ['No claims received; dissolution ordered', 'Viyes Consultancy v ROC (NCLT)'],
+        ['Final report and dissolution; serve ROC in 14 days', 'Nippei Toyama India (NCLT Mumbai)']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Voluntary liquidation in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['June 2024', 'Claim forms and mode for FCs; inability to pay in full (reg 40)', '5 + 4'],
+        ['June 2025', 'Distribution computation; shareholder schedule; MGT-14/GNL-2/INC-28; annual filings', '3 + 6 + 3 + 2 + 2'],
+        ['Dec 2025', 'Unclaimed dividends (reg 39)', '5'],
+        ['June 2026', 'Proof of security interest (reg 20)', '2']
+      ] }
+    ]
+  }
+];
+LEARN.ibc['ibc-06'].cases = {
+  'cl-ciwtc': { title: 'Central Inland Water Transport Corporation Ltd', citation: 'C.A. (IB) No. 791/KB/2018, NCLT Kolkata, 28 September 2018', text: 'A Central public sector company resolved to liquidate voluntarily under s.59 and its liquidator applied for dissolution. The NCLT examined the Final Report against reg 38 of the Voluntary Liquidation Regulations, which requires a statement that the debt of the corporate person has been discharged to the satisfaction of the creditors and that no litigation is pending against it (or that sufficient provision has been made). Neither condition was met: dues remained and proceedings were pending. The Tribunal held that dissolution could not be ordered while either requirement was unmet and suspended the voluntary liquidation. Use it for questions where a company seeks dissolution with debts or cases outstanding: the answer is that the liquidator must first discharge or provide for them, and the NCLT will not dissolve until he does.' },
+  'cl-nippei': { title: 'Nippei Toyama India Pvt Ltd', citation: 'NCLT Mumbai Bench, petition under s.59(7)', text: 'Incorporated in 2007 to provide engineering services and trade in automotive components, the company had stopped all business. Its members resolved at an EGM on 28 September 2017 to liquidate voluntarily, after the directors declared on affidavit (27 September 2017) that it had no debts or could pay them in full and was not being wound up to defraud anyone, attaching audited accounts for the two previous years. Creditors and tax were paid; accumulated profits of ₹53,06,973 (as dividend) and the share capital of ₹1 crore were paid to members. An independent auditor certified the books for the liquidation period, the absence of litigation, of loss-making long-term contracts and of any amount due to the Investor Education and Protection Fund. The liquidator filed the Final Report with the ROC in Form GNL-2 and applied under s.59(7). The NCLT, satisfied that the affairs were completely wound up and the assets completely liquidated, ordered dissolution from the date of its order and directed that a copy be served on the ROC within 14 days. Note: the dividend distribution tax paid in this case was abolished from 1 April 2020.' }
+};
+
+/* ───────────── Chapter 7 · Adjudication and Appeals for Corporate Persons ───────────── */
+LEARN.ibc['ibc-07'] = [
+  {
+    id: 'ibc-07-t01', title: 'The Adjudicating Authority for corporate persons (s.60(1)–(3))',
+    key: 'For insolvency resolution and liquidation of corporate persons, including their corporate and personal guarantors, the Adjudicating Authority is the NCLT bench with territorial jurisdiction over the place of the registered office; once a corporate debtor’s CIRP or liquidation is pending before an NCLT, applications against its corporate or personal guarantors must be filed before that same NCLT, and such proceedings pending elsewhere stand transferred to it.',
+    body: [
+      { type: 'list', items: [
+        's.60(1): the NCLT having territorial jurisdiction over the place where the registered office of the corporate person is located.',
+        's.60(2): where a CIRP or liquidation of a corporate debtor is pending before an NCLT, an application for the insolvency resolution, liquidation or bankruptcy of its corporate guarantor or personal guarantor is filed before that NCLT.',
+        's.60(3): such a proceeding of a guarantor pending in any court or tribunal stands transferred to the NCLT dealing with the corporate debtor.',
+        'Two roles: administrative — is the application complete under s.7, 9 or 10, or defective? — and judicial — should it be admitted or rejected?',
+        'Fortune Plastech v Avni Energy Solutions (NCLT Bengaluru): a s.9 petition against a company registered in Andhra Pradesh was filed in Bengaluru; it was withdrawn with liberty to file before the correct bench. The registered office decides the bench, not where business is done.',
+        'E S Krishnamurthy v Bharath Hi-Tech Builders (SC, 2021): under s.7(5) the NCLT may only admit or reject; it cannot keep an application pending to push the parties to settle.'
+      ] },
+      { type: 'caselaw', text: 'State Bank of India v V. Ramakrishnan (SC, 14 August 2018): the s.14 moratorium does not protect a personal guarantor of the corporate debtor; the 2018 amendment (s.14(3)(b)) confirms this. The module’s older references to SBI v D.S. Rajendra Kumar (NCLAT 2018) and Sanjeev Shriya v SBI (Allahabad HC 2017), which treated parallel proceedings against debtor and guarantor as problematic, should be read with this ruling and with s.60(2)–(3), which route guarantors to the same NCLT.' },
+      { type: 'table', label: 'NCLT benches', title: 'Benches and the States they cover (as the module lists them; check the current MCA notification)', rows: [
+        ['Bench', 'Territory'],
+        ['Principal Bench and New Delhi Bench', 'Delhi'],
+        ['Ahmedabad', 'Gujarat; Dadra and Nagar Haveli and Daman and Diu'],
+        ['Allahabad (Prayagraj)', 'Uttar Pradesh; Uttarakhand'],
+        ['Amaravati', 'Andhra Pradesh'],
+        ['Bengaluru', 'Karnataka'],
+        ['Chandigarh', 'Himachal Pradesh; Jammu and Kashmir; Ladakh; Punjab; Chandigarh; Haryana'],
+        ['Chennai', 'Tamil Nadu; Puducherry'],
+        ['Cuttack', 'Odisha; Chhattisgarh'],
+        ['Guwahati', 'Arunachal Pradesh, Assam, Manipur, Mizoram, Meghalaya, Nagaland, Sikkim, Tripura'],
+        ['Hyderabad', 'Telangana'],
+        ['Indore', 'Madhya Pradesh'],
+        ['Jaipur', 'Rajasthan'],
+        ['Kochi', 'Kerala; Lakshadweep'],
+        ['Kolkata', 'Bihar; Jharkhand; West Bengal; Andaman and Nicobar Islands'],
+        ['Mumbai', 'Maharashtra; Goa']
+      ] },
+      { type: 'tip', text: 'In a “which forum?” question, write three lines: the person (corporate debtor, guarantor, individual), the section (s.60 for corporate persons; s.179 and the DRT for individuals and firms not covered by s.60(2)), and the bench by registered office. Then deal with any guarantor under s.60(2).' }
+    ]
+  },
+  {
+    id: 'ibc-07-t02', title: 'What the NCLT can decide: s.60(5) and its limits',
+    key: 'Notwithstanding any other law, the NCLT may entertain any application or proceeding by or against the corporate debtor, any claim by or against it — including claims by or against its subsidiaries situated in India — and any question of priorities, law or fact arising out of or in relation to the insolvency resolution or liquidation; but this residuary power reaches only disputes that arise from or relate to the insolvency, not ordinary contractual or public-law disputes.',
+    body: [
+      { type: 'list', items: [
+        's.60(5)(a): any application or proceeding by or against the corporate debtor or corporate person.',
+        's.60(5)(b): any claim made by or against the corporate debtor or corporate person, including claims by or against any of its subsidiaries situated in India — a foreign subsidiary is outside this clause.',
+        's.60(5)(c): any question of priorities or of law or fact arising out of or in relation to the insolvency resolution or liquidation proceedings.',
+        'The NCLT is not a general civil court: it cannot decide questions of public law (grant, renewal or cancellation of government leases and licences) or disputes that would exist whether or not the debtor was insolvent.'
+      ] },
+      { type: 'caselaw', text: 'Gujarat Urja Vikas Nigam v Amit Gupta (SC, 8 March 2021): the NCLT may use s.60(5)(c) to stay termination of a power purchase agreement terminated solely because CIRP began (an ipso facto clause), where termination would cause the corporate death of the debtor. But it must not usurp other courts’ jurisdiction, must not set aside terminations on grounds unrelated to insolvency, and must be cautious where termination only dilutes value without killing the debtor.', ref: 'cl-gujarat-urja' },
+      { type: 'caselaw', text: 'Tata Consultancy Services v Vishal Ghisulal Jain, RP of SK Wheels (SC, 2021): TCS terminated a contract for the debtor’s deficient performance, not because of insolvency. The NCLT could not invoke s.60(5)(c) to stay that termination; doing so would rewrite the parties’ agreement.' },
+      { type: 'caselaw', text: 'Embassy Property Developments v State of Karnataka (SC, 2019): a decision of the State Government on a mining lease is a public-law matter; the NCLT cannot set it aside under s.60(5); the remedy is a writ petition before the High Court.' },
+      { type: 'tip', text: 'Subsidiary questions (asked Dec 2024) are answered in Chapter 1’s past-question box: Indian subsidiaries are within s.60(5)(b); a foreign subsidiary is not. Tab s.60(5) and write “situated in India” in the margin.' }
+    ]
+  },
+  {
+    id: 'ibc-07-t03', title: 'Limitation and the moratorium (s.60(6); s.238A)',
+    key: 'In computing limitation for any suit or application by or against a corporate debtor under moratorium, the period of the moratorium is excluded (s.60(6)), and the Limitation Act, 1963 applies to proceedings before the NCLT, NCLAT, DRT and DRAT under the Code (s.238A); for s.7 and s.9 applications the period is three years from default under Article 137, extendable by written acknowledgement under s.18 of the Limitation Act.',
+    body: [
+      { type: 'list', items: [
+        's.60(6): the moratorium period is excluded “notwithstanding anything contained in the Limitation Act, 1963 or in any other law”.',
+        'New Delhi Municipal Council v Minosha India (SC, 2022): CIRP and moratorium from May 2018, plan approved November 2019; the debtor sought appointment of an arbitrator in November 2020. The Court held that s.60(6) excludes the entire moratorium period for proceedings by the corporate debtor as well, and an application under s.11(6) of the Arbitration Act by the debtor is not barred by s.14.',
+        's.238A (2018): the Limitation Act applies to proceedings and appeals under the Code. B.K. Educational Services v Parag Gupta (SC, 2018): Article 137 applies — three years from the date of default.',
+        'Dena Bank v C. Shivakumar Reddy (SC, 2021): a s.7 application in Form 1 is not a plaint; a time-barred claim revives if the debtor acknowledged the debt in writing (including in a balance sheet) before limitation expired, giving a fresh three years.',
+        'Sesh Nath Singh v Baidyabati Sheoraphuli Co-op Bank (SC, 2021): s.14 of the Limitation Act (time spent bona fide in another forum, e.g. SARFAESI proceedings) can be excluded for a s.7 application.'
+      ] },
+      { type: 'tip', text: 'The limitation case study (Phoenix ARC, June 2026) is set out in Chapter 2’s past-question box. In any limitation answer, state in order: Article 137 (three years from default), the default date, any s.18 acknowledgement, any s.14 or s.60(6) exclusion, then conclude.' }
+    ]
+  },
+  {
+    id: 'ibc-07-t04', title: 'Appeal to the NCLAT (s.61)',
+    key: 'Any person aggrieved by an NCLT order under Part II may appeal to the NCLAT within 30 days, extendable by not more than 15 days for sufficient cause; an order approving a resolution plan can be challenged only on the five grounds in s.61(3), and a liquidation order only for material irregularity or fraud (s.61(4)); limitation runs from the date the order is pronounced, not from when a certified copy is obtained.',
+    body: [
+      { type: 'table', label: 'Section 61', title: 'Appeals to the NCLAT', rows: [
+        ['Point', 'Rule'],
+        ['Who', 'Any person aggrieved by an order of the NCLT under Part II'],
+        ['Time', '30 days; NCLAT may allow a further period of not more than 15 days for sufficient cause'],
+        ['Against s.31 approval: grounds (s.61(3))', '(i) plan contravenes any law in force; (ii) material irregularity by the RP during the CIRP; (iii) debts of operational creditors not provided for as specified by the IBBI; (iv) CIRP costs not provided for in priority; (v) plan does not comply with any other criteria specified by the IBBI'],
+        ['Against s.33 liquidation order (s.61(4))', 'Material irregularity or fraud committed in relation to the order'],
+        ['Pre-pack orders (Chapter III-A)', 'Approval of a pre-pack plan under s.54L: grounds in s.61(3A) (inserted 2021); liquidation orders in a pre-pack: s.61(4) as amended — check the bare act']
+      ] },
+      { type: 'list', items: [
+        'Start of limitation: V. Nagarajan v SKS Ispat and Power (SC, 2021) — time runs from the date the order is pronounced in the party’s presence; the party cannot wait indefinitely for a certified copy. National Spot Exchange v Anil Kohli (SC, 2021) — the NCLAT cannot condone delay beyond the 15 extra days, and Article 142 is not used to override this.',
+        'Who can appeal for the debtor after admission: Steel Konnect (India) v Hero FinCorp (NCLAT, 2017) — the suspended board, an officer or an authorised representative may appeal against admission; suspension of the board under s.17 does not remove the directors.',
+        'Uttam Galva Steels v Union of India (Bombay HC, 2017): the High Court declined to interfere and left the petitioner to its statutory appeal under s.61, giving two weeks’ interim protection.',
+        'NCLAT: set up from 1 June 2016 under s.410 of the Companies Act; hears Code appeals from 1 December 2016, and appeals against IBBI orders under ss.202 and 211. It sits at the Principal Bench in New Delhi and a bench in Chennai.'
+      ] },
+      { type: 'pyq', session: 'Dec 2024', marks: 0, q: 'Within what period must an appeal be filed with the NCLAT and with the Supreme Court, and which orders are appealable?', a: [
+        's.61(1)–(2): any person aggrieved by an NCLT order under Part II appeals to the NCLAT within 30 days (plus up to 15 days for sufficient cause).',
+        's.61(3)–(4): limited grounds against plan approval and liquidation orders.',
+        's.62: any person aggrieved by an NCLAT order appeals to the Supreme Court on a question of law within 45 days of receipt (plus up to 15 days).',
+        'Add V. Nagarajan on when time starts, for extra credit.'
+      ] },
+      { type: 'pyq', session: 'Dec 2025', marks: 5, q: 'The NCLT found that a resolution plan did not meet the Code’s requirements and replaced the RP, Padam. Padam appealed to the NCLAT arguing that only the CoC can remove an RP. Is the NCLT empowered?', a: [
+        'Guideline answer cites s.34(4) (replacement where a plan is rejected under s.30(2), on IBBI recommendation, or for want of consent) and Devendra Padamchand Jain v SBI (NCLAT): besides the CoC (s.27), the NCLT may remove an RP for reasons and in the manner the Code provides.',
+        'Here the RP failed to examine whether the plan complied with s.30(2) — a failure of his core duty — so removal was within jurisdiction; add s.60(5)(c) as the residuary source.',
+        'Conclusion: the appeal fails.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-07-t05', title: 'Appeal to the Supreme Court and the map of appeals (s.62)',
+    key: 'Any person aggrieved by an NCLAT order may appeal to the Supreme Court on a question of law within 45 days of receipt, which the Court may extend by up to 15 days for sufficient cause; there is no appeal on pure questions of fact, and the Supreme Court can do complete justice under Article 142, as in Lokhandwala and Jet Airways.',
+    body: [
+      { type: 'table', label: 'Appeal map', title: 'Who hears what under the Code (corporate persons)', rows: [
+        ['Order of', 'Appeal to', 'Time', 'Provision'],
+        ['Liquidator’s decision on a claim', 'NCLT', '14 days', 's.42'],
+        ['NCLT (Part II)', 'NCLAT', '30 + 15 days', 's.61'],
+        ['NCLAT', 'Supreme Court (question of law)', '45 + 15 days', 's.62'],
+        ['IBBI disciplinary order', 'NCLAT', '—', 's.202, s.211'],
+        ['DRT (individuals, firms — Part III)', 'DRAT', '30 + 15 days', 's.181'],
+        ['DRAT', 'Supreme Court (question of law)', '45 + 15 days', 's.182']
+      ] },
+      { type: 'list', items: [
+        'Question of law only: the Supreme Court does not re-weigh facts; frame the appeal around misreading of a section or binding precedent.',
+        'Lokhandwala Kataria Construction v Nisus Finance (SC, 2017): after admission, the NCLAT could not use its inherent power under rule 11 of the NCLAT Rules to accept a settlement; the Supreme Court did so under Article 142. Since 2018 s.12A (90% CoC) is the route, upheld in Swiss Ribbons.',
+        'SBI v Consortium of Murari Lal Jalan and Florian Fritsch (Jet Airways, SC, 7 November 2024): the Court used Article 142 to order liquidation after the approved plan stalled for five years, and called for better tribunal infrastructure, full working hours, merit appointments, reasoned CoC decisions and post-approval monitoring committees.'
+      ] },
+      { type: 'tip', text: 'Draw the appeal map as a ladder in your notes: liquidator → NCLT (14 days) → NCLAT (30+15) → Supreme Court (45+15). For individuals the ladder runs DRT → DRAT → Supreme Court.' }
+    ]
+  },
+  {
+    id: 'ibc-07-t06', title: 'Bar on civil courts, time limits and injunctions (ss.63–64)',
+    key: 'No civil court or authority may entertain any suit or proceeding on a matter within the NCLT’s or NCLAT’s jurisdiction under the Code (s.63), and no court, tribunal or authority may grant an injunction against action taken under the Code’s powers (s.64(2)); where the NCLT or NCLAT cannot dispose of a matter in time, it records reasons and its President or Chairperson may extend the period by up to ten days (s.64(1)).',
+    body: [
+      { type: 'list', items: [
+        's.63: civil courts are excluded; High Courts’ writ jurisdiction under Article 226 survives but is exercised sparingly where an efficacious statutory remedy exists (Embassy Property; Uttam Galva).',
+        's.64(1): reasons for delay are recorded; the President of the NCLT or Chairperson of the NCLAT may extend the specified period by not more than ten days.',
+        's.64(2): no injunction against action under the Code’s powers.',
+        'Practical effect: a suit to restrain a CoC vote, an RP’s action or an auction in liquidation must be filed as an application before the NCLT under s.60(5), not in a civil court.'
+      ] },
+      { type: 'example', text: 'A supplier files a civil suit in a district court to stop the RP from selling stock in which it claims retention of title. The district court must return the plaint: the claim is “by or against the corporate debtor” within s.60(5) and s.63 bars the civil court. The supplier should apply to the NCLT, which can decide ownership if the question arises in relation to the CIRP.' }
+    ]
+  },
+  {
+    id: 'ibc-07-t07', title: 'Fraudulent or malicious initiation (s.65) and the NCLT’s punitive powers',
+    key: 'A person who starts CIRP or liquidation fraudulently or with malicious intent for a purpose other than resolution or liquidation, who starts voluntary liquidation to defraud any person, or who starts a pre-pack fraudulently or maliciously, may be penalised by the NCLT ₹1 lakh to ₹1 crore; but a complete application under ss.7, 9 or 10 cannot be rejected merely by alleging improper motive — s.65 needs proof of fraud or malice.',
+    body: [
+      { type: 'table', label: 'Section 65', title: 'Penalties for abuse of process', rows: [
+        ['Sub-section', 'Conduct', 'Penalty'],
+        ['s.65(1)', 'Initiating CIRP or liquidation fraudulently or with malicious intent for a purpose other than resolution or liquidation', '₹1 lakh to ₹1 crore'],
+        ['s.65(2)', 'Initiating voluntary liquidation with intent to defraud any person', '₹1 lakh to ₹1 crore'],
+        ['s.65(3)', 'Initiating a pre-packaged insolvency process fraudulently or with malicious intent, or with intent to defraud', '₹1 lakh to ₹1 crore'],
+        ['s.67A', 'Officer managing the debtor’s affairs with intent to defraud creditors during a pre-pack', '₹1 lakh to ₹1 crore']
+      ] },
+      { type: 'list', items: [
+        'Unigreen Global v Punjab National Bank (NCLAT, 2017): the NCLT rejected a s.10 application for “suppression” of mortgage details and imposed a penalty; the NCLAT set it aside — the applicant need disclose only what s.10 and Form 6 require, subject to s.11 ineligibility.',
+        'Monotrone Leasing v PM Cold Storage (NCLAT, 2020): a complete s.7, 9 or 10 application cannot be rejected on the ground that the applicant’s real aim was recovery unless fraud or malice is shown.',
+        'Amit Katyal v Meera Ahuja (NCLAT, 2020): where a homebuyer who wanted a refund rather than possession used CIRP to stall the whole project, s.65 was rightly invoked; but s.65 is not a licence to dismiss valid applications arbitrarily.',
+        'Vikram Puri v Universal Buildwell (NCLAT): the NCLT can issue non-bailable warrants against persons who disobey its directions and recommend prosecution of suspended directors.',
+        'Offences in Chapter VII (ss.68–77A) — concealment of property, misconduct, falsification of books, false information, transactions defrauding creditors, contravention of moratorium — are tried by the Special Court (Sessions Court) on a complaint by the IBBI or the Central Government (s.236); s.74 punishes contravention of the moratorium or of an approved plan.'
+      ] },
+      { type: 'pyq', session: 'June 2026', marks: 2, q: 'What punitive measures can the Adjudicating Authority administer under the Code?', a: [
+        'Its powers are not limited to directions: Vikram Puri v Universal Buildwell (NCLAT) — non-bailable warrants for non-compliance; recommending prosecution of suspended directors.',
+        'Penalty under s.65 (₹1 lakh to ₹1 crore) for fraudulent or malicious initiation of CIRP, liquidation, voluntary liquidation or pre-pack; s.67A for fraudulent management during a pre-pack.',
+        'Contribution orders under s.66 and further directions under s.67; offences and penalties in Chapter VII of Part II (ss.68–77A) and Chapter VII of Part III (ss.184–187).'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-07-t08', title: 'Fraudulent and wrongful trading (ss.66–67)',
+    key: 'If business was carried on to defraud creditors or for any fraudulent purpose, the NCLT may, on the RP’s or liquidator’s application, order anyone knowingly party to it to contribute to the debtor’s assets (fraudulent trading, s.66(1)); and it may order a director or partner to contribute where, before insolvency commencement, he knew or ought to have known that CIRP could not reasonably be avoided and failed to exercise due diligence to minimise creditors’ losses (wrongful trading, s.66(2)); s.67 lets it charge the liability on the person’s assets and subordinate his debts.',
+    body: [
+      { type: 'table', label: 'Compare', title: 'Fraudulent vs wrongful trading', rows: [
+        ['Point', 'Fraudulent trading s.66(1)', 'Wrongful trading s.66(2)'],
+        ['Who is liable', 'Any person knowingly a party', 'Director or partner only'],
+        ['Mental element', 'Intent to defraud creditors or fraudulent purpose', 'Knew or ought to have known there was no reasonable prospect of avoiding CIRP'],
+        ['Failure', 'Carrying on business in that manner', 'Not exercising due diligence to minimise potential loss'],
+        ['Standard of diligence', '—', 'What is reasonably expected of a person carrying out the same functions (Explanation)'],
+        ['Time bar', 'None stated', 'No application for defaults covered by s.10A (25 Mar 2020 – 24 Mar 2021) — s.66(3)'],
+        ['Result', 'Contribution to assets as the NCLT deems fit', 'Contribution to assets as the NCLT deems fit']
+      ] },
+      { type: 'list', items: [
+        's.67(1): the NCLT may make the liability a charge on any debt or obligation due from the debtor to the person, or on any mortgage, charge or interest in its assets held by him or by his assignee (other than a bona fide purchaser for value without notice), and give further directions to enforce it.',
+        's.67(2): where the person liable is a creditor, his debt and interest may be ranked under s.53 after all other debts.',
+        'Axis Bank v Anuj Jain (NCLAT, 1 August 2019): mortgages given by Jaypee Infratech to lenders of its parent were made in the ordinary course of business; without evidence of intent to defraud, s.66 did not apply. (The Supreme Court in Anuj Jain v Axis Bank, 2020, set them aside as preferential under s.43 instead — Chapter 5.)',
+        'Fraudulent or wrongful trading applications survive the end of the CIRP: Tata Steel BSL v Venus Recruiters (SC, 2023) on avoidance applications and reg 38(2)(d) CIRP Regulations (the plan says how recoveries are shared).'
+      ] },
+      { type: 'example', text: 'Six months before CIRP, the directors of a loss-making trader know the bank has recalled its loans and no investor will come in, yet they keep ordering stock on 90-day credit and pay their own salaries in advance. Ordering on credit with no realistic chance of paying is wrongful trading (s.66(2)): the directors knew CIRP could not be avoided and did not minimise losses. If they also moved stock to a related firm at a nominal price to keep it from creditors, that is fraudulent trading (s.66(1)) and anyone knowingly involved — including the related firm — can be ordered to contribute.' }
+    ]
+  },
+  {
+    id: 'ibc-07-t09', title: 'Application to Adjudicating Authority Rules, 2016: forms and filing',
+    key: 'Financial creditors apply under s.7 in Form 1, operational creditors deliver a demand notice in Form 3 (or an invoice with Form 4) and apply in Form 5, corporate applicants apply in Form 6, and the proposed IRP’s consent is in Form 2; the applicant serves a copy on the corporate debtor’s registered office and on the IBBI before filing, may withdraw before admission under rule 8, and pays the fee in the Schedule.',
+    body: [
+      { type: 'table', label: 'Forms', title: 'Who files what (AA Rules, 2016)', rows: [
+        ['Rule', 'Applicant / step', 'Form'],
+        ['Rule 4', 'Financial creditor (alone or jointly) — s.7 application', 'Form 1'],
+        ['Rule 9', 'Proposed IRP’s written consent (with eligibility certificate)', 'Form 2'],
+        ['Rule 5', 'Operational creditor’s demand notice', 'Form 3 (or invoice with Form 4)'],
+        ['Rule 6', 'Operational creditor — s.9 application', 'Form 5'],
+        ['Rule 7', 'Corporate applicant — s.10 application', 'Form 6'],
+        ['Rule 8', 'Withdrawal before admission', 'Request to the NCLT']
+      ] },
+      { type: 'list', items: [
+        'Rule 4(2): an assignee or transferee of a financial contract attaches the assignment agreement. Rule 4(4): joint applicants may nominate one to act for all.',
+        'Service: a copy of the application goes to the corporate debtor’s registered office and to the IBBI by registered or speed post, by hand or electronically, before filing.',
+        'Rule 5: demand notice at the registered office by hand, registered or speed post with acknowledgement due, or by e-mail to a whole-time director, designated partner or KMP; a copy is filed with an information utility, if any.',
+        'Rule 10: filing under rules 20–24 and 26 of the NCLT Rules, 2016 and the fee in the Schedule (originally ₹25,000 for s.7 and s.10 and ₹2,000 for s.9 — check the current Schedule, as fees have been revised); the applicant must tell the NCLT of any winding-up petition against the debtor.',
+        'Withdrawal: rule 8 covers withdrawal before admission; after admission s.12A and reg 30A of the CIRP Regulations (90% of the CoC) apply.',
+        'JK Jute Mill Mazdoor Morcha v Juggilal Kamlapat Jute Mills (SC, 2019): a registered trade union is an operational creditor for its members’ dues and may file one s.9 application for all of them.',
+        'The 2019 amendment to the forms added the details needed to decide whether fast track (Chapter 4) is available.'
+      ] },
+      { type: 'draft', title: 'Memorandum of appeal to the NCLAT under section 61', lines: [
+        '^BEFORE THE NATIONAL COMPANY LAW APPELLATE TRIBUNAL, {{PRINCIPAL BENCH, NEW DELHI}}',
+        '^Company Appeal (AT) (Insolvency) No. {{___}} of {{year}}',
+        '^(Under section 61 of the Insolvency and Bankruptcy Code, 2016)',
+        '^IN THE MATTER OF: {{Corporate Debtor}} Private Limited',
+        '{{Name of Appellant}}, [[suspended director of the corporate debtor]], {{address}} … Appellant',
+        '^Versus',
+        '{{Name of Respondent}}, [[financial creditor]], {{address}} … Respondent',
+        '1. Particulars of the order appealed against: order dated {{date}} passed by the National Company Law Tribunal, {{Bench}} in {{C.P. (IB) No.}}, [[admitting the application under section 7 and declaring a moratorium]].',
+        '2. Limitation: [[The order was pronounced on {{date}}. This appeal is filed within thirty days of that date and is within limitation under section 61(2).]]',
+        '3. Facts in brief: {{facts}}',
+        '4. Grounds:',
+        '~(a) [[The alleged debt was repaid in full before the date of default stated in Form 1; no default within section 3(12) exists.]]',
+        '~(b) [[The application was barred by limitation under Article 137 of the Limitation Act, 1963 read with section 238A of the Code, and no acknowledgement under section 18 was pleaded.]]',
+        '~(c) [[The Tribunal failed to consider the documents placed on record by the corporate debtor and passed a non-speaking order.]]',
+        '5. Reliefs sought: [[(a) set aside the impugned order; (b) stay the constitution of the committee of creditors pending the appeal; (c) pass such other orders as the Tribunal deems fit.]]',
+        '6. Declaration: The appellant declares that the matter is not pending before any other court or tribunal.',
+        '>{{Name}}, Appellant, through {{Advocate / Practising Company Secretary}}',
+        'Place: {{place}} · Date: {{date}}',
+        '^VERIFICATION',
+        'I, {{Name}}, the appellant, verify that the contents of paragraphs 1 to 6 are true to my knowledge and belief and nothing material has been concealed.',
+        '>{{Name}}, Appellant'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-07-t10', title: 'Open-book kit: Chapter 7',
+    key: 'A one-page finder for adjudication and appeals: sections, time limits, forms, penalties and the cases to cite.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Where to look', rows: [
+        ['Issue', 'Provision'],
+        ['Which NCLT bench', 's.60(1)'],
+        ['Guarantors to the same NCLT; transfer', 's.60(2)–(3)'],
+        ['Jurisdiction (applications, claims, priorities)', 's.60(4)–(5)'],
+        ['Moratorium period excluded from limitation', 's.60(6)'],
+        ['Limitation Act applies', 's.238A'],
+        ['Appeal to NCLAT; grounds', 's.61(1)–(4)'],
+        ['Appeal to Supreme Court', 's.62'],
+        ['Civil court bar', 's.63'],
+        ['Extension by 10 days; no injunction', 's.64'],
+        ['Fraudulent or malicious initiation', 's.65'],
+        ['Fraudulent and wrongful trading', 's.66'],
+        ['Further directions; charge; subordination', 's.67'],
+        ['Fraudulent management in pre-pack', 's.67A'],
+        ['Offences', 'ss.68–77A; Special Court s.236'],
+        ['Forms 1–6', 'AA Rules 2016, rules 4–9']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Appeal to NCLAT', '30 days + up to 15'],
+        ['Appeal to Supreme Court', '45 days + up to 15'],
+        ['Appeal against liquidator’s decision', '14 days to NCLT (s.42)'],
+        ['Extension of NCLT/NCLAT timelines', 'Up to 10 days (s.64)'],
+        ['s.65 / s.67A penalty', '₹1 lakh to ₹1 crore'],
+        ['Limitation for s.7/s.9', 'Three years from default (Art. 137)'],
+        ['s.10A period (no s.66(2) application)', '25 March 2020 – 24 March 2021']
+      ] },
+      { type: 'table', label: 'Case finder', title: 'Cite this for that', rows: [
+        ['Issue', 'Case'],
+        ['Wrong bench', 'Fortune Plastech v Avni Energy (NCLT Bengaluru)'],
+        ['Only admit or reject', 'E S Krishnamurthy v Bharath Hi-Tech (SC 2021)'],
+        ['Guarantor not protected by moratorium', 'SBI v V. Ramakrishnan (SC 2018)'],
+        ['Residuary jurisdiction; ipso facto', 'Gujarat Urja v Amit Gupta (SC 2021)'],
+        ['Termination unrelated to insolvency', 'TCS v Vishal Ghisulal Jain (SC 2021)'],
+        ['Public-law matters outside NCLT', 'Embassy Property v State of Karnataka (SC 2019)'],
+        ['s.60(6) exclusion for debtor’s claims', 'NDMC v Minosha India (SC 2022)'],
+        ['Limitation; acknowledgement', 'B.K. Educational (SC 2018); Dena Bank v Shivakumar Reddy (SC 2021)'],
+        ['Appeal time starts at pronouncement', 'V. Nagarajan v SKS Ispat (SC 2021)'],
+        ['No condonation beyond 15 days', 'National Spot Exchange v Anil Kohli (SC 2021)'],
+        ['Suspended board can appeal', 'Steel Konnect v Hero FinCorp (NCLAT 2017)'],
+        ['Settlement after admission', 'Lokhandwala Kataria v Nisus (SC 2017); s.12A'],
+        ['NCLT may replace RP', 'Devendra Padamchand Jain v SBI (NCLAT)'],
+        ['s.65 needs fraud or malice', 'Unigreen v PNB (NCLAT 2017); Monotrone (NCLAT 2020); Amit Katyal (NCLAT 2020)'],
+        ['NCLT’s coercive powers', 'Vikram Puri v Universal Buildwell (NCLAT)'],
+        ['s.66 not made out', 'Axis Bank v Anuj Jain (NCLAT 2019)'],
+        ['Trade union as OC', 'JK Jute Mill Mazdoor Morcha (SC 2019)'],
+        ['Article 142 liquidation', 'Jet Airways (SC 2024)']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Adjudication and appeals in recent papers', rows: [
+        ['Session', 'Asked', 'Where in this app'],
+        ['Dec 2024', 'Appeal periods; appealable orders', 'Topic 4'],
+        ['Dec 2024', 'Claims involving subsidiaries, Indian and foreign', 'Chapter 1'],
+        ['Dec 2025', 'NCLT’s power to remove an RP', 'Topic 4'],
+        ['June 2026', 'Limitation (Phoenix ARC)', 'Chapter 2'],
+        ['June 2026', 'Punitive measures of the AA', 'Topic 7']
+      ] }
+    ]
+  }
+];
+LEARN.ibc['ibc-07'].cases = {
+  'cl-gujarat-urja': { title: 'Gujarat Urja Vikas Nigam Ltd v Amit Gupta', citation: 'Civil Appeal No. 9241 of 2019, Supreme Court, 8 March 2021', text: 'Astonfield Solar, a solar power producer, went into CIRP. Its only customer, the State utility GUVNL, gave notice to terminate the power purchase agreement relying on a clause that treated the producer’s insolvency as an event of default. The NCLT stayed the termination and the NCLAT agreed. The Supreme Court upheld the stay. It held that s.60(5)(c) gives the NCLT jurisdiction over disputes that arise solely from or relate to the insolvency; because the PPA was the debtor’s only contract and its termination would end the business and make the CIRP pointless, the NCLT could restrain it. But the Court set limits: the NCLT must not usurp the jurisdiction of other courts; it cannot interfere with terminations on grounds unrelated to insolvency; it cannot do what the Code consciously did not authorise; and it should not set aside a valid termination that merely dilutes value rather than causing the debtor’s corporate death. The Court also urged Parliament to legislate on ipso facto clauses. Use this case, with TCS v Vishal Ghisulal Jain (where termination for poor performance could not be stayed), to frame any question on contract terminations during CIRP.' }
+};
+
+/* ───────────── Chapter 8 · Pre-Packaged Insolvency Resolution Process ───────────── */
+LEARN.ibc['ibc-08'] = [
+  {
+    id: 'ibc-08-t01', title: 'Why a pre-pack, and who can use it (s.54A(1))',
+    key: 'The pre-packaged insolvency resolution process (PPIRP), added by Chapter III-A (ss.54A–54P) from 4 April 2021, lets a corporate debtor classified as a micro, small or medium enterprise under s.7(1) of the MSMED Act, 2006 agree a resolution plan with its unrelated financial creditors before going to the NCLT, keep running its business (debtor in possession, creditor in control) and close the process in 120 days; the minimum default is ₹10 lakh.',
+    body: [
+      { type: 'p', text: 'A pre-pack joins the speed and privacy of an out-of-court workout to the binding force of a court process. The debtor and its main creditors negotiate first; only then does the debtor file, with a base resolution plan already in hand. The NCLT admits it quickly, a moratorium protects the business, the plan is tested against outside offers if needed, and the approved plan binds everyone, including dissenting creditors. India introduced it for MSMEs during the pandemic, when fresh CIRPs were suspended (s.10A), to give honest small-business owners a way to restructure while keeping control.' },
+      { type: 'list', items: [
+        'Source: IBC (Amendment) Ordinance, 2021 (4 April 2021), replaced by the IBC (Amendment) Act, 2021; IBBI (Pre-packaged Insolvency Resolution Process) Regulations, 2021.',
+        'Eligible debtor (s.54A(1)): a corporate debtor classified as a micro, small or medium enterprise under s.7(1) of the MSMED Act, 2006 (Udyam registration).',
+        'Who files: a corporate applicant (s.5(5)) — the debtor itself, an authorised member or partner, the person in charge of operations and resources, or a person with control and supervision over its financial affairs.',
+        'Minimum default: ₹10 lakh (MCA notification of 9 April 2021), against ₹1 crore for CIRP.',
+        'Use so far: only a small number of pre-packs have been admitted since 2021; the IBC (Amendment) Bill, 2025, introduced in August 2025 and referred to a Select Committee, proposes a separate creditor-initiated out-of-court process for notified financial creditors — check whether it has been enacted before relying on it.'
+      ] },
+      { type: 'table', label: 'MSME limits', title: 'MSME classification (from 1 April 2025)', rows: [
+        ['Class', 'Investment in plant and machinery or equipment', 'Turnover'],
+        ['Micro', 'Up to ₹2.5 crore', 'Up to ₹10 crore'],
+        ['Small', 'Up to ₹25 crore', 'Up to ₹100 crore'],
+        ['Medium', 'Up to ₹125 crore', 'Up to ₹500 crore']
+      ] },
+      { type: 'tip', text: 'The module’s MSME table (₹1/5, ₹10/50, ₹50/250 crore) is the 2020 limit set. The limits were raised from 1 April 2025 (Budget 2025). In an answer, give the current figures and note that both tests (investment and turnover) must be within the limit.' }
+    ]
+  },
+  {
+    id: 'ibc-08-t02', title: 'Conditions before filing (s.54A(2)–(4))',
+    key: 'The debtor must have defaulted under s.4, must not have gone through a pre-pack or completed a CIRP in the last three years, must not be in CIRP or under a liquidation order, and must be eligible under s.29A; unrelated financial creditors holding at least 66% in value must propose and approve the resolution professional and approve the filing; a majority of directors must declare that the application will be filed within 90 days and is not meant to defraud; members must pass a special resolution (or three-fourths of partners a resolution); and the creditors must first receive the declaration, the resolution and a base resolution plan.',
+    body: [
+      { type: 'table', label: 'Section 54A(2)', title: 'Conditions for a pre-pack', rows: [
+        ['Clause', 'Condition'],
+        ['(a)', 'No PPIRP undergone, and no CIRP completed, in the three years before the initiation date'],
+        ['(b)', 'Not undergoing a CIRP'],
+        ['(c)', 'No liquidation order under s.33'],
+        ['(d)', 'Eligible to submit a resolution plan under s.29A'],
+        ['(e)', 'Unrelated financial creditors propose the IP as RP, and those holding ≥66% in value of their financial debt approve the proposal'],
+        ['(f)', 'Majority of directors or partners declare: application within a definite period not exceeding 90 days; not to defraud any person; name of the proposed RP'],
+        ['(g)', 'Members’ special resolution, or resolution of at least three-fourths of the total number of partners, approving the filing'],
+        ['s.54A(3)', 'Approval of unrelated financial creditors holding ≥66% in value for filing the application'],
+        ['s.54A(4)', 'Before seeking (3), give the FCs the declaration, the resolution, a base resolution plan conforming to s.54K, and other specified information']
+      ] },
+      { type: 'list', items: [
+        'Where there are no unrelated financial creditors, the proposal and approval come from persons specified in the regulations (operational creditors).',
+        'Default (s.4) is needed — unlike voluntary liquidation, which requires no default — but the debtor need not have been taken to the NCLT by anyone.',
+        's.29A eligibility of the debtor is checked because the promoters will usually be the base resolution applicants.'
+      ] },
+      { type: 'draft', title: 'Special resolution approving a pre-packaged insolvency application', lines: [
+        '^{{NAME OF COMPANY}} PRIVATE LIMITED',
+        '^CIN: {{CIN}} · Udyam Registration No.: {{UDYAM-XX-00-0000000}}',
+        '^Extract of the special resolution passed at the Extraordinary General Meeting held on {{date}}',
+        'RESOLVED THAT [[pursuant to section 54A(2)(g) and section 54C of the Insolvency and Bankruptcy Code, 2016 and the IBBI (Pre-packaged Insolvency Resolution Process) Regulations, 2021,]] the approval of the members be and is hereby accorded to the Company filing an application before the National Company Law Tribunal, {{Bench}} for initiating a pre-packaged insolvency resolution process.',
+        'RESOLVED FURTHER THAT [[the Company takes note of the declaration of the majority of directors dated {{date}} that the application will be filed within {{number}} days (not exceeding ninety days), that the process is not being initiated to defraud any person, and that {{Name}}, Insolvency Professional (Reg. No. {{number}}), proposed and approved by the unrelated financial creditors, is to be appointed as resolution professional.]]',
+        'RESOLVED FURTHER THAT [[the base resolution plan placed before the meeting be submitted to the financial creditors for their approval under section 54A(3) and (4).]]',
+        'RESOLVED FURTHER THAT {{Name}}, Director (DIN {{DIN}}), be authorised to sign and file the application in the specified form with the fee and all documents, and to do all things necessary to give effect to this resolution.',
+        '>Certified true copy',
+        '>For {{Name of Company}} Private Limited',
+        '>{{Name}}, Director, DIN {{DIN}}'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-08-t03', title: 'The resolution professional: eligibility, pre-filing duties and costs (s.54B; reg 7)',
+    key: 'The proposed RP, who must give consent in Form P1 and be independent of the debtor (with a stricter 5% turnover test for legal or consulting firms), must from the date of the creditors’ approval report whether the debtor meets s.54A and whether the base plan conforms to s.54K, and file reports with the IBBI; his fee for this stage becomes a PPIRP cost if the application is admitted, and is borne by the debtor if it is not filed in time or is rejected.',
+    body: [
+      { type: 'list', items: [
+        'Eligibility (reg 7): consent in Form P1; he and all partners and directors of his IPE must be independent of the debtor; an IPE whose partner represents any stakeholder in the same process is ineligible to continue.',
+        'Independence: eligible to be an independent director under s.149 (for a company); not a related party; not an employee, proprietor or partner of its audit, secretarial-audit or cost-audit firm, or of a legal or consulting firm with transactions amounting to 5% or more of the firm’s gross turnover in any of the preceding three financial years. (Voluntary liquidation uses 10%.)',
+        's.54B(1) duties from the date of approval under s.54A(2)(e): prepare a report confirming whether the debtor meets s.54A and the base plan conforms to s.54A(4)(c); file reports and documents with the IBBI; other specified duties.',
+        's.54B(2): these duties end when the debtor fails to file within the period in its declaration, or when the NCLT admits or rejects the application.',
+        's.54B(3) and s.54F(6): fees for pre-filing work are PPIRP costs if the application is admitted; otherwise borne by the debtor. The CoC may limit fees and must ratify those incurred before it was constituted.',
+        'PPIRP costs (s.5(23C)): interim finance and its costs; RP’s fees and expenses; costs of running the business only if management is vested in the RP under s.54J(2); costs incurred by Government to facilitate the process; other specified costs.'
+      ] },
+      { type: 'tip', text: 'Contrast for a 5-mark question: in CIRP, “insolvency resolution process costs” include the cost of running the business as a going concern; in a pre-pack they do not, because the debtor runs its own business — except where the NCLT has handed management to the RP under s.54J.' }
+    ]
+  },
+  {
+    id: 'ibc-08-t04', title: 'Application, admission, timelines and moratorium (ss.54C–54E)',
+    key: 'The corporate applicant files with the declaration, resolution, creditors’ approval, the RP’s consent and report, a declaration on possible avoidance or fraudulent-trading transactions and information on the books; the NCLT admits or rejects within 14 days (after giving seven days to cure defects); the process must end within 120 days, the CoC-approved plan must reach the NCLT within 90 days, and on admission the NCLT declares a moratorium and appoints the RP, who makes a public announcement within two days.',
+    body: [
+      { type: 'list', items: [
+        's.54C(3) attachments: (a) the s.54A declaration, special resolution and FC approval; (b) name, written consent and report of the proposed RP; (c) a declaration on transactions that may fall under avoidance (Chapter III) or fraudulent or wrongful trading (Chapter VI); (d) books of account and specified documents.',
+        's.54C(4): admit if complete, reject if incomplete, within 14 days of receipt; before rejecting, give seven days’ notice to rectify.',
+        's.54D: complete within 120 days from the pre-packaged insolvency commencement date; RP submits the CoC-approved plan within 90 days; if no plan is approved in 90 days, he applies for termination the next day.',
+        's.54E: on admission the NCLT (a) declares a moratorium as in s.14(1) read with s.14(3), effective till the end of the PPIRP period; (b) appoints the RP named in the application — or one recommended by the IBBI if disciplinary proceedings are pending against him; (c) directs a public announcement.',
+        'Public announcement (reg 19): Form P9, within two days of commencement, sent to every creditor in the debtor’s list (Form P2), to information utilities, and posted on the debtor’s and IBBI’s websites.',
+        'PPIRP period (s.5(23D)): from the commencement date to the NCLT’s order under s.54L(1), 54N(1) or 54O(1).'
+      ] },
+      { type: 'table', label: 'Timeline', title: 'Pre-pack clock', rows: [
+        ['Day (from commencement)', 'Step', 'Provision'],
+        ['Before filing', 'FC approvals; directors’ declaration; special resolution; RP’s report; base plan to FCs', 's.54A, s.54B'],
+        ['Filing + 14 days', 'NCLT admits or rejects (7 days to cure)', 's.54C(4)'],
+        ['Day 0', 'Commencement; moratorium; RP appointed', 's.54E'],
+        ['Day 2', 'Public announcement (Form P9); list of claims and PIM; base plan to RP', 'reg 19; s.54G; s.54K(1)'],
+        ['Day 7', 'CoC constituted', 's.54I(1)'],
+        ['CoC + 7 days', 'First CoC meeting', 's.54I(2)'],
+        ['Day 21 (latest)', 'Invitation for competing plans, if needed (Form P11; at least 15 days to submit)', 'reg 43'],
+        ['Day 90', 'CoC-approved plan to NCLT, or termination application next day', 's.54D(2)–(3)'],
+        ['+30 days of receipt', 'NCLT approves or rejects plan', 's.54L'],
+        ['Day 120', 'Process complete', 's.54D(1)']
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-08-t05', title: 'RP’s duties and powers; list of claims and PIM (ss.54F–54G)',
+    key: 'The RP confirms the debtor’s list of claims, informs creditors and keeps the list updated, monitors management, reports breaches by the board to the CoC, constitutes and convenes the CoC, prepares the information memorandum from the debtor’s preliminary information memorandum and files avoidance and fraudulent-trading applications; the debtor must submit the list of claims and a PIM within two days, and promoters, directors or those who authorised them are personally liable to compensate anyone harmed by material omissions or misleading statements.',
+    body: [
+      { type: 'table', label: 'Section 54F', title: 'RP: duties and powers', rows: [
+        ['Duties — s.54F(2)', 'Powers — s.54F(3)'],
+        ['Confirm the list of claims submitted under s.54G; inform creditors; keep an updated list', 'Access all books, records and information of the debtor'],
+        ['Monitor management of the debtor’s affairs', 'Access electronic records from information utilities'],
+        ['Inform the CoC of any breach of obligations by the board or partners', 'Access records with government authorities, statutory auditors, accountants and others'],
+        ['Constitute the CoC; convene and attend its meetings', 'Attend meetings of members, the board and its committees, or partners'],
+        ['Prepare the information memorandum from the PIM', 'Appoint accountants, legal and other professionals'],
+        ['File applications for avoidance (Chapter III) and fraudulent or wrongful trading (Chapter VI)', 'Collect information on assets, finances, operations for two years, payments for two years, assets and liabilities on the initiation date']
+      ] },
+      { type: 'list', items: [
+        's.54F(4)–(5): financial institutions must give the RP information; personnel and promoters must cooperate (s.19(2)–(3) apply — the RP may seek NCLT directions).',
+        's.54G(1): within two days of commencement the debtor submits (a) a list of claims with creditor details, security interests and guarantees (Form P10, reg 20), and (b) a preliminary information memorandum (s.5(23A)).',
+        's.54G(2)–(4): every promoter, director or partner at the time, and every person who authorised the submission, is liable to compensate anyone who suffers loss from omitted material information or misleading information — unless it was submitted without his knowledge or consent; the injured person may sue in a competent court (subject to the moratorium).',
+        's.77A: making a false statement or omitting material facts in the list of claims, PIM or other pre-pack documents is an offence — imprisonment of three to five years, or fine of ₹1 lakh to ₹1 crore, or both.',
+        'The RP verifies Form P10 against the debtor’s records and asks each creditor to confirm or object.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-08-t06', title: 'Debtor in possession, the CoC, and handing control to the RP (ss.54H–54J)',
+    key: 'During a pre-pack the board or partners keep managing the debtor, must protect its assets and run it as a going concern, and need the CoC’s prior approval for transactions above its threshold; the RP constitutes the CoC within seven days and holds the first meeting within seven more; if the CoC, by 66%, resolves to vest management in the RP, the NCLT will do so where it finds the affairs have been conducted fraudulently or grossly mismanaged, and CIRP-style provisions then apply.',
+    body: [
+      { type: 'list', items: [
+        's.54H: management continues to vest in the board or partners, subject to specified conditions; they must endeavour to protect and preserve the debtor’s property and manage it as a going concern; promoters, members, personnel and partners exercise their rights subject to Chapter III-A.',
+        'Reg 50: the debtor must not conduct business fraudulently or against creditors’ interests, and needs prior CoC approval for transactions above a threshold set by the CoC and for other matters it specifies (outside s.28).',
+        's.54I: CoC constituted within seven days on the confirmed list of claims; first meeting within seven days of constitution; s.21 (except (1)) applies. Meetings may be physical, electronic or both (reg 3).',
+        'CoC of operational creditors only (reg 25): where there is no unrelated financial debt — the ten largest unrelated operational creditors by value, one representative of the other workmen and one of the other employees.',
+        's.54J(1)–(2): CoC resolves by ≥66% to vest management in the RP; RP applies; the NCLT orders it if the affairs were conducted fraudulently or there was gross mismanagement.',
+        's.54J(3): from that order, ss.14(2)–(2A), 17, 18(e)–(g), 19, 20, 25(1), 25(2)(a)–(c) and (k), and 28 apply as in a CIRP.'
+      ] },
+      { type: 'pyq', session: 'Dec 2025', marks: 5, q: '“In CIRP the management of the corporate debtor vests with the RP, whereas in a PPIRP it vests with the corporate debtor itself.” Elucidate, and state when management vests with the RP in a PPIRP.', a: [
+        'CIRP: on admission the board is suspended and management vests in the IRP/RP (ss.17, 23).',
+        'PPIRP: s.54H — management stays with the board or partners, who must preserve value and run the business as a going concern; promoters and members keep their rights subject to Chapter III-A. The RP monitors (s.54F(2)(d)).',
+        's.54J: if the CoC by ≥66% so resolves, the RP applies to the NCLT, which vests management in him where the affairs were conducted fraudulently or there was gross mismanagement; ss.17, 19, 20, 25 and 28 etc. then apply.',
+        'Consequence (s.54L(4)): if management was so vested and the approved plan does not change control to a non-promoter, the NCLT rejects the plan and orders liquidation.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-08-t07', title: 'Base plan, Swiss challenge and CoC approval (s.54K)',
+    key: 'The debtor submits its base resolution plan to the RP within two days; if the plan does not impair operational creditors’ claims the CoC may approve it straight away by 66%; otherwise, or if the CoC does not approve it, the RP invites competing plans, the CoC picks the best, and that plan wins outright only if it is “significantly better” than the base plan — failing which the two compete (a Swiss challenge); the CoC may require promoters to dilute their stake where claims are impaired, and must record reasons if it does not.',
+    body: [
+      { type: 'list', items: [
+        's.54K(1)–(2): base plan within two days of commencement (the debtor may be a resolution applicant alone or jointly); the CoC may let the debtor revise it before approval or before inviting other plans.',
+        's.54K(3): every plan must meet s.30(1), (2) and (5) — payment of PPIRP costs in priority; operational creditors at least the higher of their liquidation value and what they would get if the plan amount were distributed under s.53(1); dissenting financial creditors at least their liquidation value; management, implementation and supervision; no contravention of law.',
+        's.54K(4): if the base plan does not impair any operational creditor’s claim, the CoC may approve it for submission to the NCLT. “Impaired” = not paying the confirmed claim in full (Explanation II).',
+        's.54K(5)–(9): if the CoC does not approve the base plan, or it impairs operational creditors, the RP invites prospective resolution applicants (criteria set by the RP with CoC approval), gives them the evaluation basis and information memorandum, and presents compliant plans; the CoC selects one.',
+        's.54K(10)–(11): if, on its criteria, the selected plan is significantly better than the base plan, it may go for approval; otherwise it competes with the base plan and one of them is chosen.',
+        's.54K(12)–(13): approval by ≥66% of voting share after considering feasibility, viability, manner of distribution, the s.53(1) order and the value of security interests. If the plan chosen after the contest is not approved, the RP applies for termination.',
+        's.54K(14): where the debtor’s plan impairs claims, the CoC may require promoters to dilute shareholding, voting or control; if it approves a plan without dilution it must record reasons.',
+        'Regs 43, 48, 49: invitation in Form P11 within 21 days of commencement with at least 15 days for plans; the approved plan goes to the NCLT with a compliance certificate in Form P12; a termination application is in Form P13.'
+      ] },
+      { type: 'example', text: 'A ₹40 crore-turnover auto-parts MSME owes banks ₹30 crore and suppliers ₹5 crore. Its promoters’ base plan pays suppliers in full and banks ₹18 crore over five years. Because suppliers are not impaired, the CoC may approve it at once by 66% (s.54K(4)). If the base plan had paid suppliers only ₹3 crore, the RP would have to invite other plans. Suppose an outsider offers banks ₹22 crore and suppliers ₹5 crore. If the CoC’s criteria say “significantly better” means at least 15% more in net present value, the outsider’s plan (about 22% more to banks) can be selected outright; if it offered only ₹19 crore, it would compete with the promoters’ base plan in a Swiss challenge, and the promoters could match it.' }
+    ]
+  },
+  {
+    id: 'ibc-08-t08', title: 'NCLT approval, appeal, termination and conversion to CIRP (ss.54L–54P)',
+    key: 'The NCLT approves a CoC-approved plan that meets s.30(2) within 30 days (satisfying itself on implementation) and it binds everyone as under s.31; if management had been vested in the RP and the plan leaves control with the promoters, it must reject the plan and order liquidation; appeals lie on s.61(3) grounds; on a 66% CoC vote or failure to approve a plan in time the NCLT terminates the process (the debtor bears the costs) or, on a 66% vote before approval, converts it into a CIRP treated as a s.7 admission.',
+    body: [
+      { type: 'table', label: 'Outcomes', title: 'How a pre-pack ends', rows: [
+        ['Outcome', 'Trigger', 'Provision', 'Effect'],
+        ['Plan approved', 'CoC-approved plan meets s.30(2) and has provisions for implementation', 's.54L(1)–(2)', 'Binding as under s.31(1), (3), (4)'],
+        ['Plan rejected', 'Plan does not conform', 's.54L(3)', 'Termination order under s.54N'],
+        ['Liquidation', 'Management was vested in RP (s.54J) and plan leaves control with existing promoters/management', 's.54L(4)', 'Plan rejected, PPIRP terminated, liquidation ordered; PPIRP costs become liquidation costs'],
+        ['Termination', 'No plan in 90 days (s.54D(3)); contest plan not approved (s.54K(12) proviso); CoC decides by 66% (s.54N(2))', 's.54N', 'Within 30 days; avoidance and s.66/67A proceedings continue as directed; debtor bears PPIRP costs; if management had been vested in the RP under s.54J, the NCLT also orders liquidation and the PPIRP costs become liquidation costs (s.54N(4))'],
+        ['Conversion to CIRP', 'CoC by 66%, before plan approval, if debtor eligible for CIRP', 's.54O', 'Within 30 days: CIRP begins; RP becomes IRP (on consent); treated as a s.7 admission; PPIRP costs become CIRP costs'],
+        ['Appeal against approval', '—', 's.54M with s.61(3)', 'Only on the s.61(3) grounds']
+      ] },
+      { type: 'list', items: [
+        's.54O(4) on conversion: the order is deemed an admission under s.7; CIRP commences from the date of the order; avoidance and s.66/s.67A proceedings continue; for ss.43, 46 and 50 the “insolvency commencement date” means the pre-packaged commencement date, and the PPIRP period is added to the look-back for avoidable transactions.',
+        's.54P: ss.24, 25A, 26, 27, 28, 29A, 32A and 43–51, and Chapters VI and VII, apply with modifications (e.g. references to the RP in s.28(1) and (4) read as the corporate debtor; s.74’s moratorium and plan offences apply to s.54E and s.54L).',
+        's.65(3) and s.67A: penalties of ₹1 lakh to ₹1 crore for fraudulent or malicious initiation and for fraudulent management during a pre-pack (Chapter 7).'
+      ] },
+      { type: 'tip', text: 'Tab s.54L(4): it is the trap in pre-pack questions. If the facts say the NCLT handed management to the RP for fraud or gross mismanagement, a plan that keeps the old promoters in control cannot be approved — the result is liquidation, not a fresh vote.' }
+    ]
+  },
+  {
+    id: 'ibc-08-t09', title: 'CIRP and pre-pack compared',
+    key: 'A pre-pack differs from CIRP in being limited to MSMEs, starting only on the debtor’s application with unrelated FC approval, needing a ₹10 lakh rather than ₹1 crore default, keeping the debtor in possession, using a debtor-drafted list of claims and PIM, giving the promoters’ base plan a first right tested by a Swiss challenge, and finishing in 120 days instead of 180 plus extensions (capped at 330).',
+    body: [
+      { type: 'table', label: 'Compare', title: 'CIRP vs PPIRP', rows: [
+        ['Point', 'CIRP (Chapter II)', 'PPIRP (Chapter III-A)'],
+        ['Who may use', 'Any corporate debtor', 'MSMEs only'],
+        ['Initiated by', 'FC (s.7), OC (s.9) or the debtor (s.10)', 'Corporate applicant, with ≥66% unrelated FC approval'],
+        ['Minimum default', '₹1 crore', '₹10 lakh'],
+        ['Management', 'IRP/RP (creditor in possession)', 'Board continues (debtor in possession, creditor in control)'],
+        ['Claims', 'IRP invites and collates', 'Debtor submits list (Form P10); RP confirms'],
+        ['Information memorandum', 'Prepared by RP', 'Debtor’s PIM, finalised by RP'],
+        ['Promoter’s plan', 'Allowed only if s.29A-eligible, on par with others', 'Base plan; first right, subject to Swiss challenge'],
+        ['Process costs', 'Include running the business', 'Exclude running the business (unless s.54J order)'],
+        ['Withdrawal / closure', 's.12A with 90% CoC', 'Termination by 66% CoC (s.54N) or conversion to CIRP (s.54O)'],
+        ['Failure', 'Liquidation', 'Termination (debtor bears costs), liquidation in s.54L(4)/54N(4) cases, or CIRP'],
+        ['Time', '180 days + 90 days extension; outer limit 330 days', '120 days; plan to NCLT in 90 days'],
+        ['Role of NCLT and RP', 'More', 'Less']
+      ] },
+      { type: 'tip', text: 'For a “distinguish” question, pick six rows from this table and write them as a two-column answer. Examiners award marks per valid point; the time limits, management and minimum default are the three they always expect.' }
+    ]
+  },
+  {
+    id: 'ibc-08-t10', title: 'Open-book kit: Chapter 8',
+    key: 'A one-page finder for pre-packs: sections and regulations by step, the numbers and the forms.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Where to look', rows: [
+        ['Issue', 'Code', 'PPIRP Regulations'],
+        ['Definitions (base plan, PIM, costs, period)', 's.5(2A), (23A), (23B)–(23D)', 'reg 2'],
+        ['Eligibility and pre-conditions', 's.54A', '—'],
+        ['RP: eligibility, independence', '—', 'reg 7 (Form P1)'],
+        ['RP’s pre-filing duties; fee', 's.54B', '—'],
+        ['Application; admission', 's.54C', '—'],
+        ['Time limits', 's.54D', '—'],
+        ['Moratorium; public announcement', 's.54E', 'reg 19 (Form P9)'],
+        ['RP’s duties and powers; fees', 's.54F', '—'],
+        ['List of claims; PIM; liability', 's.54G; s.77A', 'reg 20 (Form P10)'],
+        ['Debtor in possession', 's.54H', 'reg 50'],
+        ['CoC', 's.54I', 'regs 3, 24, 25'],
+        ['Management to RP', 's.54J', '—'],
+        ['Plans; Swiss challenge', 's.54K', 'regs 43–49 (Forms P11, P12, P13)'],
+        ['Approval by NCLT', 's.54L', '—'],
+        ['Appeal', 's.54M; s.61(3)', '—'],
+        ['Termination', 's.54N', 'reg 49(4)'],
+        ['Conversion to CIRP', 's.54O', '—'],
+        ['Provisions applied', 's.54P', '—'],
+        ['Penalties', 'ss.65(3), 67A, 77A', '—']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Minimum default', '₹10 lakh'],
+        ['Look-back for earlier PPIRP/CIRP', 'Three years'],
+        ['FC approval (RP, filing)', '≥66% in value of unrelated FCs'],
+        ['Partners’ resolution', 'Three-fourths of total number'],
+        ['Filing after directors’ declaration', 'Within the period declared, ≤90 days'],
+        ['NCLT decision on admission', '14 days (+7 to cure)'],
+        ['Public announcement, claims list, PIM, base plan', 'Two days'],
+        ['CoC constituted / first meeting', '7 days / 7 days after'],
+        ['Invitation for plans', 'Within 21 days; ≥15 days to submit'],
+        ['Plan to NCLT', '90 days'],
+        ['NCLT decision on plan, termination, conversion', '30 days'],
+        ['Whole process', '120 days'],
+        ['CoC votes (approve, vest in RP, terminate, convert)', '66%'],
+        ['RP independence test', '5% of firm’s turnover; three years'],
+        ['s.77A punishment', '3–5 years’ imprisonment or ₹1 lakh–₹1 crore fine, or both']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Pre-pack in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['Dec 2025', 'Management in CIRP vs PPIRP; when it vests in the RP (ss.54H, 54J)', '5']
+      ] }
+    ]
+  }
+];
+LEARN.ibc['ibc-08'].cases = {};
+
+/* ───────────── Chapter 9 · Debt Recovery & Securitisation ───────────── */
+LEARN.ibc['ibc-09'] = [
+  {
+    id: 'ibc-09-t01', title: 'Recovery laws before and beside the Code; SARFAESI upheld (Mardia Chemicals)',
+    key: 'India’s stressed-asset toolkit grew from SICA (1985) and the BIFR, through the Recovery of Debts Act, 1993 (Debts Recovery Tribunals) and the SARFAESI Act, 2002 (enforcement without courts, and asset reconstruction companies), to the Insolvency and Bankruptcy Code, 2016; the Supreme Court upheld SARFAESI in Mardia Chemicals (2004) but struck down the 75% pre-deposit for a borrower’s challenge to the DRT.',
+    body: [
+      { type: 'table', label: 'Timeline', title: 'Frameworks for stressed assets', rows: [
+        ['Year', 'Framework', 'What it did'],
+        ['1985', 'Sick Industrial Companies (Special Provisions) Act (BIFR)', 'Revival of sick industrial units; slow, repealed 2003 (effective 2016)'],
+        ['1993', 'Recovery of Debts Due to Banks and Financial Institutions Act — now the Recovery of Debts and Bankruptcy Act, 1993', 'DRTs and DRATs for bank recovery suits'],
+        ['2001', 'Corporate Debt Restructuring (RBI)', 'Out-of-court restructuring by lender consortia'],
+        ['2002', 'SARFAESI Act', 'Enforcement of security without courts; ARCs; securitisation; later CERSAI'],
+        ['2014–16', 'RBI schemes: flexible structuring, SDR, S4A', 'Withdrawn 12 February 2018'],
+        ['2016', 'Insolvency and Bankruptcy Code', 'Time-bound collective resolution'],
+        ['2019', 'RBI Prudential Framework for Resolution of Stressed Assets (7 June 2019)', 'Inter-creditor agreements; 30-day review'],
+        ['2021', 'NARCL set up', 'Government-backed ARC for large legacy NPAs']
+      ] },
+      { type: 'list', items: [
+        'Securitisation: pooling illiquid loans and selling interests in them as marketable securities, so a lender releases funds tied up in loans. Under SARFAESI, “securitisation” is acquisition of financial assets by an ARC from an originator, financed by issuing security receipts to qualified buyers (s.2(1)(z)).',
+        'Non-performing asset (s.2(1)(o)): an account classified as sub-standard, doubtful or loss under the regulator’s (usually RBI’s) asset-classification norms — in general, interest or instalment overdue for more than 90 days.',
+        'SARFAESI Ordinance 21 June 2002, Act in force from that date; amended 2004, 2012 (co-operative banks), 2016 (debenture trustees, CERSAI powers, timelines).'
+      ] },
+      { type: 'caselaw', text: 'Mardia Chemicals Ltd v Union of India (SC, 8 April 2004): the Act is constitutional — its object of speedy recovery of NPAs serves the public interest. Borrowers’ objections to a s.13(2) notice must be considered and reasons given (now s.13(3A)), but the reasons give no right to sue; the remedy arises only after a s.13(4) measure. The requirement to deposit 75% of the claim before a DRT would hear the borrower under s.17 was oppressive and arbitrary and was struck down.', ref: 'cl-mardia' },
+      { type: 'tip', text: 'The module says the s.17 deposit “has since been reduced to 5%”. Today a borrower’s application to the DRT under s.17 needs no pre-deposit (only a fee); the pre-deposit applies to the appeal to the DRAT under s.18 — 50% of the debt, reducible to 25%. Write it that way.' }
+    ]
+  },
+  {
+    id: 'ibc-09-t02', title: 'Asset reconstruction companies: registration and control (ss.2(1)(ba), 3, 4)',
+    key: 'An asset reconstruction company is a company registered with the RBI under s.3 to carry on asset reconstruction or securitisation; it needs a certificate of registration and net owned funds of at least ₹2 crore under the Act — raised by the RBI to ₹300 crore (2022, with a glide path to March 2026) — must satisfy RBI conditions on profitability, management, sponsors and prudential norms, needs prior RBI approval for a substantial change in management, and may lose registration under s.4, with an appeal to the Central Government within 30 days.',
+    body: [
+      { type: 'list', items: [
+        'Asset reconstruction (s.2(1)(b)): acquisition by an ARC of any right or interest of a bank or financial institution in any financial assistance, to realise it.',
+        's.3(1): no ARC may commence or carry on business without a certificate of registration and net owned fund of at least ₹2 crore or a higher amount the RBI specifies. The RBI raised the minimum to ₹100 crore in 2016 and to ₹300 crore in October 2022 (₹200 crore by 31 March 2024, ₹300 crore by 31 March 2026), now in its Master Direction – Asset Reconstruction Companies of 24 April 2024. ARCs with NOF of ₹1,000 crore or more may act as resolution applicants under the Code (Chapter 3).',
+        's.3(3) RBI conditions: no loss in any of the three preceding financial years; adequate arrangements to realise assets and pay returns to investors; directors with professional experience in finance and securitisation; no director convicted of an offence involving moral turpitude; sponsor “fit and proper”; compliance with prudential norms and RBI guidelines.',
+        's.3(6): prior RBI approval for a substantial change in management (transfer of shares, change in sponsorship, amalgamation or transfer of business), appointment of any director, MD or CEO, change of registered office or name. RBI’s view on what is “substantial” is final.',
+        's.4: cancellation if it stops business, ceases to hold investment from qualified buyers, breaches conditions or RBI directions, fails to keep accounts or produce books, or skips required approvals; an opportunity to comply is usually given; appeal to the Central Government within 30 days of communication (s.4(2)); an ARC holding investors’ money remains deemed an ARC until it repays them (s.4(3)).',
+        'National Asset Reconstruction Company Ltd (NARCL), with India Debt Resolution Company as its manager, was set up in 2021 to take over large legacy NPAs; its security receipts carry a Government guarantee (up to ₹30,600 crore).',
+        'Report of the Committee to Review the Working of ARCs (RBI, September 2021) recommended allowing ARCs to act as resolution applicants and a wider investor base for security receipts.'
+      ] },
+      { type: 'tip', text: 'For “registration of an ARC” (a common 5-marker), write s.3(1) → s.3(3)(a)–(g) conditions in a list → s.3(4) grant / s.3(5) rejection after hearing → s.3(6) prior approval → s.4 cancellation and appeal. Mention the current RBI NOF figure as a regulatory update.' }
+    ]
+  },
+  {
+    id: 'ibc-09-t03', title: 'How ARCs acquire financial assets (ss.5–6)',
+    key: 'Notwithstanding any agreement or law, an ARC may acquire financial assets of a bank or financial institution either by issuing a debenture, bond or similar security for an agreed consideration or by an agreement for their transfer; the ARC then steps into the lender’s shoes, contracts and pending proceedings continue in its favour, documents of transfer are exempt from stamp duty under s.8F of the Indian Stamp Act, and payment by the borrower to the ARC after notice of acquisition is a full discharge.',
+    body: [
+      { type: 'list', items: [
+        's.5(1)(a)–(b): two routes — issue of a debenture, bond or other security in the nature of a debenture; or an agreement for transfer, on agreed terms (often cash plus security receipts).',
+        's.5(1A): documents executed by the bank in favour of the ARC for asset reconstruction or securitisation are exempt from stamp duty (s.8F, Indian Stamp Act) — not for other purposes.',
+        's.5(2): the ARC is deemed the lender and all the bank’s rights vest in it. s.5(2A): rights securing unpaid purchase price (hire, financial lease, conditional sale) also vest.',
+        's.5(3)–(4): contracts, deeds, approvals and pending suits continue in favour of or against the ARC; with the originator’s consent it applies to the DRT, DRAT or court to be substituted.',
+        's.5A: where several lenders’ claims against the same borrower are pending in different DRTs, the ARC may ask the DRAT to transfer them all to one DRT.',
+        's.6: the bank may notify the borrower, other persons and the ROC of the acquisition; once notified, the borrower pays the ARC and gets a full discharge; if not notified, money the bank later receives is held in trust for the ARC.',
+        'Financial asset (s.2(1)(l)): debts or receivables, secured or unsecured claims, mortgages, charges, hypothecations or pledges, rights in the underlying security, beneficial interests, rights under hire, lease or conditional sale, rights in intangible assets, and any financial assistance.'
+      ] },
+      { type: 'pyq', session: 'Dec 2025', marks: 3, q: 'How can ARCs acquire rights or interest in financial assets from banks or financial institutions?', a: [
+        's.5(1): notwithstanding any agreement or law, by (a) issuing a debenture, bond or other security in the nature of debenture for agreed consideration, or (b) an agreement with the bank for transfer of the assets on agreed terms.',
+        's.5(1A): documents of acquisition for asset reconstruction or securitisation are exempt from stamp duty under s.8F of the Indian Stamp Act, 1899.',
+        'Add for full marks: on acquisition the ARC is deemed to be the lender (s.5(2)) and pending proceedings continue in its name (s.5(4)).'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-09-t04', title: 'Security receipts and qualified buyers (ss.7–8)',
+    key: 'After acquiring financial assets, an ARC raises money by offering security receipts — evidence of an undivided interest in the acquired assets — to qualified buyers (and RBI-specified non-institutional investors) under trust schemes, keeping separate accounts for each scheme; holders of at least 75% in value of a scheme’s receipts can call a binding meeting if assets are not realised; security receipts and their transfer do not need compulsory registration.',
+    body: [
+      { type: 'list', items: [
+        's.7(1): security receipts may be offered to qualified institutional buyers or other investors, including non-institutional investors, specified by the RBI in consultation with SEBI, subject to the Companies Act, SCRA and SEBI Act.',
+        's.7(2): schemes to acquire financial assets; separate and distinct accounts for each scheme; realisations applied to redeem investments and pay returns under that scheme.',
+        's.7(2A): the scheme may be a trust managed by the ARC, which holds the assets in trust for the security-receipt holders; the Indian Trusts Act, 1882 applies unless inconsistent.',
+        's.7(3): if assets are not realised, qualified buyers holding at least 75% of the total value of receipts under a scheme may call a meeting of all of them; its resolutions bind the ARC; the meeting follows board-meeting procedure as nearly as possible.',
+        's.8: security receipts not creating rights in immovable property (other than an undivided interest under a registered instrument), and their transfer, are exempt from compulsory registration under s.17(1) of the Registration Act.',
+        'Security receipt (s.2(1)(zg)): a receipt or other security issued by an ARC to a qualified buyer under a scheme, evidencing an undivided right, title or interest in the financial asset.'
+      ] },
+      { type: 'table', label: 'Section 2(1)(u)', title: 'Who is a qualified buyer', rows: [
+        ['Category'],
+        ['Financial institution; insurance company; bank'],
+        ['State financial corporation; State industrial development corporation'],
+        ['Trustee, or an ARC registered under s.3(4)'],
+        ['Asset management company investing for a mutual fund'],
+        ['Foreign institutional investor (now foreign portfolio investor) registered with SEBI'],
+        ['Non-institutional investors specified by the RBI under s.7(1)'],
+        ['Any other body corporate specified by SEBI']
+      ] },
+      { type: 'pyq', session: 'Dec 2025', marks: 2, q: 'Who is a Qualified Buyer?', a: [
+        'Quote s.2(1)(u) of SARFAESI: financial institution, insurance company, bank, SFC, SIDC, trustee or registered ARC, AMC for a mutual fund, SEBI-registered FII, RBI-specified non-institutional investors, and any body corporate specified by SEBI.',
+        'Link it to purpose: ARCs raise funds from qualified buyers by issuing security receipts under s.7.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-09-t05', title: 'Measures for asset reconstruction and RBI oversight (ss.9–12B)',
+    key: 'For asset reconstruction an ARC may take over or change the borrower’s management, sell or lease all or part of its business, reschedule debts, enforce security, settle dues, take possession of secured assets and convert part of the debt into shares, following RBI policy; it may also act as a recovery agent, a manager under s.13(4)(c) or a court-appointed receiver; disputes among banks, ARCs and qualified buyers go to arbitration or conciliation; and the RBI regulates, inspects and can remove an ARC’s directors.',
+    body: [
+      { type: 'list', items: [
+        's.9(1) measures: (a) proper management by change in or takeover of management; (b) sale or lease of part or all of the business; (c) rescheduling of debts; (d) enforcement of security interest; (e) settlement of dues; (f) taking possession of secured assets; (g) conversion of part of the debt into shares (deemed always valid).',
+        's.9(2)–(3): the RBI sets policy and directions, including on management takeover and fees; the ARC must follow them.',
+        's.10: an ARC may act as an agent of a bank for recovery for a fee, as a manager under s.13(4)(c) (but not where it creates pecuniary liability), or as a receiver appointed by a court or tribunal; any other business needs prior RBI approval.',
+        's.11: disputes about securitisation, reconstruction or non-payment between a bank, FI, ARC or qualified buyer are settled by conciliation or arbitration under the Arbitration and Conciliation Act, 1996, as if the parties had agreed in writing.',
+        's.12: RBI policy and directions on income recognition, accounting, provisioning, capital adequacy, deployment of funds, types and value of assets acquired, fees and transfer of security receipts. s.12A: RBI may call for statements. s.12B: RBI audit and inspection; it may remove the chairman or a director (after a hearing), appoint additional directors, or post an observer.'
+      ] },
+      { type: 'tip', text: 'Do not confuse s.9 (an ARC’s reconstruction measures, wider — includes restructuring, settlement and debt-to-equity) with s.13(4) (any secured creditor’s enforcement measures — possession, management takeover, manager, garnishee). Questions often ask for “measures” under one of them by section number.' }
+    ]
+  },
+  {
+    id: 'ibc-09-t06', title: 'Enforcing security without a court: s.13',
+    key: 'A secured creditor may enforce its security interest without a court or tribunal when the borrower defaults and the account is classified as an NPA: it serves a written notice under s.13(2) giving 60 days to pay in full, must answer any objection within 15 days (s.13(3A)), and may then take possession of secured assets, take over management of the business, appoint a manager or call on the borrower’s debtors to pay it (s.13(4)); action needs the consent of 60% by value in a consortium, the borrower can redeem only until the sale notice is published, and any shortfall can be recovered through the DRT.',
+    body: [
+      { type: 'list', items: [
+        'Secured creditor (s.2(1)(zd)): a bank or FI (or consortium), a debenture trustee appointed by a bank or FI, an ARC, a SEBI-registered debenture trustee for secured debt securities, or another trustee holding security for a bank or FI. NBFCs with assets of ₹100 crore or more are notified financial institutions for secured debts of ₹20 lakh or more (notification of February 2021).',
+        's.13(2): default + NPA classification → notice in writing to discharge liabilities within 60 days. NPA classification is not needed for listed debt securities; the debenture trustee may enforce (proviso).',
+        's.13(3): the notice gives the amount payable and the secured assets to be enforced. s.13(3A): objections must be considered and reasons for rejecting them given within 15 days; they give no right to apply to the DRT yet.',
+        's.13(4): (a) take possession of secured assets, with the right to lease, assign or sell; (b) take over management of the business (transfer only where a substantial part of the business is security; only the severable part relating to the security); (c) appoint a manager; (d) require any person owing money to the borrower to pay the creditor (s.13(5): valid discharge).',
+        's.13(5A)–(5C): if an auction fails for want of bids at the reserve price, an authorised officer may bid for the creditor at a later sale; the price is adjusted against the claim; s.9 of the Banking Regulation Act applies to the property.',
+        's.13(6)–(7): transfer by the creditor vests title as if by the owner; proceeds go first to costs, then to dues, surplus to the borrower or other persons entitled.',
+        's.13(8): if the borrower tenders the whole dues with costs before the date of publication of the auction notice, the asset cannot be sold. Celir LLP v Bafna Motors (SC, 2023): after publication the right of redemption is lost.',
+        's.13(9): with several secured creditors financing the same asset, action needs creditors holding at least 60% in value on a record date; it binds all (subject to the Code; in liquidation, workmen’s dues as under s.326 of the Companies Act, 2013 / s.53 of the Code).',
+        's.13(10): shortfall → application to the DRT. s.13(11): the creditor may proceed against guarantors or sell pledged assets without first taking s.13(4) measures. s.13(13): after the notice, the borrower may not transfer secured assets (other than in ordinary business) without the creditor’s written consent.'
+      ] },
+      { type: 'draft', title: 'Possession notice under rule 8(1) (Appendix IV)', lines: [
+        '^{{NAME OF BANK}}',
+        '^{{Branch}}, {{address}}',
+        '^POSSESSION NOTICE',
+        '^[See rule 8(1) of the Security Interest (Enforcement) Rules, 2002] (For immovable property)',
+        'Whereas the undersigned, being the Authorised Officer of {{Name of Bank}} under the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002, [[and in exercise of powers conferred under section 13(12) read with rule 3 of the Security Interest (Enforcement) Rules, 2002, issued a demand notice dated {{date}} calling upon the borrower {{Name of Borrower}} and the guarantor {{Name}} to repay the amount mentioned in the notice, being ₹{{amount}} (Rupees {{in words}}) with interest, within sixty days from the date of receipt of the notice.]]',
+        '[[The borrower having failed to repay the amount, notice is hereby given to the borrower, the guarantor and the public in general that the undersigned has taken possession of the property described below in exercise of powers conferred under section 13(4) of the Act read with rule 8 of the said Rules on this {{date}}.]]',
+        '[[The borrower in particular and the public in general are cautioned not to deal with the property; any dealing will be subject to the charge of {{Name of Bank}} for ₹{{amount}} and interest thereon.]]',
+        '[[The attention of the borrower is invited to section 13(8) of the Act in respect of the time available to redeem the secured asset.]]',
+        '^DESCRIPTION OF THE IMMOVABLE PROPERTY',
+        '|Item|Particulars',
+        '|Property|{{Survey / plot no., area, village, district}}',
+        '|Bounded on the North|{{___}}',
+        '|Bounded on the South|{{___}}',
+        '|Bounded on the East|{{___}}',
+        '|Bounded on the West|{{___}}',
+        'Date: {{date}} · Place: {{place}}',
+        '>Authorised Officer',
+        '>{{Name of Bank}}'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-09-t07', title: 'Possession through the Magistrate, sale and management takeover (ss.14–16; Enforcement Rules)',
+    key: 'Where possession meets resistance, the secured creditor applies in writing with an affidavit of compliance to the Chief Metropolitan Magistrate or District Magistrate, who must order possession within 30 days (extendable, with reasons, to 60 days in all) and may use force; under the Security Interest (Enforcement) Rules the officer serves the demand notice, publishes the possession notice in two newspapers within seven days, values the property, and sells it after 30 days’ public notice, collecting 25% on the sale and the balance within 15 days; if the creditor takes over management, the board is displaced and is restored only after full recovery.',
+    body: [
+      { type: 'list', items: [
+        's.14(1): request to the CMM or DM where the asset or documents are; he takes possession and forwards them to the creditor. The authorised officer’s affidavit declares: amount of assistance and claim; valid security; details of properties; default; NPA classification; 60-day notice served; objections considered and reasons communicated; no repayment; compliance with the Act and Rules.',
+        's.14 provisos: order within 30 days of application; for reasons beyond control, up to 60 days in aggregate with reasons recorded. s.14(1A)–(3): he may authorise a subordinate, use necessary force; his acts cannot be questioned in any court.',
+        'Rule 3: demand notice served by registered post, speed post, courier or by hand (with affixing and newspaper publication where service fails).',
+        'Rule 8: possession notice (Appendix IV) delivered to the borrower, affixed on the property and published in two leading newspapers, one in vernacular, within seven days of possession; inventory; valuation by an approved valuer to fix a reserve price (rule 8(5)); sale by quotations, public tender, public auction or private treaty.',
+        'Rule 8(6) and 9(1): 30 days’ notice of sale to the borrower; no sale before 30 days from the newspaper publication of the sale notice.',
+        'Rule 9(3)–(4): purchaser deposits 25% immediately (on the same day or next working day) and the balance on or before the 15th day of confirmation of sale, extendable by written agreement up to three months; on default the deposit is forfeited and the property resold. Sale certificate (Appendix V) on full payment.',
+        's.15: on takeover of management (s.9(a) or s.13(4)(b)), by notice in an English and an Indian-language newspaper, the creditor appoints directors (company) or administrators; existing directors vacate office, management contracts end, the appointees take custody; shareholders cannot appoint directors, their resolutions need the creditor’s approval, and no winding up or receiver without its consent. Management is restored on full realisation — unless creditors have converted debt into a controlling stake.',
+        's.16: no compensation to directors or managers for loss of office.'
+      ] },
+      { type: 'example', text: 'A bank’s demand notice under s.13(2) is received on 1 March. The borrower objects on 20 March; the bank must reply with reasons by 4 April (15 days). The 60 days end on 30 April. The bank takes symbolic possession on 5 May and publishes the possession notice by 12 May (seven days). The tenant refuses to leave, so the bank applies to the District Magistrate on 15 May; an order should follow by 14 June (30 days; at most 14 July with reasons). After valuation, the sale notice is published on 1 July; the auction can be held on or after 31 July. The buyer pays 25% at once and the rest within 15 days of confirmation. The borrower could have stopped the sale by paying all dues and costs before 1 July, but not after (s.13(8)).' }
+    ]
+  },
+  {
+    id: 'ibc-09-t08', title: 'Borrower’s remedies and limits on SARFAESI (ss.17–18C, 26D–26E, 31, 34–35)',
+    key: 'Any person aggrieved by a s.13(4) measure may apply to the DRT within 45 days without pre-deposit; the DRT can declare the measure invalid and restore possession, and should decide in 60 days (four months at most); an appeal lies to the DRAT within 30 days on depositing 50% of the debt (reducible to 25%); caveats last 90 days; SARFAESI does not apply to certain securities such as agricultural land, pledges of movables or debts below 20% of principal and interest; a security interest must be registered with CERSAI to be enforced; secured creditors rank ahead of government dues; and civil courts are barred.',
+    body: [
+      { type: 'table', label: 'Remedies', title: 'Challenging SARFAESI action', rows: [
+        ['Step', 'Forum', 'Time', 'Condition'],
+        ['Application against s.13(4) measure (s.17)', 'DRT where cause of action arises, asset is located or account is kept', '45 days from the measure', 'Fee only; no pre-deposit (Mardia)'],
+        ['Decision (s.17(5))', 'DRT', '60 days; extensions up to 4 months total', 'If delayed, party may ask DRAT for directions'],
+        ['Appeal (s.18)', 'DRAT', '30 days from receipt of DRT order', '50% of debt claimed or determined, whichever is less; reducible to 25%'],
+        ['Caveat (s.18C)', 'DRT / DRAT / High Court', 'Valid 90 days', 'Caveator serves notice on expected applicant'],
+        ['Compensation (s.19)', 'DRT / DRAT', '—', 'If possession was unlawful and the asset is ordered returned']
+      ] },
+      { type: 'list', items: [
+        's.17(4A): the DRT can examine a tenancy claim — whether the lease has expired, breaches s.65A of the Transfer of Property Act or the mortgage, or was created after the s.13(2) notice.',
+        's.31 — SARFAESI does not apply to: liens on goods, money or securities under the Contract Act or Sale of Goods Act; pledges of movables under s.172 of the Contract Act; conditional sale, hire-purchase or lease where no security interest is created; rights of unpaid sellers; property not liable to attachment under s.60 CPC; security interest over agricultural land; any case where the amount due is less than 20% of the principal and interest; security over aircraft and vessels; security interest to secure repayment of less than ₹1 lakh; and other excluded categories.',
+        'CERSAI (Central Registry, ss.20–26): set up on 31 March 2011; records securitisation, reconstruction and security interests. s.26D (2016): no secured creditor may exercise SARFAESI rights unless its security interest is registered with the Central Registry. s.26E: after registration, debts of secured creditors have priority over all other debts and Government dues (subject to the Code).',
+        's.34: no civil court jurisdiction over matters the DRT or DRAT may decide, and no injunction against SARFAESI action. s.35: the Act overrides inconsistent laws. s.36: limitation — a creditor cannot act on a time-barred claim. s.29: contravention punishable with up to one year, fine, or both.',
+        'United Bank of India v Satyawati Tondon (SC, 2010): High Courts should not entertain writ petitions against SARFAESI action where the borrower has an efficacious remedy under s.17.',
+        'Pandurang Ganpati Chaugule v Vishwasrao Patil Murgud Sahakari Bank (SC Constitution Bench, 5 May 2020): co-operative banks under State laws and multi-State co-operative banks are “banks” under s.2(1)(c) and can use SARFAESI.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-09-t09', title: 'Debts Recovery Tribunals under the RDB Act, 1993',
+    key: 'Banks and financial institutions recover debts of ₹20 lakh or more through a Debts Recovery Tribunal (one Presiding Officer) by an original application where the account is kept, the defendant resides or works, or the cause of action arises; the defendant files a written statement within 30 days (plus 15), may claim set-off or counter-claim, and the DRT should finish in 180 days and issue a recovery certificate that a Recovery Officer executes by attachment, sale, receivership, arrest or garnishee; appeals lie to the DRAT within 30 days on depositing 50% (reducible to 25%); since 2016 DRTs are also the Adjudicating Authority for individual insolvency under Part III of the Code.',
+    body: [
+      { type: 'table', label: 'RDB Act', title: 'DRT process at a glance', rows: [
+        ['Step', 'Provision', 'Rule'],
+        ['Forum', 's.3, s.17', 'DRT (Presiding Officer); DRAT for appeals; also Part III IBC'],
+        ['Pecuniary limit', 's.1(4)', '₹20 lakh and above (raised from ₹10 lakh in 2018)'],
+        ['Where to apply', 's.19(1)', 'Branch maintaining the account; where defendant resides, carries on business or works; where cause of action arises'],
+        ['Joining other banks', 's.19(2)', 'Another bank may join before the final order'],
+        ['Contents', 's.19(3)–(3A)', 'Documents and fee; particulars of securities and their value; other assets; disclosure order'],
+        ['Summons', 's.19(4)', 'Show cause in 30 days; disclose assets; restraint on dealing with secured assets'],
+        ['Written statement', 's.19(5)', '30 days; extendable by 15 days'],
+        ['Admission of debt', 's.19(5A)', 'Pay admitted amount in 30 days or certificate issues'],
+        ['Set-off / counter-claim', 's.19(6), (8)', 'Treated as cross-suit'],
+        ['Interim measures', 's.19(12)–(18)', 'Security, attachment before judgment, receiver, commissioner; civil prison up to 3 months for disobedience'],
+        ['Final order', 's.19(20)', 'Within 30 days of conclusion of hearing'],
+        ['Priority of sale proceeds', 's.19(20AB)', 'Costs of preservation and sale, then dues of the bank — subject to the Code where insolvency is pending'],
+        ['Recovery certificate', 's.19(22)–(22A)', 'Deemed a decree for winding up or insolvency'],
+        ['Disposal target', 's.19(24)', '180 days; aim to finish in two hearings'],
+        ['Appeal to DRAT', 'ss.20–21', '30 days (delay condonable); 50% deposit, reducible to 25%; DRAT aims for 6 months'],
+        ['Recovery', 'ss.25, 28', 'Attachment and sale; arrest and detention; receiver; garnishee; distraint (Income-tax Act Schedules II and III)'],
+        ['Time to pay', 's.27', '25% down payment and undertaking; then no appeal'],
+        ['Appeal against Recovery Officer', 'ss.30, 30A', '30 days to DRT; 50% deposit'],
+        ['Secured creditors’ priority', 's.31B', 'Over all debts and Government dues (subject to the Code)']
+      ] },
+      { type: 'list', items: [
+        'Procedure (s.22): DRTs are not bound by the CPC but follow natural justice; they have civil-court powers to summon, require documents, take affidavit evidence, issue commissions, review, and decide ex parte. Proceedings are judicial proceedings for perjury and contempt purposes.',
+        's.19A: e-filing and electronic service; orders on the website are public notice.',
+        'Transcore v Union of India (SC, 2006): SARFAESI and the RDB Act are complementary remedies; a bank need not withdraw a pending DRT application before acting under SARFAESI (the proviso to s.19(1) permits withdrawal for that purpose with DRT permission).',
+        'Multi-State co-operative banks may instead use the Multi-State Co-operative Societies Act, 2002 (s.19(1A)).',
+        'There are about 39 DRTs and 5 DRATs (check the Department of Financial Services’ current list).'
+      ] },
+      { type: 'tip', text: 'The DRT/DRAT pre-deposit (50%, reducible to 25%) appears twice: s.18 SARFAESI and s.21 RDB Act. The Recovery Officer appeal (s.30A) also needs 50%. Tab all three; questions on “deposit for appeal” are frequent.' }
+    ]
+  },
+  {
+    id: 'ibc-09-t10', title: 'SARFAESI, DRT and the Code: which prevails?',
+    key: 'Once CIRP begins, the s.14 moratorium stops SARFAESI enforcement and DRT recovery against the corporate debtor, and the Code overrides both (s.238); in liquidation a secured creditor may still realise its security under s.52, including through SARFAESI, subject to the s.53 rules; SARFAESI action against personal guarantors continues because the moratorium protects only the debtor, and DRTs act as the Adjudicating Authority for individuals and partnership firms.',
+    body: [
+      { type: 'list', items: [
+        's.14(1)(c): bars any action to foreclose, recover or enforce any security interest, including under SARFAESI, during the moratorium.',
+        's.238: the Code prevails over inconsistent laws; s.13(9) SARFAESI and s.31B RDB Act are expressly “subject to” the Code.',
+        'Canara Bank v Sri Chandramoulishvar Spinning Mills (NCLAT): an operational creditor’s complete s.9 application must be admitted even though a bank has started SARFAESI proceedings; the Code prevails and SARFAESI action cannot continue during the moratorium (following Innoventive Industries).',
+        'In liquidation: s.52 lets a secured creditor realise its security outside the estate, under SARFAESI or other law, paying its share of CIRP costs and workmen’s dues (reg 21A) — Chapter 5.',
+        'Guarantors: SBI v V. Ramakrishnan (SC 2018) — the moratorium does not protect personal guarantors; a bank may continue SARFAESI or DRT action against a guarantor’s property, unless the guarantor is himself under a Part III interim moratorium (s.96 or s.101).',
+        'Pending DRT proceedings at liquidation: the DRT’s recovery certificate is a decree for winding up or insolvency (s.19(22A)); after the Code, distribution follows s.53.',
+        'Part III: DRTs are the Adjudicating Authority for individuals and partnership firms (s.179), with appeals to the DRAT (s.181) and the Supreme Court (s.182) — Chapters 11–14.'
+      ] },
+      { type: 'table', label: 'Compare', title: 'Three routes for a secured lender', rows: [
+        ['Point', 'SARFAESI', 'DRT (RDB Act)', 'IBC (s.7)'],
+        ['Nature', 'Self-help enforcement of security', 'Recovery suit before a tribunal', 'Collective insolvency resolution'],
+        ['Threshold', 'NPA; dues ≥20% of principal and interest; ≥₹1 lakh', '₹20 lakh', 'Default of ₹1 crore'],
+        ['Court needed?', 'No (Magistrate only for physical possession)', 'Yes', 'Yes (NCLT)'],
+        ['Benefits', 'Secured creditor alone', 'Applicant bank(s)', 'All creditors'],
+        ['Debtor’s management', 'May be taken over (s.13(4)(b))', 'Unchanged', 'Displaced by IRP/RP'],
+        ['Time target', '60-day notice + sale timelines', '180 days', '180 + 90 days (330 outer)'],
+        ['Effect of CIRP', 'Stayed by moratorium', 'Stayed by moratorium', '—']
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-09-t11', title: 'Open-book kit: Chapter 9',
+    key: 'A one-page finder for SARFAESI and the RDB Act: sections, time limits, deposits and the cases to cite.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'SARFAESI Act, 2002', rows: [
+        ['Issue', 'Section'],
+        ['Definitions: ARC, financial asset, NPA, qualified buyer, secured creditor, security interest, security receipt', 's.2(1)(ba), (l), (o), (u), (zd), (zf), (zg)'],
+        ['ARC registration; cancellation', 'ss.3, 4'],
+        ['Acquisition of financial assets; transfer of DRT cases; notice to obligor', 'ss.5, 5A, 6'],
+        ['Security receipts; qualified buyers’ meeting; registration exemption', 'ss.7, 8'],
+        ['Reconstruction measures; other functions', 'ss.9, 10'],
+        ['Arbitration of disputes; RBI powers', 'ss.11, 12–12B'],
+        ['Enforcement: notice, objections, measures, redemption, consortium, shortfall', 's.13(2), (3A), (4), (8), (9), (10)'],
+        ['Magistrate’s assistance', 's.14'],
+        ['Takeover of management; no compensation', 'ss.15, 16'],
+        ['Application to DRT; appeal to DRAT; caveat; compensation', 'ss.17, 18, 18C, 19'],
+        ['CERSAI; registration needed to enforce; priority', 'ss.20–26, 26D, 26E'],
+        ['Exclusions', 's.31'],
+        ['Offences; civil court bar; overriding effect; limitation', 'ss.27–29, 34, 35, 36']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Figures to remember', rows: [
+        ['Item', 'Figure'],
+        ['Demand notice period', '60 days (s.13(2))'],
+        ['Reply to objections', '15 days (s.13(3A))'],
+        ['Consortium consent', '60% by value (s.13(9))'],
+        ['Magistrate’s order', '30 days, max 60 (s.14)'],
+        ['Possession notice publication', '7 days (rule 8)'],
+        ['Sale notice', '30 days (rules 8(6), 9(1))'],
+        ['Purchaser’s deposit / balance', '25% at once / 15 days, up to 3 months'],
+        ['Application to DRT', '45 days; decided in 60 days, max 4 months'],
+        ['Appeal to DRAT', '30 days; 50% deposit, reducible to 25%'],
+        ['Caveat', '90 days'],
+        ['QB meeting requisition', '75% of security receipts'],
+        ['SARFAESI not for', 'Dues <20% of principal+interest; security <₹1 lakh; agricultural land'],
+        ['NBFC use', 'Assets ≥₹100 crore; debt ≥₹20 lakh'],
+        ['ARC NOF', 'Act ₹2 crore; RBI ₹300 crore (2022; by March 2026)'],
+        ['ARC cancellation appeal', '30 days to Central Government'],
+        ['DRT threshold / disposal', '₹20 lakh / 180 days'],
+        ['Written statement', '30 + 15 days'],
+        ['Time-to-pay down payment', '25% (s.27 RDB)']
+      ] },
+      { type: 'table', label: 'Case finder', title: 'Cite this for that', rows: [
+        ['Issue', 'Case'],
+        ['SARFAESI valid; 75% pre-deposit struck down', 'Mardia Chemicals v UoI (SC 2004)'],
+        ['SARFAESI and DRT complementary', 'Transcore v UoI (SC 2006)'],
+        ['No writ where s.17 remedy exists', 'United Bank of India v Satyawati Tondon (SC 2010)'],
+        ['Co-operative banks are banks', 'Pandurang Ganpati Chaugule (SC 2020)'],
+        ['Redemption ends at auction notice', 'Celir LLP v Bafna Motors (SC 2023)'],
+        ['Code prevails over SARFAESI', 'Canara Bank v Sri Chandramoulishvar (NCLAT); Innoventive (SC 2017)'],
+        ['Guarantors outside moratorium', 'SBI v V. Ramakrishnan (SC 2018)']
+      ] },
+      { type: 'table', label: 'Past questions', title: 'Debt recovery in recent papers', rows: [
+        ['Session', 'Asked', 'Marks'],
+        ['Dec 2025', 'Who is a qualified buyer (s.2(1)(u))', '2'],
+        ['Dec 2025', 'How ARCs acquire financial assets (s.5)', '3'],
+        ['June 2026', 'SARFAESI and liquidation (MCQ caselet)', '—']
+      ] }
+    ]
+  }
+];
+LEARN.ibc['ibc-09'].cases = {
+  'cl-mardia': { title: 'Mardia Chemicals Ltd v Union of India', citation: '(2004) 4 SCC 311; Supreme Court, 8 April 2004', text: 'Mardia Chemicals, served with a notice by ICICI Bank under s.13(2), led a batch of challenges to the SARFAESI Act. The borrowers argued that the Act was draconian when DRTs already existed, ignored lender liability, gave no forum to decide disputes before the bank acted, and made the appeal illusory because it lay only after possession or sale and needed a deposit of 75% of the claim. The Supreme Court upheld the Act. Speedy recovery of NPAs and freeing bank capital serve the public interest, and the classification of secured creditors and NPAs is reasonable. The Court read in fairness: a bank must consider the borrower’s reply to the s.13(2) notice and communicate reasons for rejecting it (Parliament later added s.13(3A), with 15 days for this), though the borrower cannot sue on those reasons; his remedy is under s.17 once a s.13(4) measure is taken, and a civil suit remains available for fraud or where the claim is absurd. The Court held the 75% pre-deposit for a s.17 application oppressive, onerous and arbitrary and struck it down. After the 2004 amendment, s.17 needs no pre-deposit; the deposit of 50% (reducible to 25%) applies to appeals to the DRAT under s.18. Cite Mardia for the Act’s validity, the duty to consider objections, and the limits on pre-deposits.' }
+};
+
+/* ───────────── Chapter 10 · Winding-Up by Tribunal ───────────── */
+LEARN.ibc['ibc-10'] = [
+  {
+    id: 'ibc-10-t01', title: 'Winding up, dissolution and what the Code changed',
+    key: 'Winding up realises a company’s assets, pays its debts and distributes any surplus, while dissolution ends its legal existence; since 15 November 2016 the Code (s.255 and the Eleventh Schedule) has taken inability to pay debts and voluntary winding up out of the Companies Act, so the Tribunal now winds up companies under the Companies Act, 2013 only on the five non-insolvency grounds of s.271.',
+    body: [
+      { type: 'table', label: 'Compare', title: 'Winding up vs dissolution', rows: [
+        ['Point', 'Winding up', 'Dissolution'],
+        ['Stage', 'First: realise assets, pay debts, distribute surplus', 'Final: the company ceases to exist'],
+        ['Legal entity', 'Continues; can sue and be sued; property still the company’s', 'Ends; cannot hold property, sue or be sued'],
+        ['Who acts', 'Company Liquidator under Tribunal supervision', 'Tribunal order (s.302); ROC records it'],
+        ['Undoing it', 'Proceedings can be stayed or ended by Tribunal order', 'Dissolution declared void on application within two years (s.356)']
+      ] },
+      { type: 'list', items: [
+        '“Winding up” is defined since 2016: winding up under the Companies Act, 2013 or liquidation under the Code, as applicable (s.2(94A)).',
+        'Voluntary winding up (old ss.304–323) was omitted; solvent companies now use voluntary liquidation under s.59 of the Code (Chapter 6).',
+        's.271 was substituted: “unable to pay its debts” and “winding up ordered under Chapter XIX (sick companies)” were deleted. Creditors can no longer petition the Tribunal to wind up a company for unpaid debts; they use the Code.',
+        'Sections 270–288, 290–303, 324 and 326–365 of Chapter XX were brought into force from 15 December 2016 (notified 7 December 2016). Procedure is under the Companies (Winding-Up) Rules, 2020, in force from 1 April 2020, which replaced the Companies (Court) Rules, 1959 for these cases.',
+        'Pending High Court winding-up petitions: under the Companies (Transfer of Pending Proceedings) Rules, 2016 (rule 5, as amended), unserved petitions on inability to pay debts moved to the NCLT and are treated as applications under the Code; served petitions stayed with the High Court. Action Ispat v Shyam Metalics (SC, 2020): a High Court can still transfer a winding-up petition to the NCLT unless it is at an advanced stage (winding-up order made, liquidator acting) — CRVI Chapter 25.'
+      ] },
+      { type: 'tip', text: 'Opening line for any winding-up answer: “After the Insolvency and Bankruptcy Code, 2016 (s.255 and the Eleventh Schedule), the Tribunal can wind up a company under s.271 of the Companies Act, 2013 only on five grounds; inability to pay debts is now dealt with under the Code.” It wins the “IBC changes” marks at once.' }
+    ]
+  },
+  {
+    id: 'ibc-10-t02', title: 'Grounds for winding up by the Tribunal (s.271)',
+    key: 'The Tribunal may wind up a company if (a) it has resolved by special resolution to be wound up by the Tribunal, (b) it has acted against the sovereignty, integrity or security of India, friendly relations, public order, decency or morality, (c) on an application by the Registrar or an authorised person, its affairs were run fraudulently, it was formed for a fraudulent or unlawful purpose or its managers were guilty of fraud, misfeasance or misconduct, (d) it has not filed financial statements or annual returns for the five preceding consecutive financial years, or (e) it is just and equitable.',
+    body: [
+      { type: 'table', label: 'Section 271', title: 'Grounds, before and after the Code', rows: [
+        ['Before 2016 (seven grounds)', 'Now (five grounds)'],
+        ['(a) Unable to pay its debts', 'Deleted → Code (ss.7, 9, 10)'],
+        ['(b) Special resolution to be wound up by the Tribunal', '(a) Same'],
+        ['(c) Against sovereignty, integrity, security of India, etc.', '(b) Same'],
+        ['(d) Ordered under Chapter XIX (sick companies)', 'Deleted'],
+        ['(e) Fraud: on application of Registrar or authorised person', '(c) Same'],
+        ['(f) Five years’ default in filing financial statements or annual returns', '(d) Same'],
+        ['(g) Just and equitable', '(e) Same']
+      ] },
+      { type: 'list', items: [
+        'Just and equitable — the residual ground, used for: deadlock between equal shareholders who cannot work together; loss of the substratum (main object impossible); quasi-partnership where mutual trust has broken down; oppression so serious that the company should end; a bubble or fraudulent company. A profitable company can still be wound up on this ground (Yenidje Tobacco).',
+        's.273(2): where a petition rests on the just and equitable ground, the Tribunal may refuse a winding-up order if another remedy is available (for example oppression and mismanagement under ss.241–242) and the petitioners are acting unreasonably in not pursuing it.',
+        'Winding up is a last resort: Hind Overseas v Raghunath Prasad Jhunjhunwala (SC, 1976) — courts are slow to wind up a running company; mere disputes among shareholders are not enough; the petitioner must show that the substratum is gone or the company cannot function.',
+        'Strike-off is the lighter route for a company that simply stopped business or stopped filing (s.248, Chapter 26 of CRVI); s.271(d) is used where winding up is needed.'
+      ] },
+      { type: 'caselaw', text: 'In re Yenidje Tobacco Co Ltd (CA, 1916): two traders merged their businesses into a company in which they were the only shareholders and directors. They fell out so badly that they spoke only through the company secretary. Though the company was making large profits, the Court of Appeal wound it up as just and equitable: a quasi-partnership where trust had gone and the deadlock could not be broken. Cite for “a profit-making company can be wound up”.', ref: 'cl-yenidje' },
+      { type: 'caselaw', text: 'Ebrahimi v Westbourne Galleries (HL, 1972): where a company is in substance a partnership based on mutual confidence and participation in management, the removal of one member from the board, though lawful under the Companies Act, can make winding up just and equitable. Followed in India in cases on quasi-partnerships.' }
+    ]
+  },
+  {
+    id: 'ibc-10-t03', title: 'Who may petition, and how (s.272; Winding-Up Rules)',
+    key: 'A winding-up petition may be presented by the company, any contributory, the company and contributories together, the Registrar (with the Central Government’s prior sanction), a person authorised by the Central Government, or — on the sovereignty and public-order ground — the Central or a State Government; creditors are not in the list, workmen may be heard but cannot petition, and a company’s own petition must carry its statement of affairs.',
+    body: [
+      { type: 'table', label: 'Section 272', title: 'Petitioners and conditions', rows: [
+        ['Petitioner', 'Grounds open', 'Condition'],
+        ['Company (s.272(1)(a))', 'Mainly s.271(a) special resolution', 'Statement of affairs with the petition (s.272(4))'],
+        ['Contributory (s.272(1)(b))', 'Any ground', 'Even if shares are fully paid or the company has no assets or surplus (s.272(2))'],
+        ['Company and contributories together', 'Any ground', '—'],
+        ['Registrar (s.272(1)(d))', 'Grounds s.272(3) allows (not the company’s own resolution)', 'Prior sanction of the Central Government after giving the company a hearing (s.272(3))'],
+        ['Person authorised by the Central Government', 'Mainly s.271(c) fraud', 'Authorisation by notification'],
+        ['Central or State Government', 's.271(b) sovereignty, security, public order', '—']
+      ] },
+      { type: 'list', items: [
+        's.272(5): a copy of the petition is filed with the Registrar, who may submit his views to the Tribunal within 60 days.',
+        'Rules 2020: petition in Form WIN 1 (by the company) or WIN 2 (by others), verified by affidavit; advertised before hearing; statement of affairs in the prescribed form — check the current form numbers in the Rules before quoting them.',
+        'Creditors: since inability to pay debts left s.271, a creditor’s route is s.7 or s.9 of the Code. A secured creditor with a DRT recovery certificate (deemed a decree, s.19(22A) RDB Act) likewise goes to the NCLT under the Code, not a winding-up petition.',
+        'Workmen: National Textile Workers’ Union v P.R. Ramakrishnan (SC, 1983) — workers have a right to be heard in winding-up proceedings, but the Act does not let them present the petition.'
+      ] },
+      { type: 'draft', title: 'Special resolution for winding up by the Tribunal (s.271(a))', lines: [
+        '^{{NAME OF THE COMPANY}} LIMITED',
+        '^CIN: {{___}}',
+        '^Registered Office: {{address}}',
+        '^CERTIFIED TRUE COPY OF THE SPECIAL RESOLUTION PASSED AT THE EXTRA-ORDINARY GENERAL MEETING OF THE MEMBERS HELD ON {{date}} AT {{time}} AT {{venue}}',
+        '“RESOLVED THAT [[pursuant to clause (a) of section 271 and section 272 of the Companies Act, 2013 read with the Companies (Winding-Up) Rules, 2020, the consent of the members be and is hereby accorded for the Company to be wound up by the National Company Law Tribunal, {{Bench}} Bench,]] [[on the ground that the object for which the Company was incorporated has become impossible to achieve following {{reason}}.]]',
+        'RESOLVED FURTHER THAT [[Mr./Ms. {{Name}}, Director (DIN {{___}}), be and is hereby authorised to sign, verify and present the petition in the prescribed form, together with the statement of affairs required by section 272(4), and to file a copy with the Registrar of Companies under section 272(5)]].',
+        'RESOLVED FURTHER THAT [[the Board be and is hereby authorised to file Form MGT-14 with the Registrar within thirty days and to do all acts necessary to give effect to this resolution]].”',
+        '>For {{Name of the Company}} Limited',
+        '>{{Name}}',
+        '>Company Secretary (M. No. {{___}})',
+        'Date: {{date}} · Place: {{place}}'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-10-t04', title: 'Tribunal’s powers, statement of affairs and the winding-up order (ss.273–274, 277–279)',
+    key: 'On a petition the Tribunal may dismiss it, pass an interim order, appoint a provisional liquidator, order winding up or pass any other order, within 90 days of presentation; it cannot refuse merely because the assets are fully mortgaged or there are none; it may direct the company to file objections and a statement of affairs within 30 days (plus 30), on pain of six months’ imprisonment or a fine of ₹25,000–₹5 lakh; the order is intimated within seven days, operates for all creditors and contributories, discharges employees, and stays suits except with the Tribunal’s leave.',
+    body: [
+      { type: 'list', items: [
+        's.273(1)(a)–(e): dismiss with or without costs; interim order; provisional liquidator (after notice to the company, unless dispensed with for recorded reasons); winding-up order with or without costs; any other order. Order within 90 days of presentation.',
+        's.273 proviso: not refused only because the assets are mortgaged to their full value or the company has no assets. s.273(2): may refuse on the just and equitable ground if another remedy exists.',
+        's.274: where a case is made out, the Tribunal directs the company to file objections and a statement of affairs within 30 days, extendable by 30 days in special circumstances. If it fails, the company and its responsible directors and officers forfeit the right to oppose the petition; directors and officers in default face imprisonment up to six months or a fine of ₹25,000 to ₹5 lakh, or both (complaint before the Special Court by the Registrar, provisional liquidator, Company Liquidator or an authorised person). Books of account audited up to the date of the order are submitted within 30 days of the order (s.274(4)).',
+        's.277: intimation to the liquidator and the Registrar within seven days; the Registrar endorses his records, notifies the Official Gazette and, for a listed company, the stock exchanges. The order is deemed notice of discharge to officers, employees and workmen, unless the business is continued.',
+        's.278: the order operates in favour of all creditors and contributories as if made on their joint petition.',
+        's.279: once a winding-up order is made or a provisional liquidator appointed, no suit or legal proceeding may be started or continued by or against the company except with the Tribunal’s leave; leave applications decided within 60 days; appeals pending in the Supreme Court or a High Court are not stayed.',
+        's.280: the Tribunal has jurisdiction over any claim by or against the company, any application under s.233 (fast track) and questions of priority, whether arising before or after the order.'
+      ] },
+      { type: 'tip', text: 'Three “seven-day” and two “sixty-day” rules in this chapter are easy to mix up: intimation of the order (s.277) and the liquidator’s conflict declaration (s.275(6)) are seven days; leave to proceed with suits (s.279) and the liquidator’s first report (s.281) are 60 days. The Registrar’s views on a petition are also within 60 days (s.272(5)).' }
+    ]
+  },
+  {
+    id: 'ibc-10-t05', title: 'Company Liquidator: appointment, removal and committees (ss.275–277, 287)',
+    key: 'The Tribunal appoints the Official Liquidator or an insolvency professional as Company Liquidator (or provisional liquidator), fixes terms and fees, and can remove one for misconduct, fraud, incompetence, inability or conflict of interest; the liquidator files a conflict declaration within seven days, applies within three weeks for a winding-up committee (Official Liquidator, secured creditors’ nominee, a professional) that monitors the liquidation and whose minutes go to the Tribunal monthly, and may be advised by an advisory committee of up to 12 creditors and contributories formed after a meeting within 30 days.',
+    body: [
+      { type: 'list', items: [
+        's.275(1)–(2): at the winding-up order the Tribunal appoints the Official Liquidator or a liquidator from the panel as Company Liquidator; provisional and Company Liquidators are drawn from insolvency professionals registered under the Code.',
+        's.275(3): a provisional liquidator has a liquidator’s powers unless the Tribunal limits them. s.275(5): terms and fees set on the basis of task, experience, qualification and company size. s.275(7): the provisional liquidator may be made Company Liquidator.',
+        's.275(6): declaration of conflict of interest or lack of independence within seven days of appointment; a continuing duty.',
+        's.276: removal, with reasons recorded, for (a) misconduct, (b) fraud or misfeasance, (c) professional incompetence or lack of due care, (d) inability to act, (e) conflict of interest or lack of independence; on death, resignation or removal, work goes to another liquidator. If the liquidator caused loss, the Tribunal may recover it from him.',
+        's.277(4)–(7): within three weeks of the order, the liquidator applies to constitute a winding-up committee: the Official Liquidator attached to the Tribunal, a nominee of secured creditors, and a professional nominated by the Tribunal. The liquidator convenes it. It assists and monitors: taking over assets, examining the statement of affairs, recovering property, reviewing the creditors’ and contributories’ list, sale of assets, audit and accounts, compromises and settlements, dividends, and anything the Tribunal directs. Monthly report with minutes to the Tribunal; the committee approves the draft final report before dissolution.',
+        's.287: an advisory committee of up to 12 creditors and contributories (or others), if the Tribunal directs; meeting of creditors and contributories within 30 days of the order to choose members; it may inspect books and assets; the Company Liquidator chairs it.',
+        's.283: the liquidator takes custody of all property, effects and actionable claims; they are deemed in the Tribunal’s custody from the order.'
+      ] },
+      { type: 'table', label: 'Compare', title: 'Winding-up committee vs advisory committee', rows: [
+        ['Point', 'Winding-up committee (s.277)', 'Advisory committee (s.287)'],
+        ['Mandatory?', 'Yes — liquidator applies within 3 weeks', 'Only if the Tribunal directs'],
+        ['Members', 'Official Liquidator, secured creditors’ nominee, Tribunal’s professional', 'Up to 12 creditors, contributories or others'],
+        ['Role', 'Assist and monitor nine areas of liquidation; approve final report', 'Advise the liquidator; report to the Tribunal; inspect books'],
+        ['Chair / convener', 'Company Liquidator convenes', 'Company Liquidator chairs'],
+        ['Reporting', 'Monthly report with minutes', 'As the Tribunal directs']
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-10-t06', title: 'Reports and directions (ss.281–282)',
+    key: 'Within 60 days of the order the Company Liquidator reports to the Tribunal on the assets (valued by registered valuers), capital, liabilities, debts due, guarantees, contributories, contracts and joint ventures, subsidiaries and legal cases, how the company was formed, any fraud, and the viability of the business; the Tribunal then fixes a time limit for dissolution, may order sale as a going concern with a sale committee, and orders investigation under s.210 if fraud is reported.',
+    body: [
+      { type: 'list', items: [
+        's.281(1) report items: (a) assets, with location and value (from registered valuers), cash in hand and at bank, negotiable securities; (b) capital issued, subscribed and paid up; (c) existing and contingent liabilities, with creditors’ names, secured and unsecured separately and particulars of securities; (d) debts due to the company; (e) guarantees given by it; (f) contributories and unpaid calls; (g) trade marks and intellectual property; (h) subsisting contracts, joint ventures and collaborations; (i) holding and subsidiary companies; (j) legal cases by and against the company; (k) anything else the Tribunal directs or the liquidator thinks necessary.',
+        's.281(2): how the company was promoted or formed and whether any fraud was committed in its promotion, formation or by any officer. s.281(3): viability of the business or steps to maximise asset value. s.281(4): further reports. s.281(5): creditors and contributories may inspect and take copies.',
+        's.282(1): the Tribunal fixes a time limit for completing the proceedings and dissolving the company; it may revise the limit if continuing is not advantageous or economical.',
+        's.282(2): sale of the company as a going concern, or of its assets, with an optional sale committee of creditors, promoters and officers.',
+        's.282(3): on a fraud report, investigation under s.210; then orders under ss.339–342 (fraudulent conduct, misfeasance, prosecution) or a direction to the liquidator to file a criminal complaint.',
+        's.282(4)–(5): orders to protect, preserve or enhance asset value; any other order.'
+      ] },
+      { type: 'example', text: 'A winding-up order is passed on 1 June on the just and equitable ground. Intimation to the Registrar and liquidator must be sent by 8 June (s.277: seven days). The IP appointed as Company Liquidator files his conflict declaration by 8 June (s.275(6)). He applies for the winding-up committee by 22 June (three weeks) and calls the creditors’ and contributories’ meeting for an advisory committee by 1 July (30 days, if the Tribunal directs one). His s.281 report is due by 31 July (60 days). The company’s audited books up to 1 June are due by 1 July (s.274(4)).' }
+    ]
+  },
+  {
+    id: 'ibc-10-t07', title: 'Powers and control of the Company Liquidator (ss.290–294)',
+    key: 'Subject to the Tribunal, the Company Liquidator may carry on the business for a beneficial winding up, execute documents, sell property by auction or private contract or as a going concern, borrow on the assets, sue and defend, settle claims and distribute proceeds by statutory priority, inspect records, prove in contributories’ insolvency, deal with negotiable instruments, take letters of administration, engage professionals with the Tribunal’s sanction and apply for directions; he must heed creditors’ and contributories’ resolutions, call meetings when one-tenth in value ask, keep books, and present audited accounts at least twice a year.',
+    body: [
+      { type: 'table', label: 'Section 290', title: 'Powers of the Company Liquidator', rows: [
+        ['Clause', 'Power'],
+        ['(a)', 'Carry on the business so far as necessary for a beneficial winding up'],
+        ['(b)', 'Do all acts and execute deeds, receipts and documents in the company’s name, using its seal'],
+        ['(c)', 'Sell movable and immovable property and actionable claims by public auction or private contract, in parcels if needed'],
+        ['(d)', 'Sell the whole undertaking as a going concern'],
+        ['(e)', 'Raise money on the security of the assets'],
+        ['(f)', 'Institute or defend suits, prosecutions and proceedings, civil or criminal'],
+        ['(g)', 'Invite and settle claims of creditors, employees and others; distribute proceeds by statutory priority'],
+        ['(h)', 'Inspect records and returns with the Registrar or other authorities'],
+        ['(i)', 'Prove, rank and claim in the insolvency of a contributory'],
+        ['(j)', 'Draw, accept, make and endorse negotiable instruments'],
+        ['(k)', 'Take out letters of administration to a deceased contributory'],
+        ['(l)', 'Obtain professional assistance; appoint agents'],
+        ['(m)', 'Sign and verify papers needed for the winding up and distribution'],
+        ['(n)', 'Apply to the Tribunal for orders or directions']
+      ] },
+      { type: 'list', items: [
+        's.291: with the Tribunal’s sanction, appoint chartered accountants, company secretaries, cost accountants, legal practitioners or other professionals; each discloses any conflict of interest at once.',
+        's.292: regard to directions of creditors or contributories in general meeting (these override the advisory committee); he may call meetings, and must when they resolve or when one-tenth in value of creditors or contributories request in writing; anyone aggrieved by his act or decision may apply to the Tribunal, which may confirm, reverse or modify it.',
+        's.293: proper books with minutes of meetings; creditors and contributories may inspect them subject to the Tribunal.',
+        's.294: accounts of receipts and payments presented to the Tribunal at least twice a year, verified by declaration; audited as the Tribunal thinks fit; one copy with the Tribunal and one with the Registrar for inspection; copies to the Central or State Government for a Government company; printed accounts or a summary sent to every creditor and contributory unless dispensed with.',
+        'Rules 2020: money not immediately needed is invested in government securities or interest-bearing deposits in a scheduled bank.'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-10-t08', title: 'Contributories, examination of officers and recovery of property (ss.295–301)',
+    key: 'The Tribunal can order contributories to pay money due (with limited set-off), summon officers or anyone holding company property or information and examine them on oath, order debtors to pay and holders to deliver property, examine promoters and directors on a liquidator’s fraud report, order costs out of the assets, and arrest a contributory about to abscond.',
+    body: [
+      { type: 'list', items: [
+        's.295: contributories pay money due other than calls. Set-off: in an unlimited company, money due to him on an independent dealing (not dividends or profits); in a limited company, only for a director or manager with unlimited liability; in any company, once creditors are paid in full, money due to a contributory may be set off against later calls.',
+        's.296: calls on contributories, including before assets are known to be insufficient. s.297: adjustment of rights of contributories. s.298: costs, charges and expenses out of the assets in such priority as the Tribunal thinks just, when assets are insufficient.',
+        's.299: summon any officer or person suspected of holding property or books or being indebted, or able to give information; examination on oath, orally, by interrogatories or affidavit; production of books (lien preserved); order to pay debts or deliver property, executed as a CPC decree; costs for non-appearance; payment discharges the person.',
+        's.300: on a liquidator’s report of fraud in promotion, formation or conduct of business, the Tribunal may examine the person on oath; the liquidator takes part with sanctioned legal help; the person gets a copy of the report and may be represented by a CA, CS, cost accountant or advocate (s.432).',
+        's.301: a contributory or person holding company property, books or papers who is about to leave India or abscond to evade calls or examination may be detained and his books and movable property seized.'
+      ] },
+      { type: 'tip', text: 'For “powers of the Tribunal in winding up”, group them: on the petition (s.273), statement of affairs (s.274), stay of suits (s.279), jurisdiction (s.280), directions on reports (s.282), contributories (ss.295–298), examination and recovery (ss.299–301), dissolution (s.302), and liability for fraud (ss.339–342).' }
+    ]
+  },
+  {
+    id: 'ibc-10-t09', title: 'Preferential payments, fraudulent preference and liability for fraud (ss.324–342)',
+    key: 'In winding up under the Companies Act, workmen’s dues and secured creditors’ debts rank pari passu ahead of everything (s.326), then preferential payments such as government revenues and employees’ dues (s.327); transfers giving a creditor or surety a better position within six months before the winding-up application are fraudulent preferences the Tribunal can undo (s.328), transfers not in good faith within a year are void against the liquidator (s.329), and officers can be made personally liable for fraud or misfeasance (ss.339–340).',
+    body: [
+      { type: 'table', label: 'Priority', title: 'Order of payment in Companies Act winding up', rows: [
+        ['Rank', 'Debt', 'Section'],
+        ['1', 'Costs and expenses of winding up', 's.326 Explanation / s.298'],
+        ['2', 'Workmen’s dues and secured creditors’ debts, pari passu (workmen’s portion of security)', 's.326(1)'],
+        ['3', 'Preferential payments: government revenues, taxes, cesses and rates due in the 12 months before the relevant date; wages, salary and accrued holiday pay up to the prescribed limit for four months in the 12 months; ESI, PF, gratuity and pension contributions; compensation under the Workmen’s Compensation Act; dues of deceased employees', 's.327'],
+        ['4', 'Unsecured creditors', '—'],
+        ['5', 'Members, by their rights', '—']
+      ] },
+      { type: 'list', items: [
+        's.326 workmen’s dues: wages and salary for up to two years before the winding-up order, plus all accrued holiday pay, compensation and gratuity-type dues as defined; they are paid in priority to all other debts, within 30 days of sale of assets, from available funds.',
+        's.327(7): ss.326 and 327 do not apply where the company is liquidated under the Code. Under the Code the order is s.53 (Chapter 5) — government dues rank low, after unsecured financial creditors.',
+        's.328(1): a preference to a creditor, surety or guarantor that leaves him better placed in liquidation, given within six months before the winding-up application, may be undone by the Tribunal. s.328(2): any transfer, delivery of goods, payment or execution within six months may be declared invalid and the position restored.',
+        's.329: a transfer of property or goods not in the ordinary course of business or not in good faith and for valuable consideration, within one year before the winding-up petition, is void against the liquidator.',
+        's.331: a person preferred who holds an interest in mortgaged property is liable as a surety, to the lesser of the charge or the value of his interest (valued at the date of the transaction); the Tribunal can decide questions between the payee and the surety, and bring in the surety as a third party.',
+        's.332: a floating charge created within 12 months before commencement of winding up is invalid except for cash paid to the company at or after its creation, with interest.',
+        'ss.336–342: offences by officers (concealment, falsification), liability for fraudulent conduct of business (s.339, personal liability without limit and punishment under s.447), misfeasance (s.340, repay or contribute), liability where proper accounts were not kept (s.338), and prosecution of delinquent officers (s.342).'
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-10-t10', title: 'Dissolution and summary procedure (ss.302, 361; Winding-Up Rules 2020)',
+    key: 'When the affairs are wound up, the Company Liquidator applies to the Tribunal, which orders dissolution from the date of the order and the liquidator sends a copy to the Registrar within 30 days (fine up to ₹5,000 a day for default); small companies — book value of assets up to ₹1 crore and other prescribed classes — can instead be wound up by the Official Liquidator under the Central Government’s summary procedure without going to the NCLT.',
+    body: [
+      { type: 'list', items: [
+        's.302(1)–(2): on the liquidator’s application, or where it is just and reasonable, the Tribunal orders the company dissolved from the date of the order. s.302(3): copy to the Registrar within 30 days, who records the dissolution. s.302(4): liquidator’s default — fine up to ₹5,000 for every day it continues.',
+        'Mathew Philip v Malayalam Plantations (Kerala HC, 1994): a company may be dissolved (i) when completely wound up, (ii) when the liquidator cannot proceed for want of funds and assets, or (iii) when he cannot proceed for any other reason.',
+        's.356: on application within two years of dissolution by the liquidator or any interested person, the Tribunal may declare the dissolution void; the order is filed with the Registrar within 30 days.',
+        'Summary procedure (s.361; Part V of the Rules 2020): the Central Government may direct summary winding up of a company with book value of assets up to ₹1 crore, or a company in another prescribed class. The Rules prescribe classes such as companies with outstanding deposits up to ₹25 lakh, outstanding loans (including secured loans) up to ₹50 lakh, turnover up to ₹50 crore and paid-up capital up to ₹1 crore, based on the latest audited balance sheet — read rule text for whether these apply together.',
+        'Summary steps: the Central Government appoints the Official Liquidator; he takes custody of assets at once and reports to the Central Government within 30 days (s.361(2)–(3)); if fraud is found, investigation may be ordered (s.361(4)); otherwise he sells assets, settles creditors’ claims within 30 days of the call (s.363), and the Central Government orders dissolution on his report (s.365).',
+        'Rules 2020: 6 parts, 191 rules, 95 forms (Notification G.S.R. 46(E), 24 January 2020). They cover meetings of creditors and contributories and voting, investment of funds, registers and books, proof of debts with appeal to the Tribunal on rejection, and audit of the liquidator’s accounts (rules 91–99) and disposal of assets (rules 165–167), applied to the summary procedure with “Central Government” for “Tribunal”.'
+      ] },
+      { type: 'table', label: 'Compare', title: 'Three ways to end a company', rows: [
+        ['Point', 'Tribunal winding up (Companies Act)', 'Liquidation under the Code', 'Voluntary liquidation (s.59)'],
+        ['Trigger', 'Five grounds of s.271', 'Failed CIRP; CoC decision; s.33', 'Solvent company’s special resolution'],
+        ['Who acts', 'Company Liquidator (OL or IP)', 'Liquidator (IP)', 'Liquidator (IP) chosen by members'],
+        ['Priority', 's.326 + s.327', 's.53 waterfall', 's.53, surplus to members'],
+        ['Government dues', 'Preferential (s.327)', 'Below unsecured FCs (s.53(1)(e))', 'Paid in full (solvent)'],
+        ['Dissolution', 's.302 order', 's.54 order', 's.59(8) order within 14 days']
+      ] }
+    ]
+  },
+  {
+    id: 'ibc-10-t11', title: 'Winding up and the Code side by side: the cases',
+    key: 'A CIRP application is not maintainable against a company already ordered to be wound up by a High Court, because liquidation is the second stage and the process cannot go back to resolution (Indiabulls Housing Finance v Shree Ram Urban, following Forech India); and a company that hides a pending winding-up order when filing under s.10 commits an offence under s.77(a) (Amar Remedies).',
+    body: [
+      { type: 'caselaw', text: 'Indiabulls Housing Finance Ltd v Shree Ram Urban Infrastructure Ltd (NCLAT, 2018–19): the NCLT Mumbai dismissed a s.7 application because the Bombay High Court had already ordered the corporate debtor wound up. The NCLAT agreed: winding up (liquidation) is the second stage; once it has begun, CIRP — the first stage — cannot be started against the same debtor. Creditors should file claims with the Official Liquidator. It relied on Forech India v Edelweiss ARC (NCLAT), which held that once a CIRP or liquidation is under way, a fresh s.7 or s.9 application against the same debtor cannot be entertained.', ref: 'cl-indiabulls' },
+      { type: 'caselaw', text: 'Re Amar Remedies Ltd (NCLT Mumbai): the company filed for CIRP under s.10 while hiding that a winding-up order had already been passed against it. The NCLT held that suppressing a material fact breached rule 10 of the Application to Adjudicating Authority Rules and was punishable under s.77(a) of the Code; it directed the Registrar to prosecute and rejected the application with costs of ₹10 lakh payable to the Prime Minister’s National Relief Fund.' },
+      { type: 'list', items: [
+        'Later Supreme Court position: Action Ispat (2020) and A. Navinchandra Steels v SREI (SC, 2021) — a winding-up petition pending in a High Court does not bar a s.7 application before the NCLT unless the winding-up proceeding is at an advanced stage; a s.7 or s.9 application is an independent proceeding.',
+        'Read together: once a High Court has actually ordered winding up and the liquidator is functioning, CIRP is barred (Indiabulls, Forech); before that, the Code generally wins (Action Ispat, Navinchandra).',
+        'Corporate debtors hiding facts: s.65 (malicious initiation), s.76 (non-disclosure of dispute by an operational creditor) and s.77 (false information in a s.10 application by the debtor — imprisonment of 3 to 5 years, or fine of ₹1 lakh to ₹1 crore, or both) — Chapter 7.'
+      ] },
+      { type: 'tip', text: 'Test Yourself asks “can a secured creditor file a winding-up petition after a DRT decree?” Answer: the recovery certificate is a deemed decree for winding up (s.19(22A) RDB Act), but inability to pay debts is no longer a ground under s.271, so the creditor must apply under s.7 of the Code; a winding-up petition on that ground is not maintainable.' }
+    ]
+  },
+  {
+    id: 'ibc-10-t12', title: 'Open-book kit: Chapter 10',
+    key: 'A one-page finder for winding up by the Tribunal: sections, time limits, priorities and cases.',
+    body: [
+      { type: 'table', label: 'Provision finder', title: 'Companies Act, 2013 — Chapter XX', rows: [
+        ['Issue', 'Section'],
+        ['Grounds', 's.271'],
+        ['Petitioners', 's.272'],
+        ['Tribunal’s powers on petition; 90 days', 's.273'],
+        ['Statement of affairs', 's.274'],
+        ['Liquidator: appointment; removal', 'ss.275, 276'],
+        ['Intimation; winding-up committee', 's.277'],
+        ['Effect of order; stay of suits; jurisdiction', 'ss.278–280'],
+        ['Liquidator’s report; directions', 'ss.281, 282'],
+        ['Custody of property; advisory committee', 'ss.283, 287'],
+        ['Powers; professionals; control; books; accounts', 'ss.290–294'],
+        ['Contributories; costs; examination; absconding', 'ss.295–301'],
+        ['Dissolution', 's.302'],
+        ['Workmen and secured creditors; preferential payments', 'ss.326, 327'],
+        ['Fraudulent preference; transfers not in good faith; preferred surety; floating charge', 'ss.328, 329, 331, 332'],
+        ['Offences and liability for fraud and misfeasance', 'ss.336–342'],
+        ['Dissolution void', 's.356'],
+        ['Summary procedure', 'ss.361–365'],
+        ['Code amendments', 's.255 and Eleventh Schedule of the Code']
+      ] },
+      { type: 'table', label: 'Numbers', title: 'Time limits and figures', rows: [
+        ['Item', 'Figure'],
+        ['Order on petition', '90 days (s.273)'],
+        ['Registrar’s views on petition', '60 days (s.272(5))'],
+        ['Statement of affairs', '30 + 30 days; penalty 6 months or ₹25,000–₹5 lakh (s.274)'],
+        ['Liquidator’s conflict declaration', '7 days (s.275(6))'],
+        ['Intimation of order', '7 days (s.277)'],
+        ['Apply for winding-up committee', '3 weeks (s.277)'],
+        ['Leave to sue decided', '60 days (s.279)'],
+        ['Liquidator’s first report', '60 days (s.281)'],
+        ['Advisory committee', 'Up to 12 members; meeting within 30 days (s.287)'],
+        ['Meeting on requisition', '1/10 in value of creditors or contributories (s.292)'],
+        ['Accounts to Tribunal', 'At least twice a year (s.294)'],
+        ['Dissolution order to Registrar', '30 days; ₹5,000 a day fine (s.302)'],
+        ['Fraudulent preference', '6 months before application (s.328)'],
+        ['Transfer not in good faith', '1 year before petition (s.329)'],
+        ['Floating charge invalid', '12 months before winding up (s.332)'],
+        ['Workmen’s wages in s.326', 'Up to 2 years'],
+        ['Summary procedure', 'Assets ≤₹1 crore; OL report in 30 days'],
+        ['Restore dissolved company', '2 years (s.356)']
+      ] },
+      { type: 'table', label: 'Case finder', title: 'Cite this for that', rows: [
+        ['Issue', 'Case'],
+        ['Profit-making company wound up (deadlock)', 'Re Yenidje Tobacco (1916)'],
+        ['Quasi-partnership, just and equitable', 'Ebrahimi v Westbourne Galleries (HL 1972)'],
+        ['Winding up is a last resort', 'Hind Overseas v Raghunath Prasad Jhunjhunwala (SC 1976)'],
+        ['Workers heard, cannot petition', 'National Textile Workers’ Union v P.R. Ramakrishnan (SC 1983)'],
+        ['Three contingencies for dissolution', 'Mathew Philip v Malayalam Plantations (Ker HC 1994)'],
+        ['No CIRP after winding-up order', 'Indiabulls v Shree Ram Urban (NCLAT); Forech India (NCLAT)'],
+        ['Pending petition does not bar s.7', 'Action Ispat (SC 2020); A. Navinchandra Steels (SC 2021)'],
+        ['Suppression in s.10 application', 'Amar Remedies (NCLT Mumbai)']
+      ] },
+      { type: 'tip', text: 'No recent paper (June 2024–June 2026) set a separate question on this chapter. Its likely uses: the “IBC changes to winding up” note, the s.271 grounds with a just-and-equitable case, the advisory committee, s.290 powers, and the Winding-Up Rules 2020 summary procedure — each covered by a topic above.' }
+    ]
+  }
+];
+LEARN.ibc['ibc-10'].cases = {
+  'cl-yenidje': { title: 'In re Yenidje Tobacco Co Ltd', citation: '[1916] 2 Ch 426 (Court of Appeal)', text: 'Weinberg and Rothman, two tobacco and cigarette manufacturers, merged their businesses into a private company. They were its only shareholders and directors, with equal voting power, and the articles provided for arbitration of disputes. After an arbitration that Rothman resented, the two stopped speaking and communicated only through the secretary; each accused the other of fraud, and the business could not be managed by agreement, although it was earning large profits. The Court of Appeal ordered the company wound up on the just and equitable ground. The company was in substance a partnership; had it been a partnership, the deadlock and loss of confidence would justify dissolution, and the same principle applied to a company formed by partners. That the company was prosperous did not prevent winding up. In India the ground now sits in s.271(e) of the Companies Act, 2013, subject to s.273(2): the Tribunal may refuse if another remedy, such as relief for oppression and mismanagement under ss.241–242, is available and the petitioner is acting unreasonably in not using it.' },
+  'cl-indiabulls': { title: 'Indiabulls Housing Finance Ltd v Shree Ram Urban Infrastructure Ltd', citation: 'NCLAT, Company Appeal (AT) (Insolvency); following Forech India Pvt Ltd v Edelweiss ARC (NCLAT)', text: 'Indiabulls Housing Finance, a financial creditor, applied under s.7 to start CIRP against Shree Ram Urban Infrastructure. The NCLT Mumbai dismissed the application on 18 May 2018 as not maintainable, because the Bombay High Court had already ordered the company to be wound up and the Official Liquidator had taken charge. On appeal, the NCLAT upheld the dismissal. Winding up or liquidation is the second stage of the insolvency process and CIRP the first; once the second stage has begun under a court order, there is no going back to resolution or a resolution plan against the same debtor. The proper course for creditors is to lodge claims with the Official Liquidator. The NCLAT relied on Forech India, which held that a fresh s.7 or s.9 application cannot be entertained once CIRP or liquidation is under way. The Supreme Court later clarified, in Action Ispat v Shyam Metalics (2020) and A. Navinchandra Steels v SREI (2021), that a merely pending winding-up petition does not bar a s.7 application; the bar applies where winding up has reached an advanced stage, as in Indiabulls.' }
+};
