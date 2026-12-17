@@ -7,7 +7,7 @@
   const OK = window.CSS && CSS.supports('backdrop-filter', 'url(#x)');
   const NAV = '.side, .tabbar, .mtop, .side-open, .pull-bubble, #modal-body';
   const CARDS = '.card:not(.primary), .st-card:not(.st-timer), .topic.panel';
-  const SEL = NAV + ', ' + CARDS;
+  const SEL = NAV;   // on a plain ground only the bars that content scrolls under have anything to bend
   const STRENGTH = { glass: 1, frosted: .45 };
   let defs = null, cache = {}, lensed = new Set(), ro = null, queued = new Set(), raf = 0;
 
