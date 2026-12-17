@@ -417,6 +417,7 @@
         ${row('Text size', 'Topics, key points, questions and options.', seg('settings.size', s.size || 'm', [['s', 'Small'], ['m', 'Default'], ['l', 'Large']]))}
         ${row('Motion', 'Entrances, page fades, count-ups and the hearts’ shimmer.', seg('settings.motion', s.motion || 'on', [['on', 'On'], ['off', 'Off']]))}
         ${row('Liquid Glass', 'The sidebar and the page float as panes of glass over the background; cards sit on the glass. Glass is clear and gently warps what is behind it, Frosted blurs it, Blur is plain. Looks best with a picture behind it (below). The timers stay the same in every mode.', seg('settings.glass', ['glass', 'frosted', 'blur'].includes(s.glass) ? s.glass : 'off', [['off', 'Off'], ['glass', 'Glass'], ['frosted', 'Frosted'], ['blur', 'Blur']]))}
+        ${['glass', 'frosted', 'blur'].includes(s.glass) ? row('Experimental', 'Deeper glass: four planes of depth, light moving through it like water, crystal edges, metals, film grain, parallax and liquid motion. Heavier on the computer.', seg('settings.lgx', s.lgx === 'on' ? 'on' : 'off', [['off', 'Off'], ['on', 'On']])) : ''}
         ${['glass', 'frosted', 'blur'].includes(s.glass) ? row('Glass background', (s.study || {}).glassBg ? 'Your picture, dimmed a little so text stays readable.' : 'Plain, so nothing competes with the glass. Or put a picture of your own behind it.', `<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><label class="btn ghost small">${(s.study || {}).glassBg ? 'Change picture' : 'Choose picture'}<input type="file" accept="image/*" data-pick="glassBg" hidden></label>${(s.study || {}).glassBg ? '<button class="btn quiet small" data-act="lg-rmbg">Remove picture</button>' : ''}</div>`) : ''}
       </section>
       <section class="card"><h2>Sky panel</h2><p class="muted">The live sky at the top of Study. The scene itself stays as you built it.</p>
@@ -663,7 +664,8 @@
     const bg = (s.study || {}).glassBg;
     d.classList.toggle('lg-pic', !!bg);
     if (bg) d.style.setProperty('--lg-pic', `url("${bg}")`); else d.style.removeProperty('--lg-pic');
-    window.Glass && Glass.apply();
+    d.classList.toggle('lgx', !!g && s.lgx === 'on');   // experimental glass (css/glass-x.css, js/glass-x.js)
+    window.Glass && Glass.apply(); window.GlassX && GlassX.apply();
     const want = t === 'auto' ? (darkMQ.matches ? 'dark' : 'light') : t;
     if (d.dataset.theme === want && applyTheme.ran) return;
     const doIt = () => { d.dataset.theme = want; window.Glass && Glass.apply(); const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = getComputedStyle(document.body).backgroundColor; };

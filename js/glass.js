@@ -1,7 +1,7 @@
 /* glass.js — Liquid Glass lensing and light (Akash, 17 Dec 2026; rebuilt on Apple's HIG Materials page).
    Only the navigation layer is Liquid Glass (bars, sheets, menus); cards are a standard material and are never lensed.
-   Light: the specular rim and sheen (--lx/--ly in css/glass.css) follow the pointer across every glass surface,
-   eased so it glides; off with reduced motion, the app's Motion off, or in Blur mode.
+   Light: only in Experimental (html.lgx) does the specular rim and sheen (--lx/--ly) follow the pointer or the phone's tilt
+   (Akash, 18 Dec 2026: no hover effects otherwise); eased so it glides; off with reduced motion, Motion off, or in Blur mode.
    Each glass surface gets a displacement map: neutral in the middle, bending the background along the
    rounded edge like the rim of a lens. Maps are built at half size and cached per surface size.
    Glass mode: full strength (with a faint colour fringe on the navigation layer); Frosted: gentle; Blur: none.
@@ -66,7 +66,7 @@
     const cs = getComputedStyle(el), fx = cs.getPropertyValue('--lg-fx').trim();
     if (!fx) return clear(el);
     const r = parseFloat(cs.borderTopLeftRadius) || 0, pane = el.matches(PANES);
-    const id = filterFor(w, h, Math.round(r), Math.round((pane ? 70 : 56) * STRENGTH[mode]), mode === 'glass', pane ? 34 : 0);
+    const id = filterFor(w, h, Math.round(r), Math.round((pane ? 70 : 56) * STRENGTH[mode]), mode === 'glass' && !document.documentElement.classList.contains('lgx'), pane ? 34 : 0);   // Experimental draws its fringe at the rim only (css/glass-x.css)
     const v = mode === 'frosted' ? fx.replace(/(blur\([^)]*\))/, `$1 url(#${id})`) : `url(#${id}) ${fx}`;
     el.style.setProperty('backdrop-filter', v); el.style.setProperty('-webkit-backdrop-filter', v);
     if (!lensed.has(el)) { lensed.add(el); ro && ro.observe(el); }
@@ -103,9 +103,11 @@
   }
   addEventListener('pointermove', e => {
     const mode = document.documentElement.dataset.glass;
-    if (e.pointerType !== 'mouse' || !STRENGTH[mode] || still()) return;
+    if (e.pointerType !== 'mouse' || !STRENGTH[mode] || still() || !document.documentElement.classList.contains('lgx')) return;
     px = e.clientX; py = e.clientY; if (!lraf) lraf = requestAnimationFrame(light);
   }, { passive: true });
+  function lightAt(x, y) { if (still()) return; px = x; py = y; if (!lraf) lraf = requestAnimationFrame(light); }
+  function lightReset() { document.querySelectorAll(SEL).forEach(el => { el.style.removeProperty('--lx'); el.style.removeProperty('--ly'); }); lx = ly = -1; }
   let t = 0;
-  window.Glass = { apply: () => { clearTimeout(t); t = setTimeout(apply, 30); } };
+  window.Glass = { apply: () => { clearTimeout(t); t = setTimeout(apply, 30); }, lightAt, lightReset };
 })();
