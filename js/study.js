@@ -64,10 +64,10 @@
   document.addEventListener('change', e => {
     const inp = e.target.closest('[data-pick]'); if (inp && inp.files[0]) {
       const k = inp.dataset.pick;
-      readImage(inp.files[0], k === 'glassBg' ? 2200 : 900, url => {
+      readImage(inp.files[0], 900, url => {
         if (k.startsWith('class:')) (conf().covers || (conf().covers = {}))[k.slice(6)] = url;
         else conf()[k] = url;
-        Store.save(); if (k === 'glassBg') App.applyTheme && App.applyTheme(); App.render();
+        Store.save(); App.render();
       });
     }
     if (e.target.id === 'st-course') { document.getElementById('st-ch').innerHTML = chOpts(e.target.value); syncKind(); }
@@ -411,7 +411,6 @@
     'st-plan-rm': a => { S.plan = plan().filter(p => p.id !== a.dataset.pid); Store.save(); App.closeModal(); App.render(); },
     'st-card': a => cardModal(a),
     'st-chart': a => { conf().chart = a.dataset.v; Store.save(); App.render(); },
-    'lg-rmbg': () => { delete conf().glassBg; Store.save(); App.applyTheme && App.applyTheme(); App.render(); },
     'st-rmcover': a => { delete (conf().covers || {})[a.dataset.id]; Store.save(); App.render(); },
     'st-rmimg': a => { delete conf()[a.dataset.k]; Store.save(); App.render(); }
   });

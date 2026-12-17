@@ -124,7 +124,6 @@
     const sky = $('#sky'), src = skySrc();        // persistent frame: only reloads when its settings change
     if (!$('#skywrap').hidden && sky.dataset.src !== src) { sky.dataset.src = src; sky.src = src; }
     App.afterRender && App.afterRender();
-    window.Glass && Glass.apply();
     enhanceSelects();
     document.querySelectorAll('.seg').forEach(placeSeg);
     document.querySelectorAll('[data-count]').forEach(countUp);
@@ -416,9 +415,6 @@
         ${row('Theme', 'Sepia is warmer for long reading. Dark suits late nights. Auto follows this device.', seg('settings.theme', s.theme, THEMES.map(t => [t, TNAME[t]]), 1))}
         ${row('Text size', 'Topics, key points, questions and options.', seg('settings.size', s.size || 'm', [['s', 'Small'], ['m', 'Default'], ['l', 'Large']]))}
         ${row('Motion', 'Entrances, page fades, count-ups and the hearts’ shimmer.', seg('settings.motion', s.motion || 'on', [['on', 'On'], ['off', 'Off']]))}
-        ${row('Liquid Glass', 'The sidebar and the page float as panes of glass over the background; cards sit on the glass. Glass is clear and gently warps what is behind it, Frosted blurs it, Blur is plain. Looks best with a picture behind it (below). The timers stay the same in every mode.', seg('settings.glass', ['glass', 'frosted', 'blur'].includes(s.glass) ? s.glass : 'off', [['off', 'Off'], ['glass', 'Glass'], ['frosted', 'Frosted'], ['blur', 'Blur']]))}
-        ${['glass', 'frosted', 'blur'].includes(s.glass) ? row('Experimental', 'Deeper glass: four planes of depth, light moving through it like water, crystal edges, metals, film grain, parallax and liquid motion. Heavier on the computer.', seg('settings.lgx', s.lgx === 'on' ? 'on' : 'off', [['off', 'Off'], ['on', 'On']])) : ''}
-        ${['glass', 'frosted', 'blur'].includes(s.glass) ? row('Glass background', (s.study || {}).glassBg ? 'Your picture, dimmed a little so text stays readable.' : 'Plain, so nothing competes with the glass. Or put a picture of your own behind it.', `<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><label class="btn ghost small">${(s.study || {}).glassBg ? 'Change picture' : 'Choose picture'}<input type="file" accept="image/*" data-pick="glassBg" hidden></label>${(s.study || {}).glassBg ? '<button class="btn quiet small" data-act="lg-rmbg">Remove picture</button>' : ''}</div>`) : ''}
       </section>
       <section class="card"><h2>Sky panel</h2><p class="muted">The live sky at the top of Study. The scene itself stays as you built it.</p>
         ${row('Atmosphere', '', seg('settings.sky.atmosphere', sk.atmosphere, [['golden', 'Golden'], ['pastel', 'Pastel'], ['crisp', 'Crisp'], ['midnight', 'Midnight']], 1))}
@@ -542,7 +538,7 @@
   function getPath(path) { return path.split('.').reduce((o, k) => o && o[k], S); }
 
   /* ---------- modals ---------- */
-  function modal(html, cls) { $('#modal-body').innerHTML = html; $('#modal-body').className = 'sheet-m glass ' + (cls || ''); $('#modal').className = 'modal open' + (cls ? ' top' : ''); document.querySelectorAll('#modal .seg').forEach(placeSeg); enhanceSelects($('#modal')); window.Glass && Glass.apply(); }
+  function modal(html, cls) { $('#modal-body').innerHTML = html; $('#modal-body').className = 'sheet-m glass ' + (cls || ''); $('#modal').className = 'modal open' + (cls ? ' top' : ''); document.querySelectorAll('#modal .seg').forEach(placeSeg); enhanceSelects($('#modal')); }
   App.closeModal = () => { $('#modal').className = 'modal'; };
 
   App.stopSheet = function (p) {
@@ -654,21 +650,9 @@
     const s = S.settings, t = THEMES.includes(s.theme) ? s.theme : 'auto', d = document.documentElement;
     d.dataset.size = s.size || 'm';
     if (s.motion === 'off') d.dataset.motion = 'off'; else delete d.dataset.motion;
-    // Liquid Glass (Akash, 17 Dec 2026): css/glass.css, html[data-glass=glass|frosted|blur]; surfaces cross-fade on a switch
-    const g = ['glass', 'frosted', 'blur'].includes(s.glass) ? s.glass : '';
-    if ((d.dataset.glass || '') !== g) {
-      if (applyTheme.ran && !calm()) { d.classList.add('lg-swap'); clearTimeout(applyTheme.sw); applyTheme.sw = setTimeout(() => d.classList.remove('lg-swap'), 700); }
-      if (g) d.dataset.glass = g; else delete d.dataset.glass;
-    }
-    // the background picture behind the glass (Settings → Comfort → Glass background)
-    const bg = (s.study || {}).glassBg;
-    d.classList.toggle('lg-pic', !!bg);
-    if (bg) d.style.setProperty('--lg-pic', `url("${bg}")`); else d.style.removeProperty('--lg-pic');
-    d.classList.toggle('lgx', !!g && s.lgx === 'on');   // experimental glass (css/glass-x.css, js/glass-x.js)
-    window.Glass && Glass.apply(); window.GlassX && GlassX.apply();
     const want = t === 'auto' ? (darkMQ.matches ? 'dark' : 'light') : t;
     if (d.dataset.theme === want && applyTheme.ran) return;
-    const doIt = () => { d.dataset.theme = want; window.Glass && Glass.apply(); const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = getComputedStyle(document.body).backgroundColor; };
+    const doIt = () => { d.dataset.theme = want; const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = getComputedStyle(document.body).backgroundColor; };
     if (document.startViewTransition && applyTheme.ran && !calm()) { const v = document.startViewTransition(doIt); v.ready.catch(() => {}); } else doIt();
     applyTheme.ran = true;
   }
@@ -680,7 +664,6 @@
   App.h = { $, esc, icon, hm, clock, tm, pct, fmt, nice, chTitle, modal, longDate, toast, bub };
   App.where = () => ({ view, arg });
   App.placeSeg = placeSeg;
-  App.applyTheme = applyTheme;
   App.toast = toast;
 
   /* ---------- boot (called from index.html after every script has loaded) ---------- */

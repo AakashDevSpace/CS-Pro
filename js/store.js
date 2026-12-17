@@ -3,7 +3,7 @@
    sessions, attempts and review are keyed by id so two devices can be merged later. */
 (function () {
   const KEY = 'sd.state';
-  const VERSION = 2;
+  const VERSION = 3;
 
   const pad = n => String(n).padStart(2, '0');
   const dstr = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
@@ -57,7 +57,9 @@
       Object.entries(o.chapters || {}).forEach(([id, c]) => { if (c && c.done && !c.doneAt && seeded.has(id)) c.done = false; });
       if ((o.lastChapter && seeded.has(o.lastChapter)) || !(o.sessions || []).length) o.lastChapter = null;
       o.v = 2; return o;
-    }]
+    }],
+    // v2 → v3: Liquid Glass removed (Akash, 18 Dec 2026): drop its settings and the background picture
+    [2, o => { const s = o.settings || {}; delete s.glass; delete s.lgx; if (s.study) delete s.study.glassBg; o.v = 3; return o; }]
   ];
 
   function load() {
