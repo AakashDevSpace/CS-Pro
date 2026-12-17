@@ -1,14 +1,16 @@
-/* glass.js — Liquid Glass lensing (Akash, 17 Dec 2026), from design/liquid-glass-preview.html.
+/* glass.js — Liquid Glass lensing and light (Akash, 17 Dec 2026; rebuilt on Apple's HIG Materials page).
+   Only the navigation layer is Liquid Glass (bars, sheets, menus); cards are a standard material and are never lensed.
+   Light: the specular rim and sheen (--lx/--ly in css/glass.css) follow the pointer across every glass surface,
+   eased so it glides; off with reduced motion, the app's Motion off, or in Blur mode.
    Each glass surface gets a displacement map: neutral in the middle, bending the background along the
    rounded edge like the rim of a lens. Maps are built at half size and cached per surface size.
    Glass mode: full strength (with a faint colour fringe on the navigation layer); Frosted: gentle; Blur: none.
    Applied through backdrop-filter: url(), which only Chromium supports; elsewhere the CSS blur stays. */
 (function () {
   const OK = window.CSS && CSS.supports('backdrop-filter', 'url(#x)');
-  const NAV = '.side, .tabbar, .mtop, .side-open, .pull-bubble, #modal-body';
-  const CARDS = '.card:not(.primary), .st-card:not(.st-timer), .topic.panel';
-  const SEL = NAV;   // on a plain ground only the bars that content scrolls under have anything to bend
-  const STRENGTH = { glass: 1, frosted: .45 };
+  const NAV = '.side, .tabbar, .mtop, .side-open, .pull-bubble, .fx-menu, #modal-body';
+  const SEL = NAV;   // Liquid Glass belongs to the navigation layer only (HIG)
+  const STRENGTH = { glass: 1, frosted: .4 };
   let defs = null, cache = {}, lensed = new Set(), ro = null, queued = new Set(), raf = 0;
 
   function holder() {
@@ -74,6 +76,25 @@
     document.querySelectorAll(SEL).forEach(el => lens(el, mode));
   }
   function flush() { const mode = document.documentElement.dataset.glass; queued.forEach(el => el.isConnected && STRENGTH[mode] ? lens(el, mode) : clear(el)); queued.clear(); }
+  /* light: one pointer, eased, written to each glass surface as a position relative to it */
+  const still = () => document.documentElement.dataset.motion === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let px = -1, py = -1, lx = -1, ly = -1, lraf = 0;
+  function light() {
+    lraf = 0;
+    if (lx < 0) { lx = px; ly = py; } else { lx += (px - lx) * .22; ly += (py - ly) * .22; }
+    document.querySelectorAll(SEL).forEach(el => {
+      if (!el.isConnected || !el.offsetWidth) return;
+      const b = el.getBoundingClientRect();
+      el.style.setProperty('--lx', ((lx - b.left) / b.width * 100).toFixed(1) + '%');
+      el.style.setProperty('--ly', ((ly - b.top) / b.height * 100).toFixed(1) + '%');
+    });
+    if (Math.abs(px - lx) + Math.abs(py - ly) > .5) lraf = requestAnimationFrame(light);
+  }
+  addEventListener('pointermove', e => {
+    const mode = document.documentElement.dataset.glass;
+    if (e.pointerType !== 'mouse' || !STRENGTH[mode] || still()) return;
+    px = e.clientX; py = e.clientY; if (!lraf) lraf = requestAnimationFrame(light);
+  }, { passive: true });
   let t = 0;
   window.Glass = { apply: () => { clearTimeout(t); t = setTimeout(apply, 30); } };
 })();

@@ -1,122 +1,190 @@
-/* ===== Liquid Glass (Akash, 17 Dec 2026; materials rebuilt from design/liquid-glass-preview.html) =====
-   html[data-glass="glass" | "frosted" | "blur"], set by applyTheme from S.settings.glass (Settings → Comfort).
-   The app's layout is unchanged: only the surfaces and the background change.
-   Materials follow Apple's HIG:
-   · Glass   = the "clear" variant: almost no blur, a dark dimming layer for legibility, a bright specular rim,
-               and lensing at the rounded edges (js/glass.js builds one displacement map per surface size;
-               backdrop-filter: url() is Chromium only, other browsers keep the blur);
-   · Frosted = the "regular" variant: blurred, a little dimmed, matte, fine grain, soft rim, gentle lensing;
-   · Blur    = depth from blur alone: no rim, no lensing, surfaces float on shadow.
-   No glass on glass: parts inside a card get a tint, never a second backdrop.
-   Colour is used sparingly: no blue anywhere except the two timers (css/timers.css); buttons are white or ink capsules.
-   Background: the theme's plain ground, or Akash's own picture (S.settings.study.glassBg). */
+/* ===== Liquid Glass (Akash, 17 Dec 2026; rebuilt the same evening on Apple's HIG Materials page and liquidglassdesign.com's guide) =====
+   html[data-glass="glass" | "frosted" | "blur"], set by applyTheme from S.settings.glass (Settings → Comfort). Layout unchanged.
 
-/* ---------- the background: the plain ground of the theme (Akash: no picture, no scene) ----------
-   A barely-there light from above keeps the glass readable as glass; Akash's own picture still works if set. */
+   Two layers, as Apple separates them:
+   · Navigation layer (sidebar, phone top bar, tab bar, sheets, menus, toasts) = Liquid Glass.
+   · Content layer (cards, panels) = a standard material: blur + tint + hairline. Never Liquid Glass, never glass on glass.
+
+   The three modes:
+   · Glass   = Liquid Glass, regular variant (blur + luminosity, for text-heavy bars). Over Akash's own picture
+               it becomes the clear variant with a 35% dimming layer (HIG: clear only over rich backgrounds).
+               Edges refract (js/glass.js displacement maps, Chromium only); the specular rim follows the pointer.
+   · Frosted = Liquid Glass, tinted appearance (Apple's more opaque option from 26.1): same light, calmer refraction.
+   · Blur    = standard materials only: no Liquid Glass, no refraction, no specular; thick material on the bars.
+   Transient controls (the segmented indicator) take a glass look while pressed.
+   Colour: neutral; no blue outside the two timers (css/timers.css). Performance Days keep their violet. */
+
+/* ---------- ground: the theme's plain colour with a faint light from above, or Akash's own picture ---------- */
 html[data-glass] body { background-color: #0b0b0d; background-image: radial-gradient(90% 55% at 50% -8%, rgba(255, 255, 255, .055), transparent 70%); background-attachment: fixed; background-repeat: no-repeat; }
 html[data-glass]:not([data-theme="dark"]) body { background-color: #efeff2; background-image: radial-gradient(90% 55% at 50% -8%, rgba(255, 255, 255, .9), transparent 70%); }
 html[data-glass].lg-pic body { background-image: linear-gradient(rgba(0, 0, 0, .3), rgba(0, 0, 0, .3)), var(--lg-pic); background-size: cover; background-position: center; }
 html[data-glass].lg-pic:not([data-theme="dark"]) body { background-image: linear-gradient(rgba(255, 255, 255, .28), rgba(255, 255, 255, .28)), var(--lg-pic); }
 
-/* ---------- the materials: one for cards and the navigation layer ----------
-   sheen (light falling from above) + fill + specular rim (gradient border) + inner bevel + layered shadow */
-html[data-glass] {
-  --lg-grain-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
-  --lg-grain: linear-gradient(transparent, transparent);
-  --lg-tint: transparent;
-}
+/* ======================= tokens ======================= */
+html[data-glass] { --lx: 22%; --ly: 0%; --lg-tint: transparent; }   /* light position; js/glass.js moves it with the pointer */
+/* ---- navigation layer: Liquid Glass (regular) ---- */
 html[data-glass][data-theme="dark"] {
-  --lg-rim: linear-gradient(160deg, rgba(255, 255, 255, .34), rgba(255, 255, 255, .09) 28%, rgba(255, 255, 255, .04) 60%, rgba(255, 255, 255, .14));
-  --lg-bevel: inset 0 1px 0 rgba(255, 255, 255, .1), inset 0 18px 32px -26px rgba(255, 255, 255, .12);
-  --lg-sh: 0 1px 1px rgba(0, 0, 0, .5), 0 10px 24px -12px rgba(0, 0, 0, .6), 0 32px 64px -32px rgba(0, 0, 0, .75);
+  --lg-fill: linear-gradient(180deg, rgba(44, 44, 48, .58), rgba(30, 30, 33, .52));
+  --lg-fx: blur(24px) saturate(1.8) brightness(.92);
+  --lg-edge: rgba(255, 255, 255, .10);               /* the resting rim */
+  --lg-spec: rgba(255, 255, 255, .62);               /* the rim where the light catches it */
+  --lg-sheen: rgba(255, 255, 255, .07);              /* a soft bloom inside, under the light */
+  --lg-bevel: inset 0 1px 0 rgba(255, 255, 255, .09), inset 0 -1px 0 rgba(0, 0, 0, .35);
+  --lg-sh: 0 1px 1px rgba(0, 0, 0, .35), 0 12px 32px -14px rgba(0, 0, 0, .6), 0 36px 70px -36px rgba(0, 0, 0, .7);
+  --v-1: rgba(255, 255, 255, .92); --v-2: rgba(235, 235, 245, .62); --v-3: rgba(235, 235, 245, .4);   /* vibrant labels */
+  --sm-fill: rgba(28, 28, 30, .9); --sm-fx: blur(20px) saturate(1.4); --sm-line: rgba(255, 255, 255, .07);
+  --sm-sh: 0 1px 2px rgba(0, 0, 0, .3), 0 14px 34px -22px rgba(0, 0, 0, .7);
 }
 html[data-glass]:not([data-theme="dark"]) {
-  --lg-rim: linear-gradient(160deg, #fff, rgba(255, 255, 255, .7) 30%, rgba(0, 0, 0, .05) 70%, rgba(0, 0, 0, .08));
-  --lg-bevel: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(0, 0, 0, .03);
-  --lg-sh: 0 1px 2px rgba(20, 20, 30, .05), 0 10px 24px -12px rgba(20, 20, 30, .1), 0 32px 64px -32px rgba(20, 20, 30, .16);
+  --lg-fill: linear-gradient(180deg, rgba(255, 255, 255, .74), rgba(250, 250, 252, .62));
+  --lg-fx: blur(24px) saturate(1.8) brightness(1.04);
+  --lg-edge: rgba(0, 0, 0, .07);
+  --lg-spec: rgba(255, 255, 255, 1);
+  --lg-sheen: rgba(255, 255, 255, .55);
+  --lg-bevel: inset 0 1px 0 rgba(255, 255, 255, .95), inset 0 -1px 0 rgba(0, 0, 0, .035);
+  --lg-sh: 0 1px 2px rgba(20, 20, 30, .05), 0 12px 30px -14px rgba(20, 20, 30, .14), 0 36px 70px -36px rgba(20, 20, 30, .2);
+  --v-1: rgba(0, 0, 0, .86); --v-2: rgba(60, 60, 67, .7); --v-3: rgba(60, 60, 67, .46);
+  --sm-fill: rgba(255, 255, 255, .88); --sm-fx: blur(20px) saturate(1.5); --sm-line: rgba(0, 0, 0, .06);
+  --sm-sh: 0 1px 2px rgba(20, 20, 30, .04), 0 14px 34px -22px rgba(20, 20, 30, .16);
 }
-/* Glass: clear, the sheen does the work */
-html[data-glass="glass"][data-theme="dark"] { --lg-bg: linear-gradient(180deg, rgba(255, 255, 255, .085), rgba(255, 255, 255, .03) 60%, rgba(255, 255, 255, .02)); --lg-fx: blur(6px) saturate(1.6); }
-html[data-glass="glass"]:not([data-theme="dark"]) { --lg-bg: linear-gradient(180deg, rgba(255, 255, 255, .88), rgba(255, 255, 255, .62)); --lg-fx: blur(8px) saturate(1.6); }
-/* Frosted: matte, even, a fine grain */
-html[data-glass="frosted"] { --lg-grain: var(--lg-grain-img); }
-html[data-glass="frosted"][data-theme="dark"] { --lg-bg: linear-gradient(rgba(58, 58, 64, .42), rgba(44, 44, 50, .42)); --lg-fx: blur(28px) saturate(1.4); --lg-rim: linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .05)); }
-html[data-glass="frosted"]:not([data-theme="dark"]) { --lg-bg: linear-gradient(rgba(255, 255, 255, .78), rgba(255, 255, 255, .72)); --lg-fx: blur(28px) saturate(1.4); --lg-rim: linear-gradient(180deg, #fff, rgba(0, 0, 0, .05)); }
-/* Blur: no rim, depth from blur and shadow */
-html[data-glass="blur"] { --lg-rim: linear-gradient(transparent, transparent); --lg-bevel: inset 0 0 0 0 transparent; }
-html[data-glass="blur"][data-theme="dark"] { --lg-bg: linear-gradient(rgba(255, 255, 255, .045), rgba(255, 255, 255, .045)); --lg-fx: blur(50px) saturate(1.2); --lg-sh: 0 40px 80px -30px rgba(0, 0, 0, .85); }
-html[data-glass="blur"]:not([data-theme="dark"]) { --lg-bg: linear-gradient(rgba(255, 255, 255, .64), rgba(255, 255, 255, .64)); --lg-fx: blur(50px) saturate(1.2); --lg-sh: 0 2px 6px rgba(20, 20, 30, .04), 0 40px 80px -34px rgba(20, 20, 30, .22); }
-/* Performance Day tints the glass a little toward the purple */
-html[data-glass].perf-day { --lg-tint: rgba(139, 74, 227, .08); }
+/* Glass over Akash's own picture: the clear variant, with a 35% dimming layer for legibility */
+html[data-glass="glass"].lg-pic[class] {
+  --lg-fill: linear-gradient(180deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, .03)), linear-gradient(rgba(0, 0, 0, .35), rgba(0, 0, 0, .35));
+  --lg-fx: blur(8px) saturate(1.7);
+  --lg-edge: rgba(255, 255, 255, .16); --lg-spec: rgba(255, 255, 255, .85); --lg-sheen: rgba(255, 255, 255, .1);
+  --v-1: #fff; --v-2: rgba(255, 255, 255, .76); --v-3: rgba(255, 255, 255, .54);
+}
+/* the content material thins over a picture so its colour comes through (thinner = more context, HIG) */
+html[data-glass].lg-pic[data-theme="dark"] { --sm-fill: rgba(28, 28, 30, .72); }
+html[data-glass].lg-pic:not([data-theme="dark"]) { --sm-fill: rgba(255, 255, 255, .74); }
+/* Frosted: the tinted appearance, more opaque, same light */
+html[data-glass="frosted"][data-theme="dark"] { --lg-fill: linear-gradient(180deg, rgba(48, 48, 52, .86), rgba(36, 36, 40, .84)); --lg-fx: blur(30px) saturate(1.5); --lg-spec: rgba(255, 255, 255, .4); --lg-sheen: rgba(255, 255, 255, .045); }
+html[data-glass="frosted"]:not([data-theme="dark"]) { --lg-fill: linear-gradient(180deg, rgba(255, 255, 255, .9), rgba(248, 248, 250, .86)); --lg-fx: blur(30px) saturate(1.5); --lg-sheen: rgba(255, 255, 255, .4); }
+/* Blur: no Liquid Glass at all; the bars are a thick standard material */
+html[data-glass="blur"][data-theme="dark"] { --lg-fill: linear-gradient(rgba(30, 30, 32, .74), rgba(30, 30, 32, .74)); --lg-fx: blur(40px) saturate(1.4); }
+html[data-glass="blur"]:not([data-theme="dark"]) { --lg-fill: linear-gradient(rgba(246, 246, 248, .8), rgba(246, 246, 248, .8)); --lg-fx: blur(40px) saturate(1.4); }
+html[data-glass="blur"][data-glass] { --lg-spec: var(--lg-edge); --lg-sheen: transparent; --lg-bevel: inset 0 0 0 0 transparent; }
+/* Performance Day leans the glass toward the violet */
+html[data-glass].perf-day { --lg-tint: rgba(139, 74, 227, .07); }
 
 /* ---------- colour: neutral; no blue outside the timers ---------- */
 html[data-glass]:not(.perf-day) { --accent: #f4f2ef; --accent-hover: #ffffff; --accent-ink: #141210; --link: #f4f2ef; --wash: rgba(255, 255, 255, .1); --ring: #f4f2ef; --focus-ring: rgba(255, 255, 255, .35); }
-html[data-glass]:not(.perf-day):not([data-theme="dark"]) { --accent: #1b1916; --accent-hover: #2b2824; --accent-ink: #ffffff; --link: #1b1916; --wash: rgba(255, 255, 255, .5); --ring: #1b1916; --focus-ring: rgba(27, 25, 22, .22); }
+html[data-glass]:not(.perf-day):not([data-theme="dark"]) { --accent: #1b1916; --accent-hover: #2b2824; --accent-ink: #ffffff; --link: #1b1916; --wash: rgba(0, 0, 0, .05); --ring: #1b1916; --focus-ring: rgba(27, 25, 22, .22); }
 html[data-glass][data-glass] {
-  --seg-ind: rgba(255, 255, 255, .18); --muted: rgba(242, 242, 245, .66); --tertiary: rgba(242, 242, 245, .46);
-  --card: #1c1c1e; --card-2: #2a2a2d; --side: transparent; --material: transparent; --glass-line: rgba(255, 255, 255, .14);
-  --line: rgba(255, 255, 255, .1); --card-line: rgba(255, 255, 255, .06);
+  --seg-ind: rgba(255, 255, 255, .17); --muted: rgba(235, 235, 245, .64); --tertiary: rgba(235, 235, 245, .44);
+  --card: #1c1c1e; --card-2: #2a2a2d; --side: transparent; --material: transparent; --glass-line: rgba(255, 255, 255, .12);
+  --line: rgba(255, 255, 255, .09); --card-line: rgba(255, 255, 255, .06);
 }
-html[data-glass]:not([data-theme="dark"]) {
-  --muted: #5e5f66; --tertiary: #8e8e93; --seg-ind: rgba(255, 255, 255, .85);
-  --card: #fbfbfc; --card-2: #f1f1f4; --glass-line: rgba(255, 255, 255, .7);
+html[data-glass][data-glass]:not([data-theme="dark"]) {
+  --muted: #5e5f66; --tertiary: #8a8a90; --seg-ind: #ffffff;
+  --card: #fbfbfc; --card-2: #f1f1f4; --glass-line: rgba(0, 0, 0, .06);
   --line: rgba(40, 30, 20, .09); --card-line: rgba(40, 30, 20, .05);
 }
 html[data-glass].perf-day[data-theme="dark"] { --card: #1d1233; --card-2: #2a1a47; }
 html[data-glass].perf-day:not([data-theme="dark"]) { --card: #f7f2ff; --card-2: #eee4fd; }
 
-/* ---------- the surfaces: cards (content) and the navigation layer, same material ---------- */
-html[data-glass] :is(.card, .st-card, .topic.panel):not(.primary):not(.st-timer),
-html[data-glass] :is(.side, .tabbar, .mtop, .side-open, .pull-bubble, .seg, .fx-menu, .modal .sheet-m, #toasts > *) {
-  border: 1.2px solid transparent;
-  background: linear-gradient(var(--lg-tint), var(--lg-tint)) padding-box, var(--lg-grain) padding-box, var(--lg-bg) padding-box, var(--lg-rim) border-box;
+/* ======================= navigation layer: Liquid Glass ======================= */
+/* tint · sheen under the light · fill (padding box) + light-catching rim over a resting edge (border box) */
+html[data-glass] :is(.side, .tabbar, .mtop, .side-open, .pull-bubble, .fx-menu, .modal .sheet-m, #toasts > *) {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--lg-tint), var(--lg-tint)) padding-box,
+    radial-gradient(200px 150px at var(--lx) var(--ly), var(--lg-sheen), transparent 70%) padding-box,
+    var(--lg-fill) padding-box,
+    radial-gradient(220px 160px at var(--lx) var(--ly), var(--lg-spec), transparent 72%) border-box,
+    linear-gradient(var(--lg-edge), var(--lg-edge)) border-box;
   background-color: transparent;
   -webkit-backdrop-filter: var(--lg-fx); backdrop-filter: var(--lg-fx);
   box-shadow: var(--lg-bevel), var(--lg-sh);
 }
-html[data-glass="frosted"] :is(.card, .st-card, .topic.panel, .side, .tabbar, .mtop, .side-open, .pull-bubble, .seg, .fx-menu, .modal .sheet-m, #toasts > *) { background-size: auto, 180px 180px, auto, auto; }
-html[data-glass] .side { border-width: 0 1.2px 0 0; border-radius: 0; }
-html[data-glass] .mtop { border-width: 0 0 1.2px; border-radius: 0; }
-html[data-glass] .seg { box-shadow: var(--lg-bevel); }
-/* bars that content scrolls under keep a little more body (Apple's scroll edge effect) */
-html[data-glass][data-theme="dark"] :is(.tabbar, .mtop)[class] { --lg-bg: linear-gradient(rgba(18, 18, 20, .55), rgba(18, 18, 20, .55)), linear-gradient(rgba(255, 255, 255, .05), rgba(255, 255, 255, .05)); --tertiary: rgba(242, 242, 245, .62); }
-html[data-glass]:not([data-theme="dark"]) :is(.tabbar, .mtop)[class] { --lg-bg: linear-gradient(rgba(255, 255, 255, .68), rgba(255, 255, 255, .68)); --tertiary: #6e6e73; }
-html[data-glass]:not([data-glass="blur"]) :is(.tabbar, .mtop)[class] { --lg-fx: blur(18px) saturate(1.7); }
+html[data-glass] .side { border-width: 0 1px 0 0; border-radius: 0; box-shadow: var(--lg-bevel); }
+html[data-glass] .mtop { border-width: 0 0 1px; border-radius: 0; box-shadow: var(--lg-bevel); }
+/* vibrant labels on the glass */
+html[data-glass] :is(.side, .tabbar, .mtop, .fx-menu, .modal .sheet-m) { --muted: var(--v-2); --tertiary: var(--v-3); }
+/* scroll edge effect under the phone top bar: content softens as it slides beneath */
+html[data-glass]:not([data-glass="blur"]) .mtop::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 16px; pointer-events: none;
+  -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
+  -webkit-mask-image: linear-gradient(#000, transparent); mask-image: linear-gradient(#000, transparent);
+}
+
+/* selection on the glass: a lens of brighter glass, not a coloured block */
+html[data-glass] .navbtn[aria-current] { background: rgba(255, 255, 255, .13); color: var(--v-1); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), inset 0 0 0 .5px rgba(255, 255, 255, .1), 0 6px 16px -10px rgba(0, 0, 0, .6); }
+html[data-glass]:not([data-theme="dark"]) .navbtn[aria-current] { background: rgba(255, 255, 255, .8); box-shadow: inset 0 1px 0 #fff, inset 0 0 0 .5px rgba(0, 0, 0, .05), 0 6px 16px -10px rgba(40, 30, 20, .3); }
+html[data-glass] .navbtn { transition: background-color .25s var(--ease), color .25s var(--ease), box-shadow .25s var(--ease), transform .18s var(--ease); }
+html[data-glass] .navbtn:active { transform: scale(.97); }
+html[data-glass] .jump { background: rgba(118, 118, 128, .2); box-shadow: inset 0 .5px 0 rgba(255, 255, 255, .08); }
+html[data-glass]:not([data-theme="dark"]) .jump { background: rgba(118, 118, 128, .1); box-shadow: none; }
+
+/* ======================= content layer: a standard material ======================= */
+html[data-glass] :is(.card, .st-card, .topic.panel):not(.primary):not(.st-timer) {
+  border: 0;
+  background: linear-gradient(var(--lg-tint), var(--lg-tint)), var(--sm-fill);
+  -webkit-backdrop-filter: var(--sm-fx); backdrop-filter: var(--sm-fx);
+  box-shadow: 0 0 0 1px var(--sm-line), var(--sm-sh);
+}
 /* inside a card: a tint and a hairline, never a second backdrop */
 html[data-glass] .card :is(.card, .st-card), html[data-glass] :is(.card, .st-card) .seg { -webkit-backdrop-filter: none; backdrop-filter: none; }
-html[data-glass] :is(.trow, .st-class, .st-quote, .rvc, .adv, .wk-card, .chp, .opt, .sol, .bx, .draft-doc) { background-color: rgba(255, 255, 255, .06); }
-html[data-glass]:not([data-theme="dark"]) :is(.trow, .st-class, .st-quote, .rvc, .adv, .wk-card, .chp, .opt, .sol, .bx, .draft-doc) { background-color: rgba(255, 255, 255, .45); }
+html[data-glass] .card :is(.card, .st-card) { box-shadow: 0 0 0 1px var(--sm-line); }
+html[data-glass] :is(.trow, .st-class, .st-quote, .rvc, .adv, .wk-card, .chp, .opt, .sol, .bx, .draft-doc) { background-color: rgba(255, 255, 255, .045); }
+html[data-glass]:not([data-theme="dark"]) :is(.trow, .st-class, .st-quote, .rvc, .adv, .wk-card, .chp, .opt, .sol, .bx, .draft-doc) { background-color: rgba(0, 0, 0, .022); }
 
-/* selected states and controls */
-html[data-glass] .navbtn[aria-current] { background: rgba(255, 255, 255, .16); color: #fff; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 4px 12px -6px rgba(0, 0, 0, .5); }
-html[data-glass]:not([data-theme="dark"]) .navbtn[aria-current] { background: rgba(255, 255, 255, .7); color: var(--ink); box-shadow: inset 0 1px 0 #fff, 0 4px 12px -6px rgba(60, 45, 30, .3); }
-html[data-glass] .jump { background: rgba(255, 255, 255, .08); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), inset 0 0 0 1px rgba(255, 255, 255, .08); }
-html[data-glass]:not([data-theme="dark"]) .jump { background: rgba(255, 255, 255, .5); box-shadow: inset 0 1px 0 #fff, inset 0 0 0 1px rgba(255, 255, 255, .6); }
-html[data-glass] .seg-ind { background: var(--seg-ind); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 4px 12px -6px rgba(0, 0, 0, .5); }
-html[data-glass] :is(.chip, .btn.ghost, .btn.quiet) { background: rgba(255, 255, 255, .12); color: var(--ink); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25); }
-html[data-glass]:not([data-theme="dark"]) :is(.chip, .btn.ghost, .btn.quiet) { background: rgba(255, 255, 255, .55); box-shadow: inset 0 1px 0 #fff, inset 0 0 0 1px rgba(255, 255, 255, .5); }
+/* ---------- controls ---------- */
+/* segmented control: a recessed track; the indicator is glass and swells like a drop while pressed (HIG: transient glass) */
+html[data-glass] .seg { background: rgba(118, 118, 128, .2); border: 0; box-shadow: inset 0 .5px 1px rgba(0, 0, 0, .25); }
+html[data-glass]:not([data-theme="dark"]) .seg { background: rgba(118, 118, 128, .12); box-shadow: inset 0 .5px 1px rgba(0, 0, 0, .06); }
+html[data-glass] .seg-ind {
+  background: radial-gradient(120% 90% at 30% 0%, rgba(255, 255, 255, .16), transparent 60%), var(--seg-ind);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), inset 0 0 0 .5px rgba(255, 255, 255, .12), 0 3px 10px -4px rgba(0, 0, 0, .55);
+  transition: transform 340ms cubic-bezier(.3, 1.25, .5, 1), width 340ms cubic-bezier(.3, 1.25, .5, 1), scale .22s var(--ease), background .22s var(--ease), box-shadow .22s var(--ease);
+}
+html[data-glass]:not([data-theme="dark"]) .seg-ind { background: #fff; box-shadow: inset 0 1px 0 #fff, 0 0 0 .5px rgba(0, 0, 0, .05), 0 3px 8px -3px rgba(0, 0, 0, .18); }
+html[data-glass]:not([data-glass="blur"]) .seg:active .seg-ind {
+  scale: 1.06 1.12;
+  -webkit-backdrop-filter: blur(2px) saturate(1.6); backdrop-filter: blur(2px) saturate(1.6);
+  background: radial-gradient(120% 90% at 30% 0%, rgba(255, 255, 255, .32), transparent 60%), rgba(255, 255, 255, .1);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6), inset 0 0 0 1px rgba(255, 255, 255, .22), 0 8px 18px -8px rgba(0, 0, 0, .45);
+}
+html[data-glass] :is(.chip, .btn.ghost, .btn.quiet) { background: rgba(118, 118, 128, .2); color: var(--ink); box-shadow: none; transition: background-color .2s var(--ease), transform .18s var(--ease); }
+html[data-glass]:not([data-theme="dark"]) :is(.chip, .btn.ghost, .btn.quiet) { background: rgba(118, 118, 128, .1); }
+html[data-glass] :is(.chip, .btn.ghost, .btn.quiet):hover { background: rgba(118, 118, 128, .3); }
+html[data-glass]:not([data-theme="dark"]) :is(.chip, .btn.ghost, .btn.quiet):hover { background: rgba(118, 118, 128, .17); }
 html[data-glass] .chip.on { background: var(--ink); color: var(--card); }
-/* the main action: a white capsule (an ink one in Light), as in the sample */
-html[data-glass]:not(.perf-day) .btn:not(.ghost):not(.danger):not(.quiet):not(.st-btn) { background: var(--accent); color: var(--accent-ink); box-shadow: 0 6px 18px -10px rgba(0, 0, 0, .6); }
-/* the scrim behind sheets: blur is the depth cue */
-html[data-glass] .modal { background: rgba(0, 0, 0, .25); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); }
-html[data-glass]:not([data-theme="dark"]) .modal { background: rgba(255, 255, 255, .2); }
+html[data-glass] :is(.btn, .chip):active { transform: scale(.97); }
+/* the main action: a white capsule (an ink one in Light) */
+html[data-glass]:not(.perf-day) .btn:not(.ghost):not(.danger):not(.quiet):not(.st-btn) { background: var(--accent); color: var(--accent-ink); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25), 0 6px 18px -10px rgba(0, 0, 0, .6); }
+
+/* ---------- sheets: rise out of the glass with a little spring ---------- */
+html[data-glass] .modal { background: rgba(0, 0, 0, .3); -webkit-backdrop-filter: blur(10px) saturate(1.1); backdrop-filter: blur(10px) saturate(1.1); }
+html[data-glass]:not([data-theme="dark"]) .modal { background: rgba(240, 240, 244, .35); }
+html[data-glass] .modal .sheet-m { animation: lg-rise .42s cubic-bezier(.3, 1.2, .5, 1) both; }
+@keyframes lg-rise { from { opacity: 0; transform: translateY(10px) scale(.965); } to { opacity: 1; transform: none; } }
+
 /* the timers keep their own horizon */
 html[data-glass] .qcard.card.primary, html[data-glass] .st-card.st-timer { border: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
-/* text sitting on the background itself (page titles) */
-html[data-glass][data-theme="dark"] :is(.page-head, .today-head, .st-head, .sec-h) { text-shadow: 0 1px 18px rgba(0, 0, 0, .55); }
-html[data-glass]:not([data-theme="dark"]) :is(.page-head, .today-head, .st-head, .sec-h) { text-shadow: 0 1px 14px rgba(255, 255, 255, .7); }
+/* text sitting on a picture */
+html[data-glass].lg-pic[data-theme="dark"] :is(.page-head, .today-head, .st-head, .sec-h) { text-shadow: 0 1px 18px rgba(0, 0, 0, .55); }
+html[data-glass].lg-pic:not([data-theme="dark"]) :is(.page-head, .today-head, .st-head, .sec-h) { text-shadow: 0 1px 14px rgba(255, 255, 255, .7); }
 
 /* ---------- switching modes: surfaces cross-fade ---------- */
 html.lg-swap :is(body, .card, .st-card, .topic.panel, .side, .tabbar, .mtop, .seg, .chip, .btn) {
   transition: background .55s var(--ease), background-color .55s var(--ease), -webkit-backdrop-filter .55s var(--ease), backdrop-filter .55s var(--ease), box-shadow .55s var(--ease), border-color .55s var(--ease) !important;
 }
 
-/* ---------- accessibility ---------- */
+/* ======================= accessibility ======================= */
+/* Reduce Transparency: every material turns opaque; shape, edge and shadow stay */
 @media (prefers-reduced-transparency: reduce) {
-  html[data-glass] { --lg-bg: linear-gradient(rgba(28, 28, 30, .96), rgba(28, 28, 30, .96)); --lg-fx: blur(20px); }
-  html[data-glass]:not([data-theme="dark"]) { --lg-bg: linear-gradient(rgba(251, 251, 252, .96), rgba(251, 251, 252, .96)); }
+  html[data-glass][data-glass][data-glass] { --lg-fill: linear-gradient(#1f1f22, #1f1f22); --sm-fill: #1c1c1e; --lg-sheen: transparent; --lg-spec: var(--lg-edge); }
+  html[data-glass][data-glass][data-glass]:not([data-theme="dark"]) { --lg-fill: linear-gradient(#f7f7f9, #f7f7f9); --sm-fill: #ffffff; }
+  html[data-glass] :is(.side, .tabbar, .mtop, .side-open, .pull-bubble, .fx-menu, .modal .sheet-m, #toasts > *, .card, .st-card, .topic.panel, .seg-ind, .mtop::after) { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 }
+/* Increase Contrast: solid edges, full-strength labels */
 @media (prefers-contrast: more) {
-  html[data-glass] { --lg-rim: linear-gradient(var(--ink), var(--ink)); }
+  html[data-glass][data-glass][data-glass] { --lg-edge: var(--ink); --lg-spec: var(--ink); --sm-line: var(--ink); --v-2: var(--v-1); --muted: var(--ink); }
 }
+@media (prefers-reduced-motion: reduce) {
+  html[data-glass] .modal .sheet-m { animation: none; }
+  html[data-glass] .seg-ind { transition: none; }
+  html[data-glass] .seg:active .seg-ind { scale: none; }
+}
+html[data-motion="off"][data-glass] .modal .sheet-m { animation: none; }
