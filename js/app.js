@@ -119,7 +119,7 @@
     // Performance Day theme (experimental, Akash 17 Dec 2026): css/perf-theme.css, off switch in Settings → Study day
     document.documentElement.classList.toggle('perf-day', S.settings.perfTheme !== 'off' && S.settings.accent !== 'orange' && R.markedPerformance(today()));
     // with the Orange accent, a Performance Day turns up Orange's own effects instead (css/orange.css, html.o-perf)
-    document.documentElement.classList.toggle('o-perf', S.settings.accent === 'orange' && R.markedPerformance(today()));
+    document.documentElement.classList.toggle('o-perf', S.settings.perfTheme !== 'off' && S.settings.accent === 'orange' && R.markedPerformance(today()));
     afterRender();
   }
   function afterRender() {
@@ -430,7 +430,7 @@
       <section class="card"><h2>Study day</h2>
         ${row('Default day target', 'Changes apply from tomorrow. Today can still be raised, or lowered twice a month.', `<div class="stepper"><button data-act="step" data-k="settings.defaultTarget" data-d="-30" ${s.defaultTarget <= 120 ? 'disabled' : ''} aria-label="Less">−</button><b>${hoursLabel(s.defaultTarget)}</b><button data-act="step" data-k="settings.defaultTarget" data-d="30" ${s.defaultTarget >= 960 ? 'disabled' : ''} aria-label="More">+</button></div>`)}
         ${row('Sundays are Performance Days', 'Every Sunday counts toward 10 hours. Any single Sunday can still be made a normal day before its first session.', seg('settings.sundayPerformance', String(s.sundayPerformance), [['true', 'On'], ['false', 'Off']]))}
-        ${row('Performance Day theme', 'With the Blue accent, a Performance Day gives the whole app a violet look. Orange has its own Performance Day effects.', seg('settings.perfTheme', s.perfTheme === 'off' ? 'off' : 'on', [['on', 'On'], ['off', 'Off']]))}
+        ${row('Performance Day theme', 'On a Performance Day the whole app takes on a violet look. Experimental.', seg('settings.perfTheme', s.perfTheme === 'off' ? 'off' : 'on', [['on', 'On'], ['off', 'Off']]))}
       </section>
       <section class="card"><h2>Learn and Practice</h2>
         ${row('Topic of the day', 'Where the daily topic is picked from: any subject, one subject, or chapters you haven’t finished.', `<div class="row" style="gap:10px;flex-wrap:wrap;justify-content:flex-end">${seg('settings.learn.tod', lp.tod || 'random', [['random', 'Random'], ['subject', 'Subject'], ['pending', 'Pending chapters']])}${(lp.tod || 'random') === 'subject' ? `<select data-act-change="todCourse" aria-label="Subject for the topic of the day">${SYLLABUS.courses.map(c => `<option value="${c.id}" ${(lp.todCourse || 'compliance') === c.id ? 'selected' : ''} title="${esc(c.name)}">${esc(c.short)}</option>`).join('')}</select>` : ''}</div>`)}
