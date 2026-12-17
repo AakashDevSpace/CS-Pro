@@ -1,0 +1,36 @@
+/* ===== Performance Day theme (experimental, Akash 17 Dec 2026) =====
+   html.perf-day is set by App.render when today is a Performance Day (marked, or a default Sunday).
+   To undo: Settings → Study day → Performance Day theme Off, or remove this file's <link> in index.html. */
+
+html:root.perf-day { --accent: #7c3aed; --accent-hover: #6d28d9; --link: #6d28d9; --wash: #f2edff; --ring: #8b5cf6; --focus-ring: rgba(124, 58, 237, .24);
+  --bg: #f6f4fb; --side: #f6f4fb; --card-line: rgba(76, 29, 149, .07); --hl: rgba(167, 139, 250, .24); }
+html:root.perf-day[data-theme="paper"] { --bg: #f6f1f3; --side: #f6f1f3; --wash: #efe6f6; }
+html:root.perf-day[data-theme="dark"] { --accent: #9f7aea; --accent-hover: #b394f0; --link: #c4b5fd; --wash: rgba(139, 92, 246, .16); --ring: #a78bfa; --focus-ring: rgba(167, 139, 250, .36);
+  --bg: #0b0910; --side: #0b0910; --card: #1c1a22; --card-2: #2a2733; --card-line: rgba(196, 181, 253, .08); --hl: rgba(167, 139, 250, .26); }
+
+/* a slow aurora behind everything, and a thin light along the top edge */
+html.perf-day body::before { content: ""; position: fixed; inset: -20vmax; z-index: -1; pointer-events: none;
+  background: radial-gradient(38vmax 30vmax at 78% 8%, rgba(139, 92, 246, .13), transparent 70%), radial-gradient(34vmax 28vmax at 12% 92%, rgba(91, 33, 182, .10), transparent 70%), radial-gradient(26vmax 22vmax at 40% 40%, rgba(216, 204, 255, .10), transparent 70%);
+  animation: pd-drift 38s ease-in-out infinite alternate; }
+html.perf-day[data-theme="dark"] body::before { background: radial-gradient(38vmax 30vmax at 78% 8%, rgba(124, 58, 237, .22), transparent 70%), radial-gradient(34vmax 28vmax at 12% 92%, rgba(76, 29, 149, .26), transparent 70%), radial-gradient(26vmax 22vmax at 40% 40%, rgba(167, 139, 250, .07), transparent 70%); }
+@keyframes pd-drift { from { transform: translate3d(0, 0, 0) rotate(0deg); } to { transform: translate3d(-4vmax, 3vmax, 0) rotate(8deg); } }
+html.perf-day body::after { content: ""; position: fixed; left: 0; right: 0; top: 0; height: 2px; z-index: 60; pointer-events: none; background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 9s linear infinite; opacity: .85; }
+
+/* sidebar: the brand mark and the current page take the gradient */
+html.perf-day .mark { background: var(--perf-grad); background-size: 200% 100%; animation: perfflow 9s linear infinite; }
+html.perf-day .navbtn[aria-current] { box-shadow: var(--sh-1), 0 0 0 1px rgba(139, 92, 246, .22); }
+html.perf-day .navbtn[aria-current] .ic { color: #8b5cf6; }
+html.perf-day[data-theme="dark"] .navbtn[aria-current] .ic { color: #c4b5fd; }
+
+/* main buttons and progress take the amethyst */
+html.perf-day .btn:not(.ghost):not(.danger):not(.quiet) { background: var(--perf-solid); box-shadow: 0 8px 20px -10px var(--perf-glow), inset 0 1px 0 rgba(255, 255, 255, .22); }
+html.perf-day .btn:not(.ghost):not(.danger):not(.quiet):not(:disabled):hover { filter: brightness(1.08); }
+html.perf-day .bar i, html.perf-day .xpbar i { background: var(--perf-solid); }
+html.perf-day .card { border-color: var(--card-line); }
+
+/* the greeting gets a quiet gradient */
+html.perf-day .today-head h1 { background: linear-gradient(100deg, var(--ink) 0%, var(--ink) 40%, #7c3aed 70%, #a78bfa 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+html.perf-day[data-theme="dark"] .today-head h1 { background-image: linear-gradient(100deg, var(--ink) 0%, var(--ink) 40%, #c4b5fd 72%, #a78bfa 100%); }
+
+html.perf-day[data-motion=off] body::before, html.perf-day[data-motion=off] body::after, html.perf-day[data-motion=off] .mark { animation: none; }
+@media (prefers-reduced-motion: reduce) { html.perf-day body::before, html.perf-day body::after, html.perf-day .mark { animation: none; } }

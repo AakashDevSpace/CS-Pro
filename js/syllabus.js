@@ -39,12 +39,6 @@ window.SYLLABUS = {
     "seed": "todo"
    },
    {
-    "id": "esg-06",
-    "n": 6,
-    "title": "Building Better Boards",
-    "seed": "todo"
-   },
-   {
     "id": "esg-07",
     "n": 7,
     "title": "Concept of Governance in Professional Managed Company & Promoters Driven Company",

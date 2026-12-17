@@ -83,11 +83,11 @@
     let f = 0;
     return splitSent(text).map((s, si) => {
       const sid = `${k}s${si}`;
-      if (ctx.chosen.has(sid) && !ctx.gone.includes(sid)) return `<mark class="hl" data-h="${sid}" title="Click to remove this highlight">${escR(s)}</mark>`;
+      if (ctx.chosen.has(sid) && !ctx.gone.includes(sid)) return `<mark class="hl" data-h="${sid}">${escR(s)}</mark>`;
       let out = '', last = 0;
       s.replace(FACT, (m, at) => {
         const fid = `${k}f${f++}`;
-        out += escR(s.slice(last, at)) + (ctx.gone.includes(fid) ? escR(m) : `<mark class="hl f" data-h="${fid}" title="Click to remove this highlight">${escR(m)}</mark>`);
+        out += escR(s.slice(last, at)) + (ctx.gone.includes(fid) ? escR(m) : `<mark class="hl f" data-h="${fid}">${escR(m)}</mark>`);
         last = at + m.length; return m;
       });
       return out + escR(s.slice(last));
@@ -218,9 +218,9 @@
   // Today's card, in the quick-card style
   function todCard() {
     const t = topicOfDay();
-    if (!t) return `<div class="qcard card"><span class="qc-ic purple">${icon('learn')}</span><b>Topic of the day</b><span>Topics arrive as each chapter is written.</span></div>`;
+    if (!t) return `<div class="qcard card"><span class="qc-ic tod-ic">${icon('bulb')}</span><b>Topic of the day</b><span>Topics arrive as each chapter is written.</span></div>`;
     const m = chapterMeta(chOfTopic(t.id));
-    return `<button class="qcard card tod-q" data-act="peek" data-tid="${t.id}"><span class="qc-ic purple">${icon('learn')}</span><b>Topic of the day</b>
+    return `<button class="qcard card tod-q" data-act="peek" data-tid="${t.id}"><span class="qc-ic tod-ic">${icon('bulb')}</span><b>Topic of the day</b>
       <span class="tod-key">${esc(t.title)}</span><span class="muted small">${esc(m.course.short)} · Ch ${m.ch.n}${isRead(t.id) ? ' · read' : ''}</span><span class="qc-go">Read the topic ${icon('arrow')}</span></button>`;
   }
 
@@ -279,16 +279,17 @@
   function article(tid, inPeek) {
     const t = topic(tid), chId = chOfTopic(tid), m = chapterMeta(chId), ts = topicsOf(chId), i = ts.indexOf(t);
     const prev = ts[i - 1], next = ts[i + 1], read = isRead(tid);
-    const ctx = { tid, on: hlOn(), chosen: chooseSentences(t), gone: removed(tid) };
+    const ctx = { tid, on: hlOn(), chosen: chooseSentences(t), gone: [] };
     const nav = (x, dir) => inPeek ? `data-act="peek" data-tid="${x.id}"` : `data-go="learn" data-arg="t:${x.id}"`;
     const mins = Math.max(1, Math.round(wordsIn(t) / 200));
     return `<article class="topic panel">
       <div class="topic-meta">${backTo ? `<button class="link" data-go="${backTo.view}" data-arg="${esc(backTo.arg)}">${icon('back')}${/^(practice|review)$/.test(backTo.view) ? 'Back to the question' : 'Back'}</button>` : `<button class="link" data-go="learn" data-arg="ch:${chId}">${icon('back')}Ch ${m.ch.n} · ${esc(m.ch.title)}</button>`}
         <span>Topic ${i + 1} of ${ts.length} · ${mins} min read</span>
         <span class="tm-right"><button class="chip ${ctx.on ? 'on' : ''}" data-act="hl-toggle" title="Show or hide highlights">${icon('marker')}Highlights ${ctx.on ? 'on' : 'off'}</button>
-        ${ctx.on && ctx.gone.length ? `<button class="link small" data-act="hl-restore" data-tid="${tid}">Restore ${ctx.gone.length} removed</button>` : ''}${inPeek ? '' : timePill()}</span></div>
+        ${inPeek ? '' : timePill()}</span></div>
       <h1>${escR(t.title)}</h1>
-      <div class="keypoint"><span class="qc-label">Key point</span>${escR(t.key)}</div>
+      <div class="keypoint kp"><button class="kp-head" data-act="kp-tog" aria-expanded="false"><span class="qc-label">Key point</span><span class="kp-chev">${icon('next')}</span></button>
+        <div class="kp-body"><div class="kp-in">${escR(t.key)}</div></div></div>
       <div class="prose" data-tid="${tid}">${t.body.map((b, bi) => block(b, chId, `${i}.${bi}`, ctx)).join('')}</div>
       <div class="done-slot">${read ? doneBadge(tid) : ''}</div>
       <nav class="topic-nav">${prev ? `<button class="btn ghost" ${nav(prev)}>${icon('back')}<span>${escR(prev.title)}</span></button>` : '<span></span>'}
@@ -328,13 +329,8 @@
     const w = App.where();
     if (w.view !== 'learn') backTo = { view: w.view, arg: w.arg || '' };
     else if (!/^t:/.test(w.arg || '')) backTo = null;
-    const go = () => { App.go('learn', 't:' + tid); window.scrollTo(0, 0); };
-    if (!document.startViewTransition || calm() || !el) { go(); const a = $('#main .topic'); a && a.classList.add('opening'); return; }
-    el.style.viewTransitionName = 'topic-panel';
-    document.documentElement.classList.add('vt-topic');
-    const v = document.startViewTransition(() => { el.style.viewTransitionName = ''; go(); const a = $('#main .topic'); if (a) a.style.viewTransitionName = 'topic-panel'; });
-    v.ready.catch(() => {});
-    v.finished.finally(() => { document.documentElement.classList.remove('vt-topic'); const a = $('#main .topic'); if (a) a.style.viewTransitionName = ''; });
+    App.go('learn', 't:' + tid); window.scrollTo(0, 0);
+    const a = $('#main .topic'); if (a && !calm()) a.classList.add('opening');
   }
   const closePeek = () => {};      // kept for callers from the old centre peek
   const redraw = () => { const y = scrollY; App.render(); scrollTo(0, y); };
@@ -351,19 +347,41 @@
       <b>Completed</b>${done ? '<span class="muted">· saved</span>' : '<span class="muted">keep going</span>'}`;
     bubble.classList.toggle('done', !!done);
   }
-  function resetPull() { bubble.classList.remove('show'); }
+  /* Firm and elastic: the ring fills slowly (an eased curve), the last part only fills while you hold at the very end,
+     and letting go early springs the page back to the end of the topic. */
+  let hold = null, settle = null, springing = false;
+  const stopHold = () => { if (hold) { clearInterval(hold); hold = null; } };
+  function resetPull() { bubble.classList.remove('show'); stopHold(); clearTimeout(settle); }
   function onScroll() {
     const sp = pullSpace();
-    if (!sp) { bubble.classList.remove('show'); return; }
+    if (!sp) { bubble.classList.remove('show'); stopHold(); return; }
     const top = sp.getBoundingClientRect().top, h = sp.offsetHeight;
     const p = Math.max(0, Math.min(1, (innerHeight - top) / h));        // how far into the empty space
-    sp.style.setProperty('--pull', p);
-    if (p < .08) { bubble.classList.remove('show'); return; }
-    // resistance: the first half of the ring fills over 30% of the space, the second half needs the remaining 70%
-    const q = (p - .08) / .92, ring = q <= .3 ? q / .3 * .5 : .5 + Math.pow((q - .3) / .7, 1.6) * .5;
+    sp.style.setProperty('--pull', p.toFixed(3));
+    clearTimeout(settle);
+    if (p < .1) { bubble.classList.remove('show'); stopHold(); return; }
+    const ring = Math.pow((p - .1) / .9, 1.7) * .78;                    // scrolling alone reaches 78%
     const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
-    if (atEnd && p >= .97) { complete(sp.dataset.tid); return; }
-    drawBubble(ring, false); bubble.classList.add('show');
+    if (atEnd) { startHold(sp, ring); return; }
+    stopHold(); drawBubble(ring, false); bubble.classList.add('show');
+    if (!springing) settle = setTimeout(() => springBack(sp), 260);    // let go before the end: spring back
+  }
+  function startHold(sp, from) {
+    if (hold) return;
+    const t0 = performance.now(), dur = 700;
+    hold = setInterval(() => {
+      const k = Math.min(1, (performance.now() - t0) / dur), e = 1 - Math.pow(1 - k, 2);
+      drawBubble(from + (1 - from) * e, false); bubble.classList.add('show');
+      if (k >= 1) { stopHold(); complete(sp.dataset.tid); }
+    }, 16);
+  }
+  function springBack(sp) {
+    if (!sp.isConnected || sp.classList.contains('gone')) return;
+    const top = sp.getBoundingClientRect().top, over = innerHeight - top;
+    if (over <= 8) return;
+    springing = true;
+    scrollTo({ top: scrollY - over, behavior: calm() ? 'auto' : 'smooth' });
+    setTimeout(() => { springing = false; }, 600);
   }
   function complete(tid) {
     if (isRead(tid)) return;
@@ -372,7 +390,7 @@
     navigator.vibrate && navigator.vibrate(12);
     const root = $('#main'), slot = root.querySelector('.done-slot'), sp = root.querySelector('.pull-space:not(.gone)');
     if (slot) slot.innerHTML = doneBadge(tid);
-    if (sp) { sp.style.height = sp.offsetHeight + 'px'; sp.offsetHeight; sp.classList.add('gone'); sp.style.height = ''; setTimeout(() => sp.remove(), 520); }
+    if (sp) { sp.style.height = sp.offsetHeight + 'px'; sp.offsetHeight; sp.classList.add('gone'); sp.style.height = ''; sp.style.marginTop = '0px'; setTimeout(() => sp.remove(), 520); }
     setTimeout(() => bubble.classList.remove('show'), 1800);
   }
   addEventListener('scroll', onScroll, { passive: true });
@@ -381,6 +399,9 @@
   /* called after every render */
   App.afterRender = function () {
     resetPull();
+    // a short topic: start the pull space below the fold, so completing always takes a deliberate scroll
+    const sp = $('#main .pull-space');
+    if (sp) { sp.style.marginTop = ''; const top = sp.getBoundingClientRect().top + scrollY; if (top < innerHeight) sp.style.marginTop = Math.ceil(innerHeight - top + 16) + 'px'; }
     const w = App.where();
     if (!(w.view === 'learn' && /^t:/.test(w.arg || ''))) backTo = null;
     if (w.view === 'learn' && /^cases:[^:]+:/.test(w.arg || '')) {
@@ -393,17 +414,6 @@
   App.ACT.peek = a => openTopic(a.dataset.tid, a.closest('.trow, .tod, .sol, .card') || a);
   App.ACT['hl-toggle'] = () => { prefs().hl = !hlOn(); Store.save(); redraw(); };
   App.ACT['hl-restore'] = a => { if (S.hl) delete S.hl[a.dataset.tid]; Store.save(); redraw(); };
-  document.addEventListener('click', e => {                     // tap a highlight to remove it
-    const mk = e.target.closest('mark.hl'); if (!mk) return;
-    const tid = mk.closest('.prose').dataset.tid, h = S.hl || (S.hl = {});
-    (h[tid] || (h[tid] = [])).includes(mk.dataset.h) || h[tid].push(mk.dataset.h);
-    Store.save();
-    const tr = mk.closest('.topic').querySelector('.tm-right'), n = h[tid].length;
-    mk.replaceWith(document.createTextNode(mk.textContent));   // in place, so a draft being written is kept
-    const link = tr.querySelector('[data-act="hl-restore"]');
-    if (link) link.textContent = `Restore ${n} removed`;
-    else tr.querySelector('.chip').insertAdjacentHTML('afterend', `<button class="link small" data-act="hl-restore" data-tid="${tid}">Restore ${n} removed</button>`);
-  });
 
   /* ---------- draft practice: unmask, click a grey part and write in place, compare with the model ---------- */
   const draftEl = a => a.closest('.draft');
@@ -441,6 +451,7 @@
 
   App.ACT.unread = a => { delete S.topics[a.dataset.tid]; Store.save(); redraw(); };
   App.ACT.tod = a => { prefs().tod = a.dataset.k; Store.save(); App.render(); };
+  App.ACT['kp-tog'] = a => { const k = a.closest('.kp'), open = !k.classList.contains('open'); k.classList.toggle('open', open); a.setAttribute('aria-expanded', open); };
   App.ACT['t-key'] = a => { const li = a.closest('li'), open = !li.classList.contains('open'); li.classList.toggle('open', open); a.setAttribute('aria-expanded', open); };
   document.addEventListener('change', e => {
     if (e.target.dataset.actChange === 'todCourse') { prefs().todCourse = e.target.value; Store.save(); App.render(); }

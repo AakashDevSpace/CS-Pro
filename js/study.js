@@ -336,13 +336,20 @@
   function performance() {
     const t = today(), month = cal.anchor.slice(0, 7), [yr, mo] = month.split('-').map(Number), c = conf(), pm = c.pfMode === 'month' ? 'month' : 'week';
     const all = [...Array(new Date(yr, mo, 0).getDate())].map((_, i) => Store.dstr(new Date(yr, mo - 1, i + 1)));
-    const suns = all.filter(d => weekday(d) === 0 && d <= t);
+    const suns = all.filter(d => weekday(d) === 0);
+    // every week of the month: the weeks still to come show as quiet rows, so the table reads as the whole month
+    const daysCell = days => `<span class="pf-days">${days.map(d => { const m = R.minutesOn(d), g = dayGoal(d), f = d > t;
+      return `<i class="${weekday(d) === 0 ? 'sun' : ''} ${f ? 'f' : ''} ${d === t ? 'now' : ''} ${m >= g ? 'ok' : ''}" title="${fmtD(d, { weekday: 'short', day: 'numeric', month: 'short' })}${f ? '' : ' · ' + hm(m)}"><b style="height:${f ? 0 : Math.min(100, m / g * 100)}%"></b></i>`; }).join('')}</span>`;
     const rows = suns.map((s, i) => {
       const days = [...Array(7)].map((_, k) => D(s, k)), mins = days.reduce((a, d) => a + R.minutesOn(d), 0), h = mins / 60;
       const goal = days.reduce((a, d) => a + dayGoal(d), 0), score = mins / goal;
-      const eff = R.weekEffectiveness(s), e = eff == null || isNaN(eff) ? 0 : eff, aw = award(h), cur = t <= D(s, 6);
+      const eff = R.weekEffectiveness(s), e = eff == null || isNaN(eff) ? 0 : eff, aw = award(h), cur = s <= t && t <= D(s, 6);
+      if (s > t) return `<tr class="up"><td class="pf-wk">${icon('star')}Week ${i + 1}</td>
+        <td class="pf-tl">${fmtD(s, { day: 'numeric', month: 'short' })} → ${fmtD(D(s, 6), { day: 'numeric', month: 'short' })}</td>
+        <td>${daysCell(days)}</td><td class="num"><span class="muted">${goal / 60} h goal</span></td><td colspan="3"><span class="pf-up">Starts ${fmtD(s, { weekday: 'long' })}, ${fmtD(s, { day: 'numeric', month: 'short' })}</span></td></tr>`;
       return `<tr class="${cur ? 'cur' : ''}"><td class="pf-wk">${icon('star')}Week ${i + 1}</td>
         <td class="pf-tl">${fmtD(s, { day: 'numeric', month: 'short' })} → ${fmtD(D(s, 6), { day: 'numeric', month: 'short' })}</td>
+        <td>${daysCell(days)}</td>
         <td class="num" title="${hm(mins)}">${Math.round(mins)}<small> min</small></td>
         <td><span class="pf-bar eff"><span><i style="width:${Math.min(100, e * 100)}%"></i></span>${pct(e)}</span></td>
         <td title="${h.toFixed(1)} h of ${goal / 60} h"><span class="pf-bar score ${score >= 1 ? 'ok' : ''}"><span><i style="width:${Math.min(100, score * 100)}%"></i></span>${pct(score)}</span></td>
@@ -363,7 +370,7 @@
             <div class="pf-sum-m"><span class="pf-mbar"><i style="width:${Math.min(100, sScore * 100)}%" class="${sScore >= 1 ? 'ok' : ''}"></i></span>
               <div class="pf-facts"><span><b>${hm(sMins)}</b> studied</span><span><b>${Math.round(sGoal / 60)} h</b> ${pm === 'week' ? 'week' : 'month'} target</span><span><b>${sMins >= sGoal ? 'Met' : hm(sGoal - sMins)}</b> ${sMins >= sGoal ? 'target' : 'to go'}</span>${pm === 'week' ? `<span><b>${sEff == null || isNaN(sEff) ? '–' : pct(sEff)}</b> effectiveness</span>` : ''}${pm === 'week' && sAw ? `<span class="pf-award ${sAw[1]}"><i></i><b>${sAw[2]}</b></span>` : ''}</div></div>
             <div class="seg sm" data-seg="st-pf"><button class="${pm === 'week' ? 'on' : ''}" data-act="st-pf" data-v="week">Week</button><button class="${pm === 'month' ? 'on' : ''}" data-act="st-pf" data-v="month">Month</button></div></div>
-          ${rows ? `<div class="ss-wrap"><table class="ss pf"><thead><tr><th>Week No.</th><th>Timeline</th><th class="num">Week total</th><th>Effectiveness</th><th>Weekly score</th><th>Weekly award</th></tr></thead><tbody>${rows}</tbody></table></div>`
+          ${rows ? `<div class="ss-wrap"><table class="ss pf"><thead><tr><th>Week No.</th><th>Timeline</th><th>Sun – Sat</th><th class="num">Week total</th><th>Effectiveness</th><th>Weekly score</th><th>Weekly award</th></tr></thead><tbody>${rows}</tbody></table></div>`
           : `<div class="st-empty">${icon('star')}<b>No weeks yet this month</b><span>Each week appears here from its Sunday.</span></div>`}</div></div>`);
   }
 

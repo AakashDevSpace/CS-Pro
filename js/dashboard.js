@@ -15,7 +15,7 @@
     return best;
   }
   const bubCls = ds => ds > today() ? 'future' : ds < S.startedOn ? 'before' : ['', 'half', 'filled'][R.bubbles(ds)];
-  const dayBub = (ds, label) => `<span class="bub ${bubCls(ds)} ${ds === today() ? 'is-today' : ''}" title="${label || ''}"></span>`;
+  const dayBub = (ds, label) => `<span class="bub ${bubCls(ds)} ${ds === today() ? 'is-today' : ''} ${R.markedPerformance(ds) ? 'perf' : ''}" title="${label || ''}${R.markedPerformance(ds) ? ' · Performance Day' : ''}"></span>`;
 
   /* ---- stats strip ---- */
   function strip() {
@@ -41,8 +41,8 @@
     const full = days.filter(d => d < t && R.bubbles(d) === 2).length, half = days.filter(d => d < t && R.bubbles(d) === 1).length;
     return `<section class="card db-month">
       <div class="sheet-h"><h2>Daily target, ${name}</h2><span class="muted small">${full} full · ${half} half</span></div>
-      <div class="db-days">${days.map(ds => `<span class="db-day ${ds === t ? 'today' : ''} ${weekday(ds) === 0 ? 'sun' : ''}">${dayBub(ds, dmy(ds))}<small>${+ds.slice(8)}</small></span>`).join('')}</div>
-      <div class="db-legend"><span><span class="bub filled"></span>Full day</span><span><span class="bub half"></span>Half day</span><span><span class="bub"></span>Blank day</span><span class="db-sun"><i></i>Sunday, Performance Day</span></div>
+      <div class="db-days">${days.map(ds => `<span class="db-day ${ds === t ? 'today' : ''} ${R.markedPerformance(ds) ? 'perf' : ''}">${dayBub(ds, dmy(ds))}<small>${+ds.slice(8)}</small></span>`).join('')}</div>
+      <div class="db-legend"><span><span class="bub filled"></span>Full day</span><span><span class="bub half"></span>Half day</span><span><span class="bub"></span>Blank day</span></div>
     </section>`;
   }
 
