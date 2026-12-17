@@ -955,6 +955,7 @@ html.side-off[data-view=study] .main { padding-left: 84px; }
 .qc-acts { margin-top: auto; padding-top: 14px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; position: relative; }
 .qc-acts .qc-go { margin: 0; padding: 0; }
 .qcard.primary .qc-go { color: var(--feature-ink); }
+.qc-big { display: none; }
 .qc-later { font-size: 14px; color: var(--feature-muted); transition: color .16s var(--ease); }
 .qc-later:hover, .qcard.primary .qc-go:hover { color: var(--ring); }
 .tod-q .tod-key { color: var(--muted); font-size: 15px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

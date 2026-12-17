@@ -117,7 +117,7 @@
     document.documentElement.dataset.view = view;
     document.documentElement.classList.toggle('side-off', S.settings.side === 'off');
     // Performance Day theme (experimental, Akash 17 Dec 2026): css/perf-theme.css, off switch in Settings → Study day
-    document.documentElement.classList.toggle('perf-day', S.settings.perfTheme !== 'off' && R.markedPerformance(today()));
+    document.documentElement.classList.toggle('perf-day', S.settings.perfTheme !== 'off' && S.settings.accent !== 'orange' && R.markedPerformance(today()));   // the Orange accent wins over it
     afterRender();
   }
   function afterRender() {
@@ -178,6 +178,7 @@
     document.querySelectorAll('[data-live="mins"]').forEach(e => e.textContent = hm(R.minutesOn(t)));
     const left = R.timerTarget(t) - R.minutesOn(t);
     document.querySelectorAll('[data-live="left"]').forEach(e => e.textContent = left > 0 ? hm(left) : 'Target met');
+    document.querySelectorAll('[data-live="left-clock"]').forEach(e => e.textContent = left > 0 ? clock(left * 60000) : 'Target met');
     const ring = $('#ring-fg'); if (ring) ring.style.strokeDashoffset = ringOffset();
     (App.onTick || []).forEach(f => f());
   };
@@ -252,6 +253,7 @@
         <b>${esc(run ? chTitle(run.chapterId) : nextCh ? `Ch ${nextCh.ch.n} · ${nextCh.ch.title}` : 'Every chapter is done')}</b>
         <span class="muted">${run ? `<b class="qc-clock" data-live="elapsed">${clock(Timer.elapsed())}</b> this session · started ${tm(run.start)}`
           : `${nextCh ? esc(nextCh.course.short) + ' · ' + (R.kindFor(next) === 'revision' ? 'Revision' : 'Study') + ' · ' : ''}<span data-live="left">${mins >= target ? 'Target met' : hm(target - mins)}</span>${mins >= target ? '' : ' to go'}`}</span>
+        <b class="qc-big" data-live="left-clock" aria-hidden="true">${mins >= target ? 'Target met' : clock((target - mins) * 60000)}</b>
         <span class="qc-acts">${run
           ? `<button class="qc-go" data-act="stop">Stop session ${icon('arrow')}</button>`
           : `<button class="qc-go" data-act="start" data-ch="${next || ''}">Start now ${icon('arrow')}</button><button class="qc-later" data-act="start" data-ch="">Pick chapter later</button>`}</span>
@@ -405,7 +407,8 @@
   }
 
   /* ================= SETTINGS ================= */
-  const seg = (k, cur, opts, sw) => `<div class="seg" data-seg="${k}">${opts.map(([v, l]) => `<button class="${String(cur) === String(v) ? 'on' : ''}" data-act="set" data-k="${k}" data-v="${v}">${sw ? `<i class="sw sw-${v}"></i>` : ''}${l}</button>`).join('')}</div>`;
+  const BOOL = ['on', 'off', 'true', 'false'];
+  const seg = (k, cur, opts, sw) => `<div class="seg${opts.length === 2 && opts.every(([v]) => BOOL.includes(String(v))) ? ' seg-bool' + (['on', 'true'].includes(String(cur)) ? ' is-on' : '') : ''}" data-seg="${k}">${opts.map(([v, l]) => `<button class="${String(cur) === String(v) ? 'on' : ''}" data-act="set" data-k="${k}" data-v="${v}">${sw ? `<i class="sw sw-${v}"></i>` : ''}${l}</button>`).join('')}</div>`;
   const row = (title, desc, ctl) => `<div class="setrow"><div><b>${title}</b>${desc ? `<span>${desc}</span>` : ''}</div>${ctl}</div>`;
   VIEWS.settings = function () {
     const s = S.settings, sk = s.sky, lp = s.learn || {};

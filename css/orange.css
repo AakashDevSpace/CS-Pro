@@ -3,7 +3,7 @@
    Glassmorphism: pools of orange light behind everything, cards and the floating sidebar are frosted glass over it
    (backdrop blur, bright rim, inner highlight); white pill selections; one orange as a gradient on the main buttons,
    bubbles and bars; a light display greeting; the quick timer is a sunset with the sun sinking into its corner;
-   Today's sessions is the dark "ink" card. Performance Days keep their violet (perf-theme.css loads after and wins). */
+   Today's sessions is the dark "ink" card. Deep integration: the Orange accent overrides every other accent, the Performance Day page skin included (App.render skips html.perf-day; the Performance Day tag and calendar marks stay violet as markers). */
 
 /* ================= tokens: Light (and Sepia) ================= */
 html.orange-theme[data-theme] {
@@ -124,21 +124,21 @@ html.orange-theme .card.recent::after { content: ""; position: absolute; z-index
 html.orange-theme .card.recent .btn { background: var(--o-grad); color: #fff; box-shadow: 0 10px 22px -12px var(--o-glow), inset 0 1px 0 rgba(255, 255, 255, .3); }
 
 /* ================= timers: a sunset, the sun sinking into the corner ================= */
-html.orange-theme .qcard.card.primary:not(.perf), html.orange-theme .st-card.st-timer:not(.perf) {
+html.orange-theme .qcard.card.primary, html.orange-theme .st-card.st-timer {
   --hz3: #a63f0b; --hz4: #ff7a2a; --hz5: #ffe1bf;
   --hz-ink: #fff8f1; --hz-muted: rgba(255, 236, 218, .74); --hz-faint: rgba(255, 236, 218, .52); --hz-hi: #ffb27a; --hz-btn-ink: #9a3a0a;
   background: radial-gradient(70% 70% at 82% 112%, #ff8a2a 0%, #ff5e1a 24%, rgba(255, 94, 26, .32) 48%, transparent 72%), linear-gradient(180deg, #1d1714 0%, #2a1c14 58%, #3e2416 100%);
   animation: none; box-shadow: 0 2px 6px rgba(60, 20, 0, .14), 0 26px 52px -24px rgba(255, 106, 26, .6);
 }
-html.orange-theme .qcard.card.primary:not(.perf)::before, html.orange-theme .st-card.st-timer:not(.perf)::before {
+html.orange-theme .qcard.card.primary::before, html.orange-theme .st-card.st-timer::before {
   left: auto; top: auto; right: -46px; bottom: -112px; width: 230px; height: 230px; border-radius: 50%;
   background: radial-gradient(circle at 50% 38%, #ffe0b0, #ff9a44 42%, #ff5e1a 74%); filter: blur(1.5px);
   transform-origin: 50% 50%; animation: o-sun 9s ease-in-out infinite;
 }
 @keyframes o-sun { 0%, 100% { opacity: .9; transform: translateY(0) scale(1); } 50% { opacity: 1; transform: translateY(-6px) scale(1.04); } }
 /* Study's timer is tall: the sun sets behind the button, the day strip below stays in the dusk */
-html.orange-theme .st-card.st-timer:not(.perf) { background: radial-gradient(80% 34% at 85% 80%, #ff8a2a 0%, #ff5e1a 22%, rgba(255, 94, 26, .3) 50%, transparent 74%), linear-gradient(180deg, #1d1714 0%, #2a1c14 40%, #3e2416 66%, #24170f 100%); }
-html.orange-theme .st-card.st-timer:not(.perf)::before { bottom: 11%; right: -80px; width: 200px; height: 200px; }
+html.orange-theme .st-card.st-timer { background: radial-gradient(80% 34% at 85% 80%, #ff8a2a 0%, #ff5e1a 22%, rgba(255, 94, 26, .3) 50%, transparent 74%), linear-gradient(180deg, #1d1714 0%, #2a1c14 40%, #3e2416 66%, #24170f 100%); }
+html.orange-theme .st-card.st-timer::before { bottom: 11%; right: -80px; width: 200px; height: 200px; }
 
 /* ================= motion and transparency ================= */
 @media (prefers-reduced-motion: reduce) { html.orange-theme body::before, html.orange-theme :is(.qcard, .st-card)::before { animation: none; } }
@@ -146,3 +146,50 @@ html.orange-theme[data-motion="off"] body::before, html.orange-theme[data-motion
 @media (prefers-reduced-transparency: reduce) {
   html.orange-theme :is(.card, .st-card, .topic.panel, .adv, .rvc, .side):not(.primary):not(.st-timer):not(.recent) { background: var(--card); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
+
+/* ================= deep integration: the preview's side panel, quick timer, icons, cards, switches ================= */
+/* side panel */
+html.orange-theme .side { padding: 20px 14px 14px; }
+html.orange-theme .brand { padding: 2px 8px 18px; }
+html.orange-theme .brand b { font-size: 16.5px; font-weight: 600; letter-spacing: -.02em; }
+html.orange-theme .mark { width: 32px; height: 32px; border-radius: 10px; animation: none; }
+html.orange-theme .jump { min-height: 40px; padding: 0 10px 0 14px; margin-bottom: 16px; background: var(--fill); }
+html.orange-theme .navlist { gap: 4px; }
+html.orange-theme .navbtn { min-height: 42px; padding: 0 14px; gap: 12px; font-size: 15.5px; }
+html.orange-theme .navbtn .ic { width: 19px; height: 19px; }
+html.orange-theme .nav-foot { border-top: 0; margin: 14px 0 0; padding: 14px; border-radius: 18px; background: var(--fill); gap: 8px; }
+html.orange-theme .nav-foot .xpbar { height: 5px; }
+@media (min-width: 761px) { html.orange-theme .side { padding-bottom: 14px; } }
+
+/* cards: rounder, like the preview */
+html.orange-theme :is(.card, .st-card):not(.qcard) { border-radius: 24px; }
+html.orange-theme .qcard { border-radius: 24px; }
+html.orange-theme .qcard:not(.primary) > b { font-weight: 500; }
+
+/* stat icons */
+html.orange-theme .stat-ic { width: 42px; height: 42px; border-radius: 13px; }
+html.orange-theme .stat > b { font-weight: 500; }
+
+/* quick timer: play chip, the time left as a big clock, a white Start capsule, "Pick chapter later" on the right */
+html.orange-theme .qcard.card.primary { padding: 24px; gap: 6px; }
+html.orange-theme .qcard.card.primary .qc-ic { width: 40px; height: 40px; border-radius: 12px; margin-bottom: 8px; background: rgba(255, 255, 255, .1); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .18); }
+html.orange-theme .qcard.card.primary .qc-big { display: block; margin-top: 14px; font: 300 40px/1.05 var(--font); letter-spacing: -.03em; color: var(--hz-ink); font-variant-numeric: tabular-nums; position: relative; }
+html.orange-theme .qcard.card.primary .qc-acts { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 16px; }
+html.orange-theme .qcard.card.primary .qc-go { padding: 10px 20px; border-radius: var(--r-btn); background: #fff; color: #1f1a16; font-weight: 500; text-shadow: none; box-shadow: 0 10px 24px -12px rgba(0, 0, 0, .55); }
+html.orange-theme .qcard.card.primary .qc-go .ic, html.orange-theme .qcard.card.primary .qc-go:hover { color: #1f1a16; }
+html.orange-theme .qcard.card.primary .qc-go:active { transform: scale(.97); }
+html.orange-theme .qcard.card.primary .qc-later { color: var(--hz-muted); }
+
+/* segmented toggles: a capsule track with a white pill */
+html.orange-theme .seg { background: var(--fill); }
+html.orange-theme .seg button { font-weight: 500; }
+
+/* On/Off settings become switches (the two buttons stay; the one not chosen covers the track, so a tap flips it) */
+html.orange-theme .seg.seg-bool { position: relative; display: block; width: 52px; height: 31px; padding: 0; flex: none; border-radius: var(--r-btn); background: var(--fill-2); transition: background .25s var(--ease); }
+html.orange-theme .seg.seg-bool.is-on { background: var(--o-grad); box-shadow: 0 6px 14px -8px var(--o-glow); }
+html.orange-theme .seg.seg-bool > .seg-ind { display: none; }
+html.orange-theme .seg.seg-bool > button { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; padding: 0; opacity: 0; font-size: 0; border-radius: inherit; }
+html.orange-theme .seg.seg-bool > button.on { pointer-events: none; }
+html.orange-theme .seg.seg-bool::after { content: ""; position: absolute; top: 3px; left: 3px; width: 25px; height: 25px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .22); pointer-events: none; }
+html.orange-theme .seg.seg-bool.is-on::after { transform: translateX(21px); }
+html.orange-theme .seg.seg-bool:has(button:focus-visible) { box-shadow: 0 0 0 4px var(--focus-ring); }
