@@ -33,7 +33,7 @@
   /* ---------- one paragraph, one section ---------- */
   const lead = t => esc(t).replace(/^(Provided( further| also)?( that)?|Explanation( [IVX]+)?\.?\s*\S{0,2}|Illustration[s]?\.?\S{0,2})/, '<i>$1</i>');
   const para = ([lv, lab, t]) => {
-    if (/^\[(Chapter [^ ]+ )?([Oo]mitted|Rep\.|Repealed)\b/.test(t)) return `<p class="sx-p sx-om">${esc(t)}</p>`;
+    if (/^\[(Chapter [^ ]+ )?([Oo]mitted|Rep\.|Repealed)\b/.test(t)) return `<p class="sx-p l0 sx-om"><span>${esc(t)}</span></p>`;
     return `<p class="sx-p l${Math.min(lv, 4)}${lab ? ' lab' : ''}">${lab ? `<b class="sx-lab">${esc(lab)}</b>` : ''}<span>${lead(t)}</span></p>`;
   };
   const body = ps => ps.map(para).join('');
@@ -91,7 +91,7 @@
     if (!ps || !ps.length) return null;
     const label = 'Section ' + n + m[2].replace(/\s+/g, ' ').trim().replace(/^(?=\S)/, '');
     return `<div class="bx section sx-exact"><div class="sec-h"><span class="bx-l">${esc(actMeta(id).name)}</span><h5>${esc(label)} <span class="sec-dash">—</span> ${esc(s.t)}</h5></div>
-      <div class="sx-body">${body(ps)}</div><p class="sx-src">Official text, as amended · ${esc(actMeta(id).src.replace(/ \(.*/, ''))}</p></div>`;
+      <div class="sx-body">${body(ps)}</div></div>`;
   }
 
   /* ---------- the Section List ---------- */
@@ -121,7 +121,7 @@
       : `<button class="link back" data-go="learn" data-arg="ch:${arg}">${icon('back')}Ch ${m.ch.n} · ${esc(m.ch.title)}</button>`;
     const acts = [...new Set(list.map(e => e.act))];
     const head = `<header class="page-head learn-head"><div>${back}<h1>Section List</h1>
-      <p class="sub">${list.length} section${list.length === 1 ? '' : 's'} ${course ? `cited across ${esc(course.short)}` : 'cited in this chapter'}, word for word from ${acts.length > 2 ? acts.length + ' Acts' : acts.map(a => 'the ' + esc(actMeta(a).name)).join(' and ')}, as amended.</p></div></header>`;
+      <p class="sub">${list.length} Section${list.length === 1 ? '' : 's'} ${course ? `across ${esc(course.short)}` : 'in this chapter'}</p></div></header>`;
     if (!list.length) return head + `<section class="card empty"><b>No sections here yet</b><p class="muted">Sections show here once the Act they belong to is added.</p></section>`;
     if (!ready) return head + `<section class="card empty"><b>Opening the Acts…</b></section>`;
     const open = !course;

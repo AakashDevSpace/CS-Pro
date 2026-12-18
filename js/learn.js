@@ -1,5 +1,5 @@
 /* learn.js — Learn: subjects → chapters → skeleton topics → topic (reading panel that grows out of the tapped row) with boxes and highlights,
-   a Cases collection per chapter, pull past the end to complete a topic, Learn time (extras), Topic of the day,
+   a Case Study collection per chapter, a finish line at the end of a topic, Learn time (extras), Topic of the day,
    and the Ctrl K jump palette. Content comes from content/learn/<course>.js (shape in content/learn/index.js). */
 (function () {
   const { $, esc, icon, hm, modal, chTitle } = App.h;
@@ -9,6 +9,25 @@
 
   /* ---------- content lookup ---------- */
   const courseOf = chId => chId.split('-')[0];
+  /* Topic titles in Title Case (Akash, 19 Dec 2026): small words stay lower case except first, last and after a colon or dash;
+     section references, numbers, acronyms and mixed-case words are left as written. */
+  const SMALL = /^(a|an|the|and|but|or|nor|for|so|yet|as|at|by|in|of|off|on|per|to|up|via|vs|v|with|from|into|onto|over|than|upon|under|within|without|between|among|about|after|before|during|through|against)$/;
+  const capWord = w => w.replace(/[A-Za-z\u00C0-\u024F]/, ch => ch.toUpperCase());
+  function titleCase(str) {
+    const toks = String(str).split(/(\s+)/), words = toks.filter(x => x && !/^\s+$/.test(x));
+    let first = true, wi = 0;
+    return toks.map(tok => {
+      if (!tok || /^\s+$/.test(tok)) return tok;
+      wi++;
+      const last = wi === words.length, start = first; first = /[:—–]$/.test(tok) || /^[—–-]$/.test(tok);
+      if (/\d/.test(tok) || /\.[A-Za-z]/.test(tok) || /[A-Z]/.test(tok.replace(/^[^A-Za-z]*[A-Za-z]/, ''))) return tok;
+      const bare = tok.toLowerCase().replace(/^[^a-z]+|[^a-z]+$/g, '');
+      if (!start && !last && SMALL.test(bare)) return tok.toLowerCase();
+      return tok.split('-').map(capWord).join('-');
+    }).join('');
+  }
+  for (const c in (window.LEARN || {})) for (const ch in LEARN[c]) (LEARN[c][ch] || []).forEach(t => { if (t && t.title) t.title = titleCase(t.title); });
+
   const topicsOf = chId => ((window.LEARN || {})[courseOf(chId)] || {})[chId] || [];
   const casesOf = chId => topicsOf(chId).cases || {};
   const chOfTopic = tid => tid.replace(/-t\d+$/, '');
@@ -256,7 +275,7 @@
     if (!c) return homeView();
     const nSecs = window.Sections ? Sections.countCourse(id) : 0;
     return `<header class="page-head"><button class="link back" data-go="learn">${icon('back')}Learn</button><h1>${esc(c.name)}</h1>
-      ${nSecs ? `<button class="btn small ghost secs-all" data-go="learn" data-arg="secs:${id}">§ Section List · ${nSecs} sections</button>` : ''}</header>
+      ${nSecs ? `<button class="btn small ghost secs-all" data-go="learn" data-arg="secs:${id}">${icon('statute')}Section List · ${nSecs} Sections</button>` : ''}</header>
       <section class="card"><ul class="chapters">${c.chapters.map(ch => {
         const n = topicsOf(ch.id).length, r = readIn(ch.id);
         return `<li class="${n && r === n ? 'done' : ''}"><span class="ch-n">${ch.n}</span><div class="ch-t"><b>${esc(ch.title)}</b>
@@ -265,6 +284,11 @@
       }).join('')}</ul></section>`;
   }
 
+  const caseCount = cs => {
+    const ids = Object.keys(cs), st = ids.filter(k => /^cs/.test(k)).length, cl = ids.length - st;
+    const n = (k, one, many) => `${k} ${k === 1 ? one : many}`;
+    return [st && n(st, 'Case Study', 'Case Studies'), cl && n(cl, 'Case Law', 'Case Laws')].filter(Boolean).join(' and ');
+  };
   function chapterView(chId) {
     const m = chapterMeta(chId), ts = topicsOf(chId), cs = casesOf(chId), r = readIn(chId);
     if (!ts.length) return `<header class="page-head"><button class="link back" data-go="learn" data-arg="${m.course.id}">${icon('back')}${esc(m.course.short)}</button><h1>Ch ${m.ch.n} · ${esc(m.ch.title)}</h1></header>
@@ -277,12 +301,12 @@
           <span class="t-n">${i + 1}</span><span class="t-body"><b>${escR(t.title)}</b><span class="t-kw"><span class="t-key">${escR(t.key)}</span></span></span>
           <span class="t-check">${isRead(t.id) ? icon('check') : ''}</span></button>
           <button class="t-tog" data-act="t-key" aria-expanded="false" aria-label="Show the key point of ${esc(t.title)}" title="Key point">${icon('next')}</button></li>`).join('')}
-        ${nCases ? `<li><button class="trow cases-row" data-go="learn" data-arg="cases:${chId}"><span class="t-n">${icon('scales')}</span><span class="t-body"><b>Cases</b>
-          <span class="t-key">Every case study and case law of this chapter in full.</span></span><span></span></button></li>` : ''}
-        ${nRefs ? `<li><button class="trow refs-row" data-go="learn" data-arg="refs:${chId}"><span class="t-n">¶</span><span class="t-body"><b>Regulations, forms and notifications</b>
+        ${nCases ? `<li><button class="trow cases-row" data-go="learn" data-arg="cases:${chId}"><span class="t-n">${icon('scales')}</span><span class="t-body"><b>Case Study</b>
+          <span class="t-key">${caseCount(cs)} in this chapter</span></span><span></span></button></li>` : ''}
+        ${nRefs ? `<li><button class="trow refs-row" data-go="learn" data-arg="refs:${chId}"><span class="t-n">${icon('doc')}</span><span class="t-body"><b>Regulations, forms and notifications</b>
           <span class="t-key">${nRefs} from this chapter, gathered from its topics.</span></span><span></span></button></li>` : ''}
-        ${nSecs ? `<li><button class="trow secs-row" data-go="learn" data-arg="secs:${chId}"><span class="t-n">§</span><span class="t-body"><b>Section List</b>
-          <span class="t-key">${nSecs} section${nSecs === 1 ? '' : 's'} this chapter cites, word for word from the Act.</span></span><span></span></button></li>` : ''}</ul>`;
+        ${nSecs ? `<li><button class="trow secs-row" data-go="learn" data-arg="secs:${chId}"><span class="t-n">${icon('statute')}</span><span class="t-body"><b>Section List</b>
+          <span class="t-key">${nSecs} Section${nSecs === 1 ? '' : 's'} in this chapter</span></span><span></span></button></li>` : ''}</ul>`;
   }
 
   // the topic itself: the reading panel
@@ -301,14 +325,21 @@
       <div class="keypoint kp"><button class="kp-head" data-act="kp-tog" aria-expanded="false"><span class="qc-label">Key point</span><span class="kp-chev">${icon('next')}</span></button>
         <div class="kp-body"><div class="kp-in">${escR(t.key)}</div></div></div>
       <div class="prose" data-tid="${tid}">${t.body.map((b, bi) => block(b, chId, `${i}.${bi}`, ctx)).join('')}</div>
-      <div class="done-slot">${read ? doneBadge(tid) : ''}</div>
+      ${finishCard(tid, read)}
       <nav class="topic-nav">${prev ? `<button class="btn ghost" ${nav(prev)}>${icon('back')}<span>${escR(prev.title)}</span></button>` : '<span></span>'}
         ${next ? `<button class="btn ghost" ${nav(next)}><span>${escR(next.title)}</span>${icon('next')}</button>` : (inPeek ? '<span></span>' : `<button class="btn ghost" data-go="learn" data-arg="ch:${chId}"><span>Back to the chapter</span></button>`)}</nav>
-      ${read ? '' : `<div class="pull-space" data-tid="${tid}"><span class="pull-hint">${icon('check')}<span class="sr">Mark complete</span></span></div>`}
     </article>`;
   }
   function topicView(tid) { return topic(tid) ? article(tid, false) : homeView(); }
-  const doneBadge = tid => `<span class="done-badge">${icon('check')}Completed<button data-act="unread" data-tid="${tid}">Undo</button></span>`;
+  /* the finish line at the end of a topic: a ring fills while the end is on screen (after a fair share of the reading time),
+     or a tap completes it at once; done, it turns into "Completed" with Undo */
+  const RC = 2 * Math.PI * 19;
+  const finishCard = (tid, read) => `<div class="finish ${read ? 'done' : ''}" data-tid="${tid}" style="--p:${read ? 1 : 0}">
+      <button class="fin-main" ${read ? 'disabled' : `data-act="finish" data-tid="${tid}"`} aria-label="${read ? 'Completed' : 'Mark as read'}">
+        <span class="fin-ring"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="fr-bg" cx="22" cy="22" r="19"/><circle class="fr-fg" cx="22" cy="22" r="19" style="stroke-dasharray:${RC.toFixed(2)}"/></svg>
+          <svg class="fr-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.6 3.6 7.4-8.2"/></svg></span>
+        <span class="fin-t" aria-live="polite">${read ? 'Completed' : 'Mark as read'}</span></button>
+      ${read ? `<button class="fin-undo" data-act="unread" data-tid="${tid}">Undo</button>` : ''}</div>`;
 
   function casesView(chId) {
     const m = chapterMeta(chId), cs = casesOf(chId);
@@ -317,7 +348,7 @@
       return items.length ? `<h2>${label}</h2>${items.map(([k, c]) => `<section class="card case bx ${prefix === 'cl' ? 'caselaw' : 'casestudy'}" id="case-${k}">
         <span class="bx-l">${prefix === 'cl' ? 'Case law' : 'Case study'}</span><h4>${esc(c.title)}</h4>${c.citation ? `<p class="cite">${esc(c.citation)}</p>` : ''}${paras(c.text)}</section>`).join('')}` : '';
     };
-    return `<header class="page-head learn-head"><div><button class="link back" data-go="learn" data-arg="ch:${chId}">${icon('back')}Ch ${m.ch.n} · ${esc(m.ch.title)}</button><h1>Cases</h1>
+    return `<header class="page-head learn-head"><div><button class="link back" data-go="learn" data-arg="ch:${chId}">${icon('back')}Ch ${m.ch.n} · ${esc(m.ch.title)}</button><h1>Case Study</h1>
       <p class="sub">Every case study and case law of this chapter, in full.</p></div>${timePill()}</header>
       <div class="topic">${list('cs', 'Case studies')}${list('cl', 'Case laws')}</div>`;
   }
@@ -345,73 +376,53 @@
   const closePeek = () => {};      // kept for callers from the old centre peek
   const redraw = () => { const y = scrollY; App.render(); scrollTo(0, y); };
 
-  /* ---------- scroll past the end to complete ----------
-     The space under the topic fills the ring as you scroll into it; reaching the end completes the topic. */
-  const bubble = document.createElement('div');
-  bubble.className = 'pull-bubble glass'; bubble.setAttribute('aria-live', 'polite');
-  document.body.appendChild(bubble);
-  const C = 2 * Math.PI * 16;
-  const pullSpace = () => App.where().view === 'learn' ? $('#main .pull-space:not(.gone)') : null;
-  function drawBubble(p, done) {
-    bubble.innerHTML = `<svg viewBox="0 0 40 40"><circle class="pb-bg" cx="20" cy="20" r="16"/><circle class="pb-fg" cx="20" cy="20" r="16" style="stroke-dasharray:${C};stroke-dashoffset:${C * (1 - p)}"/></svg>
-      <b>Completed</b>${done ? '<span class="muted">· saved</span>' : '<span class="muted">keep going</span>'}`;
-    bubble.classList.toggle('done', !!done);
+  /* ---------- the finish line ----------
+     Reaching the end fills the ring while the card is fully on screen: in 1.1 s, or more slowly so it finishes only once the
+     topic has been open for 30% of its reading time (8–40 s), so a quick flick to the bottom never counts.
+     Scrolling away drains it; a tap completes at once. */
+  let fin = null;                                      // { tid, el, t0, need, p, seen, armed, raf, last }
+  function finLoop(now) {
+    if (!fin || !fin.el.isConnected) { fin = null; return; }
+    const dt = Math.min(64, now - fin.last); fin.last = now;
+    const r = fin.el.getBoundingClientRect(), vis = r.top >= 0 && r.bottom <= innerHeight - (innerWidth <= 760 ? 84 : 0);
+    if (!vis) fin.armed = true;
+    // on screen: fill over 1.1 s, or slower so it lands when the reading-time floor is met; off screen: drain
+    const T = Math.max(1100 * (1 - fin.p), fin.t0 + fin.need - now);
+    const go = vis && fin.armed;
+    fin.p = Math.max(0, Math.min(1, go ? fin.p + dt * (1 - fin.p) / Math.max(T, 1) + (T <= dt ? 1 : 0) : fin.p - dt / 500));
+    fin.el.style.setProperty('--p', fin.p.toFixed(3));
+    fin.el.classList.toggle('filling', fin.p > 0);
+    if (fin.p >= 1) { const tid = fin.tid; fin = null; complete(tid); return; }
+    fin.raf = requestAnimationFrame(finLoop);
   }
-  /* Firm and elastic: the ring fills slowly (an eased curve), the last part only fills while you hold at the very end,
-     and letting go early springs the page back to the end of the topic. */
-  let hold = null, settle = null, springing = false;
-  const stopHold = () => { if (hold) { clearInterval(hold); hold = null; } };
-  function resetPull() { bubble.classList.remove('show'); stopHold(); clearTimeout(settle); }
-  function onScroll() {
-    const sp = pullSpace();
-    if (!sp) { bubble.classList.remove('show'); stopHold(); return; }
-    const top = sp.getBoundingClientRect().top, h = sp.offsetHeight;
-    const p = Math.max(0, Math.min(1, (innerHeight - top) / h));        // how far into the empty space
-    sp.style.setProperty('--pull', p.toFixed(3));
-    clearTimeout(settle);
-    if (p < .1) { bubble.classList.remove('show'); stopHold(); return; }
-    const ring = Math.pow((p - .1) / .9, 1.7) * .78;                    // scrolling alone reaches 78%
-    const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
-    if (atEnd) { startHold(sp, ring); return; }
-    stopHold(); drawBubble(ring, false); bubble.classList.add('show');
-    if (!springing) settle = setTimeout(() => springBack(sp), 260);    // let go before the end: spring back
+  function armFinish(fresh) {
+    if (fin && fin.raf) cancelAnimationFrame(fin.raf);
+    fin = null;
+    const el = $('#main .finish:not(.done)'); if (!el || App.where().view !== 'learn') return;
+    const t = topic(el.dataset.tid); if (!t) return;
+    const need = Math.max(8, Math.min(40, wordsIn(t) / 200 * 60 * .3)) * 1000;
+    const keep = fresh && fresh.tid === el.dataset.tid ? fresh : null;
+    fin = { tid: el.dataset.tid, el, t0: keep ? keep.t0 : performance.now(), need, p: keep && keep.p || 0, armed: keep ? keep.armed : true, last: performance.now() };
+    fin.raf = requestAnimationFrame(finLoop);
   }
-  function startHold(sp, from) {
-    if (hold) return;
-    const t0 = performance.now(), dur = 700;
-    hold = setInterval(() => {
-      const k = Math.min(1, (performance.now() - t0) / dur), e = 1 - Math.pow(1 - k, 2);
-      drawBubble(from + (1 - from) * e, false); bubble.classList.add('show');
-      if (k >= 1) { stopHold(); complete(sp.dataset.tid); }
-    }, 16);
-  }
-  function springBack(sp) {
-    if (!sp.isConnected || sp.classList.contains('gone')) return;
-    const top = sp.getBoundingClientRect().top, over = innerHeight - top;
-    if (over <= 8) return;
-    springing = true;
-    scrollTo({ top: scrollY - over, behavior: calm() ? 'auto' : 'smooth' });
-    setTimeout(() => { springing = false; }, 600);
-  }
+  let finMemo = null;                                  // survives a redraw of the same topic (opened-at time, Undo disarm)
   function complete(tid) {
     if (isRead(tid)) return;
     S.topics[tid] = { readAt: Date.now() }; Store.save();
-    drawBubble(1, true); bubble.classList.add('show');
     navigator.vibrate && navigator.vibrate(12);
-    const root = $('#main'), slot = root.querySelector('.done-slot'), sp = root.querySelector('.pull-space:not(.gone)');
-    if (slot) slot.innerHTML = doneBadge(tid);
-    if (sp) { sp.style.height = sp.offsetHeight + 'px'; sp.offsetHeight; sp.classList.add('gone'); sp.style.height = ''; sp.style.marginTop = '0px'; setTimeout(() => sp.remove(), 520); }
-    setTimeout(() => bubble.classList.remove('show'), 1800);
+    const el = $(`#main .finish[data-tid="${tid}"]`);
+    if (el) {
+      el.classList.remove('filling'); el.classList.add('done', 'just'); el.style.setProperty('--p', 1);
+      const b = el.querySelector('.fin-main'); b.disabled = true; b.removeAttribute('data-act'); b.setAttribute('aria-label', 'Completed');
+      el.querySelector('.fin-t').textContent = 'Completed';
+      el.insertAdjacentHTML('beforeend', `<button class="fin-undo" data-act="unread" data-tid="${tid}">Undo</button>`);
+    }
   }
-  addEventListener('scroll', onScroll, { passive: true });
-  addEventListener('resize', onScroll, { passive: true });
 
   /* called after every render */
   App.afterRender = function () {
-    resetPull();
-    // a short topic: start the pull space below the fold, so completing always takes a deliberate scroll
-    const sp = $('#main .pull-space');
-    if (sp) { sp.style.marginTop = ''; const top = sp.getBoundingClientRect().top + scrollY; if (top < innerHeight) sp.style.marginTop = Math.ceil(innerHeight - top + 16) + 'px'; }
+    const prevFin = fin ? { tid: fin.tid, t0: fin.t0, armed: fin.armed, p: fin.p } : finMemo; finMemo = null;
+    armFinish(prevFin);
     const w = App.where();
     if (!(w.view === 'learn' && /^t:/.test(w.arg || ''))) backTo = null;
     if (w.view === 'learn' && /^cases:[^:]+:/.test(w.arg || '')) {
@@ -465,7 +476,8 @@
   };
   App.ACT['d-reset'] = () => redraw();
 
-  App.ACT.unread = a => { delete S.topics[a.dataset.tid]; Store.save(); redraw(); };
+  App.ACT.unread = a => { const tid = a.dataset.tid; delete S.topics[tid]; Store.save(); finMemo = { tid, t0: -1e9, armed: false }; redraw(); };
+  App.ACT.finish = a => { if (fin && fin.raf) cancelAnimationFrame(fin.raf); fin = null; complete(a.dataset.tid); };
   App.ACT.tod = a => { prefs().tod = a.dataset.k; Store.save(); App.render(); };
   App.ACT['kp-tog'] = a => { const k = a.closest('.kp'), open = !k.classList.contains('open'); k.classList.toggle('open', open); a.setAttribute('aria-expanded', open); };
   App.ACT['t-key'] = a => { const li = a.closest('li'), open = !li.classList.contains('open'); li.classList.toggle('open', open); a.setAttribute('aria-expanded', open); };
