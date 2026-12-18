@@ -1,0 +1,311 @@
+[
+ {
+  "id": "ca2013",
+  "name": "Companies Act, 2013",
+  "short": "Companies Act",
+  "src": "India Code (consolidated text, A2013-18)",
+  "re": "(Companies Act,? 2013|Companies Act(?!,? 1956)|\\bCA 2013\\b|\\bCA\\b(?= 2013)|Act of 2013)"
+ },
+ {
+  "id": "ibc",
+  "name": "Insolvency and Bankruptcy Code, 2016",
+  "short": "IBC",
+  "src": "India Code (consolidated text, A2016-31, amended to May 2026)",
+  "re": "(Insolvency and Bankruptcy Code|\\bIBC\\b|\\bI&B Code\\b)",
+  "omitted": {
+   "after": "54P",
+   "ch": "Chapter IV — Fast Track Corporate Insolvency Resolution Process",
+   "note": "[Chapter IV omitted by the Insolvency and Bankruptcy Code (Amendment) Act, 2026 (6 of 2026), s. 39 (w.e.f. 26.05.2026).]",
+   "secs": [
+    [
+     "55",
+     "Fast track corporate insolvency resolution process"
+    ],
+    [
+     "56",
+     "Time-period for completion of fast track corporate insolvency resolution process"
+    ],
+    [
+     "57",
+     "Manner of initiating fast track corporate insolvency resolution process"
+    ],
+    [
+     "58",
+     "Applicability of Chapter II to this Chapter"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "sebi",
+  "name": "Securities and Exchange Board of India Act, 1992",
+  "short": "SEBI Act",
+  "re": "(SEBI Act|Securities and Exchange Board of India Act)",
+  "src": "India Code (consolidated text, A1992-15)"
+ },
+ {
+  "id": "scra",
+  "name": "Securities Contracts (Regulation) Act, 1956",
+  "short": "SCRA",
+  "re": "(Securities Contracts \\(Regulation\\) Act|\\bSCRA\\b|\\bSC\\(R\\)A\\b)",
+  "src": "India Code (consolidated text, A1956-42)"
+ },
+ {
+  "id": "depos",
+  "name": "Depositories Act, 1996",
+  "short": "Depositories Act",
+  "re": "Depositories Act",
+  "src": "India Code (consolidated text, A1996-22)"
+ },
+ {
+  "id": "fema",
+  "name": "Foreign Exchange Management Act, 1999",
+  "short": "FEMA",
+  "re": "(\\bFEMA\\b(?! \\()|Foreign Exchange Management Act)",
+  "src": "India Code (consolidated text, a1999-42)"
+ },
+ {
+  "id": "sarfaesi",
+  "name": "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002",
+  "short": "SARFAESI Act",
+  "re": "(SARFAESI|Securiti[sz]ation and Reconstruction of Financial Assets)",
+  "src": "India Code (consolidated text, A2002-54)"
+ },
+ {
+  "id": "rdb",
+  "name": "Recovery of Debts and Bankruptcy Act, 1993",
+  "short": "RDB Act",
+  "re": "(RDB Act|RDDBFI Act|Recovery of Debts (and Bankruptcy|Due to Banks))",
+  "src": "India Code (consolidated text, A1993-51)"
+ },
+ {
+  "id": "cpc",
+  "name": "Code of Civil Procedure, 1908",
+  "short": "CPC",
+  "re": "(\\bCPC\\b|Code of Civil Procedure|Civil Procedure Code)",
+  "src": "India Code (consolidated text, a1908-05)"
+ },
+ {
+  "id": "tpa",
+  "name": "Transfer of Property Act, 1882",
+  "short": "TPA",
+  "re": "(Transfer of Property Act|\\bTPA\\b|T\\.P\\. Act)",
+  "src": "India Code (consolidated text, a1882-04)"
+ },
+ {
+  "id": "ica",
+  "name": "Indian Contract Act, 1872",
+  "short": "Contract Act",
+  "re": "((Indian )?Contract Act)",
+  "src": "India Code (consolidated text, a1872-9)"
+ },
+ {
+  "id": "stamp",
+  "name": "Indian Stamp Act, 1899",
+  "short": "Stamp Act",
+  "re": "((Indian )?Stamp Act)",
+  "src": "India Code (consolidated text, a1899-2)"
+ },
+ {
+  "id": "regn",
+  "name": "Registration Act, 1908",
+  "short": "Registration Act",
+  "re": "Registration Act",
+  "src": "India Code (consolidated text, a1908-16)"
+ },
+ {
+  "id": "sra",
+  "name": "Specific Relief Act, 1963",
+  "short": "Specific Relief Act",
+  "re": "Specific Relief Act",
+  "src": "India Code (consolidated text, A1963-47)"
+ },
+ {
+  "id": "lim",
+  "name": "Limitation Act, 1963",
+  "short": "Limitation Act",
+  "re": "Limitation Act",
+  "src": "India Code (consolidated text, A1963-36)"
+ },
+ {
+  "id": "arb",
+  "name": "Arbitration and Conciliation Act, 1996",
+  "short": "Arbitration Act",
+  "re": "(Arbitration and Conciliation Act|Arbitration Act)",
+  "src": "India Code (consolidated text, a1996-26)"
+ },
+ {
+  "id": "ni",
+  "name": "Negotiable Instruments Act, 1881",
+  "short": "NI Act",
+  "re": "(Negotiable Instruments Act|\\bNI Act\\b|N\\.I\\. Act)",
+  "src": "India Code (consolidated text, a1881-26)"
+ },
+ {
+  "id": "comp",
+  "name": "Competition Act, 2002",
+  "short": "Competition Act",
+  "re": "Competition Act",
+  "src": "India Code (consolidated text, A2003-12)"
+ },
+ {
+  "id": "it1961",
+  "name": "Income-tax Act, 1961",
+  "short": "Income-tax Act, 1961",
+  "re": "(Income[- ][Tt]ax Act,? 1961|Income[- ][Tt]ax Act(?!,? 2025)|\\bITA\\b)"
+ },
+ {
+  "id": "bnss",
+  "name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+  "short": "BNSS",
+  "re": "(\\bBNSS\\b|Bharatiya Nagarik Suraksha Sanhita)",
+  "src": "India Code (consolidated text, a2023-46)"
+ },
+ {
+  "id": "bns",
+  "name": "Bharatiya Nyaya Sanhita, 2023",
+  "short": "BNS",
+  "re": "(\\bBNS\\b|Bharatiya Nyaya Sanhita)",
+  "src": "India Code (consolidated text, a2023-45)"
+ },
+ {
+  "id": "bsa",
+  "name": "Bharatiya Sakshya Adhiniyam, 2023",
+  "short": "BSA",
+  "re": "(\\bBSA\\b|Bharatiya Sakshya Adhiniyam)",
+  "src": "India Code (consolidated text, a2023-47)"
+ },
+ {
+  "id": "partner",
+  "name": "Indian Partnership Act, 1932",
+  "short": "Partnership Act",
+  "re": "((Indian )?Partnership Act)",
+  "src": "India Code (consolidated text, a1932-9)"
+ },
+ {
+  "id": "llp",
+  "name": "Limited Liability Partnership Act, 2008",
+  "short": "LLP Act",
+  "re": "(LLP Act|Limited Liability Partnership Act)",
+  "src": "India Code (consolidated text, A2009-06)"
+ },
+ {
+  "id": "csa",
+  "name": "Company Secretaries Act, 1980",
+  "short": "Company Secretaries Act",
+  "re": "Company Secretaries Act",
+  "src": "India Code (consolidated text, A1980-56)"
+ },
+ {
+  "id": "ifsca",
+  "name": "International Financial Services Centres Authority Act, 2019",
+  "short": "IFSCA Act",
+  "re": "(IFSCA Act|International Financial Services Centres Authority Act)",
+  "src": "India Code (consolidated text, A2019-50)"
+ },
+ {
+  "id": "sez",
+  "name": "Special Economic Zones Act, 2005",
+  "short": "SEZ Act",
+  "re": "(SEZ Act|Special Economic Zones Act)",
+  "src": "India Code (consolidated text, A2005-28)"
+ },
+ {
+  "id": "pca",
+  "name": "Prevention of Corruption Act, 1988",
+  "short": "PC Act",
+  "re": "(Prevention of Corruption Act|\\bPCA\\b|PC Act)",
+  "src": "India Code (consolidated text, A1988-49)"
+ },
+ {
+  "id": "pmla",
+  "name": "Prevention of Money-laundering Act, 2002",
+  "short": "PMLA",
+  "re": "(\\bPMLA\\b|Prevention of Money[- ][Ll]aundering Act)",
+  "src": "India Code (consolidated text, A2003-15)"
+ },
+ {
+  "id": "dpdp",
+  "name": "Digital Personal Data Protection Act, 2023",
+  "short": "DPDP Act",
+  "re": "(DPDP Act|Digital Personal Data Protection Act)",
+  "src": "India Code (consolidated text, a2023-22)"
+ },
+ {
+  "id": "posh",
+  "name": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+  "short": "POSH Act",
+  "re": "(POSH Act|Sexual Harassment of Women at Workplace)",
+  "src": "India Code (consolidated text, A2013-14)"
+ },
+ {
+  "id": "epa",
+  "name": "Environment (Protection) Act, 1986",
+  "short": "EP Act",
+  "re": "(Environment \\(Protection\\) Act|\\bEP Act\\b)",
+  "src": "India Code (consolidated text, the_environment_(protection)_act,_1986)"
+ },
+ {
+  "id": "ca1956",
+  "name": "Companies Act, 1956",
+  "short": "Companies Act, 1956",
+  "re": "Companies Act,? 1956"
+ },
+ {
+  "id": "evid",
+  "name": "Indian Evidence Act, 1872",
+  "short": "Evidence Act",
+  "re": "((Indian )?Evidence Act)"
+ },
+ {
+  "id": "crpc",
+  "name": "Code of Criminal Procedure, 1973",
+  "short": "CrPC",
+  "re": "(\\bCrPC\\b|Code of Criminal Procedure)"
+ },
+ {
+  "id": "ipc",
+  "name": "Indian Penal Code, 1860",
+  "short": "IPC",
+  "re": "(\\bIPC\\b|Indian Penal Code)"
+ },
+ {
+  "id": "bra",
+  "name": "Banking Regulation Act, 1949",
+  "short": "BR Act",
+  "re": "(Banking Regulation Act|\\bBR Act\\b)",
+  "src": "India Code (consolidated text, a1949-10)"
+ },
+ {
+  "id": "rbi",
+  "name": "Reserve Bank of India Act, 1934",
+  "short": "RBI Act",
+  "re": "(RBI Act|Reserve Bank of India Act)",
+  "src": "India Code (consolidated text, A1934-2)"
+ },
+ {
+  "id": "it2025",
+  "name": "Income-tax Act, 2025",
+  "short": "Income-tax Act, 2025",
+  "re": "Income[- ][Tt]ax Act,? 2025"
+ },
+ {
+  "id": "gst",
+  "name": "Central Goods and Services Tax Act, 2017",
+  "short": "CGST Act",
+  "re": "(CGST Act|Central Goods and Services Tax Act)"
+ },
+ {
+  "id": "rera",
+  "name": "Real Estate (Regulation and Development) Act, 2016",
+  "short": "RERA",
+  "re": "(\\bRERA\\b|Real Estate \\(Regulation and Development\\) Act)",
+  "src": "India Code (consolidated text, A2016-16)"
+ },
+ {
+  "id": "trib",
+  "name": "other Act",
+  "short": "",
+  "re": "(SEBI \\(|Regulations?,? \\d{4}|Rules?,? \\d{4}|Constitution|Ordinance|Bill)"
+ }
+]

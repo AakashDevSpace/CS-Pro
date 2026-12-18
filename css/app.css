@@ -1233,3 +1233,52 @@ html[data-view=practice] .main:has(.dr-review) { max-width: 1440px; }
 .draft.writing .dfill, .dr-doc .dfill { display: inline-block; vertical-align: baseline; min-width: 9ch; min-height: 1.5em; padding: 0 4px; margin: 0 2px; border-bottom: 1.5px solid var(--line-2); color: var(--ink); outline: none; cursor: text; line-height: 1.5; }
 .draft.writing .dfill:focus, .dr-doc .dfill:focus { border-bottom-color: var(--accent); background: color-mix(in srgb, var(--accent) 5%, transparent); }
 .dtable .dfill { min-width: 6ch; }
+
+/* ---------- Section List and exact section text (sections.js, 19 Dec 2026) ---------- */
+.trow.secs-row .t-n { background: linear-gradient(135deg, var(--section-a), var(--section-b)); color: #fff; font-weight: 600; }
+.page-head .secs-all { margin-top: 10px; }
+.sx-tools { display: flex; gap: 10px; align-items: center; margin: 4px 0 18px; }
+.sx-find { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border-radius: 980px; border: 1px solid var(--card-line); background: var(--card); color: var(--ink); font: inherit; font-size: 15px; }
+.sx-find:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.sx-act { margin: 26px 0 6px; font-size: 20px; letter-spacing: -.015em; }
+.sx-list > .sx-act:first-child { margin-top: 0; }
+.sx-ch { margin: 18px 0 8px; font-size: 12.5px; font-weight: 600; letter-spacing: .02em; color: var(--muted); }
+details.sx { padding: 0; margin: 0 0 10px; overflow: hidden; }
+details.sx > summary { list-style: none; display: grid; grid-template-columns: auto 1fr auto; gap: 4px 12px; align-items: baseline; padding: 14px 18px; cursor: pointer; }
+details.sx > summary::-webkit-details-marker { display: none; }
+details.sx > summary .ic { width: 16px; height: 16px; align-self: center; color: var(--muted); transition: transform .2s ease; }
+details.sx[open] > summary .ic { transform: rotate(90deg); }
+details.sx[open] > summary { border-bottom: 1px solid color-mix(in srgb, var(--section-a) 16%, transparent); }
+.sx-n { font-weight: 700; white-space: nowrap; background: linear-gradient(90deg, var(--section-a), var(--section-b)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sx-t { font-weight: 600; color: var(--ink); line-height: 1.35; }
+details.sx .sx-body { padding: 12px 18px 4px 18px; }
+.sx-body .sx-p { margin: 0 0 9px; font-size: var(--prose-size, 16px); line-height: 1.62; color: var(--ink); text-wrap: pretty; }
+.sx-p.lab { display: grid; grid-template-columns: minmax(2.5em, max-content) 1fr; column-gap: .55em; }
+.sx-p.l1.lab { grid-template-columns: minmax(4.4em, max-content) 1fr; }
+.sx-p.l0 { padding-left: 0; }
+.sx-p.l1 { padding-left: 1.1em; } .sx-p.l1:not(.lab) { padding-left: calc(1.1em + 4.95em); }
+.sx-p.l2 { padding-left: 3em; }   .sx-p.l2:not(.lab) { padding-left: calc(3em + 3.05em); }
+.sx-p.l3 { padding-left: 4.8em; } .sx-p.l3:not(.lab) { padding-left: calc(4.8em + 3.05em); }
+.sx-p.l4 { padding-left: 6.4em; } .sx-p.l4:not(.lab) { padding-left: calc(6.4em + 3.05em); }
+.sx-lab { font-weight: 600; color: var(--ink); }
+.sx-p.l1 .sx-lab { color: var(--section-a); }
+.sx-p i { font-style: italic; }
+.sx-om { color: var(--muted); font-style: italic; }
+.sx-cite { margin: 0; padding: 4px 18px 14px; font-size: 13px; color: var(--muted); line-height: 1.7; }
+.sx-cite .link { font-size: 13px; padding: 0; min-height: 0; }
+.bx.sx-exact .sx-body .sx-p { font-size: inherit; }
+.bx.sx-exact .sx-p.l1 { padding-left: 0; } .bx.sx-exact .sx-p.l1:not(.lab) { padding-left: 4.95em; }
+.bx.sx-exact .sx-p.l2 { padding-left: 1.6em; } .bx.sx-exact .sx-p.l2:not(.lab) { padding-left: 4.65em; }
+.bx.sx-exact .sx-p.l3 { padding-left: 3.2em; } .bx.sx-exact .sx-p.l3:not(.lab) { padding-left: 6.25em; }
+.bx.sx-exact .sx-p.l4 { padding-left: 4.8em; } .bx.sx-exact .sx-p.l4:not(.lab) { padding-left: 7.85em; }
+.sx-src { margin: 6px 0 0; font-size: 12px; color: var(--muted); }
+@media (max-width: 760px) {
+  details.sx > summary { padding: 12px 14px; }
+  details.sx .sx-body { padding: 10px 14px 2px; }
+  .sx-p.lab, .sx-p.l1.lab { display: block; } .sx-lab { margin-right: .4em; }
+  .sx-p.l1, .bx.sx-exact .sx-p.l1 { padding-left: 0; } .sx-p.l1:not(.lab), .bx.sx-exact .sx-p.l1:not(.lab) { padding-left: 0; }
+  .sx-p.l2, .bx.sx-exact .sx-p.l2 { padding-left: .9em; } .sx-p.l2:not(.lab), .bx.sx-exact .sx-p.l2:not(.lab) { padding-left: .9em; }
+  .sx-p.l3, .bx.sx-exact .sx-p.l3 { padding-left: 1.8em; } .sx-p.l3:not(.lab), .bx.sx-exact .sx-p.l3:not(.lab) { padding-left: 1.8em; }
+  .sx-p.l4, .bx.sx-exact .sx-p.l4 { padding-left: 2.6em; } .sx-p.l4:not(.lab), .bx.sx-exact .sx-p.l4:not(.lab) { padding-left: 2.6em; }
+  .sx-cite { padding: 2px 14px 12px; }
+}

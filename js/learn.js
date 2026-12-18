@@ -141,7 +141,7 @@
     if (b.type === 'p') return `<p>${hl(b.text, bi, ctx)}</p>`;
     if (b.type === 'h') return `<h4>${esc(b.text)}</h4>`;
     if (b.type === 'list') return `<ul>${b.items.map((x, li) => `<li>${hl(x, bi + '.' + li, ctx)}</li>`).join('')}</ul>`;
-    if (b.type === 'section' || b.type === 'regulation') return sectionBox(sectionParse(b));
+    if (b.type === 'section' || b.type === 'regulation') return sectionBox(sectionParse(b), chId);
     if (b.type === 'form') return formBox(b);
     if (b.type === 'notification') return noteBox(b);
     if (b.type === 'table') return refTable(b);
@@ -173,13 +173,16 @@
     }
     return b;
   }
-  function sectionBox(b) {
+  function sectionBox(b, chId) {
     if (b.type === 'notification') return noteBox(b);
     let act = b.act, sec = b.sec, text = b.text || '';
     if (!sec) {
       const m = text.match(/^(.+?)\s+[—–-]\s+(ss?|Arts?|Regs?|Rules?|r|Para|O)\.?\s*([^:]+?):\s*([\s\S]*)$/i);
       if (m) { act = act || m[1].trim(); sec = (SEC_KIND[m[2].toLowerCase()] || m[2]) + ' ' + m[3].trim(); text = m[4]; }
-    } else if (/^[\dA-Z]/.test(sec) && !/^(Section|Article|Regulation|Rule|Order|Para|Explanation|Proviso|First|Second|Clause|Schedule)/i.test(sec)) sec = (b.type === 'regulation' ? 'Regulation ' : 'Section ') + sec;
+    }
+    // the exact text of the section from the Act, where the Act is in content/acts (Section List, 19 Dec 2026)
+    const exact = b.type === 'section' && chId && window.Sections && Sections.box(act, sec, chId);
+    if (exact) return exact; else if (/^[\dA-Z]/.test(sec) && !/^(Section|Article|Regulation|Rule|Order|Para|Explanation|Proviso|First|Second|Clause|Schedule)/i.test(sec)) sec = (b.type === 'regulation' ? 'Regulation ' : 'Section ') + sec;
     const head = sec ? `<h5>${esc(sec)}${b.name ? ` <span class="sec-dash">—</span> ${esc(b.name)}` : ''}</h5>` : (b.name ? `<h5>${esc(b.name)}</h5>` : '');
     return `<div class="bx ${b.type === 'regulation' ? 'regulation' : 'section'}"><div class="sec-h"><span class="bx-l">${esc(act || BOX[b.type])}</span>${head}</div>${paras(text)}</div>`;
   }
@@ -233,6 +236,7 @@
     if (a.startsWith('ch:')) return chapterView(a.slice(3));
     if (a.startsWith('cases:')) return casesView(a.slice(6).split(':')[0]);
     if (a.startsWith('refs:')) return refsView(a.slice(5));
+    if (a.startsWith('secs:')) return Sections.view(a.slice(5));
     if (a) return courseView(a);
     return homeView();
   };
@@ -250,7 +254,9 @@
   function courseView(id) {
     const c = course(id);
     if (!c) return homeView();
-    return `<header class="page-head"><button class="link back" data-go="learn">${icon('back')}Learn</button><h1>${esc(c.name)}</h1></header>
+    const nSecs = window.Sections ? Sections.countCourse(id) : 0;
+    return `<header class="page-head"><button class="link back" data-go="learn">${icon('back')}Learn</button><h1>${esc(c.name)}</h1>
+      ${nSecs ? `<button class="btn small ghost secs-all" data-go="learn" data-arg="secs:${id}">§ Section List · ${nSecs} sections</button>` : ''}</header>
       <section class="card"><ul class="chapters">${c.chapters.map(ch => {
         const n = topicsOf(ch.id).length, r = readIn(ch.id);
         return `<li class="${n && r === n ? 'done' : ''}"><span class="ch-n">${ch.n}</span><div class="ch-t"><b>${esc(ch.title)}</b>
@@ -263,7 +269,7 @@
     const m = chapterMeta(chId), ts = topicsOf(chId), cs = casesOf(chId), r = readIn(chId);
     if (!ts.length) return `<header class="page-head"><button class="link back" data-go="learn" data-arg="${m.course.id}">${icon('back')}${esc(m.course.short)}</button><h1>Ch ${m.ch.n} · ${esc(m.ch.title)}</h1></header>
       <section class="card empty"><b>Not written yet</b><p class="muted">This chapter fills in when its module is processed.</p></section>`;
-    const nCases = Object.keys(cs).length, nRefs = refBlocks(chId).length;
+    const nCases = Object.keys(cs).length, nRefs = refBlocks(chId).length, nSecs = window.Sections ? Sections.count(chId) : 0;
     return `<header class="page-head learn-head"><div><button class="link back" data-go="learn" data-arg="${m.course.id}">${icon('back')}${esc(m.course.short)}</button>
         <h1>Ch ${m.ch.n} · ${esc(m.ch.title)}</h1><p class="sub">${r} of ${ts.length} topics read${nCases ? ` · ${nCases} cases` : ''}</p>
         <span class="bar ch-bar"><i style="width:${r / ts.length * 100}%"></i></span></div>${timePill()}</header>
@@ -274,7 +280,9 @@
         ${nCases ? `<li><button class="trow cases-row" data-go="learn" data-arg="cases:${chId}"><span class="t-n">${icon('scales')}</span><span class="t-body"><b>Cases</b>
           <span class="t-key">Every case study and case law of this chapter in full.</span></span><span></span></button></li>` : ''}
         ${nRefs ? `<li><button class="trow refs-row" data-go="learn" data-arg="refs:${chId}"><span class="t-n">¶</span><span class="t-body"><b>Regulations, forms and notifications</b>
-          <span class="t-key">${nRefs} from this chapter, gathered from its topics.</span></span><span></span></button></li>` : ''}</ul>`;
+          <span class="t-key">${nRefs} from this chapter, gathered from its topics.</span></span><span></span></button></li>` : ''}
+        ${nSecs ? `<li><button class="trow secs-row" data-go="learn" data-arg="secs:${chId}"><span class="t-n">§</span><span class="t-body"><b>Section List</b>
+          <span class="t-key">${nSecs} section${nSecs === 1 ? '' : 's'} this chapter cites, word for word from the Act.</span></span><span></span></button></li>` : ''}</ul>`;
   }
 
   // the topic itself: the reading panel
