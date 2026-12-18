@@ -4,6 +4,7 @@
      1 Grey parts  — the whole document shows; each [[grey part]] is blank and typed in place.
      2 Skeleton    — only short headings and set lines show; every run of body lines is one blank box.
      3 Blank page  — only the title; the whole draft is written in one box.
+   Result (18 Dec 2026, Akash): score strip on top, the parts listed on the left, the chosen part side by side with the model (← → step).
    Marking: each element (a grey part, or a body run at level 2) is matched against what was typed (80% fuzzy word match,
    Grade.coverage); elements at 60% or more come ticked, the rest unticked, and the ticks can be changed as an examiner would.
    Score = half the share of elements ticked + half the share of the model's key words found. {{fields}} are never compared.
@@ -52,7 +53,7 @@
     lines.forEach(l => {
       if (l.set && !l.table && !l.t.includes('{{') && l.align !== '>' && NOFIELD(l.t).trim().replace(/[,:]$/, '').length > 1) head = NOFIELD(l.t).replace(/\s+/g, ' ').trim().replace(/[,:]$/, '');
       l.grey.forEach(g => {
-        const before = NOFIELD(l.t.split('[[' + g + ']]')[0]).replace(/\|/g, ' ').replace(/\s+/g, ' ').trim().slice(-24);
+        const before = NOFIELD(l.t.split('[[' + g + ']]')[0].split(']]').pop()).replace(/\|/g, ' ').replace(/\s+/g, ' ').trim().slice(-24);
         parts.push({ k: 'p' + parts.length, model: g, label: [head, before].filter(Boolean).join(' · ') });
       });
     });
@@ -100,10 +101,10 @@
     const n = modelWords(model).length, cov = n ? Grade.coverage(NOFIELD(model), typed || '') : 1;
     return { n, hit: Math.round(cov * n), cov };
   }
-  // the model with the words the writer missed marked
-  function marked(model, typed) {
-    const tw = Grade.words(typed || '');
-    return esc(NOFIELD(model).replace(/\s+/g, ' ').trim()).replace(/[A-Za-z0-9₹%]+/g, w => { const g = Grade.words(w)[0]; return g && !tw.some(t => Grade.sim(g, t) >= .8) ? `<mark>${w}</mark>` : w; });
+  // side-by-side marking: words the writer had are washed green, in the model and in their own text alike
+  function hl(text, against) {
+    const aw = Grade.words(NOFIELD(against || ''));
+    return esc(NOFIELD(text || '').replace(/[ \t]+/g, ' ').trim()).replace(/[A-Za-z0-9₹%]+/g, w => { const g = Grade.words(w)[0]; return g && aw.some(t => Grade.sim(g, t) >= .8) ? `<em>${w}</em>` : w; }).replace(/\n/g, '<br>');
   }
   function score(els, ticks) {
     const n = els.reduce((a, e) => a + e.n, 0), hit = els.reduce((a, e) => a + e.hit, 0);
@@ -192,21 +193,43 @@
     const res = score(D.els, D.ticks);
     D.at = record(D.id, D.lv, res, D.at);
     D.res = res;
+    if (fresh) { D.anim = true; const miss = D.ticks.indexOf(false); D.sel = miss < 0 ? 0 : miss; }
+  }
+  function ring(pct, ok, anim) {
+    const len = 2 * Math.PI * 44, cls = ok ? 'pr-ok' : pct >= 50 ? 'pr-mid' : 'pr-no';
+    return `<div class="pring dr-ring${anim ? '' : ' still'}"><svg viewBox="0 0 100 100"><circle class="pr-bg" cx="50" cy="50" r="44"/><circle class="pr-fg ${cls}" cx="50" cy="50" r="44" style="--len:${len.toFixed(1)};stroke-dasharray:${len.toFixed(1)};stroke-dashoffset:${(len * (1 - Math.min(100, pct) / 100)).toFixed(1)}"/></svg><div><b>${pct}%</b><span>${ok ? 'Passed' : 'Pass is 70%'}</span></div></div>`;
+  }
+  function paneHTML(e, i) {
+    const n = D.els.length, ticked = D.ticks[i];
+    const mine = e.fields ? (D.lv === 3 ? `<p>${e.hit} of ${e.n} signs found: a date, a place and a signature line.</p>` : `<p>${e.hit} of ${e.n} blanks filled in.</p>`)
+      : e.typed.trim() ? `<p>${hl(e.typed, e.model)}</p>` : '<p class="dr-none">Nothing written for this part.</p>';
+    const model = e.fields ? `<p>${esc(D.lv === 3 ? e.model : 'Every name, date, place and number the blanks ask for, as in the exam.')}</p>` : `<p>${hl(e.model, e.typed)}</p>`;
+    return `<div class="dr-pane">
+      <div class="dr-pane-h"><div><span class="dr-step">Part ${i + 1} of ${n}</span><h3>${esc(e.label || 'Part ' + (i + 1))}</h3></div>
+        <div class="dr-nav"><button class="dr-navb" data-act="dr-sel" data-i="${i - 1}" ${i ? '' : 'disabled'} aria-label="Previous part">${icon('back')}</button><button class="dr-navb" data-act="dr-sel" data-i="${i + 1}" ${i < n - 1 ? '' : 'disabled'} aria-label="Next part">${icon('next')}</button></div></div>
+      <div class="dr-cmp${D.lv === 3 && !e.fields ? ' long' : ''}"><div class="dr-col"><h6>You wrote</h6>${mine}</div><div class="dr-col model"><h6>Model</h6>${model}</div></div>
+      <div class="dr-pane-f"><label class="dr-cover"><input type="checkbox" data-act="dr-tick" data-i="${i}" ${ticked ? 'checked' : ''}><span>Counts as covered</span></label>
+        ${e.fields ? '' : `<span class="muted small">${Math.round(e.cov * 100)}% of its key words · <i class="dr-key"></i> words you had</span>`}</div>
+    </div>`;
   }
   function resultHTML(d) {
     if (!D.els) return '';
-    const r = D.res, ok = r.pct >= PASS, s = sched(d.id);
-    const next = s.due ? (s.due === today() ? 'today' : s.due === addDays(today(), 1) ? 'tomorrow' : `on ${Store.parse(s.due).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}`) : '';
+    const r = D.res, ok = r.pct >= PASS, s = sched(d.id), got = D.ticks.filter(Boolean).length;
+    const next = s.due ? (s.due === today() ? 'today' : s.due === addDays(today(), 1) ? 'tomorrow' : Store.parse(s.due).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })) : '';
+    const sel = D.sel = Math.max(0, Math.min(D.els.length - 1, D.sel || 0)), anim = D.anim; D.anim = false;
     return `<section class="card dr-res">
-      <div class="dr-score ${ok ? 'good' : r.pct >= 50 ? 'mid' : 'low'}"><b>${r.pct}%</b><span>${ok ? 'Passed' : 'Below 70%'}</span></div>
-      <div class="dr-res-m"><h2>${ok ? 'Well drafted.' : 'Worth another go.'}</h2>
-        <p class="muted">Elements ${D.ticks.filter(Boolean).length} of ${D.els.length} (${r.el}%) · key words ${r.kw}%. ${next ? `This draft comes back ${next}.` : ''}</p>
-        <p class="muted small">Tick what your draft really covers, as an examiner would. Changing a tick updates this attempt.</p></div>
-      <ol class="dck-list">${D.els.map((e, i) => `<li class="dck ${D.ticks[i] ? 'on' : ''}">
-        <label><input type="checkbox" data-act="dr-tick" data-i="${i}" ${D.ticks[i] ? 'checked' : ''}><span class="dck-l"><b>${esc(e.label || 'Part ' + (i + 1))}</b><small>${e.fields ? `${e.hit} of ${e.n} ${D.lv === 3 ? 'signs found (a date, a place, a signature line)' : 'filled in'}` : `${Math.round(e.cov * 100)}% of its key words`}</small></span></label>
-        <p class="dck-m">${e.fields ? esc(e.model) : marked(e.model, e.typed)}</p></li>`).join('')}</ol>
+      <div class="dr-sum">${ring(r.pct, ok, anim)}
+        <div class="dr-sum-m"><h2>${ok ? 'Well drafted.' : 'Worth another go.'}</h2>
+          <div class="dr-facts"><span><b>${got}/${D.els.length}</b> parts covered</span><span><b>${r.kw}%</b> key words</span>${next ? `<span>Back <b>${next}</b></span>` : ''}</div>
+          <p class="muted small">Go through the parts and untick or tick each as an examiner would; the score updates this attempt.</p></div></div>
+      <div class="dr-split">
+        <ol class="dr-els" aria-label="Parts of the draft">${D.els.map((e, i) => `<li><button class="dr-el${i === sel ? ' sel' : ''}${D.ticks[i] ? ' on' : ''}" data-act="dr-sel" data-i="${i}" aria-current="${i === sel}">
+          <span class="dr-n">${D.ticks[i] ? icon('check') : i + 1}</span><span class="dr-el-l">${esc(e.label || 'Part ' + (i + 1))}</span><span class="dr-el-p">${e.fields ? `${e.hit}/${e.n}` : Math.round(e.cov * 100) + '%'}</span></button></li>`).join('')}</ol>
+        ${paneHTML(D.els[sel], sel)}
+      </div>
     </section>`;
   }
+  const redrawRes = () => { const z = $('#dr-res'); if (z) z.innerHTML = resultHTML(byId(D.id)); };
 
   /* ---------- views ---------- */
   App.practiceTabs = on => `<div class="seg ptabs" data-seg="p-tab"><button class="${on === 'q' ? 'on' : ''}" data-act="ptab" data-v="q">Questions</button><button class="${on === 'd' ? 'on' : ''}" data-act="ptab" data-v="d">Drafts${dueList().length ? ` <small>${dueList().length} due</small>` : ''}</button></div>`;
@@ -288,7 +311,10 @@
   App.ACT['dl-set'] = a => { prefs()[a.dataset.k] = a.dataset.v; Store.save(); App.render(); };
   App.ACT['dr-lv'] = a => { const v = +a.dataset.v; if (v === D.lv) return; D.lv = prefs().lv = v; D.texts = {}; D.at = null; D.els = null; D.ticks = []; Store.save(); App.render(); };
   App.ACT['dr-compare'] = () => { if (!D) return; const typed = Object.values(D.texts).join(' ').trim(); if (!typed) { toast('Write something first.'); return; } D.els = null; compare(); App.render(); setTimeout(() => { const r = $('#dr-res'); r && r.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); };
-  App.ACT['dr-tick'] = a => { const i = +a.dataset.i; D.ticks[i] = a.checked; D.res = score(D.els, D.ticks); D.at = record(D.id, D.lv, D.res, D.at); const z = $('#dr-res'); if (z) z.innerHTML = resultHTML(byId(D.id)); };
+  App.ACT['dr-tick'] = a => { const i = +a.dataset.i; D.ticks[i] = a.checked; D.res = score(D.els, D.ticks); D.at = record(D.id, D.lv, D.res, D.at); redrawRes(); };
+  App.ACT['dr-sel'] = a => { if (!D || !D.els) return; const i = +a.dataset.i; if (i < 0 || i >= D.els.length) return; D.sel = i; redrawRes(); const b = $(`.dr-el[data-i="${i}"]`); b && b.scrollIntoView({ block: 'nearest' }); };
+  // ← and → step through the parts while the result is open and nothing is being typed
+  document.addEventListener('keydown', e => { if (!D || !D.els || !$('#dr-res .dr-split') || e.target.closest('input, textarea, [contenteditable]') || e.metaKey || e.ctrlKey || e.altKey) return; const k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!k) return; const i = (D.sel || 0) + k; if (i < 0 || i >= D.els.length) return; e.preventDefault(); D.sel = i; redrawRes(); });
   App.ACT['dr-model'] = () => { D.showModel = !D.showModel; App.render(); };
   App.ACT['dr-reset'] = () => { D.texts = {}; D.at = null; D.els = null; D.ticks = []; D.showModel = false; App.render(); };
 
