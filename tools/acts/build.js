@@ -140,9 +140,66 @@ function tidy(t) {
     .replace(/\s{2,}/g, ' ').trim();
 }
 
+/* ---------- Regulations and Rules (regs.json; texts in Study Material/_regs/json) ----------
+   The same steps with the instruments' own names: "Reg 30 of the LODR Regulations", "regulation 36A of the CIRP
+   Regulations", "LODR, reg 30" (named before), else the regulations the chapter names most. `oreg` / `orule` stand for
+   instruments we have no text for, so their regulations are not credited to another. */
+const REGS = require('./regs.json');
+for (const a of REGS) {
+  const f = path.join(ROOT, 'Study Material', '_regs', 'json', a.id + '.json');
+  if (fs.existsSync(f)) { const secs = JSON.parse(fs.readFileSync(f, 'utf8')); have[a.id] = { a, secs, by: Object.fromEntries(secs.map(x => [x.n, x])) }; }
+}
+const NUM = String.raw`(\d+[A-Z]{0,3}(?:\([0-9A-Za-z]+\))*(?:\s*(?:[–-]|to|,|and|&|or)\s*\d+[A-Z]{0,3}(?:\([0-9A-Za-z]+\))*)*)`;
+const KIND_RE = { reg: new RegExp(String.raw`\b(?:[Rr]eg(?:ulation)?s?\.?)\s?` + NUM, 'g'), rule: new RegExp(String.raw`\b(?:[Rr]ules?)\s?` + NUM, 'g') };
+const KIND_SUB = { reg: /\b(?:clause\s+\(([0-9A-Za-z]+)\)\s+of\s+)?sub-regulation\s+\(([0-9A-Za-z]+)\)\s+of\s+regulation\s+(\d+[A-Z]{0,3})/g,
+  rule: /\b(?:clause\s+\(([0-9A-Za-z]+)\)\s+of\s+)?sub-rule\s+\(([0-9A-Za-z]+)\)\s+of\s+rule\s+(\d+[A-Z]{0,3})/g };
+for (const kind of ['reg', 'rule']) {
+  const list = REGS.filter(a => a.kind === kind); if (!list.length) continue;
+  const res = list.map(a => ({ id: a.id, re: new RegExp(a.re) }));
+  const instAt = after => {                          // the instrument named right after the mention
+    for (const r of res) { const m = after.match(r.re); if (m && m.index <= 14 && /^(?:the\s+|said\s+|SEBI\s*|IBBI\s*|Companies\s*|\(|\s)*$/.test(after.slice(0, m.index))) return r.id; }
+    return null;
+  };
+  const namesIn = str => { const out = []; for (const r of res) for (const m of str.matchAll(new RegExp(r.re.source, 'g'))) out.push([m.index, r.id]); return out.sort((x, y) => x[0] - y[0]); };
+  for (const c of SYLLABUS.courses) for (const ch of c.chapters) {
+    const ts = (LEARN[c.id] || {})[ch.id]; if (!Array.isArray(ts)) continue;
+    const count = {};
+    for (const t of ts) for (const str of strings(t.body)) for (const [, id] of namesIn(str)) count[id] = (count[id] || 0) + 1;
+    const own = Object.entries(count).sort((x, y) => y[1] - x[1]).map(x => x[0])[0];
+    for (const t of ts) { let carry = null;             // the last instrument named earlier in the topic (a list under "PIT Regulations:")
+    for (const b of t.body || []) {
+      if (b.type === 'draft') continue;
+      if (kind === 'reg' && b.type === 'regulation' && b.sec && b.act) {
+        const id = instAt(b.act) || (namesIn(b.act)[0] || [])[1], n = String(b.sec).match(/(\d+[A-Z]{0,3})((?:\([0-9A-Za-z]+\))*)/);
+        if (id && n) add(ch.id, id, n[1], t.id, null, null, n[2] || null);
+      }
+      for (const str of strings(b)) {
+        const names = namesIn(str);
+        const credit = (m, end) => {
+          const after = str.slice(end).replace(/^\s*(?:\([0-9A-Za-z]+\))*\s*,?\s*(?:of|under|in)?\s*/, '');
+          let id = instAt(after);
+          if (!id && /^(?:these|this)\s/.test(after)) id = own;
+          if (!id) { const before = names.filter(x => x[0] < m).pop(); id = before ? before[1] : carry || own; }
+          return id;
+        };
+        for (const m of str.matchAll(KIND_RE[kind])) {
+          const id = credit(m.index, m.index + m[0].length); if (!id) continue;
+          const nums = numbersOf(m[1]), path1 = nums.length === 1 && (m[1].match(/^\d+[A-Z]{0,3}((?:\([0-9A-Za-z]+\))+)/) || [])[1];
+          for (const n of nums) add(ch.id, id, n, t.id, str.slice(Math.max(0, m.index - 70), m.index + m[0].length + 50), path1 ? path1.slice(1).split(')')[0] : null, path1 || null);
+        }
+        for (const m of str.matchAll(KIND_SUB[kind])) {
+          const id = credit(m.index, m.index + m[0].length); if (!id) continue;
+          add(ch.id, id, m[3], t.id, null, m[2], `(${m[2]})` + (m[1] ? `(${m[1]})` : ''));
+        }
+        if (names.length) carry = names[names.length - 1][1];
+      }
+    } }
+  }
+}
+
 // write content/acts
 fs.mkdirSync(OUT, { recursive: true });
-const meta = Object.values(have).map(({ a }) => ({ id: a.id, name: a.name, short: a.short, src: a.src, re: a.re }));
+const meta = Object.values(have).map(({ a }) => ({ id: a.id, name: a.name, short: a.short, src: a.src, re: a.re, kind: a.kind || 'act' }));
 const order = (act, n) => { const i = have[act].secs.findIndex(s => s.n === n); return i; };
 const isDef = (act, n) => /^(definitions|interpretation)\b/i.test((have[act].by[n] || {}).t || '');
 const defs = {}; for (const [id, A] of Object.entries(have)) { const d = A.secs.filter(x => isDef(id, x.n)).map(x => x.n); if (d.length) defs[id] = d; }
@@ -159,7 +216,7 @@ fs.writeFileSync(path.join(OUT, 'index.js'),
 for (const [id, A] of Object.entries(have)) {
   const small = /^(Of|And|The|To|In|For|By|On|Or|Under|With|A|An|At|From|Into|Its|As)$/;
   const chName = c => c.replace(/(— )(.*)$/, (x, d, rest) => d + rest.split(' ').map((w, i) => i && small.test(w) ? w.toLowerCase() : w).join(' '));
-  const keep = A.secs.filter(s => used[id] && used[id].has(s.n)).map(s => ({ n: s.n, t: tidy(s.t), ch: chName(s.ch || ''), p: s.p.map(p => [p[0], p[1], tidy(p[2])]).filter(p => p[2]) }));
+  const keep = A.secs.filter(s => used[id] && used[id].has(s.n)).map(s => ({ n: s.n, t: tidy(s.t), ch: chName(s.ch || ''), p: s.p.map(p => [p[0], p[1], tidy(p[2])]).filter(p => p[2] || p[1]) }));
   fs.writeFileSync(path.join(OUT, id + '.js'), `/* content/acts/${id}.js — ${A.a.name}: the sections the chapters cite, word for word from ${A.a.src}. Built by tools/acts/build.js. */\nACTS.text[${JSON.stringify(id)}] = ${JSON.stringify(keep)};\n`);
   console.log(id, keep.length, 'of', A.secs.length, 'sections,', Math.round(fs.statSync(path.join(OUT, id + '.js')).size / 1024), 'KB');
 }

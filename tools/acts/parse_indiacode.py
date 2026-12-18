@@ -195,6 +195,14 @@ def add(sec, text):
         nest = 1 if st.get('outer') else 0
         if not roman and k == 'a' and st['cl'] and opener and prevp[1] == '':
             st['outer'] = st['cl']; st['cl'] = None; nest = 1   # a list inside a proviso or Explanation
+        R = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii', 'xiii', 'xiv', 'xv']
+        if roman and k in R[1:] and not (st['cl'] and k == expected):      # (ii) goes where its (i) went
+            pr = '(' + R[R.index(k) - 1] + ')'
+            for q in reversed(ps):
+                if q[1] == pr:
+                    ps.append([q[0], '(' + k + ')', m.group(2)]); return
+                if q[1] and q[1] != pr and q[0] < 2 + sub:
+                    break
         if not roman or (st['cl'] and k == expected and not opener):
             st['cl'] = k                                       # a letter clause; (i) after (h), (v) after (u), (x) after (w)
             ps.append([1 + sub + nest, '(' + k + ')', m.group(2)])

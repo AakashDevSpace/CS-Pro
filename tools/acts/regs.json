@@ -1,0 +1,274 @@
+[
+ {
+  "id": "lodr",
+  "kind": "reg",
+  "name": "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+  "short": "LODR",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(\\bLODR\\b|Listing Obligations and Disclosure Requirements)"
+ },
+ {
+  "id": "icdr",
+  "kind": "reg",
+  "name": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018",
+  "short": "ICDR",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(\\bICDR\\b|Issue of Capital and Disclosure Requirements)"
+ },
+ {
+  "id": "sast",
+  "kind": "reg",
+  "name": "SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+  "short": "SAST",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(\\bSAST\\b|Substantial Acquisition of Shares and Takeovers|Takeover (Code|Regulations))"
+ },
+ {
+  "id": "pit",
+  "kind": "reg",
+  "name": "SEBI (Prohibition of Insider Trading) Regulations, 2015",
+  "short": "PIT",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(\\bPIT\\b|Prohibition of Insider Trading|Insider Trading Regulations)"
+ },
+ {
+  "id": "delist",
+  "kind": "reg",
+  "name": "SEBI (Delisting of Equity Shares) Regulations, 2021",
+  "short": "Delisting",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Delisting of Equity Shares\\) Regulations|Delisting Regulations|Delisting Regs)"
+ },
+ {
+  "id": "buyback",
+  "kind": "reg",
+  "name": "SEBI (Buy-Back of Securities) Regulations, 2018",
+  "short": "Buy-back",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Buy-?[Bb]ack of Securities\\) Regulations|Buy-?[Bb]ack Regulations|Buy-?[Bb]ack Regs)"
+ },
+ {
+  "id": "sbeb",
+  "kind": "reg",
+  "name": "SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021",
+  "short": "SBEB",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(\\bSBEB\\b|Share Based Employee Benefits)"
+ },
+ {
+  "id": "ncs",
+  "kind": "reg",
+  "name": "SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021",
+  "short": "NCS",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(\\bNCS Regulations\\b|\\bNCS Regs\\b|Listing of Non-Convertible Securities\\) Regulations)"
+ },
+ {
+  "id": "aif",
+  "kind": "reg",
+  "name": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "short": "AIF",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(AIF Regulations|AIF Regs|Alternative Investment Funds\\) Regulations)"
+ },
+ {
+  "id": "reit",
+  "kind": "reg",
+  "name": "SEBI (Real Estate Investment Trusts) Regulations, 2014",
+  "short": "REIT",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(REIT Regulations|REIT Regs|Real Estate Investment Trusts\\) Regulations)"
+ },
+ {
+  "id": "invit",
+  "kind": "reg",
+  "name": "SEBI (Infrastructure Investment Trusts) Regulations, 2014",
+  "short": "InvIT",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(InvIT Regulations|InvIT Regs|Infrastructure Investment Trusts\\) Regulations)"
+ },
+ {
+  "id": "dp",
+  "kind": "reg",
+  "name": "SEBI (Depositories and Participants) Regulations, 2018",
+  "short": "D&P",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Depositories and Participants\\) Regulations|D&P Regulations|\\(D&P\\))"
+ },
+ {
+  "id": "ra",
+  "kind": "reg",
+  "name": "SEBI (Research Analysts) Regulations, 2014",
+  "short": "RA",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Research Analysts?\\) Regulations|RA Regulations|RA Regs)"
+ },
+ {
+  "id": "ia",
+  "kind": "reg",
+  "name": "SEBI (Investment Advisers) Regulations, 2013",
+  "short": "IA",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Investment Advisers\\) Regulations|IA Regulations|IA Regs)"
+ },
+ {
+  "id": "pms",
+  "kind": "reg",
+  "name": "SEBI (Portfolio Managers) Regulations, 2020",
+  "short": "PMS",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Portfolio Managers\\) Regulations, 2020|PMS Regulations|PMS Regs)"
+ },
+ {
+  "id": "settle",
+  "kind": "reg",
+  "name": "SEBI (Settlement Proceedings) Regulations, 2018",
+  "short": "Settlement",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Settlement Proceedings\\) Regulations|Settlement Regulations)"
+ },
+ {
+  "id": "secc",
+  "kind": "reg",
+  "name": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018",
+  "short": "SECC",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Stock Exchanges and Clearing Corporations\\) Regulations|SECC Regulations)"
+ },
+ {
+  "id": "intermed",
+  "kind": "reg",
+  "name": "SEBI (Intermediaries) Regulations, 2008",
+  "short": "Intermediaries",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(\\(Intermediaries\\) Regulations|Intermediaries Regulations)"
+ },
+ {
+  "id": "pfutp",
+  "kind": "reg",
+  "name": "SEBI (Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market) Regulations, 2003",
+  "short": "PFUTP",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(\\bPFUTP\\b|Fraudulent and Unfair Trade Practices)"
+ },
+ {
+  "id": "cra",
+  "kind": "reg",
+  "name": "SEBI (Credit Rating Agencies) Regulations, 1999",
+  "short": "CRA",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Credit Rating Agencies\\) Regulations|CRA Regulations)"
+ },
+ {
+  "id": "dt",
+  "kind": "reg",
+  "name": "SEBI (Debenture Trustees) Regulations, 1993",
+  "short": "DT",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Debenture Trustees\\) Regulations|DT Regulations)"
+ },
+ {
+  "id": "mb",
+  "kind": "reg",
+  "name": "SEBI (Merchant Bankers) Regulations, 1992",
+  "short": "Merchant Bankers",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(Merchant Bankers\\) Regulations|MB Regulations)"
+ },
+ {
+  "id": "kra",
+  "kind": "reg",
+  "name": "SEBI {KYC (Know Your Client) Registration Agency} Regulations, 2011",
+  "short": "KRA",
+  "src": "SEBI (consolidated text, as amended, sebi.gov.in)",
+  "re": "(SEBI \\{?KYC|KYC \\(Know Your Client\\) Registration Agency\\}? Regulations, 2011)"
+ },
+ {
+  "id": "cirp",
+  "kind": "reg",
+  "name": "IBBI (Insolvency Resolution Process for Corporate Persons) Regulations, 2016",
+  "short": "CIRP Regulations",
+  "src": "IBBI (consolidated text, as amended, ibbi.gov.in)",
+  "re": "(CIRP Regulations|CIRP Regs|Insolvency Resolution Process for Corporate Persons\\) Regulations)"
+ },
+ {
+  "id": "liq",
+  "kind": "reg",
+  "name": "IBBI (Liquidation Process) Regulations, 2016",
+  "short": "Liquidation Regulations",
+  "src": "IBBI (consolidated text, as amended, ibbi.gov.in)",
+  "re": "((?<!Voluntary )Liquidation Process\\) Regulations|(?<!Voluntary )Liquidation Regulations|(?<!Voluntary )Liquidation Regs)"
+ },
+ {
+  "id": "vliq",
+  "kind": "reg",
+  "name": "IBBI (Voluntary Liquidation Process) Regulations, 2017",
+  "short": "Voluntary Liquidation Regulations",
+  "src": "IBBI (consolidated text, as amended, ibbi.gov.in)",
+  "re": "(Voluntary Liquidation Process\\) Regulations|Voluntary Liquidation Regulations|Voluntary Liquidation Regs)"
+ },
+ {
+  "id": "prepack",
+  "kind": "reg",
+  "name": "IBBI (Pre-packaged Insolvency Resolution Process) Regulations, 2021",
+  "short": "PPIRP Regulations",
+  "src": "IBBI (consolidated text, as amended, ibbi.gov.in)",
+  "re": "(Pre-?[Pp]ackaged Insolvency Resolution Process\\) Regulations|PPIRP Regulations|Pre-pack Regulations)"
+ },
+ {
+  "id": "ipreg",
+  "kind": "reg",
+  "name": "IBBI (Insolvency Professionals) Regulations, 2016",
+  "short": "IP Regulations",
+  "src": "IBBI (consolidated text, as amended, ibbi.gov.in)",
+  "re": "(Insolvency Professionals\\) Regulations|IP Regulations|IP Regs)"
+ },
+ {
+  "id": "ipa",
+  "kind": "reg",
+  "name": "IBBI (Model Bye-Laws and Governing Board of Insolvency Professional Agencies) Regulations, 2016",
+  "short": "IPA Regulations",
+  "src": "IBBI (consolidated text, as amended, ibbi.gov.in)",
+  "re": "(Insolvency Professional Agencies\\) Regulations|IPA Regulations)"
+ },
+ {
+  "id": "iu",
+  "kind": "reg",
+  "name": "IBBI (Information Utilities) Regulations, 2017",
+  "short": "IU Regulations",
+  "src": "IBBI (consolidated text, as amended, ibbi.gov.in)",
+  "re": "(Information Utilities\\) Regulations|IU Regulations)"
+ },
+ {
+  "id": "pgirp",
+  "kind": "reg",
+  "name": "IBBI (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019",
+  "short": "PG IRP Regulations",
+  "src": "IBBI (consolidated text, as amended, ibbi.gov.in)",
+  "re": "(Insolvency Resolution Process for Personal Guarantors)"
+ },
+ {
+  "id": "pgbp",
+  "kind": "reg",
+  "name": "IBBI (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019",
+  "short": "PG Bankruptcy Regulations",
+  "src": "IBBI (consolidated text, as amended, ibbi.gov.in)",
+  "re": "(Bankruptcy Process for Personal Guarantors)"
+ },
+ {
+  "id": "grievance",
+  "kind": "reg",
+  "name": "IBBI (Grievance and Complaint Handling Procedure) Regulations, 2017",
+  "short": "Grievance Regulations",
+  "src": "IBBI (consolidated text, as amended, ibbi.gov.in)",
+  "re": "(Grievance and Complaint Handling)"
+ },
+ {
+  "id": "oreg",
+  "kind": "reg",
+  "name": "Other regulations",
+  "short": "",
+  "src": "",
+  "re": "(IFSCA \\(|International Financial Services Centres Authority \\(|Cross Border Merger\\) Regulations|\\(Combinations?\\) Regulations|Combination Regulations|Mutual Funds\\) Regulations|Foreign Portfolio Investors\\) Regulations|Foreign Venture Capital|Foreign Exchange Management \\((?!Non-debt|Overseas)|FEMA \\(|Payment and Settlement|RBI \\(|Reserve Bank of India \\(|Stock Brokers\\) Regulations|Bankers to an Issue|Custodian\\) Regulations|Registrars to an Issue|Collective Investment Scheme|Procedure for Board Meetings|Securitised Debt|Municipal Debt|Regulatory Fee|Fast Track Insolvency|Fund Management\\) Regulations|Listing\\) Regulations, 2024|Banking\\) Regulations|Insurance|Re-insurance|Capital Market Intermediaries|Bullion|KYC Registration Agency\\) Regulations, 2025|Payment Services|Book-keeping)"
+ }
+]

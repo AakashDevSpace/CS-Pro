@@ -148,6 +148,10 @@
   }
   function view(arg, route) {
     const k = K(route || 'secs'), E = entries(arg), list = E.list.filter(e => kindOf(e.act) === k.id);
+    const many = {}; list.forEach(e => { many[e.act] = (many[e.act] || 0) + 1; });     // the instrument cited most comes first
+    const first = {}; list.forEach((e, i) => { if (!(e.act in first)) first[e.act] = i; });
+    const at = new Map(list.map((e, i) => [e, i]));
+    list.sort((x, y) => (many[y.act] - many[x.act]) || (first[x.act] - first[y.act]) || (at.get(x) - at.get(y)));
     const ready = need(list.map(e => e.act));
     const course = E.course, m = course ? null : R.chapter(arg);
     const back = course ? `<button class="link back" data-go="learn" data-arg="${course.id}">${icon('back')}${esc(course.short)}</button>`
