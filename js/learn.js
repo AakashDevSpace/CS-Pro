@@ -110,6 +110,8 @@
     const m = t.match(/^([\^>~])\s*/); if (m) { cls = { '^': 'c', '>': 'r', '~': 'i' }[m[1]]; t = t.slice(m[0].length); }
     return `<p${cls ? ` class="${cls}"` : ''}>${inline(t, n) || '&nbsp;'}</p>`;
   }
+  // open this draft in Practice → Drafts, with the three recall levels
+  const drillBtn = (key, chId) => { const [ti, bi] = key.split('.').map(Number), t = topicsOf(chId)[ti]; return t ? `<button class="btn quiet small" data-go="practice" data-arg="d:${t.id}~${bi}">Drill it</button>` : ''; };
   function draftBox(b, key, chId) {
     const n = { i: 0 }; let doc = '', rows = [];
     const flush = () => {
@@ -121,7 +123,7 @@
     flush();
     return `<div class="bx draft" data-draft="${key}" data-ch="${chId}"><div class="draft-head"><span class="bx-l">Draft · format</span><h5>${esc(b.title)}</h5></div>
       <div class="draft-doc">${doc}</div>
-      ${n.i ? `<div class="draft-ctl"><button class="btn ghost small" data-act="d-unmask">Unmask</button><button class="btn small" data-act="d-write">Practise: rewrite it</button>
+      ${n.i ? `<div class="draft-ctl"><button class="btn ghost small" data-act="d-unmask">Unmask</button><button class="btn small" data-act="d-write">Practise: rewrite it</button>${drillBtn(key, chId)}
         <span class="muted small">${n.i} grey part${n.i > 1 ? 's' : ''} · click any of them to start writing</span></div>` : ''}</div>`;
   }
   // model text of every focus part, with fields taken out
@@ -432,13 +434,13 @@
   });
   App.ACT['d-compare'] = a => {
     const d = draftEl(a), model = draftModel(d.dataset.ch, d.dataset.draft);
-    let got = 0, total = 0;
+    let got = 0, total = 0; const parts = [];
     d.querySelectorAll('.dcmp').forEach(x => x.remove());
     d.querySelectorAll('.dfocus').forEach(f => {
       const m = plain(model[+f.dataset.n]), typed = f.textContent;
       const mw = Grade.words(m).filter(w => !IGNORE.has(w)), tw = Grade.words(typed);
       const hit = mw.filter(w => tw.some(t => Grade.sim(w, t) >= .8));
-      got += hit.length; total += mw.length;
+      got += hit.length; total += mw.length; parts.push({ n: mw.length, hit: hit.length, cov: mw.length ? hit.length / mw.length : 1 });
       const pc = mw.length ? Math.round(hit.length / mw.length * 100) : 100;
       const shown = esc(m).replace(/[A-Za-z0-9₹%]+/g, w => { const g = Grade.words(w)[0]; return g && !IGNORE.has(g) && !tw.some(t => Grade.sim(g, t) >= .8) ? `<mark>${w}</mark>` : w; });
       f.insertAdjacentHTML('afterend', `<span class="dcmp"><b>${pc}% match.</b> Model: ${shown}</span>`);
@@ -446,6 +448,8 @@
     const pc = total ? Math.round(got / total * 100) : 0, sc = d.querySelector('.draft-score');
     sc.className = `draft-score ${pc >= 80 ? 'good' : pc >= 50 ? 'mid' : 'low'}`;
     sc.textContent = `${pc}% of the model’s key words · missed words highlighted`;
+    // saved as a level-1 attempt in Practice → Drafts (js/drafts.js); a second Compare updates the same attempt
+    if (window.Drafts) { const [ti, bi] = d.dataset.draft.split('.').map(Number), t = topicsOf(d.dataset.ch)[ti]; if (t) d.dataset.at = Drafts.fromLearn(t.id, bi, parts, +d.dataset.at || 0); }
   };
   App.ACT['d-reset'] = () => redraw();
 

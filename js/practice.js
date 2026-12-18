@@ -193,7 +193,7 @@
   let lastCourse = null;
   function setupView() {
     const p = prefs(), courses = SYLLABUS.courses.filter(ready);
-    if (!courses.length) return `<header class="page-head"><h1>Practice</h1></header><section class="card empty"><b>No questions yet</b><p class="muted">Questions arrive with each course’s content.</p></section>`;
+    if (!courses.length) return `<header class="page-head"><h1>Practice</h1>${App.practiceTabs ? App.practiceTabs('q') : ''}</header><section class="card empty"><b>No questions yet</b><p class="muted">Questions arrive with each course’s content.</p></section>`;
     if (!courses.find(c => c.id === p.course)) { p.course = courses[0].id; p.chapter = 'all'; }
     const c = courses.find(x => x.id === p.course), fresh = lastCourse !== c.id; lastCourse = c.id;
     const chs = c.chapters.filter(ch => itemsOf(ch.id).length);
@@ -203,7 +203,7 @@
     const seg = (key, list) => `<div class="seg" data-seg="p-${key}">${list.map(([v, l]) => `<button class="${String(p[key]) === String(v) ? 'on' : ''}" data-act="pset" data-k="${key}" data-v="${v}">${l}</button>`).join('')}</div>`;
     const tile = (ch, i) => `<button class="chp ${p.chapter === ch.id ? 'on' : ''}" style="--i:${fresh ? Math.min(i, 16) : 0};${fresh ? '' : 'animation:none'}" data-act="pset" data-k="chapter" data-v="${ch.id}">
         <span class="chp-n">Ch ${ch.n}</span><b>${esc(ch.title)}</b><span class="chp-m">${fmt(itemsOf(ch.id).length)} questions ${accPill(accuracy(ch.id))}</span></button>`;
-    return `<header class="page-head"><h1>Practice</h1><p class="sub">Fill-in-the-blank and MCQs written from your Learn topics. Every answer shows the sentence it comes from; misses go to Review.</p></header>
+    return `<header class="page-head"><h1>Practice</h1>${App.practiceTabs ? App.practiceTabs('q') : ''}<p class="sub">Fill-in-the-blank and MCQs written from your Learn topics. Every answer shows the sentence it comes from; misses go to Review.</p></header>
       <div class="pset">
         <div class="pset-main">
           <section class="card">
@@ -455,5 +455,6 @@
     if (item && item.type === 'mcq' && /^[1-4a-dA-D]$/.test(e.key)) pick(/\d/.test(e.key) ? +e.key - 1 : 'abcd'.indexOf(e.key.toLowerCase()));
   });
 
-  window.Practice = { itemsOf, byId, source, accuracy };
+  // busy: a set or its results is on screen (js/drafts.js then leaves Practice and Review alone)
+  window.Practice = { itemsOf, byId, source, accuracy, busy: () => !!P };
 })();
