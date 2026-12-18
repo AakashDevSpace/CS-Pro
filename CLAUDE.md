@@ -156,7 +156,7 @@ Keep sessions/attempts/review keyed by id (sync will merge by id).
 6. Freeze: progress deletion + master-password unlock (salted hash).
 7. ~~Ctrl K jump palette~~ — built (screens, chapters, topics).
 8. ~~Practice view controls~~ — wired.
-9. GitHub sync (merge sessions/attempts/review by id; running session shared across devices; deletion must wipe the remote copy) and hosting — last stage.
+9. GitHub sync (merge sessions/attempts/review by id; running session shared across devices; deletion must wipe the remote copy) and hosting — last stage. **Include true push notifications** (Akash, 18 Dec 2026): on a day draft drills are due, a notification every 2 hours until the due drafts are done, delivered even with the app closed and on the phone. Needs a push server, so it waits for the move off GitHub Pages; no open-tab-only version in the meantime.
 10. ~~Name and logo~~ — **Catalyst** (17 Dec 2026), logo `icons/logo.svg`: the letters CS with Ascension's flowing purple, sheen and glint (same SVG technique as Ascension's arch).
 
 **Sidebar:** Achievements and Settings now sit at the bottom of the nav, above the footer (6 Dec 2026).

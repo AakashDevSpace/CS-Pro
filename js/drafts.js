@@ -4,7 +4,12 @@
      1 Grey parts  — the whole document shows; each [[grey part]] is blank and typed in place.
      2 Skeleton    — only short headings and set lines show; every run of body lines is one blank box.
      3 Blank page  — only the title; the whole draft is written in one box.
-   Result (18 Dec 2026, Akash): score strip on top, the parts listed on the left, the chosen part side by side with the model (← → step).
+   Review (redesigned 18 Dec 2026, Akash): Compare turns the page into two columns: my draft as written on the left (read-only,
+   the chosen part lit up; a My draft | Model switch), the evaluation on the right (score, structure at level 3, numbered parts,
+   the chosen part's model text with missed words underlined, its tick; ← → step). Phone: tabs My draft | Evaluation.
+   Level 3 matches each part against the best-fitting stretch of the text (a window of lines or sentences about the part's
+   length), not the whole text, and checks the structure (heading, parties, recitals, operative part, closing, execution block,
+   only those the model has, and their order); its score = 40% parts + 40% key words + 20% structure.
    Marking: each element (a grey part, or a body run at level 2) is matched against what was typed (80% fuzzy word match,
    Grade.coverage); elements at 60% or more come ticked, the rest unticked, and the ticks can be changed as an examiner would.
    Score = half the share of elements ticked + half the share of the model's key words found. {{fields}} are never compared.
@@ -87,7 +92,7 @@
   function record(id, lv, res, at) {
     S.drafts = S.drafts || {};
     const r = S.drafts[id] || (S.drafts[id] = { tries: [] });
-    const t = { at: at || Date.now(), lv, pct: res.pct, el: res.el, kw: res.kw };
+    const t = { at: at || Date.now(), lv, pct: res.pct, el: res.el, kw: res.kw }; if (res.st != null) t.st = res.st;
     const i = r.tries.findIndex(x => x.at === t.at);
     if (i >= 0) r.tries[i] = t; else r.tries.push(t);
     Store.save();
@@ -101,22 +106,88 @@
     const n = modelWords(model).length, cov = n ? Grade.coverage(NOFIELD(model), typed || '') : 1;
     return { n, hit: Math.round(cov * n), cov };
   }
-  // side-by-side marking: words the writer had are washed green, in the model and in their own text alike
-  function hl(text, against) {
-    const aw = Grade.words(NOFIELD(against || ''));
-    return esc(NOFIELD(text || '').replace(/[ \t]+/g, ' ').trim()).replace(/[A-Za-z0-9₹%]+/g, w => { const g = Grade.words(w)[0]; return g && aw.some(t => Grade.sim(g, t) >= .8) ? `<em>${w}</em>` : w; }).replace(/\n/g, '<br>');
+  // the model's text with the key words the writer missed underlined; {{fields}} show as fields, never marked
+  function missHL(model, typed) {
+    const tw = Grade.words(NOFIELD(typed || ''));
+    const has = g => tw.some(t => t === g || (Math.abs(t.length - g.length) <= .2 * Math.max(t.length, g.length) && Grade.sim(g, t) >= .8));
+    return String(model || '').split(/(\{\{.+?\}\})/).map(x => x.startsWith('{{') ? `<span class="dfield">${esc(x.slice(2, -2))}</span>`
+      : x.split(/([A-Za-z0-9₹%]+)/).map((w, i) => { if (!(i % 2)) return esc(w); const g = Grade.words(w)[0]; return g && !has(g) ? `<u>${esc(w)}</u>` : esc(w); }).join('')).join('').replace(/\n/g, '<br>');
   }
-  function score(els, ticks) {
+  function score(els, ticks, st) {
     const n = els.reduce((a, e) => a + e.n, 0), hit = els.reduce((a, e) => a + e.hit, 0);
     const kw = n ? Math.round(hit / n * 100) : 0, el = els.length ? Math.round(els.filter((e, i) => ticks[i]).length / els.length * 100) : 0;
-    return { kw, el, pct: Math.round((kw + el) / 2) };
+    return st == null ? { kw, el, pct: Math.round((kw + el) / 2) } : { kw, el, st, pct: Math.round(.4 * kw + .4 * el + .2 * st) };
+  }
+
+  /* ---------- level 3: windows of the text, and the structure ---------- */
+  // lines of the text; a long line (a draft written as one paragraph) is split into sentences
+  function segments(text) {
+    const out = [];
+    String(text || '').split('\n').forEach((ln, line) => {
+      const t = ln.trim(); if (!t) return;
+      (t.split(/\s+/).length > 40 ? t.split(/(?<=[.;:?!])\s+(?=[A-Z(“"'])/) : [t]).forEach(x => x.trim() && out.push({ t: x.trim(), line, w: Grade.words(x) }));
+    });
+    return out;
+  }
+  function covW(mw, tw) {
+    if (!mw.length) return 1;
+    const used = new Set(); let hit = 0;
+    mw.forEach(w => {
+      let best = -1, bs = 0;
+      for (let i = 0; i < tw.length; i++) {
+        if (used.has(i)) continue; const t = tw[i];
+        if (t === w) { best = i; bs = 1; break; }
+        if (Math.abs(t.length - w.length) > .2 * Math.max(t.length, w.length)) continue;
+        const x = Grade.sim(w, t); if (x > bs) { bs = x; best = i; }
+      }
+      if (bs >= .8) { hit++; used.add(best); }
+    });
+    return hit / mw.length;
+  }
+  // the stretch of consecutive segments (up to 1.6 × the part's key words) that covers the part best
+  function bestWindow(model, segs) {
+    const mw = Grade.words(NOFIELD(model)), cap = Math.max(6, Math.ceil(mw.length * 1.6));
+    const words = (a, b) => segs.slice(a, b + 1).reduce((x, s) => x.concat(s.w), []);
+    let best = { cov: 0, from: -1, to: -1 };
+    for (let i = 0; i < segs.length; i++) {
+      let w = 0, j = i;
+      while (j < segs.length && (j === i || w + segs[j].w.length <= cap)) { w += segs[j].w.length; j++; }
+      const cov = covW(mw, words(i, j - 1));
+      if (cov > best.cov) best = { cov, from: i, to: j - 1 };
+    }
+    while (best.to > best.from && covW(mw, words(best.from, best.to - 1)) >= best.cov) best.to--;
+    return best;
+  }
+  const SECS = [
+    ['heading', 'Heading', null],
+    ['parties', 'Parties', /^\s*((by and between|between|versus|in the matter of)\b|vs\.?\s|to,?\s*$)|\b(of the (one|other|first|second) part|hereinafter (called|referred to))\b/i],
+    ['recitals', 'Recitals or facts', /^\s*(whereas|recitals?|background|(brief )?facts)\b/i],
+    ['operative', 'Operative part', /\b(now (this|therefore|it is)|witnesseth|resolved (that|further)|agreed as follows|it is hereby|hereby (agree|grant|appoint|convey|declare|authori[sz]e|transfer|assign|undertake|confirm|certify)|respectfully (submits?|states?|showeth)|showeth|grounds\b|terms and conditions)/i],
+    ['closing', 'Prayer or closing', /^\s*(prayer|it is,? therefore|wherefore|in witness whereof|yours (faithfully|sincerely|truly)|thanking you)\b/i],
+    ['execution', 'Execution block', /\b(signed,? sealed|witness(es)?\b|signature|sd\/-|verification|deponent|authori[sz]ed signatory|for and on behalf of|place\s*:|date\s*:)/i]
+  ];
+  function sectionsIn(lines) {
+    const ls = lines.map(x => x.trim()).filter(Boolean), pos = {};
+    if (ls.length >= 3 && ls[0].split(/\s+/).length <= 14) pos.heading = 0;
+    SECS.forEach(([k, , re]) => { if (!re) return; const i = ls.findIndex(l => re.test(l)); if (i >= 0) pos[k] = i; });
+    return pos;
+  }
+  // only the sections the model has are asked for; order is checked against the model's order
+  function structure(d, typed) {
+    const mpos = sectionsIn(d.b.lines.map(l => strip(l).replace(/^\|/, '').replace(/\[\[|\]\]/g, '').replace(/\{\{(.+?)\}\}/g, '$1')));
+    const asked = SECS.filter(([k]) => mpos[k] != null).sort((a, b) => mpos[a[0]] - mpos[b[0]]);
+    if (asked.length < 3) return null;
+    const mine = sectionsIn(String(typed || '').split('\n'));
+    const secs = asked.map(([k, label]) => ({ k, label, found: mine[k] != null }));
+    const at = secs.filter(x => x.found).map(x => mine[x.k]), order = at.every((v, i) => !i || v >= at[i - 1]);
+    return { secs, order, pct: Math.max(0, Math.round(at.length / secs.length * 100) - (order ? 0 : 20)) };
   }
 
   /* ---------- the drill state for the open draft ---------- */
-  let D = null;   // { id, lv, texts:{}, at, els, ticks, showModel }
+  let D = null;   // { id, lv, texts:{}, at, els, ticks, showModel, mode:'write'|'review', pane:'mine'|'model', tab:'draft'|'eval', sel, st, segs }
   const prefs = () => (S.settings.practice.drafts = Object.assign({ course: 'drafting', show: 'all', lv: 1 }, S.settings.practice.drafts || {}));
   function open(id) {
-    if (!D || D.id !== id) D = { id, lv: prefs().lv, texts: {}, at: null, els: null, ticks: [], showModel: false };
+    if (!D || D.id !== id) D = { id, lv: prefs().lv, texts: {}, at: null, els: null, ticks: [], showModel: false, mode: 'write', pane: 'mine', tab: 'eval' };
   }
 
   /* ---------- rendering a level ---------- */
@@ -154,21 +225,24 @@
   }
   function docL3(d) {
     return `<div class="bx draft writing dr-doc"><div class="draft-head"><span class="bx-l">Draft · blank page</span><h5>${esc(d.b.title)}</h5></div>
-      <p class="muted small">Write the whole draft: heading, parties, recitals, operative part, prayer or closing, and the execution block, with names, dates, places and signature lines as you would in the exam (assume facts).</p>
       <textarea class="dblank" data-dk="all" rows="22" spellcheck="false" aria-label="Write the whole draft">${esc(D.texts.all || '')}</textarea></div>`;
   }
   // the model with grey parts shown (lineHTML drops them, so rebuild with the text in)
+  const modelDoc = d => P(d).lines.map(l => lineHTML(l, j => `<span class="dfocus">${inl(l.grey[j])}</span>`)).join('');
   function modelFull(d) {
-    const p = P(d);
-    const doc = p.lines.map(l => lineHTML(l, j => `<span class="dfocus">${inl(l.grey[j])}</span>`)).join('');
-    return `<div class="bx draft unmasked dr-model"><div class="draft-head"><span class="bx-l">Model draft</span><h5>${esc(d.b.title)}</h5></div><div class="draft-doc">${doc}</div></div>`;
+    return `<div class="bx draft unmasked dr-model"><div class="draft-head"><span class="bx-l">Model draft</span><h5>${esc(d.b.title)}</h5></div><div class="draft-doc">${modelDoc(d)}</div></div>`;
   }
 
   /* ---------- compare ---------- */
   function elements(d, lv) {
     const p = P(d);
     const list = lv === 2 && p.runs.length ? p.runs : p.parts.length ? p.parts : p.runs;
-    const els = list.map(e => Object.assign({ k: e.k, label: e.label || 'Part', model: e.model, typed: lv === 3 ? (D.texts.all || '') : (D.texts[e.k] || '') }, markEl(e.model, lv === 3 ? (D.texts.all || '') : (D.texts[e.k] || ''))));
+    const segs = D.segs = lv === 3 ? segments(D.texts.all) : null;
+    const els = list.map(e => {
+      if (!segs) return Object.assign({ k: e.k, label: e.label || 'Part', model: e.model, typed: D.texts[e.k] || '' }, markEl(e.model, D.texts[e.k] || ''));
+      const w = bestWindow(e.model, segs), n = modelWords(e.model).length;
+      return { k: e.k, label: e.label || 'Part', model: e.model, typed: w.from < 0 ? '' : segs.slice(w.from, w.to + 1).map(x => x.t).join(' '), win: w, n, hit: Math.round(w.cov * n), cov: n ? w.cov : 1 };
+    });
     const part = particulars(p, lv); if (part) els.push(part);
     return els;
   }
@@ -189,47 +263,97 @@
     const d = byId(D.id); if (!d) return;
     const fresh = !D.els;
     D.els = elements(d, D.lv);
+    D.st = D.lv === 3 ? structure(d, D.texts.all) : null;
     if (fresh || D.ticks.length !== D.els.length) D.ticks = D.els.map(e => e.cov >= TICK);
-    const res = score(D.els, D.ticks);
+    const res = score(D.els, D.ticks, D.st ? D.st.pct : null);
     D.at = record(D.id, D.lv, res, D.at);
     D.res = res;
-    if (fresh) { D.anim = true; const miss = D.ticks.indexOf(false); D.sel = miss < 0 ? 0 : miss; }
+    if (fresh) { D.anim = true; D.mode = 'review'; D.tab = 'eval'; D.pane = 'mine'; const miss = D.ticks.indexOf(false); D.sel = miss < 0 ? 0 : miss; }
   }
   function ring(pct, ok, anim) {
     const len = 2 * Math.PI * 44, cls = ok ? 'pr-ok' : pct >= 50 ? 'pr-mid' : 'pr-no';
     return `<div class="pring dr-ring${anim ? '' : ' still'}"><svg viewBox="0 0 100 100"><circle class="pr-bg" cx="50" cy="50" r="44"/><circle class="pr-fg ${cls}" cx="50" cy="50" r="44" style="--len:${len.toFixed(1)};stroke-dasharray:${len.toFixed(1)};stroke-dashoffset:${(len * (1 - Math.min(100, pct) / 100)).toFixed(1)}"/></svg><div><b>${pct}%</b><span>${ok ? 'Passed' : 'Pass is 70%'}</span></div></div>`;
   }
+  /* ---------- review: my draft on the left ---------- */
+  const isFx = e => e && e.fields;
+  function mineDoc(d) {
+    const p = P(d), sel = D.els[D.sel] || {}, fx = isFx(sel);
+    const fld = k => { const v = (D.texts[k] || '').trim(); return `<span class="dr-fld${v ? '' : ' empty'}">${v ? esc(v) : '&nbsp;'}</span>`; };
+    const mark = (i, text, block) => { const e = D.els[i], t = (text || '').trim(), cls = `dr-mine ${D.ticks[i] ? 'ok' : 'no'}${i === D.sel ? ' hit' : ''}${t ? '' : ' empty'}${block ? ' blk' : ''}`;
+      return `<${block ? 'div' : 'span'} class="${cls}" data-act="dr-sel" data-i="${i}" title="${esc(e ? e.label : '')}">${t ? esc(t).replace(/\n/g, '<br>') : 'nothing written'}</${block ? 'div' : 'span'}>`; };
+    let html;
+    if (D.lv === 3) {
+      const segs = D.segs || [], w = !fx && sel.win ? sel.win : { from: -1, to: -1 }, lines = String(D.texts.all || '').split('\n');
+      html = lines.map((ln, li) => { const ss = segs.map((x, si) => [x, si]).filter(([x]) => x.line === li);
+        return ss.length ? `<p>${ss.map(([x, si]) => `<span class="dr-seg${si >= w.from && si <= w.to ? ' hit' : ''}">${esc(x.t)}</span>`).join(' ')}</p>` : '<p>&nbsp;</p>'; }).join('');
+    } else if (D.lv === 1) {
+      let n = 0, f = 0;
+      html = p.lines.map(l => { const start = n; n += l.grey.length; return lineHTML(l, j => mark(start + j, D.texts['p' + (start + j)]), () => fld('f' + f++)); }).join('');
+    } else {
+      const seen = new Set(); let f = 0;
+      html = p.lines.map(l => {
+        if (l.set) return lineHTML(l, () => '', () => fld('f' + f++));
+        if (seen.has(l.run)) return '';
+        seen.add(l.run); const i = p.runs.findIndex(r => r.k === l.run);
+        return mark(i, D.texts[l.run], true);
+      }).join('');
+    }
+    return `<div class="draft-doc${fx ? ' fx' : ''}">${html}</div>`;
+  }
+  function leftHTML(d) {
+    const lv = LEVELS.find(([v]) => v === D.lv)[1], mine = D.pane !== 'model';
+    return `<div class="dr-lh"><div class="seg" data-seg="dr-pane"><button class="${mine ? 'on' : ''}" data-act="dr-pane" data-v="mine">My draft</button><button class="${mine ? '' : 'on'}" data-act="dr-pane" data-v="model">Model</button></div>
+        <span class="dr-lh-a"><button class="btn quiet" data-act="dr-edit">Edit my draft</button><button class="btn quiet" data-act="dr-reset">Start again</button></span></div>
+      <div class="bx draft unmasked dr-sheet${mine ? '' : ' model'}"><div class="draft-head"><span class="bx-l">${mine ? `My draft · ${lv}` : 'Model draft'}</span><h5>${esc(d.b.title)}</h5></div>
+        <div id="dr-left-doc">${mine ? mineDoc(d) : `<div class="draft-doc">${modelDoc(d)}</div>`}</div></div>`;
+  }
+
+  /* ---------- review: the evaluation on the right ---------- */
+  function ring(pct, ok, anim) {
+    const len = 2 * Math.PI * 44, cls = ok ? 'pr-ok' : pct >= 50 ? 'pr-mid' : 'pr-no';
+    return `<div class="pring dr-ring${anim ? '' : ' still'}"><svg viewBox="0 0 100 100"><circle class="pr-bg" cx="50" cy="50" r="44"/><circle class="pr-fg ${cls}" cx="50" cy="50" r="44" style="--len:${len.toFixed(1)};stroke-dasharray:${len.toFixed(1)};stroke-dashoffset:${(len * (1 - Math.min(100, pct) / 100)).toFixed(1)}"/></svg><div><b>${pct}%</b><span>${ok ? 'Passed' : 'Pass is 70%'}</span></div></div>`;
+  }
   function paneHTML(e, i) {
-    const n = D.els.length, ticked = D.ticks[i];
-    const mine = e.fields ? (D.lv === 3 ? `<p>${e.hit} of ${e.n} signs found: a date, a place and a signature line.</p>` : `<p>${e.hit} of ${e.n} blanks filled in.</p>`)
-      : e.typed.trim() ? `<p>${hl(e.typed, e.model)}</p>` : '<p class="dr-none">Nothing written for this part.</p>';
-    const model = e.fields ? `<p>${esc(D.lv === 3 ? e.model : 'Every name, date, place and number the blanks ask for, as in the exam.')}</p>` : `<p>${hl(e.model, e.typed)}</p>`;
+    const n = D.els.length;
+    const body = e.fields
+      ? `<p class="dr-fxnote">${D.lv === 3 ? `${e.hit} of ${e.n} found: a date, a place and a signature line.` : `${e.hit} of ${e.n} blanks filled in: names, dates, places and numbers.`}</p>`
+      : `<div class="dr-q"><h6>Model</h6><p>${e.typed.trim() ? missHL(e.model, e.typed) : missHL(e.model, e.model)}</p></div>
+         <div class="dr-q dr-yours"><h6>You wrote</h6><p>${e.typed.trim() ? esc(e.typed).replace(/\n/g, '<br>') : '<span class="dr-none">Nothing written for this part.</span>'}</p></div>`;
     return `<div class="dr-pane">
       <div class="dr-pane-h"><div><span class="dr-step">Part ${i + 1} of ${n}</span><h3>${esc(e.label || 'Part ' + (i + 1))}</h3></div>
         <div class="dr-nav"><button class="dr-navb" data-act="dr-sel" data-i="${i - 1}" ${i ? '' : 'disabled'} aria-label="Previous part">${icon('back')}</button><button class="dr-navb" data-act="dr-sel" data-i="${i + 1}" ${i < n - 1 ? '' : 'disabled'} aria-label="Next part">${icon('next')}</button></div></div>
-      <div class="dr-cmp${D.lv === 3 && !e.fields ? ' long' : ''}"><div class="dr-col"><h6>You wrote</h6>${mine}</div><div class="dr-col model"><h6>Model</h6>${model}</div></div>
-      <div class="dr-pane-f"><label class="dr-cover"><input type="checkbox" data-act="dr-tick" data-i="${i}" ${ticked ? 'checked' : ''}><span>Counts as covered</span></label>
-        ${e.fields ? '' : `<span class="muted small">${Math.round(e.cov * 100)}% of its key words · <i class="dr-key"></i> words you had</span>`}</div>
+      ${body}
+      <div class="dr-pane-f"><label class="dr-cover"><input type="checkbox" data-act="dr-tick" data-i="${i}" ${D.ticks[i] ? 'checked' : ''}><span>Counts as covered</span></label>
+        ${e.fields ? '' : `<span class="muted small">${Math.round(e.cov * 100)}% of its key words · <u>underlined</u> = missed</span>`}</div>
     </div>`;
   }
-  function resultHTML(d) {
-    if (!D.els) return '';
+  function evalHTML(d) {
     const r = D.res, ok = r.pct >= PASS, s = sched(d.id), got = D.ticks.filter(Boolean).length;
     const next = s.due ? (s.due === today() ? 'today' : s.due === addDays(today(), 1) ? 'tomorrow' : Store.parse(s.due).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })) : '';
     const sel = D.sel = Math.max(0, Math.min(D.els.length - 1, D.sel || 0)), anim = D.anim; D.anim = false;
-    return `<section class="card dr-res">
-      <div class="dr-sum">${ring(r.pct, ok, anim)}
+    const st = D.st;
+    return `<div class="dr-sum">${ring(r.pct, ok, anim)}
         <div class="dr-sum-m"><h2>${ok ? 'Well drafted.' : 'Worth another go.'}</h2>
-          <div class="dr-facts"><span><b>${got}/${D.els.length}</b> parts covered</span><span><b>${r.kw}%</b> key words</span>${next ? `<span>Back <b>${next}</b></span>` : ''}</div>
-          <p class="muted small">Go through the parts and untick or tick each as an examiner would; the score updates this attempt.</p></div></div>
-      <div class="dr-split">
-        <ol class="dr-els" aria-label="Parts of the draft">${D.els.map((e, i) => `<li><button class="dr-el${i === sel ? ' sel' : ''}${D.ticks[i] ? ' on' : ''}" data-act="dr-sel" data-i="${i}" aria-current="${i === sel}">
-          <span class="dr-n">${D.ticks[i] ? icon('check') : i + 1}</span><span class="dr-el-l">${esc(e.label || 'Part ' + (i + 1))}</span><span class="dr-el-p">${e.fields ? `${e.hit}/${e.n}` : Math.round(e.cov * 100) + '%'}</span></button></li>`).join('')}</ol>
-        ${paneHTML(D.els[sel], sel)}
-      </div>
-    </section>`;
+          <div class="dr-facts"><span><b>${got}/${D.els.length}</b> parts</span><span><b>${r.kw}%</b> key words</span>${st ? `<span><b>${st.pct}%</b> structure</span>` : ''}${next ? `<span>Back <b>${next}</b></span>` : ''}</div></div></div>
+      ${st ? `<div class="dr-blk"><h6>Structure</h6><ul class="dr-st">${st.secs.map(x => `<li class="${x.found ? 'ok' : 'no'}">${icon(x.found ? 'check' : 'close')}${esc(x.label)}</li>`).join('')}</ul>
+        ${st.order ? '' : '<p class="dr-warn">The sections are not in the model\'s order.</p>'}</div>` : ''}
+      <div class="dr-blk"><div class="dr-blk-h"><h6>Parts</h6><span class="muted small">Tick or untick each as an examiner would</span></div>
+        <div class="dr-chips">${D.els.map((e, i) => `<button class="dr-chip${D.ticks[i] ? ' on' : ''}${i === sel ? ' sel' : ''}" data-act="dr-sel" data-i="${i}" title="${esc(e.label || '')}" aria-label="Part ${i + 1}: ${esc(e.label || '')}">${D.ticks[i] ? icon('check') : i + 1}</button>`).join('')}</div></div>
+      ${paneHTML(D.els[sel], sel)}`;
   }
-  const redrawRes = () => { const z = $('#dr-res'); if (z) z.innerHTML = resultHTML(byId(D.id)); };
+  function reviewHTML(d) {
+    const t = D.tab === 'eval' ? 'eval' : D.pane === 'model' ? 'model' : 'draft', b = (v, l) => `<button class="${t === v ? 'on' : ''}" data-act="dr-tab" data-v="${v}">${l}</button>`;
+    return `<div class="seg dr-ptabs" data-seg="dr-tab">${b('draft', 'My draft')}${b('model', 'Model')}${b('eval', 'Evaluation')}</div>
+      <div class="dr-review" data-tab="${D.tab === 'eval' ? 'eval' : 'draft'}"><div class="dr-left">${leftHTML(d)}</div><aside class="card dr-right" id="dr-res" aria-label="Evaluation">${evalHTML(d)}</aside></div>`;
+  }
+  // picking a part redraws both columns and brings the lit lines into view
+  function redraw(scroll) {
+    const d = byId(D.id), r = $('#dr-res'), l = $('#dr-left-doc');
+    if (r) r.innerHTML = evalHTML(d);
+    if (l && D.pane !== 'model') l.innerHTML = mineDoc(d);
+    const c = $(`.dr-chip[data-i="${D.sel}"]`); c && c.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    if (scroll) { const h = $('#dr-left-doc .hit'); if (h && h.offsetParent) { const b = h.getBoundingClientRect(); if (b.top < 70 || b.bottom > innerHeight - 20) h.scrollIntoView({ block: 'center', behavior: 'smooth' }); } }
+  }
 
   /* ---------- views ---------- */
   App.practiceTabs = on => `<div class="seg ptabs" data-seg="p-tab"><button class="${on === 'q' ? 'on' : ''}" data-act="ptab" data-v="q">Questions</button><button class="${on === 'd' ? 'on' : ''}" data-act="ptab" data-v="d">Drafts${dueList().length ? ` <small>${dueList().length} due</small>` : ''}</button></div>`;
@@ -271,16 +395,17 @@
     open(id);
     const s = sched(id), pp = P(d);
     const lvls = LEVELS.filter(([v]) => v !== 2 || pp.runs.length).map(([v, l]) => `<button class="${D.lv === v ? 'on' : ''}" data-act="dr-lv" data-v="${v}">${l}${s.best[v] != null ? ` <small>${s.best[v]}%</small>` : ''}</button>`).join('');
-    const doc = D.lv === 1 ? docL1(d) : D.lv === 2 ? docL2(d) : docL3(d);
-    return `<header class="page-head dr-head"><button class="back" data-go="practice" data-arg="drafts">${icon('back')}All drafts</button>
+    const head = `<header class="page-head dr-head"><button class="back" data-go="practice" data-arg="drafts">${icon('back')}All drafts</button>
         <p class="dr-crumb">${esc(d.course.short)} · Ch ${d.ch.n} · ${esc(d.topic.title)}</p><h1>${esc(d.b.title)}</h1>
-        <div class="dr-bar"><div class="seg" data-seg="dr-lv">${lvls}</div>${statusPill(s)}</div></header>
+        <div class="dr-bar"><div class="seg" data-seg="dr-lv">${lvls}</div>${statusPill(s)}</div></header>`;
+    if (D.mode === 'review' && D.els) return head + reviewHTML(d);
+    const doc = D.lv === 1 ? docL1(d) : D.lv === 2 ? docL2(d) : docL3(d);
+    return `${head}
       ${doc}
       <div class="draft-ctl dr-ctl"><button class="btn" data-act="dr-compare">${icon('check')}${D.els ? 'Compare again' : 'Compare with the model'}</button>
         <button class="btn ghost" data-act="dr-model">${D.showModel ? 'Hide the model' : 'Show the model'}</button>
         <button class="btn quiet" data-act="dr-reset">Start again</button>
         <button class="btn quiet" data-go="learn" data-arg="t:${d.topic.id}">Read the topic</button></div>
-      <div id="dr-res">${resultHTML(d)}</div>
       ${D.showModel ? modelFull(d) : ''}`;
   }
 
@@ -309,14 +434,18 @@
   document.addEventListener('input', e => { const f = e.target.closest('[data-dk]'); if (f && D) D.texts[f.dataset.dk] = f.value != null && f.tagName === 'TEXTAREA' ? f.value : f.textContent; });
   App.ACT.ptab = a => { prefs().tab = a.dataset.v; if (a.dataset.show) prefs().show = a.dataset.show; Store.save(); App.go('practice', a.dataset.v === 'd' ? 'drafts' : 'q'); };
   App.ACT['dl-set'] = a => { prefs()[a.dataset.k] = a.dataset.v; Store.save(); App.render(); };
-  App.ACT['dr-lv'] = a => { const v = +a.dataset.v; if (v === D.lv) return; D.lv = prefs().lv = v; D.texts = {}; D.at = null; D.els = null; D.ticks = []; Store.save(); App.render(); };
-  App.ACT['dr-compare'] = () => { if (!D) return; const typed = Object.values(D.texts).join(' ').trim(); if (!typed) { toast('Write something first.'); return; } D.els = null; compare(); App.render(); setTimeout(() => { const r = $('#dr-res'); r && r.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); };
-  App.ACT['dr-tick'] = a => { const i = +a.dataset.i; D.ticks[i] = a.checked; D.res = score(D.els, D.ticks); D.at = record(D.id, D.lv, D.res, D.at); redrawRes(); };
-  App.ACT['dr-sel'] = a => { if (!D || !D.els) return; const i = +a.dataset.i; if (i < 0 || i >= D.els.length) return; D.sel = i; redrawRes(); const b = $(`.dr-el[data-i="${i}"]`); b && b.scrollIntoView({ block: 'nearest' }); };
-  // ← and → step through the parts while the result is open and nothing is being typed
-  document.addEventListener('keydown', e => { if (!D || !D.els || !$('#dr-res .dr-split') || e.target.closest('input, textarea, [contenteditable]') || e.metaKey || e.ctrlKey || e.altKey) return; const k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!k) return; const i = (D.sel || 0) + k; if (i < 0 || i >= D.els.length) return; e.preventDefault(); D.sel = i; redrawRes(); });
+  App.ACT['dr-lv'] = a => { const v = +a.dataset.v; if (v === D.lv) return; D.lv = prefs().lv = v; D.texts = {}; D.at = null; D.els = null; D.ticks = []; D.mode = 'write'; Store.save(); App.render(); };
+  App.ACT['dr-compare'] = () => { if (!D) return; const typed = Object.values(D.texts).join(' ').trim(); if (!typed) { toast('Write something first.'); return; } D.els = null; compare(); App.render(); setTimeout(() => { const r = $('.dr-ptabs'); r && r.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); };
+  App.ACT['dr-tick'] = a => { const i = +a.dataset.i; D.ticks[i] = a.checked; D.res = score(D.els, D.ticks, D.st ? D.st.pct : null); D.at = record(D.id, D.lv, D.res, D.at); redraw(); };
+  App.ACT['dr-sel'] = a => { if (!D || !D.els) return; const i = +a.dataset.i; if (i < 0 || i >= D.els.length) return; D.sel = i; redraw(true); };
+  App.ACT['dr-edit'] = () => { D.mode = 'write'; App.render(); setTimeout(() => { const f = $('.dr-doc [data-dk]'); f && f.scrollIntoView({ block: 'center' }); }, 60); };
+  App.ACT['dr-pane'] = a => { D.pane = a.dataset.v; App.render(); };
+  // phone: My draft | Model | Evaluation
+  App.ACT['dr-tab'] = a => { const v = a.dataset.v; D.tab = v === 'eval' ? 'eval' : 'draft'; if (v !== 'eval') D.pane = v === 'model' ? 'model' : 'mine'; App.render(); };
+  // ← and → step through the parts while the evaluation is open and nothing is being typed
+  document.addEventListener('keydown', e => { if (!D || D.mode !== 'review' || !D.els || !$('.dr-review') || e.target.closest('input, textarea, [contenteditable]') || e.metaKey || e.ctrlKey || e.altKey) return; const k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!k) return; const i = (D.sel || 0) + k; if (i < 0 || i >= D.els.length) return; e.preventDefault(); D.sel = i; redraw(true); });
   App.ACT['dr-model'] = () => { D.showModel = !D.showModel; App.render(); };
-  App.ACT['dr-reset'] = () => { D.texts = {}; D.at = null; D.els = null; D.ticks = []; D.showModel = false; App.render(); };
+  App.ACT['dr-reset'] = () => { D.texts = {}; D.at = null; D.els = null; D.ticks = []; D.showModel = false; D.mode = 'write'; App.render(); };
 
   // Learn's own grey-part compare records a level-1 attempt too
   function fromLearn(topicId, bi, perPart, at) {
@@ -324,5 +453,5 @@
     return record(idFor(topicId, bi), 1, res, at);
   }
 
-  window.Drafts = { index, live, isOn, byId, idFor, sched, dueList, record, fromLearn, parse };
+  window.Drafts = { index, live, isOn, byId, idFor, sched, dueList, record, fromLearn, parse, segments, structure };
 })();
