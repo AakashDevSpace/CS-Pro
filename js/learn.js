@@ -255,7 +255,7 @@
     if (a.startsWith('ch:')) return chapterView(a.slice(3));
     if (a.startsWith('cases:')) return casesView(a.slice(6).split(':')[0]);
     if (a.startsWith('refs:')) return refsView(a.slice(5));
-    if (a.startsWith('secs:')) return Sections.view(a.slice(5));
+    { const k = /^(secs|regs|rules):/.exec(a); if (k && window.Sections) return Sections.view(a.slice(k[0].length), k[1]); }
     if (a) return courseView(a);
     return homeView();
   };
@@ -273,9 +273,8 @@
   function courseView(id) {
     const c = course(id);
     if (!c) return homeView();
-    const nSecs = window.Sections ? Sections.countCourse(id) : 0;
     return `<header class="page-head"><button class="link back" data-go="learn">${icon('back')}Learn</button><h1>${esc(c.name)}</h1>
-      ${nSecs ? `<button class="btn small ghost secs-all" data-go="learn" data-arg="secs:${id}">${icon('statute')}Section List · ${nSecs} Sections</button>` : ''}</header>
+      ${listPills(id)}</header>
       <section class="card"><ul class="chapters">${c.chapters.map(ch => {
         const n = topicsOf(ch.id).length, r = readIn(ch.id);
         return `<li class="${n && r === n ? 'done' : ''}"><span class="ch-n">${ch.n}</span><div class="ch-t"><b>${esc(ch.title)}</b>
@@ -289,24 +288,30 @@
     const n = (k, one, many) => `${k} ${k === 1 ? one : many}`;
     return [st && n(st, 'Case Study', 'Case Studies'), cl && n(cl, 'Case Law', 'Case Laws')].filter(Boolean).join(' and ');
   };
+  /* the chapter's (or subject's) lists as buttons under the heading (Akash, 19 Dec 2026) */
+  function listPills(id, cs) {
+    const S_ = window.Sections, kinds = S_ ? S_.kinds() : [];
+    const pill = (arg, ic, label, n, unit) => `<button class="btn small ghost list-pill" data-go="learn" data-arg="${arg}">${icon(ic)}${label} · ${n} ${unit}</button>`;
+    const out = kinds.map(k => { const n = S_.count(id, k.id); return n ? pill(`${k.route}:${id}`, k.icon, k.list, n, n === 1 ? k.one : k.many) : ''; });
+    if (cs) {
+      const nc = Object.keys(cs).length; if (nc) out.push(pill(`cases:${id}`, 'scales', 'Case Study', nc, nc === 1 ? 'Case' : 'Cases'));
+      const nf = refBlocks(id).filter(x => x.b.type !== 'regulation').length; if (nf) out.push(pill(`refs:${id}`, 'doc', 'Forms and Notifications', nf, ''));
+    }
+    const html = out.filter(Boolean).join('');
+    return html ? `<div class="list-pills">${html.replace(/ · (\d+) <\/button>/g, ' · $1</button>')}</div>` : '';
+  }
   function chapterView(chId) {
     const m = chapterMeta(chId), ts = topicsOf(chId), cs = casesOf(chId), r = readIn(chId);
     if (!ts.length) return `<header class="page-head"><button class="link back" data-go="learn" data-arg="${m.course.id}">${icon('back')}${esc(m.course.short)}</button><h1>Ch ${m.ch.n} · ${esc(m.ch.title)}</h1></header>
       <section class="card empty"><b>Not written yet</b><p class="muted">This chapter fills in when its module is processed.</p></section>`;
-    const nCases = Object.keys(cs).length, nRefs = refBlocks(chId).length, nSecs = window.Sections ? Sections.count(chId) : 0;
     return `<header class="page-head learn-head"><div><button class="link back" data-go="learn" data-arg="${m.course.id}">${icon('back')}${esc(m.course.short)}</button>
-        <h1>Ch ${m.ch.n} · ${esc(m.ch.title)}</h1><p class="sub">${r} of ${ts.length} topics read${nCases ? ` · ${nCases} cases` : ''}</p>
-        <span class="bar ch-bar"><i style="width:${r / ts.length * 100}%"></i></span></div>${timePill()}</header>
+        <h1>Ch ${m.ch.n} · ${esc(m.ch.title)}</h1><p class="sub">${r} of ${ts.length} topics read</p>
+        <span class="bar ch-bar"><i style="width:${r / ts.length * 100}%"></i></span>${listPills(chId, cs)}</div>${timePill()}</header>
       <ul class="topics">${ts.map((t, i) => `<li class="t-li"><button class="trow ${isRead(t.id) ? 'read' : ''}" data-act="peek" data-tid="${t.id}">
           <span class="t-n">${i + 1}</span><span class="t-body"><b>${escR(t.title)}</b><span class="t-kw"><span class="t-key">${escR(t.key)}</span></span></span>
           <span class="t-check">${isRead(t.id) ? icon('check') : ''}</span></button>
           <button class="t-tog" data-act="t-key" aria-expanded="false" aria-label="Show the key point of ${esc(t.title)}" title="Key point">${icon('next')}</button></li>`).join('')}
-        ${nCases ? `<li><button class="trow cases-row" data-go="learn" data-arg="cases:${chId}"><span class="t-n">${icon('scales')}</span><span class="t-body"><b>Case Study</b>
-          <span class="t-key">${caseCount(cs)} in this chapter</span></span><span></span></button></li>` : ''}
-        ${nRefs ? `<li><button class="trow refs-row" data-go="learn" data-arg="refs:${chId}"><span class="t-n">${icon('doc')}</span><span class="t-body"><b>Regulations, forms and notifications</b>
-          <span class="t-key">${nRefs} from this chapter, gathered from its topics.</span></span><span></span></button></li>` : ''}
-        ${nSecs ? `<li><button class="trow secs-row" data-go="learn" data-arg="secs:${chId}"><span class="t-n">${icon('statute')}</span><span class="t-body"><b>Section List</b>
-          <span class="t-key">${nSecs} Section${nSecs === 1 ? '' : 's'} in this chapter</span></span><span></span></button></li>` : ''}</ul>`;
+      </ul>`;
   }
 
   // the topic itself: the reading panel
@@ -356,9 +361,9 @@
   function refsView(chId) {
     const m = chapterMeta(chId), all = refBlocks(chId);
     const group = (type, label) => { const xs = all.filter(x => x.b.type === type); return xs.length ? `<h2>${label}</h2>${xs.map(x => block(x.b, chId, x.ti + '.' + x.bi) + `<button class="link small ref-src" data-act="peek" data-tid="${x.t.id}">From: ${esc(x.t.title)} →</button>`).join('')}` : ''; };
-    return `<header class="page-head learn-head"><div><button class="link back" data-go="learn" data-arg="ch:${chId}">${icon('back')}Ch ${m.ch.n} · ${esc(m.ch.title)}</button><h1>Regulations, forms and notifications</h1>
-      <p class="sub">Every regulation, form and government order or notification in this chapter.</p></div>${timePill()}</header>
-      <div class="topic refs">${group('regulation', 'Regulations')}${group('form', 'Forms')}${group('notification', 'Government orders and notifications')}</div>`;
+    return `<header class="page-head learn-head"><div><button class="link back" data-go="learn" data-arg="ch:${chId}">${icon('back')}Ch ${m.ch.n} · ${esc(m.ch.title)}</button><h1>Forms and Notifications</h1>
+      <p class="sub">Every form and government order or notification in this chapter.</p></div>${timePill()}</header>
+      <div class="topic refs">${group('form', 'Forms')}${group('notification', 'Government orders and notifications')}</div>`;
   }
 
   /* ---------- opening a topic: the tapped row grows into the reading panel (full page), no overlay ----------

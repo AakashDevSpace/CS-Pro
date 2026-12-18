@@ -110,9 +110,11 @@ def paragraphs(L):
                 chapter = pend + ' — ' + clean(st).title(); pend = None; cur = None; prev = l; continue
             chapter = pend; pend = None
         head = hs and re.match(r'^\s*\[?\s*(\d+(?:-?[A-Z]{1,3})?)\s*\.', hs[0])
+        # a line that starts "(i) to sub-clause (iv)" continues "…referred to in sub-clause": not a new clause
+        cont = (not head and cur is not None and re.search(r'\b(sub-clauses?|clauses?|sub-sections?|sections?|items?|sub-regulations?|regulations?|sub-rules?|rules?|of|to|under)\s*$', (cur.get('text') or ''), re.I))
         new = (prev is None or bool(head)
-               or (l['page'] == prev['page'] and l['y'] - prev['y'] > 15)
-               or (l['x'] > margin.get(l['page'], 72) + 12 and re.match(r'^\[?(\((\d+[A-Z]*|[a-z]{1,5}|[A-Z]{1,2})\)|Provided|Explanation|Illustration|\*|\u201c)', st)))
+               or (not cont and l['page'] == prev['page'] and l['y'] - prev['y'] > 15)
+               or (not cont and l['x'] > margin.get(l['page'], 72) + 12 and re.match(r'^\[?(\((\d+[A-Z]*|[a-z]{1,5}|[A-Z]{1,2})\)|Provided|Explanation|Illustration|\*|\u201c)', st)))
         if cur is not None and cur['open'] and hs:            # heading runs on to the next line
             cur['bt'] = join(cur['bt'], hs[0].strip())
             if hs[1].strip():

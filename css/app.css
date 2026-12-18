@@ -347,7 +347,7 @@ button.qcard:active { transform: scale(.99); }
 .topics { list-style: none; display: flex; flex-direction: column; gap: 10px; }
 #main.pg-in .topics li { animation: rvin .48s var(--ease-in) both; }
 #main.pg-in .topics li:nth-child(2) { animation-delay: 26ms; } #main.pg-in .topics li:nth-child(3) { animation-delay: 52ms; } #main.pg-in .topics li:nth-child(4) { animation-delay: 78ms; } #main.pg-in .topics li:nth-child(5) { animation-delay: 104ms; } #main.pg-in .topics li:nth-child(n+6) { animation-delay: 130ms; }
-.trow { position: relative; display: grid; grid-template-columns: 44px minmax(0, 1fr) 26px; gap: 16px; align-items: start; width: 100%; text-align: left; padding: 18px 20px; background: var(--card); border: 1px solid var(--card-line); border-radius: 18px; box-shadow: var(--sh-1); transition: transform 240ms var(--ease), box-shadow 240ms var(--ease); }
+.trow { position: relative; display: grid; grid-template-columns: minmax(28px, auto) minmax(0, 1fr) 26px; gap: 12px; align-items: start; width: 100%; text-align: left; padding: 18px 20px; background: var(--card); border: 1px solid var(--card-line); border-radius: 18px; box-shadow: var(--sh-1); transition: transform 240ms var(--ease), box-shadow 240ms var(--ease); }
 .trow:active { transform: scale(.995); }
 .t-n { justify-self: start; font: 600 13px/1 var(--font); color: var(--muted); background: var(--fill); border-radius: 8px; padding: 7px 9px; margin-top: 1px; }
 .trow.read .t-n { background: var(--wash); color: var(--accent); }
@@ -768,7 +768,7 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
   .qcard.primary { flex-direction: column; align-items: flex-start; gap: 18px; }  .hearts-box { align-items: flex-start; margin-left: 0; } .hearts-note { justify-content: flex-start; }
   .sky { height: 300px; }
   .omr-row { grid-template-columns: auto minmax(0, 1fr); gap: 12px 16px; } .omr-row .task-act { grid-column: 1 / -1; justify-content: flex-start; }
-  .sessions li { grid-template-columns: minmax(0, 1fr) auto auto; }  .trow { grid-template-columns: 38px minmax(0, 1fr) 24px; gap: 12px; padding: 16px; }
+  .sessions li { grid-template-columns: minmax(0, 1fr) auto auto; }  .trow { grid-template-columns: minmax(26px, auto) minmax(0, 1fr) 24px; gap: 10px; padding: 16px; }
   .chapters li { flex-wrap: wrap; } .ch-t { flex-basis: calc(100% - 52px); }
   .tabbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; padding: 4px 4px env(safe-area-inset-bottom); z-index: 40; justify-content: space-around; background: var(--card); border-top: 1px solid var(--line); }
   .tabbar button { position: relative; flex: 1; min-width: 0; min-height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: 11px; font-weight: 500; padding: 6px 2px; border-radius: 14px; color: var(--tertiary); transition: color .2s, background .2s; }
@@ -1214,8 +1214,8 @@ html[data-view=practice] .main:has(.dr-review) { max-width: 1440px; }
 /* ---------- Section List and exact section text (sections.js, 19 Dec 2026) ---------- */
 .trow.secs-row .t-n { background: linear-gradient(135deg, var(--section-a), var(--section-b)); color: #fff; padding: 6px; }
 .trow.refs-row .t-n { padding: 6px; }
-.secs-all .ic { width: 15px; height: 15px; margin-right: 6px; }
-.page-head .secs-all { margin-top: 10px; }
+.list-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.list-pill .ic { width: 15px; height: 15px; margin-right: 6px; }
 .sx-tools { display: flex; gap: 10px; align-items: center; margin: 4px 0 18px; }
 .sx-find { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border-radius: 980px; border: 1px solid var(--card-line); background: var(--card); color: var(--ink); font: inherit; font-size: 15px; }
 .sx-find:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
@@ -1243,6 +1243,7 @@ details.sx .sx-body { padding: 12px 18px 4px 18px; }
 .sx-p.l1.lab:not(:first-child) { margin-top: .5em; }
 .sx-p i { font-style: italic; }
 .sx-om { color: var(--muted); font-style: italic; }
+.sx-p.sx-hl mark.hl { padding: 1px 2px; }
 .sx-cite { margin: 0; padding: 4px 18px 14px; font-size: 13px; color: var(--muted); line-height: 1.7; }
 .sx-cite .link { font-size: 13px; padding: 0; min-height: 0; }
 .bx.sx-exact .sx-body .sx-p { font-size: inherit; }

@@ -32,11 +32,29 @@
 
   /* ---------- one paragraph, one section ---------- */
   const lead = t => esc(t).replace(/^(Provided( further| also)?( that)?|Explanation( [IVX]+)?\.?\s*\S{0,2}|Illustration[s]?\.?\S{0,2})/, '<i>$1</i>');
-  const para = ([lv, lab, t]) => {
+  const para = ([lv, lab, t], hl) => {
     if (/^\[(Chapter [^ ]+ )?([Oo]mitted|Rep\.|Repealed)\b/.test(t)) return `<p class="sx-p l0 sx-om"><span>${esc(t)}</span></p>`;
-    return `<p class="sx-p l${Math.min(lv, 4)}${lab ? ' lab' : ''}">${lab ? `<b class="sx-lab">${esc(lab)}</b>` : ''}<span>${lead(t)}</span></p>`;
+    return `<p class="sx-p l${Math.min(lv, 4)}${lab ? ' lab' : ''}${hl ? ' sx-hl' : ''}">${lab ? `<b class="sx-lab">${esc(lab)}</b>` : ''}<span>${hl ? `<mark class="hl">${lead(t)}</mark>` : lead(t)}</span></p>`;
   };
-  const body = ps => ps.map(para).join('');
+  const body = (ps, on) => ps.map((p, i) => para(p, on && on.has(i))).join('');
+
+  /* the paragraphs a cited path covers: "(5)" = sub-section 5 with its clauses and provisos, "(5)(e)" = clause (e) of it */
+  const span = (ps, i) => { const lv = ps[i][0]; let k = i + 1; while (k < ps.length && !(ps[k][0] < lv || (ps[k][0] === lv && ps[k][1]))) k++; return k; };
+  function covered(s, paths) {
+    const on = new Set();
+    for (const path of paths || []) {
+      const parts = [...path.matchAll(/\(([^)]+)\)/g)].map(m => m[1]); if (!parts.length) continue;
+      let i = s.p.findIndex(p => p[1] === s.n + '(' + parts[0] + ')');
+      if (i < 0 && !s.p.some(p => p[1].startsWith(s.n + '('))) i = s.p.findIndex(p => p[1] === '(' + parts[0] + ')');   // no sub-sections: clauses straight under the section
+      if (i < 0) continue;
+      let end = span(s.p, i);
+      for (const q of parts.slice(1)) { const j = s.p.findIndex((p, k) => k > i && k < end && p[1] === '(' + q + ')'); if (j < 0) break; i = j; end = span(s.p, j); }
+      for (let k = i; k < end; k++) on.add(k);
+    }
+    return on;
+  }
+  const isDef = (act, n) => ((A().defs || {})[act] || []).includes(n);
+  const hlOn = () => !(S.settings.learn && S.settings.learn.hl === false);
 
   // the part of a section a reference points to: [] → all; ['5'] → sub-section (5); ['8', 'f'] → clause (f) of sub-section (8)
   function part(s, path) {
@@ -96,34 +114,50 @@
 
   /* ---------- the Section List ---------- */
   const R = Rules;
+  /* three lists on one engine: Acts (sections), Regulations, Rules — each ACTS.list entry has kind act|reg|rule */
+  const KINDS = [
+    { id: 'act', route: 'secs', list: 'Section List', one: 'Section', many: 'Sections', icon: 'statute', find: 'Find a section: 230, moratorium…' },
+    { id: 'reg', route: 'regs', list: 'Regulation List', one: 'Regulation', many: 'Regulations', icon: 'doc', find: 'Find a regulation: 30, related party…' },
+    { id: 'rule', route: 'rules', list: 'Rules List', one: 'Rule', many: 'Rules', icon: 'doc', find: 'Find a rule: 8, CSR…' }];
+  const kindOf = act => (actMeta(act).kind || 'act');
+  const K = route => KINDS.find(k => k.route === route || k.id === route) || KINDS[0];
+  const kinds = () => KINDS.filter(k => (A().list || []).some(a => (a.kind || 'act') === k.id));
   const topicTitle = tid => { const ch = tid.replace(/-t\d+$/, ''), c = ch.split('-')[0]; const t = ((window.LEARN || {})[c] || {})[ch]; const x = Array.isArray(t) && t.find(y => y.id === tid); return x ? x.title : tid; };
   function entries(arg) {
     const refs = A().refs || {};
     const c = SYLLABUS.courses.find(x => x.id === arg);
-    if (!c) return { chId: arg, list: (refs[arg] || []).map(([act, n, tids]) => ({ act, n, tids, chs: [arg] })) };
+    if (!c) return { chId: arg, list: (refs[arg] || []).map(([act, n, tids, paths]) => ({ act, n, tids, chs: [arg], paths: paths || [] })) };
     const map = new Map();
-    for (const ch of c.chapters) for (const [act, n, tids] of refs[ch.id] || []) {
-      const k = act + '|' + n, e = map.get(k) || { act, n, tids: [], chs: [] };
-      e.tids.push(...tids); e.chs.push(ch.id); map.set(k, e);
+    for (const ch of c.chapters) for (const [act, n, tids, paths] of refs[ch.id] || []) {
+      const k = act + '|' + n, e = map.get(k) || { act, n, tids: [], chs: [], paths: [] };
+      e.tids.push(...tids); e.chs.push(ch.id); e.paths.push(...(paths || [])); map.set(k, e);
     }
     const order = (act, n) => (A().text[act] || []).findIndex(s => s.n === n);
     const ai = act => A().list.findIndex(a => a.id === act);
     return { course: c, list: [...map.values()].sort((x, y) => ai(x.act) - ai(y.act) || order(x.act, x.n) - order(y.act, y.n) || (parseInt(x.n) - parseInt(y.n))) };
   }
-  const count = chId => ((A().refs || {})[chId] || []).length;
-  const countCourse = cId => entries(cId).list.length;
+  const count = (id, kind = 'act') => (SYLLABUS.courses.some(c => c.id === id) ? entries(id).list : ((A().refs || {})[id] || []).map(r => ({ act: r[0] })))
+    .filter(e => kindOf(e.act) === kind).length;
+  const countCourse = cId => count(cId, 'act');
 
-  function view(arg) {
-    const E = entries(arg), list = E.list;
+  // a definition section shows only the clauses cited; any other section shows in full with the cited parts highlighted
+  function listBody(e, s) {
+    const on = covered(s, e.paths);
+    if (isDef(e.act, e.n)) return s.p.map((p, i) => on.has(i) ? para(p, false) : '').join('');
+    return body(s.p, hlOn() ? on : null);
+  }
+  function view(arg, route) {
+    const k = K(route || 'secs'), E = entries(arg), list = E.list.filter(e => kindOf(e.act) === k.id);
     const ready = need(list.map(e => e.act));
     const course = E.course, m = course ? null : R.chapter(arg);
     const back = course ? `<button class="link back" data-go="learn" data-arg="${course.id}">${icon('back')}${esc(course.short)}</button>`
       : `<button class="link back" data-go="learn" data-arg="ch:${arg}">${icon('back')}Ch ${m.ch.n} · ${esc(m.ch.title)}</button>`;
+    const unit = n => n === 1 ? k.one : k.many;
     const acts = [...new Set(list.map(e => e.act))];
-    const head = `<header class="page-head learn-head"><div>${back}<h1>Section List</h1>
-      <p class="sub">${list.length} Section${list.length === 1 ? '' : 's'} ${course ? `across ${esc(course.short)}` : 'in this chapter'}</p></div></header>`;
-    if (!list.length) return head + `<section class="card empty"><b>No sections here yet</b><p class="muted">Sections show here once the Act they belong to is added.</p></section>`;
-    if (!ready) return head + `<section class="card empty"><b>Opening the Acts…</b></section>`;
+    const head = `<header class="page-head learn-head"><div>${back}<h1>${k.list}</h1>
+      <p class="sub">${list.length} ${unit(list.length)} ${course ? `across ${esc(course.short)}` : 'in this chapter'}</p></div></header>`;
+    if (!list.length) return head + `<section class="card empty"><b>Nothing here yet</b></section>`;
+    if (!ready) return head + `<section class="card empty"><b>Opening…</b></section>`;
     const open = !course;
     let html = '', lastAct = null, lastCh = null;
     for (const e of list) {
@@ -132,13 +166,13 @@
       if (s.ch && s.ch !== lastCh) { html += `<p class="sx-ch">${esc(s.ch)}</p>`; lastCh = s.ch; }
       const tids = [...new Set(e.tids)];
       const cites = course
-        ? `<p class="sx-cite">Cited in ${[...new Set(e.chs)].map(ch => `<button class="link small" data-go="learn" data-arg="secs:${ch}">Ch ${R.chapter(ch).ch.n}</button>`).join(', ')}</p>`
+        ? `<p class="sx-cite">Cited in ${[...new Set(e.chs)].map(ch => `<button class="link small" data-go="learn" data-arg="${k.route}:${ch}">Ch ${R.chapter(ch).ch.n}</button>`).join(', ')}</p>`
         : `<p class="sx-cite">Cited in ${tids.map(t => `<button class="link small" data-act="peek" data-tid="${t}">${esc(topicTitle(t))}</button>`).join(' · ')}</p>`;
       html += `<details class="sx card" data-q="${esc((e.n + ' ' + s.t + ' ' + actMeta(e.act).short).toLowerCase())}"${open ? ' open' : ''}>
-        <summary><span class="sx-n">Section ${esc(e.n)}</span><span class="sx-t">${esc(s.t)}</span>${icon('next')}</summary>
-        <div class="sx-body">${body(s.p)}</div>${cites}</details>`;
+        <summary><span class="sx-n">${k.one} ${esc(e.n)}</span><span class="sx-t">${esc(s.t)}</span>${icon('next')}</summary>
+        <div class="sx-body">${listBody(e, s)}</div>${cites}</details>`;
     }
-    const tools = `<div class="sx-tools"><input class="sx-find" type="search" placeholder="Find a section: 230, moratorium…" aria-label="Find a section">
+    const tools = `<div class="sx-tools"><input class="sx-find" type="search" placeholder="${k.find}" aria-label="Find">
       <button class="btn small ghost" data-act="sx-all">${open ? 'Collapse all' : 'Expand all'}</button></div>`;
     return head + tools + `<div class="sx-list">${html}</div>`;
   }
@@ -154,5 +188,5 @@
     document.querySelectorAll('.sx-list .sx-ch, .sx-list .sx-act').forEach(h => { let n = h.nextElementSibling, any = false; while (n && n.tagName === 'DETAILS') { if (!n.hidden) any = true; n = n.nextElementSibling; } if (h.classList.contains('sx-ch')) h.hidden = !!q && !any; });
   });
 
-  window.Sections = { view, box, need, count, countCourse, actOf };
+  window.Sections = { view, box, need, count, countCourse, actOf, kinds };
 })();

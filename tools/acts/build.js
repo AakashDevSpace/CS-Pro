@@ -63,7 +63,8 @@ const AFTER = /^\s*(?:\([0-9A-Za-z]+\))*\s*,?\s*(?:of|under|in)?\s*(?:the\s+)?/;
 
 const refs = {}, unplaced = {}, used = {}, ownOf = {};
 const audit = [];
-const add = (chId, act, n, tid, ctx, sub) => {
+const paths = {};                                  // chId -> act|n -> Set of cited paths "(5)", "(5)(e)"
+const add = (chId, act, n, tid, ctx, sub, path) => {
   if (ctx) audit.push([chId, act, n, ctx]);
   const A = have[act]; if (!A) { (unplaced[act] = unplaced[act] || new Set()).add(n); return; }
   let key = n;
@@ -74,6 +75,7 @@ const add = (chId, act, n, tid, ctx, sub) => {
   }
   const r = refs[chId] = refs[chId] || {};
   const k = act + '|' + key; (r[k] = r[k] || new Set()).add(tid);
+  if (path) { const P = paths[chId] = paths[chId] || {}; (P[k] = P[k] || new Set()).add(path); }
   (used[act] = used[act] || new Set()).add(key);
 };
 
@@ -91,8 +93,8 @@ for (const c of SYLLABUS.courses) {
       for (const b of t.body || []) {
         if (b.type === 'draft') continue;
         if ((b.type === 'section' || b.type === 'regulation') && b.sec && b.act) {   // structured box: act + sec fields
-          const a = actsIn(b.act)[0], n = String(b.sec).match(/(\d+[A-Z]{0,3})/);
-          if (a && n) add(ch.id, a, n[1], t.id);
+          const a = actsIn(b.act)[0], n = String(b.sec).match(/(\d+[A-Z]{0,3})((?:\([0-9A-Za-z]+\))*)/);
+          if (a && n) add(ch.id, a, n[1], t.id, null, null, n[2] || null);
         }
         for (const s of strings(b)) {
           const names = [];                              // [index, act] of every Act named in this string
@@ -106,7 +108,17 @@ for (const c of SYLLABUS.courses) {
             if (!act) { const before = names.filter(x => x[0] < m.index).pop(); act = before ? before[1] : own; }
             if (!act) continue;
             const nums = numbersOf(m[2]), sub = nums.length === 1 && (m[2].match(/^\d+[A-Z]{0,3}\(([0-9A-Za-z]+)\)/) || [])[1];
-            for (const n of nums) add(ch.id, act, n, t.id, s.slice(Math.max(0, m.index - 70), m.index + m[0].length + 50), sub);
+            const path = nums.length === 1 && (m[2].match(/^\d+[A-Z]{0,3}((?:\([0-9A-Za-z]+\))+)/) || [])[1];
+            for (const n of nums) add(ch.id, act, n, t.id, s.slice(Math.max(0, m.index - 70), m.index + m[0].length + 50), sub, path || null);
+          }
+          // "clause (e) of sub-section (5) of section 134", "sub-section (5) of section 134", "clause (51) of section 2"
+          for (const m of s.matchAll(/\b(?:clause\s+\(([0-9A-Za-z]+)\)\s+of\s+)?(?:sub-section\s+\(([0-9A-Za-z]+)\)\s+of\s+)section\s+(\d+[A-Z]{0,3})|\bclause\s+\(([0-9A-Za-z]+)\)\s+of\s+section\s+(\d+[A-Z]{0,3})/g)) {
+            const n = m[3] || m[5], path = m[3] ? `(${m[2]})` + (m[1] ? `(${m[1]})` : '') : `(${m[4]})`;
+            const after = s.slice(m.index + m[0].length).replace(AFTER, '');
+            let act = actAt(after, own);
+            if (!act && /^\s*(?:of|under)\s+(?:the\s+)?(?:said\s+)?[A-Z]/.test(s.slice(m.index + m[0].length))) continue;
+            if (!act) { const before = names.filter(x => x[0] < m.index).pop(); act = before ? before[1] : own; }
+            if (act) add(ch.id, act, n, t.id, null, path.slice(1).split(')')[0], path);
           }
           if (names.length) last = names[names.length - 1][1];
         }
@@ -115,22 +127,39 @@ for (const c of SYLLABUS.courses) {
   }
 }
 
+/* Clean the official text for reading (Akash, 19 Dec 2026): no "* * *" omission marks or stray stars, the Stamp Act's
+   broken quotes (―term‖) as real quotes, no leading "“Term”.—" marginal-note repeats, no lone dash rules, and an em dash
+   that follows a full stop or a label without the space before it. Words are never changed. */
+function tidy(t) {
+  return String(t || '')
+    .replace(/―(?=\S)/g, '“').replace(/‖/g, '”').replace(/―/g, '—')
+    .replace(/^“[^”]{1,80}”\.?\s*[—–-]\s*(?=“)/, '')                 // "“Banker”. — “banker” includes" → "“banker” includes"
+    .replace(/^[*\s]+$/, '').replace(/^[—–\s]+$/, '')                // a paragraph that is only stars or dashes
+    .replace(/\s*\*\s*\*\s*\*\s*/g, ' ').replace(/(^|\s)\*+(?=\s|$)/g, '$1').replace(/(\w)\*+(?=[\s.,;:)]|$)/g, '$1').replace(/^\*+(?=\S)/, '')
+    .replace(/\s+([.,;:])/g, '$1').replace(/([,;:])\s+—/g, '$1—').replace(/([.)])\s+—\s*/g, '$1—').replace(/\s—(?=[A-Za-z“])/g, '—')
+    .replace(/\s{2,}/g, ' ').trim();
+}
+
 // write content/acts
 fs.mkdirSync(OUT, { recursive: true });
 const meta = Object.values(have).map(({ a }) => ({ id: a.id, name: a.name, short: a.short, src: a.src, re: a.re }));
 const order = (act, n) => { const i = have[act].secs.findIndex(s => s.n === n); return i; };
+const isDef = (act, n) => /^(definitions|interpretation)\b/i.test((have[act].by[n] || {}).t || '');
+const defs = {}; for (const [id, A] of Object.entries(have)) { const d = A.secs.filter(x => isDef(id, x.n)).map(x => x.n); if (d.length) defs[id] = d; }
 const chRefs = {};
 for (const [chId, r] of Object.entries(refs)) {
   chRefs[chId] = Object.entries(r).map(([k, tids]) => { const [act, n] = k.split('|'); return [act, n, [...tids]]; })
-    .sort((x, y) => meta.findIndex(m => m.id === x[0]) - meta.findIndex(m => m.id === y[0]) || order(x[0], x[1]) - order(y[0], y[1]));
+    .sort((x, y) => meta.findIndex(m => m.id === x[0]) - meta.findIndex(m => m.id === y[0]) || order(x[0], x[1]) - order(y[0], y[1]))
+    .map(e => { const P = (paths[chId] || {})[e[0] + '|' + e[1]]; return P ? [...e, [...P]] : e; })
+    .filter(e => e[3] || !isDef(e[0], e[1]));          // a definition section is listed only for the clauses cited (Akash, 19 Dec 2026)
 }
 fs.writeFileSync(path.join(OUT, 'index.js'),
-  `/* content/acts/index.js — built by tools/acts/build.js; do not edit by hand.\n   ACTS.list: the Acts whose text is here (official consolidated text, India Code). ACTS.refs[chapterId]: [act, section, [topicIds]] in Act order. */\n` +
-  `window.ACTS = window.ACTS || {};\nACTS.list = ${JSON.stringify(meta)};\nACTS.text = ACTS.text || {};\nACTS.refs = ${JSON.stringify(chRefs)};\nACTS.own = ${JSON.stringify(ownOf)};\n`);
+  `/* content/acts/index.js — built by tools/acts/build.js; do not edit by hand.\n   ACTS.list: the Acts whose text is here (official consolidated text, India Code). ACTS.refs[chapterId]: [act, section, [topicIds], [cited paths "(5)", "(5)(e)"]?] in Act order. */\n` +
+  `window.ACTS = window.ACTS || {};\nACTS.list = ${JSON.stringify(meta)};\nACTS.text = ACTS.text || {};\nACTS.refs = ${JSON.stringify(chRefs)};\nACTS.own = ${JSON.stringify(ownOf)};\nACTS.defs = ${JSON.stringify(defs)};\n`);
 for (const [id, A] of Object.entries(have)) {
   const small = /^(Of|And|The|To|In|For|By|On|Or|Under|With|A|An|At|From|Into|Its|As)$/;
   const chName = c => c.replace(/(— )(.*)$/, (x, d, rest) => d + rest.split(' ').map((w, i) => i && small.test(w) ? w.toLowerCase() : w).join(' '));
-  const keep = A.secs.filter(s => used[id] && used[id].has(s.n)).map(s => ({ n: s.n, t: s.t, ch: chName(s.ch || ''), p: s.p }));
+  const keep = A.secs.filter(s => used[id] && used[id].has(s.n)).map(s => ({ n: s.n, t: tidy(s.t), ch: chName(s.ch || ''), p: s.p.map(p => [p[0], p[1], tidy(p[2])]).filter(p => p[2]) }));
   fs.writeFileSync(path.join(OUT, id + '.js'), `/* content/acts/${id}.js — ${A.a.name}: the sections the chapters cite, word for word from ${A.a.src}. Built by tools/acts/build.js. */\nACTS.text[${JSON.stringify(id)}] = ${JSON.stringify(keep)};\n`);
   console.log(id, keep.length, 'of', A.secs.length, 'sections,', Math.round(fs.statSync(path.join(OUT, id + '.js')).size / 1024), 'KB');
 }
