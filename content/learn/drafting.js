@@ -7,7 +7,7 @@ LEARN.drafting = LEARN.drafting || {};
 /* ───────────── Chapter 1 · Types of Documents ───────────── */
 LEARN.drafting['drafting-01'] = [
   {
-    id: 'drafting-01-t01', title: 'What the law calls a “document”',
+    id: 'drafting-01-t01', title: 'Introduction',
     key: 'There is no single definition: s.3(18) General Clauses Act defines a document as any matter written, expressed or described on any substance by letters, figures or marks meant to record that matter; the Companies Act (s.2(36)) and Income-tax Act (s.2(22AA)) widen it to electronic records.',
     body: [
       { type: 'p', text: 'In everyday language a document is one or more official pieces of paper with writing on them (Collins Dictionary). In law the word is so broad and so important that different statutes define it differently, each to suit the purpose of that statute. Most of these definitions are inclusive: they say what a document “includes” rather than closing the list, so the meaning keeps stretching as technology and practice change.' },
@@ -47,7 +47,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t03', title: 'Agreements and how to draft them',
+    id: 'drafting-01-t03', title: 'Agreements',
     key: 'An agreement is the written instrument by which two or more parties freely agree to do or not do something; when it is enforceable at law it is a contract. Draft so the parties’ intention is explicit, in simple, definite words, avoiding loose terms like “proper” or “reasonable”.',
     body: [
       { type: 'p', text: 'An agreement enforceable at law is a contract, and when a contract is reduced to writing the document itself is usually called an agreement. There can be no agreement without at least two parties agreeing to perform certain acts or to refrain from doing something, either unilaterally or bilaterally. The purpose of the instrument is to bind the parties to the terms and conditions they have agreed.' },
@@ -67,7 +67,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t04', title: 'Types of agreements a business signs',
+    id: 'drafting-01-t04', title: 'Types of Agreements',
     key: 'Nine common business agreements: sale/purchase, commercial agency, collaboration, arbitration, hypothecation, outsourcing, assignment, shareholders’ and employment agreements — each named by the purpose it serves.',
     body: [
       { type: 'p', text: 'A business enters into agreements with many parties and executes documents in favour of clients, banks, financial institutions, employees and others. The module lists nine types and the purpose each serves.' },
@@ -88,7 +88,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t05', title: 'Contracts, and deeds vs agreements vs contracts',
+    id: 'drafting-01-t05', title: 'Contracts',
     key: 'Every promise or set of promises forming consideration for each other is an agreement (s.2(e)); an agreement enforceable by law is a contract. So every contract is an agreement, but not every agreement is a contract — social and domestic arrangements lack the intention to create legal relations.',
     body: [
       { type: 'p', text: 'An agreement gives birth to a contract. The Indian Contract Act builds it up in steps: a proposal, when the person to whom it is made signifies assent, is accepted (s.2(b)); an accepted proposal becomes a promise; and every promise and every set of promises forming the consideration for each other is an agreement (s.2(e)). So an agreement comes into existence when one party makes an offer and the other signifies assent.' },
@@ -218,7 +218,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t08', title: 'Standard bids and tenders',
+    id: 'drafting-01-t08', title: 'Standard Bids and Tenders',
     key: 'A tender is an invitation to offer (bid) to supply goods or do a job at an agreed price; it ensures competitive prices and binds the parties once awarded. The issuer sets the terms freely, but they must be lawful, not unreasonable or arbitrary — courts interfere only on Wednesbury unreasonableness (Tata Cellular).',
     body: [
       { type: 'p', text: 'The Cambridge Dictionary defines a tender as a written or formal offer to supply goods or do a job for an agreed price. In practice, inviting tenders is an invitation to offer: the organisation asks eligible parties to bid. Organisations use tendering for large projects because an open process brings in all eligible bidders, secures competitive prices and makes resources available on time.' },
@@ -251,7 +251,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t09', title: 'Letter of credit: what it is, parties, documents',
+    id: 'drafting-01-t09', title: 'Letter of Credit',
     key: 'A letter of credit (documentary credit) is a payment mechanism, mainly in international trade, where the buyer’s bank undertakes to pay the seller on production of the documents the LC stipulates; the four main parties are the applicant, issuing bank, beneficiary and advising bank.',
     body: [
       { type: 'p', text: 'A Letter of Credit (LC), also called a documentary credit, is a payment mechanism used especially in international trade. The buyer’s bank undertakes to pay the seller when the seller produces the documents stipulated in the LC. Exporters usually do not know foreign importers personally; if they ship goods and draw bills on the importer, they risk heavy loss if the importer refuses to accept or pay. So exporters ask importers to arrange an LC from their bank in the exporter’s favour, and ship against it.' },
@@ -281,7 +281,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t10', title: 'Types of letters of credit and why they help',
+    id: 'drafting-01-t10', title: 'Types of Letter of Credits',
     key: 'LCs are documentary or clean, fixed or revolving, revocable or irrevocable, confirmed or unconfirmed, with or without recourse, transferable, back-to-back, red/green clause, and instalment credits; an irrevocable confirmed LC gives the beneficiary absolute security.',
     body: [
       { type: 'list', items: [
@@ -309,7 +309,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t11', title: 'Specimen letter of credit and form of demand',
+    id: 'drafting-01-t11', title: 'Specimen format of Letter of Credit and form of demand',
     key: 'A standby LC is drafted as the issuing bank’s unconditional, irrevocable undertaking: definitions, terms (face value, partial drawings, pay on demand without demur, automatic reinstatement), term and expiry, payments, delivery of demand, governing law and jurisdiction; the beneficiary draws by a written Form of Demand.',
     body: [
       { type: 'p', text: 'The specimen in the module is an irrevocable, revolving, standby letter of credit used to secure payments under a commercial agreement. Its architecture is worth learning, because almost every bank undertaking follows it: parties and face value, definitions, the bank’s undertakings, term and expiry, payment mechanics, how demands are made, and the governing law and jurisdiction. Grey, underlined lines are the operative sentences you must be able to write; fill-in fields are not tested.' },
@@ -370,7 +370,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t12', title: 'Bank guarantee and performance guarantee',
+    id: 'drafting-01-t12', title: 'Bank Guarantee',
     key: 'A bank guarantee is a non-fund-based facility: a tripartite arrangement (bank, beneficiary, applicant) where the bank undertakes to pay a specified amount if the applicant defaults on a financial obligation (financial guarantee) or on performing a task (performance guarantee, e.g. bid bonds, retention money).',
     body: [
       { type: 'p', text: 'A bank guarantee is a non-fund-based facility that borrowers ask for: the bank does not lend money up front, it undertakes to pay if needed. It ensures that the debtor’s liabilities will be met if he fails to fulfil his contractual obligations. It involves three parties: the bank, the beneficiary and the applicant who seeks the guarantee. The bank’s undertaking assures the beneficiary that it will pay the specified amount on the applicant’s default in a “financial” or “performance” obligation.' },
@@ -410,7 +410,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t13', title: 'Bye-laws',
+    id: 'drafting-01-t13', title: 'Bye Laws',
     key: 'A bye-law is a law made by a local authority or body that applies only in its area; it is “law” under Art.13(3)(a) and “Indian law” under s.3(29) GCA, and under s.22 GCA a power to make bye-laws may be exercised after an Act is passed but they take effect only when the Act commences.',
     body: [
       { type: 'p', text: 'Collins Dictionary defines a bye-law as a law made by a local authority that applies only in its area. Many organisations frame bye-laws for their effective functioning. Bye-laws are legal tools that regulate a particular subject or area to achieve its orderly development. Whether a bye-law is mandatory or directory depends on its subject matter and on the language used in the enactment that empowers it. The power to frame bye-laws generally comes from a legislative enactment that the organisation must comply with.' },
@@ -453,7 +453,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t14', title: 'Show cause notice (SCN)',
+    id: 'drafting-01-t14', title: 'Show Cause Notice (SCN)',
     key: 'An SCN summarises the alleged matter and gives the other party a chance to explain before any adverse order — natural justice, audi alteram partem; it must be written, dated, name the issuer, state brief facts, the specific law violated and charges, the proposed action, a reasonable time to reply, and the mode of representation.',
     body: [
       { type: 'p', text: 'A show cause notice is a document delivered to another party asking it to represent its side of a matter. It summarises the alleged matter and gives the other party an occasion to explain itself. Courts, government, quasi-judicial authorities, employers and others issue SCNs for many reasons.' },
@@ -500,7 +500,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t15', title: 'Standing orders',
+    id: 'drafting-01-t15', title: 'Standing Orders',
     key: 'Standing orders define conditions of employment (classification, hours, leave, discipline, termination) under the Industrial Employment (Standing Orders) Act, 1946, for establishments with 100 or more workmen; the employer submits five copies of draft orders to the Certifying Officer, who invites objections (15 days), certifies, and they take effect 30 days after authenticated copies are sent.',
     body: [
       { type: 'p', text: 'Standing orders define the conditions of recruitment, discharge, disciplinary action, holidays, leave and the like, and go a long way in minimising friction between management and workers in industrial undertakings. The Industrial Employment (Standing Orders) Act, 1946 requires employers in industrial establishments to define conditions of employment clearly by issuing standing orders duly certified. It applies to every industrial establishment where 100 or more workmen are employed, or were employed on any day in the preceding twelve months.' },
@@ -547,7 +547,7 @@ LEARN.drafting['drafting-01'] = [
     ]
   },
   {
-    id: 'drafting-01-t16', title: 'Bonds and the bail bond',
+    id: 'drafting-01-t16', title: 'Bonds',
     key: 'A bond is a formal document by which a person undertakes to perform a certain act, as security for that act or omission; types include surety, financial-instrument, judicial, guarantee and saving bonds; a bail bond is an accused’s undertaking to appear for trial or forfeit a stated sum. A bond also falls within the term deed.',
     body: [
       { type: 'p', text: 'A bond is a formal document by which a person undertakes to perform a certain act. Bonds come in many types: surety bonds, bonds as financial instruments, judicial bonds, guarantee bonds, saving bonds and so on, and the purpose differs with each. Whatever the type, the purpose of a bond is to secure the act or omission for which it is given; it works as a security.' },
@@ -576,7 +576,7 @@ LEARN.drafting['drafting-01'].cases = {
 /* ───────────── Chapter 2 · General Principles of Drafting ───────────── */
 LEARN.drafting['drafting-02'] = [
   {
-    id: 'drafting-02-t01', title: 'Why a company executive needs drafting skills',
+    id: 'drafting-02-t01', title: 'Introduction',
     key: 'A company executes documents with clients, banks, institutions and employees, so its executives need drafting and conveyancing knowledge for three reasons: obtaining legal consultations, carrying out documentation departmentally, and interpreting documents.',
     body: [
       { type: 'p', text: 'A company enters into many kinds of agreements and executes many documents in favour of clients, banks, financial institutions, employees and other constituents. That is why knowledge of drafting and conveyancing matters for its executives, and the module gives three specific reasons.' },
@@ -595,7 +595,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t02', title: 'What drafting is',
+    id: 'drafting-02-t02', title: 'Drafting',
     key: 'Drafting is preparing legal documents; Stanley Robinson calls it “the synthesis of law and fact in a language form”. It works on two planes, conceptual and verbal — first thinking, then composing — and needs a grasp of the nexus between law, facts and language.',
     body: [
       { type: 'p', text: 'In the legal sense, drafting means preparing legal documents such as agreements, contracts and deeds. Stanley Robinson (Drafting: Its Application to Conveyancing and Commercial Documents, 1980) defines it as the synthesis of law and fact in a language form. That is the essence of the process.' },
@@ -608,7 +608,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t03', title: 'Conveyancing and “conveyance”',
+    id: 'drafting-02-t03', title: 'Conveyancing',
     key: 'Conveyancing is technically the art of drafting deeds by which land or an interest in land is transferred, but it is commonly taken to include commercial documents; a conveyance is any instrument transferring property inter vivos (s.2(10) Stamp Act). India has no law on conveyancing; its forms follow English forms.',
     body: [
       { type: 'p', text: 'Technically, conveyancing is the art of drafting deeds and documents by which land or an interest in land (immovable property) is transferred from one person to another. In common usage it also includes drafting commercial and other documents.' },
@@ -622,7 +622,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t04', title: 'Drafting vs conveyancing, and “documentation”',
+    id: 'drafting-02-t04', title: 'Drafting and conveyancing: distinguished',
     key: 'Drafting and conveyancing are related but not interchangeable: conveyancing stresses documents transferring property, while drafting means preparing any document; Indian businesses and banks now use “documentation” for the whole activity, including finalisation and execution.',
     body: [
       { type: 'p', text: 'The two terms convey a similar idea but are not interchangeable. Conveyancing concentrates on documents concerned with transfer of property from one person to another. Drafting has a general meaning: the preparation of any document. “Document” here includes documents of transfer and every other document within s.3(18) of the General Clauses Act.' },
@@ -635,7 +635,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t05', title: 'Conveyance vs contract',
+    id: 'drafting-02-t05', title: 'Distinction between conveyance and contract',
     key: 'A contract remains to be performed and specific performance can be sought; a conveyance passes title. A contract to sell or mortgage does not transfer any interest, but the completed (and, where required, registered) deed does — and is governed by the Transfer of Property Act rather than the Contract Act.',
     body: [
       { type: 'p', text: 'Before studying the requirements of a deed of transfer, separate conveyance from contract. A conveyance is not a contract.' },
@@ -651,7 +651,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t06', title: 'General principles: facts, law and authority first',
+    id: 'drafting-02-t06', title: 'General Principles of Drafting all sorts of deeds and conveyancing',
     key: 'The draftsman first ascertains the parties’ names, descriptions and addresses, all necessary particulars and the parties’ intentions; then checks the intentions can be carried out without breaking any law (including, for a company, its memorandum and who is authorised to execute); and follows accepted forms, logical order, precise language intelligible to laymen.',
     body: [
       { type: 'p', text: 'Drafting is a skilled job. In the first instance the draftsman must ascertain the names, descriptions and addresses of the parties, obtain particulars of every matter that must form part of the instrument, and note any special directions or stipulations to be incorporated. His duty is to express the intention of the parties clearly and concisely in technical language, so he must first form a clear idea of what those intentions are.' },
@@ -675,7 +675,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t07', title: 'Fowler’s five rules and the drafting process',
+    id: 'drafting-02-t07', title: 'Fowlers’ five rules of drafting',
     key: 'Fowler: be direct, simple, brief, vigorous and lucid — prefer the familiar word to the far-fetched, the concrete to the abstract, the single word to the circumlocution, the short to the long, the Saxon to the Roman; then conceive the whole design first (Davidson), make a skeleton draft and self-appraise, take special care with title documents, and get experts to vet reusable forms.',
     body: [
       { type: 'p', text: 'Fowler: anyone who wishes to become a good writer should endeavour, before he allows himself to be tempted by more showy qualities, to be direct, simple, brief, vigorous and lucid. In vocabulary this becomes five rules.' },
@@ -701,7 +701,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t08', title: 'Principles to keep in mind, and do’s and don’ts',
+    id: 'drafting-02-t08', title: 'Some Do’s',
     key: 'Documents should be self-explanatory, clear to anyone competent and intelligible to a layman; avoid random omissions and negatives, use juridical language, numbered self-explanatory paragraphs, schedules and the active voice. Don’ts: same-sounding words (employer/employee), “less than/more than” (use “not exceeding”), bare “either” (say “either or both”).',
     body: [
       { type: 'h', text: 'Ten principles to bear in mind' },
@@ -738,7 +738,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t09', title: 'Deeds, documents and kinds of deeds',
+    id: 'drafting-02-t09', title: 'Deed',
     key: 'All deeds are documents but not all documents are deeds: a sealed document that is not delivered (a will, an award, a share certificate, a sealed agreement signed by directors) is not a deed. Corpus Juris Secundum lists kinds of deeds: good, good and sufficient, inclusive, latent, lawful, pretended, voluntary, warranty and special warranty.',
     body: [
       { type: 'p', text: 'A deed is a solemn document: a formal, non-testamentary writing that creates, declares, confirms, assigns, limits or extinguishes a right, title or interest. Norton’s definition requires it to be written on paper, vellum or parchment, sealed and delivered; Halsbury adds that it is delivered as the party’s act and deed. A deed is a present grant, and deeds are signed, sealed and delivered. (See Chapter 1, Deeds.)' },
@@ -766,7 +766,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t10', title: 'Deed pool, deed poll, indenture, cyrographum, escrow',
+    id: 'drafting-02-t10', title: 'Various Kinds of Deeds',
     key: 'Deed pool: as many copies as parties; deed poll: executed by one party (e.g. power of attorney), clean-cut edge, usually in the first person; indenture: two or more parties, once cut with a wavy edge; cyrographum: the word written across the copies and cut through; escrow: a writing delivered on condition, not a deed until the condition is met — it operates from the date it is last signed.',
     body: [
       { type: 'list', items: [
@@ -781,7 +781,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t11', title: 'Components of a deed (1): title, date and place, parties',
+    id: 'drafting-02-t11', title: 'Broad Outlines of Deeds',
     key: 'A deed opens with its title in capitals (“THIS DEED OF SALE”), then the place and date of execution (date in words and figures; registration within 4 months, s.23 Registration Act), then full descriptions of parties — transferor first, confirming party next, transferee last — with reference labels in brackets.',
     body: [
       { type: 'p', text: 'Deeds of transfer of property (sale, mortgage, lease, gift) are the most common deeds. A deed is divided into parts, each in simple, intelligible language; a part that does not apply is left out.' },
@@ -896,7 +896,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t15', title: 'Important terms in commercial agreements',
+    id: 'drafting-02-t15', title: 'Important Terms and Conditions in the Agreement',
     key: 'No form is prescribed for trade contracts beyond the essentials of a valid contract (and writing/registration where required), but they should cover: parties, legal nature, licences, taxes, quality/quantity/inspection (10–15% tolerance), packing, shipment, insurance, documentation, guarantee, passing of property and risk, payment and exchange rate, force majeure, proper law, and ADR.',
     body: [
       { type: 'p', text: 'No particular form is prescribed for trade contracts, except that they must meet all the essentials of a valid contract under the applicable law; if the law requires writing or registration, comply. A contract may be handwritten, typed or printed, and as brief or detailed as the transaction demands. But precise, comprehensive terms are essential in domestic and international contracts — in sale-purchase contracts, quality and quantity, shipment period, price (CIF/C&F/FOB), delivery, ports, packing and marking, payment, insurance and commission; in international contracts also applicable law, licences, taxes and duties, and exchange rate.' },
@@ -947,7 +947,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t17', title: 'Choosing words, and the meaning of “instrument”',
+    id: 'drafting-02-t17', title: 'Use of Appropriate words and expressions',
     key: 'Use a standard dictionary for general words, a legal dictionary (Wharton, Stroud, Mitra) for legal terms, current meanings backed by case law, technical words only once fully understood, and Maxwell for interpretation. “Instrument” means any document creating, transferring, modifying or extinguishing a right or liability (s.2(14) Stamp Act; s.2(b) Notaries Act), and its scope depends on the statute.',
     body: [
       { type: 'h', text: 'Six guidelines for words and phrases' },
@@ -973,7 +973,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t18', title: 'Words that cause trouble in deeds',
+    id: 'drafting-02-t18', title: 'Guidelines for use of particular words and phrases for drafting and conveyancing',
     key: '“At” signifies nearness, less definite than “in” or “on”; “in the vicinity” is near but not adjoining; “adjoining” implies contiguity (a common corner suffices), “adjacent” is not “abutting”; “and” is conjunctive, “or” disjunctive; “subject to” qualifies the estate; “excepting/reserving” are read by intention; “more or less”, “about”, “estimated” cover small inaccuracies; compass words mean “due” north etc.',
     body: [
       { type: 'list', items: [
@@ -990,7 +990,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t19', title: 'Interpretation of deeds and documents',
+    id: 'drafting-02-t19', title: 'Interpretation of Deeds and Documents',
     key: 'Informal agreements: reasonable expectation. Formal ones: the deed is primary evidence (s.91 Evidence Act) and cannot be varied by oral evidence (s.92, except provisos 2 and 6); clear words prevail; the later executed contract prevails over the preliminary one; a later clause destroying an earlier obligation is rejected; mercantile documents are read liberally; recitals are looked at only if the operative part is unclear; handwritten additions prevail over print; a material unauthorised alteration voids the deed prospectively.',
     body: [
       { type: 'p', text: 'India has no legislation on conveyancing or on interpreting documents; courts rely on Maxwell’s Interpretation of Statutes and principles evolved from it.' },
@@ -1023,7 +1023,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t20', title: 'Endorsements and supplemental deeds in practice',
+    id: 'drafting-02-t20', title: 'Endorsements',
     key: 'An endorsement is writing on the back or face of a document to add new facts — common for negotiable instruments, part payments and acknowledgements of debt; it begins “The parties to the within written deed hereby agree…”, refers to the original as “within” and to earlier endorsements as “above”, and is stamped by the nature of the transaction (some are exempt).',
     body: [
       { type: 'p', text: 'To endorse is to write on the back or face of a document in relation to its contents. The term is most used for negotiable instruments: signing one’s name on the back of a cheque to obtain cash is an endorsement under the Negotiable Instruments Act, 1881. An endorsement adds new facts to a document — inscribing a title or memorandum, offering to another, acknowledging receipt of a sum, or approving the document — and may alter its scope. Under the Registration Act, 1908, “endorsement” means the Registering Officer’s entry on a rider or covering slip.' },
@@ -1053,7 +1053,7 @@ LEARN.drafting['drafting-02'] = [
     ]
   },
   {
-    id: 'drafting-02-t21', title: 'Approval, engrossment and stamping; e-stamping',
+    id: 'drafting-02-t21', title: 'Stamping of the Deeds',
     key: 'The parties approve the draft (a company by board or committee resolution authorising execution); it is engrossed on non-judicial stamp paper of the value chargeable under the Stamp Act, or, if on plain paper, adjudicated by the Collector of Stamps who endorses payment; e-stamping (SHCIL as Central Record Keeping Agency) replaces physical stamp paper and franking.',
     body: [
       { type: 'p', text: 'The draft must be approved by the parties. For a company, approval is by the Board of Directors at a meeting, or by a duly constituted committee, through a resolution approving the document and authorising its execution.' },
@@ -1079,7 +1079,7 @@ LEARN.drafting['drafting-02'].cases = {
 /* ───────────── Chapter 3 · Laws relating to Drafting and Conveyancing ───────────── */
 LEARN.drafting['drafting-03'] = [
   {
-    id: 'drafting-03-t01', title: 'The six laws behind every drafted document',
+    id: 'drafting-03-t01', title: 'Regulatory framework',
     key: 'Six statutes govern drafting and conveyancing: the Contract Act, 1872, Specific Relief Act, 1963, Transfer of Property Act, 1882, Registration Act, 1908, Indian Stamp Act, 1899 and Powers-of-Attorney Act, 1882.',
     body: [
       { type: 'p', text: 'A draftsman cannot write a valid deed on language skills alone. Every agreement, conveyance or authority he prepares must satisfy the law that decides whether it binds, how it can be enforced, whether it transfers property, whether it must be registered, what stamp it needs and who can sign it. This chapter collects the parts of six statutes that a company secretary meets most often in drafting work.' },
@@ -1098,7 +1098,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t02', title: 'Proposal (offer) and its kinds',
+    id: 'drafting-03-t02', title: 'Proposals',
     key: 'Under s.2(a), a person makes a proposal when he signifies to another his willingness to do or abstain from doing anything, with a view to obtaining the other’s assent; it needs at least two persons and must not be for an illegal act.',
     body: [
       { type: 'section', name: 'Definition of “proposal”', text: 'Indian Contract Act, 1872 — s.2(a): When one person signifies to another his willingness to do or to abstain from doing anything, with a view to obtaining the assent of that other to such act or abstinence, he is said to make a proposal.' },
@@ -1121,7 +1121,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t03', title: 'Rules governing offers; invitation to offer',
+    id: 'drafting-03-t03', title: 'Offer and invitation to offer',
     key: 'An offer must be clear, definite, complete and final, and must be communicated; a shop display, auctioneer’s request for bids, price catalogue or statement of intention is only an invitation to offer.',
     body: [
       { type: 'h', text: 'Rules for a valid offer' },
@@ -1144,7 +1144,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t04', title: 'Communication and revocation (ss.3–5)',
+    id: 'drafting-03-t04', title: 'Communication',
     key: 'A proposal is communicated when it reaches the offeree’s knowledge; acceptance is complete against the proposer when posted beyond the acceptor’s power, and against the acceptor when it reaches the proposer’s knowledge.',
     body: [
       { type: 'section', name: 'Communication, acceptance and revocation of proposals', text: 'Indian Contract Act, 1872 — s.3: The communication of proposals, the acceptance of proposals, and the revocation of proposals and acceptances are deemed to be made by any act or omission of the party proposing, accepting or revoking by which he intends to communicate it, or which has the effect of communicating it.' },
@@ -1163,7 +1163,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t05', title: 'Acceptance (ss.7–8)',
+    id: 'drafting-03-t05', title: 'Acceptance',
     key: 'To turn a proposal into a promise, acceptance must be absolute and unqualified and expressed in a usual and reasonable manner (or the prescribed manner); performing the conditions of a proposal is also acceptance (s.8).',
     body: [
       { type: 'p', text: 'A proposal, when accepted, becomes a promise; every promise or set of promises forming consideration for each other is an agreement. So acceptance deserves careful drafting.' },
@@ -1175,7 +1175,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t06', title: 'Essentials of a valid contract (s.10) and free consent',
+    id: 'drafting-03-t06', title: 'Essentials of Contracts',
     key: 'Under s.10 an agreement is a contract if made by free consent of competent parties, for lawful consideration and lawful object, and not expressly declared void; consent is free when not caused by coercion, undue influence, fraud, misrepresentation or mistake.',
     body: [
       { type: 'section', name: 'What agreements are contracts', text: 'Indian Contract Act, 1872 — s.10: All agreements are contracts if they are made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object, and are not hereby expressly declared to be void.' },
@@ -1228,7 +1228,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t08', title: 'Competence to contract',
+    id: 'drafting-03-t08', title: 'Competence of Parties',
     key: 'A person is competent if he has attained majority (18; 21 if a guardian is appointed or under a Court of Wards), is of sound mind when contracting, and is not disqualified by law (alien enemies, foreign sovereigns and ambassadors, disqualified proprietors).',
     body: [
       { type: 'p', text: 'Every person is competent to contract who is of the age of majority according to the law to which he is subject, is of sound mind and is not disqualified from contracting by any law to which he is subject (s.11). Three categories are therefore incompetent: minors, persons of unsound mind and persons disqualified by law.' },
@@ -1246,7 +1246,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t09', title: 'Consideration (s.2(d)) and its exceptions (s.25)',
+    id: 'drafting-03-t09', title: 'Valid Consideration',
     key: 'Consideration is an act, abstinence or promise done at the promisor’s desire by the promisee or any other person; in India it may move from a stranger (Chinnaya v. Ramaya), and an agreement without it is void except in the three s.25 cases.',
     body: [
       { type: 'section', name: 'Definition of “consideration”', text: 'Indian Contract Act, 1872 — s.2(d): When, at the desire of the promisor, the promisee or any other person has done or abstained from doing, or does or abstains from doing, or promises to do or to abstain from doing, something, such act or abstinence or promise is called a consideration for the promise.' },
@@ -1273,7 +1273,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t10', title: 'Lawful object and void agreements',
+    id: 'drafting-03-t10', title: 'Lawful Object',
     key: 'Under s.23 consideration or object is unlawful if forbidden by law, defeats any law, is fraudulent, injures person or property, or is immoral or against public policy; ss.11–30 and s.56 list the agreements that are void.',
     body: [
       { type: 'section', name: 'What considerations and objects are lawful, and what not', text: 'Indian Contract Act, 1872 — s.23: The consideration or object of an agreement is lawful, unless it is forbidden by law; or is of such a nature that, if permitted, it would defeat the provisions of any law; or is fraudulent; or involves or implies injury to the person or property of another; or the Court regards it as immoral, or opposed to public policy. Every agreement of which the object or consideration is unlawful is void.' },
@@ -1298,7 +1298,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t11', title: 'Contingent contracts (s.31)',
+    id: 'drafting-03-t11', title: 'Contingent Contracts',
     key: 'A contingent contract is one to do or not do something if an event collateral to the contract does or does not happen; goods whose acquisition depends on such an event are contingent goods, which can only be the subject of an agreement to sell.',
     body: [
       { type: 'section', name: '“Contingent contract” defined', text: 'Indian Contract Act, 1872 — s.31: A “contingent contract” is a contract to do or not to do something, if some event, collateral to such contract, does or does not happen.' },
@@ -1310,7 +1310,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t12', title: 'Recovery of specific property (SRA ss.5–8)',
+    id: 'drafting-03-t12', title: 'Recovery of specific immovable property',
     key: 'Specific relief means relief in specie: a person entitled may recover immovable (s.5) or movable (s.7) property under the CPC; a person dispossessed without consent may sue under s.6 within six months, not against the Government, with no appeal.',
     body: [
       { type: 'p', text: 'The Specific Relief Act, 1963 provides relief in specie — the thing itself rather than money damages. This chapter covers the parts dealing with recovery of property and enforcement of contracts.' },
@@ -1331,7 +1331,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t13', title: 'Specific performance and part performance (ss.10–13)',
+    id: 'drafting-03-t13', title: 'Specific Performance of Contracts',
     key: 'Specific performance is enforceable subject to ss.11(2), 14 and 16; a trustee’s contract beyond his powers cannot be enforced, and under s.12 the court may order performance of part where the unperformed part is small and compensable in money.',
     body: [
       { type: 'p', text: 'Where relief is claimed under Chapter II of Part II for a contract, the defendant may plead any defence available under the law of contracts. Specific performance of a contract is enforced by the court subject to s.11(2), s.14 and s.16. It is also enforceable when the act agreed to be done is in performance, wholly or partly, of a trust; but a contract made by a trustee in excess of his powers or in breach of trust cannot be specifically enforced (s.11(2)).' },
@@ -1354,7 +1354,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t14', title: 'Contracts not specifically enforceable; who may sue (ss.14–19)',
+    id: 'drafting-03-t14', title: 'Contracts not specifically enforceable',
     key: 'Section 14 bars specific performance where substituted performance was obtained, a continuous duty needs supervision, personal qualifications are material, or the contract is determinable; s.15 says who may sue, s.16 who may not, s.19 against whom it lies.',
     body: [
       { type: 'h', text: 'Not specifically enforceable — s.14' },
@@ -1378,7 +1378,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t15', title: 'Substituted performance, compensation and related reliefs (ss.20–24)',
+    id: 'drafting-03-t15', title: 'Substituted performance of contracts, etc',
     key: 'On breach the injured party may get the contract performed by a third party or himself after 30 days’ written notice and recover the costs (s.20); compensation (s.21) and possession or refund of earnest money (s.22) must be claimed in the plaint.',
     body: [
       { type: 'h', text: 'Substituted performance — s.20' },
@@ -1400,7 +1400,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t16', title: 'Declaratory decrees (ss.34–35)',
+    id: 'drafting-03-t16', title: 'Declaratory decrees (section 34 & 35)',
     key: 'A person entitled to a legal character or a right in property may sue anyone denying it for a declaration, without further relief; but no declaration is made if he could seek further relief and omits it, and it binds only the parties and those claiming through them.',
     body: [
       { type: 'section', name: 'Discretion of court as to declaration of status or right', text: 'Specific Relief Act, 1963 — s.34: Any person entitled to any legal character, or to any right as to any property, may institute a suit against any person denying, or interested to deny, his title to such character or right, and the court may in its discretion make therein a declaration that he is so entitled, and the plaintiff need not in such suit ask for any further relief.' },
@@ -1411,7 +1411,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t17', title: 'Sale and contract for sale (TPA s.54)',
+    id: 'drafting-03-t17', title: 'Sale',
     key: 'Sale is transfer of ownership for a price paid, promised or part-paid and part-promised; tangible immovable property worth ₹100 or more (or any reversion or intangible thing) passes only by registered instrument, below ₹100 by registered instrument or delivery.',
     body: [
       { type: 'p', text: 'The Transfer of Property Act, 1882 amends the law of transfer of property by act of parties. It excludes transfers by operation of law (sale in execution, forfeiture, insolvency, intestate succession) and testamentary succession: it covers transfers inter vivos only.' },
@@ -1434,7 +1434,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t18', title: 'Mortgage and its six types (s.58)',
+    id: 'drafting-03-t18', title: 'Mortgage',
     key: 'A mortgage is transfer of an interest in specific immovable property to secure payment of a loan, a debt or an engagement giving rise to pecuniary liability; s.58 names six kinds: simple, conditional sale, usufructuary, English, deposit of title-deeds and anomalous.',
     body: [
       { type: 'section', name: '“Mortgage” defined', text: 'Transfer of Property Act, 1882 — s.58(a): A mortgage is the transfer of an interest in specific immoveable property for the purpose of securing the payment of money advanced or to be advanced by way of loan, an existing or future debt, or the performance of an engagement which may give rise to a pecuniary liability.' },
@@ -1452,7 +1452,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t19', title: 'Lease and licence',
+    id: 'drafting-03-t19', title: 'Lease & licences',
     key: 'A lease transfers a right to enjoy immovable property for a time, for premium or rent; leases from year to year, over one year or reserving yearly rent need a registered deed signed by both parties; a licence creates no interest and is revocable (Associated Hotels v. R.N. Kapoor).',
     body: [
       { type: 'section', name: '“Lease” defined', text: 'Transfer of Property Act, 1882 — s.105: A lease of immoveable property is a transfer of a right to enjoy such property, made for a certain time, express or implied, or in perpetuity, in consideration of a price paid or promised, or of money, a share of crops, service or any other thing of value, to be rendered periodically or on specified occasions to the transferor by the transferee, who accepts the transfer on such terms.' },
@@ -1466,7 +1466,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t20', title: 'Gift and onerous gifts',
+    id: 'drafting-03-t20', title: 'Gift',
     key: 'A gift is a voluntary transfer of existing property without consideration, accepted in the donor’s lifetime; immovables need a registered instrument signed by the donor and attested by at least two witnesses; a gift revocable at the donor’s mere will is void.',
     body: [
       { type: 'section', name: '“Gift” defined', text: 'Transfer of Property Act, 1882 — s.122: “Gift” is the transfer of certain existing moveable or immoveable property made voluntarily and without consideration, by one person, called the donor, to another, called the donee, and accepted by or on behalf of the donee.' },
@@ -1498,7 +1498,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t21', title: 'Transfer of actionable claims (s.130)',
+    id: 'drafting-03-t21', title: 'Actionable Claims',
     key: 'An actionable claim is transferred only by a written instrument signed by the transferor or his authorised agent; the transferee may sue in his own name but takes subject to all liabilities and equities; ss.130–136 do not apply to shares, debentures or negotiable instruments.',
     body: [
       { type: 'p', text: 'The transfer of an actionable claim, with or without consideration, must be effected only by an instrument in writing signed by the transferor or his duly authorised agent. It is complete on execution: all the transferor’s rights and remedies then vest in the transferee, whether or not notice of the transfer is given.' },
@@ -1513,7 +1513,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t22', title: 'Compulsory registration (Registration Act s.17)',
+    id: 'drafting-03-t22', title: 'Compulsory and Optional registration of Documents',
     key: 'Section 17 compulsorily requires registration of gifts of immovables, non-testamentary instruments creating or extinguishing rights of ₹100 or more in immovables, receipts for such consideration, leases from year to year or over a year, and assignments of such decrees; s.53A agreements too since 2001.',
     body: [
       { type: 'p', text: 'Registration means recording the contents of a document with a Registering Officer and preserving its copies. A registered document is more authentic and trusted. It is the document that is registered, not the transaction.' },
@@ -1541,7 +1541,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t23', title: 'Optional registration; time and place',
+    id: 'drafting-03-t23', title: 'Time and Place of Registration',
     key: 'Section 18 lets parties register instruments below ₹100, leases up to one year, movable-property instruments and wills; documents (other than wills) must be presented within four months of execution in the Sub-Registrar’s office where the property lies.',
     body: [
       { type: 'h', text: 'Optional registration — s.18' },
@@ -1568,7 +1568,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t24', title: 'Effect of registration and non-registration (ss.49–50)',
+    id: 'drafting-03-t24', title: 'Effects of Registration and Non-registration of Documents',
     key: 'An unregistered compulsorily registrable document does not affect the immovable property or confer a power to adopt and is not evidence of the transaction, but may be evidence of a contract in a specific performance suit or of a collateral transaction; a registered document prevails over unregistered ones.',
     body: [
       { type: 'p', text: 'Section 49: no document required by s.17 or by the TPA to be registered shall, unless registered:' },
@@ -1584,7 +1584,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t25', title: 'Instruments chargeable with stamp duty (Stamp Act ss.3–6)',
+    id: 'drafting-03-t25', title: 'Instruments chargeable with duty (Section 3)',
     key: 'Section 3 charges duty on Schedule I instruments executed in India from 1 July 1899, foreign bills and notes negotiated in India, and instruments executed abroad relating to Indian property and received in India; ss.4–6 deal with several instruments, several matters and several descriptions.',
     body: [
       { type: 'p', text: 'The Indian Stamp Act, 1899 is a fiscal statute that levies duty on instruments. A draftsman must know which instruments carry duty, because an unstamped instrument cannot be admitted in evidence or acted upon.' },
@@ -1605,7 +1605,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t26', title: 'Adjudication and certificate by the Collector (ss.31–32)',
+    id: 'drafting-03-t26', title: 'Adjudication of Stamp Duty',
     key: 'Any instrument, executed or not, may be taken to the Collector to determine its duty on a fee of 50 paise to ₹5; once the duty is paid he endorses a certificate, and the instrument is then treated as duly stamped, if brought within one month of execution in India (three months of arrival if executed abroad).',
     body: [
       { type: 'section', name: 'Adjudication as to proper stamp', text: 'Indian Stamp Act, 1899 — s.31(1): When any instrument, whether executed or not and whether previously stamped or not, is brought to the Collector, and the person bringing it applies for his opinion as to the duty with which it is chargeable and pays a fee (not exceeding five rupees and not less than fifty naye paise), the Collector shall determine the duty (if any) with which, in his judgment, the instrument is chargeable.' },
@@ -1621,7 +1621,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t27', title: 'Unstamped instruments in evidence and payment of duty (ss.35–37, 61, 10–11, 24)',
+    id: 'drafting-03-t27', title: 'Instruments not duly stamped inadmissible in evidence, etc. (Section 35)',
     key: 'An unduly stamped instrument is not admitted in evidence or acted upon, but may be admitted on paying the deficit with a penalty of ₹5 or ten times the deficit, whichever is more; once admitted its admission cannot be questioned except under s.61.',
     body: [
       { type: 'section', name: 'Instruments not duly stamped inadmissible in evidence', text: 'Indian Stamp Act, 1899 — s.35: No instrument chargeable with duty shall be admitted in evidence for any purpose by any person having by law or consent of parties authority to receive evidence, or shall be acted upon, registered or authenticated by any such person or by any public officer, unless such instrument is duly stamped.' },
@@ -1645,7 +1645,7 @@ LEARN.drafting['drafting-03'] = [
     ]
   },
   {
-    id: 'drafting-03-t28', title: 'Powers-of-Attorney Act, 1882',
+    id: 'drafting-03-t28', title: 'Execution under power-of-attorney',
     key: 'A power-of-attorney is any instrument empowering a specified person to act for and in the name of the executant (s.1A, inserted 1982 w.e.f. 22 Oct 1980); the donee may execute in his own name and signature, and acts done in good faith without knowledge of the donor’s death, insanity, insolvency or revocation are protected.',
     body: [
       { type: 'p', text: 'The original 1882 Act had no definition of power-of-attorney. Section 1A was inserted by Act 55 of 1982 with retrospective effect from 22 October 1980: a power-of-attorney includes any instrument empowering a specified person to act for and in the name of the person executing it.' },
@@ -1687,7 +1687,7 @@ LEARN.drafting['drafting-03'].cases = {
 
 LEARN.drafting['drafting-04'] = [
   {
-    id: 'drafting-04-t01', title: 'Why agreements are reduced to writing',
+    id: 'drafting-04-t01', title: 'Introduction',
     key: 'A contract may be oral, written or implied, but a written instrument fixes the bargain, ends disputes over who promised what and is easier to prove; some transactions, such as an assignment of copyright, must be in writing to be enforceable.',
     body: [
       { type: 'p', text: 'Drafting is the ability to set down a thought process in writing so precisely that it can bear the weight of a legal relationship. No profession depends on this skill more than the legal profession. A document speaks for its maker when the maker is not in the room: every written word can advocate, inform, instruct or persuade, and every careless word can be turned against the client.' },
@@ -1705,7 +1705,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t02', title: 'Principles of sound drafting',
+    id: 'drafting-04-t02', title: 'Points to be kept in mind while drafting agreements',
     key: 'Prepare an outline, divide the subject on one principle, arrange it logically under headings, and write for the reader in short, active, positive and concrete sentences, keeping related words together and placing emphasis at the end.',
     body: [
       { type: 'p', text: 'An agreement is built before it is written. The draftsman first decides the structure, then the sequence, and only then the words. The following principles, applied consistently, separate a professional instrument from a collection of clauses.' },
@@ -1733,7 +1733,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t03', title: 'What the law treats as a “document”',
+    id: 'drafting-04-t03', title: 'Document - meaning',
     key: 'The Evidence Act (s.3), the General Clauses Act (s.3(18)) and the IPC (s.29) define a document in almost identical terms: any matter expressed or described on any substance by letters, figures or marks, intended to be used, or which may be used, to record that matter.',
     body: [
       { type: 'p', text: 'Ordinarily, a document is a textual record. In law the word is used far more widely. Three statutes define it in nearly the same words, and together they show that the form or the material is irrelevant: what matters is that something has been recorded so that it can be used later.' },
@@ -1751,7 +1751,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t04', title: 'Ten steps to draft a document',
+    id: 'drafting-04-t04', title: 'How to draft a document?',
     key: 'Fix the title, identify the parties fully, record the transaction and its consideration, the mode of payment and every term, then provide for execution, attestation, correct stamp duty, registration where required and the number of copies.',
     body: [
       { type: 'p', text: 'A legal document is, at bottom, an orderly statement of the transaction and of every term on which the parties have agreed. Ten steps, followed in sequence, ensure that nothing material is left out.' },
@@ -1771,7 +1771,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t05', title: 'The range of agreements a professional drafts',
+    id: 'drafting-04-t05', title: 'Types of agreements / contracts',
     key: 'Agreements fall into ten working families: business, entity formation, ADR, property, intellectual property, cyber law, banking and finance, labour and employment, private equity funding, and other legal documents such as affidavits, plaints, written statements and notices.',
     body: [
       { type: 'p', text: 'A company secretary in practice is asked to draft or vet documents across the whole life of a business. It helps to know the families into which they fall, because documents in the same family share a structure and a set of standard covenants.' },
@@ -1790,7 +1790,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t06', title: 'Power of attorney: general and special',
+    id: 'drafting-04-t06', title: 'Power of Attorney',
     key: 'A power of attorney is an instrument by which the donor empowers a person to act for him and in his name; it is a form of agency governed by ss.182–238 of the Contract Act and the Powers-of-Attorney Act, 1882, and is general or special according to whether it covers acts generally or a specified act.',
     body: [
       { type: 'p', text: 'A power of attorney (“PoA”) is an instrument by which one or more specified persons are empowered to act for, and in the name of, the person who executes it, called the donor. The person empowered is the attorney or donee. Many statutes refer to powers of attorney expressly or incidentally, but the instrument is fundamentally a species of agency.' },
@@ -1805,7 +1805,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t07', title: 'Drafting a general power of attorney',
+    id: 'drafting-04-t07', title: 'General Power of Attorney',
     key: 'A general power of attorney recites the donor’s properties and interests and the reason for appointing an attorney, appoints the attorney, lists the powers under headings (commercial, property, banking, litigation), ratifies all lawful acts, and is signed before witnesses and a notary.',
     body: [
       { type: 'p', text: 'A general power of attorney has four parts. The preamble identifies the donor and the attorney. The recitals describe the donor’s properties and interests, usually by reference to schedules, and explain why an attorney is needed. The operative part appoints the attorney and lists the powers conferred, grouped under headings so that the scope of each power is clear. The closing part contains the ratification clause, the testimonium and the execution.' },
@@ -1843,7 +1843,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t08', title: 'Special power of attorney to execute a sale deed',
+    id: 'drafting-04-t08', title: 'Special power of attorney',
     key: 'A special power of attorney confers authority for one transaction: here, to negotiate and sell a named property, receive the consideration and give receipts, deliver possession, apply for mutation, and execute and present the sale deed for registration.',
     body: [
       { type: 'p', text: 'Because a special power covers a single transaction, its drafting turns on precision. Each power is stated as a separate numbered clause, so that the attorney can show any registering officer or purchaser exactly what he is authorised to do, and nothing beyond it can be implied.' },
@@ -1869,7 +1869,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t09', title: 'Lease: meaning, how made and essentials',
+    id: 'drafting-04-t09', title: 'Lease – Meaning',
     key: 'Under s.105 TPA a lease transfers a right to enjoy immovable property for a certain time, or in perpetuity, for a premium or rent; a lease from year to year, for more than a year or reserving a yearly rent can be made only by a registered instrument.',
     body: [
       { type: 'section', act: 'Transfer of Property Act, 1882', sec: '105', name: 'Lease defined', text: 'A lease of immovable property is a transfer of a right to enjoy such property, made for a certain time, express or implied, or in perpetuity, in consideration of a price paid or promised, or of money, a share of crops, service or any other thing of value, to be rendered periodically or on specified occasions to the transferor by the transferee, who accepts the transfer on such terms.\nThe transferor is called the lessor, the transferee is called the lessee, the price is called the premium, and the money, share, service or other thing to be so rendered is called the rent.' },
@@ -1886,7 +1886,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t10', title: 'The lease deed and its covenants',
+    id: 'drafting-04-t10', title: 'Lease deed & license deed',
     key: 'A lease deed demises the premises with fixtures and rights of access, fixes the term, rent, deposit and advance rent, and then sets out the lessee’s covenants, the lessor’s covenants (including quiet enjoyment), the right of re-entry on default and the allocation of stamp duty.',
     body: [
       { type: 'p', text: 'The operative words of a lease deed are “the Lessor hereby demises unto the Lessee”. Everything that follows defines the bargain: what is demised, for how long, for what rent, and on what mutual covenants. A well-drawn lease separates the covenants of each party so that a court can see at once who promised what.' },
@@ -1936,7 +1936,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t11', title: 'Leave and licence, and how it differs from a lease',
+    id: 'drafting-04-t11', title: 'Leave and licence',
     key: 'A licence under s.52 of the Easements Act is a personal permission to do something on another’s land that would otherwise be unlawful; unlike a lease under s.105 TPA it transfers no interest in the property, cannot be transferred (s.56) and is terminable by the licensor.',
     body: [
       { type: 'p', text: 'Premises may be let in two ways: by a lease or by a leave and licence agreement. Tenants are best protected by a lease; owners generally prefer a licence. The reason lies in the nature of the right created. A lease, governed by section 105 of the Transfer of Property Act, creates an interest in the property for the lessee during the term, which strengthens a tenant’s ability to hold on even after the term ends. A licence, governed by section 52 of the Indian Easements Act, 1882, creates no title or interest at all.' },
@@ -1995,7 +1995,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t13', title: 'Mortgage: meaning and the six kinds',
+    id: 'drafting-04-t13', title: 'Mortgage deeds',
     key: 'A mortgage transfers an interest in specific immovable property to secure a loan, a debt or performance of an engagement giving rise to pecuniary liability; s.58 TPA recognises simple, conditional sale, usufructuary, English, deposit of title deeds and anomalous mortgages.',
     body: [
       { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(a)', name: '“Mortgage”, “mortgagor”, “mortgagee” defined', text: 'A mortgage is the transfer of an interest in specific immovable property for the purpose of securing the payment of money advanced or to be advanced by way of loan, an existing or future debt, or the performance of an engagement which may give rise to a pecuniary liability.\nThe transferor is called a mortgagor, the transferee a mortgagee; the principal money and interest of which payment is secured for the time being are called the mortgage-money, and the instrument (if any) by which the transfer is effected is called a mortgage-deed.' },
@@ -2012,7 +2012,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t14', title: 'Simple mortgage deed and mortgage by conditional sale',
+    id: 'drafting-04-t14', title: 'Specimen model of Simple Mortgage Deed',
     key: 'A simple mortgage deed records the loan, the mortgagor’s personal covenant to repay with interest, the property charged and the mortgagee’s right to have it sold on default; a deed of mortgage by conditional sale is framed as a sale that becomes absolute on default or void on repayment.',
     body: [
       { type: 'p', text: 'The two deeds look different because the transactions are different. In a simple mortgage the mortgagor keeps possession and gives a personal covenant to pay; the security is the mortgagee’s right to have the property sold through the court. In a mortgage by conditional sale the transaction is drawn as an ostensible sale with a condition; the condition must be embodied in the same document for the transaction to be a mortgage rather than a sale with an option to repurchase.' },
@@ -2048,7 +2048,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t15', title: 'Gift: definition and essential elements',
+    id: 'drafting-04-t15', title: 'Gift- Meaning',
     key: 'Under s.122 TPA a gift is the voluntary transfer of existing movable or immovable property without consideration by a donor to a donee who accepts it during the donor’s lifetime and while he is still capable of giving; if the donee dies before acceptance the gift is void.',
     body: [
       { type: 'section', act: 'Transfer of Property Act, 1882', sec: '122', name: '“Gift” defined', text: '“Gift” is the transfer of certain existing movable or immovable property made voluntarily and without consideration, by one person, called the donor, to another, called the donee, and accepted by or on behalf of the donee.\nSuch acceptance must be made during the lifetime of the donor and while he is still capable of giving. If the donee dies before acceptance, the gift is void.' },
@@ -2068,7 +2068,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t16', title: 'How a gift is made, and drafting gift deeds',
+    id: 'drafting-04-t16', title: 'How gift of transfer is effected?',
     key: 'Under s.123 TPA a gift of immovable property must be made by a registered instrument signed by or for the donor and attested by at least two witnesses; a gift of movables may be made either by such an instrument or by delivery.',
     body: [
       { type: 'section', act: 'Transfer of Property Act, 1882', sec: '123', name: 'Transfer how effected', text: 'For the purpose of making a gift of immovable property, the transfer must be effected by a registered instrument signed by or on behalf of the donor, and attested by at least two witnesses.\nFor the purpose of making a gift of movable property, the transfer may be effected either by a registered instrument signed as aforesaid or by delivery. Such delivery may be made in the same way as goods sold may be delivered.' },
@@ -2128,7 +2128,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t18', title: 'Agreement for sale of a house',
+    id: 'drafting-04-t18', title: 'Specimen agreement for sale of house',
     key: 'An agreement for sale identifies the property by boundaries and area, records the price and earnest money, fixes the date for the sale deed, requires the seller to prove marketable title and deliver it free of encumbrances, apportions outgoings and provides compensation for default.',
     body: [
       { type: 'p', text: 'The agreement for sale is drawn to protect both sides during the interval before completion. The purchaser needs the right to inspect the title and recover the earnest money if the title fails. The seller needs certainty about the balance price and the completion date. Each clause below answers one of those needs.' },
@@ -2160,7 +2160,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t19', title: 'Agreement to sell patent rights',
+    id: 'drafting-04-t19', title: 'Specimen agreement to sell patent rights',
     key: 'An agreement to assign patent rights records the patentee’s rights, the consideration, the patentee’s promise to execute a deed of assignment and communicate later improvements, and the assignee’s promise not to cause revocation, with liquidated compensation if it does.',
     body: [
       { type: 'p', text: 'The same two-stage pattern as a sale of land applies to intellectual property. The agreement to sell fixes the bargain; a separate deed of assignment vests the patent in the assignee. Two covenants are characteristic: the patentee promises to pass on improvements to the invention, so that the assignee is not left with an outdated patent, and the assignee promises not to do anything that leads to revocation, since the patentee may still have money to receive.' },
@@ -2190,7 +2190,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t20', title: 'Alternative dispute resolution: arbitration, conciliation and mediation',
+    id: 'drafting-04-t20', title: 'Alternate dispute resolution (ADR) agreements',
     key: 'ADR settles disputes without courts or a trial through a neutral third party; in arbitration the tribunal makes a binding award with little room for appeal, in conciliation the conciliator proposes terms that bind only once both sides sign, and in mediation the parties themselves decide.',
     body: [
       { type: 'p', text: 'Alternative dispute resolution (ADR) is the settlement of disputes, or their resolution to an amicable result, without the intervention of judicial institutions and without a trial. It is available for civil, commercial, industrial and family matters, and is particularly useful where the parties cannot begin negotiations on their own.' },
@@ -2258,7 +2258,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t23', title: 'Employment agreements',
+    id: 'drafting-04-t23', title: 'Employment contracts',
     key: 'An employment agreement records the parties, start date, job title and description, place and hours of work, probation, salary, restrictive covenants, holidays and terms such as deductions, expenses and notice; it should be fair, comply with State laws and incorporate the policies it refers to.',
     body: [
       { type: 'p', text: 'An employment agreement is made between employer and employee. It describes the job, its title and the duties expected, so that the employee knows his place in the organisation and what is required of him. An agreement that is just and fair produces committed employees; one that is vague produces disputes. Many contracts refer loosely to “the policies and procedures by which the employee will be bound”; the employer should give the employee every policy and document the contract refers to.' },
@@ -2301,7 +2301,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t24', title: 'Settlement agreements and the family arrangement',
+    id: 'drafting-04-t24', title: 'Settlement agreements',
     key: 'A settlement agreement resolves a dispute by one party doing or paying something in return for the other’s promise to end proceedings; it must state whether it settles all present and future claims or one claim, whether liability is admitted, the payment terms and the time for performance.',
     body: [
       { type: 'p', text: 'A settlement agreement is a contract by which the parties to a dispute agree its outcome, so that a long court case is avoided and time and money are saved. Settlements are usually reached through negotiation or mediation rather than trial; where proceedings are pending, the court approves the settlement. Typically one party performs an act or pays a sum in exchange for the other party’s promise to stop legal proceedings.' },
@@ -2342,7 +2342,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t25', title: 'Societies: formation, memorandum and rules',
+    id: 'drafting-04-t25', title: 'Drafting of bye-laws of societies',
     key: 'Seven or more persons may form a society under the Societies Registration Act, 1860 for the purposes listed in s.20 (eight persons from seven States for a national society); its instruments are the memorandum of association and the rules and regulations, and on registration it becomes a legal person.',
     body: [
       { type: 'p', text: 'A society is an association of persons united by mutual consent to deliberate, determine and act jointly for a common purpose. When a charitable organisation wants open participation by a large number of people in its functioning and decision-making, it is registered as a society. Compared with a public charitable trust, a society has a broad-based membership and a more democratic and transparent structure.' },
@@ -2381,7 +2381,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t26', title: 'Standing orders: the law and its machinery',
+    id: 'drafting-04-t26', title: 'Drafting of standing orders',
     key: 'Employers of industrial establishments with 100 or more workmen (50 in Delhi) must define conditions of employment by certified standing orders, which have the force of law; Deputy Labour Commissioners certify them, Industrial Tribunal-I hears appeals, and failure to submit a draft attracts a fine up to ₹5,000.',
     body: [
       { type: 'p', text: 'The Industrial Employment (Standing Orders) Act, 1946 obliges employers of industrial establishments employing 100 or more workmen to define the conditions of employment clearly by standing orders or service rules and make them known to the workmen. In the National Capital Territory of Delhi the Act applies where 50 or more workmen are, or were in the preceding twelve months, employed.' },
@@ -2467,7 +2467,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t29', title: 'Model Standing Orders: stoppage, termination and discipline',
+    id: 'drafting-04-t29', title: 'Stoppage of work',
     key: 'Detention beyond one hour in a stoppage is paid; a permanent worker gets one month’s notice or wages in lieu; suspension pending enquiry carries subsistence allowance of 50% for the first 90 days and 75% thereafter; appeals lie within 21 days and are decided within 15.',
     body: [
       { type: 'h', text: 'Stoppage of work' },
@@ -2500,7 +2500,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t30', title: 'Replying to a show cause notice',
+    id: 'drafting-04-t30', title: 'Reply of show cause notices',
     key: 'A reply to a court’s show cause notice must be given top priority and filed within the time allowed; it should give a proper explanation at the earliest, be brief, show awareness of the gravity of the matter, offer a reasonable excuse and be humble in tone.',
     body: [
       { type: 'p', text: 'A show cause notice from a court calls on a person to explain why action should not be taken against him. It must never be taken lightly. A well-drafted reply can avert criminal charges and the liabilities that would follow from them; a careless or late reply can invite them.' },
@@ -2532,7 +2532,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t31', title: 'Cheque dishonour: section 138 and the demand notice',
+    id: 'drafting-04-t31', title: 'Notice under Section 138 of the Negotiable Instruments Act',
     key: 'Dishonour of a cheque issued for a legally enforceable debt for insufficiency of funds is an offence under s.138 NI Act punishable with up to two years’ imprisonment, fine up to twice the cheque amount, or both, provided the cheque was presented in time, a written demand was sent within 30 days of the bank’s intimation and payment was not made within 15 days of the notice.',
     body: [
       { type: 'section', act: 'Negotiable Instruments Act, 1881', sec: '138', name: 'Dishonour of cheque for insufficiency, etc., of funds in the account', text: 'Where any cheque drawn by a person on an account maintained by him with a banker for payment of any amount of money to another person from out of that account for the discharge, in whole or in part, of any debt or other liability, is returned by the bank unpaid, either because the amount of money standing to the credit of that account is insufficient to honour the cheque or that it exceeds the amount arranged to be paid from that account by an agreement made with that bank, such person shall be deemed to have committed an offence and shall, without prejudice to any other provision of this Act, be punished with imprisonment for a term which may be extended to two years, or with fine which may extend to twice the amount of the cheque, or with both.\nProvided that nothing contained in this section shall apply unless (a) the cheque has been presented to the bank within a period of six months from the date on which it is drawn or within the period of its validity, whichever is earlier; (b) the payee or the holder in due course makes a demand for the payment of the said amount by giving a notice in writing to the drawer within thirty days of the receipt of information by him from the bank regarding the return of the cheque as unpaid; and (c) the drawer fails to make the payment within fifteen days of the receipt of the said notice.\nExplanation: “debt or other liability” means a legally enforceable debt or other liability.' },
@@ -2606,7 +2606,7 @@ LEARN.drafting['drafting-04'] = [
     ]
   },
   {
-    id: 'drafting-04-t33', title: 'Six habits that improve legal drafting',
+    id: 'drafting-04-t33', title: 'Tips to improve drafting of legal documents',
     key: 'Write for the reader, outline the points before writing, replace legalese with plain words, keep sentences short and to the point, prefer the active voice, and edit and proofread without mercy.',
     body: [
       { type: 'list', items: [
@@ -2632,7 +2632,7 @@ LEARN.drafting['drafting-04'].cases = {
 /* ───────────── Chapter 5 · Drafting of Commercial Contracts ───────────── */
 LEARN.drafting['drafting-05'] = [
   {
-    id: 'drafting-05-t01', title: 'What a commercial contract must achieve',
+    id: 'drafting-05-t01', title: 'Introduction',
     key: 'A commercial contract records a business bargain so that it can be enforced; it must advance and protect each party’s interests and, just as important, must not unsettle the commercial arrangement the parties have struck.',
     body: [
       { type: 'p', text: 'Once a business begins to buy and sell goods and services with other businesses, every significant bargain needs a proper commercial contract. A commercial contract is a legally enforceable agreement between two or more parties that governs a commercial activity. It records the transaction, the payment terms, the goods or services exchanged, the dates and the price, and it gives each party something to hold the other to if the deal goes wrong. Commercial contracts keep parties to their word and make transactions flow smoothly.' },
@@ -2660,7 +2660,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t02', title: 'Seven clauses every commercial contract needs',
+    id: 'drafting-05-t02', title: 'Important Clauses of Commercial Contracts',
     key: 'Confidentiality, dispute resolution, jurisdiction and governing law, termination, indemnity, liquidated damages and force majeure are the core protective clauses of any commercial contract.',
     body: [
       { type: 'p', text: 'Whatever the transaction, certain clauses decide how well a commercial contract protects its parties when something goes wrong. The draftsman should check every commercial agreement for each of them before it is finalised.' },
@@ -2678,7 +2678,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t03', title: 'The LLP agreement: what it is and when it is filed',
+    id: 'drafting-05-t03', title: 'Limited liability partnership agreement',
     key: 'An LLP agreement is the written contract among the partners, or between the LLP and its partners, fixing their mutual rights and duties; it must be filed with the MCA within 30 days of incorporation, and where it is silent the First Schedule to the LLP Act applies.',
     body: [
       { type: 'p', text: 'A limited liability partnership is governed by the Limited Liability Partnership Act, 2008, which was brought into force in 2009 (the module prints 2008). The LLP agreement is a written contract between the partners of the LLP, or between the LLP and its designated partners. It establishes the rights and duties of the partners towards each other and towards the LLP.' },
@@ -2689,7 +2689,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t04', title: 'Contents of an LLP agreement',
+    id: 'drafting-05-t04', title: 'Content of LLP Agreement',
     key: 'An LLP agreement sets out the name, date and parties, definitions, place of business, business activity, duration, accounts and audit, contributions, records and banking, profit allocation, dissociation, partners’ rights to records, management and fiduciary duty, arbitration and other provisions.',
     body: [
       { type: 'p', text: 'The LLP agreement is the internal constitution of the firm. Fifteen heads of content are expected in it.' },
@@ -2714,7 +2714,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t05', title: 'The First Schedule: defaults when the LLP agreement is silent',
+    id: 'drafting-05-t05', title: 'Provisions regarding matters relating to mutual rights and duties of partners and limited liability partnership and its partners applicable in the absence of any agreement on such matters',
     key: 'Without agreement, partners share capital, profits and losses equally, may all take part in management, get no remuneration, cannot admit a partner without unanimous consent, decide by majority (one partner one vote) except a change of business, and cannot expel a partner without an express power.',
     body: [
       { type: 'p', text: 'The First Schedule to the LLP Act, 2008 is the fall-back rule book. It applies, matter by matter, wherever the LLP agreement says nothing. Knowing it tells the draftsman what will happen if a clause is left out, and which defaults the partners will usually want to change.' },
@@ -2860,7 +2860,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t08', title: 'Joint ventures: meaning, structures and key clauses',
+    id: 'drafting-05-t08', title: 'Joint venture',
     key: 'A joint venture pools the resources of two or more businesses for a project or an ongoing purpose; it may be contractual, a de facto partnership, or a new company (SPV), and its agreement must cover parties, purpose, structure, contributions, shares, management, finance, confidentiality, warranties, indemnity, non-compete, dispute resolution, force majeure and exit.',
     body: [
       { type: 'p', text: 'A joint venture (JV) is a strategic arrangement between two or more businesses in which resources are pooled to work together on a specific project or on an ongoing basis. It lets businesses combine different areas of expertise. Each participant shares in the profits, losses and costs, yet the venture is its own undertaking, separate from the participants’ other business interests.' },
@@ -2893,7 +2893,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t09', title: 'Specimen joint venture agreement with a foreign company',
+    id: 'drafting-05-t09', title: 'Specimen Joint Venture Agreement',
     key: 'The specimen forms a new Indian private company owned equally by the foreign and Indian parties, records each side’s contribution (cash, plant and IP from the foreign party; technical assistance and property from the Indian party), locks in shares for five years with a right of first offer at a valued price, and makes the agreement subject to Government approvals.',
     body: [
       { type: 'p', text: 'The specimen is a JV through a new company: a US computer maker and an Indian software company set up an Indian private company in equal shares. Note how contributions in kind are converted into shares, how share transfers are restricted, and how Government approval is made a condition.' },
@@ -2935,7 +2935,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t10', title: 'Foreign collaboration agreements and the Government guidelines',
+    id: 'drafting-05-t10', title: 'Guidelines for entering into Foreign Collaboration Agreements',
     key: 'A foreign collaboration is co-operation between an Indian and a foreign party for technical know-how, training or services; the guidelines require equity in cash, lump sums in three instalments, royalty of about 3–5% on net ex-factory price with no minimum guarantee, a normal term of 8 (maximum 10) years, free exports and sub-licensing, Indian consultants first, no compulsory foreign brand, Indian law and Central Government approval.',
     body: [
       { type: 'p', text: 'When two parties join hands to exchange technical know-how, designs and drawings, to train one party’s technical personnel in the other’s manufacturing or research divisions, or to provide continuing technical, administrative or managerial services, they are collaborating. In practice “collaboration” means co-operation between a party in India and a party abroad, and the agreements between them are called foreign collaboration agreements. Indian entrepreneurs have used them to obtain know-how in agriculture, mining, oil exploration, power generation and many other fields.' },
@@ -2963,7 +2963,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t11', title: 'Specimen foreign collaboration agreement',
+    id: 'drafting-05-t11', title: 'Specimen Foreign Collaboration Agreement',
     key: 'The UK party supplies know-how, drawings, advice, technicians and training; the Indian company pays a lump sum in thirds (on approval, on supply of drawings within 15 days, and the rest in three annual instalments after production); the term is 5 years extendable by 5 with approval; exports and procurement are free; secrecy, return of data, patent compensation, Indian law and Government approval close it.',
     body: [
       { type: 'p', text: 'The specimen shows how the guidelines are turned into covenants: phased lump sum, freedom to export and buy inputs, no compulsory foreign brand, patent compensation, and the two mandatory clauses at the end.' },
@@ -3012,7 +3012,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t12', title: 'Joint development agreements',
+    id: 'drafting-05-t12', title: 'Joint development rights agreement',
     key: 'In a JDA the landowner contributes land and the developer builds, obtains approvals and markets the project, paying the owner a lump sum, a share of revenue or a share of the built area; the developer avoids the land cost and the owner gets a better price than an outright sale.',
     body: [
       { type: 'p', text: 'Real estate has developed its own form of collaboration: the joint development arrangement, in which the landowner and the developer combine their resources and efforts. In a Joint Development Agreement (JDA), the landowner contributes the land for a real estate project and the developer undertakes the development of the property, obtaining approvals, launching and marketing the project. In return the developer pays a lump sum, a percentage of the sales revenue, or a share of the newly constructed area, as the parties agree.' },
@@ -3023,7 +3023,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t13', title: 'Twelve points to watch when drafting a JDA',
+    id: 'drafting-05-t13', title: 'Drafting of Joint Development Agreement',
     key: 'A JDA must settle when ownership passes (capital gains), what possession the developer gets, who sells the units, how and when the owner is paid, whether the land can be mortgaged, when buyers get title, what other documents go with it, whether an AOP, agency or partnership arises, indirect tax and stamp duty, conversion of land into business asset, and dispute resolution and exit.',
     body: [
       { type: 'p', text: 'Drafting a JDA is a specialised job. Each side must build in safeguards for its interests, and the document must offer clarity of terms, protection for both parties, legal enforceability, and a fair exit route in case of dispute, with an eye on the tax consequences. The following points have legal and tax implications of wide ramifications:' },
@@ -3097,7 +3097,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t15', title: 'Service agreements: what they must contain',
+    id: 'drafting-05-t15', title: 'Contents of a Service Contract',
     key: 'A service contract should be a complete, plain-language code covering the period of service, remuneration and perquisites, duties and powers, leave, grounds and modes of termination, and restrictive covenants, without contracting out of labour laws or restraining trade after employment (s.27).',
     body: [
       { type: 'p', text: 'Service contracts are drafted like other agreements, but the terms of employment should be fixed definitely and expressed clearly, with nothing left to presumption. They are both affirmative, describing the acts and duties to be performed, and negative, restricting what the employee may do during and after employment.' },
@@ -3164,7 +3164,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t17', title: 'Dealership agreements and a specimen',
+    id: 'drafting-05-t17', title: 'Dealership Agreement',
     key: 'A dealership agreement governs the relationship between a supplier or distributor and a dealer who resells locally; it covers purpose, tenure, obligations, supply and return of goods, promotion and training, invoices and payment, restrictions and termination.',
     body: [
       { type: 'p', text: 'A dealership agreement sets out the terms between a distributor or vendor and a dealer, or between a general dealer and a vendor. In law a dealership agreement may be oral or written, express or implied, under which a dealer is granted the right to sell, distribute or service a supplier’s goods, whether or not they carry the supplier’s trade mark, and which evidences a continuing commercial relationship. With a large manufacturer the agreement may run long, covering the dealer’s facilities, the dealer’s sales staff, and statements and sales reporting.' },
@@ -3217,7 +3217,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t18', title: 'Distributorship agreements and how they differ from dealership',
+    id: 'drafting-05-t18', title: 'Distributorship Agreement',
     key: 'A distributor buys from the manufacturer and resells to dealers or consumers in a territory, exclusively or non-exclusively; it is a wholesaler with wider territory and larger investment, while a dealer buys from the distributor and sells locally to the public.',
     body: [
       { type: 'p', text: 'A distributorship agreement is a binding contract between a supplier and a distributor under which the distributor buys the supplier’s goods and resells them to retailers or directly to consumers. The distributor holds no stake in the supplier’s business. The agreement describes the parties’ rights, expenses, area and obligations in distributing the products, and confers on the distributor the right to supply the manufacturer’s goods within one or more regions.' },
@@ -3296,7 +3296,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t20', title: 'Franchise agreements and how they differ from distributorship',
+    id: 'drafting-05-t20', title: 'Franchise Agreement',
     key: 'A franchise agreement licenses the franchisee to run a site under the franchisor’s brand, methods and supply sources, in return for an initial fee and continuing royalty, under the franchisor’s close control; a distributor buys and resells under its own identity with far less supplier control.',
     body: [
       { type: 'p', text: 'A franchise agreement is a legally enforceable contract between a franchisor and a franchisee. It authorises the franchisee to open a franchise site and to use franchise-specific resources such as the brand, business methods and supplier sources. It defines the limits within which the franchisee may operate and the financial commitments owed to the franchisor. Franchise agreements usually protect the franchisor more than the franchisee and are often one-sided in form, because a primary aim is to protect the franchise system as a whole: the brand, the integrity of the operating system and the conduct of the franchisees in it.' },
@@ -3330,7 +3330,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t21', title: 'Specimen franchise agreement: the key clauses',
+    id: 'drafting-05-t21', title: 'Specimen of a Franchise agreement',
     key: 'The specimen appoints a brand franchisee for one showroom selling only the franchisor’s garments, pays a sales margin with turnover incentives, requires daily deposit of sale proceeds (24% interest after 3 days, default after 7), keeps ownership of stock with the franchisor, demands a ₹7 lakh security deposit and post-dated cheques, locks the franchisee in for 3 years, and fixes MRP, insurance, stock audits, arbitration and jurisdiction.',
     body: [
       { type: 'p', text: 'The specimen is a garment brand’s franchise for a single showroom, worked on a consignment model: the franchisor owns the stock until it is sold, and the franchisee earns a margin. It shows how much control a franchisor keeps over premises, staff, cash and stock.' },
@@ -3403,7 +3403,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t23', title: 'Specimen outsourcing agreement: converting a book to CD',
+    id: 'drafting-05-t23', title: 'A Specimen of Outsourcing Agreement for Converting Hard Copies of a Book in a Compact Disc (CD)',
     key: 'A publisher awards digitisation of its book to a web services company after a tender: the vendor digitises at 99.9% accuracy, builds a search engine licensed perpetually to the publisher, completes in 100 days, trains the publisher’s staff, gets no advance but 25% on the master CD, indemnifies the publisher, and is subject to termination on three months’ notice, force majeure (21-day notice, 180-day consultation), arbitration and exclusive jurisdiction.',
     body: [
       { type: 'p', text: 'The specimen outsources a single project after a tender. Note that the outsourcer keeps all the intellectual property in the output, controls payment by milestones and retains the option of doing future updates itself.' },
@@ -3444,7 +3444,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t24', title: 'Non-disclosure agreements',
+    id: 'drafting-05-t24', title: 'Non-disclosure agreement',
     key: 'An NDA (confidentiality agreement) creates a binding confidential relationship; its key elements are the parties, the definition of confidential information, the scope of the receiving party’s obligation, the exclusions, and the term, usually with need-to-know disclosure, return or destruction, injunctive relief and survival after termination.',
     body: [
       { type: 'p', text: 'A non-disclosure agreement (NDA), also called a confidentiality agreement, is a legally binding contract that establishes a confidential relationship. The signing party or parties agree that sensitive information they obtain will not be made available to others. NDAs are commonly signed when two companies begin discussing a business deal and want to protect their own interests and the details of the potential deal.' },
@@ -3496,7 +3496,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t25', title: 'Electronic contracts: meaning, law and essentials',
+    id: 'drafting-05-t25', title: 'Electronic contracts (e-contracts)',
     key: 'An e-contract is formed and executed electronically, between people, a person and an electronic agent, or two electronic agents; the Contract Act governs its formation, the IT Act (ss.4, 11, 12, 13, 15) covers electronic records, attribution, acknowledgement, dispatch and secure signatures, and the Evidence Act (ss.85A, 85B, 85C, 88A) supplies presumptions.',
     body: [
       { type: 'p', text: 'E-commerce, the buying and selling of goods and services using technology, has become part of daily life, and with it the electronic contract. An e-contract is any contract formed in the course of e-commerce by the interaction of two or more individuals using electronic means such as e-mail, by the interaction of an individual with an electronic agent such as a computer program, or by the interaction of at least two electronic agents programmed to recognise the existence of a contract. Traditional contract principles and remedies apply to it.' },
@@ -3542,7 +3542,7 @@ LEARN.drafting['drafting-05'] = [
     ]
   },
   {
-    id: 'drafting-05-t27', title: 'What an online shopping agreement must say',
+    id: 'drafting-05-t27', title: 'On-Line Shopping Agreement',
     key: 'The terms must bind the customer on use and require “I accept”, assert the site’s copyright, list the customer’s duties and prohibitions, grant only a limited revocable licence, police reviews and take a licence of user content, shift risk on handing to the courier, explain pricing, fix governing law and jurisdiction, limit liability, exclude warranties (“as is”), and set out termination.',
     body: [
       { type: 'p', text: 'Suppose X Ltd. runs a marketplace selling books, toys and clothes from many manufacturers, some stocked in its warehouses and some with the manufacturers, and lets visitors post reviews and photos. Its online agreement should address the following points.' },
@@ -3570,7 +3570,7 @@ LEARN.drafting['drafting-05'].cases = {};
 /* ───────────── Chapter 6 · Documents under Companies Act, 2013 ───────────── */
 LEARN.drafting['drafting-06'] = [
   {
-    id: 'drafting-06-t01', title: 'Arrangement, reconstruction and amalgamation',
+    id: 'drafting-06-t01', title: 'Transfer of undertakings: amalgamation',
     key: 'Sections 230 to 240 provide for company reorganisation; “arrangement” is the widest term and includes reorganising share capital, reconstruction transfers an undertaking to a company with substantially the same shareholders, and amalgamation blends two or more undertakings into one so that each company’s shareholders become shareholders of the company carrying it on.',
     body: [
       { type: 'p', text: 'Sections 230 to 240 of the Companies Act, 2013 provide several methods of reorganising or reconstructing a company. The terms used, arrangement, reconstruction, amalgamation, merger and take-over, are distinct but overlap to a great extent.' },
@@ -3589,7 +3589,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t02', title: 'Deed of amalgamation and transfer of undertaking',
+    id: 'drafting-06-t02', title: 'Deed of Amalgamation & Transfer of Undertakings of Companies',
     key: 'The deed recites the scheme under ss.230–232 and its rationale, makes it effective on filing the NCLT order with the RoC but operative from the Appointed Date, vests the whole undertaking in the transferee without further deed, transfers all debts and liabilities, fixes consideration in cash and shares, values property for stamp duty, and treats the transferor as holding assets in trust in the interim.',
     body: [
       { type: 'p', text: 'An amalgamation takes effect through a scheme sanctioned by the National Company Law Tribunal (NCLT) under sections 230 to 232, read with the Companies (Compromises, Arrangements and Amalgamations) Rules, 2016. The deed between the companies records the scheme’s rationale and its operative terms. Two dates must be kept apart: the Effective Date, when the certified copy of the NCLT order is filed with the Registrar of Companies, and the Appointed Date, from which the scheme operates.' },
@@ -3627,7 +3627,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t03', title: 'Mortgage: definition and the six kinds',
+    id: 'drafting-06-t03', title: 'What is a Mortgage?',
     key: 'Section 58 TPA defines a mortgage as the transfer of an interest in specific immovable property to secure money advanced or to be advanced, an existing or future debt, or an engagement giving rise to pecuniary liability; it recognises simple, conditional sale, usufructuary, English, deposit of title deeds and anomalous mortgages.',
     body: [
       { type: 'p', text: 'Companies borrow against their property constantly, so the company secretary must be able to draft each kind of mortgage. In simple words a mortgage is a transaction between a borrower and a lender in which the borrower’s property stands as security.' },
@@ -3645,7 +3645,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t04', title: 'Simple mortgage and its deed',
+    id: 'drafting-06-t04', title: 'Characteristics of a simple Mortgage',
     key: 'In a simple mortgage the mortgagor keeps possession, binds himself personally to pay, and agrees that on default the property may be sold; the security is two-fold: the personal covenant and the property.',
     body: [
       { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(b)', name: 'Simple mortgage', text: 'Where, without delivering possession of the mortgaged property, the mortgagor binds himself personally to pay the mortgage-money, and agrees, expressly or impliedly, that, in the event of his failing to pay according to his contract, the mortgagee shall have a right to cause the mortgaged property to be sold and the proceeds of sale to be applied, so far as may be necessary, in payment of the mortgage-money, the transaction is called a simple mortgage and the mortgagee a simple mortgagee.' },
@@ -3686,7 +3686,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t05', title: 'Mortgage by conditional sale and its deed',
+    id: 'drafting-06-t05', title: 'Characteristics of Mortgage by Conditional Sale',
     key: 'The mortgagor ostensibly sells the property on condition that the sale becomes absolute on default, or void (or reconveyable) on payment; the condition must be in the same document, there is no personal liability, and the mortgagee’s remedy is foreclosure.',
     body: [
       { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(c)', name: 'Mortgage by conditional sale', text: 'Where the mortgagor ostensibly sells the mortgaged property on condition that on default of payment of the mortgage-money on a certain date the sale shall become absolute, or on condition that on such payment being made the sale shall become void, or on condition that on such payment being made the buyer shall transfer the property to the seller, the transaction is called a mortgage by conditional sale and the mortgagee a mortgagee by conditional sale. Provided that no such transaction shall be deemed to be a mortgage, unless the condition is embodied in the document which effects or purports to effect the sale.' },
@@ -3721,7 +3721,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t06', title: 'Usufructuary mortgage and its deed',
+    id: 'drafting-06-t06', title: 'Deed of Usufructuary Mortgage',
     key: 'The mortgagee takes possession and keeps the rents and profits in lieu of interest or principal until the debt is paid; there is no personal liability, no fixed time for payment, and the mortgagee can neither foreclose nor sue for sale; “once a mortgage, always a mortgage” keeps redemption open.',
     body: [
       { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(d)', name: 'Usufructuary mortgage', text: 'Where the mortgagor delivers possession or expressly or by implication binds himself to deliver possession of the mortgaged property to the mortgagee, and authorises him to retain such possession until payment of the mortgage-money, and to receive the rents and profits accruing from the property or any part of such rents and profits and to appropriate the same in lieu of interest, or in payment of the mortgage-money, or partly in lieu of interest or partly in payment of the mortgage-money, the transaction is called an usufructuary mortgage and the mortgagee an usufructuary mortgagee.' },
@@ -3759,7 +3759,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t07', title: 'English mortgage and its deed',
+    id: 'drafting-06-t07', title: 'Characteristics of English Mortgage',
     key: 'The mortgagor covenants to repay on a fixed date and transfers the property absolutely to the mortgagee, subject to a proviso to re-transfer on payment; both sides know exactly when redemption or enforcement can happen.',
     body: [
       { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(e)', name: 'English mortgage', text: 'Where the mortgagor binds himself to repay the mortgage-money on a certain date, and transfers the mortgaged property absolutely to the mortgagee, but subject to a proviso that he will re-transfer it to the mortgagor upon payment of the mortgage-money as agreed, the transaction is called an English mortgage.' },
@@ -3796,7 +3796,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t08', title: 'Mortgage by deposit of title deeds (equitable mortgage)',
+    id: 'drafting-06-t08', title: 'Deed of deposit of title deeds',
     key: 'An equitable mortgage is created by delivering title deeds in a notified town with intent to create security; no deed is needed, it covers present and future advances, neither ownership nor possession passes, and banks prefer it because it saves time, stamp duty and keeps the debt confidential; a memorandum records it.',
     body: [
       { type: 'section', act: 'Transfer of Property Act, 1882', sec: '58(f)', name: 'Mortgage by deposit of title-deeds', text: 'Where a person in any of the following towns, namely, the towns of Calcutta, Madras and Bombay, and in any other town which the State Government concerned may, by notification in the Official Gazette, specify in this behalf, delivers to a creditor or his agent documents of title to immovable property, with intent to create a security thereon, the transaction is called a mortgage by deposit of title-deeds.' },
@@ -3872,7 +3872,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t10', title: 'Debentures and debenture trustees',
+    id: 'drafting-06-t10', title: 'Debenture Trust Deed',
     key: 'A debenture is the company’s acknowledgement of debt with interest, part of loan capital and not share capital; a debenture trustee protects the holders, is appointed before the offer document is issued, and the trust deed in Form SH-12 is executed within 60 days of allotment and open to inspection like the register of members.',
     body: [
       { type: 'p', text: 'A debenture is an instrument of debt executed by a company acknowledging its obligation to repay a sum at a specified time with interest. It is one of the methods of raising loan capital. A debenture is like a certificate of loan or a loan bond: the money raised becomes part of the company’s capital structure but never part of its share capital.' },
@@ -3966,7 +3966,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t13', title: 'Specimen debenture trust deed',
+    id: 'drafting-06-t13', title: 'Specimen Debenture Trust Deed',
     key: 'The specimen recites Board (s.179(3)(c)) and member (s.180(1)(c)) approvals, defines the terms, creates a pari passu series secured by a specific charge on plant and a floating charge convertible by notice, lets the company enjoy the premises until default, lists events of default with 30 days’ cure for interest, sets the order of applying sale proceeds, and binds the company to covenants including no dividend while dues are unpaid and a nominee director.',
     body: [
       { type: 'draft', title: 'Debenture Trust Deed (principal clauses)', lines: [
@@ -4008,7 +4008,7 @@ LEARN.drafting['drafting-06'] = [
   }
 ,
   {
-    id: 'drafting-06-t14', title: 'Share purchase agreements',
+    id: 'drafting-06-t14', title: 'Share Purchase Agreement',
     key: 'An SPA is the contract between the seller and buyer of a target company’s shares fixing the number, kind and price of shares, approvals, rights, warranties, dispute resolution and governing law; it usually follows a term sheet and, since the buyer takes over liabilities too, due diligence.',
     body: [
       { type: 'p', text: 'A share purchase agreement (SPA) is a contract between the seller (vendor) and the buyer (purchaser) of shares of a target company, stating the specific number of shares and the price. It proves that the sale and its terms were mutually agreed. SPAs are typically used in mergers and acquisitions, where the buyer acquires about 50% or more of the target’s share capital, often the whole or substantially the whole of the undertaking. The buyer then takes over not only the company’s assets but also its liabilities, so it must take proper stock of the company, by due diligence, before signing.' },
@@ -4086,7 +4086,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t16', title: 'Shareholders’ agreements and the Articles',
+    id: 'drafting-06-t16', title: 'Share-holders Agreement',
     key: 'A shareholders’ agreement is a private, flexible contract among shareholders and the company on rights, share ownership, management, voting and protective provisions; the Articles are the mandatory public constitution, so the two must be complementary, and an SHA may carry a supremacy clause with an obligation to amend the Articles.',
     body: [
       { type: 'p', text: 'A shareholders’ agreement (SHA) is a contract between the shareholders of a company and the company itself. It binds the shareholders to rules agreed in advance on matters likely to become contentious: their rights and obligations, ownership of shares, privileges, management of the company, voting and other protective provisions.' },
@@ -4102,7 +4102,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t17', title: 'Specimen shareholders’ agreement: the protective clauses',
+    id: 'drafting-06-t17', title: 'Specimen Share-holders Agreement',
     key: 'The specimen binds partners to vote as a bloc with a two-thirds majority, requires 90% for capital changes, new issues, convertibles and sale of the business, imposes non-compete during and 12 months after an active role with a 10%-of-value forced sale as sanction, locks in shares for 36 months, gives a 12-month buy-back, tag-along and drag-along rights, a market-value mechanism, and an order of interpretation putting the SHA above the Articles.',
     body: [
       { type: 'p', text: 'The specimen is a founders’ agreement for a start-up (based on a Startup India template). Its clauses are the ones examiners expect in any SHA: voting, reserved matters, non-compete, lock-in, exit, tag-along and drag-along.' },
@@ -4135,7 +4135,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t18', title: 'Underwriting and brokerage agreements',
+    id: 'drafting-06-t18', title: 'Underwriting and Brokerage Agreements',
     key: 'Underwriting is taking on the risk of a venture, investment, loan or insurance for a premium; in a securities issue the underwriters commit to take up any unsubscribed portion so that the issuer raises the full amount, and the underwriting agreement fixes the terms on which they buy and distribute the securities.',
     body: [
       { type: 'p', text: 'Underwriting is a central function of finance in which a person or institution takes on the risk of a venture, an investment or a loan in return for a premium. The word comes from the early practice of risk-takers writing their names under the total risk they accepted. Underwriters work in banking, insurance and the securities market.' },
@@ -4149,7 +4149,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t19', title: 'Specimen underwriting agreement (letter form)',
+    id: 'drafting-06-t19', title: 'Specimen Underwriting Agreement',
     key: 'The underwriters’ letter to the Board records the shares underwritten, prospectus filing, the right to sub-underwrite, notice of shortfall within 14 days and take-up within 21 days in proportion to the amounts underwritten, liability capped at the amount underwritten and reduced by applications they procure, allotment and certificates, and commission of 2.5% payable within 14 days.',
     body: [
       { type: 'draft', title: 'Underwriting Agreement (letter form)', lines: [
@@ -4179,7 +4179,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t20', title: 'Resolutions: how a company decides',
+    id: 'drafting-06-t20', title: 'Collective decision making process in companies- “resolution”',
     key: 'A company, though a separate legal person, acts only through resolutions of its Board and of its members; ordinary resolutions need more votes for than against (s.114(1)), special resolutions need votes for at least three times those against with the intention stated in the notice (s.114(2)), and Board resolutions may be passed by circulation under s.175.',
     body: [
       { type: 'p', text: 'A resolution is an official decision made after a group or organisation has voted. When a resolution is proposed it is called a motion; once passed, the company is bound to act on it. A company is an artificial juridical person: it can contract, own property, sue and be sued in its own name, but it cannot think for itself. It expresses its will through natural persons acting collectively, its directors or its members, and the instrument of that collective will is the resolution.' },
@@ -4199,7 +4199,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t21', title: 'Drafting a resolution: rules and form',
+    id: 'drafting-06-t21', title: 'Practical aspects on drafting of Resolution',
     key: 'A resolution must state all essential facts, cite the sections and rules, identify documents approved, state any approval needed from Government or the Tribunal, say when it takes effect, deal with one subject, be crisp and logically paragraphed, and be understandable on its own; it begins “RESOLVED THAT pursuant to…” and ends by authorising someone to act.',
     body: [
       { type: 'p', text: 'Resolutions embody the decisions of meetings, so however simple, they must be drafted in clear and distinct terms. The following rules apply to Board and general meeting resolutions alike.' },
@@ -4228,7 +4228,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t22', title: 'Resolutions appointing key managerial personnel',
+    id: 'drafting-06-t22', title: 'Board Resolutions for Appointment of Chief Financial Officer (CFO)',
     key: 'Board resolutions appoint a Managing Director/CEO (ss.196, 197, 203, Schedule V, for up to five years, remuneration revisable by the Board or committee), a CFO and a whole-time Company Secretary (s.203, with ICSI membership number), each authorising a director to file the forms with the RoC.',
     body: [
       { type: 'p', text: 'Every listed company and every public company with paid-up capital of ₹10 crore or more must appoint whole-time key managerial personnel (KMP): a managing director, CEO or manager (or a whole-time director), a company secretary and a chief financial officer (s.203 with rule 8 of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014). Appointments are made by Board resolution, and an MD’s appointment and remuneration also need the members’ approval at the next general meeting (s.196(4)).' },
@@ -4250,7 +4250,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t23', title: 'Approving and adopting the financial statements',
+    id: 'drafting-06-t23', title: 'Board Resolution for Approval of Annual Financial Statement of the Company for the financial year',
     key: 'The Board approves the balance sheet, profit and loss statement, cash flow statement and notes under Schedule III and authorises signatories before sending them to the auditors; the members adopt the audited (and consolidated) statements with the auditor’s and Board’s reports by ordinary resolution at the AGM.',
     body: [
       { type: 'p', text: 'Financial statements pass through two bodies. The Board approves them at a meeting (s.134(1); this power cannot be exercised by circulation) and authorises who will sign them; after the audit, the members adopt them at the annual general meeting as ordinary business.' },
@@ -4265,7 +4265,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t24', title: 'Dividend resolutions: recommend, declare and interim',
+    id: 'drafting-06-t24', title: 'Board Resolution Recommending Payment of Dividend on Equity Shares out of Profits',
     key: 'The Board recommends a final dividend under s.123 with a record date and authorises a bank account and joint signatories; the members declare it by ordinary resolution at the AGM (not exceeding the recommendation); the Board itself declares an interim dividend, deposits it in a separate account within five days and pays it within thirty days.',
     body: [
       { type: 'p', text: 'Dividend is paid out of profits under section 123. A final dividend is recommended by the Board and declared by the members; an interim dividend is declared by the Board. In both cases the amount is deposited in a separate bank account within five days of declaration (s.123(4)) and paid within thirty days (s.127).' },
@@ -4349,7 +4349,7 @@ LEARN.drafting['drafting-06'] = [
     ]
   },
   {
-    id: 'drafting-06-t27', title: 'Special resolutions for borrowing, inter-corporate loans and investments, and creating security',
+    id: 'drafting-06-t27', title: 'Special Resolution for borrowing of funds under Section 180(1)(c) of the Companies Act, 2013',
     key: 'Members authorise the Board by special resolution to borrow beyond paid-up capital, free reserves and securities premium (s.180(1)(c)), to make loans, guarantees, securities and investments beyond the s.186 limits, and to create charges over the whole or substantially the whole undertaking (s.180(1)(a)), each subject to a stated ceiling.',
     body: [
       { type: 'p', text: 'The Board’s powers to borrow, lend and encumber the undertaking are capped by the Act. Beyond those caps the members must approve by special resolution, and the resolution fixes a ceiling within which the Board may act.' },
@@ -4400,7 +4400,7 @@ LEARN.drafting['drafting-06'].cases = {
 /* ───────────── Chapter 7 · Art of Opinion Writing ───────────── */
 LEARN.drafting['drafting-07'] = [
   {
-    id: 'drafting-07-t01', title: 'What a legal opinion is',
+    id: 'drafting-07-t01', title: 'Introduction',
     key: 'A legal opinion is an expert’s written professional judgment on how the law applies to given facts, in business usually an opinion letter predicting how the highest court of the relevant jurisdiction would decide the issue on that date; it is never a guarantee of outcome.',
     body: [
       { type: 'p', text: 'A professional opinion on any subject, issue or matter is a written statement by an expert based on that expert’s professional understanding of the matter. A person may want to know the correct legal position on a matter of interest, or the likelihood of winning a case if he starts proceedings on the information he has supplied. A client (the querist) may, for example, ask its counsel for a tax opinion to provide a basis for avoiding penalties if the tax treatment of a transaction is later challenged.' },
@@ -4417,7 +4417,7 @@ LEARN.drafting['drafting-07'] = [
     ]
   },
   {
-    id: 'drafting-07-t02', title: 'Why opinions are sought',
+    id: 'drafting-07-t02', title: 'Case for Opinion Writing',
     key: 'Opinions are sought to test the lawfulness or consequences of an action, answer a confused client or another professional, meet a regulatory or contractual requirement, plan compliance, show absence of mens rea, complete due diligence, and sometimes, improperly, to collect a favourable view that misleads.',
     body: [
       { type: 'p', text: 'A sound legal opinion shows where a party stands on a given set of facts when viewed through the law, and can save the time and money spent on futile litigation. Business-savvy clients do not litigate, defend or enter into transactions without a written opinion from at least one legal expert. The common purposes are these:' },
@@ -4478,7 +4478,7 @@ LEARN.drafting['drafting-07'] = [
     ]
   },
   {
-    id: 'drafting-07-t05', title: 'Form of the opinion letter: coverage and introductory matters',
+    id: 'drafting-07-t05', title: 'Form and Elements of the Opinion Letter',
     key: 'No form is prescribed, but opinion letters customarily cover introductory matters, references to documents and assumptions, legal conclusions with qualifications, matters peculiar to the opinion, and the signature; the introduction gives title, date (the opinion speaks as of that date) and a clearly identified addressee, who alone may rely on it.',
     body: [
       { type: 'p', text: 'No law or rule prescribes the form of a legal opinion, but repeated use has given opinion letters a certain uniformity. In general an opinion covers:' },
@@ -4520,7 +4520,7 @@ LEARN.drafting['drafting-07'] = [
     ]
   },
   {
-    id: 'drafting-07-t07', title: 'Stating the facts and the documents examined',
+    id: 'drafting-07-t07', title: 'Understanding Facts of the Case',
     key: 'Begin by setting out the facts supplied or presumed, never facts not supplied, and flag inferences as one’s own; the giver must have reviewed or assumed enough facts to support every conclusion, and either lists the documents examined (a long-form opinion, preferred by lenders and underwriters) or uses a general statement of examination.',
     body: [
       { type: 'p', text: 'The duty to exercise diligence in determining the factual and legal bases of an opinion is implicit in every opinion letter. The first rule is to begin by setting out the facts given, or presumed from the instructions.' },
@@ -4579,7 +4579,7 @@ LEARN.drafting['drafting-07'] = [
     ]
   },
   {
-    id: 'drafting-07-t10', title: 'Expressing the opinion and its qualifications',
+    id: 'drafting-07-t10', title: 'Expression of the Opinion',
     key: 'Build a legal framework into which the facts slot (e.g. duty, breach, causation and damages in negligence), open with “Based on the foregoing and upon such further investigation as we have considered necessary, it is our opinion that”, answer each question shortly with cross-references to numbered paragraphs, and confine qualifications to the opinion they affect or set them out separately.',
     body: [
       { type: 'p', text: 'Once the facts are organised, a legal framework must be constructed into which they slot logically. A personal-injury opinion, for example, rests on negligence and is structured around duty, breach, damages, causation, foreseeability and contributory negligence. In such an opinion, the level of damages the client can expect to receive or pay is at the forefront of the client’s mind and must be assessed.' },
@@ -4599,7 +4599,7 @@ LEARN.drafting['drafting-07'] = [
     ]
   },
   {
-    id: 'drafting-07-t11', title: 'Special matters, signature and disclaimers',
+    id: 'drafting-07-t11', title: 'Special Matters',
     key: 'For foreign law the principal giver relies expressly on local counsel (and is then responsible only for choosing them with reasonable care, unless he “concurs”), a non-specialist refers specialised points to special counsel, the letter is signed in the firm’s name, and disclaimers tie the opinion to the law and the documents as at its date.',
     body: [
       { type: 'h', text: 'Foreign law and local counsel' },
@@ -4641,7 +4641,7 @@ LEARN.drafting['drafting-07'] = [
     ]
   },
   {
-    id: 'drafting-07-t13', title: 'Standards of care for opinion givers',
+    id: 'drafting-07-t13', title: 'Standards applicable to preparation of an opinion',
     key: 'An opinion giver must show the skill, prudence and diligence of an ordinarily skilled professional and accept only work within his competence; he does not guarantee his opinions but must know elementary principles and find what standard research reveals; he is liable for fraudulent or knowingly misleading opinions, even to non-clients, and must not breach client confidences in opining to non-clients.',
     body: [
       { type: 'list', items: [
@@ -4655,7 +4655,7 @@ LEARN.drafting['drafting-07'] = [
     ]
   },
   {
-    id: 'drafting-07-t14', title: 'CSAS-3: forming an opinion (materiality, precedence, third-party reports)',
+    id: 'drafting-07-t14', title: 'Process of forming an opinion under CSAS-3',
     key: 'The Company Secretaries Auditing Standard CSAS-3 governs how an auditor forms and expresses an opinion: consider materiality and follow the principles of completeness, objectivity, timeliness and a contradictory process; follow accepted precedence and practice; and when relying on a third-party report, disclose its use and source, consider its findings and test it if necessary.',
     body: [
       { type: 'p', text: 'The Company Secretaries Auditing Standard on forming of opinion (CSAS-3) applies to an auditor undertaking an audit under any statute. It deals with the basis and manner in which the auditor forms an opinion on the subject matter of the audit. Its objective is to enable the auditor to lay down the basis and manner of evaluating the conclusions drawn from the audit evidence and to express the opinion in a written report. The process runs in six steps.' },
@@ -4681,7 +4681,7 @@ LEARN.drafting['drafting-07'] = [
     ]
   },
   {
-    id: 'drafting-07-t15', title: 'CSAS-3: form of opinion, limitation, responsibility and the report',
+    id: 'drafting-07-t15', title: 'Step 4: Form of an Opinion',
     key: 'The auditor gives an unmodified opinion on due compliance and records free from misstatement, otherwise a modified opinion (in italics or bold); if a scope limitation is not removed and evidence cannot be obtained, he modifies the opinion where the effects could be non-material and disclaims where they could be material; the report states the auditor’s responsibility and inherent limitations and carries a prescribed signature block.',
     body: [
       { type: 'h', text: 'Step 4: Form of the opinion' },
@@ -4705,7 +4705,7 @@ LEARN.drafting['drafting-07'] = [
     ]
   },
   {
-    id: 'drafting-07-t16', title: 'Specimen opinion: unilateral appointment of a sole arbitrator',
+    id: 'drafting-07-t16', title: 'Sample format of Opinions',
     key: 'A one-party appointment of a sole arbitrator is open to challenge for justifiable doubts as to independence and impartiality (s.12(3)); under TRF and Perkins Eastman a person ineligible to arbitrate cannot appoint, and a party with an interest cannot unilaterally appoint, the sole arbitrator; the ineligibility can be waived only by an express written agreement after the dispute arises.',
     body: [
       { type: 'p', text: 'The module’s first sample shows the structure: heading, date, addressee, the question framed from the reference, numbered paragraphs moving from statute to precedent to conclusion, a disclaimer and the sign-off. Focus on the structure; the law in the module’s sample has been brought up to date below.' },
@@ -4734,7 +4734,7 @@ LEARN.drafting['drafting-07'] = [
     ]
   },
   {
-    id: 'drafting-07-t17', title: 'Case study: attachment of a former director’s bank account under the CGST Act',
+    id: 'drafting-07-t17', title: 'Case studies on opinion writing',
     key: 'Provisional attachment under s.83 CGST Act is a draconian power, available during specified proceedings to protect revenue and lapsing after one year; following Roshni Sana Jaiswal (Delhi HC), it cannot reach the bank account of a person other than the taxable person without material linking that person to the fake invoices.',
     body: [
       { type: 'casestudy', text: 'Mr. X was a director of CSCM Private Ltd. from 2006 to 2008 and holds about 25.66% of its equity. GST authorities investigating the company under section 67 for availing input tax credit on fake invoices attached his bank accounts. He says that since 2008 he has only been a mentor and adviser, and received ₹18 lakh in 2019-20 for “strategic guidance”. He asks for an opinion.', ref: 'cs-01' },
@@ -4811,7 +4811,7 @@ LEARN.drafting['drafting-07'].cases = {
 /* ───────────── Chapter 8 · Commercial Contract Management ───────────── */
 LEARN.drafting['drafting-08'] = [
   {
-    id: 'drafting-08-t01', title: 'What a contract is',
+    id: 'drafting-08-t01', title: 'Meaning and Definition of Contract',
     key: 'A contract is an agreement enforceable by law (s.2(h)); an agreement is every promise and set of promises forming consideration for each other (s.2(e)); and a proposal becomes a promise only when the person to whom it is made signifies assent (s.2(b)).',
     body: [
       { type: 'p', text: 'Contracts are deeply rooted in civilised society. From buying milk and bread in the morning to ordering food online at night, each is a contract of one form or another. In personal life we enter into them instinctively; in commerce they are central to the success of a business. Because the law enforces the conditions of a contract, it is essential to understand what makes a good contract and which general and special conditions a commercial contract should carry.' },
@@ -4831,7 +4831,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t02', title: 'Purpose and significance of contracts',
+    id: 'drafting-08-t02', title: 'Purpose of Contract',
     key: 'A contract formalises a relationship and records each party’s obligations; it avoids misunderstanding, serves as a business record and as evidence in court, improves operational efficiency, proves the agreed details, gives security, protects confidential information, prevents conflict and limits liability.',
     body: [
       { type: 'p', text: 'The main purpose of a contract is to formalise a new relationship and set out the legal obligations each party owes the other. Individuals sign contracts occasionally, to sell a house or accept a job; businesses sign them in large numbers, with partners, customers and suppliers. Contracts are the backbone of every commercial relationship.' },
@@ -4850,7 +4850,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t03', title: 'Commercial contracts and the law that governs them',
+    id: 'drafting-08-t03', title: 'Business/commercial contracts: A brief',
     key: 'A commercial contract is a legally binding, usually written, agreement that defines and regulates a business relationship, its rights, obligations, commercial terms and remedies; it is governed mainly by the Indian Contract Act, 1872 (formation, damages, indemnity) and the Specific Relief Act, 1963 (specific performance, injunction, rescission, rectification).',
     body: [
       { type: 'p', text: 'A commercial contract is an integral and critical part of any business venture. It details the rights and obligations of the parties, the commercial terms agreed, and the recourse in case of dispute. It combines legal and commercial factors, and ranges from a standard employment agreement to a complex merger or acquisition agreement. It spells out exactly what each party must do and the consequences of failing to do it, so it must be drafted to protect the interests of the parties.' },
@@ -4865,7 +4865,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t04', title: 'Negotiating with vendors: preparation and leverage',
+    id: 'drafting-08-t04', title: 'Negotiation of best commercial and operational terms with vendor',
     key: 'Good vendor negotiation starts with a plan (what you can afford, your rights, cancellation and late-payment terms), clear and proactive communication through a single point of contact, research on prices and the vendor’s cost of losing a customer, learning from the vendor, selling your business to it, and competing quotes.',
     body: [
       { type: 'p', text: 'Negotiation helps a business every day, with vendors, landlords, employees and clients. With vendors it helps each side understand the other’s needs and produce a contract that benefits both. Interest, length of contract and payment terms are all negotiable, with new suppliers and existing ones.' },
@@ -4899,7 +4899,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t06', title: 'Essentials of a valid contract',
+    id: 'drafting-08-t06', title: 'Creations of the Contracts: Essentials of a Valid Contract',
     key: 'A valid contract needs two parties, an offer and acceptance on the same thing in the same sense, intention to create legal relations, free consent, parties competent to contract (major, of sound mind, not disqualified), lawful consideration and object, certainty of meaning, possibility of performance, required legal formalities, and must not be expressly declared void.',
     body: [
       { type: 'p', text: 'Section 10 of the Indian Contract Act, 1872 provides that all agreements are contracts if they are made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object, and are not expressly declared to be void. Drafting begins by making sure each essential is present.' },
@@ -4919,7 +4919,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t07', title: 'What a good contract contains',
+    id: 'drafting-08-t07', title: 'Good Contract: Analysis',
     key: 'A good contract is understandable and unambiguous, captures each party’s obligations clearly and so reduces breach, and states the objectives, scope of work, any specific purpose, consideration and payment terms, indemnities, limits of liability and grounds of termination, together with jurisdiction, governing law and arbitration.',
     body: [
       { type: 'p', text: 'Contracts matter because they bind the parties legally: any breach can be redressed and the damages quantified. Beyond that basic feature, a good contract strengthens the relationship. It is understandable and unambiguous; contracts that state their terms clearly are preferred over those that do not.' },
@@ -4939,7 +4939,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t08', title: 'General conditions of a commercial contract',
+    id: 'drafting-08-t08', title: 'General Conditions',
     key: 'General conditions found in most contracts include parties’ status, definitions, interpretation, scope of work, representations and warranties, term and renewal, fees and taxes, payment method, commencement date, rights and obligations, termination, withdrawal, disclaimer of warranty, indemnity, limitation of liability, confidentiality, force majeure, jurisdiction, dispute resolution, damages, and entire-agreement and precedence clauses.',
     body: [
       { type: 'p', text: 'It is the terms and conditions that make a contract a good contract. Capturing the general and specific terms clearly makes the agreement enforceable and minimises the risk of dispute. The general conditions include:' },
@@ -4975,7 +4975,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t09', title: 'Special conditions and execution of contracts',
+    id: 'drafting-08-t09', title: 'Special Conditions',
     key: 'Special conditions depend on the nature of the contract (sub-contracting, assignment, additional scope, ADR, data deletion, privileges and immunities, tax exemption, choice of law); a contract is executed when all parties sign it, after which it is binding, its language cannot be changed except by a formal amendment, and an unexecuted or ambiguous contract risks being unenforceable.',
     body: [
       { type: 'h', text: 'Special conditions' },
@@ -5002,7 +5002,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t10', title: 'Contract documents and correspondence',
+    id: 'drafting-08-t10', title: 'Contract related documents and correspondence',
     key: 'A contract usually comprises several documents: the contract agreement, scope of work, addendum (part of the original contract, unlike an amendment, which modifies a signed one), general and special conditions, bill of quantities, schedule, budget, drawings and specifications, insurance and bonding requirements, and technical specifications.',
     body: [
       { type: 'p', text: 'Most well-drafted contracts contain a clause requiring all documentation and correspondence between the parties to be in English. The clause itself shows how much documentation a contract generates, and every document and letter may be vital to it. A contract document is a legally binding agreement that captures the terms of the relationship and sets out each party’s rights and obligations. The documents needed vary with the project. The common ones are:' },
@@ -5024,7 +5024,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t11', title: 'Maintaining contract documents',
+    id: 'drafting-08-t11', title: 'Maintenance of contract documents',
     key: 'Maintaining contract documents means keeping accurate, organised records of contracts and all communications and amendments, manually or in an electronic document management system; document management only stores and retrieves, while contract management also covers negotiation, risk and compliance, and the two work best together.',
     body: [
       { type: 'p', text: 'Anyone who has hunted for a single document in a sea of paperwork knows why document management matters. For contracts it is more complex, and equally important, because well-kept records are what let a party realise and enforce its contractual rights.' },
@@ -5063,7 +5063,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t13', title: 'Tracking contracts: lifecycle, renewal, extension and closure',
+    id: 'drafting-08-t13', title: 'Tracking of contracts and extend, renew and close',
     key: 'Contracts pass through request and draft, review and negotiation, approval and execution, storage, performance, reporting, amendment, and extension, renewal or closure; tracking them well means knowing where every contract is, recording key data (deliverables, end dates, opt-out windows, notice periods, risky clauses, compliance, performance), acting ahead of deadlines, informing stakeholders and using contract management software.',
     body: [
       { type: 'p', text: 'Contract tracking lets stakeholders in the contract lifecycle, particularly legal and compliance, know whether a contract is alive without searching several systems. The lifecycle stages are:' },
@@ -5089,7 +5089,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t14', title: 'Building relationships with vendors and clients',
+    id: 'drafting-08-t14', title: 'Build and maintain relationship with vendors, clients',
     key: 'Business relationships are two-way: choose suppliers whose values match yours, understand and follow their processes, be a good customer who pays on time, keep regular contact, give calm and timely feedback that lets the supplier help solve problems, and reward good service with loyalty.',
     body: [
       { type: 'p', text: 'A business relationship is a two-way street in which neither side holds all the power. It needs commitment and maturity from both, an understanding of each other’s perspectives and of how each benefits, open and honest communication, and the ability to hold difficult conversations. A strong supplier relationship improves service to customers and lowers stress.' },
@@ -5106,7 +5106,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t15', title: 'Work outside the scope: modifications and quantum meruit',
+    id: 'drafting-08-t15', title: 'Control over any charges for services out of the scope of the contract',
     key: 'A change in scope or price is a contract modification; where scope changes without an agreed price (an unpriced change order) the price must be estimated and the contract should provide a mechanism; under s.70 a party who lawfully does work non-gratuitously that the other enjoys may claim quantum meruit, but not where the contract fixes the price for that work.',
     body: [
       { type: 'p', text: 'A change to an existing contract is a modification. It may change the scope, the price or both, and exists when the parties approve it in writing, orally or by customary business practice. Where the parties agree a change in scope but not the corresponding price (an unpriced change order), the price change must be estimated, considering all facts, including experience of similar modifications, to judge whether the price will be approved.' },
@@ -5130,7 +5130,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t16', title: 'Breach: compensation under section 73',
+    id: 'drafting-08-t16', title: 'Action in case of breach of contract',
     key: 'Under s.73 the injured party recovers loss that arose naturally in the usual course of things from the breach, or that the parties knew when contracting was likely to result (Hadley v. Baxendale), but not remote or indirect loss; the means of remedying the breach must be considered (mitigation), only a party ready to perform may claim, and interest is payable only by contract, usage or statute.',
     body: [
       { type: 'p', text: 'Chapter VI (sections 73 to 75) of the Indian Contract Act, 1872 deals with the consequences of breach. When a contract has been broken, the party who suffers by the breach is entitled to receive, from the party in breach, compensation for any loss or damage caused, which naturally arose in the usual course of things from the breach, or which the parties knew, when they made the contract, to be likely to result from it.' },
@@ -5152,7 +5152,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t17', title: 'Liquidated damages, penalties and rescission (sections 74 and 75)',
+    id: 'drafting-08-t17', title: 'Section 74 – Penalties with regard to Breach of Contract',
     key: 'Where the contract names a sum payable on breach, or any other penalty stipulation, the injured party recovers reasonable compensation not exceeding that sum, whether or not actual loss is proved (s.74); Indian law treats liquidated damages and penalties alike as a ceiling (Fateh Chand), and a party who rightfully rescinds is entitled to compensation for loss from non-fulfilment (s.75).',
     body: [
       { type: 'p', text: 'Parties may agree at the time of contracting that on breach the defaulter shall pay a stipulated sum, or that money paid by him shall be forfeited. A sum that is a genuine pre-estimate of the damage likely to flow from breach is called liquidated damages; a sum that is not a genuine pre-estimate but is meant to secure performance, deterrent in nature, is a penalty.' },
@@ -5166,7 +5166,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t18', title: 'Specific performance',
+    id: 'drafting-08-t18', title: 'A Decree for Specific Performance',
     key: 'Since the 2018 amendment, specific performance of a contract is no longer discretionary: courts shall enforce it, subject to ss.11(2), 14 and 16, and the old tests (no standard for ascertaining damage, money not adequate relief) and presumptions have been removed; s.14 now bars only contracts with substituted performance, continuous supervised duties, personal-qualification contracts and determinable contracts.',
     body: [
       { type: 'p', text: 'Specific performance compels a party to do what he promised rather than pay damages. The module describes the position before the Specific Relief (Amendment) Act, 2018, which came into force on 1 October 2018. Both are set out here because the old cases still explain why some contracts are specifically enforced.' },
@@ -5191,7 +5191,7 @@ LEARN.drafting['drafting-08'] = [
     ]
   },
   {
-    id: 'drafting-08-t19', title: 'Injunctions',
+    id: 'drafting-08-t19', title: 'An Injunction',
     key: 'An injunction forbids a threatened or continuing wrong or commands restoration of the status quo (mandatory); temporary injunctions are governed by Order XXXIX CPC, perpetual injunctions by ss.38–42 SRA, granted where damages cannot be measured or are inadequate, the defendant is trustee, or to prevent multiplicity of suits; damages may be awarded in addition to or instead of an injunction (s.40) if claimed in the plaint.',
     body: [
       { type: 'p', text: 'An injunction is an order of a competent court which: (i) forbids the commission of a threatened wrong; (ii) forbids the continuation of a wrong already begun; or (iii) commands restoration of the status quo. The first two are preventive relief; the third is a mandatory injunction, which rectifies rather than prevents the defendant’s misconduct.' },
@@ -5242,7 +5242,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t02', title: 'An integrated court system, and where tribunals fit',
+    id: 'drafting-09-t02', title: 'Types of Courts and their jurisdiction',
     key: 'India has a single integrated hierarchy of courts administering both Union and State laws, with the Supreme Court at the apex, High Courts below and subordinate courts in each district; tribunals are quasi-judicial bodies, midway between a court and an executive body, set up by statute to decide specified disputes, unlike domestic tribunals that discipline members of a profession or body.',
     body: [
       { type: 'p', text: 'Although India has a federal system with Central and State Acts in their own spheres, the Constitution provides a single integrated system of courts to administer both Union and State laws. At the apex is the Supreme Court; below it, a High Court for each State or group of States; below them, a hierarchy of subordinate courts. In some States, Panchayat courts (Nyaya Panchayat, Panchayat Adalat, Gram Kachheri) decide petty civil and criminal disputes of a local nature.' },
@@ -5259,7 +5259,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t03', title: 'The Supreme Court',
+    id: 'drafting-09-t03', title: 'Supreme Court',
     key: 'The Supreme Court (Art. 124) is the guardian of the Constitution and the highest court, with exclusive original jurisdiction in Centre–State and inter-State disputes (Art. 131), writ jurisdiction for fundamental rights (Art. 32), appellate jurisdiction, special leave against any court or tribunal except armed-forces tribunals (Art. 136), transfer, review and advisory jurisdiction (Art. 143); its law binds all courts (Art. 141).',
     body: [
       { type: 'p', text: 'The Constitution constitutes India as a sovereign democratic republic with a federal system, parliamentary government, an independent judiciary, guaranteed fundamental rights, and directive principles that, though not enforceable, are fundamental to governance. Article 124 provides that there shall be a Supreme Court of India consisting of the Chief Justice of India and other judges. Its sanctioned strength is 34, including the Chief Justice. It is the highest court and the guardian of the Constitution.' },
@@ -5277,7 +5277,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t04', title: 'The High Courts',
+    id: 'drafting-09-t04', title: 'High Courts',
     key: 'High Courts issue writs under Art. 226 for fundamental rights and “any other purpose”, including where the cause of action arises within their territory; they hear appeals and revisions from subordinate courts, superintend all courts and tribunals in their territory (Art. 227), punish for contempt, and control the subordinate judiciary.',
     body: [
       { type: 'section', act: 'Constitution of India', sec: '226', name: 'Power of High Courts to issue certain writs', text: 'Every High Court shall have power, throughout the territories in relation to which it exercises jurisdiction, to issue to any person or authority, including in appropriate cases any Government, within those territories directions, orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, or any of them, for the enforcement of any of the rights conferred by Part III and for any other purpose.' },
@@ -5302,7 +5302,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t05', title: 'District courts, subordinate courts and revenue courts',
+    id: 'drafting-09-t05', title: 'Lower Courts',
     key: 'Each district has parallel civil and criminal sides: the District Judge heads the civil courts (Senior and Junior Civil Judges below) and the Sessions Judge the criminal courts (Chief Judicial Magistrate and Judicial Magistrates below), usually the same officer as District and Sessions Judge; family courts rank with the District Judge; revenue courts (Tehsildar, SDO, Collector, Board of Revenue) belong to the State executive, not the judiciary.',
     body: [
       { type: 'p', text: 'District courts are established by State Governments for each district, or for more than one district, considering the number of cases and population, and are under the administrative control of the High Court. The district level has a dual structure running in parallel.' },
@@ -5318,7 +5318,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t06', title: 'eCourts',
+    id: 'drafting-09-t06', title: 'E-Courts',
     key: 'The eCourts Mission Mode Project, based on the eCommittee’s 2005 national ICT policy and funded by the Department of Justice, computerises district courts; the National Judicial Data Grid (NJDG) gives case status, cause lists and orders, and the project’s success rests on free and open-source software, a core-periphery design and a citizen-centric focus.',
     body: [
       { type: 'p', text: 'The eCourts Project grew out of the “National Policy and Action Plan for Implementation of Information and Communication Technology (ICT) in the Indian Judiciary – 2005” submitted by the eCommittee of the Supreme Court, with the vision of transforming the judiciary through ICT. The eCommittee was constituted by the Government of India on a proposal from the Chief Justice of India to help formulate a national policy on computerising the judiciary.' },
@@ -5340,7 +5340,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t07', title: 'Tribunals: constitutional basis, DRT and NCLT',
+    id: 'drafting-09-t07', title: 'Types of Tribunals/Quasi-Judicial Bodies',
     key: 'Part XIV-A (Arts. 323A and 323B, added in 1976) lets Parliament set up administrative tribunals for service matters and Parliament or State legislatures set up tribunals for other matters; the DRT (s.3, RDB Act, 1993) is a single forum to adjudicate and execute bank debt recovery, and the NCLT (s.408, Companies Act, from 1 June 2016) consolidates the jurisdiction of the CLB, BIFR, AAIFR and the High Courts’ company jurisdiction.',
     body: [
       { type: 'p', text: 'Tribunals are part of the executive branch, given powers and duties to act judicially in settling disputes. They are quasi-judicial bodies that are less formal, less expensive and quicker than courts. Examples include the Central Administrative Tribunal (CAT), Income Tax Appellate Tribunal (ITAT), National Company Law Tribunal (NCLT), National Green Tribunal (NGT) and Securities Appellate Tribunal (SAT).' },
@@ -5384,7 +5384,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t09', title: 'Jurisdiction of civil courts',
+    id: 'drafting-09-t09', title: 'Procedural aspects of working of Civil Courts',
     key: 'Civil courts try all suits of a civil nature unless cognizance is expressly or impliedly barred (s.9 CPC); jurisdiction is pecuniary, territorial (defendant’s residence, location of the subject matter, or place where the cause of action arose) and by subject matter; inherent lack of jurisdiction cannot be cured by consent; and a suit must be filed in the lowest court competent to try it (s.15).',
     body: [
       { type: 'p', text: 'Jurisdiction is the power of a court to hear and determine a cause and to exercise judicial power in relation to it, that is, its authority to decide matters litigated before it (Sukh Lal v. Tara Chand). It may be considered with reference to place, value and nature of the subject matter.' },
@@ -5525,7 +5525,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t15', title: 'Criminal trials: warrant cases',
+    id: 'drafting-09-t15', title: 'Warrant Cases',
     key: 'A warrant case relates to an offence punishable with death, life imprisonment or imprisonment exceeding two years; charges must be framed in writing, the accused must appear personally and receive copies of the police report and documents, and the trial runs through FIR, investigation, charge, plea, prosecution evidence, the accused’s statement, defence evidence and judgment (now under the BNSS, 2023).',
     body: [
       { type: 'p', text: 'The module explains criminal trials under the Code of Criminal Procedure, 1973. From 1 July 2024 the Code has been replaced by the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), which keeps the same three kinds of trial. Corresponding BNSS sections are given in brackets.' },
@@ -5602,7 +5602,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t18', title: 'Reference to the High Court in criminal cases',
+    id: 'drafting-09-t18', title: 'Reference and Revision under Criminal Procedure Code',
     key: 'A court subordinate to the High Court must refer a pending case to the High Court (CrPC s.395; BNSS s.436) when it involves a real question about the validity of an Act, Ordinance or Regulation which it thinks is invalid but which the High Court or Supreme Court has not so declared, stating its own opinion and reasons; a reference cannot be made merely to resolve conflicting rulings.',
     body: [
       { type: 'p', text: 'Section 395(1) of the Code of Criminal Procedure (now section 436 of the BNSS) empowers, and requires, a court subordinate to the High Court to refer a case to the High Court when:' },
@@ -5621,7 +5621,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t19', title: 'Criminal revision: sections 397 to 399',
+    id: 'drafting-09-t19', title: 'Revision',
     key: 'The High Court and the Sessions Judge may call for the record of any inferior criminal court within their jurisdiction to check the correctness, legality or propriety of a finding, sentence or order and the regularity of proceedings (s.397; BNSS s.438); revision is barred against interlocutory orders, only one revision lies (to either court), the court may order further inquiry (s.398), and a Sessions Judge in revision has the High Court’s powers (s.399).',
     body: [
       { type: 'p', text: 'Sections 397 to 401 of the CrPC (BNSS ss.438–442) confer revisional jurisdiction on the High Court and the Court of Session, in pending and decided cases. Revision gives superior criminal courts a paternal or supervisory jurisdiction to correct miscarriages of justice arising from a misconception of law, irregular procedure, neglect of proper precautions or apparent harshness, whether harming the maintenance of law and order or causing undeserved hardship to individuals.' },
@@ -5676,7 +5676,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t21', title: 'Reference to the High Court in civil cases',
+    id: 'drafting-09-t21', title: 'References',
     key: 'Under s.113 and Order XLVI a subordinate court may refer a question of law or usage to the High Court when it entertains a reasonable doubt, and must refer when it thinks an Act, Ordinance or Regulation necessary to the case is invalid but undeclared; it states the facts, the point of doubt and its own opinion, hears the parties first, notifies them and forwards the record; under O.XLVI r.7 a District Court refers jurisdictional errors about Small Cause suits.',
     body: [
       { type: 'list', items: [
@@ -5705,7 +5705,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t22', title: 'Review under the Code of Civil Procedure',
+    id: 'drafting-09-t22', title: 'Review: Section 114 of Code of Civil Procedure, 1908',
     key: 'Review (s.114, O.XLVII) is reconsideration by the same court, available to a person aggrieved by a decree or order not appealed (though appealable), not appealable, or on a Small Causes reference, only for discovery of new and important evidence not available despite due diligence, an error apparent on the face of the record, or any other analogous sufficient reason; it is not an appeal in disguise.',
     body: [
       { type: 'p', text: 'Review is re-examination or reconsideration of its own decision by the same court. It rests on two maxims: actus curiae neminem gravabit (an act of the court shall prejudice no one) and lex non cogit ad impossibilia (the law does not compel a person to do the impossible).' },
@@ -5755,7 +5755,7 @@ LEARN.drafting['drafting-09'] = [
     ]
   },
   {
-    id: 'drafting-09-t24', title: 'How far the CPC applies to tribunals: NCLT, SEBI and SAT',
+    id: 'drafting-09-t24', title: 'Applicability of civil procedure code on tribunals',
     key: 'The CPC applies to tribunals only to the extent their own statutes and rules adopt it: the NCLT Rules borrow CPC forms for execution (r.57), affidavits (r.126, O.XIX r.3), documents (r.131) and witnesses and commissions (r.135, O.XVI and XXVI); SEBI has civil-court powers for discovery, summons, inspection and commissions (s.11(3)); and SAT is not bound by the CPC but by natural justice, with specified civil-court powers (s.15U).',
     body: [
       { type: 'p', text: 'The Code of Civil Procedure applies to tribunals only in a restricted manner. There is no fixed rule for which provisions apply; that depends on the statute and rules (including delegated legislation) governing each tribunal.' },
@@ -5786,7 +5786,7 @@ LEARN.drafting['drafting-09'].cases = {
 /* ───────────── Chapter 10 · Pleadings ───────────── */
 LEARN.drafting['drafting-10'] = [
   {
-    id: 'drafting-10-t01', title: 'What pleadings are, and how they came about',
+    id: 'drafting-10-t01', title: 'Introduction & meaning',
     key: 'Under Order VI Rule 1 CPC “pleading” means a plaint or a written statement: written statements by each party of the case it will make at the trial, so that the court knows what it must decide and each side knows what it must meet; a suit begins with a plaint in duplicate (s.26, O.IV r.3) and the defendant answers within 30 days of summons (O.VIII r.1).',
     body: [
       { type: 'p', text: 'When the king was the fountainhead of justice, a petitioner appeared before him in person and stated his case orally. The king then summoned the other side, heard the defence, questioned both parties himself and announced a decision. There were “pleadings” of a sort, but they were oral, and the record was largely a mental one; only a few significant decisions were written down. Pleadings remained oral in the Mughal period too.' },
@@ -5807,7 +5807,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t02', title: 'Object, function and importance of pleadings',
+    id: 'drafting-10-t02', title: 'Object of Pleadings',
     key: 'Pleadings give each party fair notice of the other’s case, define the issues of fact and law, prevent surprise, spare proof of admitted facts and form a permanent record; they also fix for the court the area beyond which the dispute may not go, so no relief can be granted on a ground not pleaded.',
     body: [
       { type: 'p', text: 'The paramount object of all procedural rules is to regulate the business of the courts so that justice is done between the parties according to their rights. The whole object of pleading is to give each party fair notice of the opponent’s case and to bring out the real matters in dispute. Each side must know what is admitted and what is denied, so that it comes to trial prepared. Facts admitted need not be proved, which saves the expense and trouble of evidence; the parties can then concentrate on the issues the court frames from the facts one side alleges and the other denies.' },
@@ -5828,7 +5828,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t03', title: 'Fundamental rule 1: plead facts, not law',
+    id: 'drafting-10-t03', title: 'Rule I: Facts and not Law',
     key: 'Order VI Rule 2 yields four fundamental rules, the first being that a pleading states facts and not law, because the court knows the law and applies it to the facts; the exceptions are foreign law, custom, mixed questions of law and fact, legal pleas such as limitation or estoppel, and legal inferences that rest on facts also pleaded.',
     body: [
       { type: 'p', text: 'Order VI Rule 2(1) provides that every pleading shall contain, and contain only, a statement in a concise form of the material facts on which the party pleading relies for his claim or defence, but not the evidence by which they are to be proved. From this rule four fundamental principles are drawn:' },
@@ -5853,7 +5853,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t04', title: 'Fundamental rule 2: all material facts, and only material facts',
+    id: 'drafting-10-t04', title: 'Rule II: Material Facts',
     key: 'Material facts are those a plaintiff must prove to establish the cause of action, or a defendant to establish the defence; omitting one can defeat the claim, and immaterial facts must be left out, except that conditions precedent need not be averred (O.VI r.6), facts the law presumes need not be pleaded (r.13) and introductory matters of inducement may be stated.',
     body: [
       { type: 'p', text: 'The pleading must contain every material fact. A fact is material if the party pleading must prove it to succeed: without it, the cause of action or defence is incomplete. If a material fact is omitted, the party may not be allowed to lead evidence on it at the trial, and the claim may fail for want of pleading. The test is: if this fact were not proved, would the claim or defence fail? If so, it is material.' },
@@ -5878,7 +5878,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t05', title: 'Fundamental rule 3: facts, not the evidence that proves them',
+    id: 'drafting-10-t05', title: 'Rule III: Facts not Evidence',
     key: 'A pleading states the facta probanda (the facts to be proved) and not the facta probantia (the evidence by which they are proved), as Ratti Lal v. Raghu explains; so condition of mind, notice and implied contracts are alleged as facts (O.VI rr.10–12), and only writ and election petitions must also set out evidence.',
     body: [
       { type: 'p', text: 'The third rule is that a pleading states the material facts on which the party relies, but not the evidence by which they are to be proved. Without this rule there would be no limit to the details, and the chief object of pleading, a short statement of each side’s case, would disappear. Yet evidence also consists of facts. How then are the two kinds of facts told apart?' },
@@ -5901,7 +5901,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t06', title: 'Fundamental rule 4: concise, but precise and certain',
+    id: 'drafting-10-t06', title: 'Rule IV: Facts to be stated concisely and precisely',
     key: 'Material facts must be stated concisely but with precision and certainty, in consecutively numbered paragraphs each holding one allegation, in chronological order, with dates, sums and numbers in figures and words; brevity never at the cost of clarity, consistent names and terms throughout, and the exact words of any statute relied on.',
     body: [
       { type: 'p', text: 'Order VI Rule 2 requires the material facts to be stated concisely, but with precision and certainty. The pleading must be divided into paragraphs, numbered consecutively, each allegation so far as convenient in a separate paragraph. Dates, sums and numbers are expressed in figures and words.' },
@@ -5925,7 +5925,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t07', title: 'Signing, verification and striking out',
+    id: 'drafting-10-t07', title: 'Other Rules',
     key: 'Every pleading is signed by the party and his pleader (O.VI r.14), or by a person he authorises if he is absent or for other good cause; it is verified at the foot, paragraph by paragraph, distinguishing personal knowledge from information believed true, with place and date (r.15), supported by an affidavit (r.15(4)); false verification is an offence, and unnecessary, scandalous or vexatious matter may be struck out (r.16).',
     body: [
       { type: 'h', text: 'Signature: Order VI Rule 14' },
@@ -5952,7 +5952,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t08', title: 'Amendment of pleadings and inconsistent defences',
+    id: 'drafting-10-t08', title: 'Amendment of pleadings',
     key: 'Under Order VI Rule 17 the court may allow amendment at any stage to decide the real controversy, liberally and on terms, unless it introduces a new and time-barred case or causes injustice that costs cannot cure; after trial has begun, only if the party shows that despite due diligence it could not raise the matter earlier; inconsistent defences may be pleaded in the alternative, with an election at the evidence stage.',
     body: [
       { type: 'p', text: 'Courts and tribunals exist to do justice between the parties within statutory limits. Undue emphasis on technicalities would cramp their powers and defeat their purpose. So pleadings are not construed too strictly; regard is had to substance, not form. Within the limits laid down by the Supreme Court, a tribunal’s discretion to allow amendment is as wide as a civil court’s, and the same settled principles govern both.' },
@@ -5974,7 +5974,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t09', title: 'Special averments: injunction, money and property suits',
+    id: 'drafting-10-t09', title: 'Suits for temporary and permanent injunctions',
     key: 'Injunctions, temporary under Order XXXIX or perpetual by decree, are equitable and discretionary, so a plaintiff must show clean, fair dealing; a money suit states the precise sum (or an approximate one where accounts are unsettled), an interest claim gives basis, rate, dates, total and daily rate (O.VII r.2A), property is described by boundaries or survey numbers (r.3) and a representative plaintiff shows his interest and authority (r.4).',
     body: [
       { type: 'h', text: 'Suits for injunction' },
@@ -6004,7 +6004,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t10', title: 'Dilatory pleas and interlocutory applications',
+    id: 'drafting-10-t10', title: 'Dilatory Pleas',
     key: 'Dilatory pleas raise only formal objections that delay the trial (insufficient court fee, misjoinder, stay under section 10) and must be taken at the earliest opportunity; interlocutory applications settle intervening matters during the suit under section 94 and the Orders (commission, injunction, receiver, security), and are incidental or supplemental proceedings.',
     body: [
       { type: 'h', text: 'Dilatory pleas' },
@@ -6019,7 +6019,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t11', title: 'The plaint: Order VII Rule 1 and the cause-title',
+    id: 'drafting-10-t11', title: 'Plaint Structure',
     key: 'A plaint must contain the court, the parties’ names, descriptions and residences, any minority or unsoundness of mind, the facts of the cause of action and when it arose, facts showing jurisdiction, the relief, any set-off or relinquishment, and valuation for jurisdiction and court fee (O.VII r.1); it opens with the court, a space for court-fee stamps and suit number, and a cause-title describing each party in the right form.',
     body: [
       { type: 'h', text: 'Particulars: Order VII Rule 1' },
@@ -6111,7 +6111,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t13', title: 'Specimen plaint: ejectment, arrears of rent and mesne profits',
+    id: 'drafting-10-t13', title: 'Format of Plaint',
     key: 'A landlord’s plaint pleads ownership and identifies the premises by boundaries, the tenancy and rent, non-payment, determination of the tenancy by a valid notice to quit and the tenant’s failure to vacate, the sums due as arrears and as damages for use and occupation, cause of action, jurisdiction and valuation, and prays for ejectment, arrears, past mesne profits and future mesne profits until possession.',
     body: [
       { type: 'p', text: 'The module’s specimen is a suit in a Small Cause Court by a landlord against a monthly tenant who has stopped paying rent and has not vacated after a notice to quit. It shows how the four fundamental rules work in a real plaint: each paragraph holds one material fact, in chronological order, and the reliefs follow from those facts.' },
@@ -6169,7 +6169,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t14', title: 'The written statement: formal portion and forms of defence',
+    id: 'drafting-10-t14', title: 'Written Statement',
     key: 'The written statement answers each allegation of the plaint specifically, not evasively, after the pleader has examined the plaint, sought particulars, inspection or discovery as needed and decided on joint or separate defences; it carries the same heading as the plaint, says on whose behalf it is filed, and may take the form of a traverse, a confession and avoidance, an objection in point of law, or dilatory and peremptory pleas.',
     body: [
       { type: 'p', text: 'A written statement is the defendant’s answer to the claim in the plaint, which reaches him with the summons. By it he admits the claim or denies the allegations. It must deal specifically with each allegation of fact; a denial must not be evasive but must answer the point of substance.' },
@@ -6195,7 +6195,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t15', title: 'Order of pleas, set-off and counter-claim',
+    id: 'drafting-10-t15', title: 'How to Draft a Written Statement',
     key: 'Distinct grounds of defence or set-off go in separate paragraphs, with a plea to only part of the claim prefaced as such (O.VIII r.7); the usual order is admissions and denials, dilatory pleas, objections in law, special defences, then set-off and counter-claim; set-off needs an ascertained, legally recoverable sum owed by the plaintiff to the defendant in the same character and within the court’s jurisdiction (O.VIII r.6), while a counter-claim is treated as a plaint.',
     body: [
       { type: 'p', text: 'Under Order VIII Rule 7, where the defendant relies on several distinct grounds of defence or set-off founded on separate facts, they are stated in separate paragraphs. A ground that answers only part of the claim is prefaced so: “As to the mesne profits claimed by the plaintiff, the defendant contends that …” or “As to the price of the cloth said to have been purchased by the defendant, the defendant contends that …”.' },
@@ -6226,7 +6226,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t16', title: 'Twelve points to keep in mind when drafting a reply',
+    id: 'drafting-10-t16', title: 'Drafting of Reply/Written Statement – Important Considerations',
     key: 'Deny every incorrect averment specifically, since what is not denied is admitted (O.VIII rr.3–5); leave the onus on the opponent, annex supporting documents, answer every paragraph, have it signed and verified by a duly authorised person (O.XXIX; partners have no implied authority, s.22 Partnership Act; ratification possible), omit nothing, give full particulars of fraud or undue influence, rely on presumptions and claim every permissible relief.',
     body: [
       { type: 'p', text: 'The module sets out the practical points a draftsman must keep in mind when drafting a reply or written statement. They apply equally to replies before tribunals and quasi-judicial bodies.' },
@@ -6251,7 +6251,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t17', title: 'Specimen written statement in an ejectment suit',
+    id: 'drafting-10-t17', title: 'Format of Written Statement',
     key: 'The tenant’s written statement takes each plaint paragraph in turn, admitting ownership, the tenancy and service of the notice, denying non-payment and valid determination of the tenancy, and then, under “Additional pleas”, sets out payment to the landlord’s agent, refused tender, the true small arrears it is ready to deposit, the invalidity of the notice and a prayer for dismissal, followed by verification.',
     body: [
       { type: 'p', text: 'The specimen answers the plaint in topic 13. Its structure follows the order of pleas: paragraph-by-paragraph admissions and denials first, then the defendant’s own facts under “Additional pleas”. Note how each answer is tied to a plaint paragraph, how admissions are confined to what is true (service of the notice is admitted, its validity is not), and how the special defence of payment and tender is pleaded with particulars.' },
@@ -6295,7 +6295,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t18', title: 'Notices before suit: section 80 CPC and section 106 TPA',
+    id: 'drafting-10-t18', title: 'Notice',
     key: 'A suit against the Government or a public officer for an official act needs two months’ prior written notice under section 80 CPC (leave of court excuses it where urgent relief is needed) so that the State can settle the claim; a lease is determined under section 106 TPA, absent contract, local law or usage, by six months’ notice for agricultural or manufacturing leases and fifteen days’ notice for others, in writing, signed and served.',
     body: [
       { type: 'p', text: 'There is no general law of notices laying down their contents, who gives them, to whom and how they are served. Many cases turn solely on whether a notice was given or was adequate. Notices fall into two categories: notice by an individual to another before taking action against him (a notice determining a lease, or a partner’s notice of withdrawal), and notice by a court or authority to a person likely to be affected before an order is passed.' },
@@ -6353,7 +6353,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t19', title: 'Petitions, and the application for execution',
+    id: 'drafting-10-t19', title: 'Petitions',
     key: '“Original petition” is not a term of the CPC: suits begin in civil courts, while petitions (writ, arbitration, miscellaneous) go mostly to High Courts and special tribunals whose statutes bar civil jurisdiction; a decree is executed on a written, signed and verified application in tabular form with the particulars in Order XXI Rule 11(2), and an injunction decree only in the manner of Order XXI Rule 32.',
     body: [
       { type: 'h', text: 'Suits and petitions' },
@@ -6400,7 +6400,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t20', title: 'Special leave petition under Article 136',
+    id: 'drafting-10-t20', title: 'Special leave petition',
     key: 'Article 136 gives the Supreme Court a wide discretion to grant special leave to appeal from any judgment of any court or tribunal, used mainly for substantial questions of law and only exceptionally on facts; the petition states the impugned order, questions of law, declarations under Rules 3(2) and 5 of the Supreme Court Rules, grounds, grounds for interim relief and prayers, and is supported by the petitioner’s affidavit.',
     body: [
       { type: 'p', text: 'In suitable cases involving arguable questions, mostly of law, Article 136 confers on the Supreme Court a wide discretion to entertain appeals even where no appeal is otherwise provided. On questions of fact, the Court interferes only in rare or exceptional cases, where the finding of the High Court or lower court shocks its conscience.' },
@@ -6470,7 +6470,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t21', title: 'Civil revision under section 115',
+    id: 'drafting-10-t21', title: 'Revision',
     key: 'Revision is a separate proceeding (a fresh vakalatnama is needed) in which the High Court may correct a subordinate court’s decision in a case where no appeal lies, if it exercised a jurisdiction it lacked, failed to exercise one it had, or acted illegally or with material irregularity; since 1999 an interlocutory order is revisable only if a decision for the applicant would have finally disposed of the suit.',
     body: [
       { type: 'p', text: 'Revision is not a continuation of the suit but a separate proceeding, so a fresh vakalatnama is needed for the advocate to file it. Section 115 CPC gives the High Court, and no other court, revisional jurisdiction over courts subordinate to it. Some orders are not appealable even though they finally decide an important question in the suit or substantially affect a party’s rights; there, the High Court may entertain a revision and set aside or modify the order.' },
@@ -6514,7 +6514,7 @@ LEARN.drafting['drafting-10'] = [
   }
 ,
   {
-    id: 'drafting-10-t22', title: 'Criminal miscellaneous petitions, memos and bail',
+    id: 'drafting-10-t22', title: 'Criminal Miscellaneous Petition',
     key: 'A petition seeking interim or incidental relief in a criminal case is registered as a criminal miscellaneous petition, needs notice to the other side and a speaking order; a memo only brings a fact to the court’s notice, seeks no relief and needs no notice; common petitions are for discharge, recall or summoning of witnesses, adding accused, custody of property, production of documents and bail, now under the BNSS, 2023.',
     body: [
       { type: 'p', text: 'Miscellaneous petitions are a large part of a criminal court’s daily work; they begin even before a case is registered, with applications for anticipatory bail. “Miscellaneous” means made up of various things not usually connected. A petition seeking interim relief is registered as a miscellaneous petition; in a criminal case, a criminal miscellaneous petition. In short, it is any petition other than the main case.' },
@@ -6571,7 +6571,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t23', title: 'Appeals: a statutory right, and the four kinds under the CPC',
+    id: 'drafting-10-t23', title: 'Memorandum of Appeal',
     key: 'An appeal is a statutory, substantive right that parties cannot create by consent and the legislature may make conditional (Gujarat Agro); the CPC provides first appeals from original decrees on fact and law (ss.96–99, O.XLI), second appeals to the High Court only on a substantial question of law (ss.100–103, O.XLII), appeals from specified orders (ss.104–106, O.XLIII) and appeals to the Supreme Court (ss.109, 112, O.XLV).',
     body: [
       { type: 'p', text: '“Appeal” is not defined in the CPC, but any application by a party to an appellate court to set aside or revise a decision of a subordinate court is an appeal. A right of appeal is not natural or inherent; it is a creature of statute. Only the statute decides whether an appeal lies. Parties cannot create one by agreement. The right is substantive, not procedural, and can be taken away only by a later enactment that says so expressly or by necessary implication. It is for the appellant to show that a statute gives him the right.' },
@@ -6639,7 +6639,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t25', title: 'Drafting the memorandum of appeal',
+    id: 'drafting-10-t25', title: 'Drafting of Appeals',
     key: 'A memorandum of appeal has a formal part (court, appeal number, parties with their positions below, particulars of the decree appealed from), the grounds (distinct, concise, not narrative or argumentative, numbered, raising only material errors arising from the pleadings and evidence) and the relief sought; it is signed by the appellant or his counsel, need not be verified, and carries valuation and limitation statements.',
     body: [
       { type: 'p', text: 'A memorandum of appeal is a succinct statement of the grounds on which the appellant proposes to support the appeal. It tells the court which specific grounds will be urged, and tells the respondent to be ready to meet them. It has three parts: the formal part, the grounds of appeal, and the relief sought.' },
@@ -6696,7 +6696,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t26', title: 'Writs: Articles 32 and 226, and the five writs',
+    id: 'drafting-10-t26', title: 'Writ petition',
     key: 'The Supreme Court (Art. 32, itself a fundamental right, for fundamental rights only, India-wide) and the High Courts (Art. 226, wider: also legal rights, within their territory, discretionary) issue habeas corpus (unlawful detention), mandamus (performance of a public duty), prohibition (stop an inferior court acting beyond jurisdiction, before decision), certiorari (quash a decision made without or in excess of jurisdiction) and quo warranto (oust a usurper of a public office).',
     body: [
       { type: 'p', text: 'The concept of writs comes from England, where the prerogative writs were issued in the exercise of the royal prerogative, the king being the fountain of justice. Before 1950 only the High Courts of Bombay, Madras and Calcutta could issue them. The Constitution empowers the Supreme Court under Article 32 and every High Court under Article 226. Article 32(3) allows Parliament to empower other courts to issue writs within their local limits, but no such law has been made, so only the Supreme Court and the High Courts issue writs.' },
@@ -6806,7 +6806,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t28', title: 'Affidavits',
+    id: 'drafting-10-t28', title: 'Affidavit',
     key: 'An affidavit is a sworn written statement of facts made before an authorised officer; under Order XIX the court may order facts proved by affidavit and call the deponent for cross-examination, and affidavits are confined to facts within the deponent’s own knowledge, except on interlocutory applications where belief may be stated with its grounds; it is in the first person, in numbered paragraphs, fully describes persons and places, and its verification separates knowledge from information.',
     body: [
       { type: 'p', text: 'An affidavit is a sworn statement in writing made under oath, or on affirmation, before an authorised officer. Because it is evidence, and a false one is an offence, it needs great care.' },
@@ -6862,7 +6862,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t29', title: 'Indemnity bonds and undertakings',
+    id: 'drafting-10-t29', title: 'Indemnity Bonds & undertakings',
     key: 'An indemnity (s.124, Contract Act) is a promise to save another from loss caused by the promisor’s conduct or another person’s, and an indemnity bond records it, often for a duplicate share certificate or release of property; an undertaking is a formal promise to act or refrain, and one given to a court binds like an order, its wilful breach being civil contempt.',
     body: [
       { type: 'section', act: 'Indian Contract Act, 1872', sec: '124', name: 'Contract of indemnity defined', text: 'A contract by which one party promises to save the other from loss caused to him by the conduct of the promisor himself, or by the conduct of any other person, is called a contract of indemnity.' },
@@ -6905,7 +6905,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t30', title: 'The affidavit in evidence',
+    id: 'drafting-10-t30', title: 'Drafting of affidavit in evidence – important considerations',
     key: 'Evidence must keep strictly to the pleadings (Habib Khan v. Valasula Devi); the affidavit in evidence comes from the person who handled the transaction, proves each pleaded fact with documents, never restates law, uses experts for technical questions, may bring other witnesses with leave, and is tendered with originals, since photocopies alone are not proof; the burden-of-proof rules are now in the Bharatiya Sakshya Adhiniyam, 2023.',
     body: [
       { type: 'p', text: 'In civil suits, the examination-in-chief of a witness is now given by affidavit (Order XVIII Rule 4), and before many tribunals and forums the whole of a party’s evidence is led that way. Before drafting, the provisions on burden of proof must be studied: the module cites sections 101, 102, 103, 106, 109, 110 and 111 of the Indian Evidence Act, 1872. Since 1 July 2024 that Act has been replaced by the Bharatiya Sakshya Adhiniyam, 2023, where these rules are in sections 104, 105, 106, 109, 112, 113 and 114.' },
@@ -6938,7 +6938,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t31', title: 'Arguments: preliminary submissions, merits and legal pleas',
+    id: 'drafting-10-t31', title: 'Arguments on preliminary submissions',
     key: 'Preliminary submissions set out the true facts the opponent suppressed and the legal objections that defeat the claim at the threshold (limitation, jurisdiction, bar of statute, non-registration under section 17 Registration Act); arguments on merits point to the pleadings and evidence, the opponent’s contradictions and admissions in cross-examination, and the gaps in his proof.',
     body: [
       { type: 'h', text: 'Preliminary submissions' },
@@ -6968,7 +6968,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t32', title: 'Affidavits, notaries and admissions in pleadings',
+    id: 'drafting-10-t32', title: 'Improper admissions in pleadings',
     key: 'An affidavit is attested by a notary or oath commissioner (not a CA, CS or CMA), who certifies the deponent’s identity and records the act; admissions may be made by notice (O.XII r.1), documents called on to be admitted within the time allowed, at the cost of a party that refuses (r.2), and judgment may be given on admissions, but only where they are clear, unambiguous and categorical (r.6; Karan Kapoor v. Madhuri Kumar).',
     body: [
       { type: 'h', text: 'Witnesses and attestation' },
@@ -6988,7 +6988,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t33', title: 'Rejection of plaint: Order VII Rule 11',
+    id: 'drafting-10-t33', title: 'Rejections in pleadings - Order 7, Rule 11',
     key: 'A plaint is rejected if it discloses no cause of action, is undervalued or insufficiently stamped and not corrected within the time allowed, is barred by any law on its own statements, is not filed in duplicate, or fails to comply with Order VII Rule 9; the court looks only at the plaint and its documents, may act at any stage, and the rejection is a decree that does not bar a fresh plaint.',
     body: [
       { type: 'p', text: 'When a plaint is presented, the court’s first duty is to examine it and decide whether it should be admitted, returned for presentation to the proper court (Order VII Rule 10), or rejected. Order VII Rule 11 sets out when a plaint shall be rejected.' },
@@ -7006,7 +7006,7 @@ LEARN.drafting['drafting-10'] = [
     ]
   },
   {
-    id: 'drafting-10-t34', title: 'Legal notice and the reply to it',
+    id: 'drafting-10-t34', title: 'Legal notice and its replies',
     key: 'A legal notice formally tells the opponent of the grievance and the intended proceedings, giving a chance to settle; it names the parties, states the facts, the demand and a time to comply, is on plain paper or the lawyer’s letterhead, signed by lawyer and sender and sent by registered post or courier with proof; the reply cites the notice, takes preliminary objections and answers paragraph by paragraph, like a written statement.',
     body: [
       { type: 'p', text: 'A legal notice is a formal communication to a person or entity, informing it that the sender intends to take legal proceedings if the demand in the notice is not met. It gives the other side a chance to reconsider its position and make amends or restitution without going to court. Many disputes settle at this stage, by negotiation, mediation or arbitration, and the notice is both a warning and a fair chance for an amicable settlement. For some proceedings a notice is mandatory (section 80 CPC; section 138 of the Negotiable Instruments Act, 1881; section 106 TPA); for others it is good practice.' },
@@ -7069,7 +7069,7 @@ LEARN.drafting['drafting-10'].cases = {
 /* ───────────── Chapter 11 · Art of Advocacy and Appearances ───────────── */
 LEARN.drafting['drafting-11'] = [
   {
-    id: 'drafting-11-t01', title: 'The company secretary as an authorised representative',
+    id: 'drafting-11-t01', title: 'Introduction',
     key: 'Besides being the company’s compliance officer and link with shareholders, lenders and regulators, a company secretary in practice may appear as an authorised representative before NCLT and NCLAT (s.432, Companies Act), SAT (s.15V, SEBI Act), CCI (s.35, Competition Act) and other tribunals, so advocacy and appearance skills are part of the profession.',
     body: [
       { type: 'p', text: 'The corporate sector recognises the company secretary as its compliance officer and as the nodal point of contact between the company and its shareholders, debenture holders, depositors, financial institutions and the Government. Company secretaries in practice also render value-added services to companies as independent professionals.' },
@@ -7086,7 +7086,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t02', title: 'Professional etiquette and dressing etiquette',
+    id: 'drafting-11-t02', title: 'Professional etiquettes',
     key: 'Etiquette is the set of practices for behaving well before others; for professionals it signals maturity and reliability, and covers dressing, greeting, conversation, communication, invitations and dining; dressing etiquette means neat, pressed formal clothes in corporate shades, polished shoes, groomed hair and nails, and clothes one can carry comfortably.',
     body: [
       { type: 'p', text: 'Etiquette is the fine art of behaving in front of others: a set of practices and forms followed in many situations. Many regard it as a branch of decorum or general social behaviour. Each society, and each culture within it, has its own norms.' },
@@ -7106,7 +7106,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t03', title: 'Etiquette when attending hearings',
+    id: 'drafting-11-t03', title: 'Etiquette When Attending Hearings',
     key: 'Clause 7 of the ICSI (Guidelines for Attire and Conduct of Company Secretaries), 2020 requires members before a quasi-judicial body not to chew gum, pan or tobacco or be inebriated, to silence phones, enter quietly and bow to the bench, keep silence, bring indexed and fastened papers, be courteous, support the court’s work, never photograph or record, and bow before leaving.',
     body: [
       { type: 'p', text: 'Court etiquette is not a formality. A tribunal’s time is limited and its authority depends on the decorum of everyone before it. A professional who disrupts a hearing, or who cannot find his papers, damages both his client’s case and the profession’s standing.' },
@@ -7123,7 +7123,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t04', title: 'Handshake, communication and invitation etiquette',
+    id: 'drafting-11-t04', title: 'Handshake Etiquette',
     key: 'Rise when introduced, shake hands firmly with the right hand, briefly and with eye contact; speak politely, listen without interrupting, keep an arm’s length and stay calm even with a rude client; reply to invitations by the date given, cancel promptly with a note, never bring an uninvited guest, arrive on time, mingle, leave graciously; and keep phones silent in meetings.',
     body: [
       { type: 'h', text: 'Handshake etiquette' },
@@ -7168,7 +7168,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t05', title: 'Court craft and preparing with the client',
+    id: 'drafting-11-t05', title: 'Court craft',
     key: 'Court craft is the art of advocacy: persuading the judge that one’s position is the right one, so that he prefers one’s version of the truth; it rests on sound technical and legal knowledge that no skill can replace, and begins with taking minute facts from the client, listening fully, questioning, and telling him the true legal position and judicial view.',
     body: [
       { type: 'p', text: 'Practising these etiquettes makes a lasting impression on everyone a professional deals with; mannerisms reflect on the professional and on his organisation. When company secretaries appear as authorised representatives before tribunals and quasi-judicial bodies, they must also learn the art of advocacy, or court craft, to deliver results for their clients.' },
@@ -7186,7 +7186,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t06', title: 'Written pleadings before a tribunal',
+    id: 'drafting-11-t06', title: 'Drafting of Pleadings',
     key: 'Written pleadings quote the relevant provisions and judicial observations, frame interim prayers that look modest but secure the need, never suppress facts, highlight material facts, law and decisions and put the main points first; an opponent replies early with all preliminary objections and answers every paragraph, and a petitioner files a rejoinder (with leave) that meets each point raised.',
     body: [
       { type: 'p', text: 'Pleadings may be written or oral, and both must be mastered. Before tribunals such as the NCLT, the written pleading (the petition or application, the reply and the rejoinder) is usually decisive, because benches read the paper book before the hearing and the time for oral argument is short.' },
@@ -7219,7 +7219,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t07', title: 'Oral pleadings: preparing and presenting the case',
+    id: 'drafting-11-t07', title: 'Oral Pleadings',
     key: 'Prepare by reading the petition, law and judgments, noting points with page references and keeping copies of authorities for the bench and opponent; in court, hand in a list of citations, open humbly, refer to the order challenged or relief sought, state brief facts, frame issues and take each with facts, law and binding decisions, refer to pages, argue slowly but firmly, sum up, let the opponent argue uninterrupted and have the client’s instructions on alternative relief.',
     body: [
       { type: 'p', text: 'Effective oral pleading matters both when preparing the case and when presenting it before the NCLT or another tribunal.' },
@@ -7266,7 +7266,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t08', title: 'What advocacy requires of a professional',
+    id: 'drafting-11-t08', title: 'As Regards Advocacy',
     key: 'Advocacy is presenting the facts of a dispute in their right perspective, applying a learned knowledge of law to tell right from wrong; the professional must keep the client’s confidence, analyse facts in their legal context, weigh each side’s strengths, plan a strategy, present facts as a simple narrative and law as a clear framework, argue in propositions from the evidence, and know examination, cross-examination, re-examination and the ethics of advocacy.',
     body: [
       { type: 'p', text: 'Advocacy is the presentation of the logical facts of a dispute in their right perspective. It employs the noblest faculties of the mind in distinguishing right from wrong, just from unjust and equitable from inequitable, and that can be done only by applying a knowledge of law acquired by extensive and intensive learning.' },
@@ -7295,7 +7295,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t09', title: 'Duty to the court or tribunal',
+    id: 'drafting-11-t09', title: 'Duty to the Court/Tribunal',
     key: 'A company secretary appearing before a forum must act with dignity and self-respect, not servility; keep a respectful attitude to the court; never try to influence it by improper means or private communication; restrain the client from unfair practices and refuse to act if he persists, without being his mere mouthpiece; and not appear where a member of the forum is a relative, for a body on whose executive committee he sits, or in a matter in which he has a financial interest.',
     body: [
       { type: 'p', text: 'These duties closely follow the standards of professional conduct the Bar Council of India prescribes for advocates. A company secretary who appears before a tribunal is held to comparable standards, and breach may amount to professional misconduct under the Company Secretaries Act, 1980.' },
@@ -7312,7 +7312,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t10', title: 'Duty to the client and to the opponent',
+    id: 'drafting-11-t10', title: 'Duty to Client',
     key: 'Do not withdraw from a brief without sufficient cause and reasonable notice; do not act where you may be a witness; disclose any connection with the parties; uphold the client’s interest fearlessly by fair means; never foment litigation or act on anyone else’s instructions; never abuse the client’s confidence; be prompt and systematic, arrange interim protection and see the decision executed; and deal with a represented opponent only through his advocate, keeping promises made to him.',
     body: [
       { type: 'h', text: 'Duty to the client' },
@@ -7336,7 +7336,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t11', title: 'Principles of advocacy and tips for the hearing',
+    id: 'drafting-11-t11', title: 'Important Principles of Advocacy',
     key: 'Act in the client’s best interest and on his instructions, keep him informed, work diligently and competently, give frank independent advice, keep confidences, track the case and know the procedure; at the hearing, a judge looks for clarity, credibility, demeanour, eye contact, modulated voice, confidence, a sense of his psychology, likeability, listening, knowledge and preparation, and a professional keeps track of the order sheets.',
     body: [
       { type: 'h', text: 'Principles of advocacy' },
@@ -7368,7 +7368,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t12', title: 'Preliminary submissions, merits and closing arguments',
+    id: 'drafting-11-t12', title: 'Arguments on Preliminary Submissions',
     key: 'Preliminary submissions put forward suppressed facts and threshold legal objections such as limitation, with law and authority; arguments on merits tie the pleadings to the oral and documentary evidence and expose the opponent’s gaps and contradictions; closing arguments tell the tribunal exactly what it should decide, and can turn a doubtful case; note every point, carry copies of the Act and cases, know the client’s aim and acceptable alternatives, and keep a hearings diary.',
     body: [
       { type: 'h', text: 'Preliminary submissions' },
@@ -7389,7 +7389,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t13', title: 'Before entering appearance: legal pleas, evidence and adverse inference',
+    id: 'drafting-11-t13', title: 'Pre-requisites for entering appearance',
     key: 'Before appearing, take clear legal pleas under “preliminary submissions” (unregistered compulsorily registrable document, no cause of action, no locus, res judicata, estoppel, statutory bar, jurisdiction, limitation, prematurity), prepare the affidavit in evidence within the pleadings, remember that a party withholding its best evidence invites an adverse inference, bring expert evidence on technical issues, confirm the forum’s jurisdiction and have a plan.',
     body: [
       { type: 'h', text: 'Legal pleas and written submissions' },
@@ -7408,7 +7408,7 @@ LEARN.drafting['drafting-11'] = [
     ]
   },
   {
-    id: 'drafting-11-t14', title: 'Dress code and the ICSI attire guidelines, 2020',
+    id: 'drafting-11-t14', title: 'Dress code',
     key: 'Appearance shapes how professionalism, intelligence and credibility are judged; the ICSI prescribes a navy blue suit or blazer with white shirt and ICSI tie for men, and a navy suit, or a sober saree or dress with a navy blazer, for women, before judicial and quasi-judicial bodies, and its 2020 Guidelines list restricted items (revealing clothes, jeans, T-shirts, caps, masks, sports shoes, gaudy accessories, earphones) and exceptions (sober turbans and head gear, hearing aids, trimmed beards).',
     body: [
       { type: 'p', text: 'In professional life, appearance counts. How one looks, talks, acts and works decides whether one is seen as a professional or an amateur. On entering a room, people form perceptions within seconds, before a word is spoken: of professionalism, sophistication, intelligence and credibility. These perceptions influence strangers, peers and superiors, and can affect promotions too.' },
@@ -7456,7 +7456,7 @@ LEARN.drafting['drafting-11'].cases = {
 /* ───────────── Chapter 12 · Applications, Petitions and Appeals under Companies Act, 2013 ───────────── */
 LEARN.drafting['drafting-12'] = [
   {
-    id: 'drafting-12-t01', title: 'NCLT and NCLAT: one forum for company matters',
+    id: 'drafting-12-t01', title: 'Introduction',
     key: 'The NCLT and NCLAT were constituted from 1 June 2016 and took over the work of the Company Law Board, the BIFR and the High Courts’ company jurisdiction; the NCLT may pass any order it thinks fit after hearing the parties (s.420) and may rectify an apparent mistake within two years of its order.',
     body: [
       { type: 'p', text: 'The Ministry of Corporate Affairs notified the constitution of the National Company Law Tribunal (NCLT) and the National Company Law Appellate Tribunal (NCLAT) with effect from 1 June 2016. The idea goes back to the Eradi Committee: instead of spreading company disputes across the Company Law Board, the Board for Industrial and Financial Reconstruction (BIFR) and the company benches of the High Courts, one specialised forum would hear them all. The multiplicity of forums, and the delay that came with it, was to end.' },
@@ -7471,7 +7471,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t02', title: 'Presenting a petition: format, copies, caveat and scrutiny',
+    id: 'drafting-12-t02', title: 'Presentation of petition or appeal (Rule 23)',
     key: 'A petition is presented in triplicate with an index and proof of service on the other side (rr.20–24), signed and verified by the party with the representative’s name at the foot (r.26), with English translations of other-language documents (r.27); a caveat in NCLT-3C lasts 90 days (r.25), and defects found on scrutiny must be cured within 7 days (r.28).',
     body: [
       { type: 'p', text: 'The National Company Law Tribunal Rules, 2016 govern how a matter reaches the bench. The professional who files must get the form right, because a petition returned on scrutiny loses days, and in a limitation-bound appeal those days may be decisive.' },
@@ -7511,7 +7511,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t03', title: 'General procedure: forms, notice, advertisement and evidence',
+    id: 'drafting-12-t03', title: 'General Procedure (Rule 34)',
     key: 'Every petition is in Form NCLT-1 with notice of admission in NCLT-2 (interlocutory applications with NCLT-3), headed as in NCLT-4, verified by affidavit in NCLT-6; notice to the respondent goes in NCLT-5; where required the petition is advertised in NCLT-3A at least 14 days before the hearing, and evidence is given by affidavit in NCLT-7.',
     body: [
       { type: 'regulation', act: 'NCLT Rules, 2016', sec: 'Rule 34', name: 'General procedure', text: '(1) In a situation not provided for in these rules, the Tribunal may, for reasons to be recorded in writing, determine the procedure in a particular case in accordance with the principles of natural justice. (2) The general heading in all proceedings before the Tribunal, in all advertisements and notices shall be in Form No. NCLT.4. (3) Every petition or application or reference shall be filed in Form No. NCLT.1 with attachments thereto accompanied by Form No. NCLT.2 and, in case of an interlocutory application, in Form No. NCLT.1 along with Form No. NCLT.3. (4) Every petition or application including interlocutory application shall be verified by an affidavit in Form No. NCLT.6. Notice to be issued by the Tribunal to the opposite party shall be in Form NCLT.5.' },
@@ -7543,7 +7543,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t04', title: 'Hearing, appearance and default',
+    id: 'drafting-12-t04', title: 'Hearing of petition or applications (Rule 44)',
     key: 'A party appears in person or through an authorised representative filing a vakalatnama or a memorandum of appearance in Form NCLT-12 (r.45); a petition dismissed for the petitioner’s absence may be restored on application within 30 days showing sufficient cause (r.48), an absent respondent may be proceeded against ex parte (r.49), and legal representatives must be substituted within 90 days of a death (r.53).',
     body: [
       { type: 'p', text: 'On the date of hearing the Tribunal hears the petitioner, then the respondents, and the petitioner in reply. It may hear the matter on a later date, and may allow withdrawal of a petition with or without liberty to file afresh (r.44). Proceedings may not be photographed or recorded.' },
@@ -7585,7 +7585,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t05', title: 'Appearing before the NCLT: do’s and don’ts',
+    id: 'drafting-12-t05', title: 'Appearances – some do’s and don’ts',
     key: 'Prepare thoroughly, carry complete paper-books and extra copies, be in dress code, address the bench politely but firmly and with confidence; never misstate a fact, never interrupt the bench or the other side, never use insulting language, never promise the client an outcome, and seek time rather than guess when a fact is not known.',
     body: [
       { type: 'p', text: 'The NCLT is a court in all but name, and practising company secretaries appear there regularly. The module distils the habits that win the bench’s confidence.' },
@@ -7615,7 +7615,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t06', title: 'Appeal against refusal to register a transfer (s.58)',
+    id: 'drafting-12-t06', title: 'Appeal to NCLT against notice of refusal to transfer shares',
     key: 'A private company must send notice of refusal with reasons within 30 days of receiving the transfer; the transferee may appeal to the NCLT within 30 days of the notice, or 60 days of delivery if no notice came; for a public company refusing without sufficient cause, the appeal lies within 60 days of refusal, or 90 days of delivery if no intimation came; the NCLT may order registration within 10 days or rectification with damages.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '58', name: 'Refusal of registration and appeal against refusal', text: '(1) If a private company limited by shares refuses, whether in pursuance of any power of the company under its articles or otherwise, to register the transfer of, or the transmission by operation of law of the right to, any securities or interest of a member in the company, it shall within a period of thirty days from the date on which the instrument of transfer, or the intimation of such transmission, as the case may be, was delivered to the company, send notice of the refusal to the transferor and the transferee or to the person giving intimation of such transmission, as the case may be, giving reasons for such refusal. (2) Without prejudice to sub-section (1), the securities or other interest of any member in a public company shall be freely transferable: Provided that any contract or arrangement between two or more persons in respect of transfer of securities shall be enforceable as a contract.' },
@@ -7696,7 +7696,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t08', title: 'Rectification of the register of members (s.59)',
+    id: 'drafting-12-t08', title: 'Appeal against the Rectification of Register of Members',
     key: 'If a name is entered in or omitted from the register without sufficient cause, or entry of a person becoming or ceasing to be a member is delayed, the aggrieved person, any member or the company itself may apply to the NCLT in Form NCLT-1 for rectification; no time limit is fixed, but the application should come within a reasonable time, and Article 137 of the Limitation Act (three years) is generally applied.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '59', name: 'Rectification of register of members', text: '(1) If the name of any person is, without sufficient cause, entered in the register of members of a company, or after having been entered in the register, is, without sufficient cause, omitted therefrom, or if a default is made, or unnecessary delay takes place in entering in the register, the fact of any person having become or ceased to be a member, the person aggrieved, or any member of the company, or the company may appeal in such form as may be prescribed, to the Tribunal, or to a competent court outside India, specified by the Central Government by notification, in respect of foreign members or debenture holders residing outside India, for rectification of the register.' },
@@ -7709,7 +7709,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t09', title: 'Directions to call meetings (ss.97 and 98)',
+    id: 'drafting-12-t09', title: 'Application to NCLT for direction for calling the AGM and other meetings',
     key: 'If a company fails to hold its AGM, the NCLT may on any member’s application call it or direct it to be called (s.97); if it is impracticable to call or conduct any other meeting, the NCLT may order one on its own motion or on a director’s or voting member’s application (s.98); the company itself cannot apply under s.97, and an applicant whose membership is disputed lacks standing.',
     body: [
       { type: 'p', text: 'Section 97 deals with the annual general meeting. If a company defaults in holding its AGM under section 96, the Tribunal may, on the application of any member, call or direct the calling of the meeting, and give such ancillary directions as it thinks expedient, including a direction that one member present in person or by proxy shall be deemed to constitute a meeting. A meeting so held is deemed an AGM.' },
@@ -7757,7 +7757,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t10', title: 'Schemes of arrangement: the first application (s.230, rr.3–5)',
+    id: 'drafting-12-t10', title: 'Application for Compromise and Arrangements including mergers and amalgamations',
     key: 'A company, creditor, member or liquidator applies under s.230(1) in Form NCLT-1 with notice of admission in NCLT-2, affidavit in NCLT-6 and the scheme with s.230(2) disclosures; companies in one scheme may apply jointly; the NCLT then gives directions on classes, meetings, chairperson, scrutinizer, quorum, voting, notice and advertisement (r.5).',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '230(1)', name: 'Power to compromise or make arrangements with creditors and members', text: 'Where a compromise or arrangement is proposed— (a) between a company and its creditors or any class of them; or (b) between a company and its members or any class of them, the Tribunal may, on the application of the company or of any creditor or member of the company, or in the case of a company which is being wound up, of the liquidator, appointed under this Act or under the Insolvency and Bankruptcy Code, 2016, as the case may be, order a meeting of the creditors or class of creditors, or of the members or class of members, as the case may be, to be called, held and conducted in such manner as the Tribunal directs.' },
@@ -7780,7 +7780,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t11', title: 'Notice, meetings, report and sanction (rr.6–21)',
+    id: 'drafting-12-t11', title: 'Rule 6. Notice of meeting',
     key: 'Notice of the meeting goes to each member or creditor with the scheme and explanatory statement at least one month before, and is advertised in Form CAA.2 at least 30 days before; regulators get notice in Form CAA.3 with 30 days to object; the scheme needs a majority in number holding three-fourths in value; the chairperson reports in CAA.4 within the time fixed, the company petitions for sanction in CAA.5 within 7 days of the report, and yearly compliance statements go to the Registrar in CAA.8.',
     body: [
       { type: 'p', text: 'Once the Tribunal gives directions, the company works through a fixed sequence. Each step has its own form, and the professional who drafts them must keep the dates straight, since the Tribunal checks compliance at the final hearing.' },
@@ -7815,7 +7815,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t12', title: 'Fast-track mergers and dissenting shareholders (ss.233, 235)',
+    id: 'drafting-12-t12', title: 'Rule 25: Merger or Amalgamation of certain companies',
     key: 'Small companies, a holding company and its wholly-owned subsidiary, and start-ups (with each other or with small companies, r.25(1A)) may merge without the NCLT: notice in CAA.9 inviting objections within 30 days, declarations of solvency in CAA.10, approval by members holding 90% of shares and creditors with nine-tenths in value, filing in CAA.11 within 7 days, and confirmation by the Central Government in CAA.12; a 90% acquirer may buy out dissenters by notice in CAA.14 (s.235).',
     body: [
       { type: 'p', text: 'Section 233 is the route that avoids the Tribunal altogether. It is available between two or more small companies, between a holding company and its wholly-owned subsidiary, and between such other classes as are prescribed. Rule 25(1A) adds two or more start-up companies, and one or more start-ups with one or more small companies. The classes have been widened by later amendments to rule 25, so check the current rule before advising.' },
@@ -7835,7 +7835,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t13', title: 'Oppression and mismanagement: who may apply (ss.241, 244)',
+    id: 'drafting-12-t13', title: 'Application in case Oppression and Mismanagement & Class Actions',
     key: 'A member may apply under s.241 where the company’s affairs are conducted in a manner prejudicial to public interest, to him or other members or to the company, or where a material change in management or control is likely to prejudice the company; eligibility under s.244 is 100 members or one-tenth of members (whichever is less) or holders of one-tenth of issued capital with calls paid, or one-fifth of members in a company without share capital, and the NCLT may waive these.',
     body: [
       { type: 'p', text: 'Under the 1956 Act, oppression (s.397) and mismanagement (s.398) were separate remedies. The 2013 Act merges them in section 241, and gathers the Tribunal’s powers in section 242.' },
@@ -7855,7 +7855,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t14', title: 'What amounts to oppression',
+    id: 'drafting-12-t14', title: 'Application to Tribunal for relief in cases of oppression, etc',
     key: 'Oppression is conduct that is burdensome, harsh and wrongful, mala fide or for a collateral purpose, or against probity and fair dealing, even if technically lawful; it must be a continuing course of conduct up to the petition, mere loss of confidence or deadlock is not enough, and allegations of fraud must be pleaded with particulars.',
     body: [
       { type: 'p', text: 'The Act does not define oppression. The courts have built the meaning, and a petition under section 241 is drafted with these tests in view.' },
@@ -7994,7 +7994,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t18', title: 'Class action under section 245',
+    id: 'drafting-12-t18', title: 'Application for Class Actions',
     key: 'Members or depositors may file a class action before the NCLT to restrain ultra vires acts, breaches of the articles and the Act, void resolutions and acts against members’ resolutions, and to claim damages from the company, directors, auditors, experts and advisers; thresholds under r.84 are 100 members or 5% of members, or holders of 5% of issued capital (2% in a listed company), and for depositors 100 or 5% or 5% of deposits.',
     body: [
       { type: 'p', text: 'Section 245 brought the class action into Indian company law. Individual small shareholders rarely sue: the cost is out of proportion to their stake, and the law often demands a minimum holding. A class action lets many people with the same grievance sue together, sharing the cost and binding everyone by one decision. Two features are present in every class action: the issues are common to the class, and the class is too large to bring each member before the forum.' },
@@ -8020,7 +8020,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t19', title: 'Other collective actions in Indian law',
+    id: 'drafting-12-t19', title: 'Collective actions recognized under Indian Laws other than the Companies Act, 2013',
     key: 'Representative suits under Order 1 Rule 8 CPC and public-nuisance suits under s.91 CPC, consumer complaints on behalf of consumers with the same interest, compensation claims for anti-competitive conduct under s.53N of the Competition Act, collective bargaining in industrial law and public interest litigation all predate and sit beside the s.245 class action.',
     body: [
       { type: 'p', text: 'Section 245 is not India’s first collective remedy. The professional advising a group of aggrieved persons should know the alternatives, because the forum and remedy depend on who the wrongdoer is and what relief is sought.' },
@@ -8036,7 +8036,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t20', title: 'Compounding of offences (s.441)',
+    id: 'drafting-12-t20', title: 'Application for compounding',
     key: 'Offences punishable with fine only, or with imprisonment or fine or both, may be compounded before or after prosecution by the Regional Director (maximum fine up to ₹25 lakh) or the NCLT (above that), on payment of a sum not exceeding the maximum fine; offences punishable with imprisonment only or imprisonment and fine cannot be compounded, nor can a similar offence within three years, nor where an investigation is pending; the application goes through the Registrar.',
     body: [
       { type: 'p', text: 'To compound is to settle a matter by a money payment instead of other liability. Compounding converts a prosecution into a payment: the company or officer pays the compounding fee, and in return is not prosecuted, or is discharged if prosecution has begun. It suits technical defaults, giving the defaulter an honourable discharge without a long trial.' },
@@ -8088,7 +8088,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t21', title: 'Adjudication of penalties (s.454) and appeal to the Regional Director',
+    id: 'drafting-12-t21', title: 'Adjudication and E-adjudication',
     key: 'An adjudicating officer, not below the rank of Registrar, issues a show-cause notice giving 15–30 days to reply electronically (extendable by 15), may call for a hearing, and passes an order within 30 days (no hearing) or 90 days (hearing), weighing size, nature of business, public interest, nature and repetition of default, gain and loss; an appeal lies to the Regional Director in Form ADJ within 60 days.',
     body: [
       { type: 'p', text: 'Section 454 is the civil side of enforcement. The Central Government appoints officers not below the rank of Registrar as adjudicating officers, with defined jurisdiction. An adjudicating officer may impose penalty on the company, the officer in default or any other person, and direct rectification of the default. If the default is under section 92(4) (annual return) or section 137(1) or (2) (financial statements) and is rectified before, or within thirty days of, the notice, no penalty is imposed and the proceedings are deemed concluded.' },
@@ -8132,7 +8132,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t22', title: 'Petition for winding up by the Tribunal (ss.271–272)',
+    id: 'drafting-12-t22', title: 'Petition for Winding up',
     key: 'Under the Companies Act a winding-up petition may now be filed only on the s.271 grounds that remain after the IBC (special resolution, acts against sovereignty or security, fraud or misconduct, five years’ default in filings, just and equitable); petitioners are the company, contributories, the Registrar (with Central Government sanction), an authorised person or the Government; the petition goes in WIN 1 or WIN 2 in triplicate with affidavit in WIN 3.',
     body: [
       { type: 'p', text: 'Since the Insolvency and Bankruptcy Code, 2016, a company that cannot pay its debts is dealt with under the Code (corporate insolvency resolution, and liquidation if resolution fails). Section 271(a) of the Companies Act (inability to pay debts) was omitted. The Companies Act petition now lies on the remaining grounds of section 271:' },
@@ -8184,7 +8184,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t23', title: 'Appeals to the NCLAT and beyond (ss.421–423)',
+    id: 'drafting-12-t23', title: 'Appeals before NCLAT',
     key: 'Any person aggrieved by an NCLT order (other than a consent order) may appeal to the NCLAT within 45 days of the copy being made available, extendable by at most 45 more for sufficient cause, and section 5 of the Limitation Act cannot extend it further; the NCLAT confirms, modifies or sets aside after hearing; matters should be decided within three months (extendable by 90 days); a further appeal lies to the Supreme Court on a question of law within 60 days, extendable by 60.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '421', name: 'Appeal from orders of Tribunal', text: '(1) Any person aggrieved by an order of the Tribunal may prefer an appeal to the Appellate Tribunal. (2) No appeal shall lie to the Appellate Tribunal from an order made by the Tribunal with the consent of parties. (3) Every appeal under sub-section (1) shall be filed within a period of forty-five days from the date on which a copy of the order of the Tribunal is made available to the person aggrieved and shall be in such form, and accompanied by such fees, as may be prescribed: Provided that the Appellate Tribunal may entertain an appeal after the expiry of the said period of forty-five days from the date aforesaid, but within a further period not exceeding forty-five days, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal within that period.' },
@@ -8208,7 +8208,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t24', title: 'Filing an appeal before the NCLAT',
+    id: 'drafting-12-t24', title: 'Procedure for filing an appeal before NCLAT against the orders of NCLT',
     key: 'The appeal is in Form NCLAT-1 with a certified copy of the impugned order, an index and copies for service, in English, typed in double spacing, paginated and in paper-book form, with numbered paragraphs and the provision under which it is filed; affidavits follow Form NCLAT-4 attested by a notary or oath commissioner; interlocutory applications go in NCLAT-2; and filing is now electronic.',
     body: [
       { type: 'h', text: 'Format (NCLAT Rules, 2016, r.19)' },
@@ -8268,7 +8268,7 @@ LEARN.drafting['drafting-12'] = [
     ]
   },
   {
-    id: 'drafting-12-t25', title: 'Case study: the merger petition',
+    id: 'drafting-12-t25', title: 'Case Study on Mergers & Amalgamations',
     key: 'For a merger of two listed companies, the scheme first goes to the stock exchanges and SEBI for an observation letter, then to the NCLT on a joint first-motion application; shareholders approve at the NCLT-convened meeting (with e-voting and, for listed companies, the public shareholder majority where SEBI requires), not at an ordinary EGM, before the second-motion petition for sanction.',
     body: [
       { type: 'p', text: 'The module asks for a specimen petition for the amalgamation of I Kall Ltd. into HIJ Infocom Ltd., two companies listed on NSE and BSE. The facts in the question have one oddity worth correcting before drafting.' },
@@ -8343,7 +8343,7 @@ LEARN.drafting['drafting-12'].cases = {
 /* ───────────── Chapter 13 · Adjudications and Appeals under SEBI Laws ───────────── */
 LEARN.drafting['drafting-13'] = [
   {
-    id: 'drafting-13-t01', title: 'SEBI’s enforcement powers',
+    id: 'drafting-13-t01', title: 'Powers to issue directions and levy penalty under Section 11B of SEBI Act, 1992',
     key: 'SEBI protects investors and regulates the securities market through three streams of action: directions (including disgorgement) under ss.11, 11B and 11D, penalties imposed by an adjudicating officer under ss.15A–15HB read with s.15I (or by SEBI itself under ss.11(4A) and 11B(2)), and enquiry proceedings against intermediaries under s.12(3); criminal prosecution under s.24 sits alongside.',
     body: [
       { type: 'p', text: 'The Securities and Exchange Board of India was established under the SEBI Act, 1992 with a twofold objective: to protect the interests of investors in securities, and to promote the development of, and regulate, the securities market. To do that it needs teeth, and the Act, the Securities Contracts (Regulation) Act, 1956 (SCRA) and the Depositories Act, 1996 (together, the “SEBI laws”) give it several.' },
@@ -8362,7 +8362,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t02', title: 'Penalties under the SEBI Act (ss.15A–15HB)',
+    id: 'drafting-13-t02', title: 'Penalties under SEBI Act, 1992',
     key: 'Most procedural defaults (failure to furnish information, enter into client agreements, redress grievances, comply with mutual fund, AMC, investment adviser and broker rules) carry ₹1 lakh to ₹1 lakh a day up to ₹1 crore; insider trading (s.15G) and non-disclosure of acquisitions and takeovers (s.15H) carry ₹10 lakh to ₹25 crore or three times the profit, fraudulent and unfair trade practices (s.15HA) ₹5 lakh to ₹25 crore or three times the profit, and the residuary s.15HB ₹1 lakh to ₹1 crore.',
     body: [
       { type: 'p', text: 'The SEBI Act attaches a specific penalty to each class of default. A notice and the order that follows must name the exact section, because the range of penalty and the factors to be weighed depend on it.' },
@@ -8386,7 +8386,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t03', title: 'Penalties under the SCRA and the Depositories Act',
+    id: 'drafting-13-t03', title: 'Penalties under Securities Contracts (Regulations) Act, 1956',
     key: 'The SCRA mirrors the SEBI Act’s scheme: s.23 makes core contraventions criminal (up to 10 years or ₹25 crore fine), while ss.23A–23H impose civil penalties on listed companies, brokers and exchanges, notably up to ₹25 crore for breach of listing or delisting conditions (s.23E) and ₹5–25 crore for excess dematerialisation (s.23F); the Depositories Act does the same in ss.19A–19G, with ₹5–25 crore for ignoring SEBI’s directions (s.19F).',
     body: [
       { type: 'h', text: 'Securities Contracts (Regulation) Act, 1956' },
@@ -8413,7 +8413,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t04', title: 'Stock exchange fines for listing non-compliance',
+    id: 'drafting-13-t04', title: 'Non-compliance with certain provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015',
     key: 'Under SEBI’s standard operating procedure (circular of 22 January 2020, now in SEBI’s LODR master circular), stock exchanges levy fixed fines for specified LODR breaches, such as ₹1,000 a day for no compliance officer (reg 6(1)), ₹5,000 a day for improper board composition (reg 17(1)) and ₹5,000 a day for late financial results (reg 33), followed by suspension of trading and freezing of promoter holdings if fines stay unpaid; fines must rest on a provision with force of law, as SAT held in Century Enka.',
     body: [
       { type: 'p', text: 'Beyond SEBI’s own penalties, the stock exchanges impose fines for breaches of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. The framework began with circulars of 2015, 2016 and 3 May 2018, and was replaced by the circular of 22 January 2020, applicable to compliance periods ending on or after 30 June 2020. It is now carried in SEBI’s master circular on the LODR Regulations, which should be checked for current amounts.' },
@@ -8437,7 +8437,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t05', title: 'The adjudicating officer and his powers (s.15I)',
+    id: 'drafting-13-t05', title: 'Power to adjudicate under SEBI Act, 1992 (Section 15I)',
     key: 'SEBI appoints an officer not below the rank of Division Chief as adjudicating officer to hold an inquiry and impose penalties under ss.15A–15HB (and the parallel SCRA and Depositories Act sections), with power to summon persons and call for documents; SEBI may call for the record and enhance an erroneous penalty after hearing the person, but only within three months of the order or before the appeal is disposed of, whichever is earlier.',
     body: [
       { type: 'section', act: 'SEBI Act, 1992', sec: '15-I', name: 'Power to adjudicate', text: '(1) For the purpose of adjudging under sections 15A, 15B, 15C, 15D, 15E, 15EA, 15EB, 15F, 15G, 15H, 15HA and 15HB, the Board may appoint any officer not below the rank of a Division Chief to be an adjudicating officer for holding an inquiry in the prescribed manner after giving any person concerned a reasonable opportunity of being heard for the purpose of imposing any penalty. (2) While holding an inquiry the adjudicating officer shall have power to summon and enforce the attendance of any person acquainted with the facts and circumstances of the case to give evidence or to produce any document which in the opinion of the adjudicating officer, may be useful for or relevant to the subject-matter of the inquiry and if, on such inquiry, he is satisfied that the person has failed to comply with the provisions of any of the sections specified in sub-section (1), he may impose such penalty as he thinks fit in accordance with the provisions of any of those sections.' },
@@ -8456,7 +8456,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t06', title: 'Procedure of the inquiry (rule 4) and replying to a show-cause notice',
+    id: 'drafting-13-t06', title: 'Procedure for holding of inquiry [Rule 4 of SEBI (Procedure for Holding Inquiry and Imposing Penalties) Rules, 1995]',
     key: 'The adjudicating officer first issues a show-cause notice stating the alleged offence and giving at least 14 days to reply; if he decides an inquiry is needed, he fixes a hearing at which the provisions alleged to be breached are explained and the noticee may produce documents and evidence (the Evidence Act does not bind him); hearing may be waived at the noticee’s request, and a noticee who fails to appear may be proceeded against in his absence.',
     body: [
       { type: 'p', text: 'The SEBI (Procedure for Holding Inquiry and Imposing Penalties) Rules, 1995 govern the inquiry, with parallel rules of 2005 under the SCRA and the Depositories Act.' },
@@ -8498,7 +8498,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t07', title: 'Fixing the quantum of penalty (s.15J)',
+    id: 'drafting-13-t07', title: 'Factors to be taken into account while adjudging quantum of penalty (Section 15J of SEBI Act)',
     key: 'In fixing the penalty, SEBI or the adjudicating officer must have regard to the disproportionate gain or unfair advantage made, the loss caused to investors and the repetitive nature of the default; the Supreme Court in Bhavesh Pabari held these factors illustrative, not exhaustive, while civil penalty for a proven contravention does not need proof of intention (Shriram Mutual Fund).',
     body: [
       { type: 'section', act: 'SEBI Act, 1992', sec: '15J', name: 'Factors to be taken into account while adjudging quantum of penalty', text: 'While adjudging quantum of penalty under section 15-I or section 11 or section 11B, the Board or the adjudicating officer shall have due regard to the following factors, namely:— (a) the amount of disproportionate gain or unfair advantage, wherever quantifiable, made as a result of the default; (b) the amount of loss caused to an investor or group of investors as a result of the default; (c) the repetitive nature of the default. Explanation.—For the removal of doubts, it is clarified that the power to adjudge the quantum of penalty under sections 15A to 15E, clauses (b) and (c) of section 15F, 15G, 15H and 15HA shall be and shall always be deemed to have been exercised under the provisions of this section.' },
@@ -8511,7 +8511,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t08', title: 'The order, its service, and recovery of dues',
+    id: 'drafting-13-t08', title: 'Order of the Board or the adjudicating officer [Rule 5 of SEBI (Procedure for Holding Inquiry and Imposing Penalties) Rules, 1995]',
     key: 'The order states the provisions breached and brief reasons, is dated and signed, and may be corrected for an apparent error within 15 days (rule 5); copies go to the noticee and SEBI (rule 6) and are served by hand, post, fax or digitally signed e-mail, then by affixing, then by newspaper (rule 7); unpaid penalties and disgorgement are recovered by a Recovery Officer by attachment, sale, arrest or receivership (s.28A), and liability survives against legal representatives to the extent of the estate (s.28B).',
     body: [
       { type: 'h', text: 'The order (rules 5 and 6)' },
@@ -8531,7 +8531,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t09', title: 'Insider trading: lessons from decided cases',
+    id: 'drafting-13-t09', title: 'Case Laws on Insider Trading',
     key: 'Early cases defined who is an insider and what information is “unpublished” (Hindustan Lever, Sun Infoways), required brokers to frame internal codes (Kedar Nath Agarwal), and once accepted motive as a defence (Rakesh Agrawal); the PIT Regulations, 2015 now define UPSI and “generally available information”, presume that an insider who trades while in possession of UPSI traded on it, and list the limited defences.',
     body: [
       { type: 'p', text: 'Insider trading is penalised under section 15G of the SEBI Act and prohibited by the SEBI (Prohibition of Insider Trading) Regulations, 2015, which replaced the 1992 Regulations. The early cases under the 1992 Regulations shaped the present law, and some of their reasoning has since been overtaken.' },
@@ -8552,7 +8552,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t10', title: 'Compounding of offences under SEBI laws (s.24A)',
+    id: 'drafting-13-t10', title: 'Composition of certain offences',
     key: 'An offence under the SEBI Act, SCRA or Depositories Act that is not punishable with imprisonment only or with imprisonment and fine may be compounded, before or after proceedings begin, by SAT or the court where the case is pending (s.24A; s.23N SCRA; s.22A DA); SEBI’s consent is not mandatory but its view deserves deference (Prakash Gupta), and immunity from prosecution for full disclosure is a separate power of the Central Government on SEBI’s recommendation (s.24B).',
     body: [
       { type: 'section', act: 'SEBI Act, 1992', sec: '24A', name: 'Composition of certain offences', text: 'Notwithstanding anything contained in the Code of Criminal Procedure, 1973, any offence punishable under this Act, not being an offence punishable with imprisonment only, or with imprisonment and also with fine, may either before or after the institution of any proceeding, be compounded by a Securities Appellate Tribunal or a court before which such proceedings are pending.' },
@@ -8572,7 +8572,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t11', title: 'Settlement of civil and administrative proceedings (s.15JB)',
+    id: 'drafting-13-t11', title: 'Settlement of administrative and civil proceedings (Section 15JB of SEBI Act)',
     key: 'Any person facing or likely to face proceedings under ss.11, 11B, 11D, 12(3) or 15-I may apply to SEBI to settle them on payment and other terms (s.15JB); under the Settlement Regulations, 2018 the application must be made within 60 days of the show-cause notice, with full and true disclosure, one application per cause of action; matters with market-wide impact, large investor losses or damage to market integrity, and applicants who are wilful defaulters or fugitives, are generally not settled; no appeal lies against a settlement order.',
     body: [
       { type: 'p', text: 'A consent or settlement order settles administrative or civil proceedings between SEBI and a person who may prima facie have violated securities laws. It may settle all issues or reserve some (stating precisely which), and may or may not include a finding that a violation occurred. The point is a wider range of remedies, appropriate sanction and deterrence, without years of litigation before SEBI, SAT and the courts, freeing SEBI’s resources for cases that need the full process. A settlement does not waive SEBI’s statutory powers: if the objectives are not met, it may proceed.' },
@@ -8599,7 +8599,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t12', title: 'How a settlement application is decided',
+    id: 'drafting-13-t12', title: 'Procedure of settlement',
     key: 'An Internal Committee (headed by an officer not below Chief General Manager) examines the application, may call for documents, hear the applicant and allow revised terms within 15 working days; a High Powered Advisory Committee (a retired Supreme Court or High Court judge and three experts) recommends terms; the Panel of Whole Time Members accepts or rejects; on acceptance a demand notice issues within 7 working days and the amount must be paid within 30 calendar days.',
     body: [
       { type: 'list', items: [
@@ -8647,7 +8647,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t13', title: 'Summary settlement, confidentiality and the settlement order',
+    id: 'drafting-13-t13', title: 'Summary settlement procedure',
     key: 'For minor defaults such as delayed or wrong-format disclosures, SEBI may send a summary settlement notice before proceedings, to be accepted within 30 days (extendable by 15); a person who confesses and gives substantial help against others may settle with confidentiality; settlement orders are published, are not evidence in other proceedings and do not affect third-party rights, and are revoked, without refund, if the applicant breaches terms or made untrue disclosure.',
     body: [
       { type: 'h', text: 'Summary settlement (regs 16–17)' },
@@ -8673,7 +8673,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t14', title: 'The Securities Appellate Tribunal: constitution and powers',
+    id: 'drafting-13-t14', title: 'Securities appellate tribunal',
     key: 'SAT, established under s.15K and sitting ordinarily at Mumbai, hears appeals against orders of SEBI, its adjudicating officers, stock exchanges (under the SCRA), IRDAI and PFRDA; it has a Presiding Officer and Judicial and Technical Members, regulates its own procedure guided by natural justice, has specified civil court powers including review, and its proceedings are judicial proceedings.',
     body: [
       { type: 'p', text: 'The Securities Appellate Tribunal is constituted under section 15K of the SEBI Act to hear and dispose of appeals against orders of SEBI and its adjudicating officers, and to exercise jurisdiction under any other law. Under the SCRA it also hears appeals against decisions of recognised stock exchanges. Since 2014 it hears appeals against orders of the Pension Fund Regulatory and Development Authority, and since 2015 against orders of the Insurance Regulatory and Development Authority of India under the insurance laws.' },
@@ -8696,7 +8696,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t15', title: 'Appeal to SAT and to the Supreme Court',
+    id: 'drafting-13-t15', title: 'Appeal to the Securities Appellate Tribunal (Section 15T of SEBI Act)',
     key: 'A person aggrieved by an order of SEBI, an adjudicating officer, IRDAI or PFRDA (or, under the SCRA, a stock exchange) may appeal to SAT within 45 days of receiving the order, and SAT may admit a later appeal for sufficient cause without a fixed cap; SAT aims to decide within six months; the appellant may appear in person or through chartered accountants, company secretaries, cost accountants, legal practitioners or its officers (s.15V); a further appeal on a question of law lies to the Supreme Court within 60 days, extendable by 60 (s.15Z).',
     body: [
       { type: 'section', act: 'SEBI Act, 1992', sec: '15T', name: 'Appeal to the Securities Appellate Tribunal', text: '(1) Save as provided in sub-section (2), any person aggrieved,— (a) by an order of the Board made, on and after the commencement of the Securities Laws (Second Amendment) Act, 1999, under this Act, or the rules or regulations made thereunder; or (b) by an order made by an adjudicating officer under this Act; or (c) by an order of the Insurance Regulatory and Development Authority or the Pension Fund Regulatory and Development Authority, may prefer an appeal to a Securities Appellate Tribunal having jurisdiction in the matter. (3) Every appeal under sub-section (1) shall be filed within a period of forty-five days from the date on which a copy of the order made by the Board or the adjudicating officer or the Insurance Regulatory and Development Authority or the Pension Fund Regulatory and Development Authority, as the case may be, is received by him and it shall be in such form and be accompanied by such fee as may be prescribed: Provided that the Securities Appellate Tribunal may entertain an appeal after the expiry of the said period of forty-five days if it is satisfied that there was sufficient cause for not filing it within that period.' },
@@ -8715,7 +8715,7 @@ LEARN.drafting['drafting-13'] = [
     ]
   },
   {
-    id: 'drafting-13-t16', title: 'Filing the appeal before SAT (Procedure Rules, 2000)',
+    id: 'drafting-13-t16', title: 'Procedures as per Securities Appellate Tribunal (Procedure) Rules, 2000',
     key: 'The memorandum of appeal is presented at the Registry or by registered post in five sets in a paper book, typed in double space on one side of foolscap paper, with grounds stated concisely under distinct heads without argument, with a certified copy of the order, the representative’s authorisation and consent, and the fee by slab (₹500 to a maximum ₹1,50,000 for adjudication orders; ₹5,000 for other orders); one appeal may not challenge more than one order unless the reliefs are consequential; the respondent replies within one month.',
     body: [
       { type: 'list', items: [
@@ -8792,7 +8792,7 @@ LEARN.drafting['drafting-13'].cases = {
 /* ───────────── Chapter 14 · Appearance before other Regulatory and Quasi-judicial Authorities ───────────── */
 LEARN.drafting['drafting-14'] = [
   {
-    id: 'drafting-14-t01', title: 'Quasi-judicial authorities and natural justice',
+    id: 'drafting-14-t01', title: 'Quasi-Judicial Authority',
     key: 'A quasi-judicial authority is a body set up by statute, usually for one sector, that decides rights and liabilities after a hearing and on evidence, without being a court; it must follow natural justice (a fair hearing, an unbiased decision-maker and a reasoned order), and its decisions can be appealed or judicially reviewed.',
     body: [
       { type: 'p', text: 'Much of a company secretary’s representation work happens outside the ordinary courts. Parliament has handed the decision of whole classes of disputes to specialised bodies: the National Company Law Tribunal for company and insolvency matters, the Securities and Exchange Board of India and its adjudicating officers for securities law, the Competition Commission of India for anti-competitive conduct and combinations, the Real Estate Regulatory Authorities for real estate projects, and the Telecom Disputes Settlement and Appellate Tribunal for telecom disputes. These bodies are not courts, but when they decide a dispute they act judicially.' },
@@ -8812,7 +8812,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t02', title: 'Preparing for and conducting an appearance',
+    id: 'drafting-14-t02', title: 'Procedure for appearance',
     key: 'A good appearance rests on five things: a prepared file (documents, chronology, issues, evidence, authorities), a valid written authorisation, strict compliance with the forum’s procedure and deadlines, courteous and concise conduct at the hearing, and prompt compliance with and recording of whatever the authority directs.',
     body: [
       { type: 'p', text: 'The procedure of each authority differs, but the discipline of appearing before any of them is the same. The professional who appears is often the only person the authority sees from the company, so the company’s credibility rides on his preparation and demeanour.' },
@@ -8852,7 +8852,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t03', title: 'The right to legal representation',
+    id: 'drafting-14-t03', title: 'Right to legal representation',
     key: 'An accused person has a constitutional right to consult and be defended by a lawyer of his choice (Art. 22(1)), and Art. 39A directs free legal aid; before tribunals and regulators, representation is a statutory right, usually extended to chartered accountants, company secretaries, cost accountants and legal practitioners, and in purely domestic inquiries it is not part of natural justice and may be restricted.',
     body: [
       { type: 'p', text: 'The right to be represented is widely recognised: the Universal Declaration of Human Rights and the International Covenant on Civil and Political Rights both protect a fair hearing, which in criminal matters includes defence through counsel of one’s choice. In India it has three sources.' },
@@ -8868,7 +8868,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t04', title: 'Appearance before the NCLT and NCLAT (section 432)',
+    id: 'drafting-14-t04', title: 'Appearance under the companies act, 2013',
     key: 'Under section 432 of the Companies Act, 2013 a party to any proceeding or appeal before the NCLT or NCLAT may appear in person or authorise one or more chartered accountants, company secretaries, cost accountants, legal practitioners or any officer to present its case; the representative files a memorandum of appearance with the authorisation, and the same rule applies to insolvency proceedings before these tribunals.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '432', name: 'Right to legal representation', text: 'A party to any proceeding or appeal before the Tribunal or the Appellate Tribunal, as the case may be, may either appear in person or authorise one or more chartered accountants or company secretaries or cost accountants or legal practitioners or any officer to present his or its case before the Tribunal or the Appellate Tribunal, as the case may be.' },
@@ -8952,7 +8952,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t06', title: 'TRAI and the Telecom Disputes Settlement and Appellate Tribunal',
+    id: 'drafting-14-t06', title: 'Appearance under the TRAI act, 1997',
     key: 'TRAI regulates telecom tariffs, interconnection, quality of service and consumer protection, and recommends licensing terms to the Government (it does not grant or revoke licences); disputes between service providers, and appeals against TRAI’s orders, go to the TDSAT within 30 days (s.14A), where section 17 lets a party appear through a practising company secretary; a further appeal lies to the Supreme Court within 90 days (s.18).',
     body: [
       { type: 'p', text: 'The Telecom Regulatory Authority of India was set up under the TRAI Act, 1997. Its functions under section 11 are of two kinds. It makes recommendations to the Central Government on the need and timing of new service providers, the terms and conditions of licences (now authorisations under the Telecommunications Act, 2023), revocation for non-compliance, spectrum management and similar matters; the Government decides. And it discharges regulatory functions directly: it notifies tariffs, fixes the terms of interconnection, lays down standards of quality of service, and protects consumers, including through its regulations on unsolicited commercial communications.' },
@@ -8973,7 +8973,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t07', title: 'Appearance before SEBI, SAT and the stock exchanges',
+    id: 'drafting-14-t07', title: 'Appearance under the SEBI act, 1992',
     key: 'Before SEBI a noticee may be represented in replies, inspection and personal hearings by an authorised representative; before SAT section 15V lets him appear in person or through a practising company secretary, chartered accountant, cost accountant or legal practitioner; listed companies and brokers also appear before stock exchange committees, chiefly to seek waiver of fines levied under SEBI’s standard operating procedure.',
     body: [
       { type: 'p', text: 'SEBI regulates the securities market under the SEBI Act, 1992, the Securities Contracts (Regulation) Act, 1956 and the Depositories Act, 1996. A company, its officers or an intermediary meets SEBI in four kinds of proceedings: compliance and inspection (letters of observation, warnings, advisories), investigation (summons under section 11C to produce documents and give statements), adjudication and enquiry (show-cause notices, reply, inspection of documents and personal hearing before an adjudicating officer, a Whole Time Member or a designated authority), and settlement (Chapter 13 covers adjudication, settlement and compounding in detail).' },
@@ -9008,7 +9008,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t08', title: 'Appearance before the Competition Commission of India',
+    id: 'drafting-14-t08', title: 'Appearance under the competition act, 2002',
     key: 'Section 35 of the Competition Act, 2002 lets a person, an enterprise or the Director General appear before the CCI in person or through practising chartered accountants, company secretaries, cost accountants or legal practitioners, or its officers; the CCI hears information and reference cases on anti-competitive agreements and abuse of dominance, reviews combinations, and decides lesser-penalty (leniency), settlement and commitment applications.',
     body: [
       { type: 'section', act: 'Competition Act, 2002', sec: '35', name: 'Appearance before Commission', text: 'A person or an enterprise or the Director General may either appear in person or authorise one or more chartered accountants or company secretaries or cost accountants or legal practitioners or any of his or its officers to present his or its case before the Commission. Explanation.— For the purposes of this section,— (a) “chartered accountant” means a chartered accountant as defined in clause (b) of sub-section (1) of section 2 of the Chartered Accountants Act, 1949 and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act; (b) “company secretary” means a company secretary as defined in clause (c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980 and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act; (c) “cost accountant” means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act; (d) “legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.' },
@@ -9024,7 +9024,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t09', title: 'Appeals under the Competition Act',
+    id: 'drafting-14-t09', title: 'Appellate authorities under the competition act, 2002',
     key: 'Orders of the CCI listed in section 53A (including orders under ss.26(2), 26(6), 27, 31 and penalty orders) are appealable to the NCLAT within 60 days (s.53B), and from the NCLAT to the Supreme Court within 60 days (s.53T); since 2023 an appeal against a penalty requires a deposit of 25% of it; the Director General passes no appealable orders, and a High Court’s Article 226 jurisdiction is judicial review, not an appeal.',
     body: [
       { type: 'p', text: 'The Competition Appellate Tribunal (COMPAT) was abolished by the Finance Act, 2017, and from 26 May 2017 its work passed to the National Company Law Appellate Tribunal, which section 410 of the Companies Act now names as the appellate tribunal for any direction, decision or order referred to in section 53A of the Competition Act.' },
@@ -9038,7 +9038,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t10', title: 'Appearance under the RERA Act, 2016',
+    id: 'drafting-14-t10', title: 'Appearance under real estate (regulation and development) act, 2016',
     key: 'Section 56 of the Real Estate (Regulation and Development) Act, 2016 lets an applicant or appellant appear before the Regulatory Authority, the adjudicating officer or the Appellate Tribunal through a practising company secretary, chartered accountant, cost accountant or legal practitioner; complaints go to the Authority (s.31), compensation claims to the adjudicating officer (s.71), appeals to the Appellate Tribunal within 60 days (s.44, promoters pre-depositing at least 30%), and then to the High Court within 60 days (s.58).',
     body: [
       { type: 'p', text: 'The RERA Act, 2016 regulates the real estate sector through a Real Estate Regulatory Authority in each State and Union Territory, adjudicating officers appointed by each Authority, and a Real Estate Appellate Tribunal. It requires promoters to register projects, disclose project details, keep 70% of allottees’ money in a separate account, and deliver possession as promised.' },
@@ -9086,7 +9086,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t11', title: 'Appearance before the RBI and the Enforcement Directorate',
+    id: 'drafting-14-t11', title: 'Appearance under the reserve bank of india act, 1934',
     key: 'Before the RBI, companies appear in registration, inspection, penalty and FEMA compounding matters, where the CS prepares the file, aligns the company’s position and presents accurate information; before the Enforcement Directorate, FEMA adjudications are contested through representatives, but a person summoned under section 50 of PMLA must attend and give a statement on oath, as upheld in Vijay Madanlal Choudhary.',
     body: [
       { type: 'h', text: 'Reserve Bank of India' },
@@ -9112,7 +9112,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t12', title: 'Appearance before IPR authorities',
+    id: 'drafting-14-t12', title: 'Appearance before the IPR authorities',
     key: 'Before the Registrar of Trade Marks, only a legal practitioner, a registered trade marks agent or the applicant’s own regular employee may act (s.145), and before the Controller of Patents only a registered patent agent or legal practitioner; hearings arise on examination objections and oppositions, and since the IPAB was abolished in 2021, appeals and rectification go to the High Courts.',
     body: [
       { type: 'p', text: 'Intellectual property work brings a company before the Registrar of Trade Marks, the Controller of Patents and Designs, the Registrar of Copyrights and the Registrar of Geographical Indications, all under the Controller General of Patents, Designs and Trade Marks. Unlike the corporate regulators, these statutes do not name company secretaries; a company secretary may act only by qualifying separately, chiefly as a registered trade marks agent.' },
@@ -9127,7 +9127,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t13', title: 'Appellate authorities under the Companies Act and the SEBI Act',
+    id: 'drafting-14-t13', title: 'Appellate authorities under the companies act, 2013',
     key: 'Orders of the NCLT go to the NCLAT within 45 days (+45 for sufficient cause, s.421), and NCLAT orders to the Supreme Court on a question of law within 60 days (+60, s.423); the NCLAT also hears NFRA and Competition Act appeals; Registrars’ penalty orders go to the Regional Director (s.454(5)); SEBI, adjudicating officer, IRDAI and PFRDA orders go to SAT within 45 days (s.15T), which aims to decide within six months.',
     body: [
       { type: 'h', text: 'Under the Companies Act, 2013' },
@@ -9145,7 +9145,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t14', title: 'Appellate authorities under the Income-tax law',
+    id: 'drafting-14-t14', title: 'Appellate authorities under the income-tax act, 1961',
     key: 'An assessee aggrieved by an Assessing Officer’s order appeals first to the Commissioner (Appeals), now in faceless mode, or to the Joint Commissioner (Appeals) for smaller cases; then to the Income Tax Appellate Tribunal, the last fact-finding body; then to the High Court on a substantial question of law; and finally to the Supreme Court; the Income-tax Act, 2025 replaced the 1961 Act from 1 April 2026 but keeps the same ladder.',
     body: [
       { type: 'p', text: 'The Income-tax Act, 2025 replaced the Income-tax Act, 1961 from 1 April 2026. The section numbers below are those of the 1961 Act, which the module uses and which still govern appeals for assessment years under that Act; the 2025 Act keeps the same appellate structure under renumbered provisions.' },
@@ -9162,7 +9162,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t15', title: 'Case studies: corporate insolvency resolution',
+    id: 'drafting-14-t15', title: 'Case study on corporate insolvency resolution process',
     key: 'Essar Steel (ArcelorMittal’s ₹42,000 crore plan, upheld by the Supreme Court in 2019 with the commercial wisdom of the CoC on distribution), Jaypee Infratech (homebuyers as financial creditors, Suraksha’s plan approved by the NCLT in 2023) and Jet Airways (a plan approved in 2021 but never implemented, ending in liquidation by order of the Supreme Court in 2024) show how the IBC’s timelines stretch in practice and why implementation matters as much as approval.',
     body: [
       { type: 'p', text: 'The corporate insolvency resolution process (CIRP) under the Insolvency and Bankruptcy Code, 2016 is a time-bound process: a creditor or the company applies to the NCLT; on admission a moratorium begins and an interim resolution professional takes over management; a committee of creditors (CoC) of financial creditors is formed; the resolution professional invites resolution plans; the CoC approves a plan by 66% of voting share; and the NCLT approves it under section 31. The process should finish within 180 days, extendable once by 90 days, and in any case within 330 days including litigation. If no plan is approved, the company goes into liquidation. The case studies below show the process under strain. The module’s account of these cases contains several errors, corrected here.' },
@@ -9176,7 +9176,7 @@ LEARN.drafting['drafting-14'] = [
     ]
   },
   {
-    id: 'drafting-14-t16', title: 'Case studies: combinations before the CCI',
+    id: 'drafting-14-t16', title: 'Case study on combinations under the competition act, 2002',
     key: 'Walmart’s acquisition of 77% of Flipkart for US$16 billion was approved by the CCI on 8 August 2018 without modifications (not, as the module says, with conditions), and the Reliance–Future deal was approved in November 2020 but collapsed after Amazon’s arbitration and the CCI’s 2021 suspension of its approval of the Amazon–Future Coupons combination.',
     body: [
       { type: 'p', text: 'A combination is an acquisition of shares, voting rights, control or assets, or a merger or amalgamation, that crosses the thresholds in section 5. Under section 6(2) it must be notified to the CCI before it is completed, and section 6(2A) bars completion until approval or the expiry of 150 days. The CCI forms a prima facie opinion within thirty days; most combinations are approved in this first phase. Only where it believes the combination is likely to cause an appreciable adverse effect does it issue a show-cause notice, call for a report and invite public comments (section 29). The module says the CCI “initiated an investigation under section 6(2)” of the Reliance–Future deal; section 6(2) is the duty to notify, and no Phase II investigation was opened.' },

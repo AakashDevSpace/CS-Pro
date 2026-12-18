@@ -5,7 +5,7 @@ LEARN.esg = LEARN.esg || {};
 /* ───────────── Chapter 1 · Conceptual Framework of Corporate Governance ───────────── */
 LEARN.esg['esg-01'] = [
   {
-    id: 'esg-01-t01', title: 'Meaning of corporate governance',
+    id: 'esg-01-t01', title: 'Meaning and definitions of corporate governance',
     key: 'Corporate governance is the framework of rules, relationships, systems and processes by which authority is exercised and controlled in a company and those in control are held to account; its pillars are transparency, accountability, fairness and responsibility, and good governance comes from ethics, not from legislation alone.',
     body: [
       { type: 'p', text: 'Corporate governance describes how a company is directed and controlled. One widely used formulation calls it “the framework of rules, relationships, systems and processes within and by which authority is exercised and controlled within corporations”, including “the mechanisms by which companies, and those in control, are held to account”. It covers the processes, customs, policies, laws and institutions that direct how a company acts, and it manages the relationship between the board, management, shareholders and other stakeholders.' },
@@ -27,7 +27,7 @@ LEARN.esg['esg-01'] = [
     ]
   },
   {
-    id: 'esg-01-t02', title: 'Need for and advantages of corporate governance',
+    id: 'esg-01-t02', title: 'Need for corporate governance',
     key: 'Good governance improves performance, earns investor trust, opens global and institutional finance, combats corruption, raises valuation and reduces the risk of crises and scandals, because it forces the board to be accountable and the company to disclose.',
     body: [
       { type: 'p', text: 'Corporate governance is integral to a company’s existence: it creates a culture of transparency, accountability and disclosure. The module groups the need for it under eight heads.' },
@@ -56,7 +56,7 @@ LEARN.esg['esg-01'] = [
     ]
   },
   {
-    id: 'esg-01-t03', title: 'Elements of good corporate governance',
+    id: 'esg-01-t03', title: 'Elements / scope of good corporate governance',
     key: 'Good governance rests on a board with clear powers, the right skills, an open appointment process, induction, independence and well-run meetings, backed by clear law, a sound management environment, a code of conduct, documented strategy, community obligations, good reporting, board evaluation, an effective audit committee and risk management.',
     body: [
       { type: 'p', text: 'The module lists fifteen elements. Together they describe what a well-governed company looks like from the inside.' },
@@ -96,7 +96,7 @@ LEARN.esg['esg-01'] = [
     ]
   },
   {
-    id: 'esg-01-t05', title: 'Management versus ownership; majority rule and minority interest',
+    id: 'esg-01-t05', title: 'Concept of management Vs. ownership',
     key: 'In a company ownership is separated from management: shareholders elect a board to set policy and do not run the business themselves; decisions are taken by majority, and courts generally will not interfere with what the majority may lawfully decide (Foss v. Harbottle), subject to exceptions for illegality, fraud on the minority, oppression and breaches of the constitution.',
     body: [
       { type: 'p', text: 'In theory the shareholders own the company and it should work as they direct. In practice shareholders cannot take part in day-to-day decisions, and most neither know nor want to manage the details. They elect a board of directors to make broad policy, and the board appoints management. The company form deliberately separates ownership from management: owners need not be managers, and managers need not be owners. In small companies the owners usually manage, but even there it is not necessary.' },
@@ -152,7 +152,7 @@ LEARN.esg['esg-01'] = [
     ]
   },
   {
-    id: 'esg-01-t08', title: 'Governance in the Indian ethos',
+    id: 'esg-01-t08', title: 'Roots of corporate governance in indian ethos',
     key: 'Indian scriptures anticipated modern governance: the Ramayana’s Rama Rajya, Vidura Niti, the Shanti Parva’s duties of the ruler, the Gita’s emphasis on dharma and duty, and Kautilya’s Arthashastra, whose king is a servant of the State and whose fourfold duty (raksha, vriddhi, palana, yogakshema) maps onto risk management, value creation, compliance and CSR.',
     body: [
       { type: 'p', text: 'India’s governance tradition is ancient. The Vedas, Manu Smriti, the Upanishads, the Arthashastra and the epics all stress ethics practised from within, by the individual, the king and the kingdom. Post-independence practice has also drawn on developed economies, but the ethical roots are Indian.' },
@@ -201,7 +201,7 @@ LEARN.esg['esg-01'] = [
     ]
   },
   {
-    id: 'esg-01-t10', title: 'Indian corporate governance: 1998 to 2009',
+    id: 'esg-01-t10', title: 'Corporate governance – contemporary developments in india',
     key: 'Indian governance reform began with the CII Code (1998), the Kumar Mangalam Birla Committee (1999) that led to Clause 49 of the Listing Agreement (2000), the Naresh Chandra Committee on auditor independence (2002), the Narayana Murthy Committee that revised Clause 49 (2003), the J.J. Irani Committee on company law (2004–05) and the MCA’s Voluntary Guidelines (2009).',
     body: [
       { type: 'p', text: 'Liberalisation from 1991 exposed Indian companies to global capital, and the UK’s Cadbury Report sparked interest in governance codes. Industry bodies and SEBI responded with a series of committees.' },
@@ -248,7 +248,7 @@ LEARN.esg['esg-01'] = [
     ]
   },
   {
-    id: 'esg-01-t12', title: 'Governance in the USA: SOX and the stock exchanges',
+    id: 'esg-01-t12', title: 'Stages of Development of Corporate Governance in USA',
     key: 'US governance combines State company law, federal securities law (the 1933 and 1934 Acts enforced by the SEC), the Sarbanes-Oxley Act, 2002 (CEO/CFO certification in s.302, internal control reports and auditor attestation in s.404, the PCAOB, whistleblower protection, criminal penalties) and listing standards such as NYSE Section 303A.',
     body: [
       { type: 'p', text: 'Post-war growth in the USA drew attention to how corporations were run. In the 1970s the SEC pressed for governance reform, and in 1976 the term “corporate governance” first appeared in the Federal Register.' },
@@ -275,7 +275,7 @@ LEARN.esg['esg-01'] = [
     ]
   },
   {
-    id: 'esg-01-t13', title: 'Governance in the UK: from Cadbury to the UK Code',
+    id: 'esg-01-t13', title: 'Development of corporate governance in United Kingdom (UK)',
     key: 'UK governance developed through the Cadbury Report (1992, “comply or explain”, separate chairman and CEO, audit committees), Greenbury (1995, remuneration), Hampel (1998) and the Combined Code, Turnbull (1999, internal control), Higgs and Smith (2003), Walker (2009) and the UK Corporate Governance Code (2018, replaced by the 2024 Code from 2025), alongside the UK Stewardship Code for investors.',
     body: [
       { type: 'list', items: [
@@ -301,7 +301,7 @@ LEARN.esg['esg-01'] = [
     ]
   },
   {
-    id: 'esg-01-t14', title: 'Codes in other jurisdictions',
+    id: 'esg-01-t14', title: 'Corporate governance codes in major jurisdictions across the world',
     key: 'Australia’s ASX Principles (4th ed., 2019) work on “if not, why not” with 8 principles; Singapore’s 2018 Code has 13 mandatory principles with comply-or-explain provisions and a nine-year limit on independence; South Africa’s King IV (2016) requires “apply and explain” across 17 principles; Finland (2020) and Italy (2020) apply comply-or-explain; Japan’s Stewardship Code sets principles for institutional investors.',
     body: [
       { type: 'h', text: 'Australia: ASX Corporate Governance Principles and Recommendations' },
@@ -319,7 +319,7 @@ LEARN.esg['esg-01'] = [
     ]
   },
   {
-    id: 'esg-01-t15', title: 'The G20/OECD Principles of Corporate Governance',
+    id: 'esg-01-t15', title: 'OECD principles of corporate governance',
     key: 'The OECD Principles (1999, revised 2004, endorsed by the G20 in 2015 and revised again in 2023) are the international benchmark: an effective framework; shareholders’ rights and equitable treatment; institutional investors and markets; disclosure and transparency; board responsibilities; and, since 2023, sustainability and resilience (absorbing the earlier stakeholders chapter).',
     body: [
       { type: 'p', text: 'Good governance is not an end in itself; it is a means to market confidence and business integrity, which companies need to raise long-term equity capital. The OECD first issued its Principles in 1999 and updated them in 2004. At the G20’s request they were revised in 2015, adopted by the OECD Council on 8 July 2015 and endorsed at the G20 Leaders’ Summit in November 2015 as the G20/OECD Principles. They define corporate governance as “a set of relationships between a company’s management, its board, its shareholders and other stakeholders”, providing the structure through which objectives are set, attained and monitored.' },
@@ -373,7 +373,7 @@ LEARN.esg['esg-01'].cases = {
 /* ───────────── Chapter 2 · Legislative Framework of Corporate Governance in India ───────────── */
 LEARN.esg['esg-02'] = [
   {
-    id: 'esg-02-t01', title: 'The legislative framework at a glance',
+    id: 'esg-02-t01', title: 'Introduction',
     key: 'All companies are governed by the Companies Act, 2013; listed entities also by the SEBI LODR Regulations, 2015; banks and NBFCs by the RBI; insurers by the IRDAI; and central public sector enterprises by the DPE guidelines, with laws on competition, labour, environment, money laundering and insolvency forming the wider frame.',
     body: [
       { type: 'p', text: 'Liberalisation from 1991 led to a layered governance framework. Which layer applies depends on what kind of entity a company is.' },
@@ -403,7 +403,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t02', title: 'Regulation 4(1) of the LODR: principles of disclosure',
+    id: 'esg-02-t02', title: 'Regulation 4 of SEBI (LODR) Regulations, 2015',
     key: 'Regulation 4(1) sets ten principles for all disclosures by a listed entity: accounting standards followed in letter and spirit with an independent audit, no misrepresentation, adequate and timely information in simple language, equal access through dissemination channels, compliance with securities laws, and periodic filings that let investors track performance.',
     body: [
       { type: 'p', text: 'Chapter II of the LODR Regulations sets broad principles for periodic disclosures and obligations. They draw on IOSCO’s principles for periodic disclosure and on the OECD Principles of Corporate Governance. They underlie the specific requirements elsewhere in the Regulations, and where those are silent or ambiguous, the principles guide the listed entity.' },
@@ -419,7 +419,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t03', title: 'Regulation 4(2): shareholders, stakeholders and disclosure',
+    id: 'esg-02-t03', title: 'Principles governing disclosures and obligations – Regulation 4',
     key: 'A listed entity with listed specified securities must implement Chapter IV so as to protect shareholders’ rights, give them timely information, treat all shareholders equitably (including minority and foreign holders), respect stakeholders’ rights with a whistle-blower mechanism, and make timely, accurate disclosure, recording dissent in minutes.',
     body: [
       { type: 'p', text: 'Regulation 4(2) ties the corporate governance provisions in Chapter IV to principles taken from the OECD. Chapter IV must be implemented so as to achieve them.' },
@@ -485,7 +485,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t05', title: 'Disclosure of interest by directors (sections 184 and 189)',
+    id: 'esg-02-t05', title: 'Disclosure of Interest by Director – Section 184',
     key: 'Every director must disclose his interests in other entities in Form MBP-1 at the first board meeting he attends, the first meeting of each year and after any change (s.184(1)), and disclose his interest in a particular contract with an entity in which he holds over 2% or is a promoter, manager or CEO, or a firm he belongs to, and not participate (s.184(2)); undisclosed contracts are voidable, and particulars go into the register under section 189.',
     body: [
       { type: 'p', text: 'Conflicts of interest are the core governance risk in unlisted as much as listed companies. The Companies Act, 2013 deals with them through disclosure, abstention and a register.' },
@@ -524,7 +524,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t07', title: 'Corporate governance in banks',
+    id: 'esg-02-t07', title: 'Corporate governance in banks/ financial institutions',
     key: 'Banks are governed by the statutes that created them (the Banking Regulation Act, SBI Act, Bank Nationalisation Acts, Companies Act) plus RBI directions; governance reform was shaped by the R.H. Patil group (2000), the A.S. Ganguly group (2001), the P.J. Nayak Committee (2014) and RBI’s 2021 directions limiting tenures and strengthening board committees.',
     body: [
       { type: 'p', text: 'Banks intermediate funds from depositors to enterprise. Their safety and soundness are central to financial stability, and governance failures at a significant bank can spread across the system. So bank governance is held to a higher standard than ordinary companies, and the regulator, not only the shareholders, has a stake in it. The board acts as agent of shareholders, management as agent of the board, and depositors and the economy depend on both.' },
@@ -546,7 +546,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t08', title: 'Basel Committee principles for banks (2015)',
+    id: 'esg-02-t08', title: 'Basel Committee on Corporate Governance',
     key: 'The Basel Committee’s Corporate Governance Principles for Banks (July 2015) set 13 principles: board responsibilities, qualifications and composition, the board’s own structure, senior management, group structures, an independent risk function under a CRO, risk identification, risk communication, compliance, internal audit, compensation, disclosure and transparency, and the role of supervisors.',
     body: [
       { type: 'p', text: 'The Basel Committee on Banking Supervision’s guidance draws on the OECD Principles but adapts them to banks, where the interests of depositors and financial stability rank alongside shareholders’. The principles were issued in July 2015, replacing the 2010 version.' },
@@ -569,7 +569,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t09', title: 'Fit and proper criteria for elected directors of public sector banks',
+    id: 'esg-02-t09', title: 'Master Direction – Reserve Bank of India (‘Fit and Proper’ Criteria for Elected Directors on the Boards of PSBs) Directions, 2019',
     key: 'Under the RBI Master Direction of 2 August 2019, a nomination and remuneration committee of at least three non-executive directors (half independent, one from the risk committee) vets candidates for election to the boards of SBI and nationalised banks on age (35–67), qualification (graduate), relevant expertise, disqualifications, a three-year term with a six-year cap, professional restrictions and track record.',
     body: [
       { type: 'p', text: 'Shareholders other than the Government may elect directors to the boards of SBI and the nationalised banks. To keep unsuitable persons off these boards, the RBI’s Master Direction (“Fit and Proper” Criteria for Elected Directors on the Boards of PSBs) Directions, 2019 requires due diligence before election.' },
@@ -592,7 +592,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t10', title: 'Corporate governance in NBFCs',
+    id: 'esg-02-t10', title: 'Guidelines on corporate governance for NBFCs',
     key: 'RBI’s 2016 directions required applicable NBFCs to have audit, nomination and risk management committees, a fit-and-proper policy with declarations and deeds of covenant, a CRO for large NBFCs, specified disclosures, rotation of audit partners every three years and internal governance guidelines; under the Scale-Based Regulation framework (in force from October 2022) these requirements apply by layer, mainly to middle-layer and upper-layer NBFCs.',
     body: [
       { type: 'p', text: 'The module describes Chapter XI of the RBI’s Master Direction for systemically important non-deposit-taking and deposit-taking NBFCs (2016). It applied to NBFC-ND-SI, NBFC-D, and NBFC-Factors, NBFC-MFIs and NBFC-IFCs with assets of ₹500 crore and above, and IDF-NBFCs. Its main requirements:' },
@@ -611,7 +611,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t11', title: 'Corporate governance of insurers: framework and board',
+    id: 'esg-02-t11', title: 'Corporate governance guidelines for insurance companies',
     key: 'IRDAI’s 2016 Guidelines (now replaced by the IRDAI (Corporate Governance for Insurers) Regulations, 2024 and a 2024 master circular) treat governance as a fiduciary duty to policyholders: promoters are locked in for five years, share transfers above set limits need IRDAI approval, the board needs at least three independent directors and a woman director, sets core policies, and its directors must be fit and proper.',
     body: [
       { type: 'p', text: 'IRDAI first issued corporate governance guidelines for insurers on 5 August 2009 and revised them on 18 May 2016 to align with the Companies Act, 2013, effective from 2016–17. Insurers accept public liabilities, so the relationship with policyholders is fiduciary; the regulator’s duty to protect policyholders requires good governance for solvency, prudent long-term investment and prudential underwriting. The guidelines covered governance structure, the board, the CEO, key management functions, appointed actuaries, external audit, disclosures, stakeholder relationships, interaction with IRDAI and whistle-blowing. They applied to all insurers, except that reinsurers need not have a policyholder protection committee and branches of foreign reinsurers need not have a board and committees. They have since been replaced by the IRDAI (Corporate Governance for Insurers) Regulations, 2024 and the Master Circular on Corporate Governance for Insurers, 2024, which keep this structure.' },
@@ -669,7 +669,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t14', title: 'Stewardship Code for insurers',
+    id: 'esg-02-t14', title: 'Stewardship code for insurers in india',
     key: 'IRDAI’s Stewardship Code (2017, revised 7 February 2020) requires insurers, as investors of policyholders’ money, to adopt a board-approved stewardship policy under seven principles (policy, conflicts, monitoring, intervention, collaboration, voting, reporting), to vote compulsorily where they hold 3% (or 5% for AUM above ₹2.5 lakh crore) of an investee, and to certify compliance annually by 30 June.',
     body: [
       { type: 'p', text: 'Insurers are large institutional investors holding listed shares as custodians of policyholders’ money. Better governance at investee companies improves returns, which benefits policyholders. IRDAI issued a Stewardship Code in March 2017, applicable from 2017–18, and revised guidelines by circular of 7 February 2020, applicable from 2020–21 under section 34(1) of the Insurance Act. Insurers had three months to update their board-approved policies and must disclose them on their websites within thirty days of approval.' },
@@ -687,7 +687,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t15', title: 'Corporate governance guidelines for CPSEs',
+    id: 'esg-02-t15', title: 'Corporate governance in central public sector enterprises (CPSEs)',
     key: 'DPE’s Guidelines on Corporate Governance for CPSEs (mandatory since 2010) require functional directors not over half the board, at most two Government nominees, independent directors at half (listed CPSEs with executive chairman) or one-third (others), quarterly board meetings, a code of conduct, an audit committee with two-thirds independent members, a remuneration committee of part-time directors, oversight of significant subsidiaries and a compliance certificate.',
     body: [
       { type: 'p', text: 'The Government is the major shareholder in Central Public Sector Enterprises, so it must set high governance standards, all the more as disinvestment proceeds. The Department of Public Enterprises (DPE), now under the Ministry of Finance, is the nodal department. History: 1992 guidelines required at least one-third non-official directors; the Maharatna, Navratna and Miniratna schemes made enhanced powers conditional on professional boards (at least four non-official directors for Maharatna and Navratna, three for Miniratna) and audit committees; November 2001 guidelines set independent director ratios for listed CPSEs; voluntary guidelines in June 2007 became mandatory in the 2010 Guidelines.' },
@@ -705,7 +705,7 @@ LEARN.esg['esg-02'] = [
     ]
   },
   {
-    id: 'esg-02-t16', title: 'CSR and sustainability guidelines for CPSEs',
+    id: 'esg-02-t16', title: 'Guidelines on corporate social responsibility and sustainability for CPSEs',
     key: 'CPSEs must comply with section 135 and the CSR Rules, and DPE’s 2014 Guidelines on CSR and Sustainability add a board-approved CSR and Sustainability policy, priority to national development concerns and the local area, project-mode execution, impact assessment and a sustainability report; DPE’s December 2018 guidelines direct about 60% of CPSE CSR spend to an annual common theme, with preference to aspirational districts.',
     body: [
       { type: 'p', text: 'DPE’s 2012 guidelines on CSR and sustainability applied to CPSEs from 1 April 2013. After section 135 and the CSR Rules came into force on 1 April 2014, DPE issued Guidelines on CSR and Sustainability for CPSEs (21 October 2014). They supplement, and never override, the Act and Rules, and treat CSR as part of a wider sustainability framework.' },
@@ -729,7 +729,7 @@ LEARN.esg['esg-02'] = [
 /* ───────────── Chapter 3 · Board Effectiveness / Building Better Boards ───────────── */
 LEARN.esg['esg-03'] = [
   {
-    id: 'esg-03-t01', title: 'What makes a board effective',
+    id: 'esg-03-t01', title: 'Introduction',
     key: 'The board holds a position of trust: it defines the company’s purpose, sets strategy, shapes culture and takes a long-term view of value; its effectiveness is judged through composition, independence, the chair, diversity, engagement, appointments, code of conduct, conflict management, evaluation, succession planning and directors’ duties.',
     body: [
       { type: 'p', text: 'The board exists because a large body of shareholders cannot manage the company themselves. A small group of trustworthy people is entrusted with acting in the company’s best interests, so the board’s position is one of trust. Its contribution shows in leadership, vision, strategy, policies, monitoring, accountability to shareholders and stakeholders, and sustained performance.' },
@@ -744,7 +744,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t02', title: 'Board composition under the Companies Act',
+    id: 'esg-03-t02', title: 'Board composition',
     key: 'Section 149 requires at least three directors in a public company, two in a private company and one in an OPC, a maximum of fifteen (more by special resolution), at least one director resident in India for 182 days in the financial year, a woman director in listed companies and public companies with paid-up capital of ₹100 crore or turnover of ₹300 crore, and one-third independent directors in listed companies.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '149(1)', name: 'Company to have Board of Directors', text: 'Every company shall have a Board of Directors consisting of individuals as directors and shall have— (a) a minimum number of three directors in the case of a public company, two directors in the case of a private company, and one director in the case of a One Person Company; and (b) a maximum of fifteen directors: Provided that a company may appoint more than fifteen directors after passing a special resolution: Provided further that such class or classes of companies as may be prescribed, shall have at least one woman director.' },
@@ -757,7 +757,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t03', title: 'Board composition under the LODR Regulations',
+    id: 'esg-03-t03', title: 'Regulation 17 of SEBI (LODR) Regulations, 2015',
     key: 'Regulation 17(1) requires a listed entity’s board to have at least one woman director and at least half non-executive directors; one-third independent directors if the chair is a non-executive who is not a promoter or related to one, otherwise half; and, for the top 2,000 listed entities by market capitalisation, at least six directors, with an independent woman director in the top 1,000.',
     body: [
       { type: 'regulation', act: 'SEBI (LODR) Regulations, 2015', sec: 'Regulation 17(1)', name: 'Composition of board of directors', text: '(a) board of directors shall have an optimum combination of executive and non-executive directors with at least one woman director and not less than fifty per cent. of the board of directors shall comprise of non-executive directors; (b) where the chairperson of the board of directors is a non-executive director, at least one-third of the board of directors shall comprise of independent directors and where the listed entity does not have a regular non-executive chairperson, at least half of the board of directors shall comprise of independent directors: Provided that where the regular non-executive chairperson is a promoter of the listed entity or is related to any promoter or person occupying management positions at the level of board of director or at one level below the board of directors, at least half of the board of directors of the listed entity shall consist of independent directors.' },
@@ -773,7 +773,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t04', title: 'Who is an independent director: section 149(6)',
+    id: 'esg-03-t04', title: 'Independent Director – Definition',
     key: 'An independent director is a non-executive, non-nominee director who, in the board’s opinion, has integrity and relevant expertise; is not a promoter or related to promoters or directors; has no pecuniary relationship beyond permitted limits; whose relatives’ holdings, debts and guarantees stay within prescribed limits; and who has not recently been KMP, an employee, auditor, or partner of a significant legal or consulting firm.',
     body: [
       { type: 'p', text: 'Section 2(47) refers to section 149(6), which defines an independent director as a director other than a managing director, a whole-time director or a nominee director who meets these tests:' },
@@ -816,7 +816,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t06', title: 'Tenure of independent directors',
+    id: 'esg-03-t06', title: 'Tenure of Independent Director – Critical to Board’s Independence',
     key: 'An independent director holds office for up to five consecutive years, may be reappointed for one more term by special resolution, and after two terms must wait three years (with no association with the company) before reappointment; tenure before 1 April 2014 does not count, but proxy advisers count it and treat over ten years as non-independent, and foreign codes cap independence at nine years.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '149(10)–(11)', name: 'Term of independent director', text: '(10) Subject to the provisions of section 152, an independent director shall hold office for a term up to five consecutive years on the Board of a company, but shall be eligible for reappointment on passing of a special resolution by the company and disclosure of such appointment in the Board’s report. (11) Notwithstanding anything contained in sub-section (10), no independent director shall hold office for more than two consecutive terms, but such independent director shall be eligible for appointment after the expiration of three years of ceasing to become an independent director: Provided that an independent director shall not, during the said period of three years, be appointed in or be associated with the company in any other capacity, either directly or indirectly.' },
@@ -832,7 +832,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t07', title: 'Appointment, reappointment and removal of independent directors',
+    id: 'esg-03-t07', title: 'Independent director, appointment, reappointment and removal as per companies act, 2013',
     key: 'Independent directors are chosen by a process independent of management (optionally from the IICA data bank), approved by shareholders with an explanatory statement justifying the choice, formalised by a letter of appointment, and in listed entities appointed, reappointed and removed by special resolution (with an alternative public-shareholder test); vacancies are filled within three months, and an independent director who resigns cannot become a whole-time director for one year.',
     body: [
       { type: 'list', items: [
@@ -855,7 +855,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t08', title: 'Data bank, declarations, insurance and liability of independent directors',
+    id: 'esg-03-t08', title: 'Compliances/declaration by Independent Director',
     key: 'Every independent director must register in the IICA data bank and, unless exempt by experience, pass an online proficiency test (50% marks) within two years; must declare independence at the first board meeting each year and on any change, which the board must assess; top 1,000 listed and high value debt listed entities must buy D&O insurance for them; and an independent or non-executive director is liable only for acts within his knowledge through board processes, with consent or connivance, or without diligence.',
     body: [
       { type: 'list', items: [
@@ -873,7 +873,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t09', title: 'Code for Independent Directors (Schedule IV)',
+    id: 'esg-03-t09', title: 'Schedule IV of the Companies Act, 2013- Code for Independent Directors',
     key: 'Schedule IV sets nine guidelines of professional conduct (integrity, objectivity, bona fide action, time, no extraneous considerations, no abuse, keeping independence, telling the board if lost, promoting good governance), eight roles (independent judgement on strategy and risk, evaluation, scrutiny of management, integrity of financial information, protecting minorities, balancing interests, pay and appointments, arbitration) and thirteen duties.',
     body: [
       { type: 'h', text: 'I. Professional conduct' },
@@ -903,7 +903,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t10', title: 'The lead independent director',
+    id: 'esg-03-t10', title: 'Lead independent director',
     key: 'Indian law does not require it, but international good practice designates a lead or senior independent director to act as liaison between independent directors and the chair, chair executive sessions, help set agendas and information flows, lead the chair’s appraisal, and be a contact for shareholders, especially where the chair is not independent.',
     body: [
       { type: 'p', text: 'The lead independent director is an intermediary between the chair, the board and its stakeholders. He watches whether the chair is performing to the board’s satisfaction, keeps the chair–CEO relationship working without letting it become too close or powerful, coordinates the non-employee directors and advises the chair on matters such as the meeting schedule and the retention of advisers.' },
@@ -926,7 +926,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t11', title: 'Chairman and CEO: separating the roles',
+    id: 'esg-03-t11', title: 'Separation of Role of Chairman and Chief Executive Officer',
     key: 'The chair leads the board and sets its agenda while the CEO runs the business; section 203 bars one individual from being both chairperson and MD or CEO unless the articles provide otherwise or the company has a single business, SEBI’s mandatory separation for the top 500 became voluntary in 2022, and international codes generally require separation or a lead independent director.',
     body: [
       { type: 'p', text: 'Good boards are created by good chairmen. The chair sets the tone of board discussions and expectations on culture and values, sets the agenda with the executive directors and company secretary, ensures directors receive accurate, timely and clear information, and ensures communication with shareholders. The Companies Act does not recognise a standing chairman as an office: in law a chairman is elected to take the chair at a meeting, and all directors have broadly equal responsibilities. The CEO (s.2(18): an officer designated as such) develops and implements strategy, makes major decisions, manages operations and resources and is the link between the board and operations, accountable to the board.' },
@@ -946,7 +946,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t12', title: 'Board evaluation: the legal framework',
+    id: 'esg-03-t12', title: 'Board Evaluation (Under the Companies Act, 2013)',
     key: 'The NRC specifies how the board, its committees and individual directors are evaluated (s.178(2)); independent directors review non-independent directors, the board and the chair at their separate meeting; the whole board (excluding the director concerned) evaluates independent directors and decides on their reappointment; listed and ₹25 crore public companies state the manner of evaluation in the board’s report.',
     body: [
       { type: 'h', text: 'Companies Act, 2013' },
@@ -969,7 +969,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t13', title: 'Carrying out a board evaluation',
+    id: 'esg-03-t13', title: 'Board Evaluation Framework and Parameters',
     key: 'A board evaluation covers the board as a whole (structure, dynamics, strategy, controls, monitoring, chair), each committee against its terms of reference, executive, independent and non-executive directors on role-specific parameters, and the chair; it should be forward-looking, facilitated externally from time to time, and followed by feedback and action, as Indian and foreign codes and leading Indian companies show.',
     body: [
       { type: 'p', text: 'Evaluation helps boards spot and correct governance problems, assess the balance of skills, identify gaps, build teamwork and improve coordination with management. It improves performance at the organisational, board and individual level. Annual assessment is a powerful tool to turn good boards into great boards.' },
@@ -1018,7 +1018,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t15', title: 'Directors’ liabilities: DIN, number of directorships and vacation of office',
+    id: 'esg-03-t15', title: 'Liabilities of Director',
     key: 'A director must intimate his DIN to his companies within a month (s.156), may hold at most twenty directorships including ten public companies (s.165, penalty ₹2,000 a day up to ₹2 lakh), and his office falls vacant on disqualification, absence from all board meetings for twelve months, breach of section 184, court disqualification, conviction with six months’ imprisonment, removal, or loss of the office by virtue of which he was appointed (s.167).',
     body: [
       { type: 'p', text: 'Directors’ duties are codified in section 166 (Chapter 2). The Act also sets several personal obligations and limits.' },
@@ -1040,7 +1040,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t16', title: 'Resignation and removal of directors',
+    id: 'esg-03-t16', title: 'Resignation of director',
     key: 'A director resigns by written notice effective on receipt or a later date he specifies, remaining liable for offences during his tenure, and the company informs the Registrar (s.168); a company may remove a director by ordinary resolution on special notice after giving him a reasonable hearing and circulating his representation, but a second-term independent director needs a special resolution, and Tribunal-appointed and proportional-representation directors cannot be removed this way (s.169).',
     body: [
       { type: 'h', text: 'Resignation (section 168)' },
@@ -1064,7 +1064,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t17', title: 'Company secretary, director training and succession planning',
+    id: 'esg-03-t17', title: 'Board Effectiveness and the Role of Company Secretary',
     key: 'The company secretary is a whole-time KMP in listed and ₹10 crore companies, the compliance officer of listed entities and the board’s adviser on governance, induction and information; boards must encourage continuing director training; and succession planning for the board, the CEO and KMP is a key board function, usually run through the NRC with a skills matrix.',
     body: [
       { type: 'h', text: 'The company secretary' },
@@ -1082,7 +1082,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t18', title: 'Conflicts of interest and related party transactions under the Companies Act',
+    id: 'esg-03-t18', title: 'Conflict of interest',
     key: 'Related parties under section 2(76) include directors, KMP and their relatives, firms and companies connected with them, and group companies; section 188 requires board consent for seven types of contract with them, and shareholders’ approval (with related members not voting) above Rule 15 thresholds, unless the transaction is in the ordinary course and at arm’s length; breach makes the contract voidable and carries a penalty of ₹25 lakh (listed) or ₹5 lakh.',
     body: [
       { type: 'p', text: 'The board should assign enough non-executive directors capable of independent judgement to tasks with potential conflicts; senior management must disclose material transactions in which they have a personal interest; and materially significant related party transactions must be adequately disclosed.' },
@@ -1105,7 +1105,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t19', title: 'Related party transactions under regulation 23 of the LODR',
+    id: 'esg-03-t19', title: 'Related Party Transactions – Regulation 23 of the SEBI (LODR) Regulations, 2015',
     key: 'A listed entity needs a board-approved RPT policy reviewed every three years; all RPTs and material modifications need prior approval of the independent directors on the audit committee (omnibus approval possible for repetitive transactions); material RPTs (above ₹1,000 crore or 10% of consolidated turnover, or 5% for brand and royalty) need shareholders’ approval with no related party voting; and RPTs are disclosed half-yearly.',
     body: [
       { type: 'p', text: 'Regulation 2(1)(zc) defines a related party transaction as a transfer of resources, services or obligations between the listed entity or its subsidiary and a related party of either; and, from 1 April 2023, between them and any other person where the purpose and effect is to benefit a related party, whether or not a price is charged. Preferential issues under the ICDR Regulations, uniform corporate actions (dividend, split, rights, bonus, buy-back) and deposits accepted by banks and NBFCs on uniform terms are excluded.' },
@@ -1123,7 +1123,7 @@ LEARN.esg['esg-03'] = [
     ]
   },
   {
-    id: 'esg-03-t20', title: 'Directors and the prevention of insider trading',
+    id: 'esg-03-t20', title: 'Role of directors in prevention of insider trading',
     key: 'Sections 194 and 195 were dropped from the Companies Act, leaving insider trading to the SEBI (PIT) Regulations, 2015, under which the board must adopt a code of fair disclosure and a policy on legitimate purposes, maintain a structured digital database, approve a code of conduct for designated persons, ensure internal controls reviewed annually by the audit committee, and set up a leak-inquiry policy and whistle-blower channel.',
     body: [
       { type: 'p', text: 'An “insider” is a connected person or anyone in possession of or with access to unpublished price sensitive information (UPSI). UPSI is information, not generally available, that is likely to materially affect the price if published, ordinarily including financial results, dividends, changes in capital structure, mergers, demergers, acquisitions, delistings, disposals and expansion, and changes in KMP. An amendment notified on 11 March 2025 (in force from 10 June 2025) added eleven items to this illustrative list, aligning it with LODR regulation 30: changes in ratings (other than ESG ratings); proposed fund raising; agreements that may affect management or control; fraud or defaults by the company, its promoter, directors, KMP or subsidiary, or the arrest of KMP, a promoter or a director; resolution plans, restructuring or one-time settlements of bank loans; admission of winding-up or insolvency petitions; initiation of a forensic audit; actions or orders by regulatory, enforcement or judicial authorities; the outcome of litigation or disputes; guarantees, indemnities or surety for third parties outside the normal course of business; and the grant, withdrawal, surrender, cancellation or suspension of key licences or approvals. UPSI from outside sources must be entered in the structured digital database within two calendar days.' },
@@ -1171,7 +1171,7 @@ LEARN.esg['esg-03'].cases = {
 /* ───────────── Chapter 4 · Board Processes through Secretarial Standards ───────────── */
 LEARN.esg['esg-04'] = [
   {
-    id: 'esg-04-t01', title: 'Secretarial Standards and where SS-1 applies',
+    id: 'esg-04-t01', title: 'Applicability of SS-1',
     key: 'Section 118(10) makes every company observe the Secretarial Standards on board and general meetings issued by the ICSI and approved by the Central Government; SS-1 applies to board and committee meetings of all companies, including private and small companies, but not to a one-director OPC, a Section 8 company that is not in default of filings, or specified IFSC companies.',
     body: [
       { type: 'p', text: 'Secretarial Standards are a codified set of good governance practices that integrate, harmonise and standardise the diverse ways companies conduct meetings. They clarify the Act where it is silent or ambiguous, without overstepping or modifying it. Before the 2013 Act they were only recommendatory.' },
@@ -1194,7 +1194,7 @@ LEARN.esg['esg-04'] = [
     ]
   },
   {
-    id: 'esg-04-t02', title: 'Convening a board meeting',
+    id: 'esg-04-t02', title: 'Convening of a Meeting',
     key: 'Any director may summon a board meeting at any time, and the company secretary convenes one on a director’s requisition in consultation with the chairman; every meeting has a serial number, may be held at any time, place and day (but a meeting adjourned for want of quorum not on a national holiday), and the chairman may adjourn it unless a majority objects.',
     body: [
       { type: 'list', items: [
@@ -1212,7 +1212,7 @@ LEARN.esg['esg-04'] = [
     ]
   },
   {
-    id: 'esg-04-t03', title: 'Meetings through video conferencing',
+    id: 'esg-04-t03', title: 'Meeting through video conferencing',
     key: 'Directors may attend board meetings in person or through video conferencing or other audio-visual means that record and recognise their participation (s.173(2)); Rule 3 sets the procedure (security, roll call, quorum check, recording, draft minutes within fifteen days), telephone participation does not count, and since June 2021 no matters are barred from virtual meetings.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '173(2)', name: 'Participation through video conferencing', text: 'The participation of directors in a meeting of the Board may be either in person or through video conferencing or other audio visual means, as may be prescribed, which are capable of recording and recognising the participation of the directors and of recording and storing the proceedings of such meetings along with date and time: Provided that the Central Government may, by notification, specify such matters which shall not be dealt with in a meeting through video conferencing or other audio visual means.' },
@@ -1301,7 +1301,7 @@ LEARN.esg['esg-04'] = [
     ]
   },
   {
-    id: 'esg-04-t06', title: 'Frequency of meetings',
+    id: 'esg-04-t06', title: 'Frequency of Meetings [Para 2]',
     key: 'A company holds its first board meeting within thirty days of incorporation and then at least four meetings each year with no more than 120 days between two (an OPC, small or dormant company one in each half-year at least ninety days apart); committees meet as their laws require (the audit committee four times a year within 120-day gaps, the NRC at least once), and independent directors at least once a year.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '173(1) and (5)', name: 'Meetings of Board', text: '(1) Every company shall hold the first meeting of the Board of Directors within thirty days of the date of its incorporation and thereafter hold a minimum number of four meetings of its Board of Directors every year in such a manner that not more than one hundred and twenty days shall intervene between two consecutive meetings of the Board. … (5) A One Person Company, small company and dormant company shall be deemed to have complied with the provisions of this section if at least one meeting of the Board of Directors has been conducted in each half of a calendar year and the gap between the two meetings is not less than ninety days: Provided that nothing contained in this sub-section and in section 174 shall apply to One Person Company in which there is only one director on its Board of Directors.' },
@@ -1315,7 +1315,7 @@ LEARN.esg['esg-04'] = [
     ]
   },
   {
-    id: 'esg-04-t07', title: 'Quorum',
+    id: 'esg-04-t07', title: 'Quorum [Para 3]',
     key: 'The quorum for a board meeting is one-third of the total strength (vacancies excluded, fractions rounded up) or two directors, whichever is higher, counting directors present by video conference; it must be present throughout; interested directors are not counted for their item (except in private companies), and the top 2,000 listed entities need one-third or three directors including an independent director.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '174(1)–(3)', name: 'Quorum for meetings of Board', text: '(1) The quorum for a meeting of the Board of Directors of a company shall be one third of its total strength or two directors, whichever is higher, and the participation of the directors by video conferencing or by other audio visual means shall also be counted for the purposes of quorum under this sub-section. (2) The continuing directors may act notwithstanding any vacancy in the Board; but, if and so long as their number is reduced below the quorum fixed by this Act for a meeting of the Board, the continuing directors or director may act for the purpose of increasing the number of directors to that fixed for the quorum, or of summoning a general meeting of the company and for no other purpose. (3) Where at any time the number of interested directors exceeds or is equal to two-thirds of the total strength of the Board of Directors, the number of directors who are not interested directors and present at the meeting, being not less than two, shall be the quorum during such time.' },
@@ -1331,7 +1331,7 @@ LEARN.esg['esg-04'] = [
     ]
   },
   {
-    id: 'esg-04-t08', title: 'Attendance register, leave of absence and the chairman',
+    id: 'esg-04-t08', title: 'Attendance at Meetings [Para 4]',
     key: 'Every company keeps an attendance register for board and committee meetings with prescribed particulars, signed by those present (virtual attendees’ entries authenticated by the CS), open to directors and preserved for eight financial years; leave of absence is granted only on a request communicated in advance; and the company’s chairman chairs board meetings, handing over the chair for items in which he is interested.',
     body: [
       { type: 'h', text: 'Attendance register (para 4.1)' },
@@ -1352,7 +1352,7 @@ LEARN.esg['esg-04'] = [
     ]
   },
   {
-    id: 'esg-04-t09', title: 'Resolutions by circulation',
+    id: 'esg-04-t09', title: 'Passing of Resolution by Circulation [Para 6]',
     key: 'A resolution may be passed by circulation if the chairman (or MD, or a non-interested director) so decides and the draft with papers is sent to all directors on the same day; it passes on approval by a majority of directors entitled to vote, unless one-third of all directors require a meeting, and is noted with any dissent at the next board meeting; matters reserved for meetings cannot be passed this way.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '175', name: 'Passing of resolution by circulation', text: '(1) No resolution shall be deemed to have been duly passed by the Board or by a committee thereof by circulation, unless the resolution has been circulated in draft, together with the necessary papers, if any, to all the directors, or members of the committee, as the case may be, at their addresses registered with the company in India by hand delivery or by post or by courier, or through such electronic means as may be prescribed and has been approved by a majority of the directors or members, who are entitled to vote on the resolution: Provided that, where not less than one-third of the total number of directors of the company for the time being require that any resolution under circulation must be decided at a meeting, the chairperson shall put the resolution to be decided at a meeting of the Board. (2) A resolution under sub-section (1) shall be noted at a subsequent meeting of the Board or the committee thereof, as the case may be, and made part of the minutes of such meeting.' },
@@ -1369,7 +1369,7 @@ LEARN.esg['esg-04'] = [
     ]
   },
   {
-    id: 'esg-04-t10', title: 'Minutes: maintenance and contents',
+    id: 'esg-04-t10', title: 'Minutes [Para 7]',
     key: 'Minutes are kept in a separate book for the board and each committee, physically or electronically with a timestamp, on consecutively numbered pages without pasting or tampering; they record the serial number, venue and time, those present and how, quorum, leave, earlier minutes noted, circular resolutions, interested directors’ abstention, dissent, independent directors’ insisted views, ratifications, and for each item the background, deliberations and, for major decisions, the rationale.',
     body: [
       { type: 'h', text: 'Maintenance (para 7.1)' },
@@ -1415,7 +1415,7 @@ LEARN.esg['esg-04'] = [
     ]
   },
   {
-    id: 'esg-04-t12', title: 'Preservation, disclosure and good meeting practice',
+    id: 'esg-04-t12', title: 'Preservation of Minutes and other Records [Para 8]',
     key: 'Minutes are preserved permanently (a merged transferor’s minutes by the transferee), notices and papers for eight financial years or as long as current, in the custody of the company secretary; the board’s report states compliance with applicable Secretarial Standards; and good practice includes an annual meeting calendar, adequate preparation time, and the items SS-1 reserves for meetings and for the first board meeting.',
     body: [
       { type: 'list', items: [
@@ -1446,7 +1446,7 @@ LEARN.esg['esg-04'].cases = {
 /* ───────────── Chapter 5 · Board Committees ───────────── */
 LEARN.esg['esg-05'] = [
   {
-    id: 'esg-05-t01', title: 'Why boards work through committees',
+    id: 'esg-05-t01', title: 'Need for committees',
     key: 'A board committee is a small working group of mainly board members that does focused, specialised groundwork and reports to the board; committees use directors’ time and expertise better, support non-executive challenge and insulate decisions from controlling shareholders and managers, but the board stays ultimately responsible for their acts.',
     body: [
       { type: 'p', text: 'Regulation 2(1)(g) of the LODR defines “committee” as a committee of the board or any other committee so constituted, and regulation 4(2)(f)(iii)(11) requires the board to define and disclose each committee’s mandate, composition and working procedures. Committees are formed where more focused, specialised or technical discussion is needed. They prepare the groundwork and report at the next board meeting.' },
@@ -1470,7 +1470,7 @@ LEARN.esg['esg-05'] = [
     ]
   },
   {
-    id: 'esg-05-t02', title: 'Managing committees: members, chair and procedure',
+    id: 'esg-05-t02', title: 'Committee management',
     key: 'Committees act under board-approved terms of reference, may be standing or ad hoc, recommend rather than replace board decisions and keep minutes that go to the board; members are chosen for relevant expertise and time, the chair (appointed by the board or elected by members) sets the tone and agenda, and Table F lets the board delegate powers, committees elect chairs and decide by majority with a casting vote.',
     body: [
       { type: 'h', text: 'Committee management' },
@@ -1492,7 +1492,7 @@ LEARN.esg['esg-05'] = [
     ]
   },
   {
-    id: 'esg-05-t03', title: 'Audit committee under the Companies Act',
+    id: 'esg-05-t03', title: 'Audit committee',
     key: 'Listed companies and public companies with ₹10 crore paid-up capital, ₹100 crore turnover or over ₹50 crore of loans, debentures and deposits must have an audit committee of at least three directors with a majority of independent directors, most of them (including the chair) financially literate; it recommends auditors, monitors their independence, examines financial statements, approves related party transactions, scrutinises inter-corporate loans, valuations, internal controls and end-use of funds, and may investigate with full access to records.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '177(2)', name: 'Composition of audit committee', text: 'The Audit Committee shall consist of a minimum of three directors with independent directors forming a majority: Provided that majority of members of Audit Committee including its Chairperson shall be persons with ability to read and understand, the financial statement.' },
@@ -1535,7 +1535,7 @@ LEARN.esg['esg-05'] = [
     ]
   },
   {
-    id: 'esg-05-t04', title: 'Audit committee under the LODR Regulations',
+    id: 'esg-05-t04', title: 'Constitution of Audit Committee – Regulation 18(1)',
     key: 'A listed entity’s audit committee has at least three directors, two-thirds independent (all independent if SR shares exist), all financially literate and one with financial expertise, an independent chair who attends the AGM, the company secretary as secretary, meets four times a year within 120 days with a quorum of two or one-third including two independent directors, and performs the 22 roles in Part C of Schedule II.',
     body: [
       { type: 'regulation', act: 'SEBI (LODR) Regulations, 2015', sec: 'Regulation 18(1)', name: 'Constitution of audit committee', text: 'Every listed entity shall constitute a qualified and independent audit committee in accordance with the terms of reference, subject to the following: (a) The audit committee shall have minimum three directors as members. (b) At least two-thirds of the members of audit committee shall be independent directors and in case of a listed entity having outstanding SR equity shares, the audit committee shall only comprise of independent directors. (c) All members of audit committee shall be financially literate and at least one member shall have accounting or related financial management expertise. (d) The chairperson of the audit committee shall be an independent director and he shall be present at Annual general meeting to answer shareholder queries. (e) The Company Secretary shall act as the secretary to the audit committee.' },
@@ -1561,7 +1561,7 @@ LEARN.esg['esg-05'] = [
     ]
   },
   {
-    id: 'esg-05-t05', title: 'Nomination and remuneration committee under the Companies Act',
+    id: 'esg-05-t05', title: 'Nomination and remuneration committee',
     key: 'The same classes of companies that need an audit committee must have an NRC of three or more non-executive directors, at least half independent (the company’s chairperson may be a member but not chair it); it identifies directors and senior management, specifies how the board, committees and directors are evaluated, and frames criteria for qualifications and independence and a remuneration policy that is reasonable, linked to performance and balanced between fixed and incentive pay.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '178(1)–(4)', name: 'Nomination and Remuneration Committee', text: '(1) The Board of Directors of every listed public company and such other class or classes of companies, as may be prescribed shall constitute the Nomination and Remuneration Committee consisting of three or more non-executive directors out of which not less than one-half shall be independent directors: Provided that the chairperson of the company (whether executive or non-executive) may be appointed as a member of the Nomination and Remuneration Committee but shall not chair such Committee. (2) The Nomination and Remuneration Committee shall identify persons who are qualified to become directors and who may be appointed in senior management in accordance with the criteria laid down, recommend to the Board their appointment and removal and shall specify the manner for effective evaluation of performance of Board, its committees and individual directors to be carried out either by the Board, by the Nomination and Remuneration Committee or by an independent external agency and review its implementation and compliance. (3) The Nomination and Remuneration Committee shall formulate the criteria for determining qualifications, positive attributes and independence of a director and recommend to the Board a policy, relating to the remuneration for the directors, key managerial personnel and other employees.' },
@@ -1576,7 +1576,7 @@ LEARN.esg['esg-05'] = [
     ]
   },
   {
-    id: 'esg-05-t06', title: 'Nomination and remuneration committee under the LODR',
+    id: 'esg-05-t06', title: 'Constitution of Nomination and Remuneration Committee – Regulation 19(1)',
     key: 'A listed entity’s NRC has at least three non-executive directors, two-thirds independent, an independent chair (the company chairperson may be a member but not chair), a quorum of two or one-third with one independent director, meets at least once a year, and frames director criteria and pay policy, prepares role descriptions for each independent director appointment, evaluation criteria, a board diversity policy, and recommends appointments, term extensions and senior management pay.',
     body: [
       { type: 'regulation', act: 'SEBI (LODR) Regulations, 2015', sec: 'Regulation 19(1)–(3A)', name: 'Nomination and remuneration committee', text: '(1) The board of directors shall constitute the nomination and remuneration committee as follows: (a) the committee shall comprise of at least three directors; (b) all directors of the committee shall be non-executive directors; and (c) at least two-thirds of the directors shall be independent directors. (2) The Chairperson of the nomination and remuneration committee shall be an independent director: Provided that the chairperson of the listed entity, whether executive or non-executive, may be appointed as a member of the Nomination and Remuneration Committee and shall not chair such Committee. (2A) The quorum for a meeting of the nomination and remuneration committee shall be either two members or one third of the members of the committee, whichever is greater, including at least one independent director in attendance. (3) The Chairperson of the nomination and remuneration committee may be present at the annual general meeting, to answer the shareholders’ queries; however, it shall be up to the chairperson to decide who shall answer the queries. (3A) The nomination and remuneration committee shall meet at least once in a year.' },
@@ -1620,7 +1620,7 @@ LEARN.esg['esg-05'] = [
     ]
   },
   {
-    id: 'esg-05-t08', title: 'Corporate social responsibility committee',
+    id: 'esg-05-t08', title: 'Corporate social responsibility committee (CSR Committee)',
     key: 'A company with net worth of ₹500 crore, turnover of ₹1,000 crore or net profit of ₹5 crore in the preceding financial year must constitute a CSR committee of three or more directors including an independent director (two directors where independent directors are not required), which formulates the CSR policy and annual action plan, recommends spending and monitors the policy; if the CSR obligation is ₹50 lakh or less, the board performs these functions.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '135(1)–(3)', name: 'Corporate Social Responsibility Committee', text: '(1) Every company having net worth of rupees five hundred crore or more, or turnover of rupees one thousand crore or more or a net profit of rupees five crore or more during the immediately preceding financial year shall constitute a Corporate Social Responsibility Committee of the Board consisting of three or more directors, out of which at least one director shall be an independent director: Provided that where a company is not required to appoint an independent director under sub-section (4) of section 149, it shall have in its Corporate Social Responsibility Committee two or more directors. (2) The Board’s report under sub-section (3) of section 134 shall disclose the composition of the Corporate Social Responsibility Committee. (3) The Corporate Social Responsibility Committee shall,— (a) formulate and recommend to the Board, a Corporate Social Responsibility Policy which shall indicate the activities to be undertaken by the company in areas or subject, specified in Schedule VII; (b) recommend the amount of expenditure to be incurred on the activities referred to in clause (a); and (c) monitor the Corporate Social Responsibility Policy of the company from time to time.' },
@@ -1714,7 +1714,7 @@ LEARN.esg['esg-07'] = [
     ]
   },
   {
-    id: 'esg-07-t02', title: 'Governance challenges peculiar to family businesses',
+    id: 'esg-07-t02', title: 'Some Unique challenges/ Governance issues of family businesses',
     key: 'Family firms face their own governance problems: reconciling diverse family opinions and disputes, investor distrust of a controlling family, contested and unplanned succession, outside talent who see no future, weak policies on entry and retirement of family members, generational differences in mindset, and the shock of competition after protection ends.',
     body: [
       { type: 'p', text: 'The challenges that set family businesses apart are well documented:' },
@@ -1748,7 +1748,7 @@ LEARN.esg['esg-07'] = [
     ]
   },
   {
-    id: 'esg-07-t04', title: 'What the surveys show (1): KPMG 2022 and the EY–St. Gallen Index',
+    id: 'esg-07-t04', title: 'Learnings from studies and surveys',
     key: 'KPMG’s 2022 Family Business Benchmark of 253,552 German family firms found them more cash-rich, better capitalised and more profitable than non-family firms, with concentrated ownership and family management; the 2021 EY–University of St. Gallen Index shows the 500 largest family firms earning US$7.28 trillion and employing 24.1 million people.',
     body: [
       { type: 'h', text: 'KPMG, 2022 Family Business Benchmark' },
@@ -1772,7 +1772,7 @@ LEARN.esg['esg-07'] = [
     ]
   },
   {
-    id: 'esg-07-t05', title: 'What the surveys show (2): PwC, SPJIMR and Deloitte on trust, succession and structure',
+    id: 'esg-07-t05', title: 'PwC’s Family Business Survey 2023',
     key: 'PwC’s 2023 survey finds family firms losing their trust premium because most do not communicate purpose, ESG strategy or DEI commitments; the SPJIMR India report finds succession, written roles, conflict resolution, retirement age and a family constitution lacking; Deloitte’s 2022 India survey stresses family constitutions, succession plans, non-family leaders, next-generation programmes and independent directors.',
     body: [
       { type: 'h', text: 'PwC Family Business Survey 2023' },
@@ -1818,7 +1818,7 @@ LEARN.esg['esg-07'] = [
     ]
   },
   {
-    id: 'esg-07-t07', title: 'Longevity lessons from Germany and Japan, and the Japanese “ie”',
+    id: 'esg-07-t07', title: 'Family businesses in Germany and Japan which are known for its longevity',
     key: 'Germany’s oldest family firms date to the 1500s and Japan has firms passed down for over a thousand years; Japan’s “ie” treats the family as a continuing corporate unit whose head chooses the most capable successor, adopting an outsider if needed, so the business survives.',
     body: [
       { type: 'h', text: 'Germany' },
@@ -1832,7 +1832,7 @@ LEARN.esg['esg-07'] = [
     ]
   },
   {
-    id: 'esg-07-t08', title: 'Comparing promoter-driven and professionally managed companies: the six-company study',
+    id: 'esg-07-t08', title: 'Governance of promoter driven vs professionally managed companies',
     key: 'The module compares three family businesses (Bharti Airtel, Bajaj Auto, Tata Motors) with three professionally managed ones (ITC, HDFC Bank, L&T) on chairman independence, separation of chair and CEO, promoter holding, succession, business continuity, sustainability and conflict management, using 2021–22 annual-report data.',
     body: [
       { type: 'p', text: 'To see how governance differs in practice, the module studies six companies across telecom, automobiles, FMCG, hotels, paperboards, agri-business, banking and construction, on seven parameters: chairman’s independence, separation of ownership and management, promoter holding, succession planning, business continuity plans, sustainability approach and conflict management.' },
@@ -1856,7 +1856,7 @@ LEARN.esg['esg-07'] = [
     ]
   },
   {
-    id: 'esg-07-t09', title: 'Promoter holding and financial performance: reading the regression study',
+    id: 'esg-07-t09', title: 'Analysis and Findings',
     key: 'The module regresses each company’s promoter holding (2018–22) against PBDIT, PBIT and net profit margins and finds a strong link for Bharti Airtel’s operating margins but not its net margin, weak links for Bajaj Auto and Tata Motors, and strong links for HDFC Bank; with five data points per company these are illustrations, not proof of cause.',
     body: [
       { type: 'p', text: 'The module, marking the analysis “for information only”, tests whether promoter holding explains three financial measures (PBDIT margin, PBIT margin and net profit margin; for HDFC Bank, net interest margin, operating profit margin and net profit margin) over 2018–2022, using correlation (multiple R) and the coefficient of determination (R²).' },
@@ -1889,7 +1889,7 @@ LEARN.esg['esg-07'] = [
     ]
   },
   {
-    id: 'esg-07-t11', title: 'Marico: a promoter professionalising the board',
+    id: 'esg-07-t11', title: 'Marico Limited - A case study in professionalizing of the board',
     key: 'Harsh Mariwala built Marico from a family trading business, then in 2014 handed the managing director’s role to professional Saugata Gupta and became non-executive chairman, with his children outside the management and board, showing a promoter aligning the family’s interests with other shareholders’.',
     body: [
       { type: 'casestudy', text: 'Harsh Mariwala turned a family commodities-trading business into Marico, a leading FMCG and skin-care company founded in 1990. In 2014 he gave the MD’s role to professional Saugata Gupta, made his own role non-executive and stayed as chairman. His children are not in the management or on the board.', ref: 'cs-01' },
@@ -1906,7 +1906,7 @@ LEARN.esg['esg-07'] = [
     ]
   },
   {
-    id: 'esg-07-t12', title: 'Godrej: defined roles for the next generation, and the 2024 family realignment',
+    id: 'esg-07-t12', title: 'Godrej Group - Clear responsibilities for next generation promoters',
     key: 'The Godrej group combined family members in clearly defined roles with professional managing directors and required family entrants to be well qualified; in 2024 the family formally split the group into two branches, showing how a family settlement is used to avoid a long dispute.',
     body: [
       { type: 'casestudy', text: 'The Godrej group gave each next-generation member a defined role based on individual strengths (Tanya Dubash in brand, Nisaba Godrej at Godrej Consumer Products, Pirojsha Godrej at Godrej Properties) and paired them with professional MDs, after a facilitator had overseen succession planning.', ref: 'cs-02' },
@@ -1924,7 +1924,7 @@ LEARN.esg['esg-07'] = [
     ]
   },
   {
-    id: 'esg-07-t13', title: 'The way forward for family businesses',
+    id: 'esg-07-t13', title: 'Way forward',
     key: 'Family businesses are a large share of India’s economy and are resilient because of their values and patient capital, but to compete globally they must adopt professional governance: independent boards, written succession and family constitutions, transparent ESG reporting, and a clear line between family and management.',
     body: [
       { type: 'p', text: 'Family businesses have real strengths. The module cites estimates that they account for about 79% of India’s GDP and that India, with 111 listed family companies worth about US$839 billion, has the third-largest number of family businesses in the world. They are built on trust, integrity and kinship that extend to employees: one survey found 78% of family businesses went out of their way to retain staff in adversity. Because they rely less on outside capital they are often resilient in volatile conditions.' },
@@ -1950,7 +1950,7 @@ LEARN.esg['esg-07'].cases = {
 /* ───────────── Chapter 8 · Board Disclosures and Website Disclosures ───────────── */
 LEARN.esg['esg-08'] = [
   {
-    id: 'esg-08-t01', title: 'Why disclosure matters and where the obligations come from',
+    id: 'esg-08-t01', title: 'Introduction',
     key: 'Transparency lets shareholders exercise ownership rights on an informed basis, attracts capital and sustains market confidence; companies disclose under the Companies Act and its Rules, the SEBI (LODR) Regulations, SS-4 (recommendatory), the POSH Act and sector laws, in print and on their websites.',
     body: [
       { type: 'p', text: 'Market-based monitoring of companies depends on transparency. Shareholders can only exercise their ownership rights, such as voting on directors, approving transactions or selling, if they know what the company is doing. Good disclosure therefore helps a company attract capital and keeps confidence in the capital markets. It also improves public understanding of a company’s structure, activities, policies and performance, including its environmental and ethical standards and its relationship with the communities in which it operates.' },
@@ -1969,7 +1969,7 @@ LEARN.esg['esg-08'] = [
     ]
   },
   {
-    id: 'esg-08-t02', title: 'The annual report and regulation 34 of LODR',
+    id: 'esg-08-t02', title: 'Annual report',
     key: 'A listed entity sends its annual report to the exchanges and puts it on its website no later than the day it begins dispatch to shareholders; it contains audited standalone and consolidated statements, an indirect-method cash flow statement, the directors’ report, MD&A, and, for the top 1,000 by market capitalisation, the Business Responsibility and Sustainability Report.',
     body: [
       { type: 'p', text: 'The annual report is the comprehensive account of a company’s activities over the year, issued to shareholders and other stakeholders to evaluate operating and financial performance. It usually opens with a message from the chairman or the board on the year’s performance and prospects, followed by an account of corporate activities, financial highlights, the management discussion and analysis, the corporate governance report, and the financial statements with their notes (statement of financial position, income statement and cash flow statement, with comparatives for the previous year).' },
@@ -2082,7 +2082,7 @@ LEARN.esg['esg-08'] = [
     ]
   },
   {
-    id: 'esg-08-t06', title: 'Statement of deviation or variation in use of issue proceeds (regulation 32)',
+    id: 'esg-08-t06', title: 'Statement of deviation(s) or variation(s)',
     key: 'A listed entity reports quarterly to the exchanges any deviation from the stated objects of a public, rights, preferential or QIP issue and any category-wise variation between projected and actual use, after review by the audit committee, explains it in the directors’ report, and files monitoring agency reports within 45 days of quarter-end.',
     body: [
       { type: 'p', text: 'Investors subscribe to an issue on the strength of the objects stated in the offer document or the explanatory statement. Regulation 32 makes the company account for whether the money is used as promised.' },
@@ -2098,7 +2098,7 @@ LEARN.esg['esg-08'] = [
     ]
   },
   {
-    id: 'esg-08-t07', title: 'The board’s report: purpose, preparation and SS-4',
+    id: 'esg-08-t07', title: 'Board’s report',
     key: 'The board’s report is the board’s principal communication with shareholders, attached to the financial statements at every AGM; its contents come from section 134 and Rule 8 of the Companies (Accounts) Rules plus many other sections, and SS-4 (effective 1 October 2018, recommendatory) sets principles for preparing it.',
     body: [
       { type: 'p', text: 'The board’s report informs shareholders, and through them lenders, bankers, government, prospective investors and the public, about the company’s performance, its major policies, changes in management, plans for expansion, modernisation and diversification, and the developments that may affect its business. It reflects the level of corporate governance in the company. Every company must present its financial statements with the board’s report at each AGM.' },
@@ -2117,7 +2117,7 @@ LEARN.esg['esg-08'] = [
     ]
   },
   {
-    id: 'esg-08-t08', title: 'Section 134(3) (a)–(d): annual return, meetings, the Directors’ Responsibility Statement, frauds and ID declarations',
+    id: 'esg-08-t08', title: 'Disclosures under Section 134(3)',
     key: 'The board’s report gives the web address of the annual return, the number (and under SS-4 the dates) of board meetings, the Directors’ Responsibility Statement under section 134(5), frauds reported by auditors below the reporting threshold, and a statement that independent directors have given their declarations of independence.',
     body: [
       { type: 'list', items: [
@@ -2217,7 +2217,7 @@ LEARN.esg['esg-08'] = [
     ]
   },
   {
-    id: 'esg-08-t12', title: 'Share-capital and group disclosures: DVRs, sweat equity, ESOPs, section 67 and subsidiaries',
+    id: 'esg-08-t12', title: 'Disclosures pertaining to Issue of Equity Shares with differential rights',
     key: 'In the year of issue the board’s report discloses the terms of equity shares with differential rights and of sweat equity, every year it gives ESOP details, it reports employee-trust shares voted indirectly under section 67, and the financial statements carry Form AOC-1 on subsidiaries, associates and joint ventures.',
     body: [
       { type: 'h', text: 'Equity shares with differential rights (section 43, Rule 4(4))' },
@@ -2234,7 +2234,7 @@ LEARN.esg['esg-08'] = [
     ]
   },
   {
-    id: 'esg-08-t13', title: 'Website disclosures under LODR (regulations 46 and 62)',
+    id: 'esg-08-t13', title: 'Website disclosure',
     key: 'A listed entity must keep a functional website with a separate investor section carrying, among others, its business, ID terms, committees, codes, vigil mechanism, policies, familiarisation details, grievance contacts, financial results and annual report, shareholding, analyst-meet schedules, call recordings and transcripts, credit ratings, subsidiary accounts and the annual return, updated within two working days of any change.',
     body: [
       { type: 'p', text: 'The Companies Act does not require a company to have a website, but LODR requires every listed entity to maintain a functional one. Regulation 46(2) lists what it must carry in a separate section:' },
@@ -2258,7 +2258,7 @@ LEARN.esg['esg-08'] = [
     ]
   },
   {
-    id: 'esg-08-t14', title: 'Website disclosures under the Companies Act and Rules',
+    id: 'esg-08-t14', title: 'Disclosures under Companies Act, 2013 & Rules made thereunder',
     key: 'Where a company has a website, the Companies Act and Rules require it to post, among others, unpaid dividend statements, the CSR policy, listed-company and subsidiary accounts, the vigil mechanism, the remuneration policy, ID appointment terms, notices of general meetings, e-voting and postal ballot notices and results, director candidatures and resignations, deposit circulars, scheme meeting notices and changes of prospectus objects.',
     body: [
       { type: 'p', text: 'Most Companies Act website obligations apply “if any”, that is, to companies that have a website; listed companies must have one. The main items:' },
@@ -2289,7 +2289,7 @@ LEARN.esg['esg-08'].cases = {
 /* ───────────── Chapter 9 · Data Governance ───────────── */
 LEARN.esg['esg-09'] = [
   {
-    id: 'esg-09-t01', title: 'What data governance is and how it developed',
+    id: 'esg-09-t01', title: 'Introduction',
     key: 'Data governance is the set of people, processes and technology that keeps an organisation’s data secure, private, accurate, available and usable across its life cycle, based on internal standards and policies; it grew from an IT cataloguing task into a business discipline (“Data Governance 2.0”), accelerated by the major data breaches of 2018.',
     body: [
       { type: 'p', text: 'Data governance is everything an organisation does to ensure its data is secure, private, accurate, available and usable. It covers the actions people must take, the processes they must follow and the technology that supports them throughout the data life cycle. Put more formally, it is the process of managing the availability, usability, integrity and security of data in enterprise systems, based on internal data standards and policies that also control how data is used. Effective governance keeps data consistent and trustworthy and prevents its misuse, which matters more as privacy laws multiply and businesses rely on analytics for decisions.' },
@@ -2312,7 +2312,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t02', title: 'Principles of data governance',
+    id: 'esg-09-t02', title: 'Data governance principles',
     key: 'Seven principles are generally accepted: integrity of data and of the people handling it, transparency in how data is used, defined accountability and ownership, auditability of every data decision, standardisation of formats and rules, controlled change management, and stewardship by designated data stewards.',
     body: [
       { type: 'list', items: [
@@ -2330,7 +2330,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t03', title: 'Why data governance matters: the business value',
+    id: 'esg-09-t03', title: 'Importance of data governance',
     key: 'Good data governance yields faster and better analysis, clear routes to business goals, consistent regulatory compliance, less duplication, standardised systems and policies, and higher data quality, which in turn builds customer trust and supports confident, data-driven decisions.',
     body: [
       { type: 'p', text: 'In the information era, huge volumes of data drive critical processes and decisions every day. Governance sets the rules for managing data, measures its quality and defines how it is interpreted. It is the foundation for sound business planning and accounting and for limiting operational risk. Its main benefits:' },
@@ -2351,7 +2351,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t04', title: 'Data governance challenges (1): business value, IT ownership, resources and silos',
+    id: 'esg-09-t04', title: 'Data governance challenges',
     key: 'Governance programmes stall when managers value speed over well-understood data, when the business assumes IT owns the data, when data owner and steward roles go unfilled or part-time, and when data sits in legacy and new-technology silos; the remedies include a chief data officer, business ownership of data, phased dedicated stewards and metadata management.',
     body: [
       { type: 'h', text: '1. Seeing the business value' },
@@ -2365,7 +2365,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t05', title: 'Data governance challenges (2): quality, context and control',
+    id: 'esg-09-t05', title: 'Poor data quality and lack of trust in data',
     key: 'Poor data quality destroys trust and use; poor context (unclear meaning) creates distrust even of good data; and too much of the wrong kind of control shuts out the people who could use data best; governance answers with quality metrics, feedback loops, clear definitions and well-understood, targeted controls.',
     body: [
       { type: 'h', text: '5. Poor data quality and lack of trust' },
@@ -2384,7 +2384,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t06', title: 'Data governance versus data management, and the key vocabulary',
+    id: 'esg-09-t06', title: 'Difference between data governance and data management',
     key: 'Data governance sets and enforces the business rules for data (who decides, what standards, which controls); data management is the operational work of capturing, storing, protecting, using and disposing of data under those rules; governance is a subset that steers management.',
     body: [
       { type: 'list', items: [
@@ -2409,7 +2409,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t07', title: 'Designing a data governance framework: drivers, benefits, pillars and approaches',
+    id: 'esg-09-t07', title: 'Implementing an effective data governance framework',
     key: 'A framework is shaped by the organisation’s business drivers and gives a common glossary, assured quality, discoverable data, a single version of the truth and secure, compliant access; its modern pillars are governance of all data assets, a practitioner-led bottom-up model (such as the data mesh) and governance embedded in daily workflows, balancing the control of top-down and the access of bottom-up methods.',
     body: [
       { type: 'p', text: 'The most common objective of data governance is to standardise data definitions across the organisation. Beyond that, the organisation’s business drivers determine which data needs control and how much. A healthcare provider, for instance, must keep patient data private and compliant while making it readily available to the patient’s doctors; those requirements become the basis of its framework. A well-planned framework covers strategic, tactical and operational roles and gives:' },
@@ -2436,7 +2436,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t08', title: 'Steps to build a data governance framework, and the maturity path',
+    id: 'esg-09-t08', title: 'Steps Involved in creating Data Governance Framework',
     key: 'Build the framework in five steps (revisit what governance should achieve, identify data domains, assign domain owners and map consumers, document definitions, flows and policies, and run regular security and risk assessments per domain), then progress through three maturity levels: data integration, data integrity and data intelligence.',
     body: [
       { type: 'h', text: 'Five steps' },
@@ -2461,7 +2461,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t09', title: 'Data governance in government: India’s journey and the Data Governance Quality Index',
+    id: 'esg-09-t09', title: 'Data governance at government level- the indian scenario',
     key: 'Government data in India grew from the 1881 Census through NSSO (1950) and CSO (1951) to scheme MIS, dashboards, open data (data.gov.in) and platforms such as DISHA, PRAYAS and the Output-Outcome Monitoring Framework; NITI Aayog’s DMEO developed the Data Governance Quality Index to assess ministries’ data preparedness.',
     body: [
       { type: 'h', text: 'Genesis' },
@@ -2482,7 +2482,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t10', title: 'Non-personal data and the National Data Governance Policy',
+    id: 'esg-09-t10', title: 'National Data Governance Policy',
     key: 'The Union Budget 2023–24 announced a National Data Governance Policy to give start-ups and academia access to anonymised data; its draft proposes an India Data Management Office under the Digital India Corporation, an India Datasets programme of non-personal government data, and guidelines encouraging private entities to share such data.',
     body: [
       { type: 'p', text: 'Personal data protection laws deal with information about identifiable individuals. A separate question is how non-personal and anonymised data, which can drive research and innovation, should be shared. The Union Budget 2023–24 announced a National Data Governance Policy to enable access to anonymised data for start-ups and academia.' },
@@ -2502,7 +2502,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t11', title: 'The legal framework: SPDI Rules, the DPDP Act 2023 and the GDPR',
+    id: 'esg-09-t11', title: 'Data governance – important regulatory dimensions',
     key: 'India’s privacy law moved from section 43A of the IT Act and the SPDI Rules, 2011 (privacy policy, sensitive personal data, reasonable security) to the Digital Personal Data Protection Act, 2023 and its Rules notified in November 2025 (consent, notice, fiduciary duties, rights, a Data Protection Board and penalties up to ₹250 crore); the EU’s GDPR applies to anyone processing EU residents’ data, with fines up to €20 million or 4% of global turnover.',
     body: [
       { type: 'caselaw', text: 'A nine-judge bench held that privacy is a fundamental right under Article 21, protected also by Articles 14 and 19, and called for a data protection regime, the constitutional foundation of the DPDP Act.', ref: 'cl-01' },
@@ -2525,7 +2525,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t12', title: 'Sector focus: banking and ESG data',
+    id: 'esg-09-t12', title: 'Banking Sector',
     key: 'In banking, data governance serves regulatory compliance (knowing what data is held and where, including in cloud migrations), cost reduction, market insight, a data-driven culture, risk management and customer service; banks must now also build governance for ESG data such as financed emissions and climate risk.',
     body: [
       { type: 'p', text: 'Banks need value from data for innovation and modernisation while complying with regulation and handling data ethically. Data governance provides value in several ways:' },
@@ -2549,7 +2549,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t13', title: 'Sector focus: automobiles and connected and automated vehicles',
+    id: 'esg-09-t13', title: 'Automobile Sector',
     key: 'Connected and automated vehicles generate locational, sensor, diagnostic, driving-behaviour and identity data, largely controlled by manufacturers as “gatekeepers”; the OECD’s case study discusses vehicle-level privacy principles, processing inside the vehicle, third-party access, data-sharing models and mandatory reporting to public authorities.',
     body: [
       { type: 'p', text: 'Big data is transforming the auto industry: one estimate valued the market for big data in automotive at US$4.5 billion in 2021, expected to reach US$15.8 billion by 2030. Analytics combines ERP, functional and supply-chain data, and the industry is moving to Industry 4.0 with IoT and machine-to-machine communication. The German Association of the Automotive Industry (VDA) classifies vehicle data into four categories:' },
@@ -2572,7 +2572,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t14', title: 'Sector focus: energy and hospitality',
+    id: 'esg-09-t14', title: 'Energy Sector',
     key: 'Energy companies collect vast smart-meter and sensor data but most lack a formal data strategy or CDO, and need governance that balances innovation with privacy and emissions reporting; hospitality firms hold card and personal data across complex franchise structures, face POS malware, staff turnover, insider threats and strict rules such as PCI DSS and GDPR.',
     body: [
       { type: 'h', text: 'Energy' },
@@ -2598,7 +2598,7 @@ LEARN.esg['esg-09'] = [
     ]
   },
   {
-    id: 'esg-09-t15', title: 'Sector focus: IT, telecom and e-commerce',
+    id: 'esg-09-t15', title: 'Information Technology (IT) Sector',
     key: 'IT majors (IBM, SAS, Oracle, Microsoft) offer governance models built on quality, security and life-cycle disciplines; telecom needs governance tied to business goals, since most initiatives fail, and Airtel’s privacy policy shows practice; e-commerce depends on governed customer and product data for consistency, security and insight.',
     body: [
       { type: 'h', text: 'Information technology' },
@@ -2625,7 +2625,7 @@ LEARN.esg['esg-09'].cases['cs-01'] = { title: 'Airtel’s data governance', cita
 /* ───────────── Chapter 10 · Stakeholders Rights ───────────── */
 LEARN.esg['esg-10'] = [
   {
-    id: 'esg-10-t01', title: 'Business and human rights: the UN Guiding Principles and stakeholders',
+    id: 'esg-10-t01', title: 'Businesses and human rights',
     key: 'Businesses affect the human rights of employees, customers, suppliers’ workers and communities; the UN Guiding Principles (2011) set the global standard through three pillars (the State’s duty to protect, business’s responsibility to respect, and access to remedy), and in India the duty is reflected in section 166(2), the NGRBC and the BRSR.',
     body: [
       { type: 'p', text: 'Human rights are the basic rights and freedoms that protect everyone, grounded in dignity, fairness, equality and respect. They belong to every person whatever their nationality, residence, sex, ethnicity, colour, religion, language or other status, and they are interrelated, interdependent and indivisible. Almost all of them are relevant to business: a company affects employees, customers, suppliers and their workers, and the communities where it operates, sometimes in subtle ways, such as an online business’s handling of personal data or a care provider’s treatment of residents.' },
@@ -2644,7 +2644,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t02', title: 'Whistle-blowing and the vigil mechanism: meaning and purpose',
+    id: 'esg-10-t02', title: 'Meaning of vigil mechanism / whistle blower policy',
     key: 'Whistle-blowing is a disclosure, usually by an insider, of illegal, unethical or dangerous practices in the public interest; a vigil mechanism (whistle-blower policy) is the company’s channel for directors, employees and others to report misconduct, fraud, leaks of UPSI or code violations, with safeguards against victimisation of those reporting in good faith.',
     body: [
       { type: 'p', text: 'The word comes from the referee’s whistle that signals foul play; the term “whistle-blower” was popularised by the civil activist Ralph Nader in the early 1970s to avoid the negative overtones of “informer”. Whistle-blowing is defined as making a disclosure in the public interest: typically an employee tells a public body, such as the police or a regulator, that the employer is acting unlawfully, in order to expose corruption or dangers to the public or the environment. A disclosure about wrongdoing in a business is corporate whistle-blowing.' },
@@ -2661,7 +2661,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t03', title: 'Genesis, need and types of whistle-blowing',
+    id: 'esg-10-t03', title: 'Genesis of whistle blowing',
     key: 'Whistle-blowing has roots in Kautilya’s reward for informers and ancient Athens; modern laws followed corporate and public scandals (US Sarbanes-Oxley 2002, UK PIDA 1998, India’s 2004 PIDPIR Resolution and 2014 Act); it promotes transparency, protects informants, curbs corruption and builds an open culture, and may be internal or external, open or anonymous, personal or impersonal, corporate or governmental.',
     body: [
       { type: 'h', text: 'Genesis' },
@@ -2713,7 +2713,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t05', title: 'The vigil mechanism under the Companies Act, CARO and LODR',
+    id: 'esg-10-t05', title: 'Legislative framework in india supplementing the whistleblowing mechanism',
     key: 'Listed companies, companies accepting public deposits and companies borrowing over ₹50 crore from banks and public financial institutions must establish a vigil mechanism (section 177(9) and Rule 7), run through the audit committee with direct access to its chairperson and safeguards against victimisation; CARO 2020 makes auditors report on whistle-blower complaints, and LODR requires the mechanism, its disclosure and audit committee review.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '177(9)–(10)', name: 'Vigil mechanism', text: 'Every listed company and such class of companies as may be prescribed shall establish a vigil mechanism for directors and employees to report genuine concerns. The mechanism shall provide adequate safeguards against victimisation of persons who use it and make provision for direct access to the chairperson of the audit committee in appropriate or exceptional cases. The details of its establishment shall be disclosed on the company’s website, if any, and in the board’s report.' },
@@ -2738,7 +2738,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t06', title: 'Whistle-blower laws around the world',
+    id: 'esg-10-t06', title: 'Major whistle blowing legislations around the world',
     key: 'The US protects whistle-blowers through the Whistleblower Protection Act 1989 and its 2012 enhancement, Sarbanes-Oxley (anonymous audit-committee channels, anti-retaliation), the False Claims Act (15–30% of recoveries) and Dodd-Frank’s SEC award programme; the UK through PIDA 1998; the EU through its 2019 Directive; and Canada and Australia through their own statutes.',
     body: [
       { type: 'h', text: 'United States' },
@@ -2759,7 +2759,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t07', title: 'Whistle-blower policies in practice and what makes them effective',
+    id: 'esg-10-t07', title: 'Example of vigil mechanism policies of indian companies',
     key: 'Leading Indian companies extend their policies beyond employees: HCLTech allows vendors and auditors to complain through an ethics committee and ombudsperson, and Tata Power lets any stakeholder report Tata Code breaches to the Chief Ethics Counsellor or the audit committee; effectiveness depends on top-level commitment, a clear policy and channels, embedding, monitoring and a culture of vigilance, credibility and courage.',
     body: [
       { type: 'h', text: 'Examples' },
@@ -2800,7 +2800,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t08', title: 'Whistle-blower cases in India',
+    id: 'esg-10-t08', title: 'Some whistle blower cases in india',
     key: 'India’s best-known whistle-blowers, from Satyendra Dubey (NHAI, 2003) and S. Manjunath (IOC, 2005) to RTI activists such as Lalit Mehta and Satish Shetty and officers such as Narendra Kumar and Yashwant Sonawane, were killed after exposing corruption, which shows why identity protection and witness protection matter.',
     body: [
       { type: 'list', items: [
@@ -2819,7 +2819,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t09', title: 'Protecting whistle-blowers and witnesses: law and judicial response',
+    id: 'esg-10-t09', title: 'Safeguards to whistle blowers',
     key: 'Criminal procedure lets courts withhold witness statements and identities in the public interest, the Law Commission repeatedly urged witness protection, and the Supreme Court upheld identity protection (Gurbachan Singh, Naresh Mirajkar, A.K. Roy, Kartar Singh, PUCL), video-conference evidence (Praful Desai) and the Witness Protection Scheme 2018 (Mahender Chawla); the BNSS now requires every State to notify a witness protection scheme.',
     body: [
       { type: 'h', text: 'Statutory safeguards' },
@@ -2843,7 +2843,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t10', title: 'Health and safety as a governance responsibility',
+    id: 'esg-10-t10', title: 'Health and safety',
     key: 'Occupational health and safety protects workers from accidents, injury and harmful exposure; boards should integrate it into governance structures and committees because it reduces incidents, absence, turnover and insurance costs and builds morale and reputation; in India the Occupational Safety, Health and Working Conditions Code, 2020 (in force from 21 November 2025) now sets the statutory framework.',
     body: [
       { type: 'p', text: 'The Constitution’s Directive Principles (Articles 39(e), 42 and 43) and international instruments commit the State to safe and healthy working conditions. Health and safety improves productivity and economic and social development, and prevention is as important as business performance. For companies it is a corporate governance issue: the board should integrate it into its main structures, including the risk, audit and remuneration committees (for instance by linking executive pay to safety metrics), and educate management and employees on compliance.' },
@@ -2863,7 +2863,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t11', title: 'Bhopal: the cost of failed safety governance',
+    id: 'esg-10-t11', title: 'Union Carbide Corporation v. Union of India',
     key: 'The 1984 methyl isocyanate leak at Union Carbide India’s Bhopal plant killed thousands and injured hundreds of thousands; it led to the Bhopal Gas Leak Disaster Act 1985, a US$470 million settlement in 1989, the Environment (Protection) Act 1986, the Public Liability Insurance Act 1991 and the doctrine of absolute liability.',
     body: [
       { type: 'casestudy', text: 'On the night of 2–3 December 1984 methyl isocyanate escaped from Union Carbide India Ltd’s pesticide plant in Bhopal, killing thousands and injuring hundreds of thousands; India took over the claims by statute and accepted a US$470 million settlement in 1989.', ref: 'cs-02' },
@@ -2881,7 +2881,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t12', title: 'Prevention of sexual harassment: Vishaka and the POSH Act, 2013',
+    id: 'esg-10-t12', title: 'Prevention of sexual harassment',
     key: 'Vishaka v. State of Rajasthan (1997) held workplace sexual harassment a violation of Articles 14, 15, 19 and 21 and laid down binding guidelines; the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, in force from 9 December 2013, replaced them, requiring Internal Committees, a broad definition of workplace and harassment, time-bound inquiry and annual reporting.',
     body: [
       { type: 'caselaw', text: 'After Bhanwari Devi, a government social worker, was gang-raped in 1992 for trying to stop a child marriage, women’s groups filed a PIL; the Supreme Court held sexual harassment at work violates Articles 14, 15, 19(1)(g) and 21 and issued the Vishaka Guidelines, binding until legislation.', ref: 'cl-06' },
@@ -2900,7 +2900,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t13', title: 'The impact of sexual harassment and the role of POSH training',
+    id: 'esg-10-t13', title: 'Impact of inappropriate behaviour',
     key: 'Harassment harms the victim professionally (performance, absence, lost promotion, retaliation) and personally (anxiety, depression, trauma), and harms the company through lost productivity, turnover, legal costs and reputational damage; regular POSH training for employees, managers and committee members is the main preventive tool.',
     body: [
       { type: 'p', text: 'Sexual harassment injures a woman’s right to equality and has a direct bearing on workplace productivity and on society. The Handbook on Sexual Harassment of Women at Workplace lists its effects.' },
@@ -2922,7 +2922,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t14', title: 'Employee turnover and attrition',
+    id: 'esg-10-t14', title: 'Employee turnout / attrition rate',
     key: 'Turnover is all departures in a period, while attrition excludes terminations and reductions in force; voluntary turnover (resignation, retirement) and involuntary turnover (controllable dismissals, uncontrollable death or downsizing) both matter, and high turnover disrupts work, lowers morale, costs money, damages reputation and loses talent, with post-pandemic attrition highest in new-economy sectors.',
     body: [
       { type: 'p', text: 'How a company hires, onboards, manages and rewards people is fundamental to success, so leading companies benchmark attrition against national and industry data, hold managers accountable for communication with their teams, manage career development actively, and look at total compensation against the cost of replacing top performers.' },
@@ -2946,7 +2946,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t15', title: 'Gender parity, gender equality and women on boards',
+    id: 'esg-10-t15', title: 'Gender parity at work',
     key: 'Gender parity measures representation (a 1:1 ratio), while gender equality concerns equal treatment, pay and opportunity; women on boards improve decision-making, risk control and reputation and correlate with financial outperformance, but real progress needs women in senior management, pay equity, intersectional data and investor pressure.',
     body: [
       { type: 'p', text: 'Parity means each gender is equally represented; it is an instrument serving equality, ensuring women and men access the same opportunities, rights and material conditions. Gender equality concerns how people of different genders are treated. As Dr. Janvi Patel puts it, parity is essentially the ratio of men to women, and the closer it is to one, the better; but shifting it requires deeper thinking about equality, including the needs of non-binary people.' },
@@ -3034,7 +3034,7 @@ LEARN.esg['esg-10'] = [
     ]
   },
   {
-    id: 'esg-10-t18', title: 'Responsible supply chains and local procurement: Infosys, Make in India and purchase preference',
+    id: 'esg-10-t18', title: 'Local procurement',
     key: 'Infosys builds its supply chain on UN Global Compact principles, requires a supplier code from all suppliers and assesses its top 100 for ESG; local procurement develops local SMEs and brings community support, CSR value, speed, lower cost and lower emissions; the Make in India policy and the Public Procurement (Preference to Make in India) Order, 2017 give local suppliers a 20% purchase-preference margin in government buying.',
     body: [
       { type: 'casestudy', text: 'Infosys, a UN Global Compact signatory, classifies suppliers as people, services and products, requires all to sign its Supplier Code of Conduct, audits contract staff quarterly for labour-law compliance, bars child and forced labour by contract, and in fiscal 2022 began independent ESG assessments of its top 100 suppliers with scorecards and improvement plans.', ref: 'cs-05' },
@@ -3071,7 +3071,7 @@ LEARN.esg['esg-10'].cases = {
 /* ───────────── Chapter 11 · Business Ethics, Code of Conduct and Anti-Bribery ───────────── */
 LEARN.esg['esg-11'] = [
   {
-    id: 'esg-11-t01', title: 'Ethics and business ethics: meaning, scope and features',
+    id: 'esg-11-t01', title: 'What is ethics',
     key: 'Ethics is the system of moral principles that separates right from wrong conduct; business ethics applies those principles to business decisions and conduct, from boardroom strategy to accounting, HR and marketing, and is voluntary, value-based, relative and protective of every stakeholder group.',
     body: [
       { type: 'p', text: 'The Oxford Dictionary defines ethics as a “system of moral principles, rules and conduct”; it is also called the science of morals. The word comes from the Latin ethicus and Greek ethikos, both from ethos, meaning character. Character, unlike behaviour, is intrinsic: it comes from within. Ethics refers to well-founded standards of right and wrong that prescribe what people ought to do, usually in terms of rights, obligations, benefits to society, fairness or specific virtues. Because it is a creation of the human mind rather than a natural science, it is not absolute and is influenced by time, place and situation.' },
@@ -3097,7 +3097,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t02', title: 'Why ethics matters now: principles and standard practices',
+    id: 'esg-11-t02', title: 'Context and relevance of Business Ethics in today’s business',
     key: 'The global financial crisis exposed greed, leverage, conflicts of interest and herd behaviour, and thinkers such as Gary Hamel argue that management must embed ideals like honour, truth and justice; the core principles of business ethics are accountability, care and respect, honesty, avoiding conflicts, compliance, loyalty, full disclosure, lawfulness and keeping commitments.',
     body: [
       { type: 'p', text: 'The global crisis raised questions about the legitimacy of capitalism. Ethical failures played a role: greed, excessive leverage, subtle corruption (such as rating agencies with conflicts of interest), complex instruments no one understood, and herd behaviour. Business leaders must use their personal moral compass, and the business’s compass should be oriented to satisfying customers.' },
@@ -3126,7 +3126,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t03', title: 'How ethics improves the bottom line: the five bottom lines',
+    id: 'esg-11-t03', title: 'How business ethics improve bottom line',
     key: 'Ethical conduct raises productivity, customer loyalty and brand value, avoids negative publicity and opens partnerships; beyond profit, the “five bottom lines” framework adds human, social, environmental and evolutionary bottom lines to the economic one.',
     body: [
       { type: 'list', items: [
@@ -3148,7 +3148,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t04', title: 'Significance of business ethics and the four fundamental ethical principles',
+    id: 'esg-11-t04', title: 'Significance of business ethics',
     key: 'Ethics boosts profit, transparency, talent, safety, image and consumer protection; the four fundamental ethical principles are respect for autonomy, beneficence, non-maleficence and justice, each with corollaries such as honesty, preventing harm and imposing no unfair burdens.',
     body: [
       { type: 'p', text: 'An organisation’s code of conduct helps employees understand their rights, responsibilities and duties. Strict observance of ethics leads to profits through sales, revenue and workforce development; to transparency from manufacturing to retail; to lower recruitment costs and higher productivity; to a safer workplace; to a positive public image; to protection of consumer rights, with full information and fair redress; and to the absence of unfair practices.' },
@@ -3163,7 +3163,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t05', title: 'Ethical dilemmas and common ethical issues in business',
+    id: 'esg-11-t05', title: 'Ethical dilemma',
     key: 'An ethical dilemma is a choice between options neither of which is fully acceptable ethically, often right against right; it may be resolved by refuting the dilemma, choosing the greater good or lesser evil, or finding an alternative; common business issues include unethical accounting, social media conduct, harassment and discrimination, health and safety, and corporate espionage.',
     body: [
       { type: 'p', text: 'An ethical dilemma (ethical paradox or moral dilemma) is a decision between two options, neither of which is absolutely acceptable from an ethical perspective. Most moral problems have straightforward answers; dilemmas do not. Examples include taking credit for others’ work, offering a client a worse product for one’s own profit, and using inside knowledge for personal gain. Dilemmas may arise from failure of personal character, conflict between personal values and organisational goals, or between organisational goals and social values. A business dilemma exists when a decision-maker must choose between options with different effects on the company’s profitability and competitiveness and on its stakeholders.' },
@@ -3199,7 +3199,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t07', title: 'Resolving an ethical dilemma: the five steps',
+    id: 'esg-11-t07', title: 'Steps to Resolving an Ethical Dilemma',
     key: 'An ethical dilemma is resolved by listing the options, weighing their consequences, analysing the actions against principles such as honesty and fairness, deciding and acting with commitment, and then fixing the system that allowed the dilemma to arise.',
     body: [
       { type: 'list', items: [
@@ -3242,7 +3242,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t09', title: 'Code of conduct: contents, legal requirement and difference from a code of ethics',
+    id: 'esg-11-t09', title: 'Code of conduct',
     key: 'A code of conduct sets specific required and prohibited behaviour for the board, senior management and employees; LODR requires listed entities to lay down one for directors and senior management, post it on the website and obtain annual affirmations; codes of ethics guide judgment, while codes of conduct govern actions and are enforced by discipline.',
     body: [
       { type: 'p', text: 'The code of business conduct contains the standards that must guide the board and senior management, and specifies behaviour required or prohibited as a condition of employment. Corporate codes are generally not directly enforceable at law, but a well-written code clarifies mission and values, defines desired behaviour, becomes a benchmark for performance, supports day-to-day decisions and points employees to ethics resources.' },
@@ -3291,7 +3291,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t11', title: 'When ethics fails: Enron, Barings, Wells Fargo and a lawyer’s conflict',
+    id: 'esg-11-t11', title: 'Some more case studies on business ethics',
     key: 'Enron gamed California’s power market while proclaiming high ethics; Nick Leeson hid losses until Barings collapsed and was sold for £1; Wells Fargo’s sales pressure produced millions of fake accounts; and lawyer John Gellene went to prison for concealing conflicts in a bankruptcy: culture, incentives and oversight decide conduct.',
     body: [
       { type: 'casestudy', text: 'While its CEO proclaimed “the highest ethical standards”, Enron’s traders gamed California’s deregulated electricity market with schemes such as phantom congestion and “Get Shorty”; prices soared and blackouts followed, until its fraud surfaced in October 2001 and it filed for bankruptcy that December.', ref: 'cs-04' },
@@ -3314,7 +3314,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t13', title: 'Global anti-bribery laws: the US FCPA and the UK Bribery Act',
+    id: 'esg-11-t13', title: 'Anti bribery laws',
     key: 'The US Foreign Corrupt Practices Act, 1977 bars bribing foreign officials and is enforced by the DOJ and SEC with wide jurisdiction; the UK Bribery Act, 2010 (in force 1 July 2011) creates offences of bribing, being bribed, bribing foreign officials and a corporate offence of failing to prevent bribery, with up to ten years’ imprisonment and unlimited fines.',
     body: [
       { type: 'h', text: 'United States: FCPA, 1977' },
@@ -3331,7 +3331,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t14', title: 'Prevention of Corruption Act, 1988: public servants, undue advantage and bribery offences',
+    id: 'esg-11-t14', title: 'Prevention of corruption act, 1988 (the PCA)',
     key: 'The PCA punishes public servants who take an undue advantage (any gratification other than legal remuneration) to perform a public duty improperly (section 7: three to seven years), those who take it to influence a public servant (section 7A), and, since the 2018 amendment, those who give or promise it (section 8: up to seven years), with protection for a giver who was compelled and reports within seven days.',
     body: [
       { type: 'p', text: 'The Prevention of Corruption Act, 1988 combats corruption in government and public sector bodies. It defines public servants, punishes their corruption, and punishes those who help them. (The module says it extends to all of India except Jammu and Kashmir; since the 2019 reorganisation it extends to the whole of India, and it applies to Indian citizens abroad.) It was substantially amended by the Prevention of Corruption (Amendment) Act, 2018, in force from 26 July 2018. It deals with bribery of public servants, not purely private bribery, but a private person who bribes or influences a public servant is liable.' },
@@ -3345,7 +3345,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t15', title: 'PCA: liability of commercial organisations and their officers',
+    id: 'esg-11-t15', title: 'Offence relating to bribing a public servant by a commercial organisation [Section 9]',
     key: 'Under section 9, a commercial organisation is punishable with fine if any person associated with it bribes a public servant to obtain or retain business or an advantage, unless it proves it had adequate procedures in line with prescribed guidelines; under section 10, directors and officers who consented or connived face three to seven years’ imprisonment.',
     body: [
       { type: 'section', act: 'Prevention of Corruption Act, 1988', sec: '9', name: 'Offence relating to bribing a public servant by a commercial organisation', text: 'Where any person associated with a commercial organisation gives or promises an undue advantage to a public servant intending to obtain or retain business, or an advantage in the conduct of business, for the organisation, the organisation is punishable with fine. It is a defence for the organisation to prove that it had in place adequate procedures, in compliance with guidelines prescribed by the Central Government, to prevent persons associated with it from undertaking such conduct.' },
@@ -3361,7 +3361,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t16', title: 'PCA: criminal misconduct, penalties, investigation and sanction',
+    id: 'esg-11-t16', title: 'Criminal Misconduct by a Public Servant [Section 13]',
     key: 'Criminal misconduct (section 13: misappropriation or illicit enrichment, with disproportionate assets presumed illicit) carries four to ten years; investigations need officers of specified rank, section 17A requires prior government approval to probe decisions taken in official duty, and courts need prior sanction under section 19 to prosecute public servants, with a presumption under section 20 once acceptance is proved.',
     body: [
       { type: 'list', items: [
@@ -3387,7 +3387,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t17', title: 'Lokpal and Lokayuktas Act, 2013: constitution and jurisdiction',
+    id: 'esg-11-t17', title: 'Lokpal and Lokayuktas Act, 2013 (LLA)',
     key: 'The Lokpal, set up to implement the UN Convention against Corruption, has a chairperson and up to eight members (half judicial, half from SC, ST, OBC, minorities and women), chosen by a committee led by the Prime Minister; it inquires into PCA allegations against the Prime Minister (with safeguards), ministers, MPs, all groups of central officials and office-bearers of government-funded or foreign-funded bodies, and each State must set up a Lokayukta.',
     body: [
       { type: 'p', text: 'The Lokpal and Lokayuktas Act, 2013 establishes a Lokpal for the Union and requires Lokayuktas for the States to inquire into allegations of corruption against public functionaries. Its preamble refers to India’s ratification of the UN Convention against Corruption and the need for prompt, fair investigation and prosecution. The first Lokpal was appointed only in March 2019.' },
@@ -3442,7 +3442,7 @@ LEARN.esg['esg-11'] = [
     ]
   },
   {
-    id: 'esg-11-t19', title: 'The ICSI Corporate Anti-Bribery Code',
+    id: 'esg-11-t19', title: 'ICSI anti bribery code',
     key: 'The ICSI’s voluntary Corporate Anti-Bribery Code commits a company, its directors, employees, agents and suppliers to follow anti-corruption laws, avoid private-sector bribery, make no facilitation payments, never bribe foreign officials, and maintain a board-approved gifts policy, whistle-blower mechanism, annual training, monitoring and sanctions, with an annual report assertion.',
     body: [
       { type: 'p', text: 'Objective: to ensure that neither the company nor its employees, directors or representatives indulge in bribery in any economic, financial or commercial activity on its behalf. Scope: the board; full-time, part-time and contract employees; agents, associates, consultants, advisors, representatives and intermediaries; and contractors, sub-contractors and suppliers.' },
@@ -3510,7 +3510,7 @@ LEARN.esg['esg-11'].cases = {
 /* ───────────── Chapter 12 · Board’s Accountability on ESG ───────────── */
 LEARN.esg['esg-12'] = [
   {
-    id: 'esg-12-t01', title: 'ESG and the board: meaning and the division of roles',
+    id: 'esg-12-t01', title: 'Introduction',
     key: 'The IFC defines ESG as the environmental, social and governance factors companies weigh in managing operations and investors weigh in investing, covering risks, impacts and opportunities; the board sets ESG strategy, policy and oversight while management implements, and leading Indian companies such as Bharti Airtel, Vedanta and Infosys have board-level ESG committees.',
     body: [
       { type: 'p', text: 'The board and management work together for effective governance and sustainability: the board devises strategy and policy and oversees; management implements. That oversight now extends to environmental, social and governance strategies, policies, risks and opportunities.' },
@@ -3532,7 +3532,7 @@ LEARN.esg['esg-12'] = [
     ]
   },
   {
-    id: 'esg-12-t02', title: 'Integrating ESG into purpose, vision and strategy',
+    id: 'esg-12-t02', title: 'Board’s Responsibility for integration of ESG into vision, mission, values and strategies',
     key: 'Boards set strategy and vision, so they must integrate ESG into the company’s purpose; the shift is from shareholder value maximisation to enterprise value for all stakeholders (Davos Manifesto 2020), and integration means setting ESG goals, aligning vision, mission and values with them, building them into long- and short-term strategy, creating oversight mechanisms and adopting ESG policies.',
     body: [
       { type: 'p', text: 'The IFC ESG Guidebook states that boards are responsible for setting strategy and vision and overseeing their implementation, so they should ensure ESG issues are fully integrated into the company’s purpose and strategy. Purposes should be long-term (beyond short-term financial results) and inspiring, creating value for all stakeholders.' },
@@ -3551,7 +3551,7 @@ LEARN.esg['esg-12'] = [
     ]
   },
   {
-    id: 'esg-12-t03', title: 'What constitutes E, S and G',
+    id: 'esg-12-t03', title: 'What constitutes ‘E’, ‘S’ ‘G’?',
     key: 'Environmental factors include climate change, pollution, biodiversity, water, waste, energy and emissions; social factors include health and safety, human rights, child labour, grievance mechanisms, product impact, employee welfare and attrition; governance factors include board independence and diversity, executive pay, succession, risk governance, ethics, stakeholder engagement, disclosure, anti-corruption, supply-chain governance, board evaluation and data protection.',
     body: [
       { type: 'p', text: 'The list of ESG factors is inclusive and varies by industry, but the following are broadly relevant to companies.' },
@@ -3565,7 +3565,7 @@ LEARN.esg['esg-12'] = [
     ]
   },
   {
-    id: 'esg-12-t04', title: 'Environmental and social management systems (ESMS)',
+    id: 'esg-12-t04', title: 'ESG integration – using ESMS – role of the board – understanding through IFC ESMS Implementation Handbook',
     key: 'An ESMS extends quality-management thinking to a company’s environmental, worker and community impacts; the IFC ESMS Implementation Handbook identifies nine elements (policy, risk and impact identification, management programmes, capacity, emergency preparedness, stakeholder engagement, external communication and grievance, reporting to affected communities, and monitoring and review), most of which fall within the board’s accountability.',
     body: [
       { type: 'p', text: 'Many companies already use management systems for quality control. An environmental and social management system simply extends that approach to the business’s impact on the environment, workers and external stakeholders. The IFC ESMS Implementation Handbook gives step-by-step guidance for managing common environmental, occupational health and safety, labour and community risks.' },
@@ -3586,7 +3586,7 @@ LEARN.esg['esg-12'] = [
     ]
   },
   {
-    id: 'esg-12-t05', title: 'International codes on board oversight of sustainability',
+    id: 'esg-12-t05', title: 'International Perspective',
     key: 'Corporate governance codes abroad now place sustainability with the board: Malaysia’s 2021 Code requires integrating ESG into strategy and decision-making, Japan’s 2021 Code asks boards to treat climate, human rights, workforce, supplier fairness and disaster management as management issues, and Germany’s 2022 Code requires systematic assessment of social and environmental risks, opportunities and impacts in strategy.',
     body: [
       { type: 'regulation', act: 'Malaysian Code on Corporate Governance, 2021', sec: 'Principle A.1', name: 'Board leadership and sustainability', text: 'Effective board leadership and oversight require the integration of sustainability considerations in corporate strategy, governance and decision-making, as ESG issues become increasingly material to companies’ ability to create durable value and maintain stakeholder confidence. Boards need a holistic view of the business and proactive measures to anticipate and address material ESG risks and opportunities.' },
@@ -3596,7 +3596,7 @@ LEARN.esg['esg-12'] = [
     ]
   },
   {
-    id: 'esg-12-t06', title: 'ESG integration in practice: HCLTech, Tata Motors, Asian Paints and Bharti Airtel',
+    id: 'esg-12-t06', title: 'Examples from Annual Integrated Reports of Indian Corporates',
     key: 'Indian leaders show the board’s ESG role in practice: HCLTech’s board ESG committee approves goals against 100 metrics on 12 material topics; Tata Motors uses a Safety, Health and Sustainability Committee and materiality assessment; Asian Paints’ board adopted an ESG vision and mission, links senior pay to ESG targets and empowers its Stakeholders Relationship Committee; Airtel runs an ESG governance mechanism and engages suppliers.',
     body: [
       { type: 'casestudy', text: 'HCLTech identified 12 material ESG topics with 100 performance metrics, set up a board ESG committee that approves strategy, annual goals and targets and reviews performance, hired a Global Head of Sustainability, and publishes a director’s statement in its BRSR.', ref: 'cs-01' },
@@ -3607,7 +3607,7 @@ LEARN.esg['esg-12'] = [
     ]
   },
   {
-    id: 'esg-12-t07', title: 'Identifying ESG risks and opportunities',
+    id: 'esg-12-t07', title: 'Identification of ESG risks and opportunities',
     key: 'Climate-related risks dominate global risk rankings, and many Indian companies still score weakly on ESG (only 14 of 586 assessed by Crisil for FY22 were leaders), so boards must build ESG risks into enterprise risk management and strategy, while recognising the opportunities ESG brings through stakeholder trust, investment and new markets.',
     body: [
       { type: 'p', text: 'In the World Economic Forum’s Global Risks Report 2022, climate action failure was the most severe global risk over both short and long terms, followed in the ten-year view by extreme weather, biodiversity loss, erosion of social cohesion, livelihood crises and infectious diseases. In later editions (2024 and 2025) extreme weather events ranked first over ten years, with environmental risks still dominating the list.' },
@@ -3618,7 +3618,7 @@ LEARN.esg['esg-12'] = [
     ]
   },
   {
-    id: 'esg-12-t08', title: 'ESG reporting: the board’s disclosures in the BRSR',
+    id: 'esg-12-t08', title: 'ESG Reporting',
     key: 'Section B of the BRSR requires a listed entity to disclose its specific ESG commitments, goals and targets with performance, a statement by the director responsible for the report, the highest authority responsible for implementing and overseeing its business responsibility policies, and whether a board committee or director is responsible for sustainability decisions.',
     body: [
       { type: 'p', text: 'SEBI’s BRSR guidance note (Section B: management and process disclosures) covers the board’s accountability on ESG through these questions.' },
@@ -3647,7 +3647,7 @@ LEARN.esg['esg-12'] = [
     ]
   },
   {
-    id: 'esg-12-t09', title: 'Questions a board should ask on ESG, and the way forward',
+    id: 'esg-12-t09', title: 'Way forward',
     key: 'Board accountability on ESG can be tested by questions on composition (ESG expertise, a dedicated committee), policies and strategy (goals, alignment, supply chain, training, targets for leadership, ERM, investment decisions, stakeholder engagement, ESMS) and reporting (regulatory, voluntary and global standards); there is no one-size-fits-all model, and scrutiny of boards on ESG will only increase.',
     body: [
       { type: 'h', text: 'Board composition and committees' },
@@ -3708,7 +3708,7 @@ LEARN.esg['esg-13'] = [
     ]
   },
   {
-    id: 'esg-13-t02', title: 'India’s constitutional and institutional framework for the environment',
+    id: 'esg-13-t02', title: 'Policy related aspects of environment',
     key: 'India’s environmental governance began after the 1972 Stockholm Conference, led to the Ministry of Environment and Forests (1985, now MoEFCC) and the 42nd Amendment’s Articles 48A and 51A(g); the Central Pollution Control Board (1974) enforces the Water and Air Acts and advises under the Environment (Protection) Act, and the Supreme Court reads a right to a clean environment into Article 21.',
     body: [
       { type: 'p', text: 'Environmental law in India reflects the Constitution and India’s international obligations. Its origins lie in the 1972 Stockholm Declaration, after which the government set up a National Council for Environmental Policy and Planning in the Department of Science and Technology; this evolved into the Ministry of Environment and Forests in 1985 (renamed the Ministry of Environment, Forest and Climate Change in 2014). The Constitution (Forty-second Amendment) Act, 1976 added Article 48A (the State shall endeavour to protect and improve the environment and safeguard forests and wildlife) and Article 51A(g) (the duty of every citizen to protect and improve the natural environment and have compassion for living creatures).' },
@@ -3770,7 +3770,7 @@ LEARN.esg['esg-13'] = [
     ]
   },
   {
-    id: 'esg-13-t05', title: 'Environmental permits and the colour categorisation of industries',
+    id: 'esg-13-t05', title: 'Environmental permits',
     key: 'Since March 2016 industries are classified by a Pollution Index into Red (60 and above), Orange (41–59), Green (21–40) and White (up to 20); White industries only notify the State Pollution Control Board, while others need consent to establish and consent to operate under the Water and Air Acts, increasingly through combined, online applications.',
     body: [
       { type: 'p', text: 'From 5 March 2016 the MoEFCC adopted a new classification of industries based on a Pollution Index (PI) score reflecting emissions to air, effluents, hazardous waste generated and resource consumption. A business may need several permits depending on its activity and size.' },
@@ -3785,7 +3785,7 @@ LEARN.esg['esg-13'] = [
     ]
   },
   {
-    id: 'esg-13-t06', title: 'Environmental impacts and how to model them: IPAT and the Kaya identity',
+    id: 'esg-13-t06', title: 'Environmental impacts',
     key: 'Environmental impacts are changes to the natural or built environment caused by an activity, affecting air, land, water and living beings, often with health and economic costs that markets ignore; the IPAT equation (impact = population × affluence × technology) and the Kaya identity for carbon emissions show that technology terms such as material, energy and carbon intensity offer the best route to sustainability.',
     body: [
       { type: 'p', text: 'Environmental impacts are changes in the natural or built environment resulting directly from an activity that can harm air, land, water, fish, wildlife or people. Pollution, contamination or destruction may have short- or long-term effects, and most adverse impacts are linked to public health and quality of life. Stricter regulation has reduced some pollutants, such as carbon monoxide and fine particulates.' },
@@ -3803,7 +3803,7 @@ LEARN.esg['esg-13'] = [
     ]
   },
   {
-    id: 'esg-13-t07', title: 'Environmental impacts in Indian business, and companies leading the way',
+    id: 'esg-13-t07', title: 'Exemplary approach of Indian companies in creating positive environmental impacts',
     key: 'Energy industries cause about 56% of India’s emissions, more than half of India’s GDP may be exposed to physical climate risks by 2050, and most of 586 companies Crisil assessed were weak or average on ESG; leaders such as Infosys (carbon neutral since 2020), Marico (water positive, net zero targets) and Dr. Reddy’s (SBTi targets, water positive) show what ambition looks like.',
     body: [
       { type: 'p', text: 'Industrialisation has brought opportunities, but also rising temperatures, natural disasters, extreme weather, biodiversity loss, disease transmission and inequality. By sector, energy industries account for about 56% of India’s emissions, followed by manufacturing and construction, with transport at about 13%. S&P Global estimated that over 52% of India’s GDP could be exposed to physical risks such as wildfire, flood, sea-level rise or storms by 2050.' },
@@ -3841,7 +3841,7 @@ LEARN.esg['esg-13'] = [
     ]
   },
   {
-    id: 'esg-13-t09', title: 'Energy: its role in development and its classification',
+    id: 'esg-13-t09', title: 'Energy consumption',
     key: 'Energy is the enabler of development and a basic need, and lack of clean, reliable energy is a major barrier to well-being; energy is classified as primary or secondary, commercial or non-commercial, and renewable or non-renewable, and SDG 7 commits the world to affordable, reliable, sustainable and modern energy for all.',
     body: [
       { type: 'p', text: 'Human evolution rests on the use of energy, from fire and animal power to electricity and cleaner fuels. Energy serves cooking, heating, cooling, lighting, mobility, appliances, communications and machinery in every sector. Lack of reliable, clean energy is a major barrier to human well-being, and for developing countries the energy sector needs huge investment to meet ever-rising demand.' },
@@ -3878,7 +3878,7 @@ LEARN.esg['esg-13'] = [
     ]
   },
   {
-    id: 'esg-13-t11', title: 'Energy conservation in Indian companies',
+    id: 'esg-13-t11', title: 'Energy conservation scenario- cases of selected indian companies',
     key: 'Leading companies cut energy use through efficiency projects, renewables, electrification and digital monitoring: Mahindra targets carbon neutrality by 2040 and doubled energy productivity at a plant; ITC meets over 41% of energy needs from renewables; HDFC Bank targets carbon neutrality by 2031–32; Godrej & Boyce aims to double energy productivity by 2030; TCS cut data-centre PUE and uses IoT energy management.',
     body: [
       { type: 'casestudy', text: 'The Mahindra Group targets carbon neutrality by 2040 through energy efficiency, renewables, electric mobility and offsets; Mahindra Heavy Engines doubled its energy productivity in four years, and twenty group companies committed to the Science Based Targets initiative.', ref: 'cs-07' },
@@ -3890,7 +3890,7 @@ LEARN.esg['esg-13'] = [
     ]
   },
   {
-    id: 'esg-13-t12', title: 'Creating awareness on energy conservation: getting the message right and across',
+    id: 'esg-13-t12', title: 'Awareness on environment protection, energy conservation and management',
     key: 'Behaviour change could save up to 20% of US home energy use and 3.4–10.2 TWh a year in India by 2030; effective campaigns choose a narrative (saving money, environment or social duty) and make it targeted, relatable, actionable and well-toned, then spread it through strong visuals, early industry partners, a dedicated website, social media, data on impact and a credible messenger.',
     body: [
       { type: 'p', text: 'Supply uncertainty, high prices and climate targets make demand-side action vital. At the IEA’s 7th Global Conference on Energy Efficiency, ministers agreed that energy efficiency has a particularly important role when prices are high and volatile. Estimates suggest behavioural change could save up to 20% of home energy demand in the US and 3.4–10.2 TWh a year in India by 2030, and IEA modelling shows behaviour matters for net zero.' },
@@ -3933,7 +3933,7 @@ LEARN.esg['esg-13'] = [
     ]
   },
   {
-    id: 'esg-13-t14', title: 'The Energy Conservation Act, 2001 and the 2022 amendment',
+    id: 'esg-13-t14', title: 'Significant Features of Energy Conservation Act, 2001',
     key: 'The Energy Conservation Act, 2001 lets government set energy standards and mandatory labels for appliances, ban non-compliant products, set norms for energy-intensive designated consumers, prescribe building codes and create conservation funds, implemented by the Bureau of Energy Efficiency; the 2022 amendment added a carbon credit trading scheme, mandatory non-fossil energy shares and the Energy Conservation and Sustainable Building Code.',
     body: [
       { type: 'p', text: 'The Energy Conservation Act, 2001 provides the legal framework for energy efficiency in India; it was strengthened in 2010. Its objectives include a framework for national energy conservation policy, guidance to government, industry and consumers, measurement and monitoring of efficiency through the Bureau of Energy Efficiency, support from multilateral and private organisations, and a culture of efficiency through awareness and demand for efficient products.' },
@@ -3957,7 +3957,7 @@ LEARN.esg['esg-13'] = [
     ]
   },
   {
-    id: 'esg-13-t15', title: 'The Bureau of Energy Efficiency',
+    id: 'esg-13-t15', title: 'Powers and Functions of Bureau of Energy Efficiency',
     key: 'The Bureau of Energy Efficiency, set up on 1 March 2002 under the Energy Conservation Act by merging the Energy Management Centre, aims to reduce India’s energy intensity through self-regulation and market mechanisms: it recommends norms, energy savings certificates, standards and labels, designates consumers, promotes ESCOs and financing, raises awareness and requires DISCOMs to conduct quarterly energy accounting and annual energy audits.',
     body: [
       { type: 'p', text: 'The BEE is a statutory body under the Energy Conservation Act, 2001, established on 1 March 2002 by merging the Energy Management Centre, a society under the Ministry of Power. It develops policies emphasising self-regulation and market principles, aiming to cut the energy intensity of the economy through accelerated and sustained adoption of efficiency in industry, commercial buildings, homes and transport.' },
@@ -3987,7 +3987,7 @@ LEARN.esg['esg-13'] = [
     ]
   },
   {
-    id: 'esg-13-t16', title: 'Way forward: India’s energy transition, carbon sinks, adaptation and green finance',
+    id: 'esg-13-t16', title: 'Way forward – India’s environmental improvement scenario',
     key: 'India must plan its transition from coal (whose plants and mines are under-used and highly polluting) to renewables, expand forest carbon sinks beyond the slow rise in cover, fund and monitor adaptation (especially in agriculture), and scale climate finance through sovereign green bonds, budget allocations, the Green Hydrogen Mission, battery storage, GOBARdhan and the Green Credit Programme.',
     body: [
       { type: 'h', text: 'Energy transition' },
@@ -4025,7 +4025,7 @@ LEARN.esg['esg-13'].cases = {
 /* ───────────── Chapter 14 · Corporate Social Responsibility ───────────── */
 LEARN.esg['esg-14'] = [
   {
-    id: 'esg-14-t01', title: 'Meaning and significance of CSR',
+    id: 'esg-14-t01', title: 'Introduction',
     key: 'CSR (corporate citizenship or corporate responsibility) is the way a company integrates social, environmental and economic concerns into its values, strategy and operations transparently and accountably; views range from Friedman’s “the business of business is business” to Hopkins’ ethical treatment of stakeholders, and CSR supports business sustainability through lower costs, reputation, sales, productivity, talent, lighter regulation and access to capital.',
     body: [
       { type: 'p', text: 'Corporate social responsibility is also called corporate citizenship, corporate responsibility, corporate conscience, social performance or sustainable responsible business. It is generally understood as the way firms integrate social, environmental and economic concerns into their values, culture, decision-making, strategy and operations in a transparent and accountable manner, thereby establishing better practices, creating wealth and improving society. Business depends for its survival on the long-term prosperity of society.' },
@@ -4048,7 +4048,7 @@ LEARN.esg['esg-14'] = [
     ]
   },
   {
-    id: 'esg-14-t02', title: 'Applicability of section 135',
+    id: 'esg-14-t02', title: 'Applicability of the provisions of Section 135 on Holding, Subsidiary or a Foreign Company',
     key: 'Section 135 applies to every company (including holding and subsidiary companies and foreign companies with a branch or project office in India) with net worth of ₹500 crore or more, turnover of ₹1,000 crore or more, or net profit of ₹5 crore or more in the immediately preceding financial year, and to any company that has money in an Unspent CSR Account.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '135(1)', name: 'Corporate social responsibility', text: 'Every company having net worth of rupees five hundred crore or more, or turnover of rupees one thousand crore or more, or a net profit of rupees five crore or more during the immediately preceding financial year shall constitute a Corporate Social Responsibility Committee of the Board consisting of three or more directors, out of which at least one director shall be an independent director. Where a company is not required to appoint an independent director under section 149(4), it shall have two or more directors in the Committee.' },
@@ -4063,7 +4063,7 @@ LEARN.esg['esg-14'] = [
     ]
   },
   {
-    id: 'esg-14-t03', title: 'The CSR Committee and the board’s responsibilities',
+    id: 'esg-14-t03', title: 'Constitution of CSR Committee',
     key: 'Listed and other public companies needing independent directors have a CSR committee of three or more directors including an independent director; other public companies and private companies need two or more directors; a foreign company needs two persons; no committee is needed if the obligation is ₹50 lakh or less; the committee recommends the policy, spend and annual action plan and monitors them, while the board approves, discloses and ensures spending.',
     body: [
       { type: 'h', text: 'Composition' },
@@ -4094,7 +4094,7 @@ LEARN.esg['esg-14'] = [
     ]
   },
   {
-    id: 'esg-14-t04', title: 'CSR policy and the annual action plan',
+    id: 'esg-14-t04', title: 'CSR Policy',
     key: 'The CSR policy, recommended by the committee and approved by the board, sets out the Schedule VII activities the company will undertake; each year the committee recommends an annual action plan listing approved projects, how they will be executed, fund use and timelines, monitoring and reporting, and any need and impact assessment, which the board may alter during the year with reasonable justification.',
     body: [
       { type: 'p', text: 'Under section 135(3) and (4), the CSR committee formulates and recommends a policy indicating the activities to be undertaken in areas specified in Schedule VII, recommends the amount of expenditure, and monitors the policy; the board approves the policy, discloses its contents in the board’s report and on the website, and ensures the activities are undertaken. A company may spend only on activities in its approved policy: spending on a Schedule VII activity not covered by the policy needs the policy to be amended first.' },
@@ -4121,7 +4121,7 @@ LEARN.esg['esg-14'] = [
     ]
   },
   {
-    id: 'esg-14-t05', title: 'How much to spend: the 2% rule, overheads, surplus, set-off and capital assets',
+    id: 'esg-14-t05', title: 'Spending of CSR Amount',
     key: 'The company must spend at least 2% of its average net profits (computed under section 198) of the three immediately preceding financial years, preferring local areas; administrative overheads are capped at 5% of CSR spend; surplus from CSR activities is not business profit; excess spending may be set off over the next three years by board resolution; and capital assets created must be held by an eligible entity, beneficiaries or a public authority.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '135(5)', name: 'Spending on CSR', text: 'The board shall ensure that the company spends, in every financial year, at least two per cent of the average net profits of the company made during the three immediately preceding financial years (or, for a newer company, during the immediately preceding financial years), in pursuance of its CSR Policy. The company shall give preference to the local area and areas around it where it operates. If it fails to spend, the board shall give reasons in its report and, unless the unspent amount relates to an ongoing project, transfer it to a fund specified in Schedule VII within six months of the end of the financial year. Excess spending may be set off against the requirement in succeeding years as prescribed. “Net profit” is calculated under section 198 and excludes prescribed sums.' },
@@ -4142,7 +4142,7 @@ LEARN.esg['esg-14'] = [
     ]
   },
   {
-    id: 'esg-14-t06', title: 'Implementing CSR: eligible agencies, CSR-1 registration and monitoring',
+    id: 'esg-14-t06', title: 'CSR Implementation – Rule 4',
     key: 'A company may implement CSR itself or through a section 8 company, registered trust or society (with tax registrations, and a three-year track record if not set up by the company or government), a government-established entity, or a statutory body; since 1 April 2021 every implementing agency must register in Form CSR-1; companies may engage international organisations for design and evaluation, collaborate with others, and must monitor ongoing projects and certify fund use.',
     body: [
       { type: 'h', text: 'Implementing agencies (Rule 4(1))' },
@@ -4166,7 +4166,7 @@ LEARN.esg['esg-14'] = [
     ]
   },
   {
-    id: 'esg-14-t07', title: 'Unspent CSR amounts, ongoing projects and penalties',
+    id: 'esg-14-t07', title: 'Unspent Amount of CSR – Section 135(6)',
     key: 'Money unspent on an ongoing project must go to an Unspent CSR Account in a scheduled bank within 30 days of year-end and be spent within three financial years, failing which it goes to a Schedule VII fund within 30 days; other unspent money goes to a Schedule VII fund within six months; default attracts a penalty on the company of twice the amount or ₹1 crore (whichever is less) and on each officer in default of one-tenth or ₹2 lakh (whichever is less).',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '135(6)', name: 'Unspent Corporate Social Responsibility Account', text: 'Any amount remaining unspent under sub-section (5) pursuant to an ongoing project shall be transferred by the company within thirty days from the end of the financial year to a special account opened for that year in a scheduled bank, called the Unspent Corporate Social Responsibility Account, and shall be spent within three financial years from the date of transfer, failing which it shall be transferred to a Fund specified in Schedule VII within thirty days from the completion of the third financial year.' },
@@ -4182,7 +4182,7 @@ LEARN.esg['esg-14'] = [
     ]
   },
   {
-    id: 'esg-14-t08', title: 'Schedule VII: activities that qualify as CSR',
+    id: 'esg-14-t08', title: 'Activities which may be included by companies in their CSR Policies Activities – Schedule VII',
     key: 'Schedule VII lists the permitted areas: hunger, poverty, health and sanitation; education and skills; gender equality and support for the elderly and disadvantaged; environmental sustainability; national heritage and culture; armed forces veterans; sports; specified government funds such as PM CARES; science and technology research; rural development; slum development; and disaster management.',
     body: [
       { type: 'list', items: [
@@ -4219,7 +4219,7 @@ LEARN.esg['esg-14'] = [
     ]
   },
   {
-    id: 'esg-14-t10', title: 'Need assessment and impact assessment',
+    id: 'esg-14-t10', title: 'Impact assessment',
     key: 'Need assessment identifies the gap between a community’s current and desired condition before a project; impact assessment measures whether the project achieved meaningful change; companies with an average CSR obligation of ₹10 crore or more in the preceding three years must commission independent impact assessments of projects of ₹1 crore or more completed at least a year earlier, place them before the board and annex them to the CSR report, spending up to 2% of CSR expenditure or ₹50 lakh, whichever is higher.',
     body: [
       { type: 'p', text: 'A need assessment is a systematic process to determine development needs, meaning the gaps between current and desired conditions, so that a project addresses what the community actually lacks. It typically uses baseline surveys, community consultation and secondary data, and shapes project design, targets and indicators.' },
@@ -4272,7 +4272,7 @@ LEARN.esg['esg-14'] = [
     ]
   },
   {
-    id: 'esg-14-t12', title: 'Sustainable Development Goals, the SDG India Index and mapping CSR',
+    id: 'esg-14-t12', title: 'Mapping Sustainable Development Goals (SDGs) with CSR Programs of the Company',
     key: 'The 17 SDGs with 169 targets, born of the 2012 Rio+20 conference and adopted in the UN’s 2030 Agenda in 2015, aim to end poverty and achieve a sustainable world; NITI Aayog’s SDG India Index (first in 2018, on 13 goals and 62 indicators) tracks states’ progress, and companies are encouraged to map their CSR projects to the SDGs, which Schedule VII already broadly reflects.',
     body: [
       { type: 'p', text: 'The process for the Sustainable Development Goals began at the UN Conference on Sustainable Development (Rio+20) in Rio de Janeiro in 2012, to set global goals for humanity’s environmental, political and economic challenges. The goals were adopted by the UN General Assembly in September 2015 as part of the 2030 Agenda for Sustainable Development: 17 goals and 169 targets.' },
@@ -4314,7 +4314,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t02', title: 'Pollution abatement and the SDGs',
+    id: 'esg-15-t02', title: 'Pollution abatement and testing',
     key: 'Pollution abatement is any technological, regulatory or behavioural measure to reduce, control or eliminate pollution (scrubbers, filters, catalytic converters, effluent limits, turning down the thermostat); the 2017 UN Environment Assembly committed to a pollution-free planet, and UNEP links pollution action to all 17 SDGs.',
     body: [
       { type: 'p', text: 'Pollution abatement means technology applied or measures taken to reduce pollution or its effects. Common technologies are scrubbers, noise mufflers, filters, incinerators, wastewater treatment plants and composting. Abatement can be:' },
@@ -4339,7 +4339,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t03', title: 'India’s pollution initiatives: NCAP, Mission LiFE and the circular economy',
+    id: 'esg-15-t03', title: 'Pollution Abatement – Global and Indian Initiatives',
     key: 'India’s main measures include the National Clean Air Programme (since 10 January 2019, now 131 cities with city action plans, the PRANA portal and Swachh Vayu Survekshan rankings), Mission LiFE (launched 20 October 2022), NITI Aayog’s circular economy action plans for ten waste categories, and Extended Producer Responsibility rules for plastic packaging, batteries, e-waste and tyres.',
     body: [
       { type: 'h', text: 'Air' },
@@ -4382,7 +4382,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t05', title: 'Reducing carbon and GHG emissions',
+    id: 'esg-15-t05', title: 'Reduction in carbon / GHG emissions',
     key: 'Climate change is change in climate attributable to human activity altering the atmosphere; India’s commitments are net zero by 2070, a 45% cut in emissions intensity of GDP from 2005 levels and 50% of installed power capacity from non-fossil sources by 2030, supported by green hydrogen (5 million tonnes a year by 2030), 100% FDI in renewables and corporate net-zero commitments.',
     body: [
       { type: 'p', text: 'Climate change means a change of climate attributed directly or indirectly to human activity that alters the composition of the global atmosphere. Concentrations of carbon dioxide, methane and nitrous oxide have risen rapidly, warming the planet and causing erratic rain, floods and cyclones. The IPCC estimated warming of 0.85°C between 1880 and 2012 and, in August 2021, that 1.5°C may be reached around 2040 or earlier. The UNFCCC (1992) is the framework for cooperation to stabilise GHG concentrations.' },
@@ -4421,7 +4421,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t07', title: 'Renewable energy intensity and India’s renewable scenario',
+    id: 'esg-15-t07', title: 'Renewable energy intensity',
     key: 'Energy intensity is energy used per unit of GDP; renewables are taking a fast-rising share of electricity worldwide, led by solar, and India has moved from power deficit to surplus, now ranks among the top four countries for renewable, wind and solar capacity, targets 500 GW of non-fossil capacity by 2030 and leads the International Solar Alliance.',
     body: [
       { type: 'p', text: 'Energy intensity is the amount of energy needed to produce one unit of GDP; a falling intensity and a rising renewable share both signal decarbonisation. The IEA’s Renewables 2019 forecast that renewables would supply about a third of world electricity by 2024, with solar PV providing almost 60% of growth. Lower costs, climate concern, policy and investor ESG pressure are pushing renewables into the mainstream.' },
@@ -4459,7 +4459,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t09', title: 'Water management and water stewardship',
+    id: 'esg-15-t09', title: 'Top Water Management Trends',
     key: 'Water management is planning, developing, distributing and managing the best use of water; because water is a shared resource and a material business risk, companies practise water stewardship (socially equitable, environmentally sustainable and economically beneficial use through site and catchment action), guided by the Alliance for Water Stewardship Standard and a maturity path from fence-line efficiency to collective action.',
     body: [
       { type: 'p', text: 'Billions of people will lack safe water, sanitation and hygiene in 2030 unless progress quadruples. Demand is rising with population, urbanisation, agriculture, industry and energy, while over-extraction of groundwater, contamination, climate change, under-investment and poor trans-boundary cooperation worsen stress. Global sustainable supply is estimated at about 4,200 km³ a year; demand in 2030 is projected at 6,900 km³, about 40% above it, and the OECD expects manufacturing water demand to grow 400% between 2000 and 2050.' },
@@ -4487,7 +4487,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t10', title: 'Water conservation in industry',
+    id: 'esg-15-t10', title: 'Cases of Water Management by Corporate Sector',
     key: 'Industrial water conservation starts with a water audit (measured consumption, effluent quality, benchmarks, action plan) and continues through optimising cooling towers, recovering water in pre-treatment, softening and demineralisation plants, recovering condensate, treating and recycling effluent towards zero liquid discharge, saving water in offices and colonies, and harvesting rainwater; Indian companies such as HUL, ITC, PepsiCo and SAIL show the results.',
     body: [
       { type: 'list', items: [
@@ -4527,7 +4527,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t11', title: 'Waste management: sources, types and methods',
+    id: 'esg-15-t11', title: 'Waste management',
     key: 'Waste management covers collecting, processing, recycling, reusing and safely disposing of waste to protect health and the environment, guided by the 7 Rs (Rethink, Refuse, Reduce, Reuse, Recycle, Regulate, Research); waste comes from homes, industry, agriculture and commerce, and is handled by segregation, composting and landfills (biodegradable) and recycling, incineration and individual action (non-biodegradable).',
     body: [
       { type: 'p', text: 'Waste management is the set of schemes to manage and dispose of wastes by discarding, destroying, processing, recycling, reusing or controlling them, so as to reduce unusable material and avert health and environmental hazards. The modern concept covers seven Rs: Rethink, Refuse, Reduce, Reuse, Recycle, Regulate and Research.' },
@@ -4556,7 +4556,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t12', title: 'Solid, liquid and bio-medical waste',
+    id: 'esg-15-t12', title: 'Forms of Waste Management',
     key: 'The world generated about 2.24 billion tonnes of solid waste in 2020, set to rise 73% by 2050, with over 90% dumped or burned in low-income countries; liquid waste includes household sullage and sewage, commercial, industrial and stormwater; bio-medical waste is infectious or toxic waste from diagnosis, treatment, immunisation and research, treated by autoclaving, incineration, chemical disinfection or microwaving under the Bio-Medical Waste Management Rules, 2016.',
     body: [
       { type: 'h', text: 'Solid waste' },
@@ -4601,7 +4601,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t14', title: 'Exemplars of green initiatives by Indian companies',
+    id: 'esg-15-t14', title: 'Exemplars of green initiatives in india',
     key: 'Indian companies show green initiatives across energy, water, waste and culture: Airtel’s network emission cuts, HDFC’s “Hope Begins at Home” ESG campaign, Tata Chemicals’ zero groundwater dependence at Mithapur, Tech Mahindra’s 31% cut in Scope 1+2 emissions, HUL’s water and plastic neutrality, Syngene’s zero liquid discharge, DLF’s LEED Platinum buildings and Mahindra’s CERO vehicle recycling.',
     body: [
       { type: 'list', items: [
@@ -4625,7 +4625,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t15', title: 'The European Green Deal',
+    id: 'esg-15-t15', title: 'European green deal',
     key: 'The European Green Deal (presented 11 December 2019) is the EU’s roadmap to become climate neutral by 2050, decouple growth from resource use and leave no person or place behind; the European Climate Law (in force July 2021) makes neutrality binding with a 55% net cut by 2030 from 1990, delivered through the Fit for 55 package, circular economy, biodiversity, farm-to-fork, hydrogen and REPowerEU measures.',
     body: [
       { type: 'p', text: 'The European Commission treats climate change and environmental degradation as an existential threat and presented the European Green Deal on 11 December 2019 to turn these challenges into opportunities across all policy areas, with a just and inclusive transition. Its aims are:' },
@@ -4652,7 +4652,7 @@ LEARN.esg['esg-15'] = [
     ]
   },
   {
-    id: 'esg-15-t16', title: 'GRI Standards: universal, sector and environmental topic standards',
+    id: 'esg-15-t16', title: 'GRI (Global Reporting Initiative) Standards',
     key: 'The GRI Standards are a modular reporting system: Universal Standards (GRI 1 Foundation, GRI 2 General Disclosures, GRI 3 Material Topics, all 2021) apply to everyone, Sector Standards must be used where one exists, and Topic Standards cover material topics; the environmental series includes materials, energy, water and effluents, biodiversity, emissions, waste and supplier environmental assessment, several of which have since been revised.',
     body: [
       { type: 'p', text: 'The Global Reporting Initiative has for over 25 years set standards for organisations of any size to disclose their impacts on the economy, environment and people, including human rights. Requirements are mandatory instructions; recommendations are encouraged but optional; guidance explains them.' },
@@ -4694,7 +4694,7 @@ LEARN.esg['esg-15'].cases = {
 /* ───────────── Chapter 16 · Governance Influencers ───────────── */
 LEARN.esg['esg-16'] = [
   {
-    id: 'esg-16-t01', title: 'Governance influencers and ICSI’s role',
+    id: 'esg-16-t01', title: 'ICSI’s motto, vision and mission statement',
     key: 'Governance influencers are people or bodies outside the board that shape how companies are directed and controlled: professional bodies such as ICSI, investor associations, proxy advisers, institutional investors and ESG-minded capital; ICSI, a statutory body under the Company Secretaries Act, 1980, promotes governance through its CCGRT, secretarial standards, a PMQ course, awards and programmes.',
     body: [
       { type: 'p', text: 'Governance is the framework that identifies who may make decisions, who may act for an organisation and who is accountable for how it and its people behave. Corporate governance is “the system by which companies are directed and controlled” (Cadbury Report, 1992). An influencer is a person or group able to shape the behaviour or opinions of others. Boards are not the only drivers of governance: shareholders, their associations and advisers, regulators and professional bodies all push companies towards better practice.' },
@@ -4712,7 +4712,7 @@ LEARN.esg['esg-16'] = [
     ]
   },
   {
-    id: 'esg-16-t02', title: 'Investor associations: recognition and role',
+    id: 'esg-16-t02', title: 'Role of investor associations in corporate governance',
     key: 'Investor associations are non-profit bodies (societies, trusts or companies) that educate investors and represent their grievances; SEBI recognises them if they have existed at least two years, have at least 100 members (individual shareholders or non-profits), a governing board of at least seven elected every three years, and no SEBI intermediaries or listed-company directors as office bearers.',
     body: [
       { type: 'p', text: 'Investor associations are non-profit organisations formed for the benefit of the investing community. They educate individual investors about shares, bonds, mutual funds and other instruments and about their rights and remedies. SEBI recognises investor associations and lists them on its website.' },
@@ -4735,7 +4735,7 @@ LEARN.esg['esg-16'] = [
     ]
   },
   {
-    id: 'esg-16-t03', title: 'Proxy advisory firms: meaning and emergence',
+    id: 'esg-16-t03', title: 'Emergence of proxy advisory firms',
     key: 'Proxy advisers research company resolutions and advise institutional investors and shareholders how to vote; they grew in the US after the 1988 Labor Department ruling that pension-plan voting is a fiduciary duty, and in India after Satyam and SEBI’s 2010 mutual fund voting disclosure rules, with InGovern (2010), IiAS and SES as the main domestic firms.',
     body: [
       { type: 'p', text: 'A proxy adviser, as defined in the SEBI (Research Analysts) Regulations, 2014, is any person who provides advice, through any means, to institutional investors or shareholders of a company in relation to exercise of their rights in the company, including recommendations on public offers or voting recommendations on agenda items.' },
@@ -4750,7 +4750,7 @@ LEARN.esg['esg-16'] = [
     ]
   },
   {
-    id: 'esg-16-t04', title: 'Functions of proxy advisers and their role in governance',
+    id: 'esg-16-t04', title: 'Functions of proxy advisory firms',
     key: 'Proxy advisers analyse resolutions and issue voting recommendations, governance scorecards and ESG analysis, monitor risks and encourage investor participation; companies take their reports seriously because adverse advice can defeat resolutions and hurt reputation, as seen with director appointments, excess remuneration and related party transactions.',
     body: [
       { type: 'list', items: [
@@ -4769,7 +4769,7 @@ LEARN.esg['esg-16'] = [
     ]
   },
   {
-    id: 'esg-16-t05', title: 'Issues and challenges for proxy advisers',
+    id: 'esg-16-t05', title: 'Issues and challenges faced by proxy advisory firms',
     key: 'Proxy advisers are criticised for one-size-fits-all policies stricter than law, conflicts of interest from consulting work, errors without a chance for companies to respond, and exposure to litigation; in India they also face passive shareholders, distrust from companies, a small and competitive market, and a shortage of trained analysts.',
     body: [
       { type: 'list', items: [
@@ -4788,7 +4788,7 @@ LEARN.esg['esg-16'] = [
     ]
   },
   {
-    id: 'esg-16-t06', title: 'Regulation of proxy advisers in India',
+    id: 'esg-16-t06', title: 'Indian regulatory regime',
     key: 'Proxy advisers must register with SEBI under the Research Analysts Regulations, 2014 and follow SEBI’s Procedural Guidelines for Proxy Advisors (August 2020): annual review of voting policies, sharing reports with the company and clients together, addenda for company comments, disclosure of errors within 24 hours, disclosed methodology, conflict management and reasons for standards stricter than law, backed by a grievance mechanism for listed companies.',
     body: [
       { type: 'p', text: 'The SEBI (Research Analysts) Regulations, 2014 first brought proxy advisers under regulation. They require registration with SEBI, eligibility and capital norms, disclosures in recommendations, internal policies and procedures, conflict-of-interest management and maintenance of records; a specific regulation deals with disclosures by proxy advisers. (The RA Regulations were substantially amended in December 2024; check the current numbering.)' },
@@ -4827,7 +4827,7 @@ LEARN.esg['esg-16'] = [
     ]
   },
   {
-    id: 'esg-16-t07', title: 'Institutional investors: meaning and types',
+    id: 'esg-16-t07', title: 'Meaning of institutional investor',
     key: 'Institutional investors are legal entities that pool money from many investors and invest it professionally in large volumes (mutual funds, insurers, pension and endowment funds, banks, hedge funds, private equity and venture capital), divided in India into foreign portfolio investors and domestic institutional investors; they differ from retail investors in size, access, expertise, market impact and lower regulatory protection.',
     body: [
       { type: 'p', text: 'An institutional investor is a legal organisation that pools the funds of many individuals or entities and invests them in shares, bonds, commodities and other assets. Because it trades in large quantities it enjoys lower commissions and preferential treatment. It is the enterprise managing a fund (an asset management company), not the fund itself; it acts professionally for its clients and manages large sums. Being sophisticated, institutions receive less regulatory protection than retail investors, though regulators still police misuse of their power.' },
@@ -4852,7 +4852,7 @@ LEARN.esg['esg-16'] = [
     ]
   },
   {
-    id: 'esg-16-t08', title: 'Institutional investors and corporate governance',
+    id: 'esg-16-t08', title: 'Role in corporate governance',
     key: 'Institutional investors pay a premium for well-governed companies and, because their large stakes make monitoring worthwhile and give them voting power, they counter the agency problem by “voice” (engagement, voting, resolutions) rather than costly “exit”; India’s Stewardship Code makes this a duty, though institutions can also create dependency, move markets and dilute promoters’ control.',
     body: [
       { type: 'p', text: 'Institutional investors are important sources of capital (often anchoring IPOs), give retail savers professional management and diversification, and get lower costs and faster execution that benefit their clients. Their relationship with governance runs both ways: good governance attracts them, and their presence improves governance.' },
@@ -4875,7 +4875,7 @@ LEARN.esg['esg-16'] = [
     ]
   },
   {
-    id: 'esg-16-t09', title: 'ESG investing: meaning, evolution and trends',
+    id: 'esg-16-t09', title: 'Introduction',
     key: 'ESG investing considers environmental, social and governance factors alongside financial ones; it grew from faith-based and ethical exclusions through the 1960s socially responsible investing and anti-apartheid divestment to the mainstream after the UN Principles for Responsible Investment (2006), and is now shaped by financial materiality, regulation and concerns about greenwashing.',
     body: [
       { type: 'p', text: 'ESG investing (also described as socially responsible, sustainable or impact investing, though these are not identical) means investing in the debt or equity of companies with sustainable practices and ethical conduct, considering environmental, social and governance factors together with financial analysis. It rests on the view that environmental and social factors increasingly affect financial performance.' },
@@ -4897,7 +4897,7 @@ LEARN.esg['esg-16'] = [
     ]
   },
   {
-    id: 'esg-16-t10', title: 'ESG investing: benefits, challenges and influence on governance',
+    id: 'esg-16-t10', title: 'Benefits of ESG investment',
     key: 'ESG investing can reduce risk, support long-term returns and align money with values while signalling to companies that ESG performance matters; in India it is held back by poor data, inconsistent standards, short fund track records, cost perceptions and low awareness, which SEBI addresses through BRSR, ESG rating provider regulation and ESG mutual fund rules.',
     body: [
       { type: 'p', text: 'Approaches include negative screening (excluding companies that fail ESG criteria), positive or best-in-class selection, thematic investing, ESG integration into valuation, and active stewardship.' },
@@ -4937,7 +4937,7 @@ LEARN.esg['esg-16'].cases = {
 /* ───────────── Chapter 17 · Empowerment of the Company Secretary Profession ───────────── */
 LEARN.esg['esg-17'] = [
   {
-    id: 'esg-17-t01', title: 'The company secretary as a governance professional',
+    id: 'esg-17-t01', title: 'Introduction',
     key: 'The company secretary is a key managerial personnel under the Companies Act, 2013 and has grown from compliance specialist into the board’s governance adviser and confidant, the “glue” of decision-making and guardian of the company’s reputation and licence to operate, well placed (as the UN Global Compact notes) to raise the board’s attention to sustainability.',
     body: [
       { type: 'p', text: 'Company secretaries are recognised as key managerial personnel (KMP) under section 2(51) of the Companies Act, 2013 and hold senior positions close to the board. Over five decades the ICSI has won recognition for its members from regulators and government, and CS professionals have built core competence in compliance under statutes, rules, regulations and guidelines, and in corporate governance.' },
@@ -4956,7 +4956,7 @@ LEARN.esg['esg-17'] = [
     ]
   },
   {
-    id: 'esg-17-t02', title: 'From “mere servant” to officer: the judicial journey',
+    id: 'esg-17-t02', title: 'Recognition of Company Secretary Profession – A fascinating journey',
     key: 'In Barnett Hoare v South London Tramways (1887) the secretary was “a mere servant” with no presumed authority; in Panorama Developments v Fidelis Furnishing Fabrics (1971) Lord Denning held that the modern secretary is an officer with extensive duties and ostensible authority to make contracts in the day-to-day running of the company; the Cadbury Report and company law then gave the role full legal status.',
     body: [
       { type: 'caselaw', text: 'Lord Esher MR: a company secretary is “a mere servant; his position is that he is to do what he is told”, and no one can assume he has authority to represent anything.', ref: 'cl-01' },
@@ -4967,7 +4967,7 @@ LEARN.esg['esg-17'] = [
     ]
   },
   {
-    id: 'esg-17-t03', title: 'Statutory recognition: from section 383A to sections 203 and 205',
+    id: 'esg-17-t03', title: 'The Companies Act – Growth Saga for Profession',
     key: 'Section 383A of the 1956 Act (from 1975) first required qualifying companies to appoint a whole-time secretary, later with a compliance certificate from a practising CS for smaller companies; the 2013 Act makes the CS a KMP (s.2(51)), requires listed companies and public companies with paid-up capital of ₹10 crore or more to appoint one (s.203, Rule 8), sets out functions in section 205 and Rule 10, and gives statutory force to SS-1 and SS-2.',
     body: [
       { type: 'list', items: [
@@ -4983,7 +4983,7 @@ LEARN.esg['esg-17'] = [
     ]
   },
   {
-    id: 'esg-17-t04', title: 'Governance committees, SEBI and the two arms of the profession',
+    id: 'esg-17-t04', title: 'Positive Game Changer Committees for Profession',
     key: 'The Kumar Mangalam Birla Committee (clause 49, 2000) made the CS the compliance officer; the Naresh Chandra and Narayana Murthy Committees widened governance duties; SEBI’s LODR now treats the CS as compliance officer and senior management and relies on practising CSs for secretarial audit and governance certificates; members work either in employment or in practice across many specialist areas.',
     body: [
       { type: 'list', items: [
@@ -5002,7 +5002,7 @@ LEARN.esg['esg-17'] = [
     ]
   },
   {
-    id: 'esg-17-t05', title: 'Technology, AI and the future company secretary',
+    id: 'esg-17-t05', title: 'Evolving role of company secretary in 21st century – international perspective',
     key: 'Governance institutes in South Africa, Australia and the UK agree that AI and board technology will automate routine tasks (filings, board packs, notices, minute drafts) but not judgement: advising the board, reading boardroom dynamics, inducting directors and deciding what is confidential stay human, so the CS role shifts from administration to strategic, ethical and sustainability advice.',
     body: [
       { type: 'h', text: 'Chartered Secretaries Southern Africa' },
@@ -5024,7 +5024,7 @@ LEARN.esg['esg-17'] = [
     ]
   },
   {
-    id: 'esg-17-t06', title: 'The company secretary in board governance and sustainability oversight',
+    id: 'esg-17-t06', title: 'Role of company secretary in board governance',
     key: 'The IFC calls the company secretary the “conscience of the company”; the UN Global Compact maps each traditional CS duty (governance documents, board roles, agendas, minutes, director recruitment, induction, training, evaluation, disclosure, shareholder communication) to a way of embedding sustainability in the board’s work.',
     body: [
       { type: 'p', text: 'The IFC’s Corporate Secretaries Toolkit describes the CS as the conscience of the company. Board governance covers board processes, meeting management, independence and conflicts, and financial and non-financial reporting; the CS’s work runs from appointment and induction of directors to training, ESG advice, agenda management, committees and board portals.' },
@@ -5047,7 +5047,7 @@ LEARN.esg['esg-17'] = [
     ]
   },
   {
-    id: 'esg-17-t07', title: 'The company secretary in other jurisdictions',
+    id: 'esg-17-t07', title: 'Comparative analysis of law applicable to governance professionals in different jurisdictions',
     key: 'Malaysia and Vietnam describe the CS as a senior governance adviser who manages board logistics and minutes, advises on duties, disclosure and listing rules, inducts and trains directors, runs shareholder meetings and is the stakeholders’ focal point; the UK Corporate Governance Code makes the CS responsible for advising the board through the chair on all governance matters, with appointment and removal a matter for the whole board.',
     body: [
       { type: 'h', text: 'Malaysia (Malaysian Code on Corporate Governance)' },
@@ -5073,7 +5073,7 @@ LEARN.esg['esg-17'] = [
     ]
   },
   {
-    id: 'esg-17-t08', title: 'The company secretary in ESG, BRSR, social audit and CSR',
+    id: 'esg-17-t08', title: 'Role of company secretary in ESG',
     key: 'The CS is the natural professional for ESG and BRSR reporting, structuring and listing on the Social Stock Exchange, social audit under ICSI’s 16 Social Audit Standards, CSR compliance under section 135, and risk management as a chief risk officer, given the profession’s grounding in governance, compliance and multidisciplinary coordination.',
     body: [
       { type: 'list', items: [
@@ -5094,7 +5094,7 @@ LEARN.esg['esg-17'] = [
     ]
   },
   {
-    id: 'esg-17-t09', title: 'The company secretary and climate governance',
+    id: 'esg-17-t09', title: 'Climate Change and the Corporate Secretary (CSIA and PwC Survey)',
     key: 'Surveys by CSIA and PwC (2020) and BDO’s guidance show the CS helping boards govern climate change in five ways: building climate governance structures, ensuring strategic and scenario discussions, embedding climate in risk management, setting and monitoring metrics and targets linked to pay, and producing accurate, assured climate disclosures, originally under TCFD and now under ISSB-based standards.',
     body: [
       { type: 'p', text: 'The Corporate Secretaries International Association (CSIA) and PwC surveyed organisations in late 2020 on how they govern climate change: regulators’ measures, adoption of guidance, allocation of responsibility, the CS’s influence, awareness and maturity, skills and training of the CS and board, reporting and risk management. It found that a CS involved in major decisions (expansion, investment) can push for analysis aligned with the company’s culture and mission, and can help align business objectives with the SDGs.' },
@@ -5111,7 +5111,7 @@ LEARN.esg['esg-17'] = [
     ]
   },
   {
-    id: 'esg-17-t10', title: 'Protecting governance: Mayank Agarwal v. Technology Frontiers',
+    id: 'esg-17-t10', title: 'Company secretary: protecting corporate governance principles',
     key: 'In Mayank Agarwal v. Technology Frontiers (India) Pvt Ltd (NCLT Chennai, 1 July 2022) the Tribunal held that a company secretary, as KMP and officer in default with functions under section 205 and Rule 10, has locus standi to approach the NCLT under section 90(7) to enforce significant beneficial ownership disclosure even without a board resolution: the CS is a watchdog of governance, not a glorified clerk.',
     body: [
       { type: 'p', text: 'A CS who fails to perform duties diligently becomes an “officer in default”. When the board resists compliance, the CS may face a dilemma; this case shows a CS going to the Tribunal to secure compliance.' },
@@ -5147,7 +5147,7 @@ LEARN.esg['esg-17'].cases = {
 /* ───────────── Chapter 18 · Risk Management ───────────── */
 LEARN.esg['esg-18'] = [
   {
-    id: 'esg-18-t01', title: 'Risk and risk management',
+    id: 'esg-18-t01', title: 'Risk management',
     key: 'Risk is anything that may prevent an organisation from achieving its objectives (financially, the chance that actual returns fall below expected returns); it cannot be avoided altogether, only controlled, and risk management is the process of establishing context and identifying, analysing, assessing, treating, monitoring and communicating risks so as to minimise losses and maximise opportunities.',
     body: [
       { type: 'p', text: 'The Oxford Dictionary defines risk as exposure to the possibility of loss, injury or other adverse circumstance. In business, risk is anything that prevents an organisation from achieving its goals; in finance, the probability that the actual return on an investment will be lower than expected. ISO 31000 puts it neutrally as the “effect of uncertainty on objectives”, which may be positive or negative.' },
@@ -5165,7 +5165,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t02', title: 'Risk identification and analysis',
+    id: 'esg-18-t02', title: 'Risk Identification',
     key: 'Risk identification, the first step, systematically finds all risks that could affect objectives, using varied sources and tools and recording them in a risk register; risk analysis then lists threats (human, operational, reputational, procedural, project, financial, technical, natural, political, structural) and estimates each by likelihood and impact (risk value = probability × cost).',
     body: [
       { type: 'p', text: 'The risk management process runs: identification, analysis, assessment and handling (treatment), with monitoring and communication throughout.' },
@@ -5189,7 +5189,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t03', title: 'Risk assessment: inherent and residual risk, prioritisation',
+    id: 'esg-18-t03', title: 'Risk Assessment',
     key: 'Risk assessment ranks risks by their importance to objectives using common criteria (impact, likelihood, vulnerability, speed of onset), qualitative and quantitative methods, analysis of how risks interact, and comparison with risk appetite and tolerance, distinguishing inherent risk (before controls) from residual risk (after controls) so that responses can be chosen.',
     body: [
       { type: 'list', items: [
@@ -5209,7 +5209,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t04', title: 'Handling and mitigating risk',
+    id: 'esg-18-t04', title: 'Handling of Risk',
     key: 'Risks are handled by avoidance (not doing the risky activity), retention or absorption (active or passive, including self-insurance and deductibles), reduction (loss prevention and internal controls), transfer (by contract or insurance), combination (diversification), sharing (insurance and reinsurance) and hedging; each risk needs an owner accountable for the response.',
     body: [
       { type: 'p', text: 'Risk ownership must be allocated, and anyone who sees a risk materialise should report it so prompt action can be taken. Risk mitigation means reducing unacceptable risks to a manageable level by lowering their likelihood, their impact or the organisation’s exposure.' },
@@ -5226,7 +5226,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t05', title: 'Who is responsible: the legal framework for risk management',
+    id: 'esg-18-t05', title: 'Responsibility of risk management',
     key: 'The board must state in its report the development and implementation of a risk management policy (s.134(3)(n)); the audit committee evaluates risk management systems (s.177(4)(vii)); independent directors must satisfy themselves that these systems are robust (Schedule IV); listed companies’ boards frame, implement and monitor the risk management plan (LODR reg 17(9)); and the top 1,000 listed companies must have a Risk Management Committee (reg 21).',
     body: [
       { type: 'list', items: [
@@ -5241,7 +5241,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t06', title: 'The company secretary’s role in risk management',
+    id: 'esg-18-t06', title: 'Role of company secretary in risk management',
     key: 'As KMP, governance adviser and board confidant, the company secretary advises on governance, risk and compliance, champions the compliance framework and ethics, ensures the Risk Management Committee and integrated framework of internal control are in place, spreads risk awareness, reports non-compliance, and makes sure the board asks the right ERM questions on philosophy, appetite, tolerance, controls and communication.',
     body: [
       { type: 'list', items: [
@@ -5279,7 +5279,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t07', title: 'Fraud risk management',
+    id: 'esg-18-t07', title: 'Fraud Risk Management',
     key: 'Fraud is an act or omission intended to cause wrongful gain to one and wrongful loss to another; fraud risk management identifies, prioritises and assesses fraud risks and their root causes, responds with anti-fraud controls, monitors continuously and reports objectively, supported in India by auditors’ fraud reporting (s.143(12)), the vigil mechanism and CARO.',
     body: [
       { type: 'p', text: 'Fraud is any behaviour by which one person intends to gain a dishonest advantage over another, by concealment or otherwise. Under section 447 of the Companies Act, 2013, fraud includes any act, omission, concealment or abuse of position with intent to deceive, gain undue advantage or injure the interests of the company, its shareholders, creditors or any other person, whether or not there is wrongful gain or loss.' },
@@ -5302,7 +5302,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t08', title: 'Reputation risk and internal control',
+    id: 'esg-18-t08', title: 'Reputation Risk',
     key: 'Reputation risk is the risk that negative perception among customers, investors, lenders, analysts or regulators harms business relationships and access to funding; it rarely hits immediately but destroys brand and share value if unchecked; internal control, covering all of strategy, governance and operations, counters threats and helps seize opportunities, and parent companies must ensure subsidiaries have suitable systems.',
     body: [
       { type: 'p', text: 'Reputation risk arises from negative perception by customers, counterparties, shareholders, investors, debt-holders, analysts or regulators that adversely affects the ability to keep or build business relationships and access funding. Its effects are usually delayed but serious:' },
@@ -5369,7 +5369,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t11', title: 'Business continuity, crisis management and disaster recovery plans',
+    id: 'esg-18-t11', title: 'Crisis Management Plan',
     key: 'A business continuity plan (BCP) sets out how critical operations continue during a disruption; a crisis management plan (CMP) guides the immediate response to a crisis; a disaster recovery plan (DRP) restores critical systems, data and services afterwards; together they form the resilience part of risk management and must be tested and updated.',
     body: [
       { type: 'h', text: 'Business continuity plan' },
@@ -5399,7 +5399,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t12', title: 'ESG risk assessment',
+    id: 'esg-18-t12', title: 'Significance of ESG Risk Assessment',
     key: 'ESG risks are environmental (emissions, deforestation, pollution, water, biodiversity, waste), social (human and labour rights, safety, diversity, supply chains, data security, communities) and governance (ethics, board diversity, executive pay, corruption, fraud, transparency, tax) risks; assessing them improves sustainability, compliance, access to capital, employee productivity and profitability, and failures such as the PNB fraud show the cost of weak governance.',
     body: [
       { type: 'p', text: 'Investors use non-financial ESG factors to find significant risks and opportunities. Standards bodies (SASB, GRI and TCFD, now consolidated in the ISSB’s IFRS S1 and S2) help define materiality. ESG risk management follows the usual steps (identify, quantify, manage), and is often summarised in an ESG risk score or rating, where a low risk rating indicates good management.' },
@@ -5421,7 +5421,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t13', title: 'Climate risk management',
+    id: 'esg-18-t13', title: 'Climate Risk',
     key: 'Climate risks include physical risks (extreme events and slow-onset changes) and transition risks (policy, technology, market and legal shifts); “loss and damage” refers to impacts people cannot cope with or adapt to; a six-step climate risk management process runs from matching information needs to evaluating options, and India, with high exposure, needs a robust framework.',
     body: [
       { type: 'p', text: 'Weather and climate-related losses have risen sharply, and projections show more frequent, longer and more intense extremes and slow-onset changes. Adaptation and mitigation may not be enough, so climate science and negotiations stress assessing and managing climate risk to avert, minimise and address loss and damage.' },
@@ -5488,7 +5488,7 @@ LEARN.esg['esg-18'] = [
     ]
   },
   {
-    id: 'esg-18-t16', title: 'Lessons from risk management failures',
+    id: 'esg-18-t16', title: 'Additional case studies in risk management',
     key: 'Failures share common causes: ignored regulatory findings and weak compliance (USAA’s $140 million AML penalty), speculation beyond mandate with no effective limits or disclosure (China Aviation Oil’s $550 million loss), and risk models changed to fit positions with weak oversight (JPMorgan’s “London Whale” loss of about $6.2 billion).',
     body: [
       { type: 'casestudy', text: 'US regulators fined USAA Federal Savings Bank $140 million in 2022 for failing to maintain an effective anti-money laundering programme despite earlier findings.', ref: 'cs-11' },
@@ -5525,7 +5525,7 @@ LEARN.esg['esg-18'].cases = {
 /* ───────────── Chapter 19 · Sustainability Audit; ESG Rating; Emerging Mandates ───────────── */
 LEARN.esg['esg-19'] = [
   {
-    id: 'esg-19-t01', title: 'Sustainable development and business sustainability',
+    id: 'esg-19-t01', title: 'Sustainable Development',
     key: 'Sustainable development is “development that meets the needs of the present without compromising the ability of future generations to meet their own needs” (Brundtland, 1987); business sustainability extends this to operations that respect community, environmental, social and governance impacts, now framed in five dimensions: economic, governance, social, ethical and environmental (EGSEE).',
     body: [
       { type: 'p', text: 'Sustainable development gained momentum in the late 1980s. The UN’s Brundtland Report (Our Common Future, 1987) defined it as development that meets present needs without compromising future generations’ ability to meet theirs. It draws on ecological modernisation, the view that economic growth and ecological care can be combined, and recognises the interdependence of economic (profit), social (people) and environmental (planet) factors.' },
@@ -5544,7 +5544,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t02', title: 'Meaning and evolution of sustainability audit',
+    id: 'esg-19-t02', title: 'Meaning of sustainability audit',
     key: 'A sustainability audit is a comprehensive, targeted assessment of an organisation’s environmental, social and economic (triple bottom line) impacts and practices, internal and external, used to find improvements, set a strategy and goals, and assure stakeholders; it began with environmental issues and widened to human rights, labour, community and governance, shaped by UNEP, WBCSD and GRI.',
     body: [
       { type: 'p', text: 'A sustainability audit typically covers energy use, greenhouse gas emissions, waste, water, product sourcing, supply chains, employee relations and community engagement. Because it assesses social, environmental and economic aspects, it is also called a triple bottom line assessment. It considers tangible measures (energy use, recycling rates) and external factors (climate legislation, customer preferences), and its outcome is a sustainability strategy with goals for continual improvement, together with greater transparency and accountability to stakeholders.' },
@@ -5561,7 +5561,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t03', title: 'Framework and process of a sustainability audit',
+    id: 'esg-19-t03', title: 'Framework of sustainability audit',
     key: 'A sustainability audit runs through planning and scoping, data collection and analysis, assessment and benchmarking against standards, a report with recommendations, implementation and monitoring, and communication to stakeholders; auditors assess culture, strategy documents, execution, policy alignment (such as suppliers’ human rights records) and give management and the board a scorecard.',
     body: [
       { type: 'p', text: 'Measuring and verifying sustainability information is harder than auditing accounts. Teams may need experts in performance auditing, environmental auditing and stakeholder engagement.' },
@@ -5586,7 +5586,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t04', title: 'The sustainability audit report',
+    id: 'esg-19-t04', title: 'Understanding about sustainability audit report',
     key: 'A sustainability audit report, ideally prepared by an independent third party for credibility, contains an executive summary, background and scope, methodology, key findings on material ESG issues and compliance, recommendations, an implementation plan with goals, timelines and responsibilities, and a conclusion; it may be published to show transparency.',
     body: [
       { type: 'list', items: [
@@ -5622,7 +5622,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t05', title: 'Standards for sustainability audit and assurance',
+    id: 'esg-19-t05', title: 'Audit standards on sustainability',
     key: 'Sustainability audits and assurance draw on reporting standards (GRI, ISO 26000, SASB/ISSB), assessment and assurance standards (AA1000, ISAE 3000/3410, ISSA 5000, India’s SSAE 3000) and regional schemes such as the EU’s Eco-Management and Audit Scheme (EMAS); a good audit identifies ESG risks and benchmarks the organisation against peers.',
     body: [
       { type: 'list', items: [
@@ -5646,7 +5646,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t06', title: 'ESG and ESG criteria',
+    id: 'esg-19-t06', title: 'Meaning of ESG',
     key: 'ESG is a framework embedded in strategy that considers how to create value for all stakeholders; environmental criteria cover natural resources, climate, energy, pollution and waste, social criteria cover people, communities, customers, data privacy, DEI, health and safety and human rights, and governance criteria cover leadership, board composition, corruption, lobbying, pay, tax and whistle-blowing.',
     body: [
       { type: 'p', text: 'Capital markets use ESG to evaluate organisations and anticipate future performance. Although non-financial, ESG factors create accountability for impacts such as a carbon footprint. ESG reporting helps stakeholders assess material sustainability risks and opportunities; investors may also build models assuming that good management of such risks yields higher long-term risk-adjusted returns.' },
@@ -5690,7 +5690,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t08', title: 'SGX core ESG metrics',
+    id: 'esg-19-t08', title: 'List of SGX’s core ESG metrics',
     key: 'The Singapore Exchange recommends 27 core ESG metrics as a common starting point: GHG emissions and intensity, energy, water and waste (environmental); gender and age diversity, turnover, training, fatalities (social); and board independence, women on boards and in management, anti-corruption, certifications, framework alignment and assurance (governance), each aligned to GRI, TCFD, SASB and WEF metrics.',
     body: [
       { type: 'list', items: [
@@ -5703,7 +5703,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t09', title: 'ESG ratings: meaning and methodology',
+    id: 'esg-19-t09', title: 'ESG rating organisation/ ESG rating providers and ESG methodology',
     key: 'An ESG rating or score evaluates a company, fund or security’s exposure to and management of long-term ESG risks relative to peers; providers weight criteria (industry-specific or industry-agnostic), score performance from disclosures, news, questionnaires and interviews, and combine them, so a good rating means risks are managed well compared with peers.',
     body: [
       { type: 'p', text: 'ESG rating providers (ERPs) collect data from company disclosures, news, third-party reports and questionnaires, and use proprietary methodologies to reduce it to a single score or rating. The final score is typically a sum-product of criteria scores and weights.' },
@@ -5748,7 +5748,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t11', title: 'How MSCI ESG ratings work',
+    id: 'esg-19-t11', title: 'MSCI ESG Ratings',
     key: 'MSCI selects the key issues material to each industry from about 35 issues across ten themes, scores companies 0–10 on each based on exposure and management, weights issues by their likely impact and time horizon (with governance always included), combines them into an industry-adjusted 0–10 score and maps it to AAA–CCC.',
     body: [
       { type: 'list', items: [
@@ -5768,7 +5768,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t12', title: 'Reliability and advantages of ESG ratings',
+    id: 'esg-19-t12', title: 'Advantages of ESG rating',
     key: 'ESG ratings face criticism for opaque data, divergence between providers, retrospective changes and failure to capture geopolitics and human rights (Sberbank was highly rated until the 2022 invasion of Ukraine), yet good ratings bring competitive advantage, cost savings, easier access to capital, supply-chain opportunities and better talent.',
     body: [
       { type: 'casestudy', text: 'Russia’s state-backed Sberbank was rated well by MSCI and Sustainalytics in December 2021, then downgraded or suspended after Russia invaded Ukraine.', ref: 'cs-04' },
@@ -5792,7 +5792,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t13', title: 'Emerging mandates in India',
+    id: 'esg-19-t13', title: 'ESG reporting in india',
     key: 'India’s ESG reporting grew from the MCA’s 2009 voluntary CSR guidelines and the 2011 NVGs to Business Responsibility Reports (top 100 in 2012, top 500 in 2015, top 1,000 in 2019) and the BRSR (May 2021; mandatory for the top 1,000 from FY 2022-23) on the nine NGRBC principles, alongside the Companies Act (ss.134(3)(m), 135, 166(2)), LODR reg 34(3), green and ESG debt rules and ESG fund and rating regulation.',
     body: [
       { type: 'list', items: [
@@ -5816,7 +5816,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t14', title: 'ESG mandates around the world',
+    id: 'esg-19-t14', title: 'ESG regulations around the world',
     key: 'ESG disclosure is becoming mandatory worldwide: the EU’s CSRD with ESRS, SFDR, the Taxonomy and the due diligence directive; ISSB-based climate rules in the UK, Australia, Singapore, Hong Kong and Japan; supply chain laws in Germany and Switzerland; while the US SEC’s 2024 climate rule was stayed and abandoned in 2025.',
     body: [
       { type: 'list', items: [
@@ -5837,7 +5837,7 @@ LEARN.esg['esg-19'] = [
     ]
   },
   {
-    id: 'esg-19-t15', title: 'ESG: the way ahead for companies',
+    id: 'esg-19-t15', title: 'ESG – the way ahead',
     key: 'To prepare for growing mandates and guard against greenwashing, companies should appoint a chief sustainability officer with authority across functions, set aside an ESG budget with the CFO’s support, and assess partners’ sustainability across the supply chain, backed by board-level governance structures such as Nestlé’s and HDFC Bank’s.',
     body: [
       { type: 'list', items: [
@@ -5865,7 +5865,7 @@ LEARN.esg['esg-19'].cases = {
 /* ───────────── Chapter 20 · Integrated Reporting; GRI; BRSR ───────────── */
 LEARN.esg['esg-20'] = [
   {
-    id: 'esg-20-t01', title: 'Integrated reporting and integrated thinking',
+    id: 'esg-20-t01', title: 'Integrated reporting framework',
     key: 'Integrated reporting is “a process founded on integrated thinking that results in a periodic integrated report by an organization about value creation over time”; an integrated report is a concise communication about how strategy, governance, performance and prospects, in the context of the external environment, lead to value creation in the short, medium and long term, aimed primarily at providers of financial capital.',
     body: [
       { type: 'p', text: 'Integrated reporting is part of an evolving corporate reporting system supported by frameworks and standards covering all capitals, regulation and assurance. It brings together material information about strategy, governance, performance and prospects in a way that reflects the commercial, social and environmental context, and shows how the organisation demonstrates stewardship and creates value now and in future.' },
@@ -5880,7 +5880,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t02', title: 'Evolution of the Integrated Reporting Framework',
+    id: 'esg-20-t02', title: 'Evolution of integrated reporting framework',
     key: 'After the 2007–09 crisis exposed short-termism, a 2009 meeting convened by the Prince of Wales led to the IIRC (2010; renamed Council in 2011), a pilot of over 90 businesses, the <IR> Framework (December 2013), a revised Framework (January 2021, for periods from 1 January 2022), the IIRC–SASB merger into the Value Reporting Foundation (June 2021) and transfer to the IFRS Foundation (August 2022).',
     body: [
       { type: 'list', items: [
@@ -5923,7 +5923,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t04', title: 'Guiding Principles of the <IR> Framework',
+    id: 'esg-20-t04', title: 'Guiding Principles',
     key: 'The principles-based <IR> Framework prescribes no KPIs or measurement methods but seven Guiding Principles: strategic focus and future orientation, connectivity of information, stakeholder relationships, materiality, conciseness, reliability and completeness, and consistency and comparability, applied with judgement when they conflict.',
     body: [
       { type: 'p', text: 'The principles-based approach balances flexibility and prescription, recognising different circumstances while allowing enough comparability. Preparers judge which matters are material and how to disclose them, using generally accepted measurement methods where appropriate; information based on other published information must be prepared on the same basis or be easily reconcilable with it.' },
@@ -5940,7 +5940,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t05', title: 'Content Elements of an integrated report',
+    id: 'esg-20-t05', title: 'Content Elements',
     key: 'An integrated report answers eight linked Content Elements, framed as questions rather than a checklist: organisational overview and external environment, governance, business model, risks and opportunities, strategy and resource allocation, performance, outlook, and basis of presentation.',
     body: [
       { type: 'list', items: [
@@ -5970,7 +5970,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t06', title: 'Benefits and challenges of integrated reporting',
+    id: 'esg-20-t06', title: 'Benefits of integrated reporting',
     key: 'Integrated reporting encourages integrated thinking, clearer strategy and business model, one concise report, links between financial and non-financial performance, better risk identification and decisions, lower reputational risk and cost savings over many separate reports; challenges include conciseness, describing the business model through the capitals, data and measurement, lack of standardisation, reluctance to disclose and cost.',
     body: [
       { type: 'h', text: 'Benefits' },
@@ -5997,7 +5997,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t07', title: 'The Global Reporting Initiative and the GRI Standards',
+    id: 'esg-20-t07', title: 'Global reporting initiative framework',
     key: 'GRI, founded in 1997 in Boston by CERES and the Tellus Institute with UNEP support and now headquartered in Amsterdam, provides the global common language for reporting an organisation’s impacts on the economy, environment and people through a modular system of Universal, Sector and Topic Standards.',
     body: [
       { type: 'p', text: 'GRI is an independent international organisation that helps businesses and other bodies take responsibility for their impacts. It remains a collaborating centre of UNEP and works with the UN Global Compact. Its mission is to make sustainability reporting standard practice. Its scope widened over time from environmental to social, economic and governance issues: from guidelines (G1 in 2000 to G4 in 2013) to the GRI Standards (2016), revised in 2021.' },
@@ -6011,7 +6011,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t08', title: 'GRI Universal, Sector and Topic Standards in detail',
+    id: 'esg-20-t08', title: 'GRI Universal Standards',
     key: 'GRI 1 sets out the purpose, key concepts, reporting principles (accuracy, balance, clarity, comparability, completeness, sustainability context, timeliness, verifiability) and requirements; GRI 2 covers the organisation’s profile, activities and workers, governance, strategy, policies and stakeholder engagement; GRI 3 explains how to determine and manage material topics, tested against the Sector Standards.',
     body: [
       { type: 'list', items: [
@@ -6026,7 +6026,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t09', title: 'The GRI reporting process',
+    id: 'esg-20-t09', title: 'Reporting process under GRI framework',
     key: 'An organisation identifies and assesses its actual and potential impacts, prioritises the most significant into material topics (tested against the Sector Standards), reports GRI 2 and GRI 3 disclosures and the Topic Standard disclosures for each material topic, and publishes a GRI content index; it reports “in accordance with” the Standards or, if it cannot meet all requirements, “with reference to” them.',
     body: [
       { type: 'list', items: [
@@ -6059,7 +6059,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t10', title: 'Evolution of ESG reporting in India: from BRR to BRSR',
+    id: 'esg-20-t10', title: 'Evolution of ESG reporting in india',
     key: 'India moved from the MCA’s 2009 voluntary CSR guidelines and the 2011 NVGs to SEBI’s Business Responsibility Report (top 100 in 2012, top 500 under LODR from FY 2016-17, top 1,000 from 2019), the 2019 NGRBC, and the BRSR (May 2021); the BRR was largely a yes/no questionnaire, while the BRSR seeks detailed quantitative and qualitative ESG data drawing on GRI and other frameworks.',
     body: [
       { type: 'list', items: [
@@ -6083,7 +6083,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t11', title: 'BRSR: overview and applicability',
+    id: 'esg-20-t11', title: 'Business responsibility and sustainability reporting',
     key: 'By SEBI’s notification of 5 May 2021 amending LODR regulation 34(2)(f) and circular of 10 May 2021, the top 1,000 listed entities by market capitalisation (as on 31 March) must file a BRSR from FY 2022-23, replacing the BRR (voluntary BRSR in FY 2021-22); other listed entities, including SME-listed ones, may file voluntarily.',
     body: [
       { type: 'list', items: [
@@ -6098,7 +6098,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t12', title: 'Structure of the BRSR and the nine NGRBC principles',
+    id: 'esg-20-t12', title: 'Structure / framework of BRSR',
     key: 'The BRSR has three sections: A, general disclosures (entity, products, operations, employees, group companies, CSR, transparency); B, management and process disclosures (policies, governance, leadership and oversight); and C, principle-wise performance against the nine NGRBC principles, split into mandatory essential indicators and voluntary leadership indicators.',
     body: [
       { type: 'list', items: [
@@ -6141,7 +6141,7 @@ LEARN.esg['esg-20'] = [
     ]
   },
   {
-    id: 'esg-20-t14', title: 'Benefits and challenges of BRSR reporting',
+    id: 'esg-20-t14', title: 'Benefits of BRSR reporting',
     key: 'BRSR reporting improves ESG performance, gives competitive advantage, ensures compliance, strengthens stakeholder engagement, risk management, cost savings, innovation, investor confidence, reputation and long-term value; challenges include differing views of sustainability, multiple frameworks, time and data demands, lack of management understanding, uncertain financial returns and the need for assurance.',
     body: [
       { type: 'h', text: 'Benefits' },

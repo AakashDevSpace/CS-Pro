@@ -29,7 +29,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t02', title: 'Insolvency, bankruptcy and liquidation',
+    id: 'ibc-01-t02', title: 'Concept of insolvency, bankruptcy and liquidation',
     key: 'Insolvency is a state — the debtor cannot pay its debts as they fall due or its assets are less than its liabilities — while bankruptcy is the legal status declared by an adjudicating authority (for individuals, s.79(3) “bankrupt” and s.79(4) “bankruptcy”); for companies an unresolved insolvency ends in liquidation, the closure of the entity and sale of its assets to pay creditors in a fixed order.',
     body: [
       { type: 'p', text: 'The word “bankruptcy” is traced to the Italian banca rotta — the broken bench of a medieval Florentine money-dealer who could not pay. The modern law sets rules for a conflict between creditors and a debtor who cannot pay everyone, so that the value of the business is not destroyed by a race to seize assets.' },
@@ -47,7 +47,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t03', title: 'Insolvency law in the UK and the USA',
+    id: 'ibc-01-t03', title: 'Insolvency framework in UK, USA and india',
     key: 'English law began as a punitive, creditor-only statute (1542) and moved through the Statutes of Anne (discharge of the honest bankrupt) to the Insolvency Act 1986, which introduced the rescue tools of company voluntary arrangements, administration and administrative receivership; US law settled in the federal Bankruptcy Code of 1978 (title 11), with Chapter 7 liquidation, Chapter 11 debtor-in-possession reorganisation and Chapter 15 cross-border cases.',
     body: [
       { type: 'h', text: 'United Kingdom' },
@@ -67,7 +67,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t04', title: 'History of insolvency law in India and the reform committees',
+    id: 'ibc-01-t04', title: 'Historical developments of Insolvency Laws in India',
     key: 'Indian insolvency law began with ss.23–24 of the Government of India Act, 1800 and the 1828 and 1848 Acts, settled into the Presidency Towns Insolvency Act, 1909 and Provincial Insolvency Act, 1920 for individuals, and for companies was split across SICA 1985, the RDDBFI Act 1993, SARFAESI 2002 and the Companies Acts — until the Bankruptcy Law Reforms Committee (2015) drafted the single Code that received assent on 28 May 2016.',
     body: [
       { type: 'list', items: [
@@ -95,7 +95,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t05', title: 'Objectives and application of the Code (s.2)',
+    id: 'ibc-01-t05', title: 'Key Objectives of the Insolvency and Bankruptcy Code, 2016',
     key: 'The Code consolidates and amends the law on reorganisation and insolvency resolution of corporate persons, partnership firms and individuals in a time-bound manner, to maximise the value of assets, promote entrepreneurship and credit and balance stakeholders’ interests; under s.2 it applies to companies, special-Act companies, LLPs, notified bodies, personal guarantors to corporate debtors, partnership and proprietorship firms and other individuals — but not to financial service providers except as notified under s.227.',
     body: [
       { type: 'list', items: [
@@ -116,7 +116,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t06', title: 'How the Code is organised',
+    id: 'ibc-01-t06', title: 'How code is organised?',
     key: 'The Code has 255 sections in five Parts — I Preliminary (ss.1–3); II corporate persons (ss.4–77: CIRP, liquidation, pre-pack, fast track, voluntary liquidation, adjudication, offences); III individuals and firms (ss.78–187); IV regulation of IPs, IPAs and IUs (ss.188–223); V miscellaneous (ss.224–255) — plus schedules amending eleven Acts; for an open-book paper this map is the fastest way into the bare act.',
     body: [
       { type: 'table', label: 'Open-book map', title: 'Parts and chapters of the Code', rows: [
@@ -141,7 +141,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t07', title: 'Salient features: thresholds, timelines, priority and penalties',
+    id: 'ibc-01-t07', title: 'Salient Features of the Insolvency and Bankruptcy Code, 2016',
     key: 'For corporate persons the Code sets a ₹1 crore minimum default (₹10 lakh for MSME pre-packs), a CIRP of 180 days extendable once by 90 within an outer 330 days, a creditor-controlled process run by an insolvency professional, a liquidation waterfall that puts secured creditors and workmen ahead of Government dues, and bars (s.11) on repeat applications by debtors in or recently out of a process.',
     body: [
       { type: 'list', items: [
@@ -163,7 +163,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t08', title: 'The Insolvency and Bankruptcy Board of India (ss.188–198)',
+    id: 'ibc-01-t08', title: 'Insolvency and Bankruptcy Board of India (IBBI)',
     key: 'The IBBI, set up on 1 October 2016 under s.188, is a body corporate that regulates both the profession (IPs, IPAs, IUs) and the processes (CIRP, liquidation, voluntary liquidation, individual insolvency); its chairperson and members hold office for five years or until 65 (s.189), it has civil-court powers for discovery, summons, inspection and commissions (s.196(3)), and it is also the “Authority” for registered valuers under the Companies (Registered Valuers and Valuation) Rules, 2017.',
     body: [
       { type: 'list', items: [
@@ -177,7 +177,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t09', title: 'Insolvency professionals, their agencies and information utilities',
+    id: 'ibc-01-t09', title: 'Insolvency Professionals (IPs)',
     key: 'An insolvency professional (s.3(19)) must be enrolled with an insolvency professional agency (s.206) and registered with the IBBI (s.207); he acts as IRP, RP, liquidator and bankruptcy trustee under the code of conduct in s.208(2); the three IPAs (of ICAI, ICSI and ICMAI) enrol and discipline IPs (s.204); information utilities (s.3(21), s.210) store authenticated financial information, which is the preferred evidence of debt and default (ss.214–215).',
     body: [
       { type: 'h', text: 'Insolvency professionals' },
@@ -206,7 +206,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t10', title: 'Adjudicating authorities and their jurisdiction',
+    id: 'ibc-01-t10', title: 'Adjudicating Authority (AA)',
     key: 'For corporate persons and their personal guarantors the Adjudicating Authority is the NCLT (s.5(1), s.60), with appeal to the NCLAT and then the Supreme Court; for other individuals and firms it is the DRT (s.79(1), s.179), with appeal to the DRAT; the NCLT’s jurisdiction under s.60(5) covers any application or claim by or against the corporate debtor, including claims by or against its subsidiaries situated in India, and civil courts are barred (s.63, s.231).',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '60(5)', name: 'Jurisdiction of the NCLT', text: 'Notwithstanding anything to the contrary in any other law, the National Company Law Tribunal shall have jurisdiction to entertain or dispose of (a) any application or proceeding by or against the corporate debtor or corporate person; (b) any claim made by or against the corporate debtor or corporate person, including claims by or against any of its subsidiaries situated in India; and (c) any question of priorities or any question of law or facts, arising out of or in relation to the insolvency resolution or liquidation proceedings of the corporate debtor or corporate person under this Code.' },
@@ -225,7 +225,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t11', title: 'General definitions in s.3, with the case law on each',
+    id: 'ibc-01-t11', title: 'Definitions in Section 3 of the Code',
     key: 'Section 3 defines terms used across the Code — claim (a right to payment, even if disputed), corporate person (company, LLP or limited-liability body, but not a financial service provider), corporate debtor, creditor (including a decree-holder), debt, default (non-payment of any part or instalment once due), person, secured creditor and security interest — and s.3(37) imports undefined terms from the Contract Act, Partnership Act, SCRA, SEBI Act, RDDBFI Act, LLP Act and Companies Act, 2013.',
     body: [
       { type: 'table', title: 'Section 3 definitions and how courts read them', rows: [
@@ -252,7 +252,7 @@ LEARN.ibc['ibc-01'] = [
     ]
   },
   {
-    id: 'ibc-01-t12', title: 'Financial debt and financial creditors (s.5(7), (8))',
+    id: 'ibc-01-t12', title: 'Definitions in Section 5 of the Code',
     key: 'A financial debt is a debt with interest, if any, disbursed against the consideration for the time value of money — loans, bonds, leases treated as finance leases, receivables sold with recourse, amounts with the commercial effect of borrowing (including amounts raised from real-estate allottees), derivatives, counter-indemnities for guarantees and guarantees for any of these; a financial creditor is the person to whom it is owed or to whom it has been assigned.',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '5(8)', name: 'Financial debt', text: '“Financial debt” means a debt along with interest, if any, which is disbursed against the consideration for the time value of money and includes (a) money borrowed against the payment of interest; (b) any amount raised by acceptance under any acceptance credit facility or its de-materialised equivalent; (c) any amount raised under a note purchase facility or the issue of bonds, notes, debentures, loan stock or similar instruments; (d) the amount of any liability in respect of any lease or hire purchase contract deemed a finance or capital lease under Indian Accounting Standards; (e) receivables sold or discounted other than on non-recourse basis; (f) any amount raised under any other transaction, including any forward sale or purchase agreement, having the commercial effect of a borrowing [Explanation: amounts raised from an allottee under a real estate project are deemed to have the commercial effect of a borrowing]; (g) any derivative transaction (mark-to-market value); (h) any counter-indemnity obligation for a guarantee, indemnity, bond, documentary letter of credit or other instrument issued by a bank or financial institution; (i) the amount of any liability in respect of any guarantee or indemnity for any of the items in (a) to (h).' },
@@ -412,7 +412,7 @@ LEARN.ibc['ibc-01'].cases = {
 /* ───────────── Chapter 2 · Corporate Insolvency Resolution Process ───────────── */
 LEARN.ibc['ibc-02'] = [
   {
-    id: 'ibc-02-t01', title: 'The CIRP at a glance',
+    id: 'ibc-02-t01', title: 'Introduction',
     key: 'The CIRP (ss.6–32A, CIRP Regulations 2016) starts when the NCLT admits an application by a financial creditor, operational creditor or the corporate debtor for a default of at least ₹1 crore; a moratorium follows, an insolvency professional takes over management, financial creditors form the CoC, resolution plans are invited and the CoC approves one by 66% for the NCLT to sanction — within 180 days, extendable once by 90, ordinarily within 330 days — failing which the debtor is liquidated.',
     body: [
       { type: 'table', label: 'Open-book flow', title: 'Stages of a CIRP with the governing provisions', rows: [
@@ -437,7 +437,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t02', title: 'Application by a financial creditor (s.7) and the homebuyer threshold',
+    id: 'ibc-02-t02', title: 'Initiation of corporate insolvency resolution process by financial creditor',
     key: 'A financial creditor, alone or jointly, may apply in Form 1 when a default has occurred — to it or to any other financial creditor of the debtor — attaching the record of default (from an information utility or other evidence) and the name and written consent of a proposed IRP; for allottees of a real-estate project and holders of securities or deposits, the 2020 proviso requires at least 100 of them or 10% of the class, whichever is less, to apply jointly.',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '7(1)', name: 'Initiation by financial creditor', text: 'A financial creditor either by itself or jointly with other financial creditors, or any other person on behalf of the financial creditor as notified by the Central Government, may file an application for initiating corporate insolvency resolution process against a corporate debtor before the Adjudicating Authority when a default has occurred. Explanation: a default includes a default in respect of a financial debt owed not only to the applicant but to any other financial creditor of the corporate debtor. Provisos: for financial creditors under s.21(6A)(a) and (b) [securities and deposits], the application shall be filed jointly by not less than one hundred such creditors in the same class or not less than ten per cent of the total number in the same class, whichever is less; for allottees under a real estate project, jointly by not less than one hundred allottees under the same real estate project or not less than ten per cent of the total number of such allottees under the same project, whichever is less.' },
@@ -490,7 +490,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t04', title: 'Operational creditors: demand notice (s.8) and application (s.9)',
+    id: 'ibc-02-t04', title: 'Insolvency resolution by operational creditor',
     key: 'An operational creditor must first deliver a demand notice (Form 3) or invoice (Form 4); the debtor has ten days to point out a pre-existing dispute or show payment, and only if it does neither may the creditor apply in Form 5 under s.9, which the NCLT must reject if a notice of dispute was received or there is a record of dispute with an IU.',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '8(2)', name: 'Reply to demand notice', text: 'The corporate debtor shall, within a period of ten days of the receipt of the demand notice or copy of the invoice, bring to the notice of the operational creditor (a) existence of a dispute, if any, or record of the pendency of the suit or arbitration proceedings filed before the receipt of such notice or invoice in relation to such dispute; (b) the payment of unpaid operational debt by sending an attested copy of the record of electronic transfer or of encashment of a cheque.' },
@@ -505,7 +505,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t05', title: 'Initiation by the corporate debtor itself (s.10)',
+    id: 'ibc-02-t05', title: 'Initiation of corporate insolvency resolution process by corporate applicant',
     key: 'A corporate debtor that has committed a default may apply in Form 6 through a corporate applicant, with its books of account, a proposed IRP and, since 2020, a special resolution of shareholders (or resolution of three-fourths of partners); the NCLT admits or rejects within 14 days, and a debtor that has not defaulted cannot use s.10 to get a moratorium.',
     body: [
       { type: 'list', items: [
@@ -523,7 +523,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t06', title: 'Suspension of initiation during COVID-19 (s.10A)',
+    id: 'ibc-02-t06', title: 'Suspension of initiation of corporate insolvency resolution process',
     key: 'Section 10A, inserted from 5 June 2020, says no application under ss.7, 9 or 10 shall ever be filed for a default arising on or after 25 March 2020 for six months, extended to one year (up to 24 March 2021); defaults before 25 March 2020 are not covered, and s.66(3) bars wrongful-trading applications by the RP for defaults in that period.',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '10A', name: 'Suspension of initiation of corporate insolvency resolution process', text: 'Notwithstanding anything contained in sections 7, 9 and 10, no application for initiation of corporate insolvency resolution process of a corporate debtor shall be filed, for any default arising on or after 25th March, 2020 for a period of six months or such further period, not exceeding one year from such date, as may be notified in this behalf. Provided that no application shall ever be filed for initiation of CIRP of a corporate debtor for the said default occurring during the said period. Explanation: this section shall not apply to any default committed under sections 7, 9 and 10 before 25th March, 2020.' },
@@ -540,7 +540,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t07', title: 'Withdrawal of an admitted application (s.12A)',
+    id: 'ibc-02-t07', title: 'Withdrawal of application admitted under section 7, 9 or 10',
     key: 'After admission the applicant can withdraw only with the approval of 90% of the CoC’s voting share, by an application through the IRP or RP in Form FA (reg 30A); before the CoC is constituted, the application goes through the IRP to the NCLT without a CoC vote — and once the CoC exists, settlements must follow s.12A, not the NCLT’s or NCLAT’s inherent powers.',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '12A', name: 'Withdrawal of application admitted under section 7, 9 or 10', text: 'The Adjudicating Authority may allow the withdrawal of application admitted under section 7 or section 9 or section 10, on an application made by the applicant with the approval of ninety per cent voting share of the committee of creditors, in such manner as may be specified.' },
@@ -564,7 +564,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t08', title: 'Time limit for completion (s.12) and exclusion of time',
+    id: 'ibc-02-t08', title: 'Time-limit for completion of insolvency resolution process',
     key: 'The CIRP must be completed within 180 days of the insolvency commencement date, extendable once by up to 90 days if the CoC resolves by 66% and the NCLT is satisfied (s.12(2)–(3)); since 2019 it must be completed within 330 days including litigation, but the Supreme Court struck down the word “mandatorily”, so the NCLT can extend beyond 330 days in exceptional cases where the delay is attributable to the tribunal.',
     body: [
       { type: 'list', items: [
@@ -582,7 +582,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t09', title: 'Admission order, public announcement and claims',
+    id: 'ibc-02-t09', title: 'Declaration of moratorium and public announcement',
     key: 'On admission the NCLT declares the moratorium, directs a public announcement and appoints the IRP (s.13); the IRP publishes Form A within three days in an English and a regional newspaper and on the debtor’s and IBBI’s websites, calling for claims within 14 days of his appointment (s.15, reg 6); claims are filed in Forms B to F as on the insolvency commencement date and verified within seven days (regs 7–14).',
     body: [
       { type: 'table', title: 'Claim forms in CIRP', rows: [
@@ -604,7 +604,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t10', title: 'Moratorium (s.14): what it bars and what it does not',
+    id: 'ibc-02-t10', title: 'Moratorium',
     key: 'From the insolvency commencement date until the plan is approved or liquidation is ordered, s.14(1) prohibits suits and proceedings against the corporate debtor (including execution and arbitration), transfer of its assets, enforcement of security (including under SARFAESI) and recovery of property it occupies; essential and critical supplies continue, government licences cannot be cancelled for insolvency if current dues are paid, and the moratorium does not protect sureties or notified financial transactions (s.14(3)).',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '14(1)', name: 'Moratorium', text: 'On the insolvency commencement date, the Adjudicating Authority shall by order declare moratorium for prohibiting all of the following: (a) the institution of suits or continuation of pending suits or proceedings against the corporate debtor including execution of any judgment, decree or order in any court of law, tribunal, arbitration panel or other authority; (b) transferring, encumbering, alienating or disposing of by the corporate debtor any of its assets or any legal right or beneficial interest therein; (c) any action to foreclose, recover or enforce any security interest created by the corporate debtor in respect of its property including any action under the SARFAESI Act, 2002; (d) the recovery of any property by an owner or lessor where such property is occupied by or in the possession of the corporate debtor. Explanation: a licence, permit, registration, quota, concession, clearance or similar grant given by the Central or State Government, local authority, sectoral regulator or any other authority shall not be suspended or terminated on the grounds of insolvency, subject to the condition that there is no default in payment of current dues arising for the use or continuation of the licence or similar grant during the moratorium period.' },
@@ -641,7 +641,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t11', title: 'The interim resolution professional (ss.16–20)',
+    id: 'ibc-02-t11', title: 'Appointment and tenure of interim resolution professional',
     key: 'The NCLT appoints the IRP on the insolvency commencement date — the person proposed by the applicant or, failing that, one recommended by the IBBI within ten days (s.16); management vests in him and the board is suspended (s.17); he collects information, receives claims, constitutes the CoC and takes custody of assets (s.18); personnel must cooperate (s.19); and he must make every endeavour to preserve value and run the debtor as a going concern (s.20).',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '20', name: 'Management of operations of corporate debtor as going concern', text: '(1) The interim resolution professional shall make every endeavour to protect and preserve the value of the property of the corporate debtor and manage the operations of the corporate debtor as a going concern. (2) For the purposes of sub-section (1), the IRP shall have the authority (a) to appoint accountants, legal or other professionals as may be necessary; (b) to enter into contracts on behalf of the corporate debtor or to amend or modify the contracts or transactions which were entered into before the commencement of CIRP; (c) to raise interim finance provided that no security interest shall be created over any encumbered property of the corporate debtor without the prior consent of the creditors whose debt is secured over such encumbered property — such consent not being required where the value of the property is not less than twice the amount of the debt; (d) to issue instructions to personnel of the corporate debtor as may be necessary for keeping it a going concern; and (e) to take all such actions as are necessary to keep the corporate debtor as a going concern.' },
@@ -660,7 +660,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t12', title: 'The resolution professional and actions needing CoC approval (ss.22–28)',
+    id: 'ibc-02-t12', title: 'Appointment of resolution professional',
     key: 'At its first meeting, within seven days of its constitution, the CoC by 66% either confirms the IRP as RP or replaces him (s.22), and it may replace the RP at any time by 66% (s.27); the RP conducts the CIRP and manages the debtor (s.23), with the duties in s.25 — preserve assets, represent the debtor, raise interim finance with approval, appoint advisers, maintain the list of claims, convene meetings, prepare the information memorandum, invite plans and file avoidance applications — and needs 66% prior CoC approval for the major actions in s.28.',
     body: [
       { type: 'list', items: [
@@ -690,7 +690,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t13', title: 'Constitution of the committee of creditors (s.21) and related parties',
+    id: 'ibc-02-t13', title: 'Committee of creditors',
     key: 'The CoC comprises all financial creditors of the corporate debtor except related parties, which have no right of representation, participation or voting (proviso to s.21(2)), unless they are regulated lenders that became related only by converting or substituting debt into equity; classes of creditors such as homebuyers act through an authorised representative (ss.21(6A), 25A); if there are no unrelated financial creditors, reg 16 builds the CoC from the 18 largest operational creditors plus one workmen’s and one employees’ representative.',
     body: [
       { type: 'list', items: [
@@ -709,7 +709,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t14', title: 'CoC meetings, voting and authorised representatives (s.24, s.25A, regs 18–26)',
+    id: 'ibc-02-t14', title: 'Meeting of committee of creditors',
     key: 'The RP convenes CoC meetings, and must convene one on a request by 33% of voting rights; notice of at least five days (reducible to 24 hours, or 48 hours where there is an authorised representative) goes to CoC members, suspended directors and operational creditors whose dues are at least 10% of the debt; quorum is 33%; minutes go out within 48 hours with electronic voting; ordinary decisions need 51%, major ones 66% and withdrawal 90%; an authorised representative votes for a class as more than 50% of those voting instruct.',
     body: [
       { type: 'table', label: 'Voting thresholds', title: 'How much of the CoC’s voting share each decision needs', rows: [
@@ -739,7 +739,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t15', title: 'Information memorandum and valuation (s.29; regs 27, 35, 36)',
+    id: 'ibc-02-t15', title: 'Preparation of information memorandum',
     key: 'The RP prepares an information memorandum on the debtor’s assets, liabilities, financial position and other material facts (s.29, reg 36) and shares it with applicants who give a confidentiality undertaking; two registered valuers appointed within seven days of the RP’s appointment, and not later than the 47th day, estimate fair value and liquidation value (reg 27, 35), and a third may be appointed for an asset class if the estimates differ significantly or the CoC proposes it.',
     body: [
       { type: 'list', items: [
@@ -757,7 +757,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t16', title: 'Inviting plans: Form G, eligibility and s.29A',
+    id: 'ibc-02-t16', title: 'Process of inviting resolution plan by the committee',
     key: 'With the CoC’s approval of eligibility criteria the RP publishes Form G by the 60th day, issues provisional and final lists of prospective resolution applicants, and sends them the information memorandum, evaluation matrix and request for resolution plans (regs 36A, 36B); no person caught by s.29A — undischarged insolvents, wilful defaulters, holders of NPAs over a year old who have not cleared overdues, disqualified directors, persons barred by SEBI, persons connected with avoidable transactions, unenforced guarantors and their connected persons — may submit a plan.',
     body: [
       { type: 'table', label: 'Section 29A', title: 'Who cannot be a resolution applicant', rows: [
@@ -786,7 +786,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t17', title: 'Contents and approval of the resolution plan (s.30, reg 38–39)',
+    id: 'ibc-02-t17', title: 'Approval of resolution plan by the committee',
     key: 'A plan must pay CIRP costs first, give operational creditors at least the higher of their liquidation entitlement and what they would get if the plan value were distributed under s.53, give dissenting financial creditors at least their liquidation entitlement, provide for management, implementation and supervision, and comply with law; under reg 38 it must also address the cause of default and be feasible and viable; the CoC approves by 66%, and its commercial wisdom is not open to judicial review beyond these legal checks.',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '30(2)', name: 'Examination of resolution plan by the resolution professional', text: 'The resolution professional shall examine each resolution plan received by him to confirm that each resolution plan (a) provides for the payment of insolvency resolution process costs in a manner specified by the Board in priority to the payment of other debts of the corporate debtor; (b) provides for the payment of debts of operational creditors in such manner as may be specified by the Board which shall not be less than the higher of (i) the amount to be paid to such creditors in the event of a liquidation under section 53; or (ii) the amount that would have been paid to such creditors if the amount to be distributed under the resolution plan had been distributed in accordance with the order of priority in section 53(1), and for the payment of debts of financial creditors who do not vote in favour of the resolution plan, in such manner as may be specified by the Board, which shall not be less than the amount to be paid to such creditors in accordance with section 53(1) in the event of a liquidation; (c) provides for the management of the affairs of the corporate debtor after approval; (d) the implementation and supervision of the resolution plan; (e) does not contravene any of the provisions of the law for the time being in force; (f) conforms to such other requirements as may be specified by the Board.' },
@@ -818,7 +818,7 @@ LEARN.ibc['ibc-02'] = [
     ]
   },
   {
-    id: 'ibc-02-t18', title: 'NCLT approval, clean slate, appeals and failed plans (ss.31–32A)',
+    id: 'ibc-02-t18', title: 'Effect of approval of the resolution plan by the adjudicating authority',
     key: 'If the NCLT is satisfied that the CoC-approved plan meets s.30(2) and has effective implementation provisions, it approves it, binding the debtor, its employees, members, creditors — including governments and statutory authorities — guarantors and other stakeholders (s.31(1)); claims not in the plan stand extinguished (Ghanashyam Mishra, 2021); appeals lie to the NCLAT on the limited grounds in s.61(3); s.32A protects the debtor and its assets from liability for pre-CIRP offences once control passes to an unconnected new owner.',
     body: [
       { type: 'list', items: [
@@ -932,7 +932,7 @@ LEARN.ibc['ibc-02'].cases = {
 /* ───────────── Chapter 3 · Resolution Strategies ───────────── */
 LEARN.ibc['ibc-03'] = [
   {
-    id: 'ibc-03-t01', title: 'Resolution strategies and the menu in regulation 37',
+    id: 'ibc-03-t01', title: 'Resolution measures under the insolvency and bankruptcy code, 2016',
     key: 'The Code does not prescribe how a debtor must be revived; regulation 37 of the CIRP Regulations lists the measures a resolution plan may use — transfer or sale of assets, merger, amalgamation or demerger, substantial acquisition of shares, cancellation or delisting of shares, modification of security, cure or waiver of breaches, reduction of debt, extension of maturity or change of interest, amendment of constitutional documents, issue of securities, change in products or technology, government approvals, and sale of assets to different applicants — so long as the plan meets s.30(2) and reg 38.',
     body: [
       { type: 'regulation', act: 'IBBI (Insolvency Resolution Process for Corporate Persons) Regulations, 2016', sec: '37', name: 'Resolution plan', text: 'A resolution plan shall provide for the measures, as may be necessary, for insolvency resolution of the corporate debtor for maximization of value of its assets, including but not limited to the following: (a) transfer of all or part of the assets of the corporate debtor to one or more persons; (b) sale of all or part of the assets whether subject to any security interest or not; (ba) restructuring of the corporate debtor, by way of merger, amalgamation and demerger; (c) the substantial acquisition of shares of the corporate debtor, or the merger or consolidation of the corporate debtor with one or more persons; (ca) cancellation or delisting of any shares of the corporate debtor, if applicable; (d) satisfaction or modification of any security interest; (e) curing or waiving of any breach of the terms of any debt due from the corporate debtor; (f) reduction in the amount payable to the creditors; (g) extension of a maturity date or a change in interest rate or other terms of a debt due from the corporate debtor; (h) amendment of the constitutional documents of the corporate debtor; (i) issuance of securities of the corporate debtor, for cash, property, securities, or in exchange for claims or interests, or other appropriate purpose; (j) change in portfolio of goods or services produced or rendered by the corporate debtor; (k) change in technology used by the corporate debtor; (l) obtaining necessary approvals from the Central and State Governments and other authorities; (m) sale of one or more assets of corporate debtor to one or more successful resolution applicants submitting resolution plans for such assets and providing for appropriate treatment of the remaining assets.' },
@@ -948,7 +948,7 @@ LEARN.ibc['ibc-03'] = [
     ]
   },
   {
-    id: 'ibc-03-t02', title: 'External restructuring: mergers, acquisitions and debt-for-equity',
+    id: 'ibc-03-t02', title: 'Corporate restructuring',
     key: 'A plan may merge the corporate debtor into the resolution applicant or a group company (forward or reverse), demerge viable units, acquire control by cancelling or reducing old capital and infusing new equity or debt, or convert creditors’ claims into equity or other securities — all approved through the CoC and NCLT under ss.30–31 rather than a separate scheme under ss.230–232 of the Companies Act.',
     body: [
       { type: 'list', items: [
@@ -1019,7 +1019,7 @@ LEARN.ibc['ibc-03'] = [
     ]
   },
   {
-    id: 'ibc-03-t07', title: 'Resolution through liquidation: sale as a going concern',
+    id: 'ibc-03-t07', title: 'Acquisition of corporate debtor under liquidation through sale of assets as a going concern',
     key: 'Even in liquidation the debtor can be resolved: regulation 32 lets the liquidator sell assets singly, by slump sale, in sets or parcels, or the corporate debtor or its business as a going concern, and regulation 32A requires him to try a going-concern sale first where the CoC recommended it or it maximises value, switching to asset sales if it does not happen within 90 days of the liquidation commencement date.',
     body: [
       { type: 'regulation', act: 'IBBI (Liquidation Process) Regulations, 2016', sec: '32', name: 'Sale of assets', text: 'The liquidator may sell (a) an asset on a standalone basis; (b) the assets in a slump sale; (c) a set of assets collectively; (d) the assets in parcels; (e) the corporate debtor as a going concern; or (f) the business(s) of the corporate debtor as a going concern. Provided that where an asset is subject to security interest, it shall not be sold under any of the clauses (a) to (f) unless the security interest therein has been relinquished to the liquidation estate.' },
@@ -1122,7 +1122,7 @@ LEARN.ibc['ibc-03'].cases = {
 /* ───────────── Chapter 4 · Fast Track Corporate Insolvency Resolution Process ───────────── */
 LEARN.ibc['ibc-04'] = [
   {
-    id: 'ibc-04-t01', title: 'What the fast track process is and who qualifies (s.55)',
+    id: 'ibc-04-t01', title: 'Fast track corporate insolvency resolution process',
     key: 'The fast track CIRP (ss.55–58) is a shorter CIRP — 90 days plus one extension of up to 45 days — available only for corporate debtors notified under s.55(2): by the notification of 14 June 2017, small companies under s.2(85) of the Companies Act, start-ups (other than partnership firms) as defined by the Ministry of Commerce and Industry, and unlisted companies with total assets of not more than ₹1 crore in the previous year’s financial statements.',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '55', name: 'Fast track corporate insolvency resolution process', text: '(1) A corporate insolvency resolution process carried out in accordance with this Chapter shall be called as fast track corporate insolvency resolution process. (2) An application for fast track corporate insolvency resolution process may be made in respect of the following corporate debtors, namely: (a) a corporate debtor with assets and income below a level as may be notified by the Central Government; or (b) a corporate debtor with such class of creditors or such amount of debt as may be notified by the Central Government; or (c) such other category of corporate persons as may be notified by the Central Government.' },
@@ -1137,7 +1137,7 @@ LEARN.ibc['ibc-04'] = [
     ]
   },
   {
-    id: 'ibc-04-t02', title: 'Time limit and extension (s.56)',
+    id: 'ibc-04-t02', title: 'Time period for completion of fast track corporate insolvency resolution process',
     key: 'A fast track CIRP must be completed within 90 days of the insolvency commencement date; if the CoC resolves by 75% of voting share, the RP applies and the NCLT may extend it once by up to 45 days — so the outer limit is 135 days, against 180 + 90 (330 overall) days in a regular CIRP.',
     body: [
       { type: 'section', act: 'Insolvency and Bankruptcy Code, 2016', sec: '56', name: 'Time period for completion of fast track corporate insolvency resolution process', text: '(1) Subject to the provisions of sub-section (3), the fast track corporate insolvency resolution process shall be completed within a period of ninety days from the insolvency commencement date. (2) The resolution professional shall file an application to the Adjudicating Authority to extend the period of the fast track corporate insolvency resolution process beyond ninety days if instructed to do so by a resolution passed at a meeting of the committee of creditors and supported by a vote of seventy-five per cent of the voting share. (3) On receipt of an application under sub-section (2), if the Adjudicating Authority is satisfied that the subject matter of the case is such that fast track corporate insolvency resolution process cannot be completed within a period of ninety days, it may, by order, extend the duration of such process beyond the said period of ninety days by such further period, as it thinks fit, but not exceeding forty-five days. Provided that any extension of the fast track corporate insolvency resolution process under this section shall not be granted more than once.' },
@@ -1171,7 +1171,7 @@ LEARN.ibc['ibc-04'] = [
     ]
   },
   {
-    id: 'ibc-04-t04', title: 'The resolution professional: eligibility, independence and access (FIRP regs 3–5)',
+    id: 'ibc-04-t04', title: 'Eligibility for Resolution Professional (Regulation 3)',
     key: 'An insolvency professional can be the RP in a fast track process only if he and every partner or director of his insolvency professional entity are independent of the corporate debtor and not under a restraint order of the IBBI; independence means eligibility to be an independent director under s.149, not being a related party, and not having been an employee, partner or proprietor of the debtor’s auditing, secretarial or cost-audit firm, or of a legal or consulting firm that did business worth 10% or more of its turnover with the debtor in the past three years.',
     body: [
       { type: 'list', items: [
@@ -1183,7 +1183,7 @@ LEARN.ibc['ibc-04'] = [
     ]
   },
   {
-    id: 'ibc-04-t05', title: 'Public announcement and claims in fast track (FIRP regs 6–15)',
+    id: 'ibc-04-t05', title: 'Public Announcement (Regulation 6)',
     key: 'The IRP makes the public announcement in Form A within three days of appointment, giving a last date for claims ten days from his appointment; claims are filed in Forms B (operational), C (financial, electronic), D and E (workmen and employees) and F (others), verified as on the fast track commencement date within seven days of the last date, and a late financial creditor joins the CoC from admission of its claim without unsettling earlier decisions.',
     body: [
       { type: 'list', items: [
@@ -1197,7 +1197,7 @@ LEARN.ibc['ibc-04'] = [
     ]
   },
   {
-    id: 'ibc-04-t06', title: 'Committee of creditors and meetings in fast track (FIRP regs 16–25)',
+    id: 'ibc-04-t06', title: 'Meetings of the committee (Regulation 18)',
     key: 'The IRP files a report certifying the constitution of the CoC within 21 days of his appointment and convenes the first meeting within seven days of that report (reg 17); meetings need at least seven days’ notice (reducible by the CoC to not less than 24 hours), a 33% quorum, minutes within 48 hours and electronic voting open for 24 hours; where there are no unrelated financial creditors, the CoC is the 18 largest operational creditors plus one workmen’s and one employees’ representative (reg 16).',
     body: [
       { type: 'list', items: [
@@ -1211,7 +1211,7 @@ LEARN.ibc['ibc-04'] = [
     ]
   },
   {
-    id: 'ibc-04-t07', title: 'Valuation, costs and resolution plans in fast track (FIRP regs 26–39)',
+    id: 'ibc-04-t07', title: 'Appointment of Registered Valuer (Regulation 26)',
     key: 'In fast track the RP appoints a registered valuer within seven days of his appointment to estimate fair value and liquidation value (regs 26, 34); costs of the IRP and RP and of essential supplies — electricity, water, telecom and IT not directly used in output — are fast track process costs (regs 30–33); the RP issues the invitation with an evaluation matrix at least 15 days before the last date for plans (reg 35A), and plans must pay process costs in priority and pay operational and dissenting financial creditors at least their statutory floors (reg 37 with s.30(2)).',
     body: [
       { type: 'list', items: [
@@ -1283,7 +1283,7 @@ LEARN.ibc['ibc-04'].cases = {
 /* ───────────── Chapter 5 · Liquidation of Corporate Person ───────────── */
 LEARN.ibc['ibc-05'] = [
   {
-    id: 'ibc-05-t01', title: 'When liquidation is ordered (s.33)',
+    id: 'ibc-05-t01', title: 'Initiation of liquidation',
     key: 'The NCLT orders liquidation when no resolution plan is received before the CIRP period ends, when it rejects a plan under s.31 for non-compliance, when the CoC by 66% decides to liquidate at any time before a plan is confirmed, or when an approved plan is contravened and an affected person applies; the order bars new suits against the debtor without NCLT leave, discharges officers and employees (except where the business continues), and ends the moratorium of the CIRP.',
     body: [
       { type: 'table', label: 'Triggers', title: 'Four routes into liquidation', rows: [
@@ -1302,7 +1302,7 @@ LEARN.ibc['ibc-05'] = [
     ]
   },
   {
-    id: 'ibc-05-t02', title: 'The liquidator: appointment, fee and powers (ss.34–35)',
+    id: 'ibc-05-t02', title: 'Appointment of liquidator and fee to be paid',
     key: 'The resolution professional ordinarily becomes the liquidator on giving written consent, unless the NCLT replaces him — for instance where the CoC by 66% asks, or the IBBI recommends another IP — and all powers of the board, key managerial personnel and partners vest in the liquidator, who conducts the liquidation under s.35: verifying claims, taking custody of assets, carrying on business for beneficial liquidation, selling assets, raising money, suing in the debtor’s name, investigating its affairs and applying to avoid transactions.',
     body: [
       { type: 'list', items: [
@@ -1316,7 +1316,7 @@ LEARN.ibc['ibc-05'] = [
     ]
   },
   {
-    id: 'ibc-05-t03', title: 'Public announcement, reports and the stakeholders’ consultation committee',
+    id: 'ibc-05-t03', title: 'Public announcement by liquidator',
     key: 'Within five days of appointment the liquidator publishes Form B calling for claims, with 30 days from the liquidation commencement date as the last date (reg 12); he files a preliminary report within 75 days, an asset memorandum, progress reports, asset sale reports and minutes of consultations (regs 5, 13, 15, 34, 36); and within 60 days of the liquidation commencement date he constitutes a stakeholders’ consultation committee (SCC) that advises on sale, fees and valuation (reg 31A).',
     body: [
       { type: 'list', items: [
@@ -1353,7 +1353,7 @@ LEARN.ibc['ibc-05'] = [
     ]
   },
   {
-    id: 'ibc-05-t04', title: 'The liquidation estate (s.36)',
+    id: 'ibc-05-t04', title: 'Liquidation estate',
     key: 'The liquidator holds the liquidation estate in trust for creditors: all assets the debtor owns (tangible, intangible, in India or abroad, including its shares in subsidiaries, any security interest it holds and amounts recovered from avoidance proceedings), but not assets held in trust or under contract for third parties, assets of its subsidiaries, sums due to workmen or employees from provident, pension and gratuity funds, assets in security collateral held by financial-sector entities, personal assets of shareholders or partners, or other notified assets.',
     body: [
       { type: 'table', title: 'Section 36: in and out of the estate', rows: [
@@ -1369,7 +1369,7 @@ LEARN.ibc['ibc-05'] = [
     ]
   },
   {
-    id: 'ibc-05-t05', title: 'Claims in liquidation (ss.37–42)',
+    id: 'ibc-05-t05', title: 'Consolidation of claims',
     key: 'Creditors submit claims with proof within 30 days of the liquidation commencement date — claims already admitted in the CIRP are carried into liquidation unless updated (reg 16, Forms C to G); the liquidator verifies them within 30 days of the last date, admits or rejects them in whole or part with reasons communicated within seven days (s.40), values them as on the liquidation commencement date (s.41), files the list of stakeholders within 45 days of the last date, and a creditor may appeal to the NCLT against his decision within 14 days of receiving it (s.42).',
     body: [
       { type: 'table', title: 'Claim forms in liquidation (Liquidation Regulations)', rows: [
@@ -1397,7 +1397,7 @@ LEARN.ibc['ibc-05'] = [
     ]
   },
   {
-    id: 'ibc-05-t06', title: 'Secured creditors in liquidation (s.52; reg 21A)',
+    id: 'ibc-05-t06', title: 'Secured creditor in liquidation proceedings',
     key: 'A secured creditor may either relinquish its security to the liquidation estate and share in proceeds under s.53, or realise the security itself — in which case it must tell the liquidator, prove its interest, pay its share of CIRP costs and of workmen’s dues out of the proceeds, account for any surplus to the liquidator, and claim any shortfall as an unsecured creditor; under reg 21A a creditor that does not intimate its choice in time is deemed to have relinquished.',
     body: [
       { type: 'list', items: [
@@ -1412,7 +1412,7 @@ LEARN.ibc['ibc-05'] = [
     ]
   },
   {
-    id: 'ibc-05-t07', title: 'Distribution of assets: the waterfall (s.53)',
+    id: 'ibc-05-t07', title: 'Distribution of the assets',
     key: 'Proceeds of liquidation are distributed in a strict order — CIRP and liquidation costs; then workmen’s dues for 24 months and debts of secured creditors that relinquished security, equally; then employees’ wages for 12 months; then unsecured financial creditors; then government dues for two years and secured creditors’ unpaid shortfall; then other debts; then preference shareholders; then equity — each class paid in full before the next, and pro rata within a class when insufficient (s.53(1)–(2)); contractual subordination between creditors is disregarded.',
     body: [
       { type: 'table', label: 'Section 53(1)', title: 'Order of priority', rows: [
@@ -1438,7 +1438,7 @@ LEARN.ibc['ibc-05'] = [
     ]
   },
   {
-    id: 'ibc-05-t08', title: 'Avoidance transactions and fraudulent or wrongful trading (ss.43–51, 66)',
+    id: 'ibc-05-t08', title: 'Preferential transactions and relevant time',
     key: 'The liquidator (or RP) must apply to the NCLT to set aside preferential transactions (relevant time two years for related parties, one year for others), undervalued transactions (same periods), transactions defrauding creditors (no time limit), and extortionate credit transactions (two years), and may seek orders against persons who carried on business with intent to defraud creditors or allowed the debtor to trade when they knew insolvency could not be avoided (s.66); recoveries form part of the estate, and these applications survive the end of the CIRP.',
     body: [
       { type: 'table', title: 'Avoidable transactions at a glance', rows: [
@@ -1464,7 +1464,7 @@ LEARN.ibc['ibc-05'] = [
     ]
   },
   {
-    id: 'ibc-05-t09', title: 'Completion, final report and dissolution (s.54; regs 44–46)',
+    id: 'ibc-05-t09', title: 'Completion of liquidation',
     key: 'The liquidator should liquidate the debtor within one year of the liquidation commencement date (reg 44, now with model timelines and NCLT permission to continue on reasons), then prepares a final report and applies with a Form H compliance certificate for dissolution — or for closure where the debtor was sold as a going concern — and the NCLT orders the debtor dissolved from the date of its order, a copy of which goes to the registering authority within seven days (s.54(3)); unclaimed money goes to the Corporate Liquidation Account.',
     body: [
       { type: 'list', items: [
@@ -1537,7 +1537,7 @@ LEARN.ibc['ibc-05'].cases = {
 /* ───────────── Chapter 6 · Voluntary Liquidation of Companies ───────────── */
 LEARN.ibc['ibc-06'] = [
   {
-    id: 'ibc-06-t01', title: 'Voluntary liquidation: who can use it and why (s.59(1)–(2))',
+    id: 'ibc-06-t01', title: 'Voluntary liquidation of corporate persons',
     key: 'A corporate person that intends to liquidate itself and has not committed any default may start voluntary liquidation under s.59 and the IBBI (Voluntary Liquidation Process) Regulations, 2017; it is a members’ process for solvent entities — the company must have no debt or be able to pay all its debts in full from the sale of its assets, and must not be liquidated to defraud anyone.',
     body: [
       { type: 'p', text: 'Voluntary liquidation is the exit route for a healthy company, LLP or other corporate person that simply wants to close: its purpose is over, its business has become unviable, the promoters cannot manage it any more, a contract it existed for has ended, or it has had no operations for years and compliance costs are pointless. Unlike CIRP or insolvent liquidation, creditors do not start it and are not in control; the members decide, an insolvency professional is appointed as liquidator, and creditors only approve where the company owes them money.' },
@@ -1599,7 +1599,7 @@ LEARN.ibc['ibc-06'] = [
     ]
   },
   {
-    id: 'ibc-06-t03', title: 'Commencement, notice to ROC and IBBI, and effect (s.59(4)–(6); reg 4)',
+    id: 'ibc-06-t03', title: 'Initiation of Liquidation',
     key: 'The company must notify the Registrar of Companies and the IBBI within seven days of the resolution (or of the creditors’ approval); voluntary liquidation is deemed to commence on the date of the special resolution, subject to creditor approval; from then the company stops business except what is needed for a beneficial winding up but continues to exist until the NCLT dissolves it, and ss.35–53 and Chapter VII apply with necessary modifications.',
     body: [
       { type: 'list', items: [
@@ -1652,7 +1652,7 @@ LEARN.ibc['ibc-06'] = [
     ]
   },
   {
-    id: 'ibc-06-t05', title: 'Public announcement and reports (regs 9, 14; reporting)',
+    id: 'ibc-06-t05', title: 'Public Announcement by Liquidator',
     key: 'Within five days of the liquidation commencement date the liquidator makes a public announcement in Form A — in one English and one regional newspaper with wide circulation where the registered and principal offices are, on the corporate person’s website and on the IBBI website — calling for claims by a last date 30 days from commencement; he files a Preliminary Report within 45 days of commencement, an Annual Status Report if the process runs beyond a year, minutes of consultations, and a Final Report.',
     body: [
       { type: 'list', items: [
@@ -1666,7 +1666,7 @@ LEARN.ibc['ibc-06'] = [
     ]
   },
   {
-    id: 'ibc-06-t06', title: 'Claims and their proof (regs 15–30)',
+    id: 'ibc-06-t06', title: 'Claims',
     key: 'Every stakeholder proves its claim, with interest, as on the liquidation commencement date; financial creditors must file only by electronic means in Form C, while operational creditors (Form B), workmen and employees (Form D) and other stakeholders (Form F) may file in person, by post or electronically; a secured creditor proves its security from information-utility records, the ROC’s charge certificate, CERSAI registration or other documents; the liquidator verifies claims within 30 days of the last date and a creditor may appeal to the NCLT under s.42.',
     body: [
       { type: 'table', label: 'Claim forms', title: 'Voluntary Liquidation Regulations, Schedule I', rows: [
@@ -1698,7 +1698,7 @@ LEARN.ibc['ibc-06'] = [
     ]
   },
   {
-    id: 'ibc-06-t07', title: 'Sale, bank account and distribution (regs 31–35)',
+    id: 'ibc-06-t07', title: 'Manner of sale',
     key: 'The liquidator values and sells assets in the manner and mode approved by the corporate person, pays every receipt into a scheduled-bank account “in voluntary liquidation” by the next working day, makes payments above ₹5,000 only by cheque or online transfer, deducts liquidation costs and distributes the proceeds within six months of receipt in the s.53 order, and may, with the corporate person’s approval, distribute in kind an asset that cannot readily be sold.',
     body: [
       { type: 'list', items: [
@@ -1717,7 +1717,7 @@ LEARN.ibc['ibc-06'] = [
     ]
   },
   {
-    id: 'ibc-06-t08', title: 'Completion, unclaimed amounts, suspension and dissolution (regs 37–41; s.59(7)–(9))',
+    id: 'ibc-06-t08', title: 'Completion of liquidation',
     key: 'The liquidator should complete the process and file the Final Report within 270 days of commencement where creditors approved the resolution, and within 90 days in other cases; unclaimed dividends and undistributed proceeds go into the Corporate Voluntary Liquidation Account maintained by the IBBI before the dissolution application (late deposit carries 12% interest); if he finds the person cannot pay its debts in full or the liquidation is meant to defraud, he applies to the NCLT to suspend the process; on completion the NCLT dissolves the person and the order goes to the registrar within 14 days.',
     body: [
       { type: 'table', label: 'Numbers', title: 'Completion and closure', rows: [
@@ -1754,7 +1754,7 @@ LEARN.ibc['ibc-06'] = [
     ]
   },
   {
-    id: 'ibc-06-t09', title: 'Step-by-step timeline of voluntary liquidation',
+    id: 'ibc-06-t09', title: 'Broad steps involved in the voluntary liquidation',
     key: 'Board meeting and declaration (T) → EGM special resolution within four weeks (T+28 = liquidation commencement) → creditors’ approval within seven days → ROC and IBBI notice within seven days → public announcement within five days → claims by 30 days → preliminary report by 45 days → verification in 30 days and stakeholder list in 45 days from the last claim date → distribution within six months of each receipt → Final Report and dissolution application within 270 or 90 days → dissolution order sent to the registrar within 14 days.',
     body: [
       { type: 'table', label: 'Timeline', title: 'From board meeting to dissolution', rows: [
@@ -1838,7 +1838,7 @@ LEARN.ibc['ibc-06'].cases = {
 /* ───────────── Chapter 7 · Adjudication and Appeals for Corporate Persons ───────────── */
 LEARN.ibc['ibc-07'] = [
   {
-    id: 'ibc-07-t01', title: 'The Adjudicating Authority for corporate persons (s.60(1)–(3))',
+    id: 'ibc-07-t01', title: 'Adjudicating authority for corporate persons',
     key: 'For insolvency resolution and liquidation of corporate persons, including their corporate and personal guarantors, the Adjudicating Authority is the NCLT bench with territorial jurisdiction over the place of the registered office; once a corporate debtor’s CIRP or liquidation is pending before an NCLT, applications against its corporate or personal guarantors must be filed before that same NCLT, and such proceedings pending elsewhere stand transferred to it.',
     body: [
       { type: 'list', items: [
@@ -1872,7 +1872,7 @@ LEARN.ibc['ibc-07'] = [
     ]
   },
   {
-    id: 'ibc-07-t02', title: 'What the NCLT can decide: s.60(5) and its limits',
+    id: 'ibc-07-t02', title: 'NCLT benches & their jurisdiction',
     key: 'Notwithstanding any other law, the NCLT may entertain any application or proceeding by or against the corporate debtor, any claim by or against it — including claims by or against its subsidiaries situated in India — and any question of priorities, law or fact arising out of or in relation to the insolvency resolution or liquidation; but this residuary power reaches only disputes that arise from or relate to the insolvency, not ordinary contractual or public-law disputes.',
     body: [
       { type: 'list', items: [
@@ -1902,7 +1902,7 @@ LEARN.ibc['ibc-07'] = [
     ]
   },
   {
-    id: 'ibc-07-t04', title: 'Appeal to the NCLAT (s.61)',
+    id: 'ibc-07-t04', title: 'Appeals and appellate authority',
     key: 'Any person aggrieved by an NCLT order under Part II may appeal to the NCLAT within 30 days, extendable by not more than 15 days for sufficient cause; an order approving a resolution plan can be challenged only on the five grounds in s.61(3), and a liquidation order only for material irregularity or fraud (s.61(4)); limitation runs from the date the order is pronounced, not from when a certified copy is obtained.',
     body: [
       { type: 'table', label: 'Section 61', title: 'Appeals to the NCLAT', rows: [
@@ -1933,7 +1933,7 @@ LEARN.ibc['ibc-07'] = [
     ]
   },
   {
-    id: 'ibc-07-t05', title: 'Appeal to the Supreme Court and the map of appeals (s.62)',
+    id: 'ibc-07-t05', title: 'Appeal to supreme court',
     key: 'Any person aggrieved by an NCLAT order may appeal to the Supreme Court on a question of law within 45 days of receipt, which the Court may extend by up to 15 days for sufficient cause; there is no appeal on pure questions of fact, and the Supreme Court can do complete justice under Article 142, as in Lokhandwala and Jet Airways.',
     body: [
       { type: 'table', label: 'Appeal map', title: 'Who hears what under the Code (corporate persons)', rows: [
@@ -1954,7 +1954,7 @@ LEARN.ibc['ibc-07'] = [
     ]
   },
   {
-    id: 'ibc-07-t06', title: 'Bar on civil courts, time limits and injunctions (ss.63–64)',
+    id: 'ibc-07-t06', title: 'Civil court not to have jurisdiction',
     key: 'No civil court or authority may entertain any suit or proceeding on a matter within the NCLT’s or NCLAT’s jurisdiction under the Code (s.63), and no court, tribunal or authority may grant an injunction against action taken under the Code’s powers (s.64(2)); where the NCLT or NCLAT cannot dispose of a matter in time, it records reasons and its President or Chairperson may extend the period by up to ten days (s.64(1)).',
     body: [
       { type: 'list', items: [
@@ -1967,7 +1967,7 @@ LEARN.ibc['ibc-07'] = [
     ]
   },
   {
-    id: 'ibc-07-t07', title: 'Fraudulent or malicious initiation (s.65) and the NCLT’s punitive powers',
+    id: 'ibc-07-t07', title: 'Fraudulent or malicious initiation of proceedings',
     key: 'A person who starts CIRP or liquidation fraudulently or with malicious intent for a purpose other than resolution or liquidation, who starts voluntary liquidation to defraud any person, or who starts a pre-pack fraudulently or maliciously, may be penalised by the NCLT ₹1 lakh to ₹1 crore; but a complete application under ss.7, 9 or 10 cannot be rejected merely by alleging improper motive — s.65 needs proof of fraud or malice.',
     body: [
       { type: 'table', label: 'Section 65', title: 'Penalties for abuse of process', rows: [
@@ -1992,7 +1992,7 @@ LEARN.ibc['ibc-07'] = [
     ]
   },
   {
-    id: 'ibc-07-t08', title: 'Fraudulent and wrongful trading (ss.66–67)',
+    id: 'ibc-07-t08', title: 'Fraudulent trading or wrongful trading',
     key: 'If business was carried on to defraud creditors or for any fraudulent purpose, the NCLT may, on the RP’s or liquidator’s application, order anyone knowingly party to it to contribute to the debtor’s assets (fraudulent trading, s.66(1)); and it may order a director or partner to contribute where, before insolvency commencement, he knew or ought to have known that CIRP could not reasonably be avoided and failed to exercise due diligence to minimise creditors’ losses (wrongful trading, s.66(2)); s.67 lets it charge the liability on the person’s assets and subordinate his debts.',
     body: [
       { type: 'table', label: 'Compare', title: 'Fraudulent vs wrongful trading', rows: [
@@ -2014,7 +2014,7 @@ LEARN.ibc['ibc-07'] = [
     ]
   },
   {
-    id: 'ibc-07-t09', title: 'Application to Adjudicating Authority Rules, 2016: forms and filing',
+    id: 'ibc-07-t09', title: 'The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016',
     key: 'Financial creditors apply under s.7 in Form 1, operational creditors deliver a demand notice in Form 3 (or an invoice with Form 4) and apply in Form 5, corporate applicants apply in Form 6, and the proposed IRP’s consent is in Form 2; the applicant serves a copy on the corporate debtor’s registered office and on the IBBI before filing, may withdraw before admission under rule 8, and pays the fee in the Schedule.',
     body: [
       { type: 'table', label: 'Forms', title: 'Who files what (AA Rules, 2016)', rows: [
@@ -2131,7 +2131,7 @@ LEARN.ibc['ibc-07'].cases = {
 /* ───────────── Chapter 8 · Pre-Packaged Insolvency Resolution Process ───────────── */
 LEARN.ibc['ibc-08'] = [
   {
-    id: 'ibc-08-t01', title: 'Why a pre-pack, and who can use it (s.54A(1))',
+    id: 'ibc-08-t01', title: 'Pre-packaged insolvency resolution process',
     key: 'The pre-packaged insolvency resolution process (PPIRP), added by Chapter III-A (ss.54A–54P) from 4 April 2021, lets a corporate debtor classified as a micro, small or medium enterprise under s.7(1) of the MSMED Act, 2006 agree a resolution plan with its unrelated financial creditors before going to the NCLT, keep running its business (debtor in possession, creditor in control) and close the process in 120 days; the minimum default is ₹10 lakh.',
     body: [
       { type: 'p', text: 'A pre-pack joins the speed and privacy of an out-of-court workout to the binding force of a court process. The debtor and its main creditors negotiate first; only then does the debtor file, with a base resolution plan already in hand. The NCLT admits it quickly, a moratorium protects the business, the plan is tested against outside offers if needed, and the approved plan binds everyone, including dissenting creditors. India introduced it for MSMEs during the pandemic, when fresh CIRPs were suspended (s.10A), to give honest small-business owners a way to restructure while keeping control.' },
@@ -2152,7 +2152,7 @@ LEARN.ibc['ibc-08'] = [
     ]
   },
   {
-    id: 'ibc-08-t02', title: 'Conditions before filing (s.54A(2)–(4))',
+    id: 'ibc-08-t02', title: 'Corporate debtors eligible for pre-packaged insolvency resolution process (Section 54A)',
     key: 'The debtor must have defaulted under s.4, must not have gone through a pre-pack or completed a CIRP in the last three years, must not be in CIRP or under a liquidation order, and must be eligible under s.29A; unrelated financial creditors holding at least 66% in value must propose and approve the resolution professional and approve the filing; a majority of directors must declare that the application will be filed within 90 days and is not meant to defraud; members must pass a special resolution (or three-fourths of partners a resolution); and the creditors must first receive the declaration, the resolution and a base resolution plan.',
     body: [
       { type: 'table', label: 'Section 54A(2)', title: 'Conditions for a pre-pack', rows: [
@@ -2187,7 +2187,7 @@ LEARN.ibc['ibc-08'] = [
     ]
   },
   {
-    id: 'ibc-08-t03', title: 'The resolution professional: eligibility, pre-filing duties and costs (s.54B; reg 7)',
+    id: 'ibc-08-t03', title: 'Eligibility for Resolution Professional',
     key: 'The proposed RP, who must give consent in Form P1 and be independent of the debtor (with a stricter 5% turnover test for legal or consulting firms), must from the date of the creditors’ approval report whether the debtor meets s.54A and whether the base plan conforms to s.54K, and file reports with the IBBI; his fee for this stage becomes a PPIRP cost if the application is admitted, and is borne by the debtor if it is not filed in time or is rejected.',
     body: [
       { type: 'list', items: [
@@ -2202,7 +2202,7 @@ LEARN.ibc['ibc-08'] = [
     ]
   },
   {
-    id: 'ibc-08-t04', title: 'Application, admission, timelines and moratorium (ss.54C–54E)',
+    id: 'ibc-08-t04', title: 'Application to initiate pre-packaged insolvency resolution process (Section 54C)',
     key: 'The corporate applicant files with the declaration, resolution, creditors’ approval, the RP’s consent and report, a declaration on possible avoidance or fraudulent-trading transactions and information on the books; the NCLT admits or rejects within 14 days (after giving seven days to cure defects); the process must end within 120 days, the CoC-approved plan must reach the NCLT within 90 days, and on admission the NCLT declares a moratorium and appoints the RP, who makes a public announcement within two days.',
     body: [
       { type: 'list', items: [
@@ -2229,7 +2229,7 @@ LEARN.ibc['ibc-08'] = [
     ]
   },
   {
-    id: 'ibc-08-t05', title: 'RP’s duties and powers; list of claims and PIM (ss.54F–54G)',
+    id: 'ibc-08-t05', title: 'Duties and powers of resolution professional during pre-packaged insolvency resolution process (Section 54F)',
     key: 'The RP confirms the debtor’s list of claims, informs creditors and keeps the list updated, monitors management, reports breaches by the board to the CoC, constitutes and convenes the CoC, prepares the information memorandum from the debtor’s preliminary information memorandum and files avoidance and fraudulent-trading applications; the debtor must submit the list of claims and a PIM within two days, and promoters, directors or those who authorised them are personally liable to compensate anyone harmed by material omissions or misleading statements.',
     body: [
       { type: 'table', label: 'Section 54F', title: 'RP: duties and powers', rows: [
@@ -2251,7 +2251,7 @@ LEARN.ibc['ibc-08'] = [
     ]
   },
   {
-    id: 'ibc-08-t06', title: 'Debtor in possession, the CoC, and handing control to the RP (ss.54H–54J)',
+    id: 'ibc-08-t06', title: 'Management of affairs of corporate debtor (Section 54H)',
     key: 'During a pre-pack the board or partners keep managing the debtor, must protect its assets and run it as a going concern, and need the CoC’s prior approval for transactions above its threshold; the RP constitutes the CoC within seven days and holds the first meeting within seven more; if the CoC, by 66%, resolves to vest management in the RP, the NCLT will do so where it finds the affairs have been conducted fraudulently or grossly mismanaged, and CIRP-style provisions then apply.',
     body: [
       { type: 'list', items: [
@@ -2271,7 +2271,7 @@ LEARN.ibc['ibc-08'] = [
     ]
   },
   {
-    id: 'ibc-08-t07', title: 'Base plan, Swiss challenge and CoC approval (s.54K)',
+    id: 'ibc-08-t07', title: 'Consideration and approval of resolution plan (Section 54K)',
     key: 'The debtor submits its base resolution plan to the RP within two days; if the plan does not impair operational creditors’ claims the CoC may approve it straight away by 66%; otherwise, or if the CoC does not approve it, the RP invites competing plans, the CoC picks the best, and that plan wins outright only if it is “significantly better” than the base plan — failing which the two compete (a Swiss challenge); the CoC may require promoters to dilute their stake where claims are impaired, and must record reasons if it does not.',
     body: [
       { type: 'list', items: [
@@ -2288,7 +2288,7 @@ LEARN.ibc['ibc-08'] = [
     ]
   },
   {
-    id: 'ibc-08-t08', title: 'NCLT approval, appeal, termination and conversion to CIRP (ss.54L–54P)',
+    id: 'ibc-08-t08', title: 'Approval of resolution plan (Section 54L)',
     key: 'The NCLT approves a CoC-approved plan that meets s.30(2) within 30 days (satisfying itself on implementation) and it binds everyone as under s.31; if management had been vested in the RP and the plan leaves control with the promoters, it must reject the plan and order liquidation; appeals lie on s.61(3) grounds; on a 66% CoC vote or failure to approve a plan in time the NCLT terminates the process (the debtor bears the costs) or, on a 66% vote before approval, converts it into a CIRP treated as a s.7 admission.',
     body: [
       { type: 'table', label: 'Outcomes', title: 'How a pre-pack ends', rows: [
@@ -2309,7 +2309,7 @@ LEARN.ibc['ibc-08'] = [
     ]
   },
   {
-    id: 'ibc-08-t09', title: 'CIRP and pre-pack compared',
+    id: 'ibc-08-t09', title: 'Difference between Corporate Insolvency Resolution Process (CIRP) and Pre-Packaged Insolvency Resolution Process (PPIRP)',
     key: 'A pre-pack differs from CIRP in being limited to MSMEs, starting only on the debtor’s application with unrelated FC approval, needing a ₹10 lakh rather than ₹1 crore default, keeping the debtor in possession, using a debtor-drafted list of claims and PIM, giving the promoters’ base plan a first right tested by a Swiss challenge, and finishing in 120 days instead of 180 plus extensions (capped at 330).',
     body: [
       { type: 'table', label: 'Compare', title: 'CIRP vs PPIRP', rows: [
@@ -2386,7 +2386,7 @@ LEARN.ibc['ibc-08'].cases = {};
 /* ───────────── Chapter 9 · Debt Recovery & Securitisation ───────────── */
 LEARN.ibc['ibc-09'] = [
   {
-    id: 'ibc-09-t01', title: 'Recovery laws before and beside the Code; SARFAESI upheld (Mardia Chemicals)',
+    id: 'ibc-09-t01', title: 'Evolution of regulatory frameworks for handling of stressed assets',
     key: 'India’s stressed-asset toolkit grew from SICA (1985) and the BIFR, through the Recovery of Debts Act, 1993 (Debts Recovery Tribunals) and the SARFAESI Act, 2002 (enforcement without courts, and asset reconstruction companies), to the Insolvency and Bankruptcy Code, 2016; the Supreme Court upheld SARFAESI in Mardia Chemicals (2004) but struck down the 75% pre-deposit for a borrower’s challenge to the DRT.',
     body: [
       { type: 'table', label: 'Timeline', title: 'Frameworks for stressed assets', rows: [
@@ -2410,7 +2410,7 @@ LEARN.ibc['ibc-09'] = [
     ]
   },
   {
-    id: 'ibc-09-t02', title: 'Asset reconstruction companies: registration and control (ss.2(1)(ba), 3, 4)',
+    id: 'ibc-09-t02', title: 'Asset Reconstruction Company',
     key: 'An asset reconstruction company is a company registered with the RBI under s.3 to carry on asset reconstruction or securitisation; it needs a certificate of registration and net owned funds of at least ₹2 crore under the Act — raised by the RBI to ₹300 crore (2022, with a glide path to March 2026) — must satisfy RBI conditions on profitability, management, sponsors and prudential norms, needs prior RBI approval for a substantial change in management, and may lose registration under s.4, with an appeal to the Central Government within 30 days.',
     body: [
       { type: 'list', items: [
@@ -2426,7 +2426,7 @@ LEARN.ibc['ibc-09'] = [
     ]
   },
   {
-    id: 'ibc-09-t03', title: 'How ARCs acquire financial assets (ss.5–6)',
+    id: 'ibc-09-t03', title: 'Acquisition of rights or interest in financial assets',
     key: 'Notwithstanding any agreement or law, an ARC may acquire financial assets of a bank or financial institution either by issuing a debenture, bond or similar security for an agreed consideration or by an agreement for their transfer; the ARC then steps into the lender’s shoes, contracts and pending proceedings continue in its favour, documents of transfer are exempt from stamp duty under s.8F of the Indian Stamp Act, and payment by the borrower to the ARC after notice of acquisition is a full discharge.',
     body: [
       { type: 'list', items: [
@@ -2446,7 +2446,7 @@ LEARN.ibc['ibc-09'] = [
     ]
   },
   {
-    id: 'ibc-09-t04', title: 'Security receipts and qualified buyers (ss.7–8)',
+    id: 'ibc-09-t04', title: 'Issue of security by raising of receipts or funds by asset reconstruction company',
     key: 'After acquiring financial assets, an ARC raises money by offering security receipts — evidence of an undivided interest in the acquired assets — to qualified buyers (and RBI-specified non-institutional investors) under trust schemes, keeping separate accounts for each scheme; holders of at least 75% in value of a scheme’s receipts can call a binding meeting if assets are not realised; security receipts and their transfer do not need compulsory registration.',
     body: [
       { type: 'list', items: [
@@ -2474,7 +2474,7 @@ LEARN.ibc['ibc-09'] = [
     ]
   },
   {
-    id: 'ibc-09-t05', title: 'Measures for asset reconstruction and RBI oversight (ss.9–12B)',
+    id: 'ibc-09-t05', title: 'Measures for assets reconstruction',
     key: 'For asset reconstruction an ARC may take over or change the borrower’s management, sell or lease all or part of its business, reschedule debts, enforce security, settle dues, take possession of secured assets and convert part of the debt into shares, following RBI policy; it may also act as a recovery agent, a manager under s.13(4)(c) or a court-appointed receiver; disputes among banks, ARCs and qualified buyers go to arbitration or conciliation; and the RBI regulates, inspects and can remove an ARC’s directors.',
     body: [
       { type: 'list', items: [
@@ -2488,7 +2488,7 @@ LEARN.ibc['ibc-09'] = [
     ]
   },
   {
-    id: 'ibc-09-t06', title: 'Enforcing security without a court: s.13',
+    id: 'ibc-09-t06', title: 'Enforcement of security interest',
     key: 'A secured creditor may enforce its security interest without a court or tribunal when the borrower defaults and the account is classified as an NPA: it serves a written notice under s.13(2) giving 60 days to pay in full, must answer any objection within 15 days (s.13(3A)), and may then take possession of secured assets, take over management of the business, appoint a manager or call on the borrower’s debtors to pay it (s.13(4)); action needs the consent of 60% by value in a consortium, the borrower can redeem only until the sale notice is published, and any shortfall can be recovered through the DRT.',
     body: [
       { type: 'list', items: [
@@ -2525,7 +2525,7 @@ LEARN.ibc['ibc-09'] = [
     ]
   },
   {
-    id: 'ibc-09-t07', title: 'Possession through the Magistrate, sale and management takeover (ss.14–16; Enforcement Rules)',
+    id: 'ibc-09-t07', title: 'Chief Metropolitan Magistrate or District Magistrate to assist secured creditor in taking possession of secured asset',
     key: 'Where possession meets resistance, the secured creditor applies in writing with an affidavit of compliance to the Chief Metropolitan Magistrate or District Magistrate, who must order possession within 30 days (extendable, with reasons, to 60 days in all) and may use force; under the Security Interest (Enforcement) Rules the officer serves the demand notice, publishes the possession notice in two newspapers within seven days, values the property, and sells it after 30 days’ public notice, collecting 25% on the sale and the balance within 15 days; if the creditor takes over management, the board is displaced and is restored only after full recovery.',
     body: [
       { type: 'list', items: [
@@ -2542,7 +2542,7 @@ LEARN.ibc['ibc-09'] = [
     ]
   },
   {
-    id: 'ibc-09-t08', title: 'Borrower’s remedies and limits on SARFAESI (ss.17–18C, 26D–26E, 31, 34–35)',
+    id: 'ibc-09-t08', title: 'Application against measures to recover secured debts',
     key: 'Any person aggrieved by a s.13(4) measure may apply to the DRT within 45 days without pre-deposit; the DRT can declare the measure invalid and restore possession, and should decide in 60 days (four months at most); an appeal lies to the DRAT within 30 days on depositing 50% of the debt (reducible to 25%); caveats last 90 days; SARFAESI does not apply to certain securities such as agricultural land, pledges of movables or debts below 20% of principal and interest; a security interest must be registered with CERSAI to be enforced; secured creditors rank ahead of government dues; and civil courts are barred.',
     body: [
       { type: 'table', label: 'Remedies', title: 'Challenging SARFAESI action', rows: [
@@ -2564,7 +2564,7 @@ LEARN.ibc['ibc-09'] = [
     ]
   },
   {
-    id: 'ibc-09-t09', title: 'Debts Recovery Tribunals under the RDB Act, 1993',
+    id: 'ibc-09-t09', title: 'Recovery of debts due to banks and financial institutions act, 1993',
     key: 'Banks and financial institutions recover debts of ₹20 lakh or more through a Debts Recovery Tribunal (one Presiding Officer) by an original application where the account is kept, the defendant resides or works, or the cause of action arises; the defendant files a written statement within 30 days (plus 15), may claim set-off or counter-claim, and the DRT should finish in 180 days and issue a recovery certificate that a Recovery Officer executes by attachment, sale, receivership, arrest or garnishee; appeals lie to the DRAT within 30 days on depositing 50% (reducible to 25%); since 2016 DRTs are also the Adjudicating Authority for individual insolvency under Part III of the Code.',
     body: [
       { type: 'table', label: 'RDB Act', title: 'DRT process at a glance', rows: [
@@ -2691,7 +2691,7 @@ LEARN.ibc['ibc-09'].cases = {
 /* ───────────── Chapter 10 · Winding-Up by Tribunal ───────────── */
 LEARN.ibc['ibc-10'] = [
   {
-    id: 'ibc-10-t01', title: 'Winding up, dissolution and what the Code changed',
+    id: 'ibc-10-t01', title: 'Important changes brought about by the insolvency and bankruptcy code',
     key: 'Winding up realises a company’s assets, pays its debts and distributes any surplus, while dissolution ends its legal existence; since 15 November 2016 the Code (s.255 and the Eleventh Schedule) has taken inability to pay debts and voluntary winding up out of the Companies Act, so the Tribunal now winds up companies under the Companies Act, 2013 only on the five non-insolvency grounds of s.271.',
     body: [
       { type: 'table', label: 'Compare', title: 'Winding up vs dissolution', rows: [
@@ -2712,7 +2712,7 @@ LEARN.ibc['ibc-10'] = [
     ]
   },
   {
-    id: 'ibc-10-t02', title: 'Grounds for winding up by the Tribunal (s.271)',
+    id: 'ibc-10-t02', title: 'Winding up by tribunal under the companies act, 2013',
     key: 'The Tribunal may wind up a company if (a) it has resolved by special resolution to be wound up by the Tribunal, (b) it has acted against the sovereignty, integrity or security of India, friendly relations, public order, decency or morality, (c) on an application by the Registrar or an authorised person, its affairs were run fraudulently, it was formed for a fraudulent or unlawful purpose or its managers were guilty of fraud, misfeasance or misconduct, (d) it has not filed financial statements or annual returns for the five preceding consecutive financial years, or (e) it is just and equitable.',
     body: [
       { type: 'table', label: 'Section 271', title: 'Grounds, before and after the Code', rows: [
@@ -2736,7 +2736,7 @@ LEARN.ibc['ibc-10'] = [
     ]
   },
   {
-    id: 'ibc-10-t03', title: 'Who may petition, and how (s.272; Winding-Up Rules)',
+    id: 'ibc-10-t03', title: 'Who may file petition for winding up?',
     key: 'A winding-up petition may be presented by the company, any contributory, the company and contributories together, the Registrar (with the Central Government’s prior sanction), a person authorised by the Central Government, or — on the sovereignty and public-order ground — the Central or a State Government; creditors are not in the list, workmen may be heard but cannot petition, and a company’s own petition must carry its statement of affairs.',
     body: [
       { type: 'table', label: 'Section 272', title: 'Petitioners and conditions', rows: [
@@ -2770,7 +2770,7 @@ LEARN.ibc['ibc-10'] = [
     ]
   },
   {
-    id: 'ibc-10-t04', title: 'Tribunal’s powers, statement of affairs and the winding-up order (ss.273–274, 277–279)',
+    id: 'ibc-10-t04', title: 'Powers of tribunal',
     key: 'On a petition the Tribunal may dismiss it, pass an interim order, appoint a provisional liquidator, order winding up or pass any other order, within 90 days of presentation; it cannot refuse merely because the assets are fully mortgaged or there are none; it may direct the company to file objections and a statement of affairs within 30 days (plus 30), on pain of six months’ imprisonment or a fine of ₹25,000–₹5 lakh; the order is intimated within seven days, operates for all creditors and contributories, discharges employees, and stays suits except with the Tribunal’s leave.',
     body: [
       { type: 'list', items: [
@@ -2786,7 +2786,7 @@ LEARN.ibc['ibc-10'] = [
     ]
   },
   {
-    id: 'ibc-10-t05', title: 'Company Liquidator: appointment, removal and committees (ss.275–277, 287)',
+    id: 'ibc-10-t05', title: 'Company liquidators and their appointments',
     key: 'The Tribunal appoints the Official Liquidator or an insolvency professional as Company Liquidator (or provisional liquidator), fixes terms and fees, and can remove one for misconduct, fraud, incompetence, inability or conflict of interest; the liquidator files a conflict declaration within seven days, applies within three weeks for a winding-up committee (Official Liquidator, secured creditors’ nominee, a professional) that monitors the liquidation and whose minutes go to the Tribunal monthly, and may be advised by an advisory committee of up to 12 creditors and contributories formed after a meeting within 30 days.',
     body: [
       { type: 'list', items: [
@@ -2809,7 +2809,7 @@ LEARN.ibc['ibc-10'] = [
     ]
   },
   {
-    id: 'ibc-10-t06', title: 'Reports and directions (ss.281–282)',
+    id: 'ibc-10-t06', title: 'Submission of report by company liquidator',
     key: 'Within 60 days of the order the Company Liquidator reports to the Tribunal on the assets (valued by registered valuers), capital, liabilities, debts due, guarantees, contributories, contracts and joint ventures, subsidiaries and legal cases, how the company was formed, any fraud, and the viability of the business; the Tribunal then fixes a time limit for dissolution, may order sale as a going concern with a sale committee, and orders investigation under s.210 if fraud is reported.',
     body: [
       { type: 'list', items: [
@@ -2824,7 +2824,7 @@ LEARN.ibc['ibc-10'] = [
     ]
   },
   {
-    id: 'ibc-10-t07', title: 'Powers and control of the Company Liquidator (ss.290–294)',
+    id: 'ibc-10-t07', title: 'Powers and duties of company liquidator',
     key: 'Subject to the Tribunal, the Company Liquidator may carry on the business for a beneficial winding up, execute documents, sell property by auction or private contract or as a going concern, borrow on the assets, sue and defend, settle claims and distribute proceeds by statutory priority, inspect records, prove in contributories’ insolvency, deal with negotiable instruments, take letters of administration, engage professionals with the Tribunal’s sanction and apply for directions; he must heed creditors’ and contributories’ resolutions, call meetings when one-tenth in value ask, keep books, and present audited accounts at least twice a year.',
     body: [
       { type: 'table', label: 'Section 290', title: 'Powers of the Company Liquidator', rows: [
@@ -2854,7 +2854,7 @@ LEARN.ibc['ibc-10'] = [
     ]
   },
   {
-    id: 'ibc-10-t08', title: 'Contributories, examination of officers and recovery of property (ss.295–301)',
+    id: 'ibc-10-t08', title: 'Payment of debts by contributory and extent of set-off',
     key: 'The Tribunal can order contributories to pay money due (with limited set-off), summon officers or anyone holding company property or information and examine them on oath, order debtors to pay and holders to deliver property, examine promoters and directors on a liquidator’s fraud report, order costs out of the assets, and arrest a contributory about to abscond.',
     body: [
       { type: 'list', items: [
@@ -2868,7 +2868,7 @@ LEARN.ibc['ibc-10'] = [
     ]
   },
   {
-    id: 'ibc-10-t09', title: 'Preferential payments, fraudulent preference and liability for fraud (ss.324–342)',
+    id: 'ibc-10-t09', title: 'Fraudulent preference',
     key: 'In winding up under the Companies Act, workmen’s dues and secured creditors’ debts rank pari passu ahead of everything (s.326), then preferential payments such as government revenues and employees’ dues (s.327); transfers giving a creditor or surety a better position within six months before the winding-up application are fraudulent preferences the Tribunal can undo (s.328), transfers not in good faith within a year are void against the liquidator (s.329), and officers can be made personally liable for fraud or misfeasance (ss.339–340).',
     body: [
       { type: 'table', label: 'Priority', title: 'Order of payment in Companies Act winding up', rows: [
@@ -2891,7 +2891,7 @@ LEARN.ibc['ibc-10'] = [
     ]
   },
   {
-    id: 'ibc-10-t10', title: 'Dissolution and summary procedure (ss.302, 361; Winding-Up Rules 2020)',
+    id: 'ibc-10-t10', title: 'Dissolution of company by tribunal',
     key: 'When the affairs are wound up, the Company Liquidator applies to the Tribunal, which orders dissolution from the date of the order and the liquidator sends a copy to the Registrar within 30 days (fine up to ₹5,000 a day for default); small companies — book value of assets up to ₹1 crore and other prescribed classes — can instead be wound up by the Official Liquidator under the Central Government’s summary procedure without going to the NCLT.',
     body: [
       { type: 'list', items: [
@@ -2995,7 +2995,7 @@ LEARN.ibc['ibc-10'].cases = {
 /* ───────────── Chapter 11 · Insolvency Resolution of Individuals and Partnership Firms ───────────── */
 LEARN.ibc['ibc-11'] = [
   {
-    id: 'ibc-11-t01', title: 'Part III: who it covers, what is in force, and the forum',
+    id: 'ibc-11-t01', title: 'Introduction',
     key: 'Part III of the Code (ss.78–187) covers individuals and partnership firms with a default of at least ₹1,000 through three processes — fresh start, insolvency resolution and bankruptcy — but so far only the provisions for personal guarantors to corporate debtors are in force (from 1 December 2019); the Adjudicating Authority is the DRT, except that a personal guarantor’s case goes to the NCLT where the corporate debtor’s CIRP or liquidation is pending there.',
     body: [
       { type: 'table', label: 'Part III', title: 'Three processes for individuals and firms', rows: [
@@ -3038,7 +3038,7 @@ LEARN.ibc['ibc-11'] = [
     ]
   },
   {
-    id: 'ibc-11-t03', title: 'Starting the process: debtor’s and creditor’s applications (ss.94–96)',
+    id: 'ibc-11-t03', title: 'Application by creditor to initiate insolvency resolution process',
     key: 'A debtor in default may apply under s.94, personally or through a resolution professional, but a partner may apply for the firm only jointly with all or a majority of partners, and not for excluded debts or while undischarged bankrupt, in a fresh start or earlier process within 12 months; a creditor may apply under s.95 after serving a demand notice that is not met within 14 days; filing triggers an interim moratorium (s.96) that stays all legal actions on any debt until admission or rejection.',
     body: [
       { type: 'table', label: 'Applications', title: 'Debtor vs creditor applications', rows: [
@@ -3059,7 +3059,7 @@ LEARN.ibc['ibc-11'] = [
     ]
   },
   {
-    id: 'ibc-11-t04', title: 'Resolution professional, report and admission (ss.97–100)',
+    id: 'ibc-11-t04', title: 'Appointment of resolution professional',
     key: 'If the application names a resolution professional, the Adjudicating Authority asks the IBBI to confirm within seven days that no disciplinary proceedings are pending, otherwise the Board nominates one within ten days; the RP examines the application and within ten days reports to the Authority recommending acceptance or rejection, and the Authority must admit or reject within fourteen days of the report — rejection on a creditor’s application can open the door to bankruptcy.',
     body: [
       { type: 'list', items: [
@@ -3087,7 +3087,7 @@ LEARN.ibc['ibc-11'] = [
     ]
   },
   {
-    id: 'ibc-11-t05', title: 'Moratorium, public notice and claims (ss.101–104)',
+    id: 'ibc-11-t05', title: 'Moratorium',
     key: 'On admission a 180-day moratorium stays all pending and new legal actions on any debt and bars the debtor from transferring or encumbering assets, and creditors may not enforce, but it does not stop the debtor’s business partners’ obligations or notified transactions; the Authority issues a public notice within seven days, creditors file claims within 21 days, and the RP prepares the list of creditors within 30 days.',
     body: [
       { type: 'list', items: [
@@ -3102,7 +3102,7 @@ LEARN.ibc['ibc-11'] = [
     ]
   },
   {
-    id: 'ibc-11-t06', title: 'Repayment plan and creditors’ meeting (ss.105–111)',
+    id: 'ibc-11-t06', title: 'Repayment plan',
     key: 'The debtor, with the resolution professional, prepares a repayment plan proposing how creditors will be paid or the debtor’s affairs restructured; the RP reports on it within 21 days of the last date for claims and, if he recommends a meeting, gives creditors at least 14 days’ notice; voting is by value of debt on the admission date, and the plan is approved by more than three-fourths in value of creditors present and voting — secured creditors who vote give up their right to enforce security while the plan runs.',
     body: [
       { type: 'list', items: [
@@ -3127,7 +3127,7 @@ LEARN.ibc['ibc-11'] = [
     ]
   },
   {
-    id: 'ibc-11-t07', title: 'Approval, implementation and discharge (ss.114–120)',
+    id: 'ibc-11-t07', title: 'Approval of repayment plan by creditors',
     key: 'The Adjudicating Authority approves or rejects the repayment plan by order; an approved plan binds the debtor and every creditor entitled to vote, and the RP supervises it; on completion the RP reports within 14 days and the Authority passes a discharge order; if the plan fails or ends early, the debtor or creditors may apply for bankruptcy within three months.',
     body: [
       { type: 'list', items: [
@@ -3223,7 +3223,7 @@ LEARN.ibc['ibc-12'] = [
     ]
   },
   {
-    id: 'ibc-12-t02', title: 'Applications, interim moratorium and the bankruptcy trustee (ss.122–127)',
+    id: 'ibc-12-t02', title: 'Application by debtor',
     key: 'The debtor’s application carries the records of the failed resolution process, a statement of affairs and the gateway order, and cannot be withdrawn without leave; a creditor’s carries the same records plus details of the debt; filing triggers an interim moratorium until the bankruptcy commencement date; the Board confirms or nominates a bankruptcy trustee within ten days of the Authority’s direction (given within seven days), and the Authority passes the bankruptcy order within fourteen days, valid until discharge.',
     body: [
       { type: 'table', label: 'Applications', title: 'Debtor vs creditor bankruptcy application', rows: [
@@ -3243,7 +3243,7 @@ LEARN.ibc['ibc-12'] = [
     ]
   },
   {
-    id: 'ibc-12-t03', title: 'Effect of the bankruptcy order (s.128)',
+    id: 'ibc-12-t03', title: 'Effect of bankruptcy order',
     key: 'The bankruptcy order vests the bankrupt’s estate in the bankruptcy trustee for division among creditors, and bars creditors from acting against the bankrupt’s property or suing on bankruptcy debts without the Authority’s leave, but a secured creditor may still realise its security unless it chose to give it up when applying.',
     body: [
       { type: 'list', items: [
@@ -3256,7 +3256,7 @@ LEARN.ibc['ibc-12'] = [
     ]
   },
   {
-    id: 'ibc-12-t04', title: 'Statement of position, claims and creditors’ meetings (ss.129–135)',
+    id: 'ibc-12-t04', title: 'Statement of financial position',
     key: 'On a creditor’s application the bankrupt files a statement of financial position within seven days of the bankruptcy commencement date; the Authority notifies known creditors within ten days and issues a public notice; creditors register claims within seven days of publication; the trustee lists creditors within fourteen days and calls a meeting within twenty-one days, which may set up a committee of creditors; voting is by voting share fixed by the trustee under IBBI rules, and associates and unliquidated debts cannot vote.',
     body: [
       { type: 'list', items: [
@@ -3282,7 +3282,7 @@ LEARN.ibc['ibc-12'] = [
     ]
   },
   {
-    id: 'ibc-12-t05', title: 'Completion, discharge and its effect (ss.136–139)',
+    id: 'ibc-12-t05', title: 'Completion of administration',
     key: 'The trustee administers and distributes the estate under Chapter V of Part III, then reports to the committee of creditors, which approves the report within seven days and decides on his release; the trustee applies for a discharge order on the expiry of one year from the bankruptcy commencement date or within seven days of that approval, and discharge releases the bankrupt from all bankruptcy debts except excluded debts and debts incurred by fraud or breach of trust.',
     body: [
       { type: 'list', items: [
@@ -3295,7 +3295,7 @@ LEARN.ibc['ibc-12'] = [
     ]
   },
   {
-    id: 'ibc-12-t06', title: 'Disqualifications and restrictions on a bankrupt (ss.140–141)',
+    id: 'ibc-12-t06', title: 'Disqualification of bankrupt',
     key: 'From the bankruptcy commencement date a bankrupt is disqualified from being a trustee of any trust or estate, a public servant, an elected public office-holder or a local-authority member, and is restricted from acting as or being concerned with a company director, borrowing or charging the estate without the trustee’s sanction, suing on bankruptcy debts without the Authority’s sanction and travelling abroad without its permission, and must tell business partners and counterparties of the bankruptcy; all end on discharge or on modification or recall of the order.',
     body: [
       { type: 'table', label: 'Sections 140–141', title: 'Disqualifications vs restrictions', rows: [
@@ -3319,7 +3319,7 @@ LEARN.ibc['ibc-12'] = [
     ]
   },
   {
-    id: 'ibc-12-t07', title: 'Recall of the order; the bankruptcy trustee’s fee, replacement and release (ss.142–148)',
+    id: 'ibc-12-t07', title: 'Modification or recall of bankruptcy order',
     key: 'The Authority may, on application or on its own, modify or recall a bankruptcy order for an error apparent on its face or where the bankruptcy debts and expenses have been paid or secured; the trustee follows the s.208 code of conduct and his fee is fixed by the committee of creditors; the committee may replace him by a 75% vote through the Authority and the Board, he may resign, vacancies are filled the same way, and he is released when a successor is appointed or on completion.',
     body: [
       { type: 'list', items: [
@@ -3386,7 +3386,7 @@ LEARN.ibc['ibc-12'].cases = {};
 /* ───────────── Chapter 13 · Bankruptcy for Individuals and Partnership Firms (administration of the estate) ───────────── */
 LEARN.ibc['ibc-13'] = [
   {
-    id: 'ibc-13-t01', title: 'Trustee and bankrupt: functions, duties, rights and powers (ss.149–153)',
+    id: 'ibc-13-t01', title: 'Functions of bankruptcy trustee',
     key: 'The bankruptcy trustee investigates the bankrupt’s affairs, realises the estate and distributes it; the bankrupt must give him information, attend when required and report any new property, devolution or rise in income within seven days; the trustee may hold property, contract, sue and be sued in his official name, sell the estate and redeem pledges, but needs the committee of creditors’ approval to carry on business, litigate, sell on deferred terms, mortgage, exercise options or compromise.',
     body: [
       { type: 'list', items: [
@@ -3400,7 +3400,7 @@ LEARN.ibc['ibc-13'] = [
     ]
   },
   {
-    id: 'ibc-13-t02', title: 'The estate of the bankrupt and excluded assets (ss.154–158, 79(14))',
+    id: 'ibc-13-t02', title: 'Estate of bankrupt',
     key: 'The estate vests in the trustee on the bankruptcy order and includes all property of the bankrupt at the commencement date, the power to exercise rights over property, and property brought in under Chapter V, but excludes excluded assets (basic tools, furniture, religious ornaments, life insurance and a single modest dwelling, within prescribed limits), property held in trust for others, and workmen’s and employees’ provident, pension and gratuity funds.',
     body: [
       { type: 'table', label: 'Section 155', title: 'What is in, what is out', rows: [
@@ -3425,7 +3425,7 @@ LEARN.ibc['ibc-13'] = [
     ]
   },
   {
-    id: 'ibc-13-t03', title: 'After-acquired and onerous property (ss.159–163)',
+    id: 'ibc-13-t03', title: 'After-acquired property of bankrupt (Section 159)',
     key: 'The trustee may claim property the bankrupt acquires or inherits after the commencement date by notice within fifteen days of learning of it (not excluded assets or property acquired after discharge), and may disclaim onerous property — unprofitable contracts or unsaleable property that would create liabilities — by notice, ending the bankrupt’s rights and liabilities in it; leaseholds need notice to every interested person and no objection within fourteen days, and anyone with an interest may challenge a disclaimer before the Authority.',
     body: [
       { type: 'list', items: [
@@ -3439,7 +3439,7 @@ LEARN.ibc['ibc-13'] = [
     ]
   },
   {
-    id: 'ibc-13-t04', title: 'Avoidable transactions: undervalued, preference and extortionate credit (ss.164–167)',
+    id: 'ibc-13-t04', title: 'Undervalued transactions',
     key: 'On the trustee’s application the Authority can undo undervalued transactions in the two years before the bankruptcy application (any such transaction with an associate is deemed undervalued, and the ordinary-business defence does not apply to it), preferences given in the six months before (two years for associates) if the bankrupt was influenced by a desire to prefer, and extortionate credit transactions in the two years before the commencement date.',
     body: [
       { type: 'table', label: 'Avoidance', title: 'Bankruptcy avoidance provisions', rows: [
@@ -3465,7 +3465,7 @@ LEARN.ibc['ibc-13'] = [
     ]
   },
   {
-    id: 'ibc-13-t05', title: 'Contracts, set-off, deceased bankrupts and proof of debt (ss.168–173)',
+    id: 'ibc-13-t05', title: 'Obligations under contracts (Section 168)',
     key: 'A counterparty to a pre-bankruptcy contract may ask the Authority to discharge obligations and award damages, which are provable as a bankruptcy debt; mutual credits and debts are set off; a deceased bankrupt’s estate is administered the same way after funeral and testamentary expenses; creditors prove debts within fourteen days of the trustee’s notice, with interest only up to the commencement date, and secured creditors prove only for the unsecured balance unless they surrender their security.',
     body: [
       { type: 'list', items: [
@@ -3479,7 +3479,7 @@ LEARN.ibc['ibc-13'] = [
     ]
   },
   {
-    id: 'ibc-13-t06', title: 'Dividends and the order of priority (ss.174–178)',
+    id: 'ibc-13-t06', title: 'Distribution of interim dividend',
     key: 'The trustee may pay interim dividends when he has enough funds, reserving for distant, disputed and undetermined claims, and declares a final dividend after notice fixing a last date for claims; late provers cannot disturb dividends already paid but get arrears first; the estate is paid in order — trustee’s costs; workmen’s dues for 24 months and secured debts equally; other employees’ dues for 12 months; government dues for 2 years; then all other debts — with surplus applied to post-commencement interest.',
     body: [
       { type: 'table', label: 'Section 178', title: 'Priority of payment from a bankrupt’s estate', rows: [
@@ -3508,7 +3508,7 @@ LEARN.ibc['ibc-13'] = [
     ]
   },
   {
-    id: 'ibc-13-t07', title: 'Adjudicating Authority, appeals and offences for individuals (ss.179–187)',
+    id: 'ibc-13-t07', title: 'Adjudicating authority for individuals and partnership firms',
     key: 'The DRT is the Adjudicating Authority for individuals and partnership firms (the NCLT for personal guarantors where the corporate debtor’s case is pending there), civil courts are barred, appeals lie to the DRAT within 30 days (plus 15) and then to the Supreme Court on questions of law within 45 days (plus 15), and false information, concealment and contraventions by debtors, creditors and professionals are punishable.',
     body: [
       { type: 'list', items: [
@@ -3573,7 +3573,7 @@ LEARN.ibc['ibc-13'].cases = {};
 /* ───────────── Chapter 14 · Fresh Start Process ───────────── */
 LEARN.ibc['ibc-14'] = [
   {
-    id: 'ibc-14-t01', title: 'What a fresh start is and who qualifies (ss.80, 79(19))',
+    id: 'ibc-14-t01', title: 'Who can make an application for fresh start process?',
     key: 'The fresh start process is a debt-waiver route for very poor individuals: a debtor unable to pay may apply to the DRT for discharge of qualifying debts if his gross annual income is at most ₹60,000, assets at most ₹20,000, qualifying debts at most ₹35,000, he owns no dwelling unit, is not an undischarged bankrupt, has no fresh start, insolvency or bankruptcy process pending, and had no fresh start order in the previous twelve months; the provisions are not yet in force.',
     body: [
       { type: 'table', label: 'Section 80(2)', title: 'Eligibility conditions', rows: [
@@ -3601,7 +3601,7 @@ LEARN.ibc['ibc-14'] = [
     ]
   },
   {
-    id: 'ibc-14-t02', title: 'Application and interim moratorium (s.81)',
+    id: 'ibc-14-t02', title: 'Filing of applications for fresh start process and its effect thereof',
     key: 'The application, on affidavit, lists all debts with interest rates and creditors, any security, the debtor’s and his family’s financial information for two years, personal details, reasons, pending legal proceedings and confirmation that no fresh start order was made in the past twelve months; filing starts an interim moratorium that stays all proceedings on his debts until admission or rejection.',
     body: [
       { type: 'list', items: [
@@ -3611,7 +3611,7 @@ LEARN.ibc['ibc-14'] = [
     ]
   },
   {
-    id: 'ibc-14-t03', title: 'Resolution professional and admission (ss.82–84)',
+    id: 'ibc-14-t03', title: 'Appointment of resolution professional',
     key: 'If the debtor applies through a resolution professional, the Authority asks the Board within seven days to confirm no disciplinary proceedings are pending, otherwise the Board nominates one; the RP examines the application within ten days, can demand information to be given within seven days, and recommends acceptance or rejection listing qualifying debts and dischargeable amounts; the Authority admits or rejects within fourteen days and sends copies to creditors within two days.',
     body: [
       { type: 'list', items: [
@@ -3624,7 +3624,7 @@ LEARN.ibc['ibc-14'] = [
     ]
   },
   {
-    id: 'ibc-14-t04', title: 'Moratorium and restrictions on the debtor (s.85)',
+    id: 'ibc-14-t04', title: 'Admission or rejection of application by adjudicating authority and its effect',
     key: 'From admission a 180-day moratorium stays all actions on the debtor’s debts, and during it the debtor may not act as or be concerned with a company director, dispose of or alienate assets, or travel abroad without the Authority’s permission, and must tell business partners and counterparties above a prescribed value about the process.',
     body: [
       { type: 'list', items: [
@@ -3642,7 +3642,7 @@ LEARN.ibc['ibc-14'] = [
     ]
   },
   {
-    id: 'ibc-14-t05', title: 'Creditors’ objections and challenges (ss.86–91)',
+    id: 'ibc-14-t05', title: 'Objections by creditor and their examination by resolution professional',
     key: 'A creditor named in the admission order may object to the resolution professional within ten days, only that a debt was wrongly included as qualifying or its details are wrong; the RP decides within ten days and amends the list; the debtor or a creditor may challenge the RP’s decision before the Authority within ten days for lack of hearing, collusion or non-compliance; the RP can be replaced, and the admission revoked within fourteen days if the debtor becomes ineligible, breaches the restrictions or acts mala fide.',
     body: [
       { type: 'list', items: [
@@ -3657,7 +3657,7 @@ LEARN.ibc['ibc-14'] = [
     ]
   },
   {
-    id: 'ibc-14-t06', title: 'Discharge order and standard of conduct (ss.92–93)',
+    id: 'ibc-14-t06', title: 'Discharge order',
     key: 'At least seven days before the 180-day moratorium ends, the resolution professional files the final list of qualifying debts, and at the end of the moratorium the Authority discharges the debtor from those debts and from penalties, interest and other contractual sums on them from the date of application; discharge does not release excluded or non-qualifying debts or other persons liable for the same debts, and the RP must follow the IBBI code of conduct.',
     body: [
       { type: 'list', items: [
@@ -3713,7 +3713,7 @@ LEARN.ibc['ibc-14'].cases = {};
 /* ───────────── Chapter 15 · Professional and Ethical Practices for Insolvency Practitioners ───────────── */
 LEARN.ibc['ibc-15'] = [
   {
-    id: 'ibc-15-t01', title: 'Insolvency professionals in the Code’s architecture',
+    id: 'ibc-15-t01', title: 'Introduction',
     key: 'Insolvency professionals are one of four pillars of the Code’s institutions — with the IBBI as regulator, information utilities and the Adjudicating Authorities — and act as interim resolution professional, resolution professional, liquidator and bankruptcy trustee; they are regulated in two tiers, by their insolvency professional agency as front-line regulator and by the IBBI, which registers them and takes disciplinary action.',
     body: [
       { type: 'table', label: 'Roles', title: 'One profession, four hats', rows: [
@@ -3734,7 +3734,7 @@ LEARN.ibc['ibc-15'] = [
     ]
   },
   {
-    id: 'ibc-15-t02', title: 'Registration, fitness and authorisation for assignment',
+    id: 'ibc-15-t02', title: 'Registration of insolvency professionals',
     key: 'To register, an individual must pass the Limited Insolvency Examination, complete the pre-registration educational course and meet an experience route in the IP Regulations, enrol with an IPA and be fit and proper — judged on integrity, reputation and character, absence of convictions and restraint orders, and competence including financial solvency and net worth; to take any assignment an IP also needs a valid authorisation for assignment from his IPA.',
     body: [
       { type: 'list', items: [
@@ -3753,7 +3753,7 @@ LEARN.ibc['ibc-15'] = [
     ]
   },
   {
-    id: 'ibc-15-t03', title: 'Independence: who can be IRP or RP (CIRP reg 3)',
+    id: 'ibc-15-t03', title: 'Eligibility for resolution professional under the IBBI (insolvency resolution process for corporate persons) regulations, 2016',
     key: 'An insolvency professional may act as IRP or RP only if he and every partner or director of his insolvency professional entity are independent of the corporate debtor — eligible to be its independent director under s.149, not a related party, and not an employee, proprietor or partner of its auditors, secretarial or cost auditors, or of a legal or consulting firm whose dealings with it reached five per cent of that firm’s turnover in the last three financial years — and he must disclose any conflict and refuse appointments that compromise his independence.',
     body: [
       { type: 'list', items: [
@@ -3767,7 +3767,7 @@ LEARN.ibc['ibc-15'] = [
     ]
   },
   {
-    id: 'ibc-15-t04', title: 'The Code of Conduct (First Schedule to the IP Regulations)',
+    id: 'ibc-15-t04', title: 'The code of conduct',
     key: 'Every IP must follow the First Schedule code: integrity and objectivity, independence and impartiality, professional competence, representing correct facts, timeliness, information management, confidentiality, limits on occupation and employment (no more than ten CIRP assignments at once, at most three with admitted claims above ₹1,000 crore, and a one-year cooling-off with major stakeholders), transparent and reasonable remuneration with full disclosure, and no gifts or hospitality that could compromise independence.',
     body: [
       { type: 'table', label: 'First Schedule', title: 'Code of Conduct at a glance', rows: [
@@ -3793,7 +3793,7 @@ LEARN.ibc['ibc-15'] = [
     ]
   },
   {
-    id: 'ibc-15-t05', title: 'Fees, costs and excessive charges',
+    id: 'ibc-15-t05', title: 'Remuneration and costs',
     key: 'An IP’s fee must be transparent, a reasonable reflection of work properly done and consistent with the regulations; he must disclose his own, his entity’s and engaged professionals’ fees to his IPA, invoice through banking channels, accept nothing undisclosed or unapproved and share nothing with appointees; tribunals and the IBBI have cut exorbitant fees and suspended IPs whose support costs bore no relation to the work.',
     body: [
       { type: 'list', items: [
@@ -3898,7 +3898,7 @@ LEARN.ibc['ibc-15'].cases = {};
 /* ───────────── Chapter 16 · Group Insolvency ───────────── */
 LEARN.ibc['ibc-16'] = [
   {
-    id: 'ibc-16-t01', title: 'Why group insolvency matters and where the Code stands',
+    id: 'ibc-16-t01', title: 'Concept',
     key: 'Businesses run through groups of companies whose finances, assets and operations interlock, but the Code treats each corporate debtor separately; apart from sending a debtor and its guarantor to the same NCLT (s.60(2)–(3)), it has no group framework, so tribunals have built procedural and substantive consolidation case by case, while committees have recommended a voluntary, phased domestic framework.',
     body: [
       { type: 'list', items: [
@@ -3913,7 +3913,7 @@ LEARN.ibc['ibc-16'] = [
     ]
   },
   {
-    id: 'ibc-16-t02', title: 'UNCITRAL Model Law on Enterprise Group Insolvency (2019)',
+    id: 'ibc-16-t02', title: 'UNCITRAL model law on enterprise group insolvency',
     key: 'The 2019 UNCITRAL Model Law on Enterprise Group Insolvency promotes cooperation between courts and insolvency representatives across group members and states, a group insolvency solution for all or part of a group developed in a planning proceeding led by a group representative, and cross-border recognition of that solution, while protecting each member’s creditors; India has not adopted it.',
     body: [
       { type: 'list', items: [
@@ -3925,7 +3925,7 @@ LEARN.ibc['ibc-16'] = [
     ]
   },
   {
-    id: 'ibc-16-t03', title: 'Working Group on Group Insolvency (2019)',
+    id: 'ibc-16-t03', title: 'Report of the Working Group on Group Insolvency',
     key: 'The IBBI Working Group recommended an enabling, voluntary framework introduced in phases — first procedural coordination of domestic group companies in default plus rules against perverse behaviour, later cross-border group insolvency and substantive consolidation — with cooperation and information sharing mandatory, and a group defined as holding, subsidiary and associate companies plus others the tribunal finds intrinsically linked.',
     body: [
       { type: 'list', items: [
@@ -3937,7 +3937,7 @@ LEARN.ibc['ibc-16'] = [
     ]
   },
   {
-    id: 'ibc-16-t04', title: 'CBIRC report on group insolvency (December 2021)',
+    id: 'ibc-16-t04', title: 'Report of Cross Border Insolvency Rules/Regulations Committee (CBIRC) on group insolvency (December 2021)',
     key: 'The CBIRC recommended a voluntary, flexible domestic group framework for companies and LLPs in CIRP or liquidation (not financial service providers or solvent members): a broad definition of group based on control and significant ownership of 26% or more; joint applications; a single NCLT; an optional common IP; an advisory group CoC; mandatory cooperation; and group coordination proceedings with a group coordinator whose group strategy needs 66% approval in each participating CoC — but no statutory substantive consolidation yet.',
     body: [
       { type: 'table', label: 'CBIRC 2021', title: 'Twenty recommendations in brief', rows: [
@@ -3987,7 +3987,7 @@ LEARN.ibc['ibc-16'] = [
     ]
   },
   {
-    id: 'ibc-16-t06', title: 'Group insolvency in other countries',
+    id: 'ibc-16-t06', title: 'How group insolvency is dealt in different countries?',
     key: 'Most insolvency laws also lack a general group regime: US courts order substantive consolidation under their equitable power in s.105(a) of the Bankruptcy Code using factor tests; the EU Insolvency Regulation 2015/848 provides group coordination proceedings and cooperation duties; others rely on joint administration and court-to-court protocols.',
     body: [
       { type: 'table', label: 'Comparison', title: 'Approaches abroad', rows: [
@@ -4047,7 +4047,7 @@ LEARN.ibc['ibc-16'].cases = {
 /* ───────────── Chapter 17 · Cross Border Insolvency ───────────── */
 LEARN.ibc['ibc-17'] = [
   {
-    id: 'ibc-17-t01', title: 'The cross-border problem and India’s present law (ss.234–235)',
+    id: 'ibc-17-t01', title: 'Recognition of foreign proceedings in india',
     key: 'When a debtor has assets, creditors or proceedings in more than one country, the questions are which court leads, whether foreign proceedings are recognised and how courts cooperate; India answers only through ss.234–235 of the Code — bilateral agreements the Central Government may make, and letters of request the Adjudicating Authority may send to reciprocating countries — plus the CPC’s rules on foreign judgments, and no such agreement has been notified.',
     body: [
       { type: 'list', items: [
@@ -4061,7 +4061,7 @@ LEARN.ibc['ibc-17'] = [
     ]
   },
   {
-    id: 'ibc-17-t02', title: 'UNCITRAL Model Law on Cross-Border Insolvency (1997): four pillars',
+    id: 'ibc-17-t02', title: 'UNCITRAL model law on cross border insolvency',
     key: 'The 1997 Model Law, adopted by about sixty States including the US, UK, Singapore, Japan and Australia, rests on four pillars — access for foreign representatives and creditors to local courts, recognition of foreign proceedings as main (where the debtor’s centre of main interests is) or non-main (where it has an establishment), relief following recognition, and cooperation and coordination between courts and practitioners — with a public-policy exception.',
     body: [
       { type: 'table', label: 'Model Law', title: 'The four pillars', rows: [
@@ -4082,7 +4082,7 @@ LEARN.ibc['ibc-17'] = [
     ]
   },
   {
-    id: 'ibc-17-t03', title: 'Insolvency Law Committee (2018) and draft Part Z',
+    id: 'ibc-17-t03', title: 'Insolvency law committee (ILC) on cross border insolvency',
     key: 'The Insolvency Law Committee’s report of 16 October 2018 recommended adopting the Model Law as a new Part Z of the Code, initially for corporate debtors only and on a reciprocity basis, with the NCLT as authority, indicative COMI factors by rules, Central Government guidelines on court-to-court cooperation, provisions on concurrent proceedings, and a public-policy carve-out requiring notice to the Central Government; a Cross Border Insolvency Rules/Regulations Committee then drafted rules, but Part Z has not been enacted.',
     body: [
       { type: 'table', label: 'ILC 2018', title: 'Key recommendations for draft Part Z', rows: [
@@ -4123,7 +4123,7 @@ LEARN.ibc['ibc-17'] = [
     ]
   },
   {
-    id: 'ibc-17-t05', title: 'Cross-border insolvency abroad: US Chapter 15, EU, UK, Singapore',
+    id: 'ibc-17-t05', title: 'Cross border insolvency around the globe',
     key: 'The US adopted the Model Law as Chapter 15 of its Bankruptcy Code in 2005 (alongside Chapters 7, 9, 11, 12 and 13); the EU uses its own Insolvency Regulation (recast 2015/848) based on COMI with automatic recognition among member states; after Brexit the UK relies on its Cross-Border Insolvency Regulations 2006 and common law; and Singapore adopted the Model Law in 2017 and consolidated its law in the IRDA 2018 (in force 2020).',
     body: [
       { type: 'table', label: 'Comparison', title: 'Regimes abroad', rows: [
@@ -4141,7 +4141,7 @@ LEARN.ibc['ibc-17'] = [
     ]
   },
   {
-    id: 'ibc-17-t06', title: 'Effective insolvency law: UNCITRAL Legislative Guide objectives',
+    id: 'ibc-17-t06', title: 'Key objectives of effective and efficient insolvency law',
     key: 'UNCITRAL’s Legislative Guide lists the key objectives of an effective insolvency law: maximise asset value, treat similar creditors equally, resolve insolvency in a timely, efficient and impartial way, preserve the estate for fair distribution, be transparent and predictable with incentives to share information, recognise existing creditor rights and clear priority rules, and provide a cross-border framework.',
     body: [
       { type: 'list', items: [

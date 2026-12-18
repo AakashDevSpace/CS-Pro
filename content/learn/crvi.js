@@ -5,7 +5,7 @@ LEARN.crvi = LEARN.crvi || {};
 /* ───────────── Chapter 1 · Types of Corporate Restructuring ───────────── */
 LEARN.crvi['crvi-01'] = [
   {
-    id: 'crvi-01-t01', title: 'Corporate restructuring: meaning, organic and inorganic growth',
+    id: 'crvi-01-t01', title: 'Introduction',
     key: 'Corporate restructuring is the significant redesign of a company’s business model, assets and liabilities, ownership, management or financial structure to meet challenges and raise shareholder value; growth is organic when it comes from within without changing the corporate entity, and inorganic when it comes through mergers, acquisitions, takeovers, demergers and similar moves that change the entity, which lets a firm skip rungs on the growth ladder.',
     body: [
       { type: 'p', text: 'The Oxford dictionary describes restructuring as reorganising a company to achieve greater efficiency and profit or to adapt to a changing market. In practice it means rearranging assets, liabilities, businesses and people so that future cash flows grow, market share and brand strengthen, and synergies are captured. Organic growth can itself involve internal capital or business restructuring; inorganic growth brings an instant jump in workforce, customers, infrastructure and revenues.' },
@@ -17,7 +17,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t02', title: 'How restructuring developed in India',
+    id: 'crvi-01-t02', title: 'Historical background',
     key: 'Before liberalisation, mergers were rare and mostly friendly because the MRTP Act, 1969 imposed a burdensome approval process and industrial licensing restricted business; Swraj Paul’s unsuccessful hostile bids for Escorts and DCM in the early 1980s were early takeover attempts; after the 1991 Industrial Policy relaxed licensing, foreign investment and technology transfer, Indian companies began restructuring to reach global scale.',
     body: [
       { type: 'list', items: [
@@ -29,7 +29,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t03', title: 'Need, scope and motives of restructuring',
+    id: 'crvi-01-t03', title: 'Need and scope',
     key: 'Restructuring aims to raise shareholder value, move surplus cash from one business to finance growth in another, exploit inter-dependence between businesses, reduce risk, build core competencies, gain tax advantages (such as setting off a loss-making company’s losses), compete globally and gain market share; financial motives include lower risk, better asset values, access to capital and tax benefits, while others include better marketing and management, new products, synergy, eliminating competition and reviving sick or insolvent companies.',
     body: [
       { type: 'list', items: [
@@ -42,7 +42,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t04', title: 'Types of restructuring: financial, market, technological, organisational',
+    id: 'crvi-01-t04', title: 'Types of restructuring',
     key: 'Financial restructuring reorganises the capital base and funding, through equity restructuring (buy-back, alteration and reduction of capital) and debt restructuring, often to revive a distressed firm without liquidation; market restructuring decides which product-market segments to serve on core competencies; technological restructuring responds to new technology, often through alliances, retraining and some lay-offs; organisational restructuring changes internal structures and processes, expanding or eliminating departments.',
     body: [
       { type: 'list', items: [
@@ -54,7 +54,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t05', title: 'Legal framework and Chapter XV of the Companies Act',
+    id: 'crvi-01-t05', title: 'Legal framework of corporate restructuring',
     key: 'Restructuring is governed mainly by Chapter XV of the Companies Act, 2013 (ss.230–240) with the Companies (Compromises, Arrangements and Amalgamations) Rules, 2016, Chapter IV and the Share Capital and Debentures Rules, 2014 (buy-back), the NCLT reduction of capital rules, the Income-tax Act, accounting standards, FEMA, the Competition Act, stamp laws, SEBI regulations, the IBC and intellectual property law.',
     body: [
       { type: 'list', items: [
@@ -68,7 +68,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t06', title: 'Mergers and acquisitions: why companies do them',
+    id: 'crvi-01-t06', title: 'Mergers/Acquisitions and Amalgamation',
     key: 'M&A transfers or combines ownership of companies or business units so that the combined value exceeds the sum of the parts (synergy through higher revenues and lower costs); motives include growing faster than organic growth allows, pre-empting competitors, dominating a sector (subject to competition law), tax benefits, economies of scale, acquiring technology and widening market reach and investor visibility; deals are done by buying assets, buying shares, or exchanging shares for assets or for shares.',
     body: [
       { type: 'list', items: [
@@ -80,7 +80,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t07', title: 'Merger and amalgamation',
+    id: 'crvi-01-t07', title: 'Mergers',
     key: 'Neither term is defined in the Companies Act; a merger is the fusion of companies in which one or more lose their identity into a single company, while an amalgamation blends undertakings into a new or existing company (absorption) so that the amalgamating companies dissolve and their shareholders become shareholders of the amalgamated company; for tax, s.2(1B) of the Income-tax Act, 1961 treats it as an amalgamation only if all property and all liabilities pass and holders of at least three-fourths in value of shares become shareholders of the amalgamated company.',
     body: [
       { type: 'section', act: 'Income-tax Act, 1961', sec: '2(1B)', name: 'Amalgamation', text: 'Amalgamation, in relation to companies, means the merger of one or more companies with another company or the merger of two or more companies to form one company in such a manner that (i) all the property of the amalgamating company or companies immediately before the amalgamation becomes the property of the amalgamated company; (ii) all the liabilities of the amalgamating company or companies immediately before the amalgamation become the liabilities of the amalgamated company; (iii) shareholders holding not less than three-fourths in value of the shares in the amalgamating company or companies (other than shares already held by the amalgamated company or its nominee or subsidiary) become shareholders of the amalgamated company, otherwise than as a result of the acquisition of property by purchase or by distribution on winding up.' },
@@ -118,7 +118,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t10', title: 'Acquisition, takeover and other M&A forms',
+    id: 'crvi-01-t10', title: 'Acquisition',
     key: 'An acquisition is the purchase of another entity’s shares, equity interests or assets so that control changes while both companies keep their separate identity (a takeover if hostile); a consolidation forms a new company whose shares go to both sets of shareholders; a tender offer is a direct offer to shareholders at a set price; an asset purchase buys assets (common in bankruptcy); a management buy-out is purchase of the business by its managers; and under the IBC a resolution applicant may acquire an insolvent company through an approved resolution plan.',
     body: [
       { type: 'list', items: [
@@ -133,7 +133,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t11', title: 'Recent Indian M&A deals',
+    id: 'crvi-01-t11', title: 'Example-mergers and acquisitions in india',
     key: 'Major deals include Tata’s purchase of Air India from the Government (January 2022) and Air India’s merger with Vistara (completed November 2024), Adani’s acquisition of Ambuja Cements and ACC (September 2022), the Vodafone India–Idea Cellular merger (completed August 2018 after SEBI, CCI, DoT and NCLT approvals), and Flipkart’s acquisition of eBay India (2017).',
     body: [
       { type: 'p', text: 'The Vodafone–Idea merger shows the approvals a large scheme needs.', ref: 'cs-02' },
@@ -158,7 +158,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t13', title: 'Forms of demerger: divestiture, spin-off, split-up, split-off, carve-out',
+    id: 'crvi-01-t13', title: 'Types of Demerger',
     key: 'A divestiture sells a business or assets, usually for cash; a spin-off distributes shares of a new company carrying a division to the parent’s shareholders pro rata; a split-up divides the whole company into new companies and the parent is liquidated; a split-off gives some shareholders shares of the separated unit in exchange for their parent shares; and an equity carve-out sells part of a subsidiary’s shares to the public so that it lists separately.',
     body: [
       { type: 'list', items: [
@@ -184,7 +184,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t15', title: 'Divestiture, joint ventures and strategic alliances',
+    id: 'crvi-01-t15', title: 'Business sale/divestiture',
     key: 'Divestiture sells or closes a business, usually for cash rather than shares, to free resources for core operations, typically because of losses, negative cash flow, poor fit, weak competitiveness, better alternatives or legal pressure; a joint venture pools resources of two or more parties for a specific project, either through a separate company (equity JV) or by contract (non-equity JV); a strategic alliance shares resources for a mutually beneficial project without forming a new entity.',
     body: [
       { type: 'list', items: [
@@ -196,7 +196,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t16', title: 'Financial restructuring and debt restructuring',
+    id: 'crvi-01-t16', title: 'Financial restructuring',
     key: 'Financial restructuring is any substantial change in a company’s capital structure, ownership or business portfolio designed to raise firm value; internal reconstruction reduces liabilities by negotiation with banks, creditors, debenture holders and shareholders; debt restructuring reduces or reschedules secured and unsecured long-term debt and renegotiates short-term borrowings, and a debt-equity swap converts debt into shares.',
     body: [
       { type: 'p', text: 'Gammon India shows lenders converting debt into control and then breaking up the company.', ref: 'cs-04' },
@@ -217,7 +217,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t18', title: 'Reduction of share capital: modes and exceptions',
+    id: 'crvi-01-t18', title: 'Reduction of share capital',
     key: 'Under s.66 a company limited by shares (or by guarantee with share capital) may, if its articles allow, by special resolution and with NCLT confirmation, reduce its share capital in any way, in particular by extinguishing or reducing liability on unpaid capital, cancelling paid-up capital that is lost or unrepresented by assets, or paying off capital in excess of its needs; surrender and forfeiture of shares, cancellation of unissued shares, redemption of preference shares and lawful buy-backs reduce capital without NCLT confirmation.',
     body: [
       { type: 'list', items: [
@@ -231,7 +231,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t19', title: 'Reduction of capital: creditors, confirmation and registration',
+    id: 'crvi-01-t19', title: 'Confirmation and Registration',
     key: 'The company petitions NCLT after the special resolution; NCLT notifies the Central Government, ROC, SEBI (for listed companies) and creditors, whose representations within three months are considered (silence means no objection); where creditors are entitled to object, they must consent or be paid or secured; NCLT confirms only if the accounting treatment complies with the accounting standards, with an auditor’s certificate; and the reduction takes effect when the ROC registers the order and minute, which must be filed within 30 days.',
     body: [
       { type: 'list', items: [
@@ -246,7 +246,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t20', title: 'Buy-back under the Companies Act: sources and limits',
+    id: 'crvi-01-t20', title: 'Buy-back',
     key: 'Under s.68 a company may buy back its shares or other specified securities out of free reserves, securities premium or the proceeds of a different kind of security, provided the articles authorise it; the Board may approve up to 10% of paid-up equity capital plus free reserves, a special resolution up to 25% (and equity bought back in a year may not exceed 25% of paid-up equity capital); post-buy-back debt may not exceed twice paid-up capital plus free reserves; securities must be fully paid; there must be a one-year gap after the previous offer; and s.70 bars buy-backs through subsidiaries or investment companies, while in default on deposits, debentures, preference shares, dividends or bank loans (until three years after a default is cured), or while in default of ss.92, 123, 127 or 129.',
     body: [
       { type: 'list', items: [
@@ -260,7 +260,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t21', title: 'Buy-back procedure for unlisted companies (Rule 17)',
+    id: 'crvi-01-t21', title: 'Buy-back Procedure for Private & Unlisted Public Companies',
     key: 'An unlisted company passes the Board or special resolution with an explanatory statement covering the necessity, class, amount, price and its basis, sources, promoter and director holdings and dealings, no-default confirmation, the Board’s solvency opinion and an auditor’s report; it files a letter of offer in SH-8 and a declaration of solvency in SH-9, sends the offer within 21 days, keeps it open 15–30 days (less if all members agree), accepts proportionately, verifies within 15 days, pays within 7 days from a separate bank account, extinguishes shares within 7 days, keeps a register in SH-10, files a return in SH-11 with an SH-15 certificate within 30 days, and completes the buy-back within a year.',
     body: [
       { type: 'list', items: [
@@ -277,7 +277,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t22', title: 'Buy-back of listed securities under SEBI regulations',
+    id: 'crvi-01-t22', title: 'Buy-back for listed securities',
     key: 'Listed companies follow both s.68 and the SEBI (Buy-back of Securities) Regulations, 2018: a tender offer to all holders on a proportionate basis (with 15% reserved for small shareholders) or, within limits, an open market buy-back; resolutions are filed with SEBI and exchanges, a public announcement is made within two working days, a letter of offer is filed through an independent merchant banker, an escrow account is funded, the tender offer is open for five working days, payment and return of unaccepted shares happen within days, and shares are extinguished within seven working days of the buy-back period.',
     body: [
       { type: 'list', items: [
@@ -291,7 +291,7 @@ LEARN.crvi['crvi-01'] = [
     ]
   },
   {
-    id: 'crvi-01-t23', title: 'Tax on buy-back',
+    id: 'crvi-01-t23', title: 'Income Tax Aspects',
     key: 'The module states that buy-back proceeds are taxed in shareholders’ hands as capital gains under s.46A; that rule was overtaken by the company-level buy-back tax under s.115QA (from 2013 for unlisted and 2019 for listed companies), and since 1 October 2024 the whole buy-back payment is taxed as a deemed dividend in the shareholder’s hands, with the cost of the shares treated as a capital loss.',
     body: [
       { type: 'list', items: [
@@ -339,7 +339,7 @@ LEARN.crvi['crvi-01'].cases = {
 /* ───────────── Chapter 2 · Acquisition of Company/Business ───────────── */
 LEARN.crvi['crvi-02'] = [
   {
-    id: 'crvi-02-t01', title: 'Takeover and acquisition: meaning, objects and kinds',
+    id: 'crvi-02-t01', title: 'Introduction',
     key: 'A takeover is the acquisition of shares with the aim of gaining control or management of a target company; it may be friendly (negotiated with the target’s board), hostile (pursued against management’s wishes, usually directly with shareholders) or a bail-out (a healthy company taking over a sick one, often at a low price because lenders want to recover); for listed companies it is governed by the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, alongside the LODR Regulations, the Companies Act and, for foreign acquirers, FEMA.',
     body: [
       { type: 'list', items: [
@@ -351,7 +351,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t02', title: 'Takeovers under the Companies Act',
+    id: 'crvi-02-t02', title: 'Legal aspects of Takeover',
     key: 'Acquisitions of shares by a company must respect the inter-corporate investment limits of s.186; s.230(11) allows a scheme of compromise or arrangement to include a takeover offer (for listed companies, only as per SEBI regulations) and s.230(12) lets an aggrieved party of an unlisted company approach NCLT over a takeover offer; ss.235 and 236 provide for acquiring the shares of dissenting and minority shareholders.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '230(11)', name: 'Takeover offer in a scheme', text: 'Any compromise or arrangement may include takeover offer made in such manner as may be prescribed: Provided that in case of listed companies, takeover offer shall be as per the regulations framed by the Securities and Exchange Board.' },
@@ -363,7 +363,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t03', title: 'Acquiring dissenting shareholders’ shares: section 235',
+    id: 'crvi-02-t03', title: 'Takeover of unlisted companies',
     key: 'Where a scheme or contract to transfer shares of a transferor company to a transferee company is approved within four months by holders of at least nine-tenths in value of the shares involved, the transferee may, within the next two months, give notice in Form CAA.14 to dissenting shareholders that it wants their shares; it is then entitled and bound to buy them on the same terms unless NCLT orders otherwise on an application by a dissenter within one month.',
     body: [
       { type: 'list', items: [
@@ -392,7 +392,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t05', title: 'Development of the Takeover Regulations',
+    id: 'crvi-02-t05', title: 'Development of Takeover Regulations',
     key: 'SEBI first regulated takeovers by its 1994 regulations, replaced them in 1997 on the Bhagwati Committee’s report (amended heavily in 2002), and replaced those with the 2011 Regulations on the report of the Takeover Regulations Advisory Committee chaired by C. Achuthan, notified on 23 September 2011 and effective 22 October 2011; the 2011 Regulations raised the open offer trigger from 15% to 25%, the offer size from 20% to 26%, introduced volume-weighted average market price pricing, set creeping acquisitions at 5% a year up to 75%, dropped separate non-compete fees and required published recommendations by independent directors.',
     body: [
       { type: 'list', items: [
@@ -416,7 +416,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t07', title: 'Open offer triggers: 25%, creeping 5% and control',
+    id: 'crvi-02-t07', title: 'Substantial Acquisition of Shares or Voting Rights',
     key: 'Under Regulation 3(1) an acquirer whose holding with PACs would reach 25% or more of the voting rights must make a public announcement of an open offer; under Regulation 3(2) one already holding 25% or more but below the maximum permissible non-public shareholding may acquire no more than 5% more in a financial year without an offer, counting gross acquisitions and dilution-adjusted allotments; Regulation 3(3) applies the thresholds to an individual acquirer even if the group total does not change; and Regulation 4 requires an offer whenever control is acquired, whatever the shareholding.',
     body: [
       { type: 'list', items: [
@@ -431,7 +431,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t08', title: 'Indirect acquisition',
+    id: 'crvi-02-t08', title: 'Indirect Acquisition of Shares or Control',
     key: 'Acquiring shares or control of any company or entity that enables a person to exercise voting rights or control over a listed target beyond the thresholds is an indirect acquisition and triggers an open offer; if the target’s proportionate net asset value, sales turnover or market capitalisation exceeds 80% of the entity or business being acquired (the deemed direct acquisition test), it is treated as a direct acquisition for timing, pricing and all other purposes.',
     body: [
       { type: 'list', items: [
@@ -444,7 +444,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t09', title: 'Delisting through an open offer (Regulation 5A)',
+    id: 'crvi-02-t09', title: 'Delisting Offer',
     key: 'An acquirer who triggers an open offer may combine it with a delisting offer if the intention to delist was declared in the public announcement and the detailed public statement (in the DPS alone for indirect acquisitions that are not deemed direct); the offer states both the open offer price and an indicative delisting price (at least book value, with a premium and full justification); if the delisting threshold is met all tendering shareholders get the indicative price, otherwise they get the open offer price.',
     body: [
       { type: 'list', items: [
@@ -457,7 +457,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t10', title: 'Voluntary open offer and ineligible acquirers',
+    id: 'crvi-02-t10', title: 'Voluntary Offer',
     key: 'A holder (with PACs) of 25% or more but below the maximum permissible non-public shareholding may make a voluntary open offer for at least 10% more, if it has not acquired shares in the preceding 52 weeks without an offer; it may not acquire shares outside the offer during the offer period or for six months after it (except through another voluntary offer or a competing offer); a person below 25% may also make a voluntary offer, but for at least 26%; wilful defaulters may not make offers (except competing offers) and fugitive economic offenders may not make any offer or acquisition.',
     body: [
       { type: 'list', items: [
@@ -469,7 +469,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t11', title: 'Offer size',
+    id: 'crvi-02-t11', title: 'Offer Size',
     key: 'A mandatory open offer under Regulations 3 or 4 must be for at least 26% of total shares as of the tenth working day after the tendering period closes, counting all increases contemplated at the public announcement (and increased proportionately for later, uncontemplated increases); a voluntary offer must be for at least 10%; if acceptances take the acquirer above the maximum non-public holding, it must reduce to the permitted level within the SCRR time limit or, if it announced upfront that it intends to keep the listing, proportionately scale down the underlying acquisition.',
     body: [
       { type: 'list', items: [
@@ -483,7 +483,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t12', title: 'Offer price',
+    id: 'crvi-02-t12', title: 'Offer Price',
     key: 'For a direct acquisition (or a deemed direct indirect one) the offer price must be at least the highest of: the highest negotiated price under the triggering agreement; the volume-weighted average price paid by the acquirer or PACs in the 52 weeks before the public announcement; the highest price paid in the preceding 26 weeks; the 60-trading-day volume-weighted average market price if the shares are frequently traded; a valuation-based price if they are not; and, where applicable, the disclosed per-share value of the target in an indirect deal.',
     body: [
       { type: 'list', items: [
@@ -500,7 +500,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t13', title: 'Mode of payment and special pricing cases',
+    id: 'crvi-02-t13', title: 'Mode of payment',
     key: 'The offer price may be paid in cash, listed shares of the acquirer or a PAC, investment-grade listed secured debt, convertible debt convertible into listed shares, or a mix; if more than 10% of the target’s voting rights were bought for cash in the previous 52 weeks, shareholders must be offered a cash option; shares used as consideration must be frequently traded, listed for two years, with 95% of complaints redressed, materially compliant with listing rules, with small audit qualifications and no SEBI bar.',
     body: [
       { type: 'list', items: [
@@ -514,7 +514,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t14', title: 'General exemptions from open offers (Regulation 10)',
+    id: 'crvi-02-t14', title: 'General exemptions',
     key: 'Regulation 10 exempts, among others, inter se transfers among qualifying persons (immediate relatives, promoters named for three years, group companies under common control, and PACs disclosed for three years) at a price not more than 25% above the 60-day VWAP; acquisitions by underwriters, brokers, merchant bankers, market makers, escrow banks and pledgee banks in the ordinary course; schemes of arrangement involving the target; acquisitions under an IBC resolution plan, SARFAESI, delisting, transmission or inheritance; and lender debt conversions under RBI guidelines.',
     body: [
       { type: 'list', items: [
@@ -528,7 +528,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t15', title: 'Exemptions and relaxations by SEBI (Regulation 11)',
+    id: 'crvi-02-t15', title: 'Exemptions by the Board',
     key: 'SEBI may, for reasons recorded in writing, exempt an acquirer from making an open offer on conditions in the interest of investors, and may relax procedural requirements for a target whose board has been superseded by the Government or a regulator, if the new board runs a transparent, fair and competitive sale process; applications go with an affidavit and a non-refundable fee of ₹5 lakh, may be referred to an expert panel, and SEBI’s reasoned order is published on its website.',
     body: [
       { type: 'list', items: [
@@ -539,7 +539,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t16', title: 'Open offer process and timeline',
+    id: 'crvi-02-t16', title: 'Open offer process',
     key: 'The acquirer appoints an unassociated merchant banker as manager to the offer; makes the public announcement to the exchanges on the day of agreeing to acquire (with copies to SEBI and the target within one working day); creates the escrow at least two working days before the detailed public statement, published within five working days in national and regional dailies; files the draft letter of offer with SEBI within five working days; dispatches the letter within seven working days of SEBI’s comments; opens the ten-working-day tendering period within twelve working days of SEBI’s comments; pays within ten working days of closure; and publishes a post-offer advertisement within five working days.',
     body: [
       { type: 'list', items: [
@@ -554,7 +554,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t17', title: 'Escrow and payment of consideration',
+    id: 'crvi-02-t17', title: 'Provision of escrow',
     key: 'The escrow must hold 25% of the first ₹500 crore of consideration plus 10% of the balance (100% of the minimum-acceptance consideration or 50% of the total, whichever is higher, in cash for conditional offers; 100% for indirect acquisitions announced after the primary deal), in cash, an AAA bank guarantee in favour of the manager, or approved securities with at least 1% in cash; before payment the acquirer funds a special escrow account with a registered banker to the issue to cover the full consideration, drawing up to 90% of the cash escrow into it.',
     body: [
       { type: 'list', items: [
@@ -567,7 +567,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t18', title: 'Conditional and competing offers',
+    id: 'crvi-02-t18', title: 'Conditional offer',
     key: 'An offer may be conditional on a minimum level of acceptance, in which case the underlying agreement must lapse if the level is not reached and the acquirer may buy no other shares during the offer period; any other person may make a competing offer within 15 working days of the first DPS, for at least as many shares as the first acquirer would end up with; all competing offers then run on identical timelines and may be improved until one working day before tendering opens.',
     body: [
       { type: 'list', items: [
@@ -580,7 +580,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t19', title: 'Completion of acquisition and withdrawal',
+    id: 'crvi-02-t19', title: 'Completion of acquisition',
     key: 'The acquirer may not complete the triggering acquisition until the offer period ends, unless it puts 100% of the offer consideration in escrow in cash (or an AAA bank guarantee) and 21 working days have passed since the DPS; it may acquire through a preferential issue or market settlement if the shares are held in escrow without voting; it must complete the agreed acquisition within 26 weeks of the offer period; and it may withdraw only if statutory approvals are refused, the individual acquirer dies, a disclosed condition outside its control fails and the agreement is rescinded, or SEBI permits.',
     body: [
       { type: 'list', items: [
@@ -592,7 +592,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t20', title: 'Obligations of the acquirer, target and manager',
+    id: 'crvi-02-t20', title: 'Other obligations',
     key: 'The acquirer must have firm financial arrangements before announcing, ensure all documents are true, fair and adequate, not sell target shares during the offer period, and not dispose of material target assets for two years without having disclosed the intention (or a special resolution by postal ballot); the target’s board must run the business in the ordinary course and, without a special resolution by postal ballot, may not sell material assets, borrow materially, issue voting securities, buy back, or change material contracts; a committee of independent directors publishes reasoned recommendations two working days before tendering opens; and the manager certifies due diligence and reports within 15 working days after tendering closes.',
     body: [
       { type: 'list', items: [
@@ -628,7 +628,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t21', title: 'Disclosure of shareholding (Regulations 29 to 31)',
+    id: 'crvi-02-t21', title: 'Disclosures of shareholding and control',
     key: 'Anyone who, with PACs, acquires 5% or more of a target’s shares or voting rights must disclose the aggregate holding, and a holder of 5% or more must disclose every change of more than 2% since the last disclosure (even if it falls below 5%), within two working days, to the stock exchanges and the target; convertible securities count as shares; pledges and other encumbrances count as acquisitions and their release as disposals, except for banks, public financial institutions, large housing finance companies and systemically important NBFCs taking pledges in the ordinary course; and promoters must separately disclose encumbrances on their shares.',
     body: [
       { type: 'list', items: [
@@ -640,7 +640,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t22', title: 'Takeover bids and defences',
+    id: 'crvi-02-t22', title: 'Takeover bids',
     key: 'A takeover bid is an offer to non-promoter shareholders to buy their shares at a stated price within a stated time, and may be friendly or hostile, mandatory or competing; classic defences include issuing shares to friendly parties, selling the “crown jewel”, the scorched-earth approach, the Pac-Man counter-bid, targeted buy-backs, golden parachutes and “shark repellents” such as supermajority rules, staggered boards, special voting stock and poison pills, but in India Regulation 26 freezes most such actions during the offer period without a special resolution by postal ballot.',
     body: [
       { type: 'list', items: [
@@ -653,7 +653,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t23', title: 'Cross-border takeovers',
+    id: 'crvi-02-t23', title: 'Cross border takeovers',
     key: 'Indian companies acquire abroad to expand, diversify, gain technology, consolidate markets and spread risk; cross-border bids are complex because of differing company law, market rules, tax treatment and information gaps, which can create execution risk even in friendly deals.',
     body: [
       { type: 'list', items: [
@@ -665,7 +665,7 @@ LEARN.crvi['crvi-02'] = [
     ]
   },
   {
-    id: 'crvi-02-t24', title: 'SEBI orders on takeover triggers',
+    id: 'crvi-02-t24', title: 'Case laws - SEBI orders',
     key: 'SEBI orders show that thresholds apply to each acquirer individually as well as to the group: an inter se transfer that pushes one promoter over 25% (Patels Airtemp) or an individual over the 5% creeping limit (Kesar Petroproducts) needs an open offer even if the group holding is unchanged; a conversion of convertible debentures raising a promoter’s stake by more than 5% in a year triggers an offer (Praxis Home Retail); and a late public announcement on an indirect acquisition can be settled (Automotive Axles).',
     body: [
       { type: 'p', text: 'Read the four orders in the Cases section.', ref: 'cs-01' },
@@ -702,7 +702,7 @@ LEARN.crvi['crvi-02'].cases = {
 /* ───────────── Chapter 3 · Planning & Strategy ───────────── */
 LEARN.crvi['crvi-03'] = [
   {
-    id: 'crvi-03-t01', title: 'Strategy and planning in M&A',
+    id: 'crvi-03-t01', title: 'Planning and strategy for merger and acquisitions',
     key: 'A merger or acquisition succeeds only if it follows a clear strategy — growth, scale, synergy, new markets, technology, or a clean exit or downsizing — and is planned with legal, tax, financial and integration advice, because the legal, tax and commercial terms decide whether the promised value is actually captured.',
     body: [
       { type: 'list', items: [
@@ -714,7 +714,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t02', title: 'Primary factors before a merger or acquisition',
+    id: 'crvi-03-t02', title: 'Mergers and Acquisitions – Primary Factors to be considered',
     key: 'Before a deal the parties should settle the structure (transfer to an existing or a new entity) and sign heads of terms with confidentiality and exclusivity; carry out legal, commercial, tax and financial due diligence; identify third-party and regulatory consents; fix the tax-efficient structure and form of consideration; allocate risk through warranties, indemnities and caps; check loan covenants and existing charges, guarantees, licences, supply contracts and intellectual property.',
     body: [
       { type: 'list', items: [
@@ -749,7 +749,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t03', title: 'Sources of funds and cash versus stock deals',
+    id: 'crvi-03-t03', title: 'Process of funding',
     key: 'An acquisition can be funded from internal accruals (retained earnings and free reserves), borrowings (bank and institutional loans, debentures, ECBs) or fresh securities (equity, preference shares and others); in a cash deal the acquirer’s shareholders bear the whole risk that the synergies built into the premium do not arrive, while in a stock deal the risk is shared with the target’s shareholders in proportion to their stake in the combined company.',
     body: [
       { type: 'list', items: [
@@ -762,7 +762,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t04', title: 'Funding through equity shares and preferential allotment',
+    id: 'crvi-03-t04', title: 'Funding through equity shares',
     key: 'Equity is permanent capital with no fixed return, but a public issue is slow and costly, so acquirers often use a preferential allotment under s.62(1)(c) read with Rule 13 of the Share Capital Rules and the private placement rules under s.42 and Rule 14 — an issue to a select group, approved by special resolution — and listed companies must also follow Chapter V of the ICDR Regulations, 2018, or may raise funds from qualified institutional buyers through a QIP.',
     body: [
       { type: 'list', items: [
@@ -791,7 +791,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t06', title: 'Options, derivatives and variation of class rights',
+    id: 'crvi-03-t06', title: 'Funding through options or securities with differential rights',
     key: 'Companies may raise funds through options, derivatives and shares with differential rights; an option gives the right but not the obligation to buy (call) or sell (put) at a fixed price, “derivative” is defined in s.2(ac) of the Securities Contracts (Regulation) Act, 1956 and options in securities have been lawful since s.20 of that Act was omitted in 1995; rights attached to a class of shares may be varied under s.48 with written consent of three-fourths of that class or a special resolution at its separate meeting, and holders of 10% of the class who did not consent may ask NCLT to cancel the variation.',
     body: [
       { type: 'list', items: [
@@ -817,7 +817,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t08', title: 'Stock swaps',
+    id: 'crvi-03-t08', title: 'Funding through swaps or stock to stock mergers',
     key: 'In a stock-for-stock merger the target’s shareholders receive shares of the acquirer in place of their shares, at a share exchange ratio fixed by both boards on the basis of a valuation report by a registered valuer; besides normal deal risks, a swap carries the risk that a large move in either share price after announcement upsets the agreed ratio and forces the deal to be re-examined.',
     body: [
       { type: 'list', items: [
@@ -829,7 +829,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t09', title: 'Funding through ECBs and depository receipts',
+    id: 'crvi-03-t09', title: 'Funding through external commercial borrowings (ECBs) receipts',
     key: 'External commercial borrowings are loans from recognised non-resident lenders to eligible Indian borrowers under the automatic or approval route, in foreign currency or rupees (including masala bonds), subject to minimum average maturity, end-use and all-in-cost limits; the 2019 framework merged the old Tracks I–III into foreign-currency and rupee ECB, extended eligibility to all FDI-eligible entities and set a general three-year average maturity; depository receipts are issued by a foreign depository on Indian securities under the Depository Receipts Scheme, 2014.',
     body: [
       { type: 'list', items: [
@@ -844,7 +844,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t10', title: 'Funding through banks, institutions and rehabilitation finance',
+    id: 'crvi-03-t10', title: 'Funding through financial institutions and banks',
     key: 'Banks and financial institutions offer both advisory services (target search, synergy analysis, valuation, pricing, documents, negotiation and closing) and loans of fixed tenure, which give certainty of funds but carry high interest, so they suit only deals sure to generate enough return; the IBC has made stressed-asset acquisitions a major source of deals, with resolution applicants using borrowings or internal accruals as rehabilitation finance.',
     body: [
       { type: 'list', items: [
@@ -856,7 +856,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t11', title: 'Leveraged buy-outs',
+    id: 'crvi-03-t11', title: 'Funding through leveraged buyouts (LBOs)',
     key: 'A leveraged buy-out is an acquisition paid for mostly with borrowed money, usually through a special purpose vehicle whose debt is serviced from the target’s cash flows and secured on its assets, so that a small equity cheque earns a high return if the target performs; good LBO targets have stable, strong cash flows, low existing debt, non-cyclical business, durable competitive moats, good management and a large asset base.',
     body: [
       { type: 'list', items: [
@@ -870,7 +870,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t12', title: 'Minority interest and the oppression remedy',
+    id: 'crvi-03-t12', title: 'Minority and ‘minority interest’ under companies act, 2013',
     key: 'The Act does not define minority, but gives members who do not control the company collective rights; under ss.241–242 a member may apply to NCLT if the company’s affairs are conducted in a manner oppressive to any member, prejudicial to the company or to public interest, or if a material change in management or control is likely to prejudice members; under s.244 the applicants must be at least 100 members or one-tenth of members (whichever is less) or holders of one-tenth of the issued capital (one-fifth of members for companies without share capital), though NCLT may waive these requirements.',
     body: [
       { type: 'list', items: [
@@ -896,7 +896,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t14', title: 'Class action under section 245',
+    id: 'crvi-03-t14', title: 'Class action',
     key: 'Section 245, in force from 1 June 2016, lets a specified number of members or depositors sue on behalf of all of them before NCLT to restrain the company from ultra vires acts, breaches of its constitution or resolutions, or misstatements, and to claim damages or compensation from the company, its directors, auditors, experts or advisers for fraudulent, unlawful or wrongful acts; it was introduced after the Satyam fraud, when Indian investors could not recover losses while US investors won a class action.',
     body: [
       { type: 'list', items: [
@@ -908,7 +908,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t15', title: 'Minority shareholders in schemes and takeovers',
+    id: 'crvi-03-t15', title: 'Rights of minority shareholders during mergers/amalgamations/ takeovers',
     key: 'A scheme under s.230 must be approved at meetings ordered by NCLT, by a majority in number representing three-fourths in value of those voting in each class, after notice in Form CAA.2 with an explanatory statement under Rule 6, and is advertised; the proviso to s.230(4) allows objections only by those holding at least 10% of shares or 5% of outstanding debt, to stop frivolous objections, though NCLT can still hear any affected person; s.232(3)(e) lets NCLT provide for dissenters.',
     body: [
       { type: 'list', items: [
@@ -920,7 +920,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t16', title: 'Squeeze-out price under section 236 and Rule 27',
+    id: 'crvi-03-t16', title: 'Purchase of Minority Shareholding',
     key: 'A 90% holder must offer the minority a price fixed by a registered valuer: for listed companies, as per SEBI regulations; for unlisted and private companies, considering the acquirer’s highest purchase price in the last 12 months and a fair price based on return on net worth, book value, EPS, P/E against the industry and other customary parameters, with a reasoned report to the board; the money is deposited in a separate account run by the company for at least a year and paid within 60 days.',
     body: [
       { type: 'list', items: [
@@ -935,7 +935,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t17', title: 'Arrangement and class: judicial meaning',
+    id: 'crvi-03-t17', title: 'Legal provisions of the companies act, 2013 and decided case laws',
     key: '“Arrangement” in s.230 is wider than compromise: it covers any agreement affecting the rights of members or creditors even without a dispute, including reorganisation of share capital by consolidation or division of classes; a “class” for voting must be homogeneous, with a common interest, so that groups offered different terms or treated differently vote as separate classes.',
     body: [
       { type: 'list', items: [
@@ -975,7 +975,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t20', title: 'Tribunal’s role: fair and reasonable schemes',
+    id: 'crvi-03-t20', title: 'Fair and reasonable Scheme made in good faith',
     key: 'NCLT does not merely count votes: it forms an independent judgment on whether the scheme is fair, reasonable and made in good faith, but it will sanction a scheme that sensible business people could reasonably approve, even if faults can be found, unless it is patently unfair; minority objectors have sometimes stopped schemes, but objections that are frivolous or meant only to delay are overruled.',
     body: [
       { type: 'list', items: [
@@ -1003,7 +1003,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t22', title: 'Forms used in compromises, arrangements and mergers',
+    id: 'crvi-03-t22', title: 'Filing of various form in the process of merger/amalgamation',
     key: 'The CAA Rules prescribe Forms CAA.1 to CAA.16: CAA.1 creditors’ responsibility statement; CAA.2 notice and advertisement of meetings; CAA.3 notice to authorities; CAA.4 chairperson’s report; CAA.5 petition for sanction; CAA.6 and CAA.7 sanction orders; CAA.8 annual statement to ROC; CAA.9 to CAA.13 fast-track merger forms; CAA.14 notice to dissenting shareholders; CAA.15 information with share-transfer circulars; and CAA.16 declaration for schemes with companies from countries sharing a land border with India.',
     body: [
       { type: 'list', items: [
@@ -1015,7 +1015,7 @@ LEARN.crvi['crvi-03'] = [
     ]
   },
   {
-    id: 'crvi-03-t23', title: 'Family holdings and succession through trusts',
+    id: 'crvi-03-t23', title: 'Family holdings and their management',
     key: 'Succession can make or break a family business, and most do not survive the third generation, so families increasingly hold their businesses through a trust structure — typically a master trust consolidating ownership and control with discretionary family sub-trusts — which gives continuity of vision, a route to professional management, agreed protocols for decisions and deadlocks, ring-fencing of assets and simpler holding across heirs and jurisdictions.',
     body: [
       { type: 'list', items: [
@@ -1076,7 +1076,7 @@ LEARN.crvi['crvi-03'].cases = {
 /* ───────────── Chapter 4 · Process of M&A Transactions ───────────── */
 LEARN.crvi['crvi-04'] = [
   {
-    id: 'crvi-04-t01', title: 'The M&A process and its prerequisites',
+    id: 'crvi-04-t01', title: 'Prerequisites of Merger and Acquisition',
     key: 'An M&A transaction runs through strategy, cost–benefit analysis, due diligence, valuation, deal structuring, approvals, stamp duty and post-merger integration; it may be done by a business or share purchase agreement or by a scheme of arrangement sanctioned by NCLT, and a sanctioned scheme filed with the ROC is effectively irreversible because it carries a judicial stamp binding on everyone.',
     body: [
       { type: 'list', items: [
@@ -1089,7 +1089,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t02', title: 'Changes made by the Companies Act, 2013',
+    id: 'crvi-04-t02', title: 'Some of key highlights of Companies Act, 2013 impacting merger and amalgamation',
     key: 'The 2013 Act brought single-window NCLT jurisdiction, a ban on the transferee holding treasury shares after a merger, objections only by holders of 10% of shares or 5% of outstanding debt, deemed no objection if regulators do not respond in 30 days, a fast-track route without NCLT for small companies and holding–wholly owned subsidiary mergers, cross-border mergers with notified jurisdictions, and voting by postal ballot and e-voting.',
     body: [
       { type: 'list', items: [
@@ -1100,7 +1100,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t03', title: 'Due diligence: meaning and types',
+    id: 'crvi-04-t03', title: 'Due diligence',
     key: 'Due diligence is the measure of care a reasonable and prudent person would exercise in the circumstances — in M&A, the investigation of a target before signing, to confirm material facts and uncover risks; its main types are legal, tax, intellectual property, operational, commercial, IT and HR due diligence, alongside financial due diligence.',
     body: [
       { type: 'list', items: [
@@ -1116,7 +1116,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t04', title: 'Conducting due diligence',
+    id: 'crvi-04-t04', title: 'Practical guide to due diligence',
     key: 'Due diligence depends on the seller’s cooperation, so it is easiest in friendly deals: the buyer does a preliminary review from public sources, makes a provisional offer, and then gets access to documents, records and premises (usually in a data room under a confidentiality agreement); a team of legal, financial, tax and technical experts under a senior coordinator collects and analyses the information, and the buyer proceeds with regulatory steps only if the deal remains feasible.',
     body: [
       { type: 'list', items: [
@@ -1128,7 +1128,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t05', title: 'Due diligence checklist',
+    id: 'crvi-04-t05', title: 'Due diligence check-list',
     key: 'A full checklist covers industry (competition, growth, barriers, brand), management and HR (key people, labour relations, disputes, benefits, labour-law compliance), finance (five years of audited accounts, auditor letters, forecasts, ratios, debts and contingent liabilities, assets and leases, internal controls, insurance), IP, taxes (returns, assessments, disputes), marketing, manufacturing, legal compliance and litigation.',
     body: [
       { type: 'list', items: [
@@ -1143,7 +1143,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t06', title: 'The due diligence report',
+    id: 'crvi-04-t06', title: 'Contents of the due diligence report',
     key: 'The report should cover management and organisation, key managerial and technical people, marketing efforts, liabilities and commitments not shown in the audited accounts, departures from accepted accounting policies, major costs, critical customers and suppliers, tax and statutory compliance with litigation status and impact, benefits the seller enjoys that the buyer may lose (and vice versa), and a list of adjustments to the latest financial statements that affect the price.',
     body: [
       { type: 'list', items: [
@@ -1154,7 +1154,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t07', title: 'Regulatory framework for mergers',
+    id: 'crvi-04-t07', title: 'Regulatory framework for merger/ amalgamation',
     key: 'Mergers in India are governed by Chapter XV of the Companies Act (ss.230–240), the Companies (Compromises, Arrangements and Amalgamations) Rules, 2016 (Rules 3 to 29) read with the NCLT Rules, 2016, the Income-tax Act (tax neutrality and carry-forward of losses), the LODR Regulations (Regulations 11, 37 and 38 and SEBI’s master circular on schemes), the stamp laws, the Competition Act, 2002 and sector regulators’ approvals.',
     body: [
       { type: 'list', items: [
@@ -1166,7 +1166,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t08', title: 'Section 230: application and disclosures',
+    id: 'crvi-04-t08', title: 'Provisions of the Companies Act, 2013',
     key: 'A company, creditor, member or liquidator may apply to NCLT for a compromise or arrangement with creditors or members or any class of them, and NCLT orders meetings; the applicant must disclose on affidavit all material facts (latest financial position, latest audit report, pending investigations or proceedings), any reduction of capital in the scheme, and for corporate debt restructuring consented to by 75% of secured creditors in value, a creditors’ responsibility statement (CAA.1), safeguards for other creditors, an auditor’s liquidity report, any RBI-guideline basis and a registered valuer’s report.',
     body: [
       { type: 'list', items: [
@@ -1190,7 +1190,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t10', title: 'Notice of meetings and explanatory statement (Rule 6)',
+    id: 'crvi-04-t10', title: 'Sub-section (3) – Notice of the meeting',
     key: 'Notice in Form CAA.2 is sent individually to every creditor and member at least one month before the meeting, with the scheme and a statement giving the NCLT order, company details (CIN, PAN, incorporation, type, registered office, objects, changes in the last five years, listing, capital, promoters and directors), relationships between the companies, the board vote, parties, appointed and effective dates, swap ratio, valuation summary, capital or debt restructuring, rationale and benefits, amounts due to unsecured creditors, the effect on directors, KMP, promoters, non-promoters, depositors, creditors, debenture holders, trustees and employees, pending investigations, documents for inspection and regulatory approvals.',
     body: [
       { type: 'list', items: [
@@ -1204,7 +1204,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t11', title: 'Notice to regulators, majority and sanction',
+    id: 'crvi-04-t11', title: 'Sub-section (5) – Notice to be sent to the regulators seeking their representations',
     key: 'Notice in Form CAA.3 goes to the Central Government, ROC and income-tax authorities in every case, and to RBI, SEBI, CCI, the exchanges and sector regulators where applicable, who have 30 days to make representations to NCLT (silence means none); the scheme is approved if a majority in number representing three-fourths in value of each class present and voting agrees; NCLT may dispense with a creditors’ meeting if creditors holding 90% in value consent by affidavit; and the sanctioned scheme binds the company, all members and creditors of the class and any liquidator.',
     body: [
       { type: 'list', items: [
@@ -1230,7 +1230,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t13', title: 'Appointed date and effective date',
+    id: 'crvi-04-t13', title: 'Sub Section (6): Effective date of the scheme',
     key: 'Under s.232(6) a scheme must state an appointed date from which it takes effect; MCA General Circular 9/2019 clarifies that it may be a calendar date or tied to an event (such as a licence), is also the acquisition date for Ind AS 103, may precede the filing date but needs justification if more than a year earlier, and if it is an event after filing the order with the ROC, the company must inform the ROC within 30 days; the effective date is when the order is filed with the ROC and the scheme becomes operative.',
     body: [
       { type: 'caselaw', ref: 'cs-02', text: 'Marshall Sons & Co. v ITO (SC, 1997): every scheme must specify a transfer date, which can precede the court’s sanction and filing; once sanctioned, the amalgamation takes effect from that date, and income from then on is the transferee’s.' },
@@ -1242,7 +1242,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t14', title: 'Fast-track merger under section 233',
+    id: 'crvi-04-t14', title: 'Section 233 –Merger or amalgamation of certain companies',
     key: 'Two or more small companies, a holding company and its wholly owned subsidiary, two or more start-ups, a start-up and a small company, and other prescribed classes may merge without NCLT: each company invites objections from the ROC, Official Liquidator and affected persons for 30 days (CAA.9), files a declaration of solvency (CAA.10), gets approval of members holding 90% of total shares and of creditors holding nine-tenths in value (at a meeting on 21 days’ notice or in writing), and files the scheme with the Regional Director, ROC and OL (CAA.11); the RD confirms it (CAA.12) or, if it is against public or creditors’ interest, applies to NCLT within 60 days (CAA.13).',
     body: [
       { type: 'list', items: [
@@ -1256,7 +1256,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t15', title: 'Cross-border mergers and the Central Government’s powers',
+    id: 'crvi-04-t15', title: 'Section 234: Merger or amalgamation of a company with a foreign company',
     key: 'Under s.234, Chapter XV applies to mergers between Indian companies and companies in notified jurisdictions, with RBI’s prior approval (deemed if compliant with the FEMA Cross Border Merger Regulations, 2018), and consideration may be cash, depository receipts or both; under s.237 the Central Government may amalgamate companies by notified order where essential in public interest, preserving members’ and creditors’ interests with compensation (appealable to NCLT within 30 days), after sending a draft order and allowing at least two months for objections, and laying the order before Parliament.',
     body: [
       { type: 'list', items: [
@@ -1268,7 +1268,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t16', title: 'Approvals needed in a scheme',
+    id: 'crvi-04-t16', title: 'Approvals in scheme of amalgamation',
     key: 'A scheme needs internal authorisations (appointing advisers and valuers, audit committee review of the valuation), board approval of both companies (also authorising an officer to apply to NCLT and agree changes), member and creditor approval at NCLT-ordered meetings (unless dispensed), stock exchange observation letters for listed companies, consent of lenders and debenture trustees, lessors where leases require it, NCLT sanction (each bench where the companies are registered), RBI approval for issues to non-residents where needed, and CCI approval for notifiable combinations.',
     body: [
       { type: 'list', items: [
@@ -1280,7 +1280,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t17', title: 'Filings with ROC, SEBI and exchanges',
+    id: 'crvi-04-t17', title: 'Filing requirements in the process of merger/amalgamation',
     key: 'Special resolutions (to alter objects, increase authorised capital, authorise allotment to transferor’s shareholders, or commence the transferor’s business) are filed with the ROC in MGT-14 within 30 days; listed companies give prior notice of the board meeting and disclose the board’s decision and swap ratio to the exchanges, and file all meeting notices and minutes; NCLT orders are filed in INC-28; and the return of allotment is filed in PAS-3 within 30 days of allotment.',
     body: [
       { type: 'list', items: [
@@ -1292,7 +1292,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t18', title: 'Steps 1–3: board, committees and exchange filing',
+    id: 'crvi-04-t18', title: 'Steps involved in merger/amalgamation',
     key: 'The process starts with a board meeting giving in-principle approval, choosing the NCLT bench and appointing the registered valuer and advisers; for listed companies the committee of independent directors and the audit committee then recommend the scheme (the audit committee commenting on need, rationale, synergies, impact on shareholders and cost–benefit, based on the valuation report); a second board meeting approves the swap ratio, valuation and scheme; and the draft scheme is filed with the exchanges under Regulation 37 of LODR with the valuation report, committee reports, fairness opinion, shareholding patterns, unlisted entity’s financials, auditor’s certificate, compliance report and report on unpaid dues.',
     body: [
       { type: 'list', items: [
@@ -1315,7 +1315,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t19', title: 'Steps 4–7: first motion and meetings',
+    id: 'crvi-04-t19', title: 'Step 4 – first motion application',
     key: 'The first motion application (NCLT-1 with NCLT-2 and NCLT-6) attaches the scheme, board resolutions, valuation report, auditor’s accounting certificate, financial statements, constitution, lists of shareholders and creditors (with consent affidavits if dispensation is sought) and a creditors’ responsibility statement where relevant; NCLT then fixes meetings (date, venue, chairperson, scrutiniser, quorum, reporting time) or dispenses with them; notices go to members, creditors and authorities (CAA.2 and CAA.3) and are advertised; and the chairperson reports the result in CAA.4 within the time fixed, or three days after the meeting.',
     body: [
       { type: 'list', items: [
@@ -1327,7 +1327,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t20', title: 'Steps 8–13: second motion to implementation',
+    id: 'crvi-04-t20', title: 'Step 8- Filing of Second Motion application',
     key: 'Within seven days of the chairperson’s report (or the dispensation order) the company files the second motion petition in CAA.5; NCLT fixes a hearing, advertised at least ten days before in NCLT-3A with an affidavit of compliance three days before; the Regional Director, ROC and Official Liquidator report; at the final hearing NCLT sanctions the scheme (order in CAA.7); the order is filed in INC-28 within 30 days; shares are allotted, listing applied for and trading started; and CAA.8 is filed every year until the scheme is implemented.',
     body: [
       { type: 'list', items: [
@@ -1338,7 +1338,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t21', title: 'Post-merger integration: structure, people and policies',
+    id: 'crvi-04-t21', title: 'Revised organization chart',
     key: 'Integration decides whether a merger delivers: the new organisation chart must remove duplicate departments and reset reporting lines (built from scratch, adopting one side’s structure or combining the best of both), and change usually passes through awareness, acceptance and adoption; pay, benefits, policies, accounting systems and databases must be aligned without making employees’ terms less favourable, and records of the merging company must be preserved and centralised.',
     body: [
       { type: 'list', items: [
@@ -1363,7 +1363,7 @@ LEARN.crvi['crvi-04'] = [
     ]
   },
   {
-    id: 'crvi-04-t23', title: 'Measuring post-merger success',
+    id: 'crvi-04-t23', title: 'Measuring post-merger efficiency',
     key: 'A merger is judged by whether earnings and cash flows rise as expected: return on total assets and on net worth, higher and sustained profits, capitalisation and dividend record, growth of the larger organisation, comparison with similar companies on sales, assets, profit, EPS and share price, and realised synergies; share price alone is a poor measure because many other factors move it.',
     body: [
       { type: 'list', items: [
@@ -1400,7 +1400,7 @@ LEARN.crvi['crvi-04'].cases = {
 /* ───────────── Chapter 5 · Documentation – Merger & Amalgamation ───────────── */
 LEARN.crvi['crvi-05'] = [
   {
-    id: 'crvi-05-t01', title: 'Why documentation decides a merger',
+    id: 'crvi-05-t01', title: 'Introduction',
     key: 'A merger succeeds legally only if its documents meet every obligation: the volume depends on the company’s size, debt and creditor profile, foreign collaborators’ agreements, secured and unsecured lenders seeking protection, and regulators such as RBI, SEBI and the exchanges; the petition prays for orders under ss.230 to 232, and the scheme itself is the central document from which every later filing follows.',
     body: [
       { type: 'list', items: [
@@ -1411,7 +1411,7 @@ LEARN.crvi['crvi-05'] = [
     ]
   },
   {
-    id: 'crvi-05-t02', title: 'The eight stages of a merger',
+    id: 'crvi-05-t02', title: 'Stages involved in mergers and amalgamation under the companies act, 2013',
     key: 'A merger under the 2013 Act runs through eight stages: drafting the scheme; board approval of each company; stock exchange approval for listed companies; application to NCLT to convene meetings; meetings of shareholders and creditors; representations or no objection from the Regional Director and Official Liquidator; the final petition; and NCLT’s order sanctioning the scheme.',
     body: [
       { type: 'list', items: [
@@ -1422,7 +1422,7 @@ LEARN.crvi['crvi-05'] = [
     ]
   },
   {
-    id: 'crvi-05-t03', title: 'Documents filed with the application',
+    id: 'crvi-05-t03', title: 'List of Documents filed in case of a scheme of amalgamation',
     key: 'For each applicant company the first motion attaches the memorandum and articles, latest audited balance sheet, board resolution approving the scheme, list of shareholders, auditor’s certificates on the number of secured and unsecured creditors, consent affidavits of shareholders and creditors where dispensation is sought, and the auditor’s certificate on accounting treatment; common documents are the scheme, the valuation report (or a certificate that none is needed), the fairness opinion and, for listed companies, the exchanges’ observation letters.',
     body: [
       { type: 'list', items: [
@@ -1433,7 +1433,7 @@ LEARN.crvi['crvi-05'] = [
     ]
   },
   {
-    id: 'crvi-05-t04', title: 'Who files, and before which bench',
+    id: 'crvi-05-t04', title: 'Persons eligible for filing the petition before NCLT',
     key: 'The transferor and transferee companies apply to NCLT under ss.230–232, and may file a joint application where more than one company is involved; jurisdiction lies with the bench for the state of each company’s registered office, so companies in different states must file before each bench unless they first move their registered offices into one jurisdiction.',
     body: [
       { type: 'list', items: [
@@ -1618,7 +1618,7 @@ LEARN.crvi['crvi-05'] = [
     ]
   },
   {
-    id: 'crvi-05-t18', title: 'Notice of meeting and explanatory statement',
+    id: 'crvi-05-t18', title: 'Drafting of Notice of Meeting',
     key: 'The notice in Form CAA.2 goes individually to every member, creditor and debenture holder at least one month before the meeting, from the chairperson (or the company if NCLT so directs), by post, courier, email or hand; it is accompanied by the scheme, an explanatory statement and all disclosures required by Rule 6 and s.232(2) (directors’ report on the swap ratio, valuation report, supplementary accounts if the last accounts are over six months old, confirmation of ROC filing), and is placed on the company’s website and, for listed companies, sent to SEBI and the exchanges.',
     body: [
       { type: 'draft', title: 'Notice convening a meeting of equity shareholders (Form CAA.2)', lines: [
@@ -1642,7 +1642,7 @@ LEARN.crvi['crvi-05'] = [
     ]
   },
   {
-    id: 'crvi-05-t19', title: 'Principles of drafting pleadings',
+    id: 'crvi-05-t19', title: 'Basic principles of drafting of application and petition',
     key: 'NCLT pleadings follow the Code of Civil Procedure: under Order 6 Rule 2 a pleading states only material facts concisely, not evidence, law or argument, in numbered paragraphs with dates, sums and numbers in figures and words; Order 6 Rule 4 requires full particulars (dates and specifics) of any misrepresentation, fraud, breach of trust, wilful default or undue influence; and Order 6 Rule 14 requires signature by the party and its pleader, or by a person authorised by board resolution or power of attorney.',
     body: [
       { type: 'list', items: [
@@ -1655,7 +1655,7 @@ LEARN.crvi['crvi-05'] = [
     ]
   },
   {
-    id: 'crvi-05-t20', title: 'Chairperson’s report and the second motion petition',
+    id: 'crvi-05-t20', title: 'Report of the result of the meeting by the Chairperson',
     key: 'The chairperson reports the result of each meeting to NCLT in Form CAA.4 within the time fixed, or within three days of the meeting; the company then files the petition for sanction in Form CAA.5 within seven days of the report, praying for orders under ss.230 to 232; NCLT fixes a hearing, directs advertisement at least ten days before it and notice to the Regional Director, ROC, Official Liquidator and regulators.',
     body: [
       { type: 'draft', title: 'Petition for sanction of a scheme (Form CAA.5) — prayer', lines: [
@@ -1684,7 +1684,7 @@ LEARN.crvi['crvi-05'] = [
     ]
   },
   {
-    id: 'crvi-05-t21', title: 'Final order and its limits',
+    id: 'crvi-05-t21', title: 'Final order of tribunal',
     key: 'At the final hearing NCLT checks that meetings were held and disclosures made as prescribed and that the auditor’s accounting certificate is on record, then sanctions the scheme (order in Form CAA.6 for a compromise or arrangement and CAA.7 for a merger) with any directions or modifications; it supervises implementation and may order winding up if the scheme cannot work and the company cannot pay its debts as the scheme requires; it does not substitute its own commercial judgement for the informed majority’s.',
     body: [
       { type: 'caselaw', ref: 'cs-01', text: 'Miheer H. Mafatlal v Mafatlal Industries (SC, 1996): the court sanctioning a scheme acts like an umpire, not an appellate body over the majority’s commercial wisdom; it checks compliance with the statutory procedure, full disclosure, bona fide voting of a fairly represented majority, and that the scheme is just, fair and not contrary to law or public policy.' },
@@ -1696,7 +1696,7 @@ LEARN.crvi['crvi-05'] = [
     ]
   },
   {
-    id: 'crvi-05-t22', title: 'Statement of compliance (CAA.8)',
+    id: 'crvi-05-t22', title: 'Statement of compliance in mergers and amalgamations',
     key: 'Every company to which a sanction order relates files a statement in Form CAA.8 with the ROC within 210 days from the end of each financial year until the scheme is fully implemented, certified by a chartered accountant, cost accountant or company secretary in practice, stating whether the scheme is being complied with as NCLT ordered.',
     body: [
       { type: 'list', items: [
@@ -1723,7 +1723,7 @@ LEARN.crvi['crvi-05'].cases = {
 /* ───────────── Chapter 6 · Accounting in Corporate Restructuring ───────────── */
 LEARN.crvi['crvi-06'] = [
   {
-    id: 'crvi-06-t01', title: 'Which accounting standard applies',
+    id: 'crvi-06-t01', title: 'Introduction',
     key: 'Restructuring is accounted for under AS 14 (Accounting for Amalgamations) by companies following the Companies (Accounting Standards) Rules, and under Ind AS 103 (Business Combinations) by companies following the Companies (Indian Accounting Standards) Rules, 2015; whichever applies, NCLT will not sanction a scheme without the auditor’s certificate that its accounting treatment conforms to the standards notified under s.133.',
     body: [
       { type: 'list', items: [
@@ -1749,7 +1749,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t02', title: 'Scope and exclusions',
+    id: 'crvi-06-t02', title: 'Applicability',
     key: 'AS 14 does not apply to acquisitions where the acquired company continues to exist (a share or asset purchase), which fall under consolidation standards; Ind AS 103 does not apply to the formation of a joint venture (or joint arrangement), to the acquisition of assets that do not form a business (cost is allocated to the assets on relative fair values with no goodwill), or to combinations of entities under common control, which follow Appendix C of Ind AS 103.',
     body: [
       { type: 'list', items: [
@@ -1760,7 +1760,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t03', title: 'AS 14: merger or purchase',
+    id: 'crvi-06-t03', title: 'Types of Amalgamation',
     key: 'Under AS 14 an amalgamation is in the nature of merger only if all five conditions are met — all assets and liabilities pass, holders of at least 90% of the face value of the transferor’s equity (excluding shares already held by the transferee or its subsidiaries) become the transferee’s equity holders, their consideration is only equity shares of the transferee (cash only for fractions), the business is to be continued, and book values are not adjusted except to align accounting policies; failing any condition it is in the nature of purchase.',
     body: [
       { type: 'example', text: 'X Ltd holds 5% of Y Ltd. Y Ltd merges into X Ltd, and holders of 86% (by face value) of the shares not held by X Ltd become X Ltd’s shareholders under a 1:1 swap. The 90% test is applied to the 95% of shares X Ltd does not hold: 86% of that is below the required 90%, so the amalgamation is in the nature of purchase and must use the purchase method. (The module reaches the opposite answer by multiplying 90% by 95% and comparing the 85.5% result with 86%; the standard compares the proportion of the remaining holders who become shareholders — 86% — with 90%.)' },
@@ -1771,7 +1771,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t04', title: 'AS 14: pooling of interests method',
+    id: 'crvi-06-t04', title: 'The Pooling of Interests Method',
     key: 'In a merger the transferor’s assets, liabilities and reserves (capital, revenue and revaluation) are recorded at existing carrying amounts and in the same form; accounting policies are aligned (effects reported under AS 5); the transferor’s profit and loss balance is aggregated with the transferee’s or moved to general reserve; and the difference between the share capital issued (plus any other consideration) and the transferor’s share capital is adjusted in reserves.',
     body: [
       { type: 'list', items: [
@@ -1783,7 +1783,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t05', title: 'AS 14: purchase method and statutory reserves',
+    id: 'crvi-06-t05', title: 'The Purchase Method',
     key: 'In a purchase the transferor’s assets and liabilities are recorded at fair value (or the consideration is allocated to them on fair values); its reserves do not come across except statutory reserves; the excess of consideration over net assets is goodwill and any shortfall is capital reserve; and statutory reserves that a law requires to be kept (such as investment allowance reserve under the Income-tax Act) are recorded with a matching debit to an Amalgamation Adjustment Reserve.',
     body: [
       { type: 'list', items: [
@@ -1802,7 +1802,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t07', title: 'AS 14: goodwill, disclosures and events after the balance sheet',
+    id: 'crvi-06-t07', title: 'Goodwill on amalgamation',
     key: 'Goodwill on an amalgamation in the nature of purchase is a payment for future income, amortised over its useful life — not more than five years unless a longer period is justified — considering the business’s foreseeable life, obsolescence and demand, key people, competitors and legal limits; the first financial statements after an amalgamation disclose the companies, effective date, method and scheme, plus shares issued (pooling) or consideration and goodwill treatment (purchase); an amalgamation after the balance sheet date is disclosed under AS 4 but not recorded.',
     body: [
       { type: 'list', items: [
@@ -1813,7 +1813,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t08', title: 'Ind AS 103: business and business combination',
+    id: 'crvi-06-t08', title: 'Business and business combination as per Ind AS 103',
     key: 'A business combination is a transaction in which an acquirer obtains control of one or more businesses — whether by merger, purchase of assets or purchase of shares — so control is enough and both entities may survive; a business is an integrated set of activities and assets with inputs and processes that can create outputs, and since the 2020 amendment it must include at least an input and a substantive process that together contribute significantly to the ability to create outputs, with an optional concentration test.',
     body: [
       { type: 'list', items: [
@@ -1825,7 +1825,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t09', title: 'Acquisition method: identifying the acquirer',
+    id: 'crvi-06-t09', title: 'Identifying the acquirer',
     key: 'Every business combination outside common control is accounted for by the acquisition method: identify the acquirer, determine the acquisition date, measure the consideration, recognise and measure identifiable assets, liabilities and non-controlling interest, and recognise goodwill or a bargain purchase gain; the acquirer is the entity that obtains control under Ind AS 110 (power, exposure to variable returns, and ability to use power to affect returns).',
     body: [
       { type: 'list', items: [
@@ -1836,7 +1836,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t10', title: 'Acquisition date',
+    id: 'crvi-06-t10', title: 'Determining the acquisition date',
     key: 'The acquisition date is the date the acquirer obtains control, generally the closing date when consideration is paid and assets and liabilities are taken over, but it may be earlier or later depending on the facts; it fixes when assets, liabilities and consideration are measured and from when the acquiree’s results are consolidated; a substantive regulatory approval such as CCI clearance usually means control cannot pass before it is received.',
     body: [
       { type: 'example', text: 'ABC Ltd buys 51% of XYZ Ltd for cash. Agreement signed 1 June 2022, “appointed date” in the agreement 1 April 2022, ABC gains control of XYZ’s board on 1 July 2022, consideration paid 15 July 2022. The acquisition date is 1 July 2022, when ABC obtains control of financial and operating policies; the contractual appointed date is irrelevant because ABC had no control then.' },
@@ -1847,7 +1847,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t11', title: 'Consideration transferred and contingent consideration',
+    id: 'crvi-06-t11', title: 'Identification and measurement of consideration transferred',
     key: 'Consideration transferred is the acquisition-date fair value of assets given, liabilities incurred to the former owners and equity issued; assets given whose carrying amount differs from fair value are remeasured with the gain or loss in profit or loss; contingent consideration is included at fair value on the acquisition date and classified as a liability or equity under Ind AS 32; acquisition-related costs (advisers, valuers, legal fees) are expensed, except issue costs of debt or equity.',
     body: [
       { type: 'example', text: 'Company A acquires Company B and agrees to pay a further ₹20 crore in cash if B’s profits exceed ₹100 crore in each of the next two years. A estimates the fair value of this obligation at ₹12 crore on the acquisition date and includes it in consideration, increasing goodwill. Being payable in cash, it is a financial liability, remeasured at fair value at each reporting date with changes in profit or loss; the goodwill is not adjusted for those later changes (except measurement-period adjustments).' },
@@ -1858,7 +1858,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t12', title: 'Recognising identifiable assets and liabilities',
+    id: 'crvi-06-t12', title: 'Recognising and measuring the identifiable assets acquired, liabilities assumed and any',
     key: 'At the acquisition date the acquirer recognises, separately from goodwill, the identifiable assets acquired and liabilities assumed at fair value — including intangibles the acquiree never recorded (brands, patents, customer relationships) if separable or arising from contract or law, and contingent liabilities that are present obligations measurable reliably — but not future restructuring costs it is not obliged to incur; limited exceptions apply to deferred tax (Ind AS 12), employee benefits, indemnification assets, share-based payments (Ind AS 102) and assets held for sale (Ind AS 105, fair value less costs to sell).',
     body: [
       { type: 'example', text: 'A pharmaceutical company acquires another on 1 April 2021. The target is being sued by a customer for ₹25 lakh over side effects of a medicine, and the sellers agree to reimburse any loss above ₹10 lakh. The acquirer recognises the contingent liability at its fair value of ₹25 lakh and an indemnification asset of ₹15 lakh (₹25 lakh − ₹10 lakh), measured on the same basis and subject to collectability. (The module names Sun Pharma and Ranbaxy; that acquisition actually completed in March 2015, so treat the example as illustrative.)' },
@@ -1868,21 +1868,21 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t13', title: 'Goodwill, bargain purchase and non-controlling interest',
+    id: 'crvi-06-t13', title: 'Recognising and measuring goodwill or a gain from a bargain purchase',
     key: 'Goodwill is the excess of (consideration transferred + non-controlling interest + fair value of any previously held interest) over the fair value of net identifiable assets; it is not amortised but tested for impairment at least annually; if net assets exceed that total after reassessment, the bargain purchase gain goes to OCI and is accumulated as capital reserve (or directly to capital reserve if there is no clear evidence of the reason); non-controlling interest may be measured, deal by deal, at fair value or at its share of net identifiable assets.',
     body: [
       { type: 'example', text: 'Amber Ltd buys 60% of Natural Ltd for ₹150 crore; Natural’s net identifiable assets are worth ₹120 crore. NCI at its share of net assets = 40% × ₹120 crore = ₹48 crore, so goodwill = ₹150 + ₹48 − ₹120 = ₹78 crore (only Amber’s share). NCI at fair value: the module grosses up the price (₹150 ÷ 60% × 40% = ₹100 crore), giving goodwill of ₹150 + ₹100 − ₹120 = ₹130 crore (full goodwill). In practice the NCI fair value would be lower than this gross-up because Amber’s price includes a control premium that minority shares do not carry.' }
     ]
   },
   {
-    id: 'crvi-06-t14', title: 'Step acquisitions and the measurement period',
+    id: 'crvi-06-t14', title: 'Step Acquisitions',
     key: 'When control is reached in stages, the earlier holding is accounted for under Ind AS 109 or Ind AS 28 until control; on the acquisition date it is remeasured to fair value, with the gain or loss in profit or loss (or OCI for equity designated at fair value through OCI, not recycled), and that fair value enters the goodwill calculation; provisional amounts can be adjusted for facts that existed at the acquisition date during a measurement period of up to one year.',
     body: [
       { type: 'example', text: 'P Ltd bought 30% of S Ltd for ₹60 crore and accounted for it as an associate; its carrying amount is now ₹75 crore. P Ltd buys another 40% for ₹140 crore and gains control. On that date the 30% stake has a fair value of ₹105 crore, so P Ltd recognises a gain of ₹30 crore in profit or loss. If S Ltd’s net identifiable assets are ₹250 crore and NCI is measured at its share (30% × ₹250 crore = ₹75 crore), goodwill = ₹140 + ₹75 + ₹105 − ₹250 = ₹70 crore.' }
     ]
   },
   {
-    id: 'crvi-06-t15', title: 'Common control combinations (Appendix C)',
+    id: 'crvi-06-t15', title: 'Business Combination of Entities under Common Control',
     key: 'A combination of entities ultimately controlled by the same party or parties before and after, where control is not transitory, is accounted for by the pooling of interests method: carrying amounts, no new assets or fair value changes (only policy alignment), prior periods restated as if combined from the start of the earliest period presented (or from when common control began), reserves keeping their identity, and the difference between the share capital issued plus other consideration and the transferor’s share capital taken to capital reserve, shown separately.',
     body: [
       { type: 'list', items: [
@@ -1896,7 +1896,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t16', title: 'Reverse acquisitions',
+    id: 'crvi-06-t16', title: 'Reverse Acquisition',
     key: 'In a reverse acquisition the entity that legally issues shares (legal acquirer) is the acquiree for accounting purposes, and the entity whose shares are acquired is the accounting acquirer, typically when a private operating company becomes listed by having a listed shell acquire it in exchange for the shell’s shares; the accounting acquiree must itself be a business, and the full acquisition method, including goodwill, applies.',
     body: [
       { type: 'list', items: [
@@ -1908,7 +1908,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t17', title: 'Ind AS 103 disclosures',
+    id: 'crvi-06-t17', title: 'Disclosures',
     key: 'For each combination the acquirer discloses the acquiree, acquisition date, percentage acquired, reasons and how control was obtained, factors making up goodwill, fair value of consideration by class, contingent consideration and indemnification assets with ranges, acquired receivables (fair and gross amounts), amounts for each class of assets and liabilities, contingent liabilities, tax-deductible goodwill, separately recognised transactions and acquisition costs, bargain gains and reasons, NCI and its basis, step-acquisition remeasurement, and the acquiree’s revenue and profit since acquisition and pro forma full-year figures.',
     body: [
       { type: 'list', items: [
@@ -1918,7 +1918,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t18', title: 'Ind AS 103 compared with AS 14 and IFRS 3',
+    id: 'crvi-06-t18', title: 'Difference between Ind AS 103 and AS 14',
     key: 'Ind AS 103 is wider than AS 14 (any acquisition of control, not only amalgamations), allows only the acquisition method outside common control (AS 14 has pooling and purchase), requires fair values (AS 14 allows book values), forbids goodwill amortisation in favour of annual impairment tests, and deals with NCI, contingent consideration, reverse acquisitions and common control; its carve-outs from IFRS 3 are Appendix C for common control and recognition of a bargain purchase gain in OCI/capital reserve instead of profit or loss.',
     body: [
       { type: 'list', items: [
@@ -1929,7 +1929,7 @@ LEARN.crvi['crvi-06'] = [
     ]
   },
   {
-    id: 'crvi-06-t19', title: 'Accounting for demergers',
+    id: 'crvi-06-t19', title: 'Demerger',
     key: 'AS 14 does not apply to demergers (Sony India, Delhi High Court; Gallops Realty, Gujarat High Court); for tax neutrality s.2(19AA) of the Income-tax Act requires the resulting company to record the demerged undertaking’s assets and liabilities at the demerged company’s book values, but a 2019 proviso relaxes this where a different value is recorded to comply with Ind AS; between group companies a demerger is a common control transaction under Appendix C.',
     body: [
       { type: 'list', items: [
@@ -1969,7 +1969,7 @@ LEARN.crvi['crvi-06'].cases = {
 /* ───────────── Chapter 7 · Taxation & Stamp Duty aspects of Corporate Restructuring ───────────── */
 LEARN.crvi['crvi-07'] = [
   {
-    id: 'crvi-07-t01', title: 'Why tax and stamp duty shape the deal',
+    id: 'crvi-07-t01', title: 'Introduction',
     key: 'Tax and stamp duty often decide the form of a restructuring: a scheme designed to meet the Income-tax Act’s definitions of amalgamation or demerger is tax-neutral for the companies and their shareholders and carries losses and other benefits across, while stamp duty, levied by each state at its own rates on the transfer of property, can add a large cost that planning (choice of structure, jurisdiction, valuation basis and exemptions) tries to keep down.',
     body: [
       { type: 'list', items: [
@@ -1980,7 +1980,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t02', title: '“Amalgamation” under section 2(1B)',
+    id: 'crvi-07-t02', title: 'Amalgamation',
     key: 'For tax purposes an amalgamation is the merger of one or more companies with another, or of two or more into a new company, such that all the property and all the liabilities of the amalgamating company become the amalgamated company’s, and holders of at least three-fourths in value of the amalgamating company’s shares (ignoring shares already held by the amalgamated company or its subsidiary or nominee) become its shareholders — otherwise than by a purchase of property or a distribution on winding up.',
     body: [
       { type: 'example', text: 'Company B holds 20% of Company A, and A merges into B. The three-fourths test is applied to the 80% B does not hold: holders of at least 3/4 × 80% = 60% of A’s shares (in value) must become B’s shareholders. If holders of 65% do so and the rest take cash, the merger qualifies; if only 55% do, it is not an amalgamation for tax and the exemptions are lost.' },
@@ -1991,7 +1991,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t03', title: 'Capital gains: transfers by the amalgamating company',
+    id: 'crvi-07-t03', title: 'Capital Gains Tax',
     key: 'Capital gains tax arises only on the transfer of a capital asset (s.2(14), s.2(47)), and s.47 excludes from “transfer” the transfer of capital assets by an amalgamating company to an Indian amalgamated company (s.47(vi)), transfers of Indian shares between foreign companies in an amalgamation where at least 25% of the shareholders continue and no tax arises abroad (s.47(via), and (viab) for foreign shares deriving value from India), and bank amalgamations under s.45(7) of the Banking Regulation Act (s.47(viaa)).',
     body: [
       { type: 'list', items: [
@@ -2015,7 +2015,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t05', title: 'Carry-forward of losses on amalgamation (s.72A)',
+    id: 'crvi-07-t05', title: 'Carry forward and set off of accumulated loss and unabsorbed depreciation allowance',
     key: 'Ordinarily only the assessee who suffered a loss can carry it forward, but s.72A deems the accumulated business loss and unabsorbed depreciation of the amalgamating company to be the amalgamated company’s for the year of amalgamation (so it gets a fresh eight-year life for the loss) where a company owning an industrial undertaking, a ship or a hotel merges with another company, a banking company merges with a specified bank, public sector companies merge with each other, or an erstwhile public sector company merges within five years after a strategic-disinvestment restriction ends.',
     body: [
       { type: 'list', items: [
@@ -2045,7 +2045,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t08', title: 'Slump sale: meaning',
+    id: 'crvi-07-t08', title: 'Tax aspects on slump sale',
     key: 'A slump sale is the transfer of one or more undertakings, by any means, for a lump-sum consideration without values being assigned to individual assets and liabilities (s.2(42C)); since the Finance Act 2021 “by any means” covers exchange and every other form of transfer, not only sale; values fixed only for stamp duty or registration do not count as assigning values; a sale of a going concern differs from a realisation sale in winding up, which is piecemeal.',
     body: [
       { type: 'list', items: [
@@ -2080,7 +2080,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t11', title: '“Demerger” under section 2(19AA)',
+    id: 'crvi-07-t11', title: 'Tax aspects of demerger',
     key: 'A demerger is the transfer of one or more undertakings of a demerged company to a resulting company under a scheme under ss.230–232, such that all the undertaking’s property and liabilities pass, at book values (unless Ind AS requires different values), the resulting company issues its shares proportionately to the demerged company’s shareholders, holders of at least three-fourths in value of those shares become its shareholders, the transfer is on a going-concern basis, and any notified conditions are met.',
     body: [
       { type: 'list', items: [
@@ -2092,7 +2092,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t12', title: 'Tax concessions on demerger',
+    id: 'crvi-07-t12', title: 'Tax concession/incentives in case of demerger',
     key: 'The demerged company’s transfer to an Indian resulting company is not a transfer (s.47(vib)), nor are similar transfers between foreign companies of Indian shares where three-fourths of shareholders continue (ss.47(vic), (vicc)); the issue of shares by the resulting company to the demerged company’s shareholders is not a transfer (s.47(vid)) or a dividend (s.2(22)(v)); losses and unabsorbed depreciation relating directly to the undertaking pass to the resulting company and common ones are split in the ratio of assets (s.72A(4)); and the resulting company gets the deductions that the demerged company would have had (ss.35D, 35DD, 35E, 35ABA, 35ABB, and bad debts of debts taken over).',
     body: [
       { type: 'example', text: 'X Ltd has net worth (paid-up capital + general reserve) of ₹200 crore and demerges an undertaking with net book value of ₹50 crore into Y Ltd. A shareholder bought X Ltd shares for ₹8,00,000. Cost of the Y Ltd shares received = ₹8,00,000 × 50/200 = ₹2,00,000 (s.49(2C)); the cost of the X Ltd shares is reduced to ₹6,00,000 (s.49(2D)). The period of holding of the Y Ltd shares includes the period the X Ltd shares were held (s.2(42A)).' },
@@ -2104,7 +2104,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t13', title: 'Business reorganisations: firm, proprietorship and LLP',
+    id: 'crvi-07-t13', title: 'Reorganisation of Business',
     key: 'Succession of a firm by a company (s.47(xiii)) or of a sole proprietorship by a company (s.47(xiv)) is not a transfer if all assets and liabilities pass, the partners or proprietor receive only shares, and they hold at least 50% of the company’s voting power for five years; conversion of a private or unlisted public company into an LLP (s.47(xiiib)) is exempt if all assets and liabilities pass, shareholders become partners in the same proportion, no other consideration is paid, the company’s turnover was ₹60 lakh or less and its total assets ₹5 crore or less in the three preceding years, and no partner withdraws accumulated profits for three years; s.72A(6) and (6A) carry losses forward, reversed if conditions are breached.',
     body: [
       { type: 'list', items: [
@@ -2114,7 +2114,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t14', title: 'Dividend and deemed dividend',
+    id: 'crvi-07-t14', title: 'Dividend & Deemed Dividend',
     key: 'Section 2(22) treats as dividend distributions of accumulated profits that release company assets, distributions of debentures or bonus preference shares, liquidation and capital-reduction distributions to the extent of accumulated profits, and — under s.2(22)(e) — loans or advances by a closely held company to a shareholder holding at least 10% of voting power (or to a concern in which that shareholder has a substantial interest) to the extent of accumulated profits; it excludes shares issued by a resulting company in a demerger and, until 30 September 2024, buy-back payments.',
     body: [
       { type: 'list', items: [
@@ -2126,7 +2126,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t15', title: 'Constitutional basis of stamp duty',
+    id: 'crvi-07-t15', title: 'Constitutional background on levy of stamp duty on amalgamation and mergers',
     key: 'No tax can be levied except by law (Art. 265); Parliament fixes rates of stamp duty on bills of exchange, cheques, promissory notes, bills of lading, letters of credit, insurance policies, transfer of shares, debentures, proxies and receipts (List I Entry 91); states fix rates on all other documents (List II Entry 63); and stamp duties other than judicial stamps, excluding rates, are a concurrent subject (List III Entry 44) — so the duty on an amalgamation order, a document conveying property, is a state matter and varies from state to state.',
     body: [
       { type: 'list', items: [
@@ -2137,7 +2137,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t16', title: 'Is the NCLT order an instrument?',
+    id: 'crvi-07-t16', title: 'Stamp Duty Payable on a Tribunal Order Sanctioning Amalgamation',
     key: 'Yes: property vests in the transferee by virtue of the order sanctioning the scheme, without any other deed, and that order — founded on the companies’ consensual arrangement — is an “instrument” by which property is transferred and, under state laws that say so, a “conveyance”; so states can levy stamp duty on it (Li Taka Pharmaceuticals, Bombay HC 1996; Hindustan Lever v State of Maharashtra, SC 2003; Delhi Towers, Delhi HC; Emami Biotech, Calcutta HC 2012).',
     body: [
       { type: 'list', items: [
@@ -2151,7 +2151,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t17', title: 'Valuing and paying the duty',
+    id: 'crvi-07-t17', title: 'Incidence of Levy of Stamp Duty',
     key: 'Because the transfer is of an undertaking as a going concern, duty is generally assessed on the consideration — the market value of shares allotted plus any other consideration — or, where the state law says so, on the market value of immovable property in the state, subject to any cap; the company applies to the Collector of Stamps for adjudication of the order, with proof of the market value of the shares on the appointed date and a valuer’s certificate for the immovable property, pays the duty fixed, and registers the duty-paid order.',
     body: [
       { type: 'list', items: [
@@ -2175,7 +2175,7 @@ LEARN.crvi['crvi-07'] = [
     ]
   },
   {
-    id: 'crvi-07-t18', title: 'Holding–subsidiary exemption and other planning points',
+    id: 'crvi-07-t18', title: 'Amalgamation between Holding and Subsidiary Companies–Exemption from payment of Stamp Duty',
     key: 'A central notification of 1937 under the Indian Stamp Act exempts instruments transferring property between companies where one holds at least 90% of the issued share capital of the other, or both are at least 90% owned by a common parent, on a certificate from the officer appointed by the state (usually the Registrar of Companies); but since rates on conveyances are a state matter, the exemption works only in states that apply it, and several state Acts levy duty on such mergers regardless.',
     body: [
       { type: 'list', items: [
@@ -2217,7 +2217,7 @@ LEARN.crvi['crvi-07'].cases = {
 /* ───────────── Chapter 8 · Regulation of Combinations ───────────── */
 LEARN.crvi['crvi-08'] = [
   {
-    id: 'crvi-08-t01', title: 'From the Sherman Act to the Competition Act',
+    id: 'crvi-08-t01', title: 'Competition act, 2002',
     key: 'Competition law began with the US Sherman Act, 1890, followed by the Clayton Act and the Federal Trade Commission in 1914; India’s MRTP Act, 1969 targeted monopolies, and after the 1991 reforms and the Raghavan Committee (2000) it was replaced by the Competition Act, 2002, which prohibits anti-competitive agreements (s.3), abuse of dominance (s.4) and combinations that cause an appreciable adverse effect on competition (ss.5–6), enforced by the Competition Commission of India with appeals to the NCLAT.',
     body: [
       { type: 'list', items: [
@@ -2230,7 +2230,7 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t02', title: 'What is a combination',
+    id: 'crvi-08-t02', title: 'What is a Combination?',
     key: 'Under s.5 a combination is an acquisition of control, shares, voting rights or assets of an enterprise (s.5(a)), an acquisition of control over an enterprise by a person who already controls a competing enterprise (s.5(b)), a merger or amalgamation (s.5(c)), or — since 2024 — any such transaction whose value exceeds ₹2,000 crore where the target has substantial business operations in India (s.5(d)), provided the asset, turnover or deal-value thresholds are crossed.',
     body: [
       { type: 'list', items: [
@@ -2243,7 +2243,7 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t03', title: 'Asset and turnover thresholds',
+    id: 'crvi-08-t03', title: 'Thresholds',
     key: 'A transaction is notifiable if the parties, or the group the target will belong to, cross any of the s.5 asset or turnover thresholds as revised by the Central Government on 7 March 2024 (₹2,500 crore assets or ₹7,500 crore turnover in India for the parties; ₹10,000 crore or ₹30,000 crore for the group; or the worldwide equivalents with an Indian component), and the target is not covered by the de minimis exemption.',
     body: [
       { type: 'list', items: [
@@ -2270,7 +2270,7 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t05', title: 'De minimis (small target) exemption',
+    id: 'crvi-08-t05', title: 'Target Enterprise',
     key: 'Acquisitions, mergers and amalgamations are exempt from notification where the target (or the transferor in a merger, or the division being acquired) has assets in India of not more than ₹450 crore or turnover in India of not more than ₹1,250 crore (notification of 7 March 2024, raising the earlier ₹350 crore/₹1,000 crore limits); the exemption does not apply to deals caught by the deal-value threshold.',
     body: [
       { type: 'list', items: [
@@ -2281,7 +2281,7 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t06', title: 'Control and group',
+    id: 'crvi-08-t06', title: 'Control',
     key: 'Since the 2023 amendment, control means the ability to exercise material influence, in any manner, over the management, affairs or strategic commercial decisions of an enterprise or group, singly or jointly — a lower bar than the earlier “decisive influence” — and two enterprises form a group if one can exercise 26% or more of the voting rights in the other, appoint more than half its board, or control its management or affairs.',
     body: [
       { type: 'list', items: [
@@ -2293,14 +2293,14 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t07', title: 'Turnover and how it is counted',
+    id: 'crvi-08-t07', title: 'Group & Turnover',
     key: 'Turnover means the turnover certified by the statutory auditor from the last available audited accounts of the financial year before the notice is filed, and Indian turnover excludes intra-group sales, indirect taxes, trade discounts and amounts generated from customers outside India; assets are the book value in the audited accounts, including brand value, goodwill and intellectual property.',
     body: [
       { type: 'example', text: 'T Ltd’s audited accounts show gross sales of ₹1,600 crore, of which ₹120 crore is GST, ₹40 crore trade discounts, ₹90 crore sales to its own subsidiary and ₹100 crore exports. Indian turnover for s.5 = 1,600 − 120 − 40 − 90 − 100 = ₹1,250 crore. At ₹1,250 crore it is not more than the de minimis limit, so an acquisition of T Ltd (if not caught by the deal-value test) need not be notified.' }
     ]
   },
   {
-    id: 'crvi-08-t08', title: 'When notice must be given and the standstill',
+    id: 'crvi-08-t08', title: 'Regulation of Combinations',
     key: 'Notice must be given after the board approves a merger or amalgamation, or after an agreement or “other document” for an acquisition is executed, but before the combination is consummated (s.6(2)); the combination cannot take effect until the CCI approves it or 150 days pass from the notice, whichever is earlier (s.6(2A)); the old 30-day filing deadline was dropped in 2017.',
     body: [
       { type: 'list', items: [
@@ -2312,7 +2312,7 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t09', title: 'Exempt transactions',
+    id: 'crvi-08-t09', title: 'Ordinarily exempt transactions under Combination Regulations',
     key: 'Some deals need no notice: those listed in Schedule I to the Combinations Regulations as ordinarily not likely to harm competition (such as minority acquisitions below 25% made solely as an investment or in the ordinary course of business without control, intra-group restructurings, and acquisitions of stock-in-trade or current assets), lending-related acquisitions by banks, PFIs, FPIs and Category I AIFs (s.6(9)), and classes exempted by the Government under s.54, such as certain bank and oil-and-gas PSU reorganisations.',
     body: [
       { type: 'list', items: [
@@ -2336,7 +2336,7 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t11', title: 'Filing the notice: forms, fee and documents',
+    id: 'crvi-08-t11', title: 'Notice to the Commission disclosing details of the proposed combination',
     key: 'Notice is ordinarily given in the short Form I; Form II, the long form, is used where the parties’ combined share in a horizontal overlap exceeds 15% or their share in vertically related markets exceeds 25%; the notice must be complete and correct (or it is invalid), carry the prescribed fee and board resolution, and include a non-confidential summary for publication; parties may seek an informal pre-filing consultation.',
     body: [
       { type: 'list', items: [
@@ -2357,7 +2357,7 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t12', title: 'Appreciable adverse effect on competition',
+    id: 'crvi-08-t12', title: 'Appreciable Adverse Effect on Combination (AAEC)',
     key: 'The CCI decides whether a combination causes or is likely to cause an appreciable adverse effect on competition (AAEC) in the relevant market in India by weighing the fourteen factors in s.20(4) — imports, entry barriers, concentration, countervailing power, ability to raise prices, effective competition, substitutes, market shares, removal of a vigorous competitor, vertical integration, failing business, innovation, contribution to economic development, and whether the benefits outweigh the harm.',
     body: [
       { type: 'list', items: [
@@ -2381,7 +2381,7 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t14', title: 'Review timeline and Phase II',
+    id: 'crvi-08-t14', title: 'Procedure for investigation of combination',
     key: 'The CCI must form a prima facie opinion within 30 calendar days of the notice (Phase I); if it thinks the deal may cause AAEC it issues a show-cause notice, may seek a Director General’s report, and directs the parties to publish details of the combination so affected persons can object (Phase II); the whole review must finish within 150 days of the notice, failing which the combination is deemed approved (s.31(11)).',
     body: [
       { type: 'list', items: [
@@ -2392,7 +2392,7 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t15', title: 'Objections, modifications and orders',
+    id: 'crvi-08-t15', title: 'Issue of statement of objections by Commission and proposal of modifications',
     key: 'If after Phase II the CCI still sees AAEC, it issues a statement of objections and the parties explain within 25 days why the deal should go ahead, and may offer modifications (s.29A); the CCI then approves the combination (s.31(1)), approves it with modifications to be carried out within a set time (s.31(3)–(4)), or directs that it shall not take effect (s.31(2)), and may declare a combination void or frame a scheme to undo it if modifications are not carried out (s.31(5)).',
     body: [
       { type: 'list', items: [
@@ -2416,7 +2416,7 @@ LEARN.crvi['crvi-08'] = [
     ]
   },
   {
-    id: 'crvi-08-t17', title: 'Extra-territorial reach',
+    id: 'crvi-08-t17', title: 'Extra Territorial Jurisdiction of Commission',
     key: 'Under s.32 the CCI can inquire into and pass orders on a combination that has, or is likely to have, an appreciable adverse effect on competition in a relevant market in India even if the combination took place outside India or every party to it is outside India.',
     body: [
       { type: 'list', items: [
@@ -2453,7 +2453,7 @@ LEARN.crvi['crvi-08'].cases = {
 /* ───────────── Chapter 9 · Regulatory Approvals of Scheme ───────────── */
 LEARN.crvi['crvi-09'] = [
   {
-    id: 'crvi-09-t01', title: 'Which regulators must see a scheme',
+    id: 'crvi-09-t01', title: 'Introduction',
     key: 'Under s.230(5) notice of the scheme, with the valuation report and explanatory statement, must be sent in Form CAA.3 to the Central Government (Regional Director), the Registrar of Companies, the income-tax authorities, the RBI, SEBI, the stock exchanges, the Official Liquidator, the CCI (where applicable) and any other sectoral regulator likely to be affected; each may make representations within 30 days, failing which it is presumed to have none.',
     body: [
       { type: 'list', items: [
@@ -2477,7 +2477,7 @@ LEARN.crvi['crvi-09'] = [
     ]
   },
   {
-    id: 'crvi-09-t02', title: 'Competition Commission approval in a scheme',
+    id: 'crvi-09-t02', title: 'Approval under Competition Act, 2002',
     key: 'A merger or amalgamation that crosses the s.5 thresholds (asset, turnover or deal value) and is not exempt must be notified to the CCI after the boards approve the scheme and before it takes effect, and cannot be implemented until the CCI approves it or 150 days pass; intra-group mergers (one party holding more than 50% of the other, or both more than 50% held within the same group) are ordinarily exempt under Schedule I, unless they move joint control to sole control.',
     body: [
       { type: 'list', items: [
@@ -2490,7 +2490,7 @@ LEARN.crvi['crvi-09'] = [
     ]
   },
   {
-    id: 'crvi-09-t03', title: 'Income-tax department',
+    id: 'crvi-09-t03', title: 'Approval under Income Tax Act, 1961',
     key: 'The jurisdictional income-tax authorities receive notice under s.230(5) and may object, typically where the scheme seems designed to avoid tax, to transfer losses or to shift profits through the choice of appointed date; the NCLT considers their objections, but tax consequences are generally left to be decided in assessment, and the scheme must meet the Income-tax Act definitions (ss.2(1B), 2(19AA)) for the companies and shareholders to get the exemptions in s.47.',
     body: [
       { type: 'list', items: [
@@ -2502,7 +2502,7 @@ LEARN.crvi['crvi-09'] = [
     ]
   },
   {
-    id: 'crvi-09-t04', title: 'Listed companies: stock exchanges and SEBI',
+    id: 'crvi-09-t04', title: 'Approval from SEBI / Stock Exchange(s)',
     key: 'A listed entity must ensure that its scheme does not violate securities laws (LODR reg 11), must file the draft scheme with the stock exchanges with the documents SEBI prescribes and obtain their no-objection (observation) letter before filing it with the NCLT (reg 37), and must place that letter before the NCLT; the exchanges forward the draft to SEBI and issue their letter after SEBI’s comments (reg 94).',
     body: [
       { type: 'list', items: [
@@ -2515,7 +2515,7 @@ LEARN.crvi['crvi-09'] = [
     ]
   },
   {
-    id: 'crvi-09-t05', title: 'SEBI’s requirements for schemes',
+    id: 'crvi-09-t05', title: 'Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015',
     key: 'SEBI’s Master Circular on schemes of arrangement by listed entities (20 June 2023, as amended) requires a valuation report from a registered valuer, a fairness opinion from a SEBI-registered merchant banker, reports of the audit committee and the committee of independent directors recommending the scheme, an auditor’s certificate that the accounting treatment complies with accounting standards, complaints reports, and — where the scheme benefits the promoter group — approval by a majority of public shareholders voting.',
     body: [
       { type: 'list', items: [
@@ -2528,7 +2528,7 @@ LEARN.crvi['crvi-09'] = [
     ]
   },
   {
-    id: 'crvi-09-t06', title: 'Bank amalgamations under section 44A',
+    id: 'crvi-09-t06', title: 'Regulatory approvals from RBI',
     key: 'Two banking companies may amalgamate voluntarily only under s.44A of the Banking Regulation Act: the draft scheme is approved by a majority in number representing two-thirds in value of the shareholders of each bank present and voting, after notice to every shareholder and publication once a week for three consecutive weeks in two newspapers; the RBI then sanctions it by written order, which vests the property and liabilities and may dissolve the transferor bank; dissenting shareholders get the value of their shares as fixed by the RBI.',
     body: [
       { type: 'list', items: [
@@ -2554,7 +2554,7 @@ LEARN.crvi['crvi-09'] = [
     ]
   },
   {
-    id: 'crvi-09-t08', title: 'Regional Director, Registrar and Official Liquidator',
+    id: 'crvi-09-t08', title: 'Regulatory approvals from RD / ROC/ OL',
     key: 'In a scheme under ss.230–232, the Regional Director (for the Central Government) and the Registrar of Companies examine the scheme for compliance and public interest and report or object to the NCLT, and the Official Liquidator reports on whether the transferor company’s affairs were conducted in a manner prejudicial to its members or the public before it is dissolved without winding up; in a fast-track merger under s.233 they review the scheme instead of the NCLT.',
     body: [
       { type: 'list', items: [
@@ -2565,7 +2565,7 @@ LEARN.crvi['crvi-09'] = [
     ]
   },
   {
-    id: 'crvi-09-t09', title: 'Fast-track approvals by the Central Government',
+    id: 'crvi-09-t09', title: 'Merger or Amalgamation of certain companies (Rule 25)',
     key: 'For mergers under s.233 (small companies, holding and wholly owned subsidiary, start-ups, and other prescribed classes), the companies invite objections from the ROC and OL in Form CAA.9, file declarations of solvency (CAA.10), get approval of members holding 90% of shares and creditors holding nine-tenths in value, and file the scheme with the Central Government (Regional Director) in CAA.11; the RD confirms it in CAA.12 or refers it to the NCLT in CAA.13.',
     body: [
       { type: 'list', items: [
@@ -2577,7 +2577,7 @@ LEARN.crvi['crvi-09'] = [
     ]
   },
   {
-    id: 'crvi-09-t10', title: 'Cross-border mergers: RBI and FEMA',
+    id: 'crvi-09-t10', title: 'Foreign Exchange Management (Cross Border Merger) Regulations 2018',
     key: 'A merger between an Indian company and a foreign company is permitted by s.234 and Rule 25A of the Compromises, Arrangements and Amalgamations Rules, with the RBI’s prior approval, which is deemed given if the merger complies with the FEMA (Cross Border Merger) Regulations, 2018; for outbound mergers the foreign transferee must be in a jurisdiction listed in Annexure B, and valuation must be done by a recognised professional there on internationally accepted principles.',
     body: [
       { type: 'list', items: [
@@ -2590,7 +2590,7 @@ LEARN.crvi['crvi-09'] = [
     ]
   },
   {
-    id: 'crvi-09-t11', title: 'Insurance companies: IRDAI',
+    id: 'crvi-09-t11', title: 'Approvals from Insurance Regulatory and Development Authority (IRDA)',
     key: 'No insurance business may be transferred to or amalgamated with another insurer except under a scheme approved by IRDAI (s.35, Insurance Act, 1938): the application is notified to policyholders with a statement of its terms, IRDAI hears the directors and objectors and approves the scheme with consequential orders (s.36), and within three months of completion the insurer files the scheme and a declaration of all payments made (s.37); IRDAI may also prepare a compulsory amalgamation scheme for sanction by the Central Government (s.37A).',
     body: [
       { type: 'list', items: [
@@ -2602,7 +2602,7 @@ LEARN.crvi['crvi-09'] = [
     ]
   },
   {
-    id: 'crvi-09-t12', title: 'Telecom licensees: DoT guidelines',
+    id: 'crvi-09-t12', title: 'Approvals from Telecom Regulatory Authority of India (TRAI)',
     key: 'The Department of Telecommunications (the licensor, not TRAI, which only recommends) must be notified of any scheme involving telecom licensees and may object within 30 days; under its 2014 merger guidelines, licences are transferred within a year of the NCLT’s approval, the merged entity’s access market share must be brought to 50% or less within a year, spectrum above the caps must be surrendered, all dues must be cleared (or secured by undertaking) before permission, and spectrum assigned without auction attracts a one-time charge.',
     body: [
       { type: 'list', items: [
@@ -2660,7 +2660,7 @@ LEARN.crvi['crvi-10'] = [
     ]
   },
   {
-    id: 'crvi-10-t02', title: 'Who can use section 233',
+    id: 'crvi-10-t02', title: 'Merger or amalgamation of certain companies – section 233',
     key: 'The fast track is available for mergers between two or more small companies, between a holding company and its wholly owned subsidiary, between two or more start-ups or start-ups and small companies (Rule 25(1A), 2021), and, since September 2024, for the merger of a foreign holding company into its Indian wholly owned subsidiary; it also applies to compromises, arrangements and demergers between such companies (s.233(12)), and eligible companies may still choose the NCLT route (s.233(14)).',
     body: [
       { type: 'list', items: [
@@ -2673,7 +2673,7 @@ LEARN.crvi['crvi-10'] = [
     ]
   },
   {
-    id: 'crvi-10-t03', title: 'What is a small company',
+    id: 'crvi-10-t03', title: 'Small Company',
     key: 'A small company is a private company (not a public company) whose paid-up capital does not exceed the prescribed limit (₹4 crore since 15 September 2022) and whose turnover in the previous year does not exceed the prescribed limit (₹40 crore), the Act allowing these to be raised to at most ₹10 crore and ₹100 crore; holding and subsidiary companies, section 8 companies and companies governed by a special Act cannot be small companies (s.2(85)).',
     body: [
       { type: 'list', items: [
@@ -2686,7 +2686,7 @@ LEARN.crvi['crvi-10'] = [
     ]
   },
   {
-    id: 'crvi-10-t04', title: 'Board approval and the scheme',
+    id: 'crvi-10-t04', title: 'Procedural Aspects of Fast Track Mergers',
     key: 'The process begins with each company checking that its articles permit amalgamation (amending them if needed) and its board approving the draft scheme, the valuation and share-exchange ratio (if any), the notice to the ROC and OL, the declaration of solvency and the calling of members’ and creditors’ meetings; the scheme states the appointed date, transfer of assets and liabilities, capital before and after, consideration, employees, tax treatment, combination of authorised capital and dissolution without winding up.',
     body: [
       { type: 'list', items: [
@@ -2708,7 +2708,7 @@ LEARN.crvi['crvi-10'] = [
     ]
   },
   {
-    id: 'crvi-10-t05', title: 'Notice to the Registrar and Official Liquidator',
+    id: 'crvi-10-t05', title: 'Procedure',
     key: 'Each company issues a notice of the proposed scheme in Form CAA.9 to the Registrar and the Official Liquidator where its registered office is situated, and to persons affected by the scheme, inviting objections or suggestions within 30 days; the objections and suggestions received are placed before the members’ meeting.',
     body: [
       { type: 'list', items: [
@@ -2752,7 +2752,7 @@ LEARN.crvi['crvi-10'] = [
     ]
   },
   {
-    id: 'crvi-10-t09', title: 'Filing the approved scheme',
+    id: 'crvi-10-t09', title: 'Steps involved in Fast Track Mergers',
     key: 'Within seven days after the meetings, the transferee company files the scheme as approved, with a report on the result of each meeting, in Form CAA.11 with the Central Government (the Regional Director), with the Registrar in Form GNL-1, and with the Official Liquidator by hand, registered post or speed post, each with the prescribed fee.',
     body: [
       { type: 'list', items: [
@@ -2775,7 +2775,7 @@ LEARN.crvi['crvi-10'] = [
     ]
   },
   {
-    id: 'crvi-10-t11', title: 'Registration and its effects',
+    id: 'crvi-10-t11', title: 'Post-Merger Effect',
     key: 'The confirmation order (of the Central Government or the NCLT) is filed in Form INC-28 within 30 days with the Registrars of both companies; registration of the scheme dissolves the transferor without winding up, vests its property and liabilities in the transferee, makes charges on its property enforceable against the transferee, continues pending legal proceedings by or against the transferee, and makes the transferee liable for any unpaid amounts due to dissenting shareholders or creditors under the scheme (s.233(8)–(9)).',
     body: [
       { type: 'list', items: [
@@ -2807,7 +2807,7 @@ LEARN.crvi['crvi-10'].cases = {};
 /* ───────────── Chapter 11 · Cross Border Mergers ───────────── */
 LEARN.crvi['crvi-11'] = [
   {
-    id: 'crvi-11-t01', title: 'What a cross-border merger is',
+    id: 'crvi-11-t01', title: 'Introduction',
     key: 'A cross-border merger is a merger, amalgamation or arrangement between an Indian company and a foreign company (any body corporate incorporated outside India); it is inbound if the resultant company — the one taking over the assets and liabilities — is Indian, and outbound if it is foreign; the country of the acquirer is the home country and that of the target the host country.',
     body: [
       { type: 'list', items: [
@@ -2819,7 +2819,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t02', title: 'Why companies combine across borders',
+    id: 'crvi-11-t02', title: 'Benefits of Cross Border Mergers & Acquisitions',
     key: 'Cross-border deals offer new markets and customers, product and geographic diversification, technology and brands, a way round entry barriers, consolidation, cheaper inputs and labour, and tax and foreign-exchange benefits; they carry risks of differing laws and accounting, complex tax even with treaties, political and currency risk, over-payment, and failure to integrate people and cultures.',
     body: [
       { type: 'list', items: [
@@ -2832,7 +2832,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t03', title: 'Section 234 and Rule 25A',
+    id: 'crvi-11-t03', title: 'Section 234 of Companies Act, 2013',
     key: 'Chapter XV of the Act applies, with necessary changes, to mergers between Indian companies and companies of notified jurisdictions (s.234(1)); a foreign company may, with the RBI’s prior approval, merge into an Indian company or vice versa, and the consideration may be cash, depository receipts or both (s.234(2)); Rule 25A requires RBI approval first and then an NCLT petition under ss.230–232.',
     body: [
       { type: 'list', items: [
@@ -2845,7 +2845,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t04', title: 'Annexure B jurisdictions',
+    id: 'crvi-11-t04', title: 'Jurisdictions specified in clause (a) of sub-rule (2) of rule 25A [Annexure-B]',
     key: 'An Indian company may merge outbound only into a company of a jurisdiction whose securities regulator signs the IOSCO multilateral MoU (Appendix A) or has a bilateral MoU with SEBI, or whose central bank is a member of the Bank for International Settlements, and which is not named by the FATF as a high-risk jurisdiction with strategic AML/CFT deficiencies or as not making sufficient progress on them.',
     body: [
       { type: 'list', items: [
@@ -2880,7 +2880,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t06', title: 'Inbound mergers under FEMA',
+    id: 'crvi-11-t06', title: 'Inbound Merger',
     key: 'In an inbound merger the Indian resultant company may issue or transfer securities to non-residents only within FDI entry routes, sectoral caps, pricing and reporting rules; the foreign company’s overseas offices become its branches; overseas borrowings and guarantees taken over must meet ECB or other foreign-borrowing norms within two years (with no repayment from India meanwhile and no end-use condition); overseas assets it cannot hold must be sold and the proceeds repatriated within two years; and it may keep a foreign-currency account abroad for two years.',
     body: [
       { type: 'list', items: [
@@ -2892,7 +2892,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t07', title: 'Outbound mergers under FEMA',
+    id: 'crvi-11-t07', title: 'Outbound Mergers',
     key: 'In an outbound merger Indian residents may hold securities of the foreign resultant company under the overseas investment rules (resident individuals within the Liberalised Remittance Scheme limit, currently US$250,000 a year); the Indian company’s office becomes a branch office of the foreign company; Indian borrowings and guarantees must be repaid as the scheme provides, with a no-objection certificate from Indian lenders; Indian assets the foreign company cannot hold must be sold within two years; and it may open a Special Non-Resident Rupee account for two years.',
     body: [
       { type: 'list', items: [
@@ -2903,7 +2903,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t08', title: 'Tax on cross-border mergers',
+    id: 'crvi-11-t08', title: 'Taxation of mergers and acquisitions in India',
     key: 'An inbound merger that meets s.2(1B) is tax-neutral for the foreign transferor (s.47(vi), Indian amalgamated company) and its shareholders (s.47(vii)); a merger of two foreign companies transferring shares of an Indian company is exempt if at least 25% of the shareholders continue and no tax arises abroad (ss.47(via), (viab)); but an outbound merger has no s.47 exemption, so the Indian company and its shareholders may be taxed on capital gains.',
     body: [
       { type: 'list', items: [
@@ -2917,7 +2917,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t09', title: 'Competition, takeover and FDI approvals',
+    id: 'crvi-11-t09', title: 'Competition Law',
     key: 'A cross-border merger needs CCI approval if the parties or group cross the s.5 thresholds (including the worldwide thresholds with an Indian component, or the ₹2,000 crore deal-value test), the SAST Regulations apply if a listed Indian company’s voting rights or control change hands, and shares issued to foreign holders must meet FDI conditions, including government approval for investors from land-border countries under Press Note 3 (2020).',
     body: [
       { type: 'list', items: [
@@ -2928,7 +2928,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t10', title: 'Valuing a cross-border target',
+    id: 'crvi-11-t10', title: 'Valuation of Cross Border Firm',
     key: 'Cross-border valuation uses the same core methods — discounted cash flow (present value of free cash flows to the firm, less debt and minority interests), earnings multiples such as P/E and EV/EBITDA, and market-to-book — but adds exchange-rate forecasts, country risk, differences in accounting and tax, and the depth of the host country’s stock market; Rule 25A requires the outbound transferee’s valuation by a recognised professional on internationally accepted principles.',
     body: [
       { type: 'example', text: 'A US target is expected to generate free cash flow of US$10 million next year, growing at 3%, with a dollar cost of capital of 9%. Its value = 10 ÷ (0.09 − 0.03) = US$166.7 million. At ₹84 to the dollar that is about ₹1,400 crore. An Indian buyer that values it in rupees must use a rupee discount rate and rupee cash flows that reflect expected depreciation of the rupee; mixing dollar cash flows with a rupee discount rate understates the value.' },
@@ -2940,7 +2940,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t11', title: 'Accounting, earn-outs and carve-outs',
+    id: 'crvi-11-t11', title: 'Accounting',
     key: 'Companies on Ind AS account for a cross-border acquisition under Ind AS 103 at fair value, with goodwill tested for impairment rather than amortised, and for common-control mergers at book values; earn-outs (contingent payments in cash or shares if targets are met) are common in technology and services deals and are measured at fair value; a carve-out sells a minority stake in a subsidiary to outside investors.',
     body: [
       { type: 'list', items: [
@@ -2952,7 +2952,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t12', title: 'Cross-border demergers',
+    id: 'crvi-11-t12', title: 'Cross-Border Demerger',
     key: 'Section 234, Rule 25A and the FEMA Regulations speak only of mergers and amalgamations, so whether an Indian company can demerge an undertaking to a foreign resulting company is doubtful: the NCLT Ahmedabad refused to sanction such a demerger by Sun Pharmaceutical in December 2019, and tax neutrality would in any case fail because s.2(19AA) and s.47(vib) require an Indian resulting company.',
     body: [
       { type: 'list', items: [
@@ -2974,7 +2974,7 @@ LEARN.crvi['crvi-11'] = [
     ]
   },
   {
-    id: 'crvi-11-t14', title: 'Judging success and practical checks',
+    id: 'crvi-11-t14', title: 'Post-merger performance evaluation',
     key: 'A cross-border merger is judged by its post-merger performance — returns compared with pre-merger levels and with peers, cash flow and operating efficiency, and the stock market’s reaction to the announcement — and is best prepared for by due diligence on the other party, a cost-benefit analysis, valuation of both firms (which also signals the competition-law exposure), checking that an outbound partner is in a permitted jurisdiction, and studying the host country’s regulatory and political landscape.',
     body: [
       { type: 'list', items: [
@@ -3006,7 +3006,7 @@ LEARN.crvi['crvi-11'].cases = {
 /* ───────────── Chapter 12 · Overview of Business Valuation ───────────── */
 LEARN.crvi['crvi-12'] = [
   {
-    id: 'crvi-12-t01', title: 'Price and value',
+    id: 'crvi-12-t01', title: 'Price and value differentiation',
     key: 'Price is what a market actually pays for an asset in a given context, set by demand and supply; value is an estimate, by a valuer, of what the price ought to be for a stated purpose on a stated date and set of assumptions — an opinion, not an arithmetical fact — so a gap between price and value reflects market imperfections, the parties’ different motives or the purpose of the valuation, not necessarily a wrong valuation.',
     body: [
       { type: 'list', items: [
@@ -3018,7 +3018,7 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t02', title: 'How valuation standards arose',
+    id: 'crvi-12-t02', title: 'Valuation standards',
     key: 'Valuation became a regulated profession mainly in response to crises caused or amplified by poor valuations: the UK property crash of the 1970s led the Royal Institution of Chartered Surveyors to publish its Red Book, the US savings-and-loan crisis of the 1980s led to uniform appraisal standards and state licensing of appraisers, and the 2008 financial crisis renewed scrutiny; today the International Valuation Standards (IVS) of the IVSC and the RICS Red Book (which adopts IVS) are the leading global standards.',
     body: [
       { type: 'list', items: [
@@ -3029,7 +3029,7 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t03', title: 'Why businesses are valued',
+    id: 'crvi-12-t03', title: 'Need for valuation',
     key: 'Businesses are valued for mergers, acquisitions and swap ratios; joint ventures and strategic partnerships; ESOPs and other employee schemes; exits and disputes between shareholders; oppression, damages and succession cases; issues of shares under company and securities law; tax, FEMA and stamp duty; insurance; court and tribunal directions; insolvency, liquidation and winding up; IPOs and further public offers; and lending, where the security cover must be assessed.',
     body: [
       { type: 'list', items: [
@@ -3041,14 +3041,14 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t04', title: 'Factors that influence value and the swap ratio',
+    id: 'crvi-12-t04', title: 'Factors influencing valuation',
     key: 'When fixing a share-exchange ratio after due diligence, valuers look at each company’s past earnings and dividends, bonus history, share-price history before and after the announcement, net worth and net tangible assets, liquidity, whether the business is running or closed, order book and capacity utilisation, future earnings and cash-flow projections, NPV and expected returns, and the voting strength each group of shareholders will have in the merged company.',
     body: [
       { type: 'example', text: 'A Ltd is valued at ₹600 per share and B Ltd at ₹240 per share using a weighted blend of income, market and asset methods. The fair exchange ratio is 240 ÷ 600 = 0.4, i.e. 2 shares of A for every 5 shares of B. If B has 50 lakh shares, A issues 20 lakh new shares; B’s shareholders, who contributed ₹120 crore of value, receive shares worth 20 lakh × ₹600 = ₹120 crore.' }
     ]
   },
   {
-    id: 'crvi-12-t05', title: 'General principles of valuation',
+    id: 'crvi-12-t05', title: 'General principles of business valuation',
     key: 'Six principles run through business valuation: time value of money (value is the present value of future cash flows at a suitable discount rate), risk and return (higher risk demands higher return), substitution (no informed buyer pays more than the cost of an equally desirable substitute), alternatives (compare the options available), expectation (value depends on expected future performance, not the past), and reasonableness (the result must make sense given the business, its history, brand, book value, earnings and dividends).',
     body: [
       { type: 'list', items: [
@@ -3060,7 +3060,7 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t06', title: 'Registered valuers under section 247',
+    id: 'crvi-12-t06', title: 'Valuation by Registered Valuers',
     key: 'Where the Companies Act requires a valuation of property, shares, securities, goodwill, other assets, net worth or liabilities, it must be done by a registered valuer who is a member of a recognised valuers organisation and is appointed by the audit committee or, if none, the board; the valuer must make an impartial, true and fair valuation with due diligence, follow the Valuation Rules, and not value assets in which they had an interest during the three years before appointment or will have one in the three years after the valuation (s.247).',
     body: [
       { type: 'list', items: [
@@ -3072,7 +3072,7 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t07', title: 'Companies (Registered Valuers and Valuation) Rules, 2017',
+    id: 'crvi-12-t07', title: 'The Companies (Registered Valuers and Valuation) Rules, 2017',
     key: 'An individual may register with the IBBI as a valuer for an asset class (land and building, plant and machinery, securities or financial assets) if a valuer member of an RVO recommended by it, resident in India, fit and proper, not disqualified, has passed the IBBI’s valuation examination within three years before applying and completed the RVO’s course, and has a postgraduate qualification with three years’ experience, a graduate degree with five years’ experience, or membership of a statutory professional institute (such as ICSI, ICAI or ICMAI) with three years’ experience.',
     body: [
       { type: 'list', items: [
@@ -3084,7 +3084,7 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t08', title: 'What a valuation report must contain',
+    id: 'crvi-12-t08', title: 'Conduct of valuation (Rule 8)',
     key: 'Rule 8 requires the report to state the background of the asset, the purpose of valuation and appointing authority, the identity of the valuer and other experts, any interest or conflict, the dates of appointment, valuation and report, inspections and investigations made, the nature and sources of information relied on, the procedures and standards followed, any restrictions on use, the major factors considered, the conclusion, and caveats and limitations — which may explain the valuer’s limitations but not limit responsibility.',
     body: [
       { type: 'draft', title: 'Valuation report — structure under rule 8', lines: [
@@ -3109,7 +3109,7 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t09', title: 'When the Companies Act requires a valuer',
+    id: 'crvi-12-t09', title: 'Valuation provisions under the Companies Act, 2013',
     key: 'A registered valuer’s report is needed, among other cases, for shares allotted for non-cash consideration (s.39, Form PAS-3), sweat equity of unlisted companies (s.54), ESOP trust purchases in unlisted companies (s.62(1)(b)), preferential issues by unlisted companies (s.62(1)(c), Rule 13), assets securing deposits or certain debentures, non-cash transactions with directors (s.192), corporate debt restructuring and takeover-offer schemes (s.230), schemes of amalgamation (s.232(2)(d)), minority squeeze-outs (s.236), and a liquidator’s report on assets (s.281).',
     body: [
       { type: 'list', items: [
@@ -3121,7 +3121,7 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t10', title: 'Pricing under SEBI regulations',
+    id: 'crvi-12-t10', title: 'Pricing of Frequently Traded Shares (Regulation 164)',
     key: 'SEBI prescribes pricing rather than leaving it to a valuer in many cases: in IPOs the price band cap may not exceed 120% of the floor (and must be at least 105%) and the price may not be below face value (ICDR regs 28–29); preferential allotments of frequently traded shares must be priced at not less than the higher of the 90-trading-day and 10-trading-day VWAP (reg 164); open-offer prices follow SAST reg 8; and delisting prices are found by reverse book building above a floor price.',
     body: [
       { type: 'example', text: 'X Ltd’s shares have been listed for years and are frequently traded. On the relevant date the 90-trading-day VWAP is ₹412 and the 10-trading-day VWAP is ₹436. The minimum price for a preferential allotment is ₹436, the higher of the two (unless the articles prescribe a higher floor). For a QIP-style preferential issue to up to five QIBs, only the 10-day VWAP (₹436) applies.' },
@@ -3135,7 +3135,7 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t11', title: 'Valuation under FEMA, tax and the IBC',
+    id: 'crvi-12-t11', title: 'Valuation requirements under different statutes in india',
     key: 'Shares issued to or transferred to non-residents must be priced at not less than fair value — the SEBI price for listed companies, or, for unlisted companies, a value by a SEBI-registered merchant banker, chartered accountant or practising cost accountant on an internationally accepted method at arm’s length (FEMA Non-debt Instruments Rules, 2019); under the IBC the resolution professional appoints two registered valuers to estimate fair value and liquidation value, and a third if their estimates differ significantly, with the average of the two closest estimates taken.',
     body: [
       { type: 'example', text: 'In a CIRP, Valuer A estimates liquidation value at ₹180 crore and Valuer B at ₹260 crore. Thinking these significantly different, the RP appoints Valuer C, who estimates ₹200 crore. The two closest estimates are ₹180 crore and ₹200 crore, so liquidation value = (180 + 200) ÷ 2 = ₹190 crore.' },
@@ -3148,7 +3148,7 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t12', title: 'Bases and expressions of value',
+    id: 'crvi-12-t12', title: 'Various expression of value',
     key: 'Value depends on the basis chosen: fair market value (what a willing, informed buyer and seller would agree at arm’s length without compulsion), fair value (the exit price in an orderly transaction between market participants at the measurement date, Ind AS 113), book value (net worth per the balance sheet), intrinsic value (present value of future cash flows from fundamental analysis), replacement and reproduction cost, going-concern value, investment value (to a particular investor), insurable value, value-in-use and value-in-exchange, goodwill, salvage value and liquidation value.',
     body: [
       { type: 'list', items: [
@@ -3162,14 +3162,14 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t13', title: 'How the different values relate',
+    id: 'crvi-12-t13', title: 'Relationship among different types of value',
     key: 'For a business, scrap value of tangible assets is the floor and does not change with income; forced liquidation value sits just above it and orderly liquidation value higher still; value-in-use of tangible assets rises with the business’s income until it reaches replacement cost; identifiable intangibles grow with income; and goodwill, the residual between total business value and the tangible and identified intangible assets, rises fastest as earnings grow — together making up the total enterprise value.',
     body: [
       { type: 'example', text: 'A plant has scrap value ₹5 crore, forced-sale value ₹12 crore and orderly-sale value ₹18 crore. In a loss-making business its value-in-use may be no more than ₹18 crore. In a profitable business earning a strong return, value-in-use rises toward the replacement cost of ₹40 crore, brands and customer contracts add ₹30 crore, and the total business value of ₹110 crore implies goodwill of ₹40 crore.' }
     ]
   },
   {
-    id: 'crvi-12-t14', title: 'The valuation process',
+    id: 'crvi-12-t14', title: 'Process of valuation',
     key: 'A valuation moves from engagement (agreeing terms, purpose and scope), through investigation, data handling and analysis, to reporting; within it the valuer defines the purpose, chooses the basis of value and premise of value (going concern, orderly or forced liquidation, highest and best use, current use), selects and applies approaches and methods, reconciles the results into a conclusion, documents the work and prepares the report.',
     body: [
       { type: 'list', items: [
@@ -3193,7 +3193,7 @@ LEARN.crvi['crvi-12'] = [
     ]
   },
   {
-    id: 'crvi-12-t16', title: 'Difficulties and the valuer’s core principles',
+    id: 'crvi-12-t16', title: 'Hindrances / bottlenecks in valuation',
     key: 'Valuation is hard because value is ambiguous and purpose-specific, judgment cannot be eliminated, projections and discount rates are contestable, comparables are hard to find and justify, and standards and reporting must be complied with; IVS-based core principles therefore require ethics (integrity, objectivity, impartiality, confidentiality), competence, compliance with stated standards, and clear disclosure of the basis and date of value, assumptions, intended use and users, scope of work, subject, data, methodology and conclusions.',
     body: [
       { type: 'list', items: [
@@ -3216,7 +3216,7 @@ LEARN.crvi['crvi-12'].cases = {
 /* ───────────── Chapter 13 · Valuation of Business and Assets for Corporate Restructuring ───────────── */
 LEARN.crvi['crvi-13'] = [
   {
-    id: 'crvi-13-t01', title: 'Valuation in restructuring and the motive behind it',
+    id: 'crvi-13-t01', title: 'Valuation Motives',
     key: 'In mergers, demergers and acquisitions valuation fixes the share-exchange ratio or the price, and because bases, approaches, methods and techniques all involve choice, the parties should agree them at the outset; the right method also depends on why the deal is done — for expansion the limit on the premium is the present value of the extra cash flows the deal brings, while for financial motives (tax, asset-stripping, financial restructuring) it is the expected financial gain.',
     body: [
       { type: 'list', items: [
@@ -3228,7 +3228,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t02', title: 'When shares or a business must be valued',
+    id: 'crvi-13-t02', title: 'Situations requiring Valuation',
     key: 'Valuation is needed for public issues and offers for sale, preferential and rights issues and strategic investment, joint-venture investments, open offers, buy-backs and delistings, schemes of merger and demerger, directions of a tribunal or authority, transfers under the articles, agreements between parties, purchase of a block of shares, dissenting shareholders’ entitlements, conversion of debt into shares, loans against shares, and wherever the Companies Act, FEMA, the Income-tax Act or SEBI regulations require it.',
     body: [
       { type: 'list', items: [
@@ -3238,7 +3238,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t03', title: 'Factors and preliminary steps',
+    id: 'crvi-13-t03', title: 'Factors Influencing Valuation',
     key: 'Value is driven by the business’s future earnings and their risk, so the valuer studies the debt-equity ratio, nature and growth history of the business, customer base and markets, audited accounts, management quality, litigation and related-party dealings; for a merger also the share prices before negotiations began, dividends, relative growth, gearing, net assets, post-merger voting strength and price history; and starts by fixing the purpose, studying goodwill, the industry, competitors, technology risk and listing status, forecasting cash flows, choosing the discount rate and looking for hidden liabilities in material contracts.',
     body: [
       { type: 'list', items: [
@@ -3249,7 +3249,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t04', title: 'Techniques used in merger valuation',
+    id: 'crvi-13-t04', title: 'Valuation principles and techniques for merger',
     key: 'Merger valuations usually combine several techniques — comparable company analysis (P/E, P/S, EV/EBITDA of peers), discounted cash flow at the weighted average cost of capital, synergy analysis (revenue gains, cost savings, scale), asset-based net asset value, market capitalisation (price × shares, which also shows the post-merger ownership split), and transaction multiples from past deals in the industry — and weigh them according to their relevance.',
     body: [
       { type: 'list', items: [
@@ -3260,7 +3260,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t05', title: 'Asset approach',
+    id: 'crvi-13-t05', title: 'Asset-based approach',
     key: 'The asset approach values a business at the fair value of its assets less its liabilities — book value, adjusted book value (assets and liabilities restated to current values) or net realisable value on liquidation — and suits asset-intensive businesses, investment and holding companies and distressed firms, but understates businesses whose value lies in unrecorded intangibles such as brands, customer relationships and know-how.',
     body: [
       { type: 'example', text: 'ABC Ltd’s books (₹ thousand): land and building 300, plant 200, inventory 200, investments 100, receivables 300, cash 100 (total 1,200); current liabilities 300, term loans 200. Land will fetch 500 more, plant 100 less, inventory 50 less, receivables 50 less, and 50 of current liabilities will not be payable. Realisable assets = 800 + 100 + 150 + 100 + 250 + 100 = 1,500; liabilities = 250 + 200 = 450. Net realisable value = 1,500 − 450 = ₹1,050 thousand.' },
@@ -3271,7 +3271,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t06', title: 'Earnings capitalisation and P/E',
+    id: 'crvi-13-t06', title: 'Income-based approach',
     key: 'The income approach values a business on its future earnings: maintainable earnings can be capitalised at the required rate of return, or multiplied by the price-earnings ratio of comparable listed companies; because unlisted shares cannot be sold easily, a discount for lack of marketability — often in the range of 20% to 50% depending on facts — is usually applied to values derived from listed peers.',
     body: [
       { type: 'example', text: 'Company A (FMCG) has EPS of ₹5.50. Listed FMCG peers trade at P/E ratios of 39, 45 and 33, an average of 39. Value per share = 5.50 × 39 = ₹214.50. If A’s total earnings are ₹2 crore, equity value = 2 × 39 = ₹78 crore (the module’s ₹68 crore is an arithmetic slip). If A is unlisted, a 30% marketability discount gives about ₹55 crore.' },
@@ -3283,7 +3283,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t07', title: 'Discounted cash flow',
+    id: 'crvi-13-t07', title: 'Discounted cash flow (DCF) approach',
     key: 'DCF values a business as the present value of its projected free cash flows plus a terminal value for the years beyond the forecast, discounted at a rate reflecting risk (usually the WACC for enterprise value); the steps are to project cash flows (operating cash after tax, capital expenditure and working-capital changes), choose the discount rate, discount each year’s flow, estimate and discount the terminal value (perpetuity growth or exit multiple), add them, test sensitivity, and compare the result with market evidence.',
     body: [
       { type: 'example', text: 'Projected cash flows ₹5, 6, 7, 8 and 9 lakh over five years; discount rate 10%; terminal value at the end of year 5 ₹1 crore. Present values: 4,54,545 + 4,95,868 + 5,25,920 + 5,46,411 + 5,58,829 = ₹25,81,573. PV of terminal value = 1,00,00,000 ÷ 1.10⁵ = ₹62,09,213. Value ≈ ₹87.9 lakh. (The module’s worked figures for years 3–5 and the terminal value contain arithmetic errors; its total of ₹87.36 lakh should be about ₹87.91 lakh.)' },
@@ -3295,7 +3295,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t08', title: 'Market approach',
+    id: 'crvi-13-t08', title: 'Market based approach',
     key: 'The market approach values the target from prices of similar businesses: the guideline public company method (multiples of listed peers), the guideline transaction method (multiples paid in recent acquisitions in the industry, adjusted for size, product and quality differences), and the back-solve method (deriving value from the target’s own recent equity transactions with unrelated investors in the past twelve months); it is easiest for listed companies and for asset types with frequent comparable sales, such as real estate.',
     body: [
       { type: 'example', text: 'XYZ Tech had net income of $2.5 million and revenue of $10 million in its latest year; peers trade at 15× earnings and 2.5× revenue. Earnings-based equity value = 2.5 × 15 = $37.5 million; revenue-based enterprise value = 10 × 2.5 = $25 million (less any net debt for equity value). The valuer reconciles the two — for example weighting the earnings multiple more for a profitable company — rather than adding them. The module’s case adds a five-year-average earnings value and a revenue value and then discounts both, which double counts and mixes current multiples with future dates.' },
@@ -3306,7 +3306,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t09', title: 'Offer price under the SAST Regulations',
+    id: 'crvi-13-t09', title: 'Valuation under SEBI (SAST) regulations, 2011',
     key: 'For frequently traded shares the open-offer price under regulation 8(2) must be at least the highest of the negotiated price in the agreement triggering the offer, the volume-weighted average price paid by the acquirer and persons acting in concert in the 52 weeks before the public announcement, the highest price they paid in the 26 weeks before it, and the 60-trading-day volume-weighted average market price; for infrequently traded shares the acquirer and the manager to the offer determine the price using valuation parameters such as book value, comparable trading multiples and other customary measures.',
     body: [
       { type: 'list', items: [
@@ -3318,7 +3318,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t10', title: 'Valuation in an amalgamation',
+    id: 'crvi-13-t10', title: 'Amalgamation and valuation',
     key: 'In an amalgamation each company is valued on comparable bases — usually a weighted blend of income, market and asset methods — and the share-exchange ratio is the target’s value per share divided by the acquirer’s value per share; per-share values, not total net worth, must be compared, and the ratio, methods and weights are approved by the board (on the audit committee’s recommendation for listed companies) and the shareholders.',
     body: [
       { type: 'example', text: 'Company A: assets ₹20 crore, liabilities ₹5 crore, 1 crore shares → NAV ₹15 crore, ₹150 per share. Company B: assets ₹25 crore, liabilities ₹8 crore, 2 crore shares → NAV ₹17 crore, ₹85 per share. On a net-asset basis alone, B’s holders get 85 ÷ 150 = 0.567 A shares per B share, or 1,13,33,333 new A shares in all; after the merger B’s former holders own 1.133 ÷ 2.133 = 53% of A. (The module divides total equity figures that do not even match assets less liabilities, which gives a meaningless ratio.)' },
@@ -3336,7 +3336,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t11', title: 'Relative valuation and the swap ratio',
+    id: 'crvi-13-t11', title: 'Relative valuation and swap ratio',
     key: 'Relative valuation values a company by applying multiples (P/E, P/S, EV/EBITDA) of comparable companies to its own earnings, sales or EBITDA; the swap ratio — the number of the acquirer’s shares given for each share (or each block of shares) of the target — follows from the relative values and is then negotiated in light of synergies, strategy, regulation and the ownership split each side wants.',
     body: [
       { type: 'example', text: 'If peers trade at 15× earnings and the target earns ₹10 per share while the acquirer earns ₹20 per share and also merits 15×, the values are ₹150 and ₹300, and the swap ratio is 1:2 — one acquirer share for every two target shares.' },
@@ -3344,7 +3344,7 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t12', title: 'Valuing a slump sale',
+    id: 'crvi-13-t12', title: 'Slump sale',
     key: 'In a slump sale the undertaking is sold as a going concern for a lump sum without values assigned to individual assets, so the price is set by valuing the business (usually by income or market methods, cross-checked with net assets), while the tax computation under s.50B uses the undertaking’s net worth as cost and, since 2021, the fair market value of the consideration under Rule 11UAE where that is higher than the price.',
     body: [
       { type: 'list', items: [
@@ -3356,14 +3356,14 @@ LEARN.crvi['crvi-13'] = [
     ]
   },
   {
-    id: 'crvi-13-t13', title: 'Valuing a demerger',
+    id: 'crvi-13-t13', title: 'Demerger',
     key: 'In a demerger the transferred undertaking is valued to fix the share entitlement ratio — the number of resulting-company shares each shareholder of the demerged company receives — and where the resulting company is newly formed and owned by the same shareholders in the same proportions (a mirror-image demerger) any ratio leaves each holder’s economic interest unchanged, so valuation matters most where the resulting company has other shareholders; for tax, s.2(19AA) requires shares to be issued proportionately and s.49(2C)–(2D) splits the shareholders’ original cost by net book values.',
     body: [
       { type: 'example', text: 'XYZ Ltd (1 crore shares) demerges its real-estate division, valued at ₹150 crore, into NewCo, an existing listed company whose shares are worth ₹300 each. NewCo issues 50 lakh shares (₹150 crore ÷ ₹300), i.e. 1 NewCo share for every 2 XYZ shares. If NewCo were a new company owned only by XYZ’s shareholders, a 1:1 ratio (1 crore NewCo shares) would serve equally well, since each holder keeps the same proportion. The module’s illustration divides market capitalisations of two unrelated listings and misstates which way the ratio runs.' }
     ]
   },
   {
-    id: 'crvi-13-t14', title: 'Contents of a summarised valuation report',
+    id: 'crvi-13-t14', title: 'Contents of Summarized Valuation Report',
     key: 'An MCA expert group recommended that a valuation report for corporate transactions cover background (company, transaction, key financials, capital and shareholding before and after, six-month price and volume data, related-party issues), purpose and appointing authority, identity of the valuer and experts, conflicts and fee arrangements, dates, sources, procedures, methodology with reasons and weights, major factors, a clear conclusion, and caveats that do not disclaim the valuer’s duty of care — closely matching Rule 8 of the Valuation Rules.',
     body: [
       { type: 'list', items: [
@@ -3414,7 +3414,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t02', title: 'Insolvency law in the UK and the USA',
+    id: 'crvi-14-t02', title: 'Insolvency framework in UK, USA and india',
     key: 'English bankruptcy law began as a creditor-friendly, near-criminal statute in 1542 and softened from the Statutes of Anne (1705, 1711), which allowed discharge; the UK Insolvency Act 1986, following the Cork Report (1982), consolidated corporate and personal insolvency and introduced a rescue culture through company voluntary arrangements, administration and administrative receivership; in the US, the Bankruptcy Code (title 11, 1978) provides Chapter 7 liquidation, Chapter 9 municipalities, Chapter 11 debtor-in-possession reorganisation, Chapter 12 family farmers and fishermen, Chapter 13 individuals with regular income and Chapter 15 cross-border cases.',
     body: [
       { type: 'list', items: [
@@ -3426,7 +3426,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t03', title: 'History of insolvency law in India',
+    id: 'crvi-14-t03', title: 'Historical developments of Insolvency Laws in India',
     key: 'Indian insolvency law grew from English law — sections 23–24 of the Government of India Act 1800, the 1828 statute creating insolvency courts in the Presidency towns, the Indian Insolvency Act 1848, the Presidency Towns Insolvency Act 1909 and the Provincial Insolvency Act 1920 for individuals and firms — while corporate distress was spread across SICA 1985 (BIFR), the RDDBFI Act 1993 (DRTs), SARFAESI 2002 and the winding-up provisions of the Companies Acts; bankruptcy and insolvency are in Entry 9 of the Concurrent List.',
     body: [
       { type: 'list', items: [
@@ -3437,7 +3437,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t04', title: 'The Insolvency and Bankruptcy Code, 2016',
+    id: 'crvi-14-t04', title: 'The Insolvency and Bankruptcy Code, 2016 – Introduction',
     key: 'The IBC, drafted on the BLRC’s report, received assent on 28 May 2016 and consolidates the law on reorganisation and insolvency resolution of corporate persons, partnership firms and individuals in a time-bound manner, to maximise the value of assets, promote entrepreneurship and availability of credit, and balance all stakeholders’ interests (including changing the priority of government dues), with the IBBI as regulator.',
     body: [
       { type: 'list', items: [
@@ -3449,7 +3449,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t05', title: 'How the Code is organised',
+    id: 'crvi-14-t05', title: 'How code is organised?',
     key: 'The Code has 255 sections in five Parts — I Preliminary (ss.1–3); II corporate persons: CIRP (6–32), liquidation (33–54), pre-packaged process (54A–54P), fast track (55–58), voluntary liquidation (59), adjudicating authority (60–67), offences (68–77); III individuals and firms: fresh start (80–93), insolvency resolution (94–120), bankruptcy (121–148), administration of the estate (149–178), adjudicating authority (179–187); IV regulation of IPs, IPAs and IUs (188–223); V miscellaneous (224–255) — with schedules amending other Acts.',
     body: [
       { type: 'list', items: [
@@ -3460,7 +3460,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t06', title: 'Salient features of the Code',
+    id: 'crvi-14-t06', title: 'Salient Features of the Insolvency and Bankruptcy Code, 2016',
     key: 'The Code separates the commercial decision (taken by creditors, run by an insolvency professional) from the judicial one (the NCLT or DRT ensuring due process); a CIRP may be started by a financial creditor, an operational creditor or the corporate debtor itself on a default of at least ₹1 crore; the process runs 180 days extendable once by 90, within an outer limit of 330 days including litigation; and if no resolution plan is approved, the company is liquidated and the proceeds distributed by a statutory waterfall.',
     body: [
       { type: 'list', items: [
@@ -3497,7 +3497,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t09', title: 'The Insolvency and Bankruptcy Board of India',
+    id: 'crvi-14-t09', title: 'Insolvency and Bankruptcy Board of India (IBBI)',
     key: 'The IBBI, established on 1 October 2016 under s.188, regulates both the profession (insolvency professionals, IPAs, information utilities and, under the Companies Act, registered valuers) and the processes under the Code: it registers and supervises intermediaries, sets standards and curricula, inspects and investigates, makes regulations after public consultation, and has civil-court powers for discovery, summons, inspection and commissions (s.196).',
     body: [
       { type: 'list', items: [
@@ -3509,7 +3509,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t10', title: 'Insolvency professionals and their agencies',
+    id: 'crvi-14-t10', title: 'Insolvency Professionals (IPs)',
     key: 'An insolvency professional (s.3(19)) is enrolled with an IPA and registered with the IBBI (ss.206–207) and acts as interim resolution professional, resolution professional, liquidator, bankruptcy trustee or resolution professional in individual cases; IPAs (s.3(20)) — the ICSI Institute of Insolvency Professionals, the Indian Institute of Insolvency Professionals of ICAI and the IPA of the Institute of Cost Accountants — enrol IPs, set conduct standards, issue the authorisation for assignment, monitor members and discipline them (s.204).',
     body: [
       { type: 'list', items: [
@@ -3521,7 +3521,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t11', title: 'Adjudicating authorities and information utilities',
+    id: 'crvi-14-t11', title: 'Adjudicating Authority (AA)',
     key: 'For corporate persons and their personal guarantors the adjudicating authority is the NCLT (s.5(1), s.60), with appeals to the NCLAT and then the Supreme Court; for individuals and firms it is the DRT (s.79(1), s.179), with appeals to the DRAT; civil courts are barred (ss.63, 180); information utilities (s.3(21)) store authenticated financial information — debts, defaults, security — so that default can be proved quickly, and must keep it in a universally accessible format, authenticate it with all parties and give access as specified (s.214).',
     body: [
       { type: 'list', items: [
@@ -3532,7 +3532,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t12', title: 'Key general definitions (s.3)',
+    id: 'crvi-14-t12', title: 'Definitions in Section 3 of the Code',
     key: 'A claim is a right to payment, or to a remedy for breach of contract giving rise to payment, whether or not reduced to judgment, fixed or disputed, secured or unsecured; a debt is a liability in respect of a claim that is due; a default is non-payment of any part or instalment of a debt once due and payable; a creditor includes financial, operational, secured and unsecured creditors and decree-holders; a corporate debtor is a corporate person owing a debt to anyone; and a corporate person excludes financial service providers.',
     body: [
       { type: 'list', items: [
@@ -3572,7 +3572,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t15', title: 'Other corporate definitions (s.5)',
+    id: 'crvi-14-t15', title: 'Definitions in Section 5 of the Code',
     key: 'Section 5 defines the CIRP vocabulary: corporate applicant (the debtor, an authorised member or partner, the person managing its operations, or one controlling its finances), insolvency commencement date (date of admission), initiation date (date of filing), insolvency resolution process costs (interim finance, RP’s fees, running the business, government costs), related party (directors, KMP, their relatives and connected entities, 20% voting links, common control), resolution applicant, resolution plan (which may include merger, amalgamation or demerger) and resolution professional.',
     body: [
       { type: 'list', items: [
@@ -3585,7 +3585,7 @@ LEARN.crvi['crvi-14'] = [
     ]
   },
   {
-    id: 'crvi-14-t16', title: 'Individuals and firms: key definitions (s.79)',
+    id: 'crvi-14-t16', title: 'Definitions in Section 79 of the Code',
     key: 'Part III uses its own terms: the DRT is the adjudicating authority; a bankrupt is a person adjudged bankrupt under s.126 (and each partner of a bankrupt firm); excluded assets (tools of trade, basic household goods, ornaments of religious use, life policies and pensions, and one dwelling up to a prescribed value) stay with the debtor; excluded debts (fines, damages for negligence or breach, maintenance, student loans) are not discharged; and qualifying debt for the fresh start process excludes secured and excluded debts and debts incurred in the three months before applying.',
     body: [
       { type: 'list', items: [
@@ -3633,7 +3633,7 @@ LEARN.crvi['crvi-14'].cases = {
 /* ───────────── Chapter 15 · Application for Corporate Insolvency Resolution Process ───────────── */
 LEARN.crvi['crvi-15'] = [
   {
-    id: 'crvi-15-t01', title: 'What the CIRP is for',
+    id: 'crvi-15-t01', title: 'Historical background of corporate insolvency resolution process',
     key: 'The corporate insolvency resolution process is a time-bound, creditor-driven process in which, on a default of at least ₹1 crore, the NCLT admits an application, a moratorium freezes claims, an insolvency professional takes over management, and the committee of financial creditors decides — within 180 days, extendable once by 90, and ordinarily within 330 days in all — whether to approve a resolution plan that keeps the company alive as a going concern, failing which it is liquidated.',
     body: [
       { type: 'list', items: [
@@ -3644,7 +3644,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t02', title: 'Who may start a CIRP',
+    id: 'crvi-15-t02', title: 'Persons who may Initiate Corporate Insolvency Resolution Process',
     key: 'A CIRP can be started by a financial creditor, alone or jointly, including on behalf of all creditors of a class (s.7); by an operational creditor after serving a demand notice (ss.8–9); or by the corporate applicant — the debtor itself through an authorised member, partner, manager or person controlling its finances (s.10); and, for notified financial service providers, only by the appropriate regulator, such as the RBI for large NBFCs (s.227).',
     body: [
       { type: 'list', items: [
@@ -3656,7 +3656,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t03', title: 'Application by a financial creditor (s.7)',
+    id: 'crvi-15-t03', title: 'Initiation of corporate insolvency resolution process by financial creditor',
     key: 'A financial creditor files Form 1 with the NCLT, with the record of default from an information utility or other evidence, the name of a proposed interim resolution professional with that IP’s written consent in Form 2, and the prescribed fee; the NCLT ascertains within 14 days whether a default has occurred, and admits the application if there is a default, the application is complete and no disciplinary proceedings are pending against the proposed IRP, or otherwise rejects it after giving seven days to cure defects.',
     body: [
       { type: 'list', items: [
@@ -3670,7 +3670,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t04', title: 'Admission: discretion and the 14-day period',
+    id: 'crvi-15-t04', title: 'Timeline for admission or rejection of Application filed to initiate Corporate Insolvency Resolution Process, whether mandatory or directory',
     key: 'The 14-day periods for admitting or rejecting applications under ss.7, 9 and 10 are directory, not mandatory; and although s.7(5)(a) says the NCLT “may” admit, the Supreme Court has held that once a debt and a default are established the NCLT should admit, the narrow discretion recognised in Vidarbha Industries (2022) being confined to its facts (M. Suresh Kumar Reddy v Canara Bank, 2023).',
     body: [
       { type: 'list', items: [
@@ -3683,7 +3683,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t05', title: 'Operational creditor: demand notice (s.8)',
+    id: 'crvi-15-t05', title: 'Serving of Demand Notice (Section 8)',
     key: 'On default an operational creditor must first deliver a demand notice in Form 3, or a copy of an invoice demanding payment with Form 4, to the corporate debtor; the debtor then has 10 days to show a pre-existing dispute (a pending suit or arbitration, or any genuine dispute raised earlier) or proof of payment, and only if it does neither may the creditor apply under s.9.',
     body: [
       { type: 'draft', title: 'Demand notice under section 8 (Form 3)', lines: [
@@ -3715,7 +3715,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t06', title: 'Application by an operational creditor (s.9)',
+    id: 'crvi-15-t06', title: 'Application for Initiation of Corporate Insolvency Resolution Process by Operational Creditor (Section 9)',
     key: 'If the debtor neither pays nor shows a dispute within 10 days, the operational creditor may apply in Form 5 with a copy of the invoice or demand notice, an affidavit that no notice of dispute was received, and, optionally, a proposed IRP; the NCLT admits within 14 days if the application is complete, the debt is unpaid, notice was delivered, no notice of dispute was received or recorded with an information utility, and no disciplinary proceedings are pending against any proposed IRP.',
     body: [
       { type: 'list', items: [
@@ -3727,7 +3727,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t07', title: 'Application by the corporate applicant (s.10)',
+    id: 'crvi-15-t07', title: 'Initiation of corporate insolvency resolution process by corporate applicant (Section 10)',
     key: 'A corporate debtor that has defaulted may itself apply in Form 6 with its books of account, a proposed resolution professional (mandatory) with his consent in Form 2, and, since 2020, a special resolution of its shareholders or a resolution of at least three-fourths of its partners approving the filing; the NCLT admits or rejects within 14 days, and may reject only if the application is incomplete or there is a disciplinary proceeding against the proposed RP.',
     body: [
       { type: 'draft', title: 'Special resolution approving a section 10 application', lines: [
@@ -3750,7 +3750,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t08', title: 'Withdrawal of an admitted application (s.12A)',
+    id: 'crvi-15-t08', title: 'Withdrawal of application admitted under section 7, 9 or 10 (Section 12A)',
     key: 'After admission the applicant may withdraw only with the approval of 90% of the voting share of the committee of creditors, through the resolution professional in Form FA, and before the RP invites resolution plans unless reasons are given (CIRP reg 30A); before the CoC is constituted, the applicant applies to the NCLT through the IRP — and the Supreme Court has held that once a CoC exists, settlements must follow this route, not the NCLT’s or NCLAT’s inherent powers.',
     body: [
       { type: 'example', text: 'A Ltd’s CIRP was admitted on a ₹3 crore default to an operational creditor. The promoters pay that creditor in full. The CoC consists of four banks with voting shares of 40%, 30%, 22% and 8%. The 8% bank objects, so 92% approve and withdrawal succeeds; if the 22% bank had objected, only 78% would approve and the CIRP would continue.' },
@@ -3762,7 +3762,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t09', title: 'Time limit for completion (s.12)',
+    id: 'crvi-15-t09', title: 'Time-limit for completion of insolvency resolution process (Section 12)',
     key: 'The CIRP must be completed within 180 days of the insolvency commencement date; on a resolution of the CoC passed by 66% of voting share, the RP applies and the NCLT may extend it once by up to 90 days; and the whole process, including extension and litigation, should be completed within 330 days, with cases pending on the 2019 amendment given 90 days from it.',
     body: [
       { type: 'list', items: [
@@ -3774,7 +3774,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t10', title: 'Order on admission and public announcement (ss.13, 15)',
+    id: 'crvi-15-t10', title: 'Declaration of moratorium and public announcement',
     key: 'On admission the NCLT by order declares a moratorium, directs a public announcement of the CIRP and calls for claims, and appoints an interim resolution professional (s.13); the announcement (Form A) is made within three days of the IRP’s appointment, in one English and one regional newspaper and on the debtor’s and IBBI’s websites, and gives the debtor’s details, the last date for claims (14 days from the IRP’s appointment), the IRP’s details and penalties for false claims (s.15, CIRP reg 6).',
     body: [
       { type: 'list', items: [
@@ -3785,7 +3785,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t11', title: 'Moratorium (s.14)',
+    id: 'crvi-15-t11', title: 'Moratorium',
     key: 'From the insolvency commencement date until the plan is approved or a liquidation order is made, s.14 bars the institution or continuation of suits and proceedings against the corporate debtor (including execution of decrees and arbitration), transfer or encumbrance of its assets, enforcement of security (including under SARFAESI), and recovery of property it occupies by owners or lessors; essential supplies may not be cut off, and since 2020 licences, permits and other government grants cannot be terminated or suspended on the ground of insolvency if current dues are paid.',
     body: [
       { type: 'list', items: [
@@ -3811,7 +3811,7 @@ LEARN.crvi['crvi-15'] = [
     ]
   },
   {
-    id: 'crvi-15-t13', title: 'NCLT procedure for insolvency applications',
+    id: 'crvi-15-t13', title: 'Rules 20, 21, 22, 23, 24 and 26 of the National Company Law Tribunal Rules, 2016',
     key: 'Applications under the Code are filed before the NCLT bench having jurisdiction over the debtor’s registered office, following the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016 and, where those are silent, the NCLT Rules, 2016 (rules 20–26 on form, verification, filing in triplicate, advance service on the respondent, and documents to be attached), with e-filing on the NCLT portal.',
     body: [
       { type: 'list', items: [
@@ -3871,7 +3871,7 @@ LEARN.crvi['crvi-15'].cases = {
 /* ───────────── Chapter 16 · Role, Functions and Duties of IP/IRP/RP ───────────── */
 LEARN.crvi['crvi-16'] = [
   {
-    id: 'crvi-16-t01', title: 'The insolvency professional at the centre of the Code',
+    id: 'crvi-16-t01', title: 'Introduction',
     key: 'The Code moves control of a defaulting company from its promoters to an insolvency professional, a regulated private professional who acts as interim resolution professional (IRP) from admission, as resolution professional (RP) once the committee of creditors confirms or replaces him, and later as liquidator if the CIRP fails; he runs the business, gathers information and conducts the process, while the commercial decisions belong to the CoC and adjudication to the NCLT.',
     body: [
       { type: 'list', items: [
@@ -3882,7 +3882,7 @@ LEARN.crvi['crvi-16'] = [
     ]
   },
   {
-    id: 'crvi-16-t02', title: 'Becoming an insolvency professional',
+    id: 'crvi-16-t02', title: 'Enrolled and Registered Persons to act as Insolvency Professionals',
     key: 'Under the IBBI (Insolvency Professionals) Regulations, 2016 an individual qualifies by passing the Limited Insolvency Examination and completing a pre-registration educational course with an IPA, and having either ten years’ experience as a member of ICAI, ICSI, ICMAI or the Bar, or fifteen years’ managerial experience after graduation, or the IBBI’s Graduate Insolvency Programme; he must be enrolled with an IPA, registered with the IBBI, fit and proper, and hold an authorisation for assignment from his IPA to take up work.',
     body: [
       { type: 'list', items: [
@@ -3894,7 +3894,7 @@ LEARN.crvi['crvi-16'] = [
     ]
   },
   {
-    id: 'crvi-16-t03', title: 'Code of conduct for insolvency professionals',
+    id: 'crvi-16-t03', title: 'The code of conduct',
     key: 'The First Schedule to the IP Regulations requires integrity and objectivity, independence and impartiality (no conflict with the corporate debtor or creditors, disclosures of relationships), professional competence, representation of correct facts, timeliness, proper information management, confidentiality, restrictions on occupation and on taking employment with or work for the debtor and its related parties for a year after the process, and reasonable remuneration without gifts or inducements.',
     body: [
       { type: 'list', items: [
@@ -3906,7 +3906,7 @@ LEARN.crvi['crvi-16'] = [
     ]
   },
   {
-    id: 'crvi-16-t04', title: 'Appointment of the IRP (s.16)',
+    id: 'crvi-16-t04', title: 'Appointment and Tenure of Interim Resolution Professional (IRP)',
     key: 'The NCLT appoints the IRP on the insolvency commencement date: the person proposed by the financial creditor or corporate debtor (or by an operational creditor who chose to propose one), with his consent in Form 2; where no one is proposed, or the proposed IP faces disciplinary proceedings, the NCLT asks the IBBI to recommend a name within ten days; the IRP continues until the RP is appointed.',
     body: [
       { type: 'list', items: [
@@ -3950,7 +3950,7 @@ LEARN.crvi['crvi-16'] = [
     ]
   },
   {
-    id: 'crvi-16-t06', title: 'Management vests in the IRP (ss.17, 19, 20)',
+    id: 'crvi-16-t06', title: 'Management of Affairs of Corporate Debtor By Interim Resolution Professional',
     key: 'From the IRP’s appointment the management of the corporate debtor vests in him, the board of directors or partners are suspended and their powers are exercised by him, officers and managers report to him, and banks must act on his instructions (s.17); personnel, promoters and others must cooperate and provide information, failing which the IRP may apply to the NCLT (s.19); and he must manage the operations as a going concern, with power to appoint accountants, lawyers and other professionals, enter contracts, raise interim finance and issue instructions to personnel (s.20).',
     body: [
       { type: 'list', items: [
@@ -3973,7 +3973,7 @@ LEARN.crvi['crvi-16'] = [
     ]
   },
   {
-    id: 'crvi-16-t08', title: 'Appointment and replacement of the RP (ss.22, 27)',
+    id: 'crvi-16-t08', title: 'Replacement of Resolution Professional by Committee of Creditors',
     key: 'At its first meeting the CoC, by a vote of at least 66% of voting share, either confirms the IRP as RP or replaces him with another IP who has given consent, and the NCLT confirms the appointment if the IBBI raises no objection; later in the CIRP the CoC may, by the same 66% vote, replace the RP at any time, and the NCLT forwards the name to the IBBI for confirmation.',
     body: [
       { type: 'list', items: [
@@ -3985,7 +3985,7 @@ LEARN.crvi['crvi-16'] = [
     ]
   },
   {
-    id: 'crvi-16-t09', title: 'Duties of the RP (s.25)',
+    id: 'crvi-16-t09', title: 'Duties of Resolution Professional',
     key: 'The RP must preserve and protect the debtor’s assets and continue its business, including by taking custody of assets, representing the debtor with third parties and in proceedings, raising interim finance with CoC approval, appointing professionals, maintaining an updated list of claims, convening and attending CoC meetings, preparing the information memorandum, inviting resolution plans through an invitation for expressions of interest, presenting compliant plans to the CoC, and filing avoidance applications.',
     body: [
       { type: 'list', items: [
@@ -4019,7 +4019,7 @@ LEARN.crvi['crvi-16'] = [
     ]
   },
   {
-    id: 'crvi-16-t12', title: 'Fees of the IRP and RP',
+    id: 'crvi-16-t12', title: 'Remuneration and costs',
     key: 'The applicant fixes the IRP’s fees, and the CoC fixes the RP’s fees and the CIRP costs, which are paid in priority as insolvency resolution process costs (s.5(13)); fees must be reasonable and reflect work, risk and value, and since 2022 the CIRP Regulations add a minimum fixed fee scaled to the amount of admitted claims and a performance-linked fee for timely resolution and higher realisation.',
     body: [
       { type: 'list', items: [
@@ -4063,7 +4063,7 @@ LEARN.crvi['crvi-16'].cases = {
 /* ───────────── Chapter 17 · Resolution Strategies ───────────── */
 LEARN.crvi['crvi-17'] = [
   {
-    id: 'crvi-17-t01', title: 'The menu of resolution measures',
+    id: 'crvi-17-t01', title: 'Resolution measures under the insolvency and bankruptcy code, 2016',
     key: 'A resolution plan may use any lawful measure to rescue the corporate debtor as a going concern — CIRP regulation 37 lists transfer or sale of all or part of the assets, retaining or selling assets subject to security, restructuring by merger, amalgamation or demerger, substantial acquisition of shares, cancellation or delisting of shares, satisfaction or modification of security interests, curing defaults, reducing amounts payable, extending maturities, amending constitutional documents, issuing securities for cash or for claims, change of portfolio, and obtaining necessary approvals.',
     body: [
       { type: 'list', items: [
@@ -4132,7 +4132,7 @@ LEARN.crvi['crvi-17'] = [
     ]
   },
   {
-    id: 'crvi-17-t07', title: 'Sale as a going concern in liquidation',
+    id: 'crvi-17-t07', title: 'Acquisition of corporate debtor under liquidation through sale of assets as a going concern',
     key: 'If the CIRP fails, value can still be saved in liquidation: the liquidator may sell the corporate debtor as a going concern (all assets, liabilities, employees and licences together, so the company survives with a new owner), or sell the business of the debtor as a going concern (the undertaking without the corporate shell), under reg 32(e)–(f) of the Liquidation Process Regulations, normally by auction.',
     body: [
       { type: 'list', items: [
@@ -4189,7 +4189,7 @@ LEARN.crvi['crvi-17'].cases = {
 /* ───────────── Chapter 18 · Convening and Conduct of Meetings of Committee of Creditors ───────────── */
 LEARN.crvi['crvi-18'] = [
   {
-    id: 'crvi-18-t01', title: 'The committee of creditors',
+    id: 'crvi-18-t01', title: 'Committee of Creditors',
     key: 'The committee of creditors (CoC), constituted by the IRP after collating claims (s.21), consists of all financial creditors of the corporate debtor other than its related parties, each voting in proportion to its admitted financial debt; it takes the key commercial decisions of the CIRP — appointing or replacing the RP, approving major actions, and approving or rejecting resolution plans — because, as the BLRC put it, only creditors in default are able to judge whether a business is viable.',
     body: [
       { type: 'list', items: [
@@ -4213,7 +4213,7 @@ LEARN.crvi['crvi-18'] = [
     ]
   },
   {
-    id: 'crvi-18-t03', title: 'Calling a meeting and notice',
+    id: 'crvi-18-t03', title: 'Notice of meeting of Committee of Creditors',
     key: 'The RP convenes CoC meetings as he considers necessary and must convene one when members representing at least 33% of voting rights ask (reg 18); the notice — at least five days, reducible by the CoC to not less than 24 hours (48 hours if there is an authorised representative) — must state the date, time and venue, the video-conference option, the agenda with copies of documents, and that participants may attend and vote by electronic means (regs 19–21).',
     body: [
       { type: 'draft', title: 'Notice of meeting of the committee of creditors', lines: [
@@ -4236,7 +4236,7 @@ LEARN.crvi['crvi-18'] = [
     ]
   },
   {
-    id: 'crvi-18-t04', title: 'Quorum, conduct and minutes',
+    id: 'crvi-18-t04', title: 'Quorum at the Meeting',
     key: 'A CoC meeting is quorate when members representing at least 33% of voting rights are present in person or by video conference (the CoC may set a higher quorum); if not quorate, it stands adjourned to the same time and place next day; the RP conducts the meeting, records proceedings and circulates the minutes by electronic means within 48 hours, seeking electronic votes from members absent from the meeting (regs 22, 24).',
     body: [
       { type: 'list', items: [
@@ -4248,7 +4248,7 @@ LEARN.crvi['crvi-18'] = [
     ]
   },
   {
-    id: 'crvi-18-t05', title: 'Voting thresholds',
+    id: 'crvi-18-t05', title: 'Voting by the Committee',
     key: 'Ordinary decisions of the CoC need at least 51% of voting share of financial creditors (s.21(8)); decisions to appoint or replace the RP, extend the CIRP, approve a resolution plan and approve s.28 actions need 66%; withdrawal of the CIRP needs 90% (s.12A); and a decision to liquidate before a plan is approved needs 66% (s.33(2)).',
     body: [
       { type: 'example', text: 'A CoC has six members with voting shares of 30%, 20%, 15%, 15%, 12% and 8%. A resolution plan gets votes from the 30%, 20%, 12% and 8% members: 70% — approved (≥66%). If the 8% member had abstained, 62% — not approved. For withdrawal of the CIRP the same 70% would fail, since 90% is needed.' },
@@ -4260,7 +4260,7 @@ LEARN.crvi['crvi-18'] = [
     ]
   },
   {
-    id: 'crvi-18-t06', title: 'Authorised representatives at CoC meetings',
+    id: 'crvi-18-t06', title: 'Role and responsibilities of authorised representatives (AR)',
     key: 'For classes such as homebuyers or deposit holders, the authorised representative circulates the agenda to the class, seeks preliminary views (a window of at least 12 hours, opening at least 24 hours after the request), attends the meeting, then circulates the minutes and announces a voting window of at least 12 hours (opened at least 24 hours later) for the class’s voting instructions, and votes for the class as instructed (reg 16A, s.25A).',
     body: [
       { type: 'list', items: [
@@ -4271,7 +4271,7 @@ LEARN.crvi['crvi-18'] = [
     ]
   },
   {
-    id: 'crvi-18-t07', title: 'Replacing the RP',
+    id: 'crvi-18-t07', title: 'Right of Committee of Creditors to replace Resolution Professional',
     key: 'The CoC may at its first meeting replace the IRP and at any later meeting replace the RP by a resolution passed by at least 66% of voting share, proposing another IP with his written consent; the NCLT forwards the name to the IBBI for confirmation and, on confirmation, appoints him (ss.22, 27).',
     body: [
       { type: 'list', items: [
@@ -4293,7 +4293,7 @@ LEARN.crvi['crvi-18'] = [
     ]
   },
   {
-    id: 'crvi-18-t09', title: 'Approving a resolution plan',
+    id: 'crvi-18-t09', title: 'Approval of Resolution Plan by Committee of Creditors',
     key: 'The RP places before the CoC all plans that comply with s.30(2); the CoC evaluates them on the evaluation matrix, may negotiate and ask for revisions, and approves one by at least 66% of voting share, after considering feasibility, viability, the manner of distribution (taking into account priority and the value of security interests) and the interests of all stakeholders; it may approve plans for parts of the business and may vote on multiple plans together, with the plan getting the most votes above 66% winning (reg 39).',
     body: [
       { type: 'list', items: [
@@ -4305,7 +4305,7 @@ LEARN.crvi['crvi-18'] = [
     ]
   },
   {
-    id: 'crvi-18-t10', title: 'Commercial wisdom of the CoC',
+    id: 'crvi-18-t10', title: 'Commercial Wisdom of Committee of Creditors',
     key: 'The Supreme Court has repeatedly held that the CoC’s commercial wisdom — its decision to approve or reject a plan, the amount offered and how it is distributed — is not open to judicial review on merits; the NCLT may only check compliance with s.30(2) and that the CoC considered the interests of all stakeholders, and can send a plan back to the CoC but cannot rewrite it.',
     body: [
       { type: 'list', items: [
@@ -4345,7 +4345,7 @@ LEARN.crvi['crvi-18'].cases = {
 /* ───────────── Chapter 19 · Preparation & Approval of Resolution Plan ───────────── */
 LEARN.crvi['crvi-19'] = [
   {
-    id: 'crvi-19-t01', title: 'Resolution plan and resolution applicant',
+    id: 'crvi-19-t01', title: 'Meaning of Resolution Plan and Resolution Applicant',
     key: 'A resolution plan (s.5(26)) is a plan proposed by a resolution applicant for insolvency resolution of the corporate debtor as a going concern, and may include restructuring by merger, amalgamation or demerger; a resolution applicant (s.5(25)) is any person who, alone or jointly, submits a plan in response to the RP’s invitation — subject to the eligibility criteria set by the RP with the CoC’s approval and the absolute bars in s.29A.',
     body: [
       { type: 'list', items: [
@@ -4356,7 +4356,7 @@ LEARN.crvi['crvi-19'] = [
     ]
   },
   {
-    id: 'crvi-19-t02', title: 'Persons ineligible under s.29A',
+    id: 'crvi-19-t02', title: 'Persons not Eligible to be Resolution Applicant (Section 29A)',
     key: 'Section 29A bars any person who, alone or with persons acting in concert, is an undischarged insolvent; a wilful defaulter; holds an account classified as NPA for over a year (unless it pays all overdue amounts with interest before submitting the plan); has been convicted of an offence punishable with two years or more (under Twelfth Schedule laws) within two years of release; is a disqualified director; is barred by SEBI from securities markets; was a promoter or in management of a company with preferential, undervalued, extortionate or fraudulent transactions; executed an unenforced guarantee for a debtor in CIRP or liquidation; is subject to similar disabilities abroad; or is a connected person of any of these.',
     body: [
       { type: 'list', items: [
@@ -4369,7 +4369,7 @@ LEARN.crvi['crvi-19'] = [
     ]
   },
   {
-    id: 'crvi-19-t03', title: 'Invitation for expressions of interest (Form G)',
+    id: 'crvi-19-t03', title: 'Invitation for expression of interest (EoI) (Regulation 36A)',
     key: 'The RP, with the CoC’s approval of eligibility criteria, publishes an invitation for expressions of interest in Form G not later than the 60th day from the insolvency commencement date — in one English and one regional newspaper, on the debtor’s and IBBI’s websites and elsewhere as decided — allowing at least 15 days for EoIs; he then issues a provisional list of eligible prospective resolution applicants within ten days of the last date, takes objections for five days, and issues the final list within ten days after that (reg 36A).',
     body: [
       { type: 'list', items: [
@@ -4381,7 +4381,7 @@ LEARN.crvi['crvi-19'] = [
     ]
   },
   {
-    id: 'crvi-19-t04', title: 'Request for resolution plans and the evaluation matrix',
+    id: 'crvi-19-t04', title: 'Request For Resolution Plans (RFRP) (Regulation 36B)',
     key: 'The RP issues the information memorandum, the evaluation matrix and the request for resolution plans (RFRP) to every prospective applicant on the provisional list within five days of its issue, allowing at least 30 days to submit plans (reg 36B); the evaluation matrix — approved by the CoC — sets out the parameters and their weights for scoring plans, such as upfront cash, total value, net present value of payments, equity infusion, feasibility, timeline and treatment of stakeholders.',
     body: [
       { type: 'example', text: 'An evaluation matrix gives 50 marks to NPV of payments to creditors, 20 to upfront cash, 15 to equity infusion and 15 to the business plan. Plan A: NPV ₹900 crore (50), upfront ₹300 crore (14), equity ₹200 crore (15), business plan (10) = 89. Plan B: NPV ₹850 crore (47), upfront ₹600 crore (20), equity ₹100 crore (8), business plan (13) = 88. A scores higher, though the CoC may still negotiate with both before voting.' },
@@ -4404,7 +4404,7 @@ LEARN.crvi['crvi-19'] = [
     ]
   },
   {
-    id: 'crvi-19-t06', title: 'Valuation and fair value in plan approval',
+    id: 'crvi-19-t06', title: 'Appointment of Registered Valuer',
     key: 'Two registered valuers appointed by the RP (by the 47th day) estimate the fair value and liquidation value of the corporate debtor, which the RP shares with CoC members after receiving plans (under confidentiality); these figures are benchmarks for the CoC, which may approve a plan below liquidation value, and they set the floor for operational and dissenting creditors (regs 27, 35).',
     body: [
       { type: 'list', items: [
@@ -4416,7 +4416,7 @@ LEARN.crvi['crvi-19'] = [
     ]
   },
   {
-    id: 'crvi-19-t07', title: 'Approval by the CoC and the NCLT (ss.30–31)',
+    id: 'crvi-19-t07', title: 'Approval of resolution plan by Committee of Creditors (CoC)',
     key: 'The RP presents compliant plans to the CoC, which approves one by at least 66% of voting share after considering feasibility, viability and the manner of distribution; the RP files it with the NCLT with a compliance certificate in Form H, and the NCLT approves it by order if it meets s.30(2) and has effective implementation provisions, or rejects it, in which case it may order liquidation (s.31); the plan binds all stakeholders, and the moratorium ends.',
     body: [
       { type: 'list', items: [
@@ -4440,7 +4440,7 @@ LEARN.crvi['crvi-19'] = [
     ]
   },
   {
-    id: 'crvi-19-t09', title: 'Appeals against approval (s.61)',
+    id: 'crvi-19-t09', title: 'Appeal (Section 32)',
     key: 'An appeal against an order approving a plan lies to the NCLAT within 30 days (extendable by 15 days) only on limited grounds: the plan contravenes law, there was material irregularity by the RP during the CIRP, operational creditors’ debts were not provided for as required, CIRP costs were not provided for in priority, or the plan does not comply with any other criteria specified by the IBBI (s.61(3)); a further appeal on a question of law lies to the Supreme Court within 45 days (s.62).',
     body: [
       { type: 'list', items: [
@@ -4557,7 +4557,7 @@ LEARN.crvi['crvi-20'] = [
     ]
   },
   {
-    id: 'crvi-20-t04', title: 'Application and admission (s.54C)',
+    id: 'crvi-20-t04', title: 'Application to initiate pre-packaged insolvency resolution process (Section 54C)',
     key: 'The corporate debtor applies to the NCLT in Form 1 (under the Pre-packaged Regulations) with the declaration, the special resolution, the financial creditors’ approval, the RP’s consent, the base resolution plan and other documents; the NCLT admits or rejects within 14 days, and the pre-packaged insolvency commencement date is the date of admission (s.5(23B)).',
     body: [
       { type: 'list', items: [
@@ -4568,7 +4568,7 @@ LEARN.crvi['crvi-20'] = [
     ]
   },
   {
-    id: 'crvi-20-t05', title: 'Timeline (s.54D)',
+    id: 'crvi-20-t05', title: 'Time limit for completion of pre-packaged insolvency resolution process (Section 54D)',
     key: 'The PPIRP must be completed within 120 days of the pre-packaged insolvency commencement date: the RP must submit the resolution plan approved by the committee of creditors to the NCLT within 90 days, and if no plan is approved within that time, the RP applies for termination of the process.',
     body: [
       { type: 'example', text: 'PPIRP admitted on 1 June. Claims and CoC constitution within about 7–9 days; CoC considers the base plan and, if needed, invites competing plans; approved plan must reach the NCLT by 30 August (90 days); the NCLT should approve or reject by 29 September (120 days).' },
@@ -4579,7 +4579,7 @@ LEARN.crvi['crvi-20'] = [
     ]
   },
   {
-    id: 'crvi-20-t06', title: 'Debtor in possession and the RP’s role',
+    id: 'crvi-20-t06', title: 'Management of affairs of corporate debtor (Section 54H)',
     key: 'Unlike a CIRP, the management of the corporate debtor stays with its board or partners during a PPIRP (s.54H), who must run it as a going concern; the RP confirms the list of claims, constitutes the committee of creditors, conducts its meetings, monitors the management, examines transactions for avoidance, and ensures the process follows the Code — and the CoC may by 66% vote shift management to the RP, and the NCLT may order it, for fraud or gross mismanagement (s.54J).',
     body: [
       { type: 'list', items: [
@@ -4591,7 +4591,7 @@ LEARN.crvi['crvi-20'] = [
     ]
   },
   {
-    id: 'crvi-20-t07', title: 'The base plan and the Swiss challenge (s.54K)',
+    id: 'crvi-20-t07', title: 'Consideration and approval of resolution plan (Section 54K)',
     key: 'The corporate debtor submits its base resolution plan to the RP within two days of commencement; the CoC may approve it, and if the base plan does not impair the claims of operational creditors it can go straight to the NCLT; but if the CoC does not approve it, or it impairs operational creditors, the RP invites competing resolution plans, and the base plan is then subjected to a Swiss challenge — the best competing plan is compared and the base-plan applicant may match or improve it.',
     body: [
       { type: 'list', items: [
@@ -4603,7 +4603,7 @@ LEARN.crvi['crvi-20'] = [
     ]
   },
   {
-    id: 'crvi-20-t08', title: 'Approval of the plan (s.54L)',
+    id: 'crvi-20-t08', title: 'Approval of resolution plan (Section 54L)',
     key: 'If the NCLT is satisfied that the plan approved by the CoC meets the Code’s requirements, it approves it within 30 days of receipt, making it binding on the debtor, its employees, members, creditors, guarantors and other stakeholders, and ending the moratorium; if not, it rejects the plan and orders termination of the PPIRP and, where applicable, liquidation.',
     body: [
       { type: 'list', items: [
@@ -4614,7 +4614,7 @@ LEARN.crvi['crvi-20'] = [
     ]
   },
   {
-    id: 'crvi-20-t09', title: 'Termination and conversion to CIRP (ss.54N, 54O)',
+    id: 'crvi-20-t09', title: 'Termination of pre-packaged insolvency resolution process (Section 54N)',
     key: 'If no plan is approved within 90 days, or the CoC resolves by 66% to terminate, the RP applies to the NCLT, which terminates the PPIRP; and at any time before a plan is approved, the CoC may by 66% resolve to start a CIRP instead, in which case the NCLT orders a CIRP, appoints the RP as IRP (or another IP proposed by the CoC), and the CIRP runs from that order.',
     body: [
       { type: 'list', items: [
@@ -4670,7 +4670,7 @@ LEARN.crvi['crvi-21'] = [
     ]
   },
   {
-    id: 'crvi-21-t02', title: 'Objectives of an effective insolvency law',
+    id: 'crvi-21-t02', title: 'Key objectives of effective and efficient insolvency law',
     key: 'The UNCITRAL Legislative Guide on Insolvency Law (2004) lists key objectives that also guide cross-border regimes: certainty in the market, maximising value of assets, balancing liquidation and reorganisation, equitable treatment of similarly placed creditors, timely, efficient and impartial resolution, preserving the estate for distribution, transparency and predictability with incentives to share information, recognising existing creditor rights and priorities, and a framework for cross-border insolvency.',
     body: [
       { type: 'list', items: [
@@ -4680,7 +4680,7 @@ LEARN.crvi['crvi-21'] = [
     ]
   },
   {
-    id: 'crvi-21-t03', title: 'UNCITRAL Model Law on Cross-Border Insolvency (1997)',
+    id: 'crvi-21-t03', title: 'UNCITRAL model law on cross border insolvency',
     key: 'The Model Law, adopted by UNCITRAL in 1997 and now enacted in roughly 60 jurisdictions including the US (Chapter 15), UK, Singapore, Japan, Australia and South Korea, does not unify substantive insolvency law; it gives a procedural framework built on four pillars — access for foreign representatives and creditors, recognition of foreign proceedings, relief to assist them, and cooperation and coordination between courts and office-holders.',
     body: [
       { type: 'list', items: [
@@ -4691,7 +4691,7 @@ LEARN.crvi['crvi-21'] = [
     ]
   },
   {
-    id: 'crvi-21-t04', title: 'Recognition: main and non-main proceedings',
+    id: 'crvi-21-t04', title: 'Recognition of a foreign proceeding and relief',
     key: 'A foreign representative may apply for recognition of a foreign proceeding, which the court recognises as a foreign main proceeding if it is taking place where the debtor has its centre of main interests (COMI) — presumed, without contrary proof, to be its registered office — or as a foreign non-main proceeding if the debtor merely has an establishment there (a place of non-transitory economic activity with people and assets) (Articles 15–17).',
     body: [
       { type: 'list', items: [
@@ -4702,7 +4702,7 @@ LEARN.crvi['crvi-21'] = [
     ]
   },
   {
-    id: 'crvi-21-t05', title: 'Relief after recognition',
+    id: 'crvi-21-t05', title: 'Relief that may be granted upon recognition of a foreign proceeding (Article 21)',
     key: 'On recognition of a foreign main proceeding, an automatic stay arises on individual actions and execution against the debtor’s assets and the debtor’s right to transfer them is suspended (Article 20); for both main and non-main proceedings the court may grant discretionary relief, such as entrusting administration or realisation of local assets to the foreign representative, examination of witnesses and delivery of information (Article 21), and interim relief may be given even before recognition (Article 19).',
     body: [
       { type: 'list', items: [
@@ -4713,7 +4713,7 @@ LEARN.crvi['crvi-21'] = [
     ]
   },
   {
-    id: 'crvi-21-t06', title: 'Cooperation and concurrent proceedings',
+    id: 'crvi-21-t06', title: 'Cooperation with Foreign Courts and Foreign Representatives',
     key: 'Courts and insolvency representatives must cooperate to the maximum extent possible with foreign courts and representatives, communicating directly (Articles 25–27) — through protocols, coordination of administration, approval of agreements and coordinated hearings — and where proceedings run in parallel, a local proceeding after recognition of a foreign main proceeding is limited to local assets, relief is coordinated, and a creditor who received part payment abroad cannot be paid in the local proceeding until others of the same class have received the same percentage (hotchpot rule, Article 32).',
     body: [
       { type: 'list', items: [
@@ -4735,7 +4735,7 @@ LEARN.crvi['crvi-21'] = [
     ]
   },
   {
-    id: 'crvi-21-t08', title: 'The IBC’s existing provisions (ss.234–235)',
+    id: 'crvi-21-t08', title: 'Enabling provisions for cross border transactions under Insolvency and Bankruptcy Code, 2016',
     key: 'The IBC presently deals with cross-border insolvency only through s.234, which lets the Central Government enter into bilateral agreements with other countries to enforce the Code and apply it to the debtor’s assets abroad, and s.235, which lets the RP, liquidator or bankruptcy trustee apply to the NCLT for a letter of request to a foreign court where assets are situated in a reciprocating country; no such agreements have been notified, so these provisions have little practical effect.',
     body: [
       { type: 'draft', title: 'Application for issue of letter of request under section 235', lines: [
@@ -4758,7 +4758,7 @@ LEARN.crvi['crvi-21'] = [
     ]
   },
   {
-    id: 'crvi-21-t09', title: 'The proposed Part Z',
+    id: 'crvi-21-t09', title: 'Insolvency law committee (ILC) on cross border insolvency',
     key: 'The Insolvency Law Committee (report of October 2018) recommended adopting the UNCITRAL Model Law, and the MCA published a draft Part Z for the IBC with modifications — initially on a reciprocity basis, excluding financial service providers, with the NCLT (Principal Bench, Delhi) as the competent authority, a public-policy exception, and a rebuttable presumption of COMI with a three-month look-back to prevent forum shopping; a Cross Border Insolvency Rules/Regulation Committee (2020) refined it and recommended a framework for group insolvency, but Part Z has not yet been enacted.',
     body: [
       { type: 'list', items: [
@@ -4821,7 +4821,7 @@ LEARN.crvi['crvi-22'] = [
     ]
   },
   {
-    id: 'crvi-22-t02', title: 'The liquidator and the stakeholders’ consultation committee',
+    id: 'crvi-22-t02', title: 'Appointment of liquidator and fee to be paid',
     key: 'The RP becomes the liquidator unless the NCLT replaces him on the CoC’s or IBBI’s recommendation (s.34); the liquidator takes over all powers of the board, key managerial personnel and partners, and, since 2022, constitutes a stakeholders’ consultation committee (SCC) of creditors within 60 days of the liquidation commencement date to advise him, which may by 66% vote propose replacing the liquidator and fixes his fee where the CoC has not (Liquidation reg 31A).',
     body: [
       { type: 'list', items: [
@@ -4832,7 +4832,7 @@ LEARN.crvi['crvi-22'] = [
     ]
   },
   {
-    id: 'crvi-22-t03', title: 'Powers and duties of the liquidator (s.35)',
+    id: 'crvi-22-t03', title: 'Powers and duties of liquidator',
     key: 'Subject to NCLT directions, the liquidator verifies claims, takes custody of the debtor’s assets, evaluates and values them, carries on the business for beneficial liquidation, sells assets (including the debtor or its business as a going concern) by auction or private sale, raises interim finance, executes documents, draws bills, obtains professional help, invites and settles claims, institutes and defends proceedings, investigates the debtor’s financial affairs to find avoidable transactions, and files reports with the NCLT.',
     body: [
       { type: 'list', items: [
@@ -4843,7 +4843,7 @@ LEARN.crvi['crvi-22'] = [
     ]
   },
   {
-    id: 'crvi-22-t04', title: 'The liquidation estate (s.36)',
+    id: 'crvi-22-t04', title: 'Liquidation estate',
     key: 'The liquidator holds the liquidation estate in trust for creditors: all assets owned by the debtor including in balance sheets, those in its possession that it has a beneficial interest in, tangible and intangible assets, assets subject to the determination of ownership, and assets recovered through avoidance actions; but it excludes assets held in trust for third parties, assets in its possession under contract such as bailment or lease, personal assets of shareholders and partners, assets of Indian and foreign subsidiaries, and provident fund, pension fund and gratuity fund sums.',
     body: [
       { type: 'list', items: [
@@ -4854,7 +4854,7 @@ LEARN.crvi['crvi-22'] = [
     ]
   },
   {
-    id: 'crvi-22-t05', title: 'Claims in liquidation (ss.38–42)',
+    id: 'crvi-22-t05', title: 'Consolidation of claims',
     key: 'The liquidator makes a public announcement in Form B within five days of appointment calling for claims within 30 days of the LCD; financial creditors file with information-utility records or other proof, operational creditors and workmen with proof of debt; the liquidator verifies claims within 30 days of the last date, admits or rejects them with reasons, and a creditor may appeal to the NCLT within 14 days of rejection (s.42).',
     body: [
       { type: 'list', items: [
@@ -4884,7 +4884,7 @@ LEARN.crvi['crvi-22'] = [
     ]
   },
   {
-    id: 'crvi-22-t06', title: 'Preferential transactions (ss.43–44)',
+    id: 'crvi-22-t06', title: 'Preferential Transactions and Relevant Time',
     key: 'A transaction is a preference if the debtor, for an antecedent debt, transfers property or an interest to or for the benefit of a creditor, surety or guarantor, putting that person in a better position than it would have had under s.53 in liquidation, within two years before the insolvency commencement date for a related party or one year for others; the NCLT can reverse it, but transfers in the ordinary course of business of both parties and new value given in exchange are excluded.',
     body: [
       { type: 'example', text: 'Six months before the CIRP, D Ltd repays in full an unsecured loan of ₹5 crore from a supplier-friendly bank, while other unsecured creditors get nothing. In liquidation the bank would have received about 10%. The repayment puts it in a better position, within one year, for an antecedent debt: the RP can apply to have ₹4.5 crore (or the whole payment) returned.' },
@@ -4892,7 +4892,7 @@ LEARN.crvi['crvi-22'] = [
     ]
   },
   {
-    id: 'crvi-22-t07', title: 'Undervalued, fraudulent and extortionate transactions',
+    id: 'crvi-22-t07', title: 'Avoidance of Undervalued Transactions',
     key: 'Undervalued transactions — gifts or transfers for significantly less consideration, not in the ordinary course — within one year (or two years for related parties) can be set aside, and transactions meant to defraud creditors can be reversed whenever made (ss.45–49); extortionate credit transactions — requiring exorbitant payments for credit — within two years can be modified (ss.50–51); and fraudulent or wrongful trading by those running the business can make them personally liable to contribute to the assets (s.66).',
     body: [
       { type: 'list', items: [
@@ -4904,7 +4904,7 @@ LEARN.crvi['crvi-22'] = [
     ]
   },
   {
-    id: 'crvi-22-t08', title: 'Secured creditors in liquidation (s.52)',
+    id: 'crvi-22-t08', title: 'Secured Creditor in Liquidation Proceedings',
     key: 'A secured creditor may either relinquish its security to the liquidation estate and share in proceeds under s.53, or realise its security itself (under SARFAESI or other law), paying its contribution to the CIRP and liquidation costs and workmen’s dues as the regulations require and the excess over its debt to the liquidator; if the realised amount falls short, the balance is an unsecured claim ranked under s.53(1)(e).',
     body: [
       { type: 'list', items: [
@@ -4915,7 +4915,7 @@ LEARN.crvi['crvi-22'] = [
     ]
   },
   {
-    id: 'crvi-22-t09', title: 'Distribution waterfall (s.53)',
+    id: 'crvi-22-t09', title: 'Distribution of assets',
     key: 'Proceeds are paid in order: (a) CIRP and liquidation costs in full; (b) workmen’s dues for 24 months and secured creditors who relinquished security, equally; (c) employees’ wages for 12 months; (d) financial debts to unsecured creditors; (e) government dues for two years and the unpaid amount of secured creditors who enforced security; (f) any remaining debts; (g) preference shareholders; (h) equity shareholders or partners — each class paid in full or equally if insufficient.',
     body: [
       { type: 'example', text: 'Realisation ₹200 crore. Costs ₹10 crore → ₹190 crore left. Class (b): workmen ₹15 crore + relinquishing secured creditors ₹150 crore = ₹165 crore, paid in full → ₹25 crore left. Class (c) employees ₹8 crore, paid → ₹17 crore left. Class (d) unsecured financial creditors ₹68 crore get ₹17 crore (25%). Nothing remains for government dues, operational creditors or shareholders.' },
@@ -4934,7 +4934,7 @@ LEARN.crvi['crvi-22'] = [
     ]
   },
   {
-    id: 'crvi-22-t11', title: 'Dissolution (s.54)',
+    id: 'crvi-22-t11', title: 'Dissolution of corporate debtor',
     key: 'When the assets have been completely liquidated, or the debtor has been sold as a going concern, the liquidator applies to the NCLT for dissolution (or, after a going-concern sale, for closure of the process without dissolution), and the NCLT orders the corporate debtor dissolved from the date of its order, with a copy sent to the registrar within seven days (s.54(3)).',
     body: [
       { type: 'list', items: [
@@ -4961,7 +4961,7 @@ LEARN.crvi['crvi-22'].cases = {
 /* ───────────── Chapter 23 · Voluntary Liquidation ───────────── */
 LEARN.crvi['crvi-23'] = [
   {
-    id: 'crvi-23-t01', title: 'What voluntary liquidation is',
+    id: 'crvi-23-t01', title: 'Introduction',
     key: 'Voluntary liquidation under s.59 of the IBC lets a solvent corporate person — one that has not committed any default — wind itself up by a decision of its members or partners, with creditors’ approval if it has debts, through an insolvency professional acting as liquidator, ending in dissolution by order of the NCLT; it replaced members’ voluntary winding up under the Companies Act, 2013 (from 1 April 2017).',
     body: [
       { type: 'list', items: [
@@ -4972,7 +4972,7 @@ LEARN.crvi['crvi-23'] = [
     ]
   },
   {
-    id: 'crvi-23-t02', title: 'Conditions and the declaration of solvency',
+    id: 'crvi-23-t02', title: 'Declaration of Solvency',
     key: 'A majority of the directors (or designated partners) must make a declaration, verified by affidavit, that they have fully inquired into the affairs and formed the opinion that the company has no debt or will be able to pay its debts in full from the sale of its assets, and that it is not being liquidated to defraud anyone; it must be accompanied by audited financial statements and records of operations for the previous two years (or since incorporation) and a report of valuation of assets by a registered valuer, if any.',
     body: [
       { type: 'list', items: [
@@ -4983,7 +4983,7 @@ LEARN.crvi['crvi-23'] = [
     ]
   },
   {
-    id: 'crvi-23-t03', title: 'Members’ and creditors’ approvals',
+    id: 'crvi-23-t03', title: 'Shareholders/Contributories Approval',
     key: 'Within four weeks of the declaration, the members must pass a special resolution requiring the company to be liquidated voluntarily and appointing an insolvency professional as liquidator (or, if the articles provide for dissolution on expiry of a period or on an event, an ordinary resolution); for an LLP, a resolution of a special majority of partners; and if the company owes any debts, creditors representing two-thirds in value of the debt must approve the resolution within seven days of it.',
     body: [
       { type: 'draft', title: 'Special resolution for voluntary liquidation under section 59', lines: [
@@ -5004,7 +5004,7 @@ LEARN.crvi['crvi-23'] = [
     ]
   },
   {
-    id: 'crvi-23-t04', title: 'Appointment and duties of the liquidator',
+    id: 'crvi-23-t04', title: 'Appointment of Liquidator',
     key: 'The liquidator must be an insolvency professional who is independent of the corporate person — not a related party, not an employee or partner of its auditor within the last three years, and without conflicts (reg 6); he takes custody of assets, makes a public announcement within five days of appointment calling for claims within 30 days of the liquidation commencement date, verifies claims within 30 days after that, realises assets, distributes proceeds and applies for dissolution.',
     body: [
       { type: 'list', items: [
@@ -5015,7 +5015,7 @@ LEARN.crvi['crvi-23'] = [
     ]
   },
   {
-    id: 'crvi-23-t05', title: 'Effect of voluntary liquidation',
+    id: 'crvi-23-t05', title: 'Effect of liquidation',
     key: 'From the liquidation commencement date the corporate person stops carrying on business except as required for its beneficial winding up, its corporate status and powers continue until dissolution, the liquidator takes over all powers of the board, and the provisions of ss.35 to 53 (liquidator’s powers, estate, claims, avoidance, distribution) apply with modifications (s.59(6)).',
     body: [
       { type: 'list', items: [
@@ -5026,7 +5026,7 @@ LEARN.crvi['crvi-23'] = [
     ]
   },
   {
-    id: 'crvi-23-t06', title: 'Claims, realisation and distribution',
+    id: 'crvi-23-t06', title: 'Claims',
     key: 'Creditors submit claims with proof (Form C for financial creditors, B for operational creditors, D for workmen and employees, E for others); the liquidator verifies them within 30 days, may admit, reject or estimate contingent claims, and realises assets — by sale, recovery of receivables or distribution in kind to stakeholders if they agree — and distributes proceeds within 30 days of receipt in the order of s.53, so that creditors are paid in full before members.',
     body: [
       { type: 'list', items: [
@@ -5044,7 +5044,7 @@ LEARN.crvi['crvi-23'] = [
     ]
   },
   {
-    id: 'crvi-23-t08', title: 'Final report and dissolution',
+    id: 'crvi-23-t08', title: 'Final Report (Regulation 38)',
     key: 'When the affairs are completely wound up and assets completely liquidated, the liquidator prepares a final report — the audited account of liquidation showing receipts and payments, a statement of complete liquidation, and the sale of assets — submits it to the registrar and the IBBI, and applies to the NCLT for dissolution with the report; the NCLT passes an order dissolving the corporate person from the date of the order, and a copy goes to the registrar within 14 days (s.59(8)–(9)).',
     body: [
       { type: 'list', items: [
@@ -5071,7 +5071,7 @@ LEARN.crvi['crvi-23'].cases = {};
 /* ───────────── Chapter 24 · Debt Recovery & SARFAESI ───────────── */
 LEARN.crvi['crvi-24'] = [
   {
-    id: 'crvi-24-t01', title: 'Why special recovery laws exist',
+    id: 'crvi-24-t01', title: 'Evolution of regulatory frameworks for handling of stressed assets',
     key: 'Ordinary civil suits were too slow for banks to recover loans, so Parliament created two special routes: the Recovery of Debts and Bankruptcy Act, 1993 (originally the RDDBFI Act), which set up Debts Recovery Tribunals for bank and financial institution debts, and the SARFAESI Act, 2002, which lets secured creditors enforce security without going to court, and provides for asset reconstruction companies and a central registry of security interests.',
     body: [
       { type: 'list', items: [
@@ -5082,7 +5082,7 @@ LEARN.crvi['crvi-24'] = [
     ]
   },
   {
-    id: 'crvi-24-t02', title: 'Scope of the SARFAESI Act',
+    id: 'crvi-24-t02', title: 'Regulation of securitisation and reconstruction of financial assets of banks and financial institutions',
     key: 'SARFAESI applies to banks, financial institutions (including notified NBFCs), and asset reconstruction companies enforcing security interests in secured assets; it does not apply to loans below ₹1 lakh, to cases where the amount due is less than 20% of principal and interest, to agricultural land, to pledges of movables, liens on goods or money, or to security interests created under the Sale of Goods Act or similar (s.31).',
     body: [
       { type: 'list', items: [
@@ -5093,7 +5093,7 @@ LEARN.crvi['crvi-24'] = [
     ]
   },
   {
-    id: 'crvi-24-t03', title: 'Demand notice under s.13(2)',
+    id: 'crvi-24-t03', title: 'Enforcement of security interest',
     key: 'When a borrower defaults and the account becomes an NPA, the secured creditor serves a written notice requiring the borrower to discharge its liabilities within 60 days, stating the amount payable and the secured assets it intends to enforce against; if the borrower makes a representation or objection, the creditor must consider it and communicate reasons for not accepting it within 15 days (s.13(3A)).',
     body: [
       { type: 'draft', title: 'Demand notice under section 13(2) of the SARFAESI Act', lines: [
@@ -5129,7 +5129,7 @@ LEARN.crvi['crvi-24'] = [
     ]
   },
   {
-    id: 'crvi-24-t05', title: 'Possession with help of the magistrate (s.14)',
+    id: 'crvi-24-t05', title: 'Chief Metropolitan Magistrate or District Magistrate to assist secured creditor in taking possession of secured asset',
     key: 'If the creditor needs help to take physical possession, it applies on affidavit to the Chief Metropolitan Magistrate or District Magistrate, who must take possession and forward the assets and documents to the creditor, ordinarily within 30 days and in any case within 60 days, with power to use force as necessary; the magistrate only verifies the affidavit and does not decide disputes.',
     body: [
       { type: 'list', items: [
@@ -5151,7 +5151,7 @@ LEARN.crvi['crvi-24'] = [
     ]
   },
   {
-    id: 'crvi-24-t07', title: 'Remedies against SARFAESI action',
+    id: 'crvi-24-t07', title: 'Application against measures to recover secured debts',
     key: 'Any person aggrieved by measures under s.13(4), including the borrower or a third party, may apply to the DRT within 45 days (s.17), and the DRT should decide within 60 days (extendable to four months); a further appeal lies to the DRAT within 30 days on depositing 50% of the debt claimed (reducible to 25%) (s.18), and civil courts are barred (s.34).',
     body: [
       { type: 'list', items: [
@@ -5163,7 +5163,7 @@ LEARN.crvi['crvi-24'] = [
     ]
   },
   {
-    id: 'crvi-24-t08', title: 'Asset reconstruction companies',
+    id: 'crvi-24-t08', title: 'Asset Reconstruction Company',
     key: 'An asset reconstruction company (ARC) is a company registered with the RBI under s.3 of SARFAESI that acquires non-performing loans from banks and financial institutions (often for cash plus security receipts issued through trusts to qualified buyers) and recovers them through measures listed in s.9 — change or takeover of management, sale or lease of the business, rescheduling, enforcement of security, settlement, conversion of debt into equity and acting as a manager or receiver.',
     body: [
       { type: 'list', items: [
@@ -5175,7 +5175,7 @@ LEARN.crvi['crvi-24'] = [
     ]
   },
   {
-    id: 'crvi-24-t09', title: 'Central registry (CERSAI)',
+    id: 'crvi-24-t09', title: 'Central registry',
     key: 'The Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI), set up under s.20 of SARFAESI, records securitisation and reconstruction transactions and every security interest created over property, so that lenders can check existing charges; creditors must register security interests within 30 days of creation, and since 2016 a creditor cannot enforce security under SARFAESI unless the security interest is registered (s.26D).',
     body: [
       { type: 'list', items: [
@@ -5186,7 +5186,7 @@ LEARN.crvi['crvi-24'] = [
     ]
   },
   {
-    id: 'crvi-24-t10', title: 'Debts Recovery Tribunals',
+    id: 'crvi-24-t10', title: 'Recovery of debts due to banks and financial institutions act, 1993',
     key: 'Under the Recovery of Debts and Bankruptcy Act, 1993, banks and financial institutions recover debts of ₹20 lakh or more (threshold raised from ₹10 lakh in 2018) through Debts Recovery Tribunals, which have exclusive jurisdiction over such claims, with appeals to the Debts Recovery Appellate Tribunals; DRTs are also the adjudicating authority for individual insolvency under the IBC.',
     body: [
       { type: 'list', items: [
@@ -5198,7 +5198,7 @@ LEARN.crvi['crvi-24'] = [
     ]
   },
   {
-    id: 'crvi-24-t11', title: 'Recovery certificate and modes of recovery',
+    id: 'crvi-24-t11', title: 'Recovery of debt determined by tribunal',
     key: 'When the DRT decides an application, the presiding officer issues a recovery certificate for the amount due, which a recovery officer executes (s.19(22), s.25) by attachment and sale of movable or immovable property, arrest and detention of the defendant in civil prison, appointment of a receiver for the defendant’s property, or other modes under the Second and Third Schedules of the Income-tax Act as applied.',
     body: [
       { type: 'list', items: [
@@ -5237,7 +5237,7 @@ LEARN.crvi['crvi-24'].cases = {
 /* ───────────── Chapter 25 · Winding-up by Tribunal under the Companies Act, 2013 ───────────── */
 LEARN.crvi['crvi-25'] = [
   {
-    id: 'crvi-25-t01', title: 'Winding up after the IBC',
+    id: 'crvi-25-t01', title: 'Important changes brought about by the insolvency and bankruptcy code, 2016',
     key: 'Since the IBC took over insolvency, the Companies Act, 2013 keeps winding up by the Tribunal only for non-insolvency grounds: the IBC’s Eleventh Schedule removed “inability to pay debts” from s.271 and replaced members’ voluntary winding up with voluntary liquidation under s.59 of the IBC, so a creditor seeking to wind up a company for unpaid debts must now use the IBC.',
     body: [
       { type: 'list', items: [
@@ -5248,7 +5248,7 @@ LEARN.crvi['crvi-25'] = [
     ]
   },
   {
-    id: 'crvi-25-t02', title: 'Grounds for winding up (s.271)',
+    id: 'crvi-25-t02', title: 'Winding up by tribunal under the companies act, 2013',
     key: 'The Tribunal may wind up a company if the company has resolved by special resolution to be wound up by the Tribunal; if it has acted against the sovereignty and integrity of India, the security of the State, friendly relations with foreign states, public order, decency or morality; if, on an application by the registrar or an authorised person, its affairs have been conducted fraudulently, it was formed for fraudulent or unlawful purposes, or those running it are guilty of fraud, misfeasance or misconduct; if it has not filed financial statements or annual returns for five consecutive financial years; or if the Tribunal thinks it just and equitable.',
     body: [
       { type: 'list', items: [
@@ -5260,7 +5260,7 @@ LEARN.crvi['crvi-25'] = [
     ]
   },
   {
-    id: 'crvi-25-t03', title: 'Who may petition (s.272)',
+    id: 'crvi-25-t03', title: 'Who may file petition for winding up',
     key: 'A winding-up petition may be presented by the company; by a contributory or contributories; by all or any of these jointly; by the registrar; by any person authorised by the Central Government in that behalf; or by the Central or a State Government (for the s.271(b) ground) — in Form WIN-1 or WIN-2, with a statement of affairs where the company petitions.',
     body: [
       { type: 'list', items: [
@@ -5271,7 +5271,7 @@ LEARN.crvi['crvi-25'] = [
     ]
   },
   {
-    id: 'crvi-25-t04', title: 'Powers of the Tribunal and statement of affairs',
+    id: 'crvi-25-t04', title: 'Powers of tribunal',
     key: 'On hearing the petition the Tribunal may dismiss it, make an interim order, appoint a provisional liquidator, order winding up with or without costs, or make any other order (s.273), to be made within 90 days of the petition; when it orders the company to file objections and a statement of affairs, the company must do so within 30 days (s.274), failing which its directors and officers face penalties and the company loses the right to object.',
     body: [
       { type: 'list', items: [
@@ -5282,7 +5282,7 @@ LEARN.crvi['crvi-25'] = [
     ]
   },
   {
-    id: 'crvi-25-t05', title: 'Company liquidator: appointment and removal',
+    id: 'crvi-25-t05', title: 'Company liquidators and their appointments',
     key: 'The Tribunal appoints an official liquidator or a liquidator from a panel maintained by the Central Government (insolvency professionals, chartered accountants, company secretaries, cost accountants and advocates with ten years’ experience, and firms and bodies corporate of such professionals) as provisional liquidator or company liquidator (s.275); it may remove him for misconduct, fraud, negligence, inability to act or conflict of interest after a hearing, and may order recovery of losses he caused (s.276).',
     body: [
       { type: 'list', items: [
@@ -5293,7 +5293,7 @@ LEARN.crvi['crvi-25'] = [
     ]
   },
   {
-    id: 'crvi-25-t06', title: 'Liquidator’s report and advisory committee',
+    id: 'crvi-25-t06', title: 'Submission of report by company liquidator',
     key: 'Within 60 days of the order the company liquidator submits a report to the Tribunal on the nature and value of assets (valued by registered valuers), capital, liabilities, debts due, guarantees, list of contributories, contracts, the company’s viability, and whether any fraud has been committed (s.281); and within 30 days of the order the Tribunal may direct the constitution of an advisory committee of up to twelve creditors and contributories to advise the liquidator and report to the Tribunal (s.287).',
     body: [
       { type: 'list', items: [
@@ -5304,7 +5304,7 @@ LEARN.crvi['crvi-25'] = [
     ]
   },
   {
-    id: 'crvi-25-t07', title: 'Powers and duties of the company liquidator (s.290)',
+    id: 'crvi-25-t07', title: 'Powers and duties of company liquidator',
     key: 'Subject to the Tribunal’s directions, the company liquidator may carry on the business so far as necessary for beneficial winding up, do all acts and execute documents, sell property and actionable claims by auction or private sale, sell the undertaking as a going concern, raise money on security of assets, institute and defend proceedings, invite and settle claims, inspect records, obtain professional help and apply to the Tribunal for directions.',
     body: [
       { type: 'list', items: [
@@ -5326,7 +5326,7 @@ LEARN.crvi['crvi-25'] = [
     ]
   },
   {
-    id: 'crvi-25-t09', title: 'Fraudulent preference and avoidance (ss.328–331)',
+    id: 'crvi-25-t09', title: 'Fraudulent preference',
     key: 'A transfer, payment or other act by a company within six months before the presentation of the winding-up petition which would be a fraudulent preference of a creditor or surety under insolvency law is void (s.328); a transfer not in good faith or not for valuable consideration within one year before the petition is void against the liquidator (s.329); and a floating charge created within twelve months is invalid except for cash paid at or after its creation, with interest (s.332).',
     body: [
       { type: 'list', items: [
@@ -5337,7 +5337,7 @@ LEARN.crvi['crvi-25'] = [
     ]
   },
   {
-    id: 'crvi-25-t10', title: 'Summary procedure for liquidation (s.361)',
+    id: 'crvi-25-t10', title: 'Summary Procedure for liquidation',
     key: 'Companies with assets of book value not exceeding ₹1 crore, and other classes prescribed, may be wound up under the summary procedure, in which the Central Government appoints an official liquidator, who takes charge, settles claims and sells assets quickly, and the Central Government orders dissolution on his report — without a Tribunal order; the Winding-up Rules, 2020 (Part V) set out the procedure.',
     body: [
       { type: 'list', items: [
@@ -5348,7 +5348,7 @@ LEARN.crvi['crvi-25'] = [
     ]
   },
   {
-    id: 'crvi-25-t11', title: 'Dissolution and relation to the IBC',
+    id: 'crvi-25-t11', title: 'Dissolution of company by tribunal',
     key: 'When the affairs are completely wound up, the liquidator applies to the Tribunal for dissolution and the Tribunal orders the company dissolved from the date of the order, sending a copy to the registrar within 30 days (s.302); because the IBC is now the insolvency law, a creditor who wants a debtor company wound up for non-payment files under ss.7 or 9 of the IBC, and pending Companies Act winding-up petitions do not prevent IBC proceedings unless the winding up has reached an advanced stage.',
     body: [
       { type: 'list', items: [
@@ -5376,7 +5376,7 @@ LEARN.crvi['crvi-25'].cases = {
 /* ───────────── Chapter 26 · Strike Off and Restoration of Name of the Company and LLP ───────────── */
 LEARN.crvi['crvi-26'] = [
   {
-    id: 'crvi-26-t01', title: 'Striking off: an administrative exit',
+    id: 'crvi-26-t01', title: 'Ways of striking off of companies',
     key: 'Striking off removes a defunct company’s name from the register of companies through an administrative process before the registrar, without a liquidator or Tribunal order, under ss.248–252 of the Companies Act, 2013 and the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016; it may be started by the registrar on its own (s.248(1)) or by the company itself (s.248(2)).',
     body: [
       { type: 'list', items: [
@@ -5387,7 +5387,7 @@ LEARN.crvi['crvi-26'] = [
     ]
   },
   {
-    id: 'crvi-26-t02', title: 'Strike off by the registrar (s.248(1))',
+    id: 'crvi-26-t02', title: 'Strike Off by ROC Suo Motu',
     key: 'The registrar may strike off a company that has failed to commence business within one year of incorporation, or has not carried on any business or operation for the two immediately preceding financial years and has not applied for dormant status under s.455, or whose subscribers have not paid their subscription and the company has not filed the declaration of commencement within 180 days of incorporation (s.10A); he first sends notice in Form STK-1 to the company and directors, giving 30 days to object, and publishes a public notice in Form STK-5.',
     body: [
       { type: 'list', items: [
@@ -5398,7 +5398,7 @@ LEARN.crvi['crvi-26'] = [
     ]
   },
   {
-    id: 'crvi-26-t03', title: 'Strike off on the company’s application (s.248(2))',
+    id: 'crvi-26-t03', title: 'Strike Off by Way of Filing an Application by the Company',
     key: 'A company may apply in Form STK-2 with a fee of ₹10,000 after extinguishing all its liabilities, on the authority of a special resolution or the consent of members holding 75% of paid-up share capital, attaching an indemnity bond by every director (STK-3), a statement of accounts showing assets and liabilities made up to a date not more than 30 days before the application and certified by a chartered accountant, an affidavit by every director (STK-4), and a copy of the special resolution or consent.',
     body: [
       { type: 'list', items: [
@@ -5431,7 +5431,7 @@ LEARN.crvi['crvi-26'] = [
     ]
   },
   {
-    id: 'crvi-26-t05', title: 'Effect of strike off (ss.250–251)',
+    id: 'crvi-26-t05', title: 'Liabilities of directors, managers, officers and members to be continued',
     key: 'From the date of the STK-7 notice the company is dissolved and its certificate of incorporation is cancelled, except for realising amounts due to it and paying or discharging its liabilities; the liability of every director, officer and member continues and may be enforced as if the company had not been dissolved (s.248(6)–(7)), and an application made fraudulently or to evade liabilities makes those responsible jointly and severally liable and punishable for fraud under s.447 (s.251).',
     body: [
       { type: 'list', items: [
@@ -5442,7 +5442,7 @@ LEARN.crvi['crvi-26'] = [
     ]
   },
   {
-    id: 'crvi-26-t06', title: 'Restoration of a struck-off company (s.252)',
+    id: 'crvi-26-t06', title: 'Restoration of the company',
     key: 'A company, member, creditor or workman aggrieved by the registrar’s order may appeal to the Tribunal within three years of the order, and the Tribunal restores the name if it finds the removal unjustified (s.252(1)); in addition, a company, member, creditor or workman may apply within 20 years of the STK-7 notice for restoration on the ground that the company was carrying on business or in operation at the time of strike off, or that it is otherwise just (s.252(3)).',
     body: [
       { type: 'list', items: [
@@ -5469,7 +5469,7 @@ LEARN.crvi['crvi-26'] = [
     ]
   },
   {
-    id: 'crvi-26-t07', title: 'Striking off an LLP',
+    id: 'crvi-26-t07', title: 'Striking off the name of the limited liability partnership (LLP) from the register of limited liability partnerships',
     key: 'Under s.75 of the LLP Act, 2008 and rule 37 of the LLP Rules, 2009, the registrar may strike off an LLP that is not carrying on business or operation for one year or more after sending notice to the LLP and partners and publishing a notice; and an LLP that has not carried on business for a year may itself apply in LLP Form 24 with the consent of all partners, an affidavit and indemnity, and a statement of accounts showing nil assets and liabilities.',
     body: [
       { type: 'list', items: [
@@ -5480,7 +5480,7 @@ LEARN.crvi['crvi-26'] = [
     ]
   },
   {
-    id: 'crvi-26-t08', title: 'Restoring an LLP',
+    id: 'crvi-26-t08', title: 'Restoration of the LLP',
     key: 'An LLP, partner, creditor or workman aggrieved by the striking off of an LLP may apply to the Tribunal within three years for restoration (rule 37(5) of the LLP Rules), and the Tribunal may restore the name if satisfied that the LLP was carrying on business or that restoration is otherwise just, on conditions it imposes; the LLP then files the order with the registrar and brings filings up to date.',
     body: [
       { type: 'list', items: [

@@ -5,7 +5,7 @@ LEARN.smcf = LEARN.smcf || {};
 /* ───────────── Chapter 1 · Introduction to Strategic Management ───────────── */
 LEARN.smcf['smcf-01'] = [
   {
-    id: 'smcf-01-t01', title: 'Meaning of strategic management',
+    id: 'smcf-01-t01', title: 'Meaning',
     key: 'Strategic management is the discipline of setting an organisation’s long-term goals and objectives, choosing courses of action and allocating resources to achieve them (Chandler), based on an assessment of the internal and external environment; Porter adds that strategy means a unique and valuable position, trade-offs about what not to do, and fit among activities.',
     body: [
       { type: 'p', text: 'Strategic management deals with the long-term development of an organisation, with a clear vision of its purpose, the scope of its activities and its objectives. It gives the organisation overall direction: it specifies objectives, develops policies and plans to achieve them, and allocates resources to implement those plans.' },
@@ -27,7 +27,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t02', title: 'The strategic management process: four phases',
+    id: 'smcf-01-t02', title: 'Strategic Management: Process',
     key: 'Strategic management is a continuous process in four sequential phases: environmental scanning (internal strengths and weaknesses, external opportunities and threats), strategy formulation (corporate, business and functional strategies), strategy implementation (structure, resources, decision processes, people) and strategy evaluation (review, measurement and corrective action).',
     body: [
       { type: 'p', text: 'The strategic management process is the process by which managers choose a set of strategies that will enable the organisation to improve its performance. It is not static: it involves continuous appraisal of the micro and macro environment, choosing between alternatives, and reassessing the chosen strategy. Companies may name or order the phases differently, but the substance is the same.' },
@@ -42,7 +42,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t03', title: 'Strategic leadership and the nine leadership roles',
+    id: 'smcf-01-t03', title: 'Strategic Leadership',
     key: 'Strategic leadership is a manager’s ability to articulate a strategic vision and to motivate, guide and influence others to achieve it while keeping the organisation financially stable; senior leaders play nine roles: navigator, strategist, entrepreneur, mobilizer, talent advocate, captivator, global thinker, change driver and enterprise guardian.',
     body: [
       { type: 'p', text: 'May describes strategic leadership as the ability to influence others to make, voluntarily, decisions that enhance the organisation’s long-term success while maintaining long-term financial stability. It means using strategy in managing people and bringing about organisational change. Strategic leaders create structure, allocate resources, communicate the vision and work amid uncertainty.' },
@@ -67,7 +67,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t04', title: 'Strategic management and the company secretary',
+    id: 'smcf-01-t04', title: 'Strategic Management: Functions and Importance for Professionals like Company Secretaries',
     key: 'Since the Companies Act, 2013 the company secretary acts as KMP, compliance officer, adviser to the board, corporate planner and strategic manager, and contributes to strategy through advice to the board, communication with stakeholders, disclosure and reporting, management of board and committee meetings, compliance and representation before tribunals and regulators.',
     body: [
       { type: 'p', text: 'A company secretary now works as Key Managerial Personnel, compliance officer, secretarial auditor, registered valuer, insolvency professional, GST practitioner, adviser to the board, corporate planner and strategic manager. To serve shareholders, employees, suppliers and government, the CS must be a strategist rather than a mere knowledge worker, anticipating political, economic, social, technological and legal change and its impact on the industry and the company.' },
@@ -84,7 +84,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t05', title: 'Strategic planning: cycle, benefits and limitations',
+    id: 'smcf-01-t05', title: 'Strategic Planning',
     key: 'Strategic planning is defining an organisation’s strategy and allocating resources to pursue it, possibly with control mechanisms (Allison and Kaye); the iterative cycle runs from mission and goals through internal and external analysis and SWOT to the final strategy, bringing focus, teamwork and control but risking cost, poor plans and weak implementation.',
     body: [
       { type: 'p', text: 'Allison and Kaye (2005): “Strategic planning is an organization’s process of defining its strategy, or direction, and making decisions on allocating its resources to pursue this strategy. It may also extend to control mechanisms for guiding the implementation of the strategy.” It became prominent in companies in the 1960s and remains important.' },
@@ -116,7 +116,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t06', title: 'Role of the board of directors in strategic decisions',
+    id: 'smcf-01-t06', title: 'Role of Board of Directors in making Strategic Decision',
     key: 'The board, holding a position of trust for shareholders, defines the company’s purpose, sets the strategy to deliver it, shapes culture and values, understands how value (including intangible value) is created, balances short-term pressures against long-term success, and provides entrepreneurial leadership within a framework of prudent controls and risk management.',
     body: [
       { type: 'p', text: 'The board exists so that a group of trustworthy people look after the interests of many shareholders who do not manage the company. Its position is one of trust. Its responsibilities come from law, custom and practice, and today include transparency, disclosure, accountability, sustainability, corporate citizenship and globalisation, alongside the demands of the market.' },
@@ -135,7 +135,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t07', title: 'Corporate social responsibility: meaning and evolution',
+    id: 'smcf-01-t07', title: 'Corporate Social Responsibility (CSR)',
     key: 'CSR is the way firms integrate social, environmental and economic concerns into their values, culture, decisions, strategy and operations transparently and accountably; Howard Bowen (1953) is regarded as the father of modern CSR, and the WBCSD (1999) defines it as business’s continuing commitment to behave ethically and contribute to economic development while improving quality of life for workers, families, communities and society.',
     body: [
       { type: 'p', text: 'The modern era of CSR began in the 1950s, when it was called social responsibility. Howard Bowen’s Social Responsibilities of the Businessman (1953) asked what responsibilities to society business people can reasonably be expected to assume, and defined them as the obligations of businessmen to pursue policies, make decisions or follow lines of action desirable in terms of the objectives and values of society.' },
@@ -153,7 +153,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t08', title: 'CSR under the Companies Act, 2013',
+    id: 'smcf-01-t08', title: 'Definition of CSR under Companies Act, 2013',
     key: 'Section 135 requires companies with net worth of ₹500 crore or more, turnover of ₹1,000 crore or more, or net profit of ₹5 crore or more to spend at least 2% of average net profits of the three preceding years on CSR; Rule 2(d) of the CSR Rules, 2014 defines CSR as activities under that obligation but excludes normal-course business, activities abroad (barring sports training), political contributions, benefits to employees, sponsorship for marketing and other statutory obligations.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '135', name: 'Corporate social responsibility', text: 'Every company with net worth of ₹500 crore or more, or turnover of ₹1,000 crore or more, or net profit of ₹5 crore or more during the immediately preceding financial year shall constitute a CSR Committee (not required where the amount to be spent does not exceed ₹50 lakh, in which case the board discharges its functions). The board shall ensure that the company spends, in every financial year, at least two per cent of its average net profits made during the three immediately preceding financial years, in pursuance of its CSR Policy. Unspent amounts relating to ongoing projects go to an Unspent CSR Account within 30 days of the year end; other unspent amounts go to a Schedule VII fund within six months. Non-compliance attracts a penalty under s.135(7).' },
@@ -170,7 +170,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t09', title: 'Benefits of CSR and factors influencing it',
+    id: 'smcf-01-t09', title: 'Benefits of CSR',
     key: 'CSR builds reputation and brand equity, employee loyalty, freedom from excessive regulation, cooperation and access to responsible capital; its rise has been driven by globalisation, international norms (UN, OECD, ILO), communication technology, consumer and investor pressure, corporate scandals, citizen expectations, the limits of regulation and recognition that CSR reduces business risk.',
     body: [
       { type: 'h', text: 'Benefits' },
@@ -201,7 +201,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t10', title: 'Role of the board in CSR',
+    id: 'smcf-01-t10', title: 'Role of Board of Directors in CSR related activities of a Company',
     key: 'CSR is board-driven: the board approves the CSR policy and annual action plan, discloses the policy in its report and on the website, ensures the activities are undertaken and the 2% is spent, satisfies itself on utilisation, explains any shortfall in the board’s report under s.134(3)(o) and transfers unspent amounts under s.135(5)–(6); failure to disclose was compounded in Chettinad Earth Movers.',
     body: [
       { type: 'list', items: [
@@ -230,7 +230,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t11', title: 'Corporate governance and its link with CSR',
+    id: 'smcf-01-t11', title: 'Corporate governance',
     key: 'Corporate governance is the system of processes, policies, laws and institutions by which companies are directed and controlled, reducing the principal–agent problem and protecting all shareholders; ICSI calls it best management practice, compliance in letter and spirit and ethics for sustainable development of all stakeholders, and CSR is embedded in it.',
     body: [
       { type: 'p', text: 'Corporate governance steers an organisation in the desired direction through effective strategic decisions, and makes individuals accountable through mechanisms that reduce the principal–agent problem. Good governance builds investor confidence (vital for listed entities competing for capital), ensures transparency and safeguards majority and minority shareholders’ rights.' },
@@ -252,7 +252,7 @@ LEARN.smcf['smcf-01'] = [
     ]
   },
   {
-    id: 'smcf-01-t12', title: 'The company secretary in corporate governance',
+    id: 'smcf-01-t12', title: 'Corporate governance and role of company secretary',
     key: 'The company secretary is the link between the company, its board, shareholders, stakeholders and regulators, ensures board procedures are followed, guides directors on duties and powers, acts as compliance officer and in-house counsel and is the company’s conscience keeper; to be effective in strategic management, the CS needs business knowledge, legal depth, communication, legal, management and IT skills, sensitivity, currency, consensus-building, flexibility and composure.',
     body: [
       { type: 'p', text: 'Corporate governance draws on accounting, finance, law and management, and the corporate world looks to company secretaries for impetus and direction towards world-class governance. CSs are a primary source of advice on the conduct of business, from conflicts of interest and accounting matters to strategy, compliance and sustainability.' },
@@ -287,7 +287,7 @@ LEARN.smcf['smcf-01'].cases = {
 /* ───────────── Chapter 2 · Analyzing the External and Internal Environment ───────────── */
 LEARN.smcf['smcf-02'] = [
   {
-    id: 'smcf-02-t01', title: 'Business environment: meaning and importance',
+    id: 'smcf-02-t01', title: 'Environmental Influences of business',
     key: 'Business environment is the sum of all individuals, institutions and forces outside a firm’s control on which it nevertheless depends because they affect its performance and sustainability (Keith Davis: “aggregate of all conditions, events and influences that surround and affect the business”); business decisions are shaped by internal (firm-related) and external factors.',
     body: [
       { type: 'p', text: 'A business does not exist in a vacuum. Its environment offers opportunities and poses threats; internal factors add strengths and weaknesses. Policy makers and top managers watch the external environment most closely, while middle and lower management are more concerned with the internal environment.' },
@@ -332,7 +332,7 @@ LEARN.smcf['smcf-02'] = [
     ]
   },
   {
-    id: 'smcf-02-t03', title: 'External micro environment',
+    id: 'smcf-02-t03', title: 'External Micro Environment',
     key: 'The micro environment consists of players whose decisions directly affect the firm: suppliers (inputs, cost and continuity), customers (households, producers, retailers, government, foreign buyers), marketing intermediaries (distributors, transport, media, banks, insurers), competitors (price and non-price competition) and publics (any group with an actual or potential interest in or impact on the firm, per Kotler).',
     body: [
       { type: 'list', items: [
@@ -347,7 +347,7 @@ LEARN.smcf['smcf-02'] = [
     ]
   },
   {
-    id: 'smcf-02-t04', title: 'External macro environment: economic and political-legal',
+    id: 'smcf-02-t04', title: 'External Macro Environment',
     key: 'The economic environment covers growth, income, savings, money supply, prices, fiscal and monetary policy, interest and exchange rates, taxes and the economic system (capitalist, socialist or mixed); the political-legal environment covers the legislature, executive and judiciary, political stability and the laws on products, environment, labour, competition, IP and trade.',
     body: [
       { type: 'h', text: 'Economic environment' },
@@ -387,7 +387,7 @@ LEARN.smcf['smcf-02'] = [
     ]
   },
   {
-    id: 'smcf-02-t06', title: 'Internal environment',
+    id: 'smcf-02-t06', title: 'Internal Environment',
     key: 'The internal environment (financial, physical, human and technological resources) is largely controllable and comprises the value system, mission and objectives, organisation structure and board, corporate culture (closed or open), quality of human resources, labour unions, and physical resources and technological (R&D) capabilities.',
     body: [
       { type: 'list', items: [
@@ -404,7 +404,7 @@ LEARN.smcf['smcf-02'] = [
     ]
   },
   {
-    id: 'smcf-02-t07', title: 'Porter’s five forces model',
+    id: 'smcf-02-t07', title: 'Porter’s five forces Model',
     key: 'Michael Porter’s five forces (1979) determine an industry’s competitive intensity and profitability: threat of new entrants, bargaining power of suppliers, bargaining power of buyers, threat of substitutes and rivalry among existing competitors; the stronger the forces, the lower the industry’s profit potential, and complements are often added as a sixth force.',
     body: [
       { type: 'p', text: 'Porter urged firms to look beyond direct rivals to the wider forces shaping competition. An industry with low entry barriers, powerful buyers and suppliers, many substitutes and many competitors is highly competitive and less attractive.' },
@@ -420,7 +420,7 @@ LEARN.smcf['smcf-02'] = [
     ]
   },
   {
-    id: 'smcf-02-t08', title: 'Applying the five forces model',
+    id: 'smcf-02-t08', title: 'Implementing the model',
     key: 'The model is applied in three steps: gather information on the factors behind each force, analyse and chart how strongly each force acts on the industry, and formulate strategy from the conclusions; it should be supplemented by SWOT, PEST and value chain analysis because each industry differs and the model is static.',
     body: [
       { type: 'h', text: 'Factors to gather' },
@@ -451,7 +451,7 @@ LEARN.smcf['smcf-02'].cases = {
 /* ───────────── Chapter 3 · Business Policy and Formulation of Functional Strategy ───────────── */
 LEARN.smcf['smcf-03'] = [
   {
-    id: 'smcf-03-t01', title: 'Business policy: meaning and features',
+    id: 'smcf-03-t01', title: 'Business policy – introduction',
     key: 'Business policies are guidelines that govern the actions of an organisation’s members and set the limits within which decisions are made, letting lower management handle routine issues without referring upwards; as a discipline, business policy studies the functions of top management, the crucial problems of the whole enterprise and the decisions that shape its future; a good policy is specific, clear, uniform, appropriate, simple, comprehensive, flexible and stable.',
     body: [
       { type: 'p', text: 'Business policy also covers acquiring the resources needed to achieve organisational goals. Top management (chief executive, president, general manager, executive director) is concerned not with day-to-day problems but with the future course of action. The problems of policy, like those of public policy, involve choosing purposes, moulding organisational identity and character, continuously defining what needs to be done, and mobilising resources against competition or adversity.' },
@@ -470,7 +470,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t02', title: 'Evolution and importance of business policy',
+    id: 'smcf-03-t02', title: 'Evolution of Business Policy',
     key: 'Business policy began as Harvard Business School’s integrative general-management course of 1911, gained impetus from the 1959 Gordon–Howell (Ford Foundation) and Pierson (Carnegie) reports, became mandatory for AACSB accreditation in 1969, and evolved in practice from budgeting and long-range planning to strategic planning and strategic management; in India it grew with the IIMs, using the Harvard case method.',
     body: [
       { type: 'list', items: [
@@ -489,7 +489,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t03', title: 'The strategic framework and the vision statement',
+    id: 'smcf-03-t03', title: 'Framework of strategic management',
     key: 'Vision leads to mission, mission to objectives, objectives to goals and goals to targets; a vision states what the organisation wishes to become in the long run, and a good vision is concise, clear, time-bound, future-oriented, stable, challenging, abstract and inspiring, serving as the foundation of the strategic plan.',
     body: [
       { type: 'p', text: 'Companies use vision, mission, objectives, goals and targets differently; Graham and Havlik’s review of 622 mission statements found no two alike in length, tone or pattern. The logical chain, however, is: vision → mission (which fosters the vision) → objectives (to achieve the mission) → goals (to achieve objectives) → targets (to achieve goals).' },
@@ -515,7 +515,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t04', title: 'The mission statement',
+    id: 'smcf-03-t04', title: 'Mission',
     key: 'A mission statement is an enduring statement of purpose that distinguishes a business from similar firms and identifies the scope of its operations in product and market terms; it should define customers, products, markets, technology, philosophy and self-concept, and answers “what do we do, for whom and why”, whereas the vision answers “where do we want to be”.',
     body: [
       { type: 'h', text: 'McGinnis: a mission statement should' },
@@ -568,7 +568,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t06', title: 'Levels of strategy and corporate-level strategy',
+    id: 'smcf-03-t06', title: 'Strategic levels of the organization',
     key: 'Strategy operates at three levels: corporate (what businesses to be in, growth direction, resource allocation across SBUs), business (how to compete and gain advantage in a particular market) and functional (action plans for finance, marketing, operations, HR and other functions); corporate strategy sets the direction, timing, extent and pace of the firm’s growth and is chosen from expansion, stability, retrenchment or combinations.',
     body: [
       { type: 'list', items: [
@@ -583,7 +583,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t07', title: 'Business-level and functional-level strategy',
+    id: 'smcf-03-t07', title: 'Business-Level Strategy',
     key: 'Business-level strategy is set for each strategic business unit (a discrete product–market segment with its own environment) and decides how to compete, typically through Porter’s cost leadership, differentiation or focus; functional strategy is the narrower, tactical plan for one function that allocates resources within it to support SBU and corporate objectives, and may be divided further into operating strategies.',
     body: [
       { type: 'p', text: 'Each SBU serves a distinct product or market segment, as Reliance Industries’ textiles, yarns and fibres, and petrochemicals face different customers, competition and channels. Each SBU sets its strategy within the limits and resources the corporate level gives it. In Andrews’ terms, corporate strategy decides what businesses to be in; business strategy decides how to compete in each.' },
@@ -604,7 +604,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t08', title: 'Finance strategy: performance metrics',
+    id: 'smcf-03-t08', title: 'Finance Strategy',
     key: 'A finance strategy sets goals benchmarked on the best in the industry for free cash flow, economic value added, asset and working capital management, capital structure, profitability ratios, growth indices, risk assessment and tax optimisation; the balanced scorecard links these financial measures to strategic goals.',
     body: [
       { type: 'list', items: [
@@ -621,7 +621,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t09', title: 'Strategic financial management: investment, financing and dividend decisions',
+    id: 'smcf-03-t09', title: 'Strategic financial management',
     key: 'Strategic financial management chooses strategies that maximise the firm’s net present value and allocates scarce capital among competing opportunities through three interlinked decisions: investment (capital budgeting and working capital), financing (the debt–equity mix that balances risk and return) and dividend (how much profit to distribute versus retain).',
     body: [
       { type: 'list', items: [
@@ -636,7 +636,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t10', title: 'Marketing strategy, the strategic gap and market positions',
+    id: 'smcf-03-t10', title: 'Marketing Strategy',
     key: 'Marketing strategy is the long-term plan by which a firm differentiates itself and offers better value than competitors, choosing target markets and a value proposition (Kotler and Keller) and answering which markets, on what basis and when to compete; it closes the strategic gap between where the firm is and where it should be, and differs for market leaders, challengers, followers and nichers.',
     body: [
       { type: 'list', items: [
@@ -656,7 +656,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t11', title: 'Market entry strategies: pioneers, close followers and late entrants',
+    id: 'smcf-03-t11', title: 'Entry strategies',
     key: 'Lieberman and Montgomery classify entrants as market pioneers (first-mover advantages from technological leadership, pre-emption of scarce assets and buyer switching costs, but higher costs), close followers (challengers who learn from the pioneer and differentiate) and late entrants (who imitate, improve and may enjoy cost advantages).',
     body: [
       { type: 'list', items: [
@@ -669,7 +669,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t12', title: 'Human resource strategy',
+    id: 'smcf-03-t12', title: 'Formulation of human resource strategies',
     key: 'Human resource planning identifies current and future HR needs and plans to meet them (Bulla and Scott), linking HR to the strategic plan; it forecasts labour demand, analyses supply and balances them through four steps (assess capacity, forecast needs, gap analysis, develop strategies) using restructuring, training, recruitment, outsourcing, collaboration and retention strategies.',
     body: [
       { type: 'p', text: 'Ageing workforces in the West and demand for skilled workers in developing economies make HR planning vital. Reilly defines workforce planning as estimating the demand for labour and evaluating the size, nature and sources of supply needed to meet it. HR planning covers employer branding, retention, absence management, flexibility, talent management, recruitment and selection.' },
@@ -693,7 +693,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t13', title: 'Production strategy',
+    id: 'smcf-03-t13', title: 'Formulation of Production Strategy',
     key: 'Production strategies may follow the business strategy (differentiation, cost leadership, market segmentation or focus), competitive priorities (price or cost, quality, delivery, product mix or flexibility, service, eco-friendly products) or competitive advantages (flexible response, low cost).',
     body: [
       { type: 'h', text: 'Linked to business strategy' },
@@ -719,7 +719,7 @@ LEARN.smcf['smcf-03'] = [
     ]
   },
   {
-    id: 'smcf-03-t14', title: 'Logistics strategy',
+    id: 'smcf-03-t14', title: 'Formulation Of logistics strategy',
     key: 'Logistics strategy is “the set of guiding principles, driving forces and ingrained attitudes that help to coordinate goals, plans and policies between partners across a given supply chain”; driven by customer service strategy, it is built at strategic, structural (channel design, network) and functional (warehousing, transport, materials) levels, implemented through people, processes and IT, and set out in eight elements.',
     body: [
       { type: 'p', text: 'Logistics is not just tactical transport and warehousing: long-term decisions build the capabilities that support products in the market. A logistics strategy defines the most cost-effective service levels, and firms may have different strategies for different products, countries or customers.' },
@@ -774,7 +774,7 @@ LEARN.smcf['smcf-03'].cases = {
 /* ───────────── Chapter 4 · Strategic Analysis and Planning ───────────── */
 LEARN.smcf['smcf-04'] = [
   {
-    id: 'smcf-04-t01', title: 'Strategic analysis and situation analysis',
+    id: 'smcf-04-t01', title: 'Strategic analysis and planning',
     key: 'Strategic analysis and planning formulate the organisation’s direction, objectives, policies and resource allocation on the basis of its resources and its internal and external environment; it starts with a situation analysis covering the problem, the people, the broad context and the factors that drive change, conducted periodically by a small cross-functional team before any strategy is set.',
     body: [
       { type: 'p', text: 'Strategic planning gives overall direction, specifies objectives, develops policies and plans to achieve them and allocates resources to implement the plans. It needs a careful analysis of vision, mission, objectives, goals and resources, and an in-depth analysis of the external environment.' },
@@ -796,7 +796,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t02', title: 'SWOT analysis',
+    id: 'smcf-04-t02', title: 'SWOT/TOWS analysis',
     key: 'SWOT matches internal Strengths and Weaknesses with external Opportunities and Threats to build on assets, fix weaknesses, exploit opportunities and counter threats; traced to Kurt Lewin’s force field analysis, it applies to any organisation and is used at the start of planning as an audit tool.',
     body: [
       { type: 'list', items: [
@@ -813,7 +813,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t03', title: 'TOWS matrix and its four strategies',
+    id: 'smcf-04-t03', title: 'Four TOWS strategies: product of Trade-off between Internal and External factors',
     key: 'Weihrich’s TOWS matrix (1982) starts with external threats and opportunities and then matches them with internal strengths and weaknesses to generate four strategy types: SO (maxi-maxi, aggressive), ST (maxi-mini, conservative), WO (mini-maxi, competitive) and WT (mini-mini, defensive); SWOT is an audit tool used first, TOWS a strategy-generation tool used later.',
     body: [
       { type: 'p', text: 'TOWS is not simply SWOT reversed. It lists threats first (often the most urgent), then opportunities, typically economic, social, political, demographic, product, technology, market and competitive; then internal strengths and weaknesses in management, operations, finance and marketing. Michael Watkins (HBR) argues that starting with the external environment produces more productive discussion than abstract debate about what the company is good or bad at.' },
@@ -830,7 +830,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t04', title: 'PERT and CPM: network techniques of project management',
+    id: 'smcf-04-t04', title: 'PERT (Programme Evaluation Review Technique) and CPM (Critical Path Method): Techniques of Project Management',
     key: 'PERT (US Navy, Polaris programme, late 1950s) and CPM (Walker of DuPont and Kelley of Remington Rand, 1957) are network-based scheduling methods that show the sequence of activities, the earliest and latest start and finish of each, and the critical path: the longest path through the network, whose activities have no slack and fix the shortest project duration.',
     body: [
       { type: 'p', text: 'Project management plans, schedules, executes, monitors and controls a project to reach its goal. PERT and CPM are used for new plants, R&D, space programmes, films, shipbuilding, weapons systems, facility relocation, reactor maintenance, MIS installation and advertising campaigns.' },
@@ -879,7 +879,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t06', title: 'Portfolio analysis and Drucker’s product categories',
+    id: 'smcf-04-t06', title: 'Portfolio analysis',
     key: 'Most firms sell a portfolio of products whose strengths and weaknesses determine their ability to compete, so product portfolio analysis classifies them by current and expected profitability; Peter Drucker (1973) used seven categories: today’s, tomorrow’s and yesterday’s breadwinners (strengths), developments, sleepers, investments in managerial ego and failures (the last two weaknesses).',
     body: [
       { type: 'list', items: [
@@ -895,7 +895,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t07', title: 'BCG growth-share matrix: the four quadrants',
+    id: 'smcf-04-t07', title: 'BCG matrix',
     key: 'The Boston Consulting Group matrix (Bruce Henderson, 1970) plots each business or product on market growth rate (market attractiveness, cut-off about 10% a year) and relative market share (competitiveness, cut-off 1.0) to give cash cows (high share, low growth), stars (high share, high growth), question marks (low share, high growth) and dogs (low share, low growth).',
     body: [
       { type: 'p', text: 'Henderson: “A company should have a portfolio of products with different growth rates and different market shares. The portfolio composition is a function of the balance between cash flows.” High relative share means scale and experience-curve cost advantages; high growth signals where leadership can most easily be built but also where investment is needed.' },
@@ -914,7 +914,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t08', title: 'Using the BCG matrix: steps and strategies',
+    id: 'smcf-04-t08', title: 'Steps in BCG Matrix',
     key: 'BCG analysis takes five steps (choose the unit, define the market, calculate relative market share, find the market growth rate, plot circles sized by revenue) and leads to four strategies: build (invest to raise share), hold (maintain), harvest (cut investment and take cash, typical of cash cows) and divest (release capital, typical of dogs).',
     body: [
       { type: 'list', items: [
@@ -935,7 +935,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t09', title: 'The original BCG matrix, its criticism and BCG Matrix 2.0',
+    id: 'smcf-04-t09', title: 'The original BCG matrix',
     key: 'At its peak about half the Fortune 500 used the BCG matrix to move cash from cows to stars and question marks, but it is criticised for equating share with cash and profit, ignoring interdependence among units, niche markets, declining markets and competitors, and oversimplifying; BCG’s 2014 review kept the logic but called for strategic experimentation and a new measure of competitiveness instead of market share.',
     body: [
       { type: 'p', text: 'In the late 1970s and early 1980s the matrix gave conglomerates a logic to redeploy cash instead of letting each unit reinvest its own, and a simple way to balance exploiting mature businesses with exploring new ones.' },
@@ -953,7 +953,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t10', title: 'Ansoff growth matrix',
+    id: 'smcf-04-t10', title: 'Ansoff growth matrix – four ways to grow a business',
     key: 'Igor Ansoff’s product–market matrix (Harvard Business Review, 1957) gives four growth options: market penetration (existing products, existing markets — least risky), product development (new products, existing markets), market development (existing products, new markets) and diversification (new products, new markets — the riskiest, sometimes called the “suicide cell”).',
     body: [
       { type: 'list', items: [
@@ -967,7 +967,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t11', title: 'Arthur D. Little (ADL) life-cycle matrix',
+    id: 'smcf-04-t11', title: 'ADL matrix',
     key: 'The ADL matrix plots each business on industry maturity (embryonic, growth, mature, ageing) against competitive position (dominant, strong, favourable, tenable, weak), combining an environmental assessment with a business-strength assessment rooted in the life-cycle idea.',
     body: [
       { type: 'h', text: 'Industry maturity' },
@@ -989,7 +989,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t12', title: 'GE–McKinsey nine-box matrix',
+    id: 'smcf-04-t12', title: 'GE McKinsey Matrix',
     key: 'Developed by McKinsey for General Electric in the 1970s, the nine-box matrix plots business units on multi-factor industry attractiveness and competitive strength, each scored by weighting (summing to 1.0) and rating factors, and sorts them into invest/grow, selectivity/earnings and harvest/divest zones; it is richer than BCG but costly, judgement-heavy and blind to synergies.',
     body: [
       { type: 'list', items: [
@@ -1010,7 +1010,7 @@ LEARN.smcf['smcf-04'] = [
     ]
   },
   {
-    id: 'smcf-04-t13', title: 'Glueck and Jauch: grand strategic alternatives',
+    id: 'smcf-04-t13', title: 'Glueck & Jauch generic strategic alternative',
     key: 'Glueck and Jauch (1984), developed by Hitt et al. and Pearce et al., identify four grand strategies: stability (“do nothing new”, incremental improvement in the same business), internal growth (expanding through one’s own market penetration, market and product development), external acquisitive growth (mergers, consolidations, acquisitions, joint ventures) and retrenchment (cutting scope, costs or units), which may be combined.',
     body: [
       { type: 'list', items: [
@@ -1055,7 +1055,7 @@ LEARN.smcf['smcf-04'].cases = {
 /* ───────────── Chapter 5 · Competitive Positioning ───────────── */
 LEARN.smcf['smcf-05'] = [
   {
-    id: 'smcf-05-t01', title: 'Business-level strategy and Porter’s framework',
+    id: 'smcf-05-t01', title: 'Business-level strategy',
     key: 'Business-level strategy is a coordinated, integrated plan by which each strategic business unit creates value for customers and gains competitive advantage by exploiting core competencies in a specific product–market; Porter’s framework crosses the source of advantage (lower cost or uniqueness) with competitive scope (broad or narrow) to give cost leadership, differentiation, cost focus and differentiation focus.',
     body: [
       { type: 'p', text: 'Business-level strategies rest on the firm’s belief about where and how it has an advantage over rivals. They operate within the corporate strategy, which sets long-term objectives, broad policies and the resources each SBU receives. In Andrews’ terms, corporate strategy decides what businesses to be in; business strategy decides how to compete in each (Beard and Dess).' },
@@ -1069,7 +1069,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t02', title: 'Cost leadership strategy',
+    id: 'smcf-05-t02', title: 'Cost Leadership Strategy',
     key: 'Cost leadership wins price-sensitive customers with the lowest price or lowest price-to-value in the market, made possible by operating at lower cost than rivals through high asset utilisation (scale and experience effects), low operating costs (standardised, no-frills products) and control of the value chain; it withstands price wars and builds share but depends on volume, risks imitation and can erode perceived quality.',
     body: [
       { type: 'h', text: 'Ways to achieve it' },
@@ -1098,7 +1098,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t03', title: 'Differentiation strategy',
+    id: 'smcf-05-t03', title: 'Differentiation Strategy',
     key: 'Differentiation offers something customers value as unique and charges a premium that exceeds the extra cost; it suits markets that are not price-sensitive, saturated or competitive, with under-served needs and hard-to-copy capabilities; it reduces price competition and builds loyalty and margins but raises costs and risks imitation, inconsistency and cannibalisation.',
     body: [
       { type: 'p', text: 'Success shows in a premium price, higher revenue per unit or customer loyalty. Brand management can create perceived uniqueness even when the product is similar to rivals’. Examples: Apple, Mercedes-Benz C-Class, Café Coffee Day, Nike. Requirements: high-quality R&D and innovation, premium delivery, rigorous branding, agile new-product development.' },
@@ -1120,7 +1120,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t04', title: 'Focus strategy',
+    id: 'smcf-05-t04', title: 'Focus Strategy',
     key: 'A focus (niche) strategy serves a narrow segment whose needs the firm understands better than broad competitors, either as the lowest-cost producer in that niche (cost focus) or with a customised offering (differentiation focus); it builds loyalty and barriers to entry but depends on the niche staying large, profitable and distinct.',
     body: [
       { type: 'h', text: 'Ways to achieve focus' },
@@ -1162,7 +1162,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t06', title: 'Strategy implementation',
+    id: 'smcf-05-t06', title: 'Strategic implementation',
     key: 'Strategy implementation turns strategy into action by integrating people, structures, processes and resources — “the promise turned into performance”; it needs a fit between strategy and functional policies and between strategy and structure, processes and systems; Glueck, Hill and Jones, and Miller and Dess define it as the assignment of leaders, the organisational arrangements and the stream of actions that become the firm’s realised strategy.',
     body: [
       { type: 'list', items: [
@@ -1182,7 +1182,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t07', title: 'Supporting factors and issues in strategy implementation',
+    id: 'smcf-05-t07', title: 'Strategy Implementation – Supporting Factors',
     key: 'Implementation is supported by action planning, a suitable organisation structure, human-resource planning, an annual business plan that funds the strategy, and monitoring and control; key issues include project and procedural implementation, structure, resource allocation, functional policies, communication, leadership, managing change and a pre-implementation review.',
     body: [
       { type: 'h', text: 'Supporting factors' },
@@ -1209,7 +1209,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t08', title: 'Managing strategic change',
+    id: 'smcf-05-t08', title: 'Managing strategic changes',
     key: 'The central problem in managing change is overcoming people’s resistance, done through education and communication, participation, obtaining public commitment, transformational leadership, training and counselling, and — as a last resort in crisis — coercion or edict.',
     body: [
       { type: 'list', items: [
@@ -1224,7 +1224,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t09', title: 'Strategic leadership: types and skills',
+    id: 'smcf-05-t09', title: 'Strategic leadership',
     key: 'Strategic leadership is “the ability to influence others to voluntarily make day-to-day decisions that enhance the long-term viability of the organization while maintaining its short-term financial stability” (Rowe, 2001); its types are transactional (rewards and penalties for set expectations), transformational (vision that changes people and the organisation) and charismatic (personal charm and passion to change the status quo).',
     body: [
       { type: 'list', items: [
@@ -1251,7 +1251,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t10', title: 'E-business strategy and its framework',
+    id: 'smcf-05-t10', title: 'E-business and strategy',
     key: 'An e-business strategy is a long-term plan for using digital technology to manage all of a firm’s relationships, internally through the intranet and externally with customers, suppliers and partners; its framework asks three linked questions: where to compete (macro-environment, industry structure and the co-opetition value net, market segments), what value to create (benefit and cost drivers, cost leadership or differentiation, new niches), and how to organise (horizontal and vertical boundaries and internal organisation).',
     body: [
       { type: 'p', text: 'Any business that transacts online needs an e-business strategy, not only online businesses; it sets short- and long-term goals, for example a business blog that informs customers about products, amplified through social media to engage followers and relevant organisations.' },
@@ -1266,7 +1266,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t11', title: 'Artificial intelligence and AI business strategy',
+    id: 'smcf-05-t11', title: 'Artificial Intelligence',
     key: 'Artificial intelligence is a machine’s ability to simulate human intelligence — learning, reasoning, perception, creativity — through techniques such as machine learning and neural networks; an AI strategy must start from the business strategy and work through nine areas: business strategy, strategic AI use cases, quick wins, data, ethics and law, technology, skills, implementation and change management.',
     body: [
       { type: 'p', text: 'A common example is the customer-service chatbot; since 2022, generative AI models that write, summarise, code and create images have made AI part of everyday work. The benchmark for what counts as AI keeps rising as technology evolves. AI raises issues of workforce change, data management, privacy, collaboration, ethics, dependency, job loss and security.' },
@@ -1286,7 +1286,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t12', title: 'Fintech: meaning, areas, users and regulation',
+    id: 'smcf-05-t12', title: 'Fintech',
     key: 'Fintech is technology that improves and automates the delivery and use of financial services, having moved from banks’ back-office systems to consumer services such as payments, digital lending, crowdfunding and robo-advice; its active areas include cryptocurrency, blockchain, smart contracts, open banking, insurtech, regtech, robo-advisers, services for the unbanked and cybersecurity, and regulators respond with existing laws, sandboxes and data-protection rules.',
     body: [
       { type: 'p', text: 'Fintech covers money transfers, mobile cheque deposits, applying for credit without a branch, raising start-up capital and managing investments, usually without human help. EY’s 2017 Fintech Adoption Index found a third of consumers using two or more fintech services.' },
@@ -1311,7 +1311,7 @@ LEARN.smcf['smcf-05'] = [
     ]
   },
   {
-    id: 'smcf-05-t13', title: 'Blockchain technology',
+    id: 'smcf-05-t13', title: 'Blockchain Technology',
     key: 'A blockchain is a ledger of transactions grouped into blocks, each linked to the previous one by a cryptographic hash and copied across many computers, so that altering one record breaks every later link; its three pillars are decentralisation, transparency (pseudonymous but visible transactions) and immutability.',
     body: [
       { type: 'p', text: 'No single person owns the chain. Because each block’s hash depends on its contents and the previous hash, changing one record changes its hash and breaks the chain, and the change would have to be made on every copy held across the network.' },
@@ -1331,7 +1331,7 @@ LEARN.smcf['smcf-05'].cases = {};
 /* ───────────── Chapter 6 · Managing the Multi-Business Firm and Analyzing Strategic Edge ───────────── */
 LEARN.smcf['smcf-06'] = [
   {
-    id: 'smcf-06-t01', title: 'Business process reengineering: meaning and origin',
+    id: 'smcf-06-t01', title: 'Business process re-engineering (BPR)',
     key: 'Business process reengineering is “the fundamental rethinking and radical redesign of business processes aimed at achieving radical improvements in essential contemporary measures of performance, such as cost, quality, service and speed” (Hammer and Champy, 1993); it seeks business reinvention, not marginal improvement, by asking why work is done at all and obliterating activities that add no value.',
     body: [
       { type: 'p', text: 'BPR (also called business process redesign, business transformation or process change management) rebuilds core processes on a large scale to raise output and quality or cut costs. It starts with basic questions: What do we do? Why do we do it? Why do we do it this way? Its primary aims are to remove redundant layers and to cut enterprise costs.' },
@@ -1345,7 +1345,7 @@ LEARN.smcf['smcf-06'] = [
     ]
   },
   {
-    id: 'smcf-06-t02', title: 'BPR: objectives, typology, success factors and steps',
+    id: 'smcf-06-t02', title: 'Objectives of Business Process Reengineering',
     key: 'BPR aims at higher quality and effectiveness, efficiency, long-run cost savings, more meaningful work, flexibility and growth; Earl classifies BPR projects as core, support, business-network and management processes; success depends on change management, management competence, structure, project management and IT infrastructure, and the steps are define objectives, identify customer needs, study the existing process, formulate the redesign and implement it.',
     body: [
       { type: 'h', text: 'Earl’s (1994) typology of BPR projects' },
@@ -1371,7 +1371,7 @@ LEARN.smcf['smcf-06'] = [
     ]
   },
   {
-    id: 'smcf-06-t03', title: 'Benchmarking: meaning, history and types',
+    id: 'smcf-06-t03', title: 'Benchmarking',
     key: 'Benchmarking is “finding and implementing the best business practices” (Camp): comparing one’s processes and products with the best performers inside or outside the industry and adopting their practices; it evolved from reverse engineering to competitive, process (Xerox), strategic and global benchmarking, and its types are strategic, performance and process benchmarking.',
     body: [
       { type: 'p', text: 'A figure means little without comparison: an 85% customer-satisfaction rate looks good until the industry average turns out to be 95%. Benchmarking became a mainstream management tool in the late 1980s and 1990s, when Xerox introduced process benchmarking and AT&T and others followed.' },
@@ -1391,7 +1391,7 @@ LEARN.smcf['smcf-06'] = [
     ]
   },
   {
-    id: 'smcf-06-t04', title: 'Benchmarking approaches, the benchmarking wheel and Xerox’s process',
+    id: 'smcf-06-t04', title: 'Benchmarking Wheel',
     key: 'Benchmarking may be internal (between units of the same firm), external or competitive (against rivals and beyond), functional (against the best functional departments elsewhere) or generic (excellent work processes regardless of industry); the benchmarking wheel runs plan, find, collect, analyse, improve, and Xerox’s Robert Camp set out a 12-step process in five phases.',
     body: [
       { type: 'list', items: [
@@ -1413,7 +1413,7 @@ LEARN.smcf['smcf-06'] = [
     ]
   },
   {
-    id: 'smcf-06-t05', title: 'Total quality management: meaning and definitions',
+    id: 'smcf-06-t05', title: 'TQM Defined',
     key: 'Total quality management is a management approach to long-term success through customer satisfaction, based on the participation of all members in improving processes, products, services and culture (ASQC); associated with Deming and developed in post-war Japan, it aims to “do the right things, right the first time, every time” across every process, job and person.',
     body: [
       { type: 'p', text: 'Quality is “a degree of excellence”: how far a product meets the performance, durability, maintainability and other attributes the customer expects. “Total” means every process, job, resource, output, person, time and place.' },
@@ -1434,7 +1434,7 @@ LEARN.smcf['smcf-06'] = [
     ]
   },
   {
-    id: 'smcf-06-t06', title: 'Principles and characteristics of TQM',
+    id: 'smcf-06-t06', title: 'Principles of TQM',
     key: 'TQM rests on eight principles: customer focus, total employee involvement, a process-centred approach, an integrated system, a strategic and systematic approach, continual improvement, fact-based decision-making and communication, together with management commitment (plan–do–check–act) and mutually beneficial supplier relationships.',
     body: [
       { type: 'list', items: [
@@ -1459,7 +1459,7 @@ LEARN.smcf['smcf-06'] = [
     ]
   },
   {
-    id: 'smcf-06-t07', title: 'Implementing TQM',
+    id: 'smcf-06-t07', title: 'Implementation Principles and Processes',
     key: 'TQM implementation begins by assessing the organisation’s current reality — its history, needs, triggering events and quality of working life — through tools such as a management audit; the organisation should be basically healthy, a manageable crisis can create urgency, and a leader must articulate a vision, champion the change and create structures that institutionalise it.',
     body: [
       { type: 'list', items: [
@@ -1472,7 +1472,7 @@ LEARN.smcf['smcf-06'] = [
     ]
   },
   {
-    id: 'smcf-06-t08', title: 'Six Sigma: meaning and DMAIC',
+    id: 'smcf-06-t08', title: 'Six sigma',
     key: 'Six Sigma is a disciplined, statistical, data-driven method developed by Motorola in the mid-1980s and popularised by GE under Jack Welch that reduces process variation to no more than 3.4 defects per million opportunities; existing processes are improved through DMAIC — define, measure, analyse, improve, control.',
     body: [
       { type: 'p', text: 'Six Sigma is at once a business strategy, a vision of defect-free operation, a benchmark that can be raised again once a process stabilises, a goal, a statistical measure (sigma level) and a documented problem-solving method. Even partial progress from one sigma level to the next lowers cost and raises satisfaction. Typical targets: shorter cycle time, less scrap, fewer defects and reworks, higher customer satisfaction. It is used in manufacturing, offices, business processes and customer service.' },
@@ -1521,7 +1521,7 @@ LEARN.smcf['smcf-06'] = [
     ]
   },
   {
-    id: 'smcf-06-t10', title: 'Strategic mindset cases: business models and marketing',
+    id: 'smcf-06-t10', title: 'Case studies from the Indian context to establish a strategic mindset',
     key: 'Zara’s vertically integrated, fast-response model (designs to stores in weeks, small batches, frequent replenishment) and McDonald’s “Plan to Win” framework built on people, products, place, price and promotion with locally adapted menus show how a business model and marketing tactics create competitive edge.',
     body: [
       { type: 'casestudy', text: 'Zara: moderately priced fashion through vertical integration, design teams, nearby production and a 2–4 week design-to-store cycle.', ref: 'cs-07' },
@@ -1536,7 +1536,7 @@ LEARN.smcf['smcf-06'] = [
     ]
   },
   {
-    id: 'smcf-06-t11', title: 'Strategic mindset cases: SWOT and five forces in practice',
+    id: 'smcf-06-t11', title: 'SWOT analysis of a renowned dairy business – Amul',
     key: 'Amul’s SWOT (technology, scale, quality, brand versus high operating cost, uneven portfolio success and legal disputes; opportunities in consumption, exports and new products; threats from competition and veganism) and McDonald’s five-forces analysis (high rivalry, buyer power and substitutes, moderate entry threat, low supplier power) show the tools applied; good SWOTs are short, specific, prioritised and multi-stakeholder.',
     body: [
       { type: 'casestudy', text: 'Amul (GCMMF): SWOT of India’s largest dairy cooperative brand, with the conclusion to go “glocal”.', ref: 'cs-09' },
@@ -1567,7 +1567,7 @@ LEARN.smcf['smcf-06'] = [
     ]
   },
   {
-    id: 'smcf-06-t13', title: 'Strategic mindset case: a purpose-driven Ayurvedic FMCG challenger',
+    id: 'smcf-06-t13', title: 'Ashwamedha Rudrapeeth Limited',
     key: 'The module’s Ashwamedha Rudrapeeth case shows a purpose-driven challenger growing tenfold in under ten years through a founder-led captive community, franchisees drawn from that community, penetration pricing 15–30% below rivals, fast product launches, multiple channels and word-of-mouth promotion through yoga camps.',
     body: [
       { type: 'casestudy', text: 'Ashwamedha Rudrapeeth Limited: a disguised case of an Ayurvedic consumer-goods company that disrupted Indian FMCG.', ref: 'cs-13' },
@@ -1601,7 +1601,7 @@ LEARN.smcf['smcf-06'].cases = {
 /* ───────────── Chapter 7 · Sources of Corporate Funding ───────────── */
 LEARN.smcf['smcf-07'] = [
   {
-    id: 'smcf-07-t01', title: 'Corporate funding: equity, debt and the debt market',
+    id: 'smcf-07-t01', title: 'Sources of corporate funding',
     key: 'Corporate funding covers the sources of finance and capital structure through which managers maximise shareholder value; equity carries no repayment or charge on assets while debt carries repayment, security and finance cost, and the right mix gives the optimum capital structure; India’s debt market has a government-securities segment (G-secs, T-bills, zero-coupon and floating-rate bonds) and a corporate segment (FI and PSU bonds, debentures).',
     body: [
       { type: 'p', text: 'The capital market channels savings to investment through equity and debt instruments. Well-functioning markets let firms fund investment flexibly and at low cost to existing shareholders. Corporates increasingly use debt to finance expansion, mergers and new businesses.' },
@@ -1610,7 +1610,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t02', title: 'Regulatory framework for share capital and debt securities',
+    id: 'smcf-07-t02', title: 'Governing Regulatory Framework for Share Capital and Debt Securities',
     key: 'Share capital and debt are governed by the Companies Act, 2013 (s.43 kinds of share capital, s.55 preference shares, s.71 debentures) with the Companies (Share Capital and Debentures) Rules, 2014, the SEBI NCS Regulations, 2021, the SEBI LODR Regulations, 2015, the SEBI ICDR Regulations, 2018 for convertibles, and RBI rules for banks and NBFCs.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '43', name: 'Kinds of share capital', text: 'Share capital of a company limited by shares is of two kinds: (a) equity share capital — (i) with voting rights, or (ii) with differential rights as to dividend, voting or otherwise as prescribed; and (b) preference share capital.' },
@@ -1625,7 +1625,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t03', title: 'Equity shares and shares with differential rights',
+    id: 'smcf-07-t03', title: 'Equity shares',
     key: 'Equity share capital is all share capital that is not preference capital; equity shareholders are the owners, vote at all general meetings, share profits as dividend and bonus at the board’s discretion, and are paid last in winding up; under Rule 4 a company may issue equity with differential rights only if its articles permit, members approve (postal ballot if listed), DVR voting power does not exceed 74% of total voting power and it has no specified defaults.',
     body: [
       { type: 'h', text: 'Conditions under Rule 4, Companies (Share Capital and Debentures) Rules, 2014' },
@@ -1643,7 +1643,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t04', title: 'Preference shares: meaning and types',
+    id: 'smcf-07-t04', title: 'Preference shares',
     key: 'Preference share capital carries a preferential right to a fixed dividend and to repayment of capital on winding up, and may also participate in surplus profits or assets; it may be cumulative or non-cumulative, convertible or non-convertible, participating or non-participating, and must be redeemable — irredeemable preference shares are barred by s.55 — normally within 20 years (up to 30 years for infrastructure companies with 10% redeemed yearly from the 21st year).',
     body: [
       { type: 'p', text: 'Institutions such as banks often prefer preference shares to avoid equity price swings, while companies use them to raise money without a loan. Private companies, public companies and banks may issue redeemable preference shares; NBFCs must also follow RBI directions.' },
@@ -1659,7 +1659,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t05', title: 'Voting rights and equity versus preference shares',
+    id: 'smcf-07-t05', title: 'Voting Rights',
     key: 'Under s.47 every equity shareholder votes on every resolution in proportion to paid-up equity, while a preference shareholder votes only on resolutions directly affecting preference rights, winding up, or repayment or reduction of capital — except that a class whose dividend is unpaid for two years or more votes on all resolutions.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '47', name: 'Voting rights', text: 'Subject to sections 43, 50(2) and 188(1), every equity member votes on every resolution, and on a poll in proportion to his share of paid-up equity capital. A preference member votes only on resolutions directly affecting his preference rights and on resolutions for winding up or for repayment or reduction of equity or preference capital, in proportion to his paid-up preference capital; the ratio of equity votes to preference votes follows the ratio of paid-up equity to paid-up preference capital. Where the dividend on a class of preference shares has not been paid for two years or more, that class votes on all resolutions.' },
@@ -1673,7 +1673,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t06', title: 'Types of issues in the primary market',
+    id: 'smcf-07-t06', title: 'Types of issues',
     key: 'Under the SEBI ICDR Regulations, 2018 the main types of issue are the initial public offer (an unlisted issuer, including an offer for sale), further public offer (a listed issuer), rights issue (existing holders in a fixed ratio on a record date), preferential allotment (a select group, with pricing, disclosure and lock-in rules), qualified institutions placement (QIBs only, Chapter VI) and bonus issue (capitalising reserves at no cost to holders).',
     body: [
       { type: 'p', text: 'The primary market mobilises resources through new equity, preference and debt instruments issued by companies, governments, PSUs and statutory bodies such as port trusts.' },
@@ -1689,7 +1689,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t07', title: 'Debentures and their types',
+    id: 'smcf-07-t07', title: 'Debentures',
     key: 'A debenture (s.2(30)) includes debenture stock, bonds and any other instrument evidencing a debt, whether or not it creates a charge on assets; debentures are classified by security (secured, unsecured), tenure (redeemable; irredeemable not now used), conversion (fully, partly, optionally convertible or non-convertible) and negotiability (registered; bearer debentures no longer exist in India).',
     body: [
       { type: 'p', text: 'A debenture acknowledges a debt, with repayment of principal after a set period or in instalments and interest at a fixed rate, usually half-yearly or yearly. Non-convertible debentures (NCDs) usually offer higher interest to attract investors. The government and regulators have taken steps to deepen the corporate bond market alongside bank credit.' },
@@ -1703,7 +1703,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t08', title: 'Green debt securities',
+    id: 'smcf-07-t08', title: 'Green Debt Securities',
     key: 'A debt security is “green” under the SEBI NCS framework when its proceeds fund projects in specified categories — renewable energy, clean transport, climate adaptation, energy efficiency, sustainable waste and land use, biodiversity, pollution control, circular economy — and its sub-types include blue bonds (water and oceans), yellow bonds (solar) and transition bonds (shifting to sustainable operations in line with India’s NDCs).',
     body: [
       { type: 'list', items: [
@@ -1724,7 +1724,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t09', title: 'Bonds: government, corporate, masala and municipal',
+    id: 'smcf-07-t09', title: 'Bonds',
     key: 'A bond is a debt instrument with a fixed face value repaid at maturity and periodic coupon interest; Indian bonds include government, corporate, bank and FI, and tax-saving bonds; masala bonds are rupee-denominated bonds issued abroad, so investors bear the currency risk, and are treated as ECB; municipal bonds, first issued by Bangalore in 1997, are governed by SEBI’s 2015 regulations.',
     body: [
       { type: 'list', items: [
@@ -1740,7 +1740,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t10', title: 'Alternative Investment Funds',
+    id: 'smcf-07-t10', title: 'Alternative investment funds',
     key: 'An AIF is a fund established in India as a trust, company, LLP or body corporate that privately pools money from Indian or foreign investors to invest under a defined policy and is not a mutual fund or collective investment scheme; under the SEBI AIF Regulations, 2012 it must register, raise money only by private placement of units, have a corpus of at least ₹20 crore, take at least ₹1 crore per investor and have no more than 1,000 investors.',
     body: [
       { type: 'p', text: 'SEBI’s Venture Capital Funds Regulations, 1996 were being used by private equity and real estate funds, and registration was optional, so many pools were unregulated. The AIF Regulations, notified on 21 May 2012, brought all private pools of capital under one framework.' },
@@ -1768,7 +1768,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t11', title: 'Venture capital, angel funds and private equity',
+    id: 'smcf-07-t11', title: 'Venture Capital',
     key: 'A venture capital fund is a Category I AIF investing mainly in unlisted start-ups and early-stage firms with new products, services, technology or IP, including angel funds; venture capital funds stages from seed, start-up and second round to development, expansion, buy-out and turnaround finance; private equity invests in unlisted companies or takes listed ones private, often with leverage, through buy-outs, venture capital and growth capital.',
     body: [
       { type: 'p', text: 'Promoters give up some ownership and control for 3–5 years in exchange for capital. Venture capitalists seek capital appreciation of five to ten times their investment rather than interest. Favoured sectors include software, biotechnology, medical services, communications, media, health, agri-business and retail.' },
@@ -1788,7 +1788,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t12', title: 'REITs, InvITs and bank finance',
+    id: 'smcf-07-t12', title: 'Real estate investment trusts (REITs)',
     key: 'REITs and InvITs are listed trusts that pool investors’ money into income-producing real estate and infrastructure and distribute the cash flows; bank finance, the commonest corporate source, is secured or unsecured and fund-based (overdraft, cash credit, bills finance, hire purchase) or non-fund-based (letters of credit, standby LCs, bank guarantees), where the bank earns fees without an immediate outflow.',
     body: [
       { type: 'p', text: 'A REIT owns, operates or finances income-producing real estate and lets small investors share rental income and capital gains through units listed on BSE and NSE. InvITs, introduced in 2014, do the same for infrastructure. Lessons 9 and 10 cover them.' },
@@ -1800,7 +1800,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t13', title: 'Letter of credit and bank guarantee',
+    id: 'smcf-07-t13', title: 'Letter of Credit',
     key: 'A letter of credit is a bank’s undertaking, issued at the buyer’s request, to pay the seller when documents complying with its terms are presented, so it makes the transaction happen; a bank guarantee is a promise to pay the beneficiary if the customer fails to perform, so it covers loss when the transaction fails; guarantees may be financial, performance or deferred-payment.',
     body: [
       { type: 'example', text: 'An Indian wholesaler receives an order from a US company it does not know. It asks for a letter of credit. The buyer’s bank issues one; after shipment, the wholesaler presents the shipping documents, and the bank pays if they meet the LC terms (for example shipment by a set date). The bank’s credit substitutes for the buyer’s.' },
@@ -1819,7 +1819,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t14', title: 'Foreign funding: euro issues and depository receipts',
+    id: 'smcf-07-t14', title: 'Foreign Funding',
     key: 'Indian companies raise funds abroad as euro equity (ADRs and GDRs) or euro debt (ECB, FCCBs, FCEBs); depository receipts are governed by the Depository Receipts Scheme, 2014 (from 15 December 2014, on the Sahoo Committee’s advice) and s.41 of the Companies Act with the GDR Rules, 2014, while FCCBs remain under the 1993 Scheme; an ADR is issued in the US and traded only there, a GDR is issued outside India and traded in several markets.',
     body: [
       { type: 'p', text: 'International sources include commercial banks, international agencies and development banks, and international capital markets. A depository receipt is a foreign-currency instrument issued by an overseas depository to non-residents against the Indian company’s underlying shares.' },
@@ -1840,7 +1840,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t15', title: 'FCCBs and FCEBs',
+    id: 'smcf-07-t15', title: 'Foreign Currency Convertible Bonds (FCCBs)',
     key: 'Foreign currency convertible bonds are unsecured, fixed-coupon bonds in foreign currency convertible into the issuer’s own equity, governed by the 1993 Scheme and the ECB framework; foreign currency exchangeable bonds, under the FCEB Scheme, 2008, are issued by a promoter-group company and exchangeable into shares of another listed group company (the offered company), so they do not dilute the offered company.',
     body: [
       { type: 'h', text: 'FCCBs' },
@@ -1857,7 +1857,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t16', title: 'ECB, FDI and FPI',
+    id: 'smcf-07-t16', title: 'External Commercial Borrowing (ECB)',
     key: 'External commercial borrowings are loans by eligible residents from recognised non-residents within limits on maturity, end-use and all-in cost, in foreign currency or rupees; FDI is investment by a non-resident in an unlisted Indian company or in 10% or more of a listed company’s post-issue paid-up equity on a fully diluted basis, through the automatic or government route; below 10% of a listed company is foreign portfolio investment by SEBI-registered FPIs in two categories.',
     body: [
       { type: 'h', text: 'ECB framework (merged tracks, 2019)' },
@@ -1878,7 +1878,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t17', title: 'Securitisation',
+    id: 'smcf-07-t17', title: 'Securitization',
     key: 'Securitisation pools illiquid, homogeneous financial assets such as loans and receivables and sells them to a special purpose entity, which issues marketable securities backed by their cash flows; the originator gets liquidity and balance-sheet relief and investors get rated instruments; in India it is governed by SARFAESI, the SEBI Securitised Debt Instruments and Security Receipts Regulations, 2008 and the RBI’s securitisation directions.',
     body: [
       { type: 'list', items: [
@@ -1899,7 +1899,7 @@ LEARN.smcf['smcf-07'] = [
     ]
   },
   {
-    id: 'smcf-07-t18', title: 'Loan against securities and loan against property',
+    id: 'smcf-07-t18', title: 'Loan against securities',
     key: 'A loan against securities is an overdraft secured by pledged shares, debentures, mutual fund units, bonds, NSCs or insurance policies, with interest charged only on the amount drawn and the borrower keeping dividends and bonuses; a loan against property is a mortgage loan of typically 50–65% of the property’s value repayable over 10–15 years.',
     body: [
       { type: 'list', items: [
@@ -1917,7 +1917,7 @@ LEARN.smcf['smcf-07'].cases = {};
 /* ───────────── Chapter 8 · Raising of Funds from Equity and Procedural Aspects – Public Funding ───────────── */
 LEARN.smcf['smcf-08'] = [
   {
-    id: 'smcf-08-t01', title: 'Public issue management and the ICDR Regulations, 2018',
+    id: 'smcf-08-t01', title: 'Introduction',
     key: 'A public issue is run by lead managers with underwriters, brokers, registrars, bankers and advisers, in pre-issue and post-issue stages, and securities are issued only in demat form; SEBI took over issue regulation after the Capital Issues (Control) Act, 1947 was repealed, moving from the 1992 and 2000 DIP Guidelines to the ICDR Regulations, 2009 and then the ICDR Regulations, 2018 (notified 11 September 2018, in force 60 days later).',
     body: [
       { type: 'p', text: 'Pre-issue activities run from planning the capital issue to the opening of the subscription list; post-issue activities follow. The agencies include managers to the issue, underwriters, brokers, registrar, legal advisers, printers, advertising agents, auditors and authorities such as the ROC, RBI, stock exchanges and SEBI.' },
@@ -1930,7 +1930,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t02', title: 'IPO eligibility: who cannot issue and the profitability test',
+    id: 'smcf-08-t02', title: 'Eligibility requirements to be complied with for an IPO under SEBI (ICDR) regulations, 2018',
     key: 'An issuer cannot make an IPO if it, its promoters, promoter group, directors or selling shareholders are debarred by SEBI, if a promoter or director is a wilful defaulter, fraudulent borrower or fugitive economic offender, or if convertible securities are outstanding (other than ESOPs and fully paid instruments converting before the RHP); under Regulation 6(1) it needs net tangible assets of ₹3 crore, average operating profit of ₹15 crore with profit in each year, and net worth of ₹1 crore, over the three preceding years.',
     body: [
       { type: 'regulation', act: 'SEBI (ICDR) Regulations, 2018', sec: '6(1)', name: 'Eligibility for an IPO', text: 'An issuer may make an IPO only if (a) it has net tangible assets of at least ₹3 crore, on a restated and consolidated basis, in each of the preceding three full years, of which not more than 50% are monetary assets (unless the excess is committed to the business, and not at all if the IPO is entirely an offer for sale); (b) it has an average operating profit of at least ₹15 crore over the preceding three years, with operating profit in each of them; (c) it has a net worth of at least ₹1 crore in each of the preceding three years; and (d) if it changed its name in the last year, at least 50% of the last full year’s revenue came from the activity indicated by the new name.' },
@@ -1945,7 +1945,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t03', title: 'General conditions, objects of the issue and offers for sale',
+    id: 'smcf-08-t03', title: 'General conditions',
     key: 'An IPO issuer must apply to stock exchanges and choose a designated one, sign up with a depository, hold promoter shares in demat, have no partly paid shares or unconverted convertibles, and tie up 75% of project finance outside the issue; general corporate purposes are capped at 25% of the issue and, with unidentified acquisitions, at 35%; shares offered for sale must have been held for one year before the draft offer document is filed.',
     body: [
       { type: 'list', items: [
@@ -1966,7 +1966,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t04', title: 'Further public offer: eligibility and fast-track FPO',
+    id: 'smcf-08-t04', title: 'Eligibility criteria for further public offer (FPO)',
     key: 'An FPO by a listed issuer faces the same debarment, wilful-defaulter and fugitive-offender bars as an IPO, and an issuer that changed its name in the last year must earn half its revenue from the new activity or else issue through book building with 75% to QIBs; a fast-track FPO skips SEBI’s draft review and the security deposit if the issuer has been listed for three years, has public-shareholding market cap of at least ₹1,000 crore, adequate turnover, clean compliance and no pending show-cause notices.',
     body: [
       { type: 'list', items: [
@@ -1986,7 +1986,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t05', title: 'Minimum promoters’ contribution',
+    id: 'smcf-08-t05', title: 'Promoters’ contribution [regulations 14 & 112]',
     key: 'In an IPO the promoters must hold at least 20% of post-issue capital, and any shortfall up to 10% may be met by AIFs, FVCIs, scheduled banks, PFIs or insurers without becoming promoters; in an FPO they contribute 20% of the issue size or of post-issue capital; the contribution, including premium, must be brought in at least one day before the issue opens and kept in escrow.',
     body: [
       { type: 'list', items: [
@@ -2007,7 +2007,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t06', title: 'Lock-in requirements',
+    id: 'smcf-08-t06', title: 'Lock in requirements',
     key: 'In an IPO the promoters’ minimum contribution is locked in for 18 months from allotment (three years where most of the proceeds fund capital expenditure), promoter holdings above the minimum for six months (one year in the capex case), and all other pre-issue capital for six months; locked-in securities carry a “non-transferable” marking, may be pledged only to specified lenders for specified loans, and may be transferred within the promoter group with the lock-in continuing.',
     body: [
       { type: 'p', text: 'The module’s heading speaks of a three-year lock-in while its text gives 18 months. Since the August 2021 amendment, 18 months is the general rule for the minimum contribution and three years applies only where the objects involve capital expenditure for a project above a set share of the issue.' },
@@ -2022,7 +2022,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t07', title: 'Intermediaries and the offer document',
+    id: 'smcf-08-t07', title: 'Appointment of Lead Managers, Other Intermediaries and Compliance Officer [Regulations 23 & 121]',
     key: 'The issuer must appoint SEBI-registered merchant bankers as lead managers (at least one not an associate), a registrar connected to both depositories, syndicate members or bankers, and a compliance officer (for a listed entity, a qualified company secretary); the draft offer document goes to SEBI and the exchanges with the lead manager’s due-diligence certificate, is open for public comment for 21 days, and SEBI gives observations within 30 days of the latest trigger date.',
     body: [
       { type: 'list', items: [
@@ -2037,7 +2037,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t08', title: 'Pricing: book building, price band and differential pricing',
+    id: 'smcf-08-t08', title: 'Pricing',
     key: 'An issuer prices its issue with the lead manager either at a fixed price or through book building within a price band whose cap may not exceed 120% (and must be at least 105%) of the floor, with the floor not below face value; if the band is not in the RHP it is announced two working days before an IPO opens (one for an FPO); retail investors and employees may get a discount of up to 10%, but anchors cannot pay less than other investors.',
     body: [
       { type: 'example', text: 'A company offers 1,00,000 shares with a price band of ₹250–300. Bids: 10,000 shares at ₹250, 50,000 at ₹275 and 60,000 at ₹300. At ₹275 or above there are bids for 1,10,000 shares, enough to cover the issue, so the cut-off price is ₹275. Bidders at ₹250 get nothing and their money is unblocked; those at ₹275 and above are allotted in the ratio 10:11 (an applicant for 11 shares gets 10). A retail bidder who chose “cut-off” paid at ₹300 and gets the ₹25 difference back.' },
@@ -2051,7 +2051,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t09', title: 'Minimum offer to the public and allocation in the net offer',
+    id: 'smcf-08-t09', title: 'Minimum offer to public and reservations',
     key: 'Rule 19(2)(b) of the SCRR requires a minimum public offer of 25% for post-issue capital up to ₹1,600 crore, ₹400 crore worth up to ₹4,000 crore, 10% up to ₹1 lakh crore, and ₹5,000 crore plus 5% above that, with time to reach 25% public shareholding; in a book-built issue up to 60% of the QIB portion may go to anchor investors applying for at least ₹10 crore, and 5% of the net QIB portion is reserved for mutual funds.',
     body: [
       { type: 'list', items: [
@@ -2066,7 +2066,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t10', title: 'Reservations, ASBA and UPI, and other issue requirements',
+    id: 'smcf-08-t10', title: 'Reservation on Competitive Basis [Regulations 33 & 130]',
     key: 'Reservations on a competitive basis may be made for employees (up to 5% of post-issue capital, ₹2 lakh each, extendable to ₹5 lakh if undersubscribed) and for shareholders of listed subsidiaries or promoter companies (up to 10% of the issue), never for intermediaries; all applications must use ASBA, with UPI for individual investors, and a 1% security deposit, an abridged prospectus with every form, no incentives to applicants and a monitoring agency for issues above ₹100 crore are required.',
     body: [
       { type: 'list', items: [
@@ -2083,7 +2083,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t11', title: 'Underwriting, opening, subscription and application rules',
+    id: 'smcf-08-t11', title: 'Underwriting [Regulations 40 & 136]',
     key: 'A book-built issue is underwritten by the lead managers and syndicate members, except the 75% QIB portion under Regulation 6(2); an issue opens within 12 months of SEBI’s observations and at least three working days after the RHP is filed, stays open three to ten working days, must receive 90% minimum subscription or refund, and takes applications between ₹10,000 and ₹15,000 minimum with at least 25% of the price payable on application.',
     body: [
       { type: 'list', items: [
@@ -2099,7 +2099,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t12', title: 'Allotment, refunds and post-issue obligations',
+    id: 'smcf-08-t12', title: 'Allotment Procedure and Basis of Allotment [Regulations 49 & 145]',
     key: 'Allotment cannot exceed the offer except for rounding (up to 1% of the net offer), needs at least 1,000 allottees, gives each retail investor at least one minimum bid lot (by lottery if there are too few shares) with the rest proportionate, and must be done, along with refunds, electronically within SEBI’s timeline, failing which 15% interest is payable; lead managers stay responsible until listing and report within seven days.',
     body: [
       { type: 'example', text: 'Retail portion 35 lakh shares; minimum lot 20; 1 lakh retail applicants; retail bids total 140 lakh shares. Every applicant first gets 20 shares (20 lakh in all). The remaining 15 lakh are shared in proportion to the balance applied for: 15 lakh ÷ 120 lakh = 12.5%. An applicant for 320 shares gets 20 + 12.5% of 300 = 20 + 38 = 58 shares; for 120 shares, 20 + 13 = 33; for 20 shares, 20.\nIf instead 2 lakh retail investors apply and only 1,75,000 lots are available, applicants are chosen by lottery in each bid-lot band so that 1,75,000 get one lot each and 25,000 get nothing.' },
@@ -2114,7 +2114,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t13', title: 'Exit offer to dissenting shareholders',
+    id: 'smcf-08-t13', title: 'Exit opportunity to dissenting shareholders [Schedule XX]',
     key: 'Where a company that made a public issue after 1 April 2014 changes the objects or varies contract terms stated in its offer document, the promoters or controlling shareholders must offer to buy out shareholders who voted against, if at least 10% of those voting dissented and less than 75% of the issue amount has been used; the exit price is the highest of four benchmarks.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '27', name: 'Variation in terms of contract or objects in prospectus', text: 'A company shall not vary the terms of a contract referred to in the prospectus, or the objects for which the prospectus was issued, except subject to the approval of, or except subject to an authority given by, the company in general meeting by way of special resolution; and the dissenting shareholders being those shareholders who have not agreed to the proposal shall be given an exit offer by promoters or controlling shareholders at such exit price, and in such manner and conditions as may be specified by SEBI. (Section 13(8) applies the same rule to a change in objects of a company that raised money from the public and has unutilised money.)' },
@@ -2137,7 +2137,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t14', title: 'SME IPOs and the Innovators Growth Platform',
+    id: 'smcf-08-t14', title: 'Initial public offer by small and medium enterprises (SME)',
     key: 'An issuer with post-issue paid-up capital up to ₹10 crore must list on an SME platform (₹10–25 crore may choose), with no SEBI observations, a due-diligence certificate, 100% underwriting (15% by the lead manager), three years of compulsory market making and a minimum application and trading lot of ₹1 lakh; the Innovators Growth Platform lists technology-intensive start-ups with 25% of pre-issue capital held by QIBs or specified investors, an offer of at least ₹10 crore, ₹2 lakh minimum application and lot, and at least 50 allottees.',
     body: [
       { type: 'list', items: [
@@ -2148,7 +2148,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t15', title: 'Documentation for an IPO or FPO',
+    id: 'smcf-08-t15', title: 'Documentation for IPO/FPO',
     key: 'Documentation runs in three stages — in-principle approval (draft offer document, resolutions, financial statements, lead manager certificates, eligibility confirmations), basis of allotment (final prospectus, minutes, rejection lists, promoter-contribution certificate) and listing and trading approval (listing application, listing agreement, allotment resolution, lock-in confirmations, shareholding pattern, corporate governance compliance) — filed on a T+1 to T+3 day calendar after closure.',
     body: [
       { type: 'h', text: 'In-principle approval' },
@@ -2168,7 +2168,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t16', title: 'Rights issues',
+    id: 'smcf-08-t16', title: 'Rights issue',
     key: 'A rights issue offers specified securities to existing shareholders on a record date in a fixed ratio; the issuer must not be debarred and its promoters or directors must not be fugitive economic offenders, it must make 75% firm financing arrangements and respect the GCP caps, keep the issue open for 7 to 30 days, and credit dematerialised, tradeable rights entitlements before opening; wilful-defaulter promoters may renounce only within the promoter group.',
     body: [
       { type: 'list', items: [
@@ -2190,7 +2190,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t17', title: 'Documentation for a rights issue',
+    id: 'smcf-08-t17', title: 'Documentation for rights issue',
     key: 'A rights issue needs, before opening, an application for in-principle approval with the board and shareholders’ resolutions, promoters’ identity details, a wilful-defaulter undertaking, lead manager eligibility certificates and the draft letter of offer; before opening, the final letter of offer, ASBA fees and the 1% deposit; and after closing, the basis-of-allotment documents within ten days and the listing and trading approval documents.',
     body: [
       { type: 'list', items: [
@@ -2203,7 +2203,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t18', title: 'Preferential issue: applicability, conditions and disclosures',
+    id: 'smcf-08-t18', title: 'Preferential issue [chapter V of SEBI (ICDR) regulations, 2018]',
     key: 'A preferential issue is an issue of specified securities by a listed issuer to selected persons on a private-placement basis under ICDR Chapter V (not ESOPs, sweat equity, DRs or QIPs); it needs a special resolution, fully paid shares, demat holdings and PANs of allottees, LODR compliance and an in-principle application on the day the notice goes out, and cannot be made to anyone who sold shares in the 90 trading days before the relevant date.',
     body: [
       { type: 'list', items: [
@@ -2234,7 +2234,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t19', title: 'Preferential issue: pricing, lock-in and allotment',
+    id: 'smcf-08-t19', title: 'Pricing of equity shares – Frequently traded shares [Regulation 164]',
     key: 'Frequently traded shares listed for 90 trading days or more are priced at not less than the higher of the 90-trading-day and 10-trading-day VWAP before the relevant date (or a higher price under the articles); allotment must be completed within 15 days of the special resolution; promoter allotments are locked in for 18 months (up to 20% of capital, the excess for six months) and others for six months from trading approval.',
     body: [
       { type: 'list', items: [
@@ -2252,7 +2252,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t20', title: 'Documentation for a preferential issue',
+    id: 'smcf-08-t20', title: 'Documentation for preferential issue',
     key: 'Before allotment the issuer applies for in-principle approval under LODR Regulation 28(1) with the board resolution, notice of meeting, valuation report or plan where relevant, issue particulars, pledge confirmations and the PCS or auditor’s compliance and pricing certificates; after allotment it applies for listing with the allotment resolution, demat credit confirmation, shareholding pattern and the auditor’s certificates on compliance and receipt of funds.',
     body: [
       { type: 'list', items: [
@@ -2263,7 +2263,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t21', title: 'Qualified institutions placement',
+    id: 'smcf-08-t21', title: 'Qualified institutions placement [chapter VI of SEBI (ICDR) regulations, 2018]',
     key: 'A QIP is an allotment of eligible securities (equity, convertibles other than warrants, or NCDs with warrants) by a listed issuer to qualified institutional buyers on a private-placement basis, needing a special resolution with allotment within 365 days, equity listed for at least a year, pricing at not less than the two-week average of weekly high and low closing prices (with up to 5% discount if approved), at least two allottees up to ₹250 crore and five above, no allottee above 50% and at least 10% to mutual funds.',
     body: [
       { type: 'p', text: 'QIBs include SEBI-registered mutual funds, VCFs, AIFs and FVCIs; FPIs other than individuals, corporate bodies and family offices; public financial institutions; scheduled commercial banks; multilateral and bilateral development finance institutions; state industrial development corporations; IRDAI-registered insurers; provident and pension funds with a corpus of at least ₹25 crore; the National Investment Fund; insurance funds of the armed forces and the Department of Posts; and systemically important NBFCs.' },
@@ -2282,7 +2282,7 @@ LEARN.smcf['smcf-08'] = [
     ]
   },
   {
-    id: 'smcf-08-t22', title: 'Social Stock Exchange',
+    id: 'smcf-08-t22', title: 'Social stock exchange',
     key: 'A Social Stock Exchange is a separate segment of a recognised stock exchange on which Social Enterprises — not-for-profit organisations (charitable trusts, societies, section 8 companies) and for-profit social enterprises with primarily social objectives — register and raise funds; NPOs issue zero-coupon zero-principal instruments or take donations through mutual funds, while for-profit enterprises issue equity or debt.',
     body: [
       { type: 'list', items: [
@@ -2312,7 +2312,7 @@ LEARN.smcf['smcf-08'].cases = {
 /* ───────────── Chapter 9 · Real Estate Investment Trust ───────────── */
 LEARN.smcf['smcf-09'] = [
   {
-    id: 'smcf-09-t01', title: 'REITs: meaning, genesis and the Indian market',
+    id: 'smcf-09-t01', title: 'Introduction',
     key: 'A REIT is a trust that pools investors’ money into completed, rent-yielding real estate and passes most of the income through to unit holders; born in the US in 1960 as a tax-transparent vehicle, it came to India through the SEBI (REIT) Regulations, 2014 notified on 26 September 2014, with the first listing — Embassy Office Parks REIT — in April 2019.',
     body: [
       { type: 'p', text: 'For developers and owners of completed assets, a REIT unlocks long-term domestic and foreign capital against issue of units; for investors it offers steady income, transparency and governance standards. Australia followed the US in the early 1970s, and Asian governments legislated for REITs from the late 1990s. India was the 31st country to enact REIT law.' },
@@ -2322,7 +2322,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t02', title: 'How a REIT works, and REITs versus mutual funds',
+    id: 'smcf-09-t02', title: 'REIT Structure',
     key: 'A REIT is set up as a trust under the Indian Trusts Act, 1882 with the deed registered under the Registration Act, 1908; the sponsor sets it up, an independent SEBI-registered trustee holds the assets for unit holders, and a manager runs the assets, usually through SPVs or a holdco; unlike a mutual fund it holds only real estate, its units trade like shares, and it is governed by the REIT Regulations rather than the Mutual Funds Regulations, 1996.',
     body: [
       { type: 'list', items: [
@@ -2341,7 +2341,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t03', title: 'Key definitions',
+    id: 'smcf-09-t03', title: 'Definitions',
     key: 'A completed property is one with an occupancy certificate; an SPV is a company or LLP in which the REIT or holdco holds at least 50%, holding at least 80% of its assets directly in property and not investing in other SPVs; a holdco holds at least 50% of SPVs; NAV is REIT assets less external debt divided by units; “real estate” excludes notified infrastructure but includes hotels, hospitals and convention centres in composite projects and common infrastructure of industrial parks and SEZs.',
     body: [
       { type: 'list', items: [
@@ -2358,7 +2358,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t04', title: 'Registration and eligibility of the parties',
+    id: 'smcf-09-t04', title: 'Eligibility criteria',
     key: 'No one may act as a REIT without SEBI registration; the trust deed must be registered with REIT activity as its main object, and the sponsor, manager and trustee must be separate; sponsors together need net worth of ₹100 crore (₹20 crore each) and five years’ real estate experience (two completed projects for a developer); the manager needs ₹10 crore net worth and five years’ experience with two key personnel; the trustee must be a SEBI-registered debenture trustee not associated with the sponsor or manager.',
     body: [
       { type: 'list', items: [
@@ -2372,7 +2372,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t05', title: 'Initial offer of units',
+    id: 'smcf-09-t05', title: 'Issue and allotment of units',
     key: 'A REIT’s initial offer must be a public issue, made only after SEBI registration and when it owns assets worth at least ₹500 crore, with an offer size of at least ₹250 crore, at least 200 public unit holders and no outside investor holding more than 25%; public float is at least 25% below ₹1,600 crore post-issue capital, ₹400 crore up to ₹4,000 crore and 10% above that, rising to 25% within three years of listing.',
     body: [
       { type: 'list', items: [
@@ -2385,7 +2385,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t06', title: 'Offer document, subscription and allotment',
+    id: 'smcf-09-t06', title: 'Offer document and advertisements',
     key: 'The draft offer document goes through a merchant banker to SEBI and the designated exchanges at least 30 working days before the final document, with a filing fee of 0.1% (0.05% for rights), is open for comment for 21 days, and may be filed if SEBI gives no observations within 21 working days; the issue opens within a year of observations and at least five working days after filing, stays open up to 30 days, takes ₹10,000–15,000 minimum applications, needs 90% subscription and 200 public applicants, and allots or refunds within 12 working days.',
     body: [
       { type: 'list', items: [
@@ -2402,7 +2402,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t07', title: 'Public issue guidelines: allocation, anchors and bidding',
+    id: 'smcf-09-t07', title: 'Guidelines for public issue of units of REITs',
     key: 'Under SEBI’s December 2016 guidelines institutional investors get not more than 75% of a REIT public issue and others at least 25%; up to 60% of the institutional portion may go to anchor investors applying for at least ₹10 crore, allocated discretionarily a day before opening (at least two anchors up to ₹250 crore, five above) and locked in for 30 days; bidding is ASBA-only on exchange platforms, the price band is announced two working days ahead, there is no differential pricing, and a security deposit of 0.5% of the public offer or ₹5 crore, whichever is lower, is kept with the exchange.',
     body: [
       { type: 'list', items: [
@@ -2417,7 +2417,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t08', title: 'Listing, trading and delisting of units',
+    id: 'smcf-09-t08', title: 'Listing and trading of units',
     key: 'REIT units must be listed on a nationwide exchange after the initial offer (within six working days of closure under the April 2022 circular), trade in lots of one unit, and are redeemed only by buy-back or on delisting; pre-IPO non-sponsor holders are locked in for a year; the manager must apply to delist if public holding falls short, if no assets remain for six months, on SEBI’s or the exchange’s direction, or with unit holder approval.',
     body: [
       { type: 'list', items: [
@@ -2431,7 +2431,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t09', title: 'Investment conditions',
+    id: 'smcf-09-t09', title: 'Investment conditions and distribution policy',
     key: 'A REIT may invest only in Indian holdcos, SPVs, properties, securities or TDR as its offer document states — never in vacant or agricultural land (except land contiguous to an existing staged project), other REITs’ units, or mortgages other than mortgage-backed securities; at least 80% of asset value must be in completed, rent- or income-generating properties and at least 51% of consolidated revenue must come from renting or leasing.',
     body: [
       { type: 'h', text: 'Up to 20% may be invested in' },
@@ -2470,7 +2470,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t11', title: 'Borrowing, deferred payments and debt securities',
+    id: 'smcf-09-t11', title: 'Borrowing and Deferred payments',
     key: 'Consolidated borrowings and deferred payments of the REIT, holdcos and SPVs, net of cash and cash equivalents, must never exceed 49% of REIT asset value (tenant security deposits excluded); once they pass 25%, every further borrowing needs a credit rating from a SEBI-registered agency and unit holder approval; a listed REIT may issue listed debt securities.',
     body: [
       { type: 'list', items: [
@@ -2491,7 +2491,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t12', title: 'Rights and meetings of unit holders',
+    id: 'smcf-09-t12', title: 'Rights and meeting of the unit holders',
     key: 'Unit holders are entitled to distributions as per the offer document and vote on 21 days’ notice (postal ballot and e-voting allowed), with related parties excluded; an annual meeting is held within 120 days of year end and not more than 15 months apart; ordinary matters need more votes for than against, special matters such as changing the manager, investment strategy or fees, or delisting need votes for at least 1.5 times those against, and change of sponsor or control needs 75% by value of unrelated unit holders.',
     body: [
       { type: 'list', items: [
@@ -2506,7 +2506,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t13', title: 'Disclosures and governance norms',
+    id: 'smcf-09-t13', title: 'Disclosures',
     key: 'The manager files an annual report within three months of year end and a half-yearly report within 45 days of 30 September, and promptly discloses price-sensitive events such as acquisitions or disposals above 5% of asset value, borrowing that pushes the year’s additions above 5%, new issues, rating changes and legal proceedings; LODR governance norms apply through Regulation 26A, read with the manager as the listed entity, and its board must have at least six directors including a woman independent director.',
     body: [
       { type: 'list', items: [
@@ -2521,7 +2521,7 @@ LEARN.smcf['smcf-09'] = [
     ]
   },
   {
-    id: 'smcf-09-t14', title: 'Strategic investors and regulatory sandbox relaxation',
+    id: 'smcf-09-t14', title: 'Participation by strategic investor(s) in REITs',
     key: 'Under SEBI’s circular of 18 January 2018, strategic investors — infrastructure finance NBFCs, scheduled banks, multilateral and bilateral institutions, systemically important NBFCs, FPIs, insurers and mutual funds — may together commit at least 5% of a REIT’s offer size through a unit subscription agreement at not less than the public issue price, with a 180-day lock-in; SEBI may also exempt persons from the Regulations for up to 12 months to test innovations in a regulatory sandbox.',
     body: [
       { type: 'list', items: [
@@ -2541,7 +2541,7 @@ LEARN.smcf['smcf-09'].cases = {
 /* ───────────── Chapter 10 · Infrastructure Investment Trust ───────────── */
 LEARN.smcf['smcf-10'] = [
   {
-    id: 'smcf-10-t01', title: 'InvITs: meaning, purpose and benefits',
+    id: 'smcf-10-t01', title: 'Introduction',
     key: 'An Infrastructure Investment Trust is a collective investment vehicle, set up as a trust under the Indian Trusts Act, 1882 and registered with SEBI under the InvIT Regulations, 2014 (notified 26 September 2014), that pools money from individuals and institutions into income-generating infrastructure such as roads, power transmission, pipelines, telecom towers and renewables, and distributes most of the cash flow as returns.',
     body: [
       { type: 'p', text: 'Infrastructure projects take years to produce steady cash while developers keep paying interest on construction loans. By moving operating assets into an InvIT, a developer recycles capital into new projects, and long-term investors such as pension funds and insurers get stable, regulated yields. The Government amended tax law to give InvITs pass-through status, which made the structure workable.' },
@@ -2558,7 +2558,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t02', title: 'InvIT units versus traditional investments, and REITs versus InvITs',
+    id: 'smcf-10-t02', title: 'How units of an InvIT are differ with Traditional Investments ?',
     key: 'InvIT units trade in one-unit lots for public issues, are freely transferable and professionally managed, and must distribute at least 90% of cash flows, whereas direct infrastructure investment needs very large sums and is illiquid; InvITs differ from REITs in their assets (roads, power, pipelines versus offices and malls), growth drivers (acquisitions and concessions versus development and leasing) and risk (usage, tariff and regulatory risk versus long leases).',
     body: [
       { type: 'h', text: 'InvIT units, direct investment and infrastructure shares' },
@@ -2578,7 +2578,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t03', title: 'Parties to an InvIT and the sponsor versus a promoter',
+    id: 'smcf-10-t03', title: 'Parties and Intermediaries involved in an InvIT',
     key: 'The parties to an InvIT are the sponsor (a company, LLP or body corporate — never an individual — that sets up the trust and transfers the initial assets), the investment manager (runs the InvIT and takes investment decisions), the project manager (executes and operates projects) and the trustee (a SEBI-registered debenture trustee holding assets for unit holders); a sponsor is the author of the trust with lock-in duties, unlike a company promoter, who is defined by control.',
     body: [
       { type: 'list', items: [
@@ -2593,7 +2593,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t04', title: 'Key definitions under the InvIT Regulations',
+    id: 'smcf-10-t04', title: 'Definitions',
     key: 'A completed and revenue-generating project has reached its commercial operations date, has all approvals and has earned operating revenue for at least a year; a pre-COD project has not reached COD but is at least 50% built (certified by an independent engineer) or has spent at least 50% of its capital cost; an InvIT’s holdco and SPVs need a controlling interest and at least 51% ownership, and an SPV must hold at least 90% of its assets directly in infrastructure.',
     body: [
       { type: 'list', items: [
@@ -2612,7 +2612,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t05', title: 'Registration and eligibility',
+    id: 'smcf-10-t05', title: 'Eligibility criteria',
     key: 'No one may act as an InvIT without SEBI registration, applied for by the sponsor on behalf of a trust whose registered deed has InvIT activity as its main object; the sponsor needs net worth of ₹100 crore (net tangible assets for an LLP), five years’ infrastructure experience and two completed projects; the investment manager needs ₹10 crore net worth, five years’ experience (or 30 years combined among its people), two key personnel and a sub-sector specialist, a half-independent board and an office in India.',
     body: [
       { type: 'list', items: [
@@ -2626,7 +2626,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t06', title: 'Offer of units: thresholds and private placement',
+    id: 'smcf-10-t06', title: 'Offer and listing of units',
     key: 'An InvIT’s initial offer needs SEBI registration, assets of at least ₹500 crore and an offer of at least ₹250 crore, with a minimum public offer of 25%, ₹400 crore or 10% depending on post-issue capital and 25% public holding within three years; a privately placed InvIT raises money only from institutional investors and bodies corporate through a placement memorandum, with a minimum investment of ₹1 crore (₹25 crore if 80% of assets are completed and revenue-generating) from 5 to 1,000 investors.',
     body: [
       { type: 'list', items: [
@@ -2640,7 +2640,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t07', title: 'Public issue of units',
+    id: 'smcf-10-t07', title: 'Guidelines for public issue of units of InvITs',
     key: 'A public InvIT raises money by an IPO and later by follow-on offers, preferential allotment, QIP, rights or bonus issues or offers for sale; the draft offer document is filed at least 30 working days before the final one and open for 21 days’ comment, the issue opens within a year of observations, stays open up to 30 days, takes ₹10,000–15,000 minimum applications and must reach 90% subscription, with allotment or refund within 12 working days and 15% interest for delay.',
     body: [
       { type: 'list', items: [
@@ -2657,7 +2657,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t08', title: 'Preferential issue of units',
+    id: 'smcf-10-t08', title: 'Guidelines for preferential issue of units by InvITs',
     key: 'A listed InvIT may make a preferential issue only to institutional investors, under a unit holders’ resolution, with units of the same class listed for at least six months, to between 2 and 1,000 investors a year, at not less than the two-week average of weekly high and low closing prices before the relevant date (the date the manager’s board decides to open the issue); allotment is completed within 12 days and allottees may not sell for a year except on an exchange.',
     body: [
       { type: 'list', items: [
@@ -2680,7 +2680,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t09', title: 'Listing, trading and delisting of units',
+    id: 'smcf-10-t09', title: 'Listing and trading of units',
     key: 'All InvIT units, public or privately placed, must be listed (unless the initial offer fails its minimum subscription or subscriber count): public units within 12 working days of closure (the module’s figure) in one-unit lots, privately placed units within 30 working days of allotment in lots of ₹1 crore (₹2 crore if 80% of assets are completed and revenue-generating); at all times there must be at least 20 public unit holders (five for a privately placed InvIT), and the manager must apply to delist if public holding or unit holder numbers fall short, assets run out, or regulators or unit holders require it.',
     body: [
       { type: 'list', items: [
@@ -2693,7 +2693,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t10', title: 'Investment conditions',
+    id: 'smcf-10-t10', title: 'Investment conditions and distribution policy',
     key: 'An InvIT invests only in Indian holdcos, SPVs, infrastructure projects or securities per its offer document, must use a holdco or SPV for PPP projects, and must place at least 80% of asset value in completed and revenue-generating projects; not more than 20% may go into under-construction projects (capped at 10%), infrastructure debt, listed infrastructure equity (80% of income from infrastructure), government securities, money-market instruments, liquid funds or cash.',
     body: [
       { type: 'list', items: [
@@ -2722,7 +2722,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t12', title: 'Rights and meetings of unit holders',
+    id: 'smcf-10-t12', title: 'Rights and Meetings of the unit holders',
     key: 'InvIT unit holders receive distributions, periodic disclosures and votes on acquisitions, borrowing, related-party deals and changes of manager or sponsor; meetings need 21 days’ notice, related parties cannot vote, the annual meeting is held within 120 days of year end, ordinary matters pass by more votes for than against, special matters need votes for at least 1.5 times those against, and a change of sponsor or of its control needs 75% by value of unrelated unit holders with an exit for dissenters.',
     body: [
       { type: 'list', items: [
@@ -2735,7 +2735,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t13', title: 'Maintenance of records',
+    id: 'smcf-10-t13', title: 'Maintenance of Records',
     key: 'The investment manager keeps records of investments and divestments with their rationale, agreements, appointments, insurance, the investment management agreement, issue and listing documents, distributions, reports and disclosures, valuation reports, accounts, audit reports, board papers and unit holder grievances; the trustee keeps the registration certificate, trust deed, registration application, asset titles (copies where originals are with lenders), meeting notices, minutes and disclosures; electronic records that must be signed are digitally signed.',
     body: [
       { type: 'list', items: [
@@ -2746,7 +2746,7 @@ LEARN.smcf['smcf-10'] = [
     ]
   },
   {
-    id: 'smcf-10-t14', title: 'Governance norms and minimum information for the manager’s board',
+    id: 'smcf-10-t14', title: 'Governance norms for InvITs',
     key: 'LODR governance norms apply to InvITs through Regulation 26G, read with the investment manager as the listed entity and its board as the board; the board needs at least six directors including a woman independent director, a quorum of one-third or three (with one independent director), quarterly compliance reviews, a vigil mechanism, a secretarial compliance report within 60 days of year end and a quarterly governance report within 21 days, and must receive minimum information such as budgets, results, committee minutes, material notices, accidents, defaults and material sales.',
     body: [
       { type: 'list', items: [
@@ -2767,7 +2767,7 @@ LEARN.smcf['smcf-10'].cases = {
 /* ───────────── Chapter 11 · Raising of Funds – Private Funding ───────────── */
 LEARN.smcf['smcf-11'] = [
   {
-    id: 'smcf-11-t01', title: 'Private capital and the move from VCF to AIF Regulations',
+    id: 'smcf-11-t01', title: 'Background',
     key: 'Private equity and venture capital reach Indian companies mainly through Alternative Investment Funds, which SEBI regulates under the SEBI (Alternative Investment Funds) Regulations, 2012 (notified 21 May 2012); they replaced the SEBI (Venture Capital Funds) Regulations, 1996, under which registration was optional and the venture route was being used by PE and real estate funds without investment restrictions.',
     body: [
       { type: 'p', text: 'Entrepreneurs need private equity and private debt for growth, restructuring, turnarounds and start-ups. That capital is scarce in India, so the policy and regulatory setting matters. SEBI regulates AIFs; the Finance Ministry, RBI and the pension and insurance regulators also shape the market, because they decide tax treatment and whether institutions may invest in AIFs.' },
@@ -2782,7 +2782,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t02', title: 'What is and is not an AIF; accredited investors',
+    id: 'smcf-11-t02', title: 'Important Definitions',
     key: 'An AIF is a fund set up in India as a trust, company, LLP or body corporate that pools money privately for a defined investment policy and is not a mutual fund or collective investment scheme; family trusts, ESOP and employee welfare trusts, holding companies, regulated securitisation SPVs, ARC funds and pools regulated by other regulators are excluded; accredited investors are those certified by an accreditation agency against income or net-worth thresholds, with governments, QIBs, Category I FPIs, sovereign wealth funds and multilaterals deemed accredited.',
     body: [
       { type: 'list', items: [
@@ -2820,7 +2820,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t04', title: 'The three categories of AIF',
+    id: 'smcf-11-t04', title: 'Categories of AIFs',
     key: 'Category I AIFs invest in areas the Government or regulators see as socially or economically desirable (venture capital, SME, social impact, infrastructure and special situation funds) and may get incentives; Category II covers funds that fit neither I nor III and do not borrow except for day-to-day needs (private equity and debt funds); Category III uses complex trading strategies and may use leverage, including through derivatives (hedge funds and short-term trading funds).',
     body: [
       { type: 'list', items: [
@@ -2832,7 +2832,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t05', title: 'Registration, change of category and investment strategy',
+    id: 'smcf-11-t05', title: 'Registration of AIFs',
     key: 'No one may act as an AIF without a SEBI certificate in one of the three categories, applied for online through the SEBI Intermediary Portal; the certificate lasts until the AIF is wound up or the certificate is cancelled, several schemes may run under one registration, a category can be changed only with SEBI approval and only before any investment is made (circular of 7 August 2013), and a change in investment strategy needs consent of two-thirds of unit holders by value.',
     body: [
       { type: 'list', items: [
@@ -2843,7 +2843,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t06', title: 'Investing in an AIF: corpus, minimum ticket and sponsor commitment',
+    id: 'smcf-11-t06', title: 'Investment in AIFs',
     key: 'An AIF raises money only by issuing units through private placement to Indian, foreign or NRI investors; each scheme needs a corpus of at least ₹20 crore (₹5 crore for social impact funds), each investor must put in at least ₹1 crore (₹25 lakh for employees and directors of the AIF or its manager), a scheme may have at most 1,000 investors, and the manager or sponsor must keep a continuing interest of the lower of 2.5% of corpus or ₹5 crore (Category III: lower of 5% or ₹10 crore), not through waived fees.',
     body: [
       { type: 'list', items: [
@@ -2862,7 +2862,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t07', title: 'Placement memorandum and launching schemes',
+    id: 'smcf-11-t07', title: 'Placement Memorandum',
     key: 'The placement memorandum must give all material information an investor needs, including the manager and key team, fees and expenses, tenure, redemption limits, strategy, risk tools, service providers, the investment committee, conflicts of interest, disciplinary history and winding-up; a scheme is launched only after the memorandum is filed with SEBI through a SEBI-registered merchant banker at least 30 days before launch with a ₹1 lakh scheme fee, and SEBI’s comments are incorporated first (LVFs are exempt).',
     body: [
       { type: 'list', items: [
@@ -2880,7 +2880,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t08', title: 'Tenure and listing of AIF units',
+    id: 'smcf-11-t08', title: 'Tenure',
     key: 'Category I and II AIFs are close-ended with a minimum tenure of three years, Category III may be open- or close-ended, and a close-ended fund may extend its tenure by up to two years with two-thirds of unit holders by value (LVFs may extend further under their documents); without consent the fund must fully liquidate within one year after tenure ends; close-ended units may be listed only after final close, with a minimum trading lot of ₹1 crore.',
     body: [
       { type: 'list', items: [
@@ -2891,7 +2891,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t09', title: 'General investment conditions and overseas investment',
+    id: 'smcf-11-t09', title: 'General Investment Conditions',
     key: 'Category I and II AIFs may put at most 25% of investable funds into one investee company (50% for LVFs) and Category III at most 10% (20% for LVFs, and for listed equity either investable funds or NAV may be the base); co-investment by the manager or sponsor may not be on better terms and must exit on identical terms; investing in associates or in AIFs run by the same manager or sponsor needs 75% of investors by value; and overseas investment is allowed within a combined AIF/VCF limit of US$1,500 million.',
     body: [
       { type: 'list', items: [
@@ -2912,7 +2912,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t10', title: 'Investment conditions for Category I AIFs',
+    id: 'smcf-11-t10', title: 'Conditions for Category I AIFs',
     key: 'Category I AIFs invest in investee companies, venture capital undertakings, SPVs, LLPs, units of other Category I AIFs of the same sub-category or Category II AIFs; they may hedge, including through credit default swaps, but may borrow only for temporary needs (up to 30 days, four times a year, 10% of investable funds); and each sub-category must put at least 75% of investable funds into its target area by the end of its life.',
     body: [
       { type: 'list', items: [
@@ -2927,7 +2927,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t11', title: 'Category II and III conditions, leverage and reporting',
+    id: 'smcf-11-t11', title: 'Conditions for Category II AIFs',
     key: 'Category II AIFs invest mainly in unlisted companies, directly or through other Category I or II AIFs, may hedge and trade credit default swaps, and borrow only for temporary needs; Category III may invest in listed or unlisted securities, derivatives, other AIFs and complex products and may use leverage with investor consent, capped at two times NAV, with leverage measured as total exposure (longs plus shorts after permitted offsets) divided by NAV.',
     body: [
       { type: 'list', items: [
@@ -2956,7 +2956,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t13', title: 'Special situation funds',
+    id: 'smcf-11-t13', title: 'Special situation fund',
     key: 'A special situation fund is a Category I AIF that invests only in special situation assets — stressed loans under RBI’s 2021 Transfer of Loan Exposures Directions or an IBC resolution plan, ARC security receipts, and securities of companies that are stressed, in CIRP or in continuing default for 90 days — and may act as a resolution applicant under the IBC; each scheme needs ₹100 crore corpus and investors put in at least ₹10 crore (₹5 crore if accredited, ₹25 lakh for employees and directors) under SEBI’s circular of 27 January 2022.',
     body: [
       { type: 'list', items: [
@@ -2968,7 +2968,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t14', title: 'Compliance test report and investor protection',
+    id: 'smcf-11-t14', title: 'Compliance test report (CTR)',
     key: 'At each financial year end the manager prepares a compliance test report on the AIF Regulations and circulars and sends it within 30 days to the trustee and sponsor (or to the sponsor alone if the AIF is not a trust); the trustee or sponsor comments within 30 days, the manager responds within 15 days, and any violation found is reported to SEBI as soon as possible.',
     body: [
       { type: 'list', items: [
@@ -2991,7 +2991,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t16', title: 'Venture capital: features and stages of financing',
+    id: 'smcf-11-t16', title: 'Venture capital',
     key: 'Venture capital is early-stage equity in privately held, high-growth companies, in which the promoter gives up some ownership and control for a limited period (typically three to five years) and the investor seeks capital appreciation of five to ten times rather than interest; venture firms finance both early stages (seed and R&D, start-up, second round) and later stages (development, expansion, buyouts, replacement capital and turnarounds) to balance risk and return.',
     body: [
       { type: 'p', text: 'Venture investors include pension funds, insurers, foundations, corporations and individuals. Favoured sectors are biotechnology, medical services, communications, electronics and software; in India software has drawn the most, along with media, health and pharmaceuticals, agri-business and retail.' },
@@ -3025,7 +3025,7 @@ LEARN.smcf['smcf-11'] = [
     ]
   },
   {
-    id: 'smcf-11-t18', title: 'Listing AIF units: process and documents',
+    id: 'smcf-11-t18', title: 'Process and documentation required for listing and trading alternative investment fund on stock Exchange',
     key: 'A close-ended AIF lists units in three steps: it seeks in-principle approval from the stock exchange, then SEBI’s approval, then applies to the exchange for listing and trading; the in-principle stage needs the draft placement memorandum, SEBI registration and fund agreements, a trustee, board or partner resolution approving listing and a compliance undertaking, and the listing stage needs the final memorandum, SEBI’s observations, the unit holding pattern, depository and RTA confirmations and the listing agreement.',
     body: [
       { type: 'list', items: [
@@ -3053,7 +3053,7 @@ LEARN.smcf['smcf-11'].cases = {};
 /* ───────────── Chapter 12 · Raising of Funds – Non Fund Based ───────────── */
 LEARN.smcf['smcf-12'] = [
   {
-    id: 'smcf-12-t01', title: 'Bonus shares: meaning, purpose and effect',
+    id: 'smcf-12-t01', title: 'Bonus issue',
     key: 'A bonus issue gives existing shareholders free, fully paid shares in proportion to their holding on a record date, by capitalising free reserves, securities premium or capital redemption reserve; it brings in no money, leaves each holder’s percentage stake unchanged, and simply turns accumulated profits into share capital.',
     body: [
       { type: 'p', text: 'A prosperous company that has built up large reserves may convert them into capital to bring paid-up capital closer to the assets it actually employs. Members pay nothing. Rights in the bonus shares vest only when the shares are allotted, not earlier. Because capital grows, the company must earn more afterwards to keep the same earnings and dividend per share.' },
@@ -3068,7 +3068,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t02', title: 'Bonus issue under the Companies Act, 2013',
+    id: 'smcf-12-t02', title: 'Provisions pertaining to Bonus Issue under the Companies Act, 2013',
     key: 'Under s.63 a company may issue fully paid bonus shares only out of free reserves, securities premium or capital redemption reserve — never out of revaluation reserves — and only if its articles authorise it, the general meeting approves on the Board’s recommendation, it has not defaulted on deposits, debt securities or employees’ statutory dues, and any partly paid shares have been made fully paid; bonus shares may not be issued in lieu of dividend, and once the Board announces a bonus it cannot withdraw it (Rule 14).',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '63', name: 'Issue of bonus shares', text: '(1) A company may issue fully paid-up bonus shares to its members out of its free reserves, the securities premium account or the capital redemption reserve account; no bonus shares shall be issued by capitalising reserves created by revaluation of assets. (2) No company shall capitalise its profits or reserves for bonus shares unless it is authorised by its articles, it is authorised in general meeting on the recommendation of the Board, it has not defaulted in payment of interest or principal on fixed deposits or debt securities, it has not defaulted on statutory dues of employees such as provident fund, gratuity and bonus, and partly paid shares outstanding on the date of allotment are made fully paid. (3) Bonus shares shall not be issued in lieu of dividend.' },
@@ -3076,7 +3076,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t03', title: 'Bonus issue by listed companies under ICDR Chapter XI',
+    id: 'smcf-12-t03', title: 'Provisions pertaining to Bonus Issue under SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018',
     key: 'A listed issuer may make a bonus issue (ICDR Regulations 293–295) if its articles permit capitalisation (or are amended to), it has listing approval for all its securities, it has not defaulted on deposits, debt securities or employees’ dues, partly paid shares are made fully paid and no promoter or director is a fugitive economic offender; it must reserve shares for holders of compulsorily convertible instruments, use only genuine profits or premium collected in cash, allot only in demat form, never in lieu of dividend, and implement within 15 days of Board approval (two months if shareholders must approve).',
     body: [
       { type: 'list', items: [
@@ -3090,7 +3090,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t04', title: 'LODR requirements, check points and procedure for a bonus issue',
+    id: 'smcf-12-t04', title: 'Provisions pertaining to Bonus Issue under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015',
     key: 'A listed company gives the exchange at least two working days’ notice of the Board meeting that will consider a bonus (LODR Regulation 29), discloses the outcome within 30 minutes of the meeting’s close (Regulation 30) and intimates the record date (Regulation 42); before the issue it checks its articles, authorised capital, defaults, partly paid shares, the source of reserves and convertible reservations, then runs Board meeting, general meeting, MGT-14 for any alteration, listing approval, allotment, PAS-3 within 30 days and depository credit.',
     body: [
       { type: 'h', text: 'Check points' },
@@ -3117,7 +3117,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t05', title: 'Documents for listing bonus shares',
+    id: 'smcf-12-t05', title: 'Documents required for listing approval for Bonus equity shares issued by the Companies',
     key: 'For in-principle approval under LODR Regulation 28(1) the company files the Board resolution, general meeting notice with explanatory statement and resolution (and any increase in authorised capital), an auditor’s, CA’s or CS’s certificate of compliance with ICDR Chapter XI, a bonus entitlement statement, the amended MoA and AoA, confirmations, fee and annual report; for final listing it files the application, allotment resolution, shareholding pattern before and after, a compliance certificate and an explanation of any delay beyond Regulation 295.',
     body: [
       { type: 'list', items: [
@@ -3127,7 +3127,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t06', title: 'SEBI (SBEB and Sweat Equity) Regulations, 2021: origin and scope',
+    id: 'smcf-12-t06', title: 'SEBI (share based employee benefits and sweat equity) regulations, 2021',
     key: 'The SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, in force from 13 August 2021, merged the Sweat Equity Regulations, 2002 and the SBEB Regulations, 2014 on an expert group’s advice; they apply to listed companies that issue sweat equity or run a scheme dealing in their securities that is set up, funded, guaranteed, controlled or managed by the company or its group — covering ESOS, ESPS, SARs, general employee benefit schemes and retirement benefit schemes — and ICDR’s preferential-issue rules do not apply to shares issued under them.',
     body: [
       { type: 'p', text: 'Companies use equity to attract and keep people: options, discounted purchases, appreciation rights, or sweat equity for know-how. Because the two older regulations covered overlapping ground, SEBI set up an expert group to revisit both, reconcile the sweat equity rules with the Companies Act and draft a combined code. The SEBI Board approved the merged regulations on 6 August 2021.' },
@@ -3139,7 +3139,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t07', title: 'Key definitions: employees, schemes and the option life cycle',
+    id: 'smcf-12-t07', title: 'Important Definitions',
     key: 'An “employee” for share-based schemes is a designated employee working exclusively for the company in India or abroad, or a director other than an independent director (including non-executive directors outside the promoter group), or such a person in a group, associate or holding company — but never a promoter, promoter-group member or a director holding over 10% of equity; an option is granted, vests after the vesting period, and is exercised within the exercise period at the exercise price.',
     body: [
       { type: 'list', items: [
@@ -3157,7 +3157,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t08', title: 'Implementing schemes through an employee welfare trust',
+    id: 'smcf-12-t08', title: 'Implementation of Schemes through Trust',
     key: 'A company may run schemes directly or through an irrevocable trust, decided when shareholders approve the scheme (changeable only by fresh special resolution); a trust is compulsory if the scheme uses secondary acquisition or gifts; trustees may not vote the trust’s shares, the trust may not trade derivatives, secondary acquisition is capped at 2% of paid-up capital a year and 5% in total (2% for GEBS and RBS), shares bought must be held six months, and the trust’s holding is shown as “non-promoter non-public”.',
     body: [
       { type: 'list', items: [
@@ -3174,7 +3174,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t09', title: 'Compensation committee, shareholder approval and variation',
+    id: 'smcf-12-t09', title: 'Compensation Committee',
     key: 'A compensation committee (constituted like the LODR Regulation 19 nomination and remuneration committee, which may itself be designated) decides eligibility, frames the detailed terms and anti-insider-trading safeguards and delegates administration to any trust; no scheme may be offered without a special resolution with Schedule I Part C disclosures, and separate resolutions are needed for secondary acquisition, for top-ups after capital expansion, for grants to subsidiary or holding company employees, and for grants to any employee of 1% or more of issued capital in a year.',
     body: [
       { type: 'list', items: [
@@ -3200,7 +3200,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t11', title: 'Listing, pre-IPO schemes, certificates and accounting',
+    id: 'smcf-12-t11', title: 'Listing',
     key: 'Shares newly issued under a scheme are listed at once on every exchange where existing shares trade, after the company files the SEBI-format statement and takes in-principle approval before granting options or SARs; a company may make fresh grants under a pre-IPO scheme only after shareholders ratify it post-IPO, may not vary pre-IPO grants without a special resolution, appoints a merchant banker until in-principle approval, and places a secretarial auditor’s certificate of compliance before every AGM.',
     body: [
       { type: 'list', items: [
@@ -3213,7 +3213,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t12', title: 'Administering ESOS, ESPS, SAR, GEBS and RBS',
+    id: 'smcf-12-t12', title: 'Administration of specific schemes',
     key: 'ESOS and SAR schemes need disclosures to grantees, a minimum vesting period of one year (waived on death or permanent incapacity, and credited for time held under a merged company’s scheme) and give no shareholder rights until shares are issued; the company sets the exercise or purchase price freely within accounting rules; ESPS shares are locked in for at least one year; and GEBS and RBS may hold the company’s shares only up to 10% of the scheme’s total assets (lowest of book, market or fair value), certified by the secretarial auditor.',
     body: [
       { type: 'list', items: [
@@ -3226,7 +3226,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t13', title: 'LODR provisions and stock exchange formalities for employee schemes',
+    id: 'smcf-12-t13', title: 'Provisions pertaining to ESOP/ESPS under the SEBI (listing obligations and disclosure requirements) regulations, 2015',
     key: 'Under LODR Regulation 17(6) shareholders approve fees and compensation of non-executive directors, including limits on stock options to them each year and in total, and grants under ESOP or ESPS schemes are disclosed under Regulation 30 if material; before granting, a company seeks in-principle approval with the scheme, the Regulation 10(b) statement, notice and special resolution, secretarial auditor’s and merchant banker’s certificates, lists of large grantees and the trust deed, and after each exercise it applies for listing with the Regulation 10(c) statement, allotment resolution, money-receipt certificate, allottee list and undertakings.',
     body: [
       { type: 'list', items: [
@@ -3238,7 +3238,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t14', title: 'Procedure for an ESOP by a listed company',
+    id: 'smcf-12-t14', title: 'Procedure for issuing ESOP by a Listed Company',
     key: 'A listed company drafts the plan under the Companies Act and SBEB Regulations, passes a Board resolution approving it, appointing a merchant banker and calling a general meeting, passes a special resolution (filing MGT-14 within 30 days for each resolution), obtains in-principle approval, issues grant letters and option certificates, lets options vest after at least a year, receives exercise letters, allots shares at a Board meeting, credits them to demat accounts and lists them.',
     body: [
       { type: 'list', items: [
@@ -3255,7 +3255,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t15', title: 'Sweat equity under the Companies Act',
+    id: 'smcf-12-t15', title: 'Provisions pertaining to Sweat Equity Shares under the Companies Act, 2013',
     key: 'Sweat equity shares (s.2(88)) are equity shares issued to directors or employees at a discount or for non-cash consideration for know-how, intellectual property rights or value additions; under s.54 they must be of an existing class, authorised by special resolution stating the number, market price, consideration and the classes of recipients, rank pari passu with other equity, and — for unlisted companies — follow Rule 8: a registered valuer’s price and valuation, a cap of 15% of paid-up capital a year and 25% in total (50% for start-ups within ten years of incorporation) and a three-year lock-in.',
     body: [
       { type: 'list', items: [
@@ -3271,7 +3271,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t16', title: 'Sweat equity by listed companies under the SBEB Regulations',
+    id: 'smcf-12-t16', title: 'Provisions pertaining to Sweat Equity Shares under the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021',
     key: 'A listed company may issue sweat equity to employees and directors for know-how, IP or value additions up to 15% of paid-up capital a year and 25% in total (IGP companies 15% a year and 50% in total for ten years from incorporation), priced as a preferential issue to non-QIBs, with each issue approved by a separate special resolution valid for 12 months carrying Schedule II disclosures, promoter recipients approved also by a majority of non-promoter votes, the IP valued by a merchant banker with a CA’s certificate, and lock-in as for preferential issues.',
     body: [
       { type: 'list', items: [
@@ -3288,7 +3288,7 @@ LEARN.smcf['smcf-12'] = [
     ]
   },
   {
-    id: 'smcf-12-t17', title: 'Procedure for issuing sweat equity shares',
+    id: 'smcf-12-t17', title: 'Procedure for the issuance of sweat equity shares',
     key: 'The company settles the number, market price, consideration and recipients, holds a Board meeting (7 days’ notice) to approve the proposal and call a general meeting (filing MGT-14), passes a special resolution at a meeting called on 21 clear days’ notice and files MGT-14, allots within 12 months by Board resolution, files PAS-3 within 30 days, obtains listing approval if listed, and places the secretarial auditor’s certificate before the next general meeting.',
     body: [
       { type: 'list', items: [
@@ -3304,7 +3304,7 @@ LEARN.smcf['smcf-12'].cases = {};
 /* ───────────── Chapter 13 · Listing and Issuance of Securities in IFSC ───────────── */
 LEARN.smcf['smcf-13'] = [
   {
-    id: 'smcf-13-t01', title: 'Why list in an IFSC',
+    id: 'smcf-13-t01', title: 'Listing and trading of securities in IFSC',
     key: 'An International Financial Services Centre such as GIFT City lets Indian and foreign issuers raise money from global investors in foreign currency from Indian soil; s.23(3) of the Companies Act, notified on 28 September 2020, allows Indian public companies to list equity in permissible foreign jurisdictions including the IFSC, and the IFSC has its own stock exchanges, clearing corporations and depositories regulated by the International Financial Services Centres Authority.',
     body: [
       { type: 'p', text: 'International capital drives growth, and the IFSC is meant to tap global flows for India’s needs while giving international issuers a competitive platform. Before IFSCA existed, equity listing in the IFSC was governed by a patchwork: SEBI’s IFSC Guidelines, 2015, parts of the ICDR Regulations, the Companies Act and the depository receipts scheme. IFSCA, set up under the IFSCA Act, 2019, replaced this with a single code built on global practice and ease of doing business.' },
@@ -3319,7 +3319,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t02', title: 'The IFSCA (Issuance and Listing of Securities) Regulations, 2021',
+    id: 'smcf-13-t02', title: 'International financial services centres authority (issuance and listing of securities) regulations, 2021',
     key: 'Notified on 16 July 2021, the Regulations are a single framework for issuing and listing specified securities and debt securities by companies incorporated in the IFSC, in India or in a foreign jurisdiction, with dedicated chapters for start-ups, SMEs, SPACs and ESG debt; an MCA notification of 5 August 2021 under s.393A exempts foreign companies from the prospectus rules of ss.387–392 for offers in the IFSC, which made foreign listings possible.',
     body: [
       { type: 'list', items: [
@@ -3334,14 +3334,14 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t03', title: 'Applicability and who may list',
+    id: 'smcf-13-t03', title: 'Applicability',
     key: 'The Regulations cover IPOs and FPOs of specified securities, listing by start-ups and SMEs, secondary listings, SPAC IPOs, rights and preferential issues, depository receipts, debt securities and ESG debt; any issuer must be validly incorporated, operate under its constitution and list in line with its home law, and is barred if it or its promoters, promoter group, controlling shareholders, directors or selling shareholders are debarred from the capital market, wilful defaulters or fugitive economic offenders.',
     body: [
       { type: 'p', text: 'Securities to be listed must be freely transferable and held in demat form. IFSCA may add other securities to the list of what can be issued and listed.' }
     ]
   },
   {
-    id: 'smcf-13-t04', title: 'Initial public offer in the IFSC',
+    id: 'smcf-13-t04', title: 'Initial Public Offer',
     key: 'An issuer may make an IPO if it has operating revenue of at least US$20 million in the preceding year or an average consolidated pre-tax profit of at least US$1 million over three years, and has been in business at least three years before filing; the issue must be at least US$15 million, and it succeeds only if at least 75% is subscribed by at least 200 subscribers.',
     body: [
       { type: 'p', text: 'The module’s round-up lists the three conditions with “or”; the Regulations read the revenue and profit tests as alternatives, with the three-year business history required in addition.' },
@@ -3349,7 +3349,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t05', title: 'Follow-on offers, fast track and rights or preferential issues',
+    id: 'smcf-13-t05', title: 'Further public offer',
     key: 'A listed issuer may make a follow-on offer with merchant bankers as lead managers and full, true disclosures; shares offered for sale must have been held for a year before filing (with exceptions for merger shares and bonus shares on year-old holdings); a fast-track FPO is open to issuers listed 18 months with three years’ clean compliance, no pending IFSCA show-cause notice, no qualified audit opinions and no disclosed material irregularities; rights and preferential issues follow exchange and IFSCA requirements.',
     body: [
       { type: 'list', items: [
@@ -3361,7 +3361,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t06', title: 'Listing by start-ups and SMEs',
+    id: 'smcf-13-t06', title: 'Start-ups and small and medium enterprises (SMEs)',
     key: 'A start-up may list with or without a public offer if it files within ten years of incorporation, its turnover has never exceeded US$20 million in any year, and it is innovating or has high potential for jobs or wealth creation; an SME may list if its turnover has never exceeded US$50 million; public issues are US$2–15 million with reservations of up to 20% for employees, directors and shareholders of listed group companies, and need 75% subscription from at least 50 subscribers.',
     body: [
       { type: 'list', items: [
@@ -3373,7 +3373,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t07', title: 'Special purpose acquisition companies: concept and eligibility',
+    id: 'smcf-13-t07', title: 'Special purpose acquisition company (SPAC)',
     key: 'A SPAC is a shell company with no operating business that raises money through an IPO, keeps it in escrow and then acquires an operating business; a SPAC from the IFSC, India or a foreign jurisdiction may list in the IFSC if no target has been identified before the IPO, it has redemption and liquidation provisions, and its sponsor has a disclosed track record in SPACs, business combinations, fund management or merchant banking; the IPO must be at least US$50 million and sponsors hold 15–20% of post-issue capital.',
     body: [
       { type: 'p', text: 'SPACs boomed in the US as an alternative to a traditional IPO. The parties are the sponsors or founders, investors, underwriters and institutional PIPE investors who add money at the acquisition. The cycle runs: formation, IPO, proceeds into escrow, search for a target, shareholder vote on the combination, and liquidation if no deal closes within 36 months of listing.' },
@@ -3385,7 +3385,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t08', title: 'SPAC investor protection: escrow, vote, redemption and liquidation',
+    id: 'smcf-13-t08', title: 'Protection to investors of SPAC IPO through escrow account',
     key: 'All SPAC IPO proceeds sit in an interest-bearing escrow controlled by an independent custodian, invested only in short-term investment-grade liquid instruments; the business combination needs approval of a majority of non-sponsor shareholders after a detailed prospectus, dissenters and holders on a change of control can redeem for their pro rata share of escrow, the target must be worth at least 80% of escrow, there may be no related-party link with sponsors, the deal must close within 36 months, and sponsors’ and the target’s insiders are locked in for a year.',
     body: [
       { type: 'list', items: [
@@ -3399,7 +3399,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t09', title: 'Secondary listing',
+    id: 'smcf-13-t09', title: 'Secondary listing of specified securities',
     key: 'A company already listed in India (outside the IFSC) or in a foreign jurisdiction may list its specified securities on an IFSC exchange without a public offer by applying in the manner the exchange specifies and meeting its and IFSCA’s requirements, or with a public offer, in which case the IPO rules on lead managers, in-principle approval, offer document, pricing, size, subscription, underwriting, allotment and listing apply.',
     body: [
       { type: 'p', text: 'Secondary listing lets a company already trading at home reach investors who prefer to deal in dollars in GIFT City without moving its primary listing. Without an offer, no new money is raised: existing shares or DRs simply become tradable on the IFSC exchange. With an offer, the company raises fresh capital and must meet the full IPO process, including a lead manager’s due diligence on the offer document.' },
@@ -3411,7 +3411,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t10', title: 'Depository receipts in the IFSC',
+    id: 'smcf-13-t10', title: 'Depository receipts',
     key: 'A company incorporated in India (outside the IFSC) or a foreign jurisdiction may issue DRs if it is authorised to and its home law permits; the underlying securities must be freely transferable, in demat, fully paid, free of liens, ranking pari passu and listed at home before the DRs list; an IPO of DRs must be at least US$700,000, priced with the lead manager or by book building, open three to ten working days, with allotment, payment and refunds within five working days; DRs already listed elsewhere may list without an offer.',
     body: [
       { type: 'list', items: [
@@ -3422,7 +3422,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t11', title: 'Listing debt securities in the IFSC',
+    id: 'smcf-13-t11', title: 'Listing of debt securities',
     key: 'IFSC exchanges may list debt (standalone issues or medium-term note programmes) issued by IFSC entities, by Indian or foreign issuers in any currency other than the rupee, by supranational, multilateral or statutory bodies, by municipalities and government-notified SPVs (for example for smart cities), by sovereign-guaranteed issuers, and masala bonds; IFSC-incorporated issuers must list their debt, private placements need a minimum of US$100,000 per investor, ratings may come from IFSCA-registered, Indian or foreign agencies and must be disclosed if obtained.',
     body: [
       { type: 'list', items: [
@@ -3433,7 +3433,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t12', title: 'ESG debt securities',
+    id: 'smcf-13-t12', title: 'Environment, social and governance (ESG) debt securities',
     key: 'Green bonds fund projects with environmental benefits, social bonds fund projects for groups such as the poor, marginalised, unemployed, women, disabled and displaced, sustainability bonds combine both, and sustainability-linked bonds tie the coupon to the issuer’s performance on set KPIs while the money may go to general purposes; labels must align with ICMA principles, the Climate Bonds Standard, ASEAN or EU standards, an Indian authority’s framework or other international standards, and an independent external reviewer is mandatory.',
     body: [
       { type: 'list', items: [
@@ -3444,7 +3444,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t13', title: 'Listing obligations in the IFSC',
+    id: 'smcf-13-t13', title: 'Listing Obligations and Disclosure Requirements under IFSCA (Issuance and Listing of Securities) Regulations, 2021',
     key: 'An IFSC-listed entity must prepare information under applicable accounting standards with an independent, qualified auditor, give exchanges and investors timely, accurate, plain-language and non-misleading information through channels with equal access, file periodic and event-based reports on time, and appoint a qualified company secretary as compliance officer responsible for conformity, coordination with IFSCA, exchanges and depositories, and the correctness of filings.',
     body: [
       { type: 'list', items: [
@@ -3455,7 +3455,7 @@ LEARN.smcf['smcf-13'] = [
     ]
   },
   {
-    id: 'smcf-13-t14', title: 'Sustainable finance and fund management at the IFSC',
+    id: 'smcf-13-t14', title: 'Sustainable Finance at IFSC',
     key: 'IFSCA has a strategy for sustainable finance across capital markets, banking, insurance and fintech, helped by the IFSC’s cost and tax advantages — ESG-labelled debt listed on IFSC exchanges reached US$5,234 million in 2021–22 — and it replaced the SEBI-derived rules for AIFs, REITs, InvITs and portfolio managers with a single IFSCA (Fund Management) Regulations, 2022, based on the report of an expert committee chaired by Nilesh Shah submitted on 31 January 2022.',
     body: [
       { type: 'p', text: 'Funds in the IFSC were first governed by the SEBI AIF Regulations, with separate IFSCA frameworks later issued for REITs, InvITs and portfolio management, and nothing yet for funds aimed at non-institutional investors. The expert committee recommended a unified fund-management regime in line with other global centres. The module says the draft was approved in March 2022; the Regulations were notified in April 2022 and took effect on 1 May 2022, and IFSCA replaced them with the IFSCA (Fund Management) Regulations, 2025. Check the current version for registration categories and scheme thresholds.' }
@@ -3469,7 +3469,7 @@ LEARN.smcf['smcf-13'].cases = {
 /* ───────────── Chapter 14 · Raising of Funds from Debt and Procedural Aspects ───────────── */
 LEARN.smcf['smcf-14'] = [
   {
-    id: 'smcf-14-t01', title: 'Why India needs a corporate bond market',
+    id: 'smcf-14-t01', title: 'Introduction',
     key: 'A deep corporate bond market supplements bank credit with long-term money, steadies financing when equity markets are volatile, lets firms match asset and liability maturities and makes the economy less exposed to volatile capital flows; it gained urgency as banks’ bad loans rose and infrastructure needs grew, and regulators have added partial credit enhancement by banks, information repositories, electronic book building, tighter rating standards, ISIN consolidation, tri-party repo and removal of the 1% security deposit for public debt issues.',
     body: [
       { type: 'p', text: 'Banks remain India’s main lenders, but top-rated firms increasingly borrow through bonds. Infrastructure in particular needs very long-dated money that banks, funded by short-term deposits, cannot comfortably provide. A debenture or bond lets a company borrow directly from investors for a fixed term at a coupon; non-convertible debentures usually pay higher rates than convertible ones because they carry no equity upside.' },
@@ -3483,7 +3483,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t02', title: 'The debt market and its segments',
+    id: 'smcf-14-t02', title: 'Debt market',
     key: 'India’s debt market has a government securities segment (Central and State Government securities, treasury bills, zero coupon and floating rate bonds), which dominates outstanding issues and trading, and a corporate segment of financial-institution bonds, PSU bonds and corporate debentures; government securities trade on the RBI’s Negotiated Dealing System, while corporate bonds, mostly privately placed, are now usually listed on BSE or NSE and held in demat with NSDL or CDSL.',
     body: [
       { type: 'list', items: [
@@ -3494,7 +3494,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t03', title: 'Regulatory framework for debt securities',
+    id: 'smcf-14-t03', title: 'Regulatory Framework for debt securities',
     key: 'Debentures are governed by s.71 of the Companies Act with Rule 18 of the Share Capital and Debentures Rules; convertible debt follows ICDR disclosure norms for the equity it converts into; listed non-convertible securities follow Chapter V (Regulations 49–62) of LODR; and issue and listing follow the SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021, notified 9 August 2021, which merged the 2008 debt securities and 2013 NCRPS regulations, with a single operational circular (first 10 August 2021, revised since) and the Debenture Trustee Regulations, 1993 alongside RBI rules.',
     body: [
       { type: 'list', items: [
@@ -3505,7 +3505,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t04', title: 'Main reforms under the NCS Regulations',
+    id: 'smcf-14-t04', title: 'Major reforms under the SEBI NCS Regulations',
     key: 'The NCS Regulations let even a newly incorporated entity (other than an unlisted REIT or InvIT) list privately placed debt if it issues only to QIBs on the EBP platform; removed the AA- rating and three-year tenure floors for public NCRPS, the four-issue cap per shelf prospectus and the ₹100 crore minimum for public debt; cut the abridged prospectus to about ten pages; made debenture trustees and their due diligence mandatory even for private placements; allowed call and put options in private placements with a 12-month exercise gap; and made EBP compulsory for private placements of ₹50 crore or more a year.',
     body: [
       { type: 'list', items: [
@@ -3519,7 +3519,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t05', title: 'Debentures under the Companies Act and their types',
+    id: 'smcf-14-t05', title: 'Debentures',
     key: 'A debenture (s.2(30)) includes debenture stock, bonds and any instrument evidencing a company’s debt, secured or not; under s.71 convertible debentures need a special resolution, debentures cannot carry votes, a debenture redemption reserve is created where the Rules require, debenture trustees are mandatory when offering to the public or more than 500 members, and the Tribunal can restrain further borrowing or order redemption; debentures are classed by security, tenure, convertibility and negotiability.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '71', name: 'Debentures', text: '(1) A company may issue debentures with an option to convert them into shares, wholly or partly, at redemption, if approved by special resolution. (2) No debentures shall carry voting rights. (4) A debenture redemption reserve shall be created out of profits available for dividend, to be used only for redemption. (5) No prospectus or offer to the public or to more than 500 members shall be made unless debenture trustees are appointed. (7) A clause exempting a trustee from liability for breach of trust where he fails to show due care is void, subject to exemptions agreed by holders of three-fourths in value. (9) If the trustee concludes that assets are or may become insufficient, it may petition the Tribunal to restrict further liabilities. (10) On failure to redeem or pay interest, the Tribunal may order immediate redemption. (11) A contract to take up and pay for debentures may be enforced by specific performance.' },
@@ -3532,7 +3532,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t06', title: 'Market-linked debentures',
+    id: 'smcf-14-t06', title: 'Market Linked Debentures',
     key: 'Market-linked debentures return the principal with a coupon tied to equity indices, derivatives, MIBOR, inflation or other benchmarks rather than a fixed rate; only principal-protected instruments count as debt securities under the NCS Regulations, the issuer needs net worth of at least ₹100 crore, ratings carry the prefix “PP-MLD”, and the offer document must show a scenario analysis, model-risk and credit-risk warnings, annualised returns, valuation sources, distributor commissions and premature redemption terms.',
     body: [
       { type: 'p', text: 'A plain NCD pays a fixed coupon and repays principal at maturity. An MLD is a structured product: when the market does well it can beat an NCD; when it does badly the return can be nil, although the principal remains protected (subject to the issuer’s credit). Investors therefore take model risk, because the payoff depends on derivative hedges that may not behave as the models predict.' },
@@ -3540,7 +3540,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t07', title: 'Bonds: kinds and risks',
+    id: 'smcf-14-t07', title: 'Different Kinds of Bonds',
     key: 'A bond is a debt instrument under which the issuer repays the face value at maturity and pays a coupon, usually half-yearly or yearly; kinds include fixed-rate, floating-rate, inflation-indexed, perpetual, callable and puttable, zero-coupon, convertible, green, municipal, secured or unsecured bonds and government securities; investors face interest rate, credit, inflation, reinvestment and liquidity risk.',
     body: [
       { type: 'list', items: [
@@ -3563,7 +3563,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t09', title: 'Electronic Book Provider mechanism: who and what',
+    id: 'smcf-14-t09', title: 'Electronic Book Provider (EBP) Mechanism',
     key: 'Most corporate bonds are privately placed, and before 2016 they were negotiated by telephone with little transparency; SEBI’s circular of 21 April 2016 created the Electronic Book Provider platform for online bidding and allotment, now compulsory for private placements of debt and NCRPS of ₹50 crore or more in a year (single, shelf or cumulative issues, including green shoe), for all placements by issuers under three years old, and for regulatory capital instruments of banks and NBFCs; QIBs and non-QIBs authorised by the issuer may bid.',
     body: [
       { type: 'list', items: [
@@ -3578,7 +3578,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t10', title: 'EBP bidding, allotment, settlement and withdrawal',
+    id: 'smcf-14-t10', title: 'Primary Issuance of Debt Securities - EBP Mechanism',
     key: 'Bidding runs 9 a.m. to 5 p.m. on exchange working days for at least an hour, announced a working day ahead; bids are anonymous and in price, coupon (four decimals) or spread; in the last ten minutes bids may only improve; allotment follows price-time or yield-time priority on a uniform or multiple yield basis, pro rata on ties; an anchor portion up to 30% of the base issue may be allotted at the issuer’s discretion; pay-in is T+1 or T+2 via clearing corporation or escrow; defaulting bidders are barred for 30 days, and an issuer that withdraws without good reason for seven days.',
     body: [
       { type: 'list', items: [
@@ -3594,7 +3594,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t11', title: 'Request for Quote platform for secondary trades',
+    id: 'smcf-14-t11', title: 'Secondary Market for Debt Securities: Request for Quote (RFQ) Platform',
     key: 'Corporate bonds trade mostly over the counter, negotiated bilaterally and reported for settlement; since February 2020 BSE and NSE run Request for Quote platforms on which an initiator, named or anonymous, seeks quotes from one counterparty or all participants, deals are agreed on screen with an audit trail and settled straight through, and SEBI requires mutual funds, AIFs and portfolio managers (and IRDAI requires insurers) to route a set share of their corporate bond trades through RFQ.',
     body: [
       { type: 'list', items: [
@@ -3606,7 +3606,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t12', title: 'Issue compliances under the NCS Regulations and the CS’s role',
+    id: 'smcf-14-t12', title: 'Compliances as per SEBI NCS Regulations',
     key: 'For listed NCS issues — especially private placements, where no merchant banker is compulsory — the company secretary as compliance officer ensures in-principle approval, ISIN and depository arrangements, a debenture trustee and trust deed, a registrar, at least one credit rating, a recovery expense fund of 0.01% of the issue (up to ₹25 lakh), SEBI fees, working-day payments on an actual/actual basis, DRR or CRR, security and DLT-based covenant monitoring, EBP use, eligibility checks on promoters and directors, fair treatment of applicants, true and complete disclosures, honest advertising and no incentives.',
     body: [
       { type: 'list', items: [
@@ -3624,7 +3624,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t13', title: 'Green debt securities: definition',
+    id: 'smcf-14-t13', title: 'Green Debt Securities',
     key: 'Regulation 2(1)(q) of the NCS Regulations, as revised from February 2023, defines a green debt security as debt raised for renewable and sustainable energy, clean transport, climate adaptation, energy efficiency and green buildings, sustainable waste management, sustainable land use, biodiversity, pollution prevention (including India Cooling Action Plan sectors), circular economy products, blue bonds for water and the sustainable maritime economy, yellow bonds for solar energy and its supply chain, and transition bonds for moving to more sustainable operations in line with India’s NDCs.',
     body: [
       { type: 'p', text: 'Under the earlier framework, fifteen green issues raised about ₹4,539 crore over five years for renewable energy, low-carbon transport, sustainable land use, water and waste management, adaptation, efficiency and biodiversity.' },
@@ -3632,7 +3632,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t14', title: 'Disclosures and duties for green debt issuers',
+    id: 'smcf-14-t14', title: 'Disclosure requirements for issue and listing of green debt securities',
     key: 'SEBI’s circular of 6 February 2023 requires a green debt issuer to disclose its environmental objectives, project selection process and taxonomies, tracking system, projects (including refinancing) and financing/refinancing split, temporary use of unallocated money, and environmental and social risks with mitigation; after listing it reports utilisation verified by an external auditor, unutilised proceeds, project lists, impact metrics and BRSR Principle 6 data; it appoints an independent third-party reviewer, and uses proceeds only for the stated green purposes.',
     body: [
       { type: 'list', items: [
@@ -3646,7 +3646,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t15', title: 'Greenwashing and transition bonds',
+    id: 'smcf-14-t15', title: 'Green Bonds and Greenwashing',
     key: 'Greenwashing means false, misleading, unsupported or incomplete claims about sustainability; SEBI’s dos and don’ts of 3 February 2023 require green issuers to keep checking that their transition path actually reduces harm, never use green bond money for non-green purposes (disclosing any misuse and, if a majority of holders want, redeeming early), avoid misleading labels, hidden trade-offs and cherry-picked data, quantify negative externalities and never falsely claim third-party certification; transition bonds, under SEBI’s circular of 4 May 2023, carry the label “GB-T” and a published transition plan.',
     body: [
       { type: 'list', items: [
@@ -3658,7 +3658,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t16', title: 'Municipal bonds',
+    id: 'smcf-14-t16', title: 'Municipal Bonds',
     key: 'Municipal debt securities are non-convertible debt of municipalities constituted under Article 243Q of the Constitution, issued under the SEBI (Issue and Listing of Municipal Debt Securities) Regulations, 2015, which set eligibility for public issues, listing for public and private issues, trading conditions and duties of issuers and intermediaries; since 2017 about a dozen city issues have raised roughly ₹2,000 crore for water supply, sewage treatment, waste and housing projects, and a municipality may issue a green bond if it meets the NCS green definition.',
     body: [
       { type: 'list', items: [
@@ -3671,7 +3671,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t17', title: 'Inter-corporate and public deposits',
+    id: 'smcf-14-t17', title: 'Deposits',
     key: 'Inter-corporate deposits are unsecured, largely unregulated loans between companies at rates above bank rates; public deposits by companies are governed by ss.73–76 of the Companies Act and the Acceptance of Deposits Rules, 2014, which define deposit widely but exclude listed categories, and allow only eligible public companies (net worth of ₹100 crore or turnover of ₹500 crore, with a special resolution filed with the ROC) to invite deposits from the public, for six to 36 months, with a deposit repayment reserve of 20% of next year’s maturities.',
     body: [
       { type: 'list', items: [
@@ -3684,7 +3684,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t18', title: 'NBFCs: definition, registration and RBI powers',
+    id: 'smcf-14-t18', title: 'Non-banking financial companies (NBFCs)',
     key: 'An NBFC is a company whose principal business is lending, investing in securities, leasing, hire-purchase, insurance or chits (or receiving deposits, for residuary NBFCs), not agriculture, industry, trading in goods, services or real estate; principal business means financial assets above 50% of total assets and financial income above 50% of gross income; it needs RBI registration under s.45-IA and net owned funds now being raised to ₹10 crore by March 2027; unlike banks, it cannot take demand deposits, issue cheques on itself or offer DICGC insurance.',
     body: [
       { type: 'list', items: [
@@ -3697,7 +3697,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t19', title: 'Scale-based regulation, asset classification and governance of NBFCs',
+    id: 'smcf-14-t19', title: 'Classification of NBFCs',
     key: 'From 1 October 2022 RBI regulates NBFCs in four layers — base (non-deposit NBFCs under ₹1,000 crore, P2P, account aggregators, holding companies, NBFCs without public funds), middle (deposit-takers, non-deposit NBFCs of ₹1,000 crore or more, CICs, IFCs, HFCs, primary dealers, IDFs), upper (the top ten by size plus others RBI identifies) and an empty top layer — with layer-wise governance, a ₹1 crore cap per borrower on IPO financing, a risk management committee, a director with banking or NBFC experience, loan-to-director policies, ICAAP, core financial systems and NPA recognition tightened to 90 days for base-layer NBFCs by March 2026.',
     body: [
       { type: 'list', items: [
@@ -3710,7 +3710,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t20', title: 'Bank finance: fund-based facilities',
+    id: 'smcf-14-t20', title: 'Bank finance- most common way of funding for corporates',
     key: 'Banks lend through fund-based facilities that pay out cash at once and earn interest or discount — term loans, overdrafts (clean or secured), cash credit against pledge or hypothecation of stock and receivables up to drawing power, bills purchased or discounted, and finance to leasing companies — and through non-fund facilities such as guarantees and letters of credit that earn commission; banks may give non-fund facilities to customers borrowing from no bank only with similar appraisal and reporting to credit bureaus.',
     body: [
       { type: 'list', items: [
@@ -3724,7 +3724,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t21', title: 'Export and import finance',
+    id: 'smcf-14-t21', title: 'Credit facilities (fund based) granted to the exporters by banks',
     key: 'Under RBI’s export credit scheme (since 1967) exporters get pre-shipment (packing) credit to buy, make and pack goods, usually for up to 360 days at concessional rates, and post-shipment credit from shipment until proceeds arrive, by purchase, discount or negotiation of export bills or advances against bills or incentives, in rupees or foreign currency (PCFC and PSCFC); deemed exports to aid-funded projects, SEZs and the like qualify too; importers may use buyers’ credit from overseas banks, suppliers’ credit from the seller, or ECBs.',
     body: [
       { type: 'list', items: [
@@ -3738,7 +3738,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t22', title: 'Loans against securities and property, and credit default swaps',
+    id: 'smcf-14-t22', title: 'Loan against securities',
     key: 'A loan against securities is a secured overdraft against pledged shares, mutual fund units, bonds, NSCs or insurance policies, usually for a year, with interest only on the amount used and the borrower keeping dividends and bonuses (equity at about 50% of value); a loan against property lends 50–65% of a property’s value under a mortgage for 10–15 years; a credit default swap transfers credit risk from a protection buyer, who pays a premium, to a protection seller, who compensates for loss on a credit event, now under RBI’s Credit Derivatives Directions, 2022.',
     body: [
       { type: 'list', items: [
@@ -3749,7 +3749,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t23', title: 'Bill discounting, forfaiting and factoring',
+    id: 'smcf-14-t23', title: 'Discounting',
     key: 'Bill discounting turns an accepted trade bill into cash at once, less interest; forfaiting is non-recourse discounting of medium- and long-term export receivables (three to ten years), usually co-accepted (“avalised”) by the importer’s bank, which EXIM Bank facilitates; factoring is the sale of short-term receivables to a factor that typically advances 70–90% at once and pays the balance less charges on collection, with recourse, non-recourse, maturity, advance, undisclosed and invoice-discounting variants.',
     body: [
       { type: 'list', items: [
@@ -3763,7 +3763,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t24', title: 'Assessing working capital needs',
+    id: 'smcf-14-t24', title: 'Working capital finance',
     key: 'Working capital is current assets less current liabilities, needed to finance the operating cycle from buying materials to collecting receivables; banks assess it by the operating cycle method, the Nayak Committee turnover method (25% of projected turnover for limits up to ₹5 crore for small units, of which the borrower brings 5% and the bank lends 20%), the Tandon Committee’s maximum permissible bank finance (three methods), the Chore Committee’s mandate of Tandon’s second method, and cash budgets for seasonal businesses.',
     body: [
       { type: 'list', items: [
@@ -3777,7 +3777,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t25', title: 'Letters of credit: types, parties and documents',
+    id: 'smcf-14-t25', title: 'Letter of Credit',
     key: 'A letter of credit is a bank’s undertaking, issued at the buyer’s request, to pay the seller against documents that strictly comply with its terms; credits may be sight or usance (acceptance), irrevocable (the default; revocable credits are no longer recognised under UCP 600), confirmed, back-to-back, transferable (once), red clause (advance before shipment), green clause (advance plus warehousing and insurance), standby or revolving; the parties are applicant, issuing, advising, confirming, negotiating and reimbursing banks and the beneficiary; banks deal only in documents.',
     body: [
       { type: 'list', items: [
@@ -3790,7 +3790,7 @@ LEARN.smcf['smcf-14'] = [
     ]
   },
   {
-    id: 'smcf-14-t26', title: 'Bank guarantees, standby credits and appraising non-fund limits',
+    id: 'smcf-14-t26', title: 'Bank Guarantee',
     key: 'A bank guarantee is the bank’s promise to pay a beneficiary if its customer fails to perform — financial guarantees in place of earnest money or deposits, performance guarantees for contracts and warranties, and deferred payment guarantees for instalments on capital goods — normally for no more than ten years without a Board policy; a standby LC is a more formal, guarantee-like credit paid on proof of default; an LC makes sure a deal proceeds, while a guarantee pays only if it fails; banks appraise LC and guarantee limits like fund-based limits.',
     body: [
       { type: 'list', items: [
@@ -3819,7 +3819,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t02', title: 'IFC: history and mission',
+    id: 'smcf-15-t02', title: 'History of IFC',
     key: 'The International Finance Corporation, founded in 1956 with US$100 million of capital as a member of the World Bank Group, is the largest global development institution focused exclusively on the private sector in developing countries; its mission is to advance economic development by encouraging private enterprise, it coined the term “emerging markets”, works in more than 100 countries, is owned by member governments but is financially autonomous, and invests without taking part in management.',
     body: [
       { type: 'p', text: 'IFC’s first investment, in September 1957, was a US$2 million, 15-year loan to the Brazilian affiliate of Siemens. Early loans followed for steel plants in India and Pakistan, textiles in El Salvador and cement in Thailand; its first African investment (1960) was a US$2.8 million package for Kilombero Sugar in Tanzania. It has since delivered roughly US$250 billion to businesses in emerging markets.', ref: 'cs-01' },
@@ -3833,7 +3833,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t03', title: 'IFC: functions and financial products',
+    id: 'smcf-15-t03', title: 'Functions of IFC',
     key: 'IFC offers loans for its own account (A-loans), syndicated loans in which commercial banks lend under its umbrella (B-loans), equity and quasi-equity, risk management products and partial credit guarantees, often channelled through financial intermediaries that on-lend to small and medium enterprises, plus advisory services funded with donor partners; financing and advice are tailored to each project, but most of the money and all management responsibility stay with the private owners.',
     body: [
       { type: 'list', items: [
@@ -3847,7 +3847,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t04', title: 'How IFC funds itself: bonds and notes',
+    id: 'smcf-15-t04', title: 'Funding by IFC',
     key: 'IFC raises money as a triple-A issuer through global benchmark bonds (US dollar, SOFR floating-rate, Australian dollar, sterling, New Zealand dollar), discount notes (since June 2009, in US dollars and renminbi, for trade and short-term local-currency finance), green bonds (programme since 2010), social bonds (since 2017, aligned with ICMA’s Social Bond Principles), medium-term and structured notes (minimum US$3 million, one to 30 years), uridashi notes, private placements and local-currency bonds that help develop domestic markets.',
     body: [
       { type: 'list', items: [
@@ -3860,7 +3860,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t05', title: 'IFC and the Sustainable Development Goals',
+    id: 'smcf-15-t05', title: 'IFC’s strategic alignment with the SDGs',
     key: 'IFC aims to “create markets”: show innovative business models others can copy, increase competition, improve business regulation and build skills, so its impact reaches beyond its own balance sheet; under the World Bank Group’s Maximizing Finance for Development approach, with the World Bank and MIGA, it mobilises private capital to save scarce public money, and it measures contribution to the SDGs through project outcomes (direct, indirect and environmental and social effects) and market creation.',
     body: [
       { type: 'list', items: [
@@ -3871,7 +3871,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t06', title: 'Asian Development Bank: role and areas of work',
+    id: 'smcf-15-t06', title: 'Asian Development Bank',
     key: 'The Asian Development Bank, conceived in the early 1960s and set up in 1966 with headquarters in Manila, works for a prosperous, inclusive, resilient and sustainable Asia and the Pacific while continuing to fight extreme poverty; it gives loans, technical assistance, grants and equity investments through public and private operations, and maximises impact through policy dialogue, advisory services and co-financing from official, commercial and export credit sources; the module puts its membership at 68 (49 regional, 19 non-regional).',
     body: [
       { type: 'list', items: [
@@ -3882,7 +3882,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t07', title: 'ADB private sector financing: loans and fees',
+    id: 'smcf-15-t07', title: 'Financing and Investment by Asian Development Banks',
     key: 'ADB’s nonsovereign operations finance private, state-owned or sub-sovereign entities without a government guarantee (or with one that does not let ADB cross-default the sovereign’s other loans) through loans, guarantees and equity; its loans may be senior, subordinated or mezzanine, in hard or (selectively) local currency, floating at a spread over SOFR or Euribor or fixed at the swap equivalent, with a front-end fee, a commitment fee on undisbursed amounts, a due-diligence fee, reimbursement of out-of-pocket costs and appropriate security.',
     body: [
       { type: 'list', items: [
@@ -3907,7 +3907,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t09', title: 'IMF: purpose, mission and objectives',
+    id: 'smcf-15-t09', title: 'International monetary fund',
     key: 'The International Monetary Fund, created at Bretton Woods in 1944 after the Depression by 44 countries (29 at its 1945 founding) and now with 191 members, exists to keep the international monetary system of exchange rates and payments stable; since 2012 its mandate covers all macroeconomic and financial-sector issues bearing on global stability, and it works through surveillance of the global and member economies, lending to countries with balance-of-payments problems, and capacity development.',
     body: [
       { type: 'list', items: [
@@ -3919,7 +3919,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t10', title: 'IMF lending and why countries need it',
+    id: 'smcf-15-t10', title: 'Financial Assistance by IMF',
     key: 'IMF loans give a country breathing room to adjust in an orderly way when it faces a balance-of-payments crisis (it cannot pay for essential imports or service external debt), a financial crisis (illiquid or insolvent institutions) or a fiscal crisis (excessive deficits and debt), whether caused by domestic policy errors such as an overvalued fixed exchange rate or by external shocks such as commodity swings, disasters, capital-flow reversals or COVID-19; it also gives precautionary credit lines to prevent crises, with conditions on policy.',
     body: [
       { type: 'list', items: [
@@ -3931,7 +3931,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t11', title: 'IMF resources: quotas, NAB and bilateral borrowing',
+    id: 'smcf-15-t11', title: 'IMF Resources',
     key: 'The IMF’s money comes first from member quotas, set by each country’s relative economic weight and reviewed periodically (the 14th review, effective 2016, took quotas to SDR 477 billion; India holds about 2.75% of quotas and 2.63% of votes), then from the New Arrangements to Borrow as a second line of defence, and bilateral borrowing agreements as a third, each activated with support of 85% of participating creditors.',
     body: [
       { type: 'list', items: [
@@ -3942,7 +3942,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t12', title: 'The World Bank Group and its five institutions',
+    id: 'smcf-15-t12', title: 'World Bank',
     key: 'The World Bank, headquartered in Washington and affiliated with the UN, is the largest source of development finance; its Group has five parts: IBRD (market-rate loans to middle-income and creditworthy poorer countries), IDA (interest-free or very low-cost long-term credits and grants to the poorest), IFC (private sector), MIGA (guarantees for foreign investors against non-commercial risks such as expropriation, war or currency inconvertibility) and ICSID (conciliation and arbitration of investor–state disputes).',
     body: [
       { type: 'list', items: [
@@ -3954,7 +3954,7 @@ LEARN.smcf['smcf-15'] = [
     ]
   },
   {
-    id: 'smcf-15-t13', title: 'World Bank Group priorities',
+    id: 'smcf-15-t13', title: 'Priorities of World Bank Group',
     key: 'The Group’s priorities include climate change (it is the largest multilateral funder of climate investment in developing countries), food security (resilient food systems, nutrition-sensitive agriculture and food safety) and human capital, through the Human Capital Project, which helps countries invest in nutrition, health, education, jobs and skills (86 countries were taking part by October 2022).',
     body: [
       { type: 'list', items: [
@@ -3976,7 +3976,7 @@ LEARN.smcf['smcf-15'].cases = {
 /* ───────────── Chapter 16 · Foreign Funding – Instruments, Laws and Procedures ───────────── */
 LEARN.smcf['smcf-16'] = [
   {
-    id: 'smcf-16-t01', title: 'Raising money abroad: euro equity and euro debt',
+    id: 'smcf-16-t01', title: 'Euro issue',
     key: 'Indian companies may raise foreign currency from commercial banks, international agencies and development banks, and international capital markets; money raised abroad in foreign currency is called euro equity (shares listed abroad, usually through ADRs and GDRs) or euro debt (ECBs, FCCBs and FCEBs), and each instrument has its own Indian framework under FEMA, RBI’s ECB directions, the Depository Receipts Scheme, 2014, the FCCB Scheme, 1993, the FCEB Scheme, 2008, the Companies Act and SEBI rules.',
     body: [
       { type: 'list', items: [
@@ -3987,7 +3987,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t02', title: 'ECB framework: forms, borrowers and lenders',
+    id: 'smcf-16-t02', title: 'ECB framework',
     key: 'External commercial borrowings are commercial loans that eligible residents raise from recognised non-residents, within limits on maturity, end-use and all-in cost that apply together; since 2019 there are two tracks — foreign currency ECB (loans, notes, bonds, non-convertible or optionally convertible preference shares, trade credit beyond three years, FCCBs, FCEBs, financial leases) and rupee ECB (the same, plus rupee-denominated “masala” bonds issued abroad); any entity eligible to receive FDI may borrow, plus port trusts, SEZ units, SIDBI and EXIM Bank, and registered microfinance entities for rupee ECB.',
     body: [
       { type: 'list', items: [
@@ -4000,14 +4000,14 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t03', title: 'Minimum maturity of ECBs',
+    id: 'smcf-16-t03', title: 'Maturity Period',
     key: 'The minimum average maturity is 3 years, with no call or put exercisable earlier; it is 1 year for manufacturing companies borrowing up to US$50 million a year; 5 years for ECB from a foreign equity holder for working capital, general corporate purposes or repaying rupee loans, and for working capital or general corporate purposes (or NBFC on-lending for them); 7 years for repaying domestic rupee loans taken for capital expenditure; and 10 years for repaying rupee loans taken for other purposes; for the 5-, 7- and 10-year categories, foreign branches of Indian banks may not lend and the maturity is absolute.',
     body: [
       { type: 'example', text: 'A borrower takes a US$30 million ECB repayable in three equal instalments at the end of years 2, 4 and 6. Average maturity = (10 × 2 + 10 × 4 + 10 × 6) ÷ 30 = 4 years. That satisfies the 3-year floor for, say, capital expenditure, but not the 5-year floor if the money is for working capital, or the 7-year floor if it repays a rupee capex loan. Restructuring the repayments to years 6, 7 and 8 gives an average of 7 years, which would qualify for refinancing a rupee capex loan.' }
     ]
   },
   {
-    id: 'smcf-16-t04', title: 'All-in cost, end-use and hedging',
+    id: 'smcf-16-t04', title: 'All-in-cost ceiling',
     key: 'The all-in-cost ceiling for new foreign currency ECBs is the benchmark rate plus 500 basis points (550 bps for older LIBOR loans moved to an alternative rate) and for rupee ECBs the benchmark plus 450 bps, with prepayment or penal charges of up to 2% outside the ceiling; ECB money may not be used for real estate, capital market or equity investment, or (except in the permitted maturity categories) working capital, general corporate purposes or rupee loan repayment; infrastructure companies must hedge 70% of ECBs with average maturity under five years, principal and coupon, from day one, with at least one-year rolling hedges.',
     body: [
       { type: 'list', items: [
@@ -4021,7 +4021,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t05', title: 'ECB limits, guarantees, security and parking',
+    id: 'smcf-16-t05', title: 'Limit and Leverage',
     key: 'Under the automatic route an eligible borrower may raise up to US$750 million a year (the temporary US$1.5 billion expired with 2022), and ECB from a direct foreign equity holder is capped at seven times equity unless total ECB is within US$5 million; Indian banks, financial institutions and NBFCs may not guarantee ECBs or invest in FCCBs or FCEBs; AD banks may allow charges over immovable, movable and financial assets and guarantees for overseas lenders; proceeds for foreign spending may be parked abroad in highly rated liquid assets, and rupee spending must be repatriated, with term deposits in India allowed for up to 12 months.',
     body: [
       { type: 'list', items: [
@@ -4034,7 +4034,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t06', title: 'ECB procedure, reporting and powers of AD banks',
+    id: 'smcf-16-t06', title: 'Procedure of Raising ECB',
     key: 'ECBs within the framework go through the automatic route by filing Form ECB with the designated AD Category I bank, which forwards it to RBI for a Loan Registration Number before any drawdown; others go to RBI (via an Empowered Committee above set thresholds); changes are reported within seven days by revised Form ECB, actual transactions monthly in Form ECB 2 within seven working days of month-end, and delays are regularised by a late submission fee; the borrower is primarily responsible for compliance, and AD banks can approve changes of lender, bank, terms, refinancing and conversion to equity.',
     body: [
       { type: 'list', items: [
@@ -4047,7 +4047,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t07', title: 'Special ECB windows: oil marketing companies and startups',
+    id: 'smcf-16-t07', title: 'Special Dispensations under the ECB Framework',
     key: 'Public sector oil marketing companies may raise ECB for working capital with a 3-year average maturity from all recognised lenders under the automatic route, without mandatory hedging or individual limits, within an overall US$10 billion ceiling and with a board-approved forex risk policy; startups recognised by the Central Government may borrow up to US$3 million a year from lenders in FATF-compliant countries, as loans or non-convertible, optionally or partly convertible preference shares, in any convertible currency or rupees, with a 3-year minimum maturity, freely agreed cost, any business end-use, any security and free conversion into equity.',
     body: [
       { type: 'list', items: [
@@ -4059,7 +4059,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t08', title: 'Depository receipts: meaning and kinds',
+    id: 'smcf-16-t08', title: 'Depository receipts',
     key: 'A depository receipt is a negotiable foreign-currency instrument issued abroad by a foreign depository against securities of an Indian issuer deposited with a domestic custodian — an ADR if issued in the US, a GDR more generally; DRs are sponsored (under an agreement with the issuer, either capital-raising on fresh securities or non-capital-raising on existing holders’ securities) or unsponsored (deposited by any holder without the issuer), and listed or unlisted.',
     body: [
       { type: 'list', items: [
@@ -4072,7 +4072,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t09', title: 'Depository Receipts Scheme, 2014',
+    id: 'smcf-16-t09', title: 'Depository receipts scheme, 2014',
     key: 'The DR Scheme, notified on 21 October 2014 and in force from 15 December 2014 on the Sahoo Committee’s advice, took DRs out of the 1993 Scheme (which still governs FCCBs) and lets any Indian company, listed or unlisted, private or public, any other issuer and any holder of “permissible securities” (SCRA securities and similar demat instruments of private companies that foreigners may acquire) deposit them with a foreign depository in a “permissible jurisdiction” (FATF member with an IOSCO-member regulator, including IFSC since 2019), unless barred from the capital market.',
     body: [
       { type: 'list', items: [
@@ -4086,7 +4086,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t10', title: 'DR pricing, voting and duties of custodians',
+    id: 'smcf-16-t10', title: 'Pricing',
     key: 'Securities may not be issued to a foreign depository below the price for the corresponding domestic route (for a listed company, the ICDR preferential or QIP floor); the foreign depository votes on the underlying securities, on holders’ instructions or otherwise; underlying shares count as public shareholding only if DR holders can instruct voting and the DRs are listed internationally, in which case they also bear a shareholder’s obligations; the domestic custodian monitors issue and cancellation, reports to Indian depositories and regulators, and files the offer terms with SEBI, while the depositories publish the remaining headroom.',
     body: [
       { type: 'example', text: 'XYZ Ltd makes a QIP whose ICDR floor price is ₹60 a share. If it also issues the same class of shares to a foreign depository for GDRs, it cannot price them below ₹60, and the ICDR pricing rules for QIPs apply.' },
@@ -4094,7 +4094,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t11', title: 'GDRs under the Companies Act: s.41 and the 2014 Rules',
+    id: 'smcf-16-t11', title: 'Provisions under the Companies Act, 2013',
     key: 'Section 41 lets a company issue depository receipts abroad after a special resolution (a special resolution under s.62 for the underlying shares also counts); under the Companies (Issue of Global Depository Receipts) Rules, 2014, the Board authorises the issue, an overseas depository bank issues the DRs against shares held by a domestic custodian, a merchant banker or practising CA, cost accountant or company secretary oversees compliance and reports to the Board (or a committee with an independent director), holders vote only after converting, proceeds go to an Indian bank account (or an IFSC banking unit), and Companies Act public-issue rules and prospectus rules do not apply.',
     body: [
       { type: 'section', act: 'Companies Act, 2013', sec: '41', name: 'Global depository receipt', text: 'A company may, after passing a special resolution in its general meeting, issue depository receipts in any foreign country in such manner, and subject to such conditions, as may be prescribed.' },
@@ -4107,7 +4107,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t12', title: 'Sponsored issues and fungibility',
+    id: 'smcf-16-t12', title: 'Sponsored ADR/GDR issue',
     key: 'In a sponsored ADR/GDR issue the company invites resident shareholders to tender their shares, on which DRs are issued abroad, and the sale proceeds come back to the tendering shareholders (who may keep them in RFC(D) accounts), which is a form of disinvestment abroad; one-way fungibility lets DR holders cancel receipts and sell the shares in India but not reconvert; limited two-way fungibility lets SEBI-registered brokers buy shares in India on overseas investors’ instructions to be reconverted into DRs, up to the number already redeemed.',
     body: [
       { type: 'list', items: [
@@ -4117,7 +4117,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t13', title: 'ADR/GDR issue: approvals and intermediaries',
+    id: 'smcf-16-t13', title: 'Procedure for issuance of ADRs/GDRs',
     key: 'An ADR/GDR issue needs a board resolution stating purposes, size, market and timing and authorising a director or committee; a special resolution of shareholders; in-principle listing approval for the underlying shares from Indian exchanges; and consent of lending institutions under loan covenants; Ministry of Finance approval has not been needed since January 2000 (automatic route); the intermediaries are lead manager, co-managers, overseas depository bank, domestic custodian, listing agent, legal advisers, printers, auditors (with GAAP reconciliations and comfort letters) and underwriters.',
     body: [
       { type: 'list', items: [
@@ -4135,7 +4135,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t14', title: 'Euro issue documents',
+    id: 'smcf-16-t14', title: 'Principal Documentation',
     key: 'The main documents are the subscription agreement (managers severally agree to buy the GDRs at the offer price, subject to conditions, with a lock-up on similar issues and a green shoe for over-allotment), the depository agreement (terms of the receipts and the depository’s rights and duties; holders are bound but are not parties and have no contractual claim against the company), the custodian agreement (custodian answerable only to the depository), and, for FCCBs, an agency agreement with paying and conversion agents and a trust deed with the bondholders’ trustee.',
     body: [
       { type: 'list', items: [
@@ -4147,7 +4147,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t15', title: 'Launching the issue: due diligence to investor relations',
+    id: 'smcf-16-t15', title: 'Pre and Post Launch – Additional Key Actions',
     key: 'A euro issue runs through a board sub-committee with full powers, syndicate selection, due diligence by the lead manager’s legal, technical and financial team, overseas listing (and Indian listing of underlying shares), a full offering circular, research reports, pre-marketing, decisions on timing, price and size (larger issues mean lower prices), roadshows and book building, closing and allotment to the overseas depository bank, and a continuing investor relations programme.',
     body: [
       { type: 'list', items: [
@@ -4159,7 +4159,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t16', title: 'Foreign currency convertible bonds',
+    id: 'smcf-16-t16', title: 'Foreign currency convertible bonds (FCCB)',
     key: 'FCCBs are unsecured bonds in a convertible foreign currency, with a fixed (usually low) coupon and an option to convert into a fixed number of the issuer’s shares; they are governed by the 1993 Scheme, FEMA and, since August 2005, the ECB rules (including end-use), with a minimum five-year maturity, no call or put before five years, no warrants attached, and issue expenses capped at 4% (2% for private placements); issuers gain a cheaper coupon and delayed dilution, investors get debt protection with equity upside, but the issuer cannot be sure of conversion and may face a large redemption.',
     body: [
       { type: 'list', items: [
@@ -4187,7 +4187,7 @@ LEARN.smcf['smcf-16'] = [
     ]
   },
   {
-    id: 'smcf-16-t18', title: 'Stock exchange formalities for GDR, ADR and FCCB issues',
+    id: 'smcf-16-t18', title: 'Checklist on pre issue and post-issue formalities for GDRs/ADRs/FCCBs',
     key: 'Before the issue a listed company seeks in-principle approval under Regulation 28(1) of LODR with certified board and shareholder resolutions, the notice to shareholders, the draft offering circular, the MD’s or company secretary’s confirmation and a processing fee; after the issue (or each FCCB conversion) it applies for listing the underlying shares with the allotment resolution, list of allottees or DR holders, shareholding pattern under Regulation 31, listing fee, the overseas listing approval, the resolution opening the issue, an auditor’s certificate on floor price and receipt of funds, and the final offering circular.',
     body: [
       { type: 'list', items: [
@@ -4203,7 +4203,7 @@ LEARN.smcf['smcf-16'].cases = {};
 /* ───────────── Chapter 17 · Role of Intermediaries in Fund Raising ───────────── */
 LEARN.smcf['smcf-17'] = [
   {
-    id: 'smcf-17-t01', title: 'Market intermediaries and why SEBI regulates them',
+    id: 'smcf-17-t01', title: 'Introduction',
     key: 'Intermediaries link issuers, investors and regulators and make the securities market work; SEBI registers, supervises, inspects and disciplines them in every segment under regulations made under the SEBI Act, 1992 and the Depositories Act, 1996 — including the Investment Advisers Regulations, 2013, Merchant Bankers Regulations, 1992, Portfolio Managers Regulations, 2020 and the common Intermediaries Regulations, 2008 — with three aims: protect client assets from an intermediary’s failure, ensure fair and diligent dealing, and reduce conflicts of interest.',
     body: [
       { type: 'list', items: [
@@ -4215,7 +4215,7 @@ LEARN.smcf['smcf-17'] = [
     ]
   },
   {
-    id: 'smcf-17-t02', title: 'Investment advisers: who needs registration',
+    id: 'smcf-17-t02', title: 'Investment advisers',
     key: 'An investment adviser is anyone who, for consideration, is in the business of advising clients on investing in, buying, selling or dealing in securities or investment products, or on portfolios containing them, including financial planning, or who holds out as an adviser; no one may act as one without SEBI registration under the 2013 Regulations, but advice in widely available newspapers or broadcasts, advice only on products regulated by other regulators, and incidental advice by regulated professionals are outside or exempt.',
     body: [
       { type: 'list', items: [
@@ -4227,7 +4227,7 @@ LEARN.smcf['smcf-17'] = [
     ]
   },
   {
-    id: 'smcf-17-t03', title: 'Duties of an investment adviser',
+    id: 'smcf-17-t03', title: 'Responsibilities of an Investment Adviser',
     key: 'An investment adviser is a fiduciary: it must disclose conflicts as they arise, take payment only from the client and not from product makers, keep advisory work at arm’s length from and segregated from other activities, keep client information confidential, not trade against its own advice for 15 days, not sell to or buy from clients on its own account, follow KYC and the Third Schedule code of conduct, obtain SEBI approval before a change in control, file reports, maintain qualifications and resolve grievances promptly (through SCORES, arbitration or an ombudsman where applicable).',
     body: [
       { type: 'list', items: [
@@ -4246,7 +4246,7 @@ LEARN.smcf['smcf-17'] = [
     ]
   },
   {
-    id: 'smcf-17-t05', title: 'Investment adviser reforms: 2020 and 2024',
+    id: 'smcf-17-t05', title: 'Major Developments/Amendments to be considered by Investment Advisers',
     key: 'The 2020 amendments (from 30 September 2020) split advice from distribution (individual advisers may not distribute; non-individuals segregate at client and group level), allowed execution services through direct plans without any fee, made written agreements compulsory, capped fees (₹1.25 lakh a year per family fixed, or 2.5% of assets under advice), raised net worth to ₹5 lakh for individuals and ₹50 lakh for others, required a postgraduate qualification with five years’ experience, and forced individuals with more than 150 clients to become non-individuals; BSE Administration & Supervision Ltd has administered advisers since June 2021.',
     body: [
       { type: 'list', items: [
@@ -4257,7 +4257,7 @@ LEARN.smcf['smcf-17'] = [
     ]
   },
   {
-    id: 'smcf-17-t06', title: 'Merchant bankers: registration and categories',
+    id: 'smcf-17-t06', title: 'Merchant bankers',
     key: 'A merchant banker is anyone in the business of issue management — arranging the selling, buying or subscribing of securities, or acting as manager, consultant or adviser on an issue — and must be a body corporate (an LLP qualifies, a sole proprietor does not) registered with SEBI under the 1992 Regulations; the module describes four categories (I: full issue management; II: co-manager and adviser; III: underwriter and adviser; IV: adviser only) and a ₹5 crore net worth, with SEBI’s prior approval needed for a change in control.',
     body: [
       { type: 'list', items: [
@@ -4268,7 +4268,7 @@ LEARN.smcf['smcf-17'] = [
     ]
   },
   {
-    id: 'smcf-17-t07', title: 'The merchant banker’s role in an IPO',
+    id: 'smcf-17-t07', title: 'Role of Merchant banker in an IPO',
     key: 'In a book-built issue the merchant bankers are the book running lead managers and the nodal point for everything: overall transaction management and structure, timeline and execution, due diligence and drafting of the DRHP, RHP and prospectus, liaison with SEBI and exchanges, research briefings, pre-marketing, roadshows and marketing, running the book and advising on price and allocation, coordinating all other intermediaries and post-issue formalities; their track record is disclosed in the offer document and advertisements and strongly influences investors.',
     body: [
       { type: 'list', items: [
@@ -4282,7 +4282,7 @@ LEARN.smcf['smcf-17'] = [
     ]
   },
   {
-    id: 'smcf-17-t08', title: 'Obligations of merchant bankers',
+    id: 'smcf-17-t08', title: 'General Obligations and Responsibilities',
     key: 'Merchant bankers follow the Schedule III code of conduct, may carry on only securities-market business, keep books, records and financial statements for at least five years, file half-yearly unaudited results when SEBI asks (to monitor capital adequacy) and periodic reports, sign an underwriting agreement with each issuer they underwrite and take no benefit beyond the agreed commission, and tell SEBI of their responsibilities, changes in particulars and the issues they have managed.',
     body: [
       { type: 'list', items: [
@@ -4292,7 +4292,7 @@ LEARN.smcf['smcf-17'] = [
     ]
   },
   {
-    id: 'smcf-17-t09', title: 'IPO timeline and the BRLM’s activities',
+    id: 'smcf-17-t09', title: 'Activities and Timeline – IPO',
     key: 'An indicative IPO runs about four months from the board decision (day X): appointment of the BRLM, information requests and auditor work, draft RHP and drafting sessions (weeks 1–4), shareholder approval and appointment of other intermediaries, filing the DRHP with SEBI and exchanges (about X+37), in-principle approval and SEBI observations (about X+52 to X+72), pre-marketing, filing the RHP with the ROC, roadshows, book opening and closing (about X+87 to X+96), pricing and QIB allocation, prospectus filing, basis of allotment, allotment, refunds, listing (about X+115) and the post-issue report (about X+120).',
     body: [
       { type: 'list', items: [
@@ -4308,7 +4308,7 @@ LEARN.smcf['smcf-17'] = [
     ]
   },
   {
-    id: 'smcf-17-t10', title: 'Portfolio managers: definition and registration',
+    id: 'smcf-17-t10', title: 'Who is a Portfolio Manager?',
     key: 'A portfolio manager is a body corporate that, under a contract, advises, directs or manages a client’s portfolio of securities, goods or funds; a discretionary manager decides investments individually and independently for each client, while a non-discretionary manager acts on the client’s directions; it needs registration under the SEBI (Portfolio Managers) Regulations, 2020, a net worth of at least ₹5 crore, a custodian for client securities, and a minimum investment of ₹50 lakh (cash or securities) per client.',
     body: [
       { type: 'list', items: [
@@ -4320,7 +4320,7 @@ LEARN.smcf['smcf-17'] = [
     ]
   },
   {
-    id: 'smcf-17-t11', title: 'Portfolio managers: investment rules, fees and reporting',
+    id: 'smcf-17-t11', title: 'SEBI (Portfolio Managers) Regulations, 2020',
     key: 'A portfolio manager invests only as the written agreement allows and in related-party securities only with the client’s prior consent; discretionary money goes into listed securities, money market instruments, direct plans of mutual funds and other permitted securities, while non-discretionary clients may also hold up to 25% in unlisted securities; fees may be fixed, performance-based or both, never upfront; there is no lock-in (only agreed exit fees) and no guaranteed returns; client reports are due at least every three months; and performance is reported on a time-weighted basis for three years.',
     body: [
       { type: 'list', items: [
@@ -4334,7 +4334,7 @@ LEARN.smcf['smcf-17'] = [
     ]
   },
   {
-    id: 'smcf-17-t12', title: 'The company secretary in a public or rights issue',
+    id: 'smcf-17-t12', title: 'Role of a company secretary',
     key: 'Regulation 6 of LODR requires a listed entity to appoint a qualified company secretary as compliance officer, so a company planning an IPO appoints one first; the CS coordinates the merchant bankers, auditors, lawyers, rating agency, debenture trustee, bankers, registrar, printers, brokers and advertising agencies, and supports due diligence across the Companies Act, Depositories Act, SCRA, SEBI Act, ICDR, NCS, LODR, intermediaries, SBEB and insider trading rules, tax and sector laws that bear on litigation disclosure.',
     body: [
       { type: 'list', items: [
@@ -4349,7 +4349,7 @@ LEARN.smcf['smcf-17'].cases = {};
 /* ───────────── Chapter 18 · Project Evaluation ───────────── */
 LEARN.smcf['smcf-18'] = [
   {
-    id: 'smcf-18-t01', title: 'Project evaluation and why a CS needs it',
+    id: 'smcf-18-t01', title: 'Introduction',
     key: 'Project evaluation is a systematic, objective assessment of an ongoing or completed project to judge its relevance, achievement of objectives, effectiveness, efficiency, impact and sustainability, and to feed lessons back into decisions; because companies raise money for specific projects, the company secretary, as key managerial personnel, should understand cost estimation, appraisal, feasibility and risk so as to advise the Board on using the funds raised.',
     body: [
       { type: 'list', items: [
@@ -4360,7 +4360,7 @@ LEARN.smcf['smcf-18'] = [
     ]
   },
   {
-    id: 'smcf-18-t02', title: 'Factors affecting the cost of a project',
+    id: 'smcf-18-t02', title: 'Factors affecting the cost of project',
     key: 'Cost estimation forecasts every resource a project needs within its scope; for construction the main drivers are materials (steel and concrete cost more than wood), labour wages and skills, the construction method (traditional versus modular), variation orders that change scope after work starts, delays that bring overtime, storage costs and penalties, site conditions (soil, buried utilities, heritage sites, water bodies), the complexity of the structure, the quality standard, regulatory approvals and insurance, and sheer size.',
     body: [
       { type: 'list', items: [
@@ -4371,7 +4371,7 @@ LEARN.smcf['smcf-18'] = [
     ]
   },
   {
-    id: 'smcf-18-t03', title: 'Determining the project cost',
+    id: 'smcf-18-t03', title: 'Determination of the Project Cost',
     key: 'Total project cost for a manufacturing unit is built up head by head — land, site development, civil works, plant and machinery (indigenous and imported separately), erection, electrification including any captive power plant, other manufacturing assets (dies, moulds, handling equipment, effluent treatment plant), technical know-how fees, deposits, other fixed assets, preliminary and pre-operative expenses and contingencies, giving total capital cost — plus margin money for working capital, each split between cost already incurred and cost still to be incurred.',
     body: [
       { type: 'example', text: 'A packaging unit estimates: land ₹1.00 crore, site development ₹0.20 crore, buildings ₹2.30 crore, plant and machinery ₹5.50 crore, erection and electrification ₹0.60 crore, other assets ₹0.40 crore, preliminary and pre-operative expenses (including interest during construction) ₹0.50 crore and contingencies at 5% of buildings and machinery ₹0.39 crore, giving capital cost of ₹10.89 crore. Add margin money for working capital of ₹1.11 crore and the total project cost is ₹12.00 crore. The promoters have already spent ₹1.20 crore on land and site work, so ₹10.80 crore is still to be incurred.' },
@@ -4379,7 +4379,7 @@ LEARN.smcf['smcf-18'] = [
     ]
   },
   {
-    id: 'smcf-18-t04', title: 'Project appraisal and its importance',
+    id: 'smcf-18-t04', title: 'Project appraisal through feasibility and due diligence (technical, financial and legal)',
     key: 'Project appraisal is the structured review of a proposal — defining the need, generating alternatives, selecting the most feasible one, testing its feasibility and identifying everyone affected — to approve or reject it; lenders use it to test creditworthiness and the report’s cost and profit assumptions, and they look at five things: management (can promoters run it and bring equity?), technical (are resources available?), marketing (will it sell against competition?), financial (will it earn enough to service debt?) and social benefit (does it meet society’s expectations?).',
     body: [
       { type: 'list', items: [
@@ -4390,14 +4390,14 @@ LEARN.smcf['smcf-18'] = [
     ]
   },
   {
-    id: 'smcf-18-t05', title: 'Feasibility studies and due diligence',
+    id: 'smcf-18-t05', title: 'Feasibility Study',
     key: 'There are five classic feasibility tests — legal (does the plan conform to law and ethics?), economic (cost-benefit), technical (can the resources turn the idea into a working system?), operational (does it solve the problem?) and scheduling (is the timeline reasonable?) — and project-finance due diligence moves through promoter background, business model, legal review, financial statements and capital structure, major risks, tax, credit analysis and loan terms, and valuation.',
     body: [
       { type: 'example', text: 'A hospital considering a new wing tests labour and material cost, the change in revenue, disruption to staff and patients, the local community’s views and stakeholders’ responses, then ranks pros and cons before deciding. A family restaurant tests the market (number of families, income), location (traffic, parking), competition and its saturation, industry health, the economic climate and recent closures, menu-level costs and suppliers, and the owner’s management skill, plus licences and logistics.' }
     ]
   },
   {
-    id: 'smcf-18-t06', title: 'Legal feasibility and legal due diligence',
+    id: 'smcf-18-t06', title: 'Legal Feasibility and Due Diligence',
     key: 'Legal due diligence checks that the project is procured and structured lawfully by analysing the applicable framework (enabling project law, procurement rules, foreign investment, property and labour law, land use and environment, dispute resolution, IP, transfer of public assets, revenue rights), confirming that the authority promoting it has legal power to do so, and examining the project’s main legal issues — public support and guarantees, user charges, collateral businesses, lenders’ step-in rights and security, FDI and repatriation, foreign staff, environmental clearances, tax and import regimes, and land title and rights of way.',
     body: [
       { type: 'list', items: [
@@ -4408,7 +4408,7 @@ LEARN.smcf['smcf-18'] = [
     ]
   },
   {
-    id: 'smcf-18-t07', title: 'Technical feasibility: process, capacity and location',
+    id: 'smcf-18-t07', title: 'Technical Feasibility and Due Diligence',
     key: 'Technical appraisal confirms that the project is properly designed, engineered to accepted standards and able to make the product with available inputs (lenders often appoint their own consultant for a techno-economic viability study); the report explains the manufacturing process with a flow chart covering every machine (and any outsourced steps), the technology and its supplier’s credentials, installed capacity matched to suppliers’ quotations and the year-wise capacity build-up, and a location chosen on raw materials, markets, infrastructure and state incentives.',
     body: [
       { type: 'list', items: [
@@ -4464,7 +4464,7 @@ LEARN.smcf['smcf-18'] = [
     ]
   },
   {
-    id: 'smcf-18-t13', title: 'Role of the company secretary in project finance',
+    id: 'smcf-18-t13', title: 'Role of a company secretary',
     key: 'A practising company secretary gathers the promoters’ information through a questionnaire (general, management, technical, marketing, revenue and cost, implementation schedule, risks), urges full disclosure of negatives, drafts the project report and works through formation (DIN, name, MoA and AoA, incorporation), registration and licences (Udyam, IEM, industrial licence), fund raising (feasibility report, liaison with lenders, credit rating, capital market or venture funding), other services (collaboration and shareholders’ agreements, FEMA advice, due diligence, environmental clearance) and corporate compliance (capital increase, deposits and debentures, allotment, loan documents, charge creation and satisfaction, search reports).',
     body: [
       { type: 'list', items: [
@@ -4479,7 +4479,7 @@ LEARN.smcf['smcf-18'] = [
     ]
   },
   {
-    id: 'smcf-18-t14', title: 'Project viability and social cost-benefit analysis',
+    id: 'smcf-18-t14', title: 'Project viability and research on innovation',
     key: 'A project is viable if it can be completed with the available time, money and resources; financially it is viable when, in present-value terms, NPV is positive, IRR exceeds the discount rate, cash balances stay positive every year and payback falls within the concession period; economic viability, judged through social cost-benefit analysis, asks whether benefits to society exceed economic costs including externalities and environmental effects.',
     body: [
       { type: 'list', items: [
@@ -4490,7 +4490,7 @@ LEARN.smcf['smcf-18'] = [
     ]
   },
   {
-    id: 'smcf-18-t15', title: 'Regulators and approvals for a new project',
+    id: 'smcf-18-t15', title: 'Regulatory Authorities/Agencies',
     key: 'India’s financial regulators are SEBI (securities), RBI (banking), IRDAI (insurance), PFRDA (pensions) and MCA (companies), with AMFI as the mutual fund industry body; a new unit typically needs incorporation by the ROC, Udyam registration or an Industrial Entrepreneurs Memorandum or licence from DPIIT, land allotment and land-use permission, pollution consents and environmental clearance, building plan and factory approvals, power connection, explosives, drugs and boiler licences where relevant, tax registration, mining approvals, BIS marking, labour registrations, weights and measures, and an Importer-Exporter Code from the DGFT.',
     body: [
       { type: 'list', items: [
@@ -4502,7 +4502,7 @@ LEARN.smcf['smcf-18'] = [
     ]
   },
   {
-    id: 'smcf-18-t16', title: 'Risk assessment and mitigation in projects',
+    id: 'smcf-18-t16', title: 'Risk assessment and mitigation',
     key: 'Project risk is anything that threatens time, cost or quality, and risk level = probability × impact; risks may be external or site-related (ground conditions, weather, permits, government action), economic and financial (inflation, delayed payments, interest rates), technical and contractual (poor cost control, defective or changed design, uncompensated variations, late drawings) or managerial (defective work, low productivity, poor programming, shortages of labour, materials or equipment), and each is identified early, ranked and allocated to the party best able to bear it.',
     body: [
       { type: 'p', text: 'A ₹382.12 crore state highway widening on a DBFOT basis illustrates the approach.', ref: 'cs-01' },
@@ -4528,7 +4528,7 @@ LEARN.smcf['smcf-18'] = [
     ]
   },
   {
-    id: 'smcf-18-t18', title: 'The detailed project report: purpose and first sections',
+    id: 'smcf-18-t18', title: 'Preparation of detailed project report (DPR)',
     key: 'A detailed project report is the blueprint of a project — its programme, roles, activities, resources and the data on which it was appraised — and since sanctioning authorities often decide on the report alone, it should be complete, self-contained (with annexures summarised in the text), honest about weaknesses with a SWOT and solutions, and cover general information, promoters’ background, technical feasibility, marketing, financial feasibility, social cost-benefit, implementation schedule and risks.',
     body: [
       { type: 'list', items: [

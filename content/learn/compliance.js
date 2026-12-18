@@ -5,7 +5,7 @@ LEARN.compliance = LEARN.compliance || {};
 /* ───────────── Chapter 1 · Compliance Framework ───────────── */
 LEARN.compliance['compliance-01'] = [
   {
-    id: 'compliance-01-t01', title: 'Corporate compliance framework and the Board',
+    id: 'compliance-01-t01', title: 'Corporate compliance framework',
     key: 'The Board must build compliance into corporate strategy through a compliance framework, a system that supports risk management by reducing non-compliance risk; the Board develops the programme, reviews its effectiveness periodically and keeps it updated.',
     body: [
       { type: 'p', text: 'Compliance with laws and regulations is not a back-office chore; it must be an integral part of corporate strategy. The responsibility sits with the board of directors, who must recognise the scope and implications of every law that applies to the company. When the Board frames strategy to reach its goals, it has to factor in compliance from the start, not bolt it on later.' },
@@ -23,7 +23,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t02', title: 'GRC: Governance, Risk and Compliance',
+    id: 'compliance-01-t02', title: 'Emerging concept of 21st century: The GRC',
     key: 'GRC is a 21st-century management system that integrates governance, risk management and compliance into every department to cut risk, cost and duplicated effort; it needs company-wide cooperation.',
     body: [
       { type: 'p', text: 'Governance, Risk management and Compliance (GRC) is a relatively new corporate management system. Instead of three separate silos, it integrates the three functions into the processes of every department. Its overall purpose is to reduce risks and costs as well as duplication of effort. Because it cuts across the organisation, it needs company-wide cooperation to meet the internal guidelines set for each function.' },
@@ -38,7 +38,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t03', title: 'Three components: Chart, Advisory, Scorecard',
+    id: 'compliance-01-t03', title: 'Components of corporate compliance framework',
     key: 'A corporate compliance framework has three components: the Compliance Chart (overview of all applicable laws and how compliance is embedded), Compliance Advisory (advice on laws and effects of non-compliance) and the Compliance Scorecard (a tool to analyse compliance position and drive risk-prioritised remediation).',
     body: [
       { type: 'p', text: 'Organisations face a growing array of obligations: anti-money-laundering rules, ESG requirements from board composition to data privacy, and shifting economic and trade sanctions across global supply chains. Meeting them needs a complex mechanism of policies and procedures, training, whistleblowing channels, internal audit, escalation, response and disclosure, all of which must work across jurisdictions whose rules may even conflict. The framework that holds this together has three key components.' },
@@ -53,7 +53,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t04', title: 'Preparing the Compliance Chart',
+    id: 'compliance-01-t04', title: 'Compliance chart',
     key: 'The chart is tailored to the company\'s type, activity, industry, sector and specific laws, and is prepared through five activities: identification of applicable compliances, risk assessment, risk mitigation (incl. training), compliance monitoring (incl. action tracking) and compliance reporting (incl. incident management).',
     body: [
       { type: 'p', text: 'A compliance chart cannot be copied from another company. It is prepared after considering the operations and structure of the company, because compliance requirements depend on the type of organisation, its activity, its industry, the sector in which it operates, and the laws specifically applicable to it.' },
@@ -73,7 +73,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t05', title: 'Contents of the Compliance Chart',
+    id: 'compliance-01-t05', title: 'Contents of compliance chart',
     key: 'The chart must carry: references to key laws, standards and policies; concise statements of obligations and their risks; inherent and managed risk level (critical/high/medium/low); linked processes or people; mitigation, tracking and monitoring activities; to whom and how often results are reported; and clear ownership.',
     body: [
       { type: 'p', text: 'The Compliance Chart must contain complete information on the compliance dashboard, giving the compliance executor a detailed compliance procedure. This is a favourite descriptive question ("As Company Secretary, list the contents of the Compliance Chart"), so learn the seven items in order.' },
@@ -109,7 +109,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t07', title: 'Setting up the framework: 5 stages and 4 steps',
+    id: 'compliance-01-t07', title: 'Process of Corporate Compliance Framework',
     key: 'Setting up runs in five stages (identify obligations → prepare chart → assess historical status → assess compliance risk → action reporting); the running process has four steps: Identification, Ownership, Awareness, Reporting.',
     body: [
       { type: 'h', text: 'Five stages of setting up' },
@@ -130,7 +130,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t08', title: 'Identifying applicable laws and regulations',
+    id: 'compliance-01-t08', title: 'Identification of applicable laws and regulations',
     key: 'Identification must be systematic and kept current; where company policy and local or international law conflict, the more stringent obligation prevails; obligations are sourced from laws, licences, regulator orders, judgments, treaties, internal policies, voluntary codes and regulator monitoring.',
     body: [
       { type: 'p', text: 'The identification of compliance requirements covers every law and regulation applicable to the organisation. There must be a systematic process for identifying obligations and their implications for the organisation\'s activities and services, including identifying and implementing changes when laws are amended.' },
@@ -153,7 +153,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t09', title: 'Compliance risk assessment',
+    id: 'compliance-01-t09', title: 'Compliance risk assessment: basis for compliance management',
     key: 'Management owns risk assessment; it is redone whenever the business profile changes and covers identifying potential non-compliance, rating risks (critical/high/medium/low) and deciding mitigation; risk drivers are legal, financial, business and reputational effects; assessments are high-level or detailed.',
     body: [
       { type: 'p', text: 'Risk assessment is the basis of compliance management. The compliance chart oversees and objectively challenges the execution, management, control and reporting of risk, but management has ultimate accountability for effective control of the risks affecting the business, and must own the execution of risk assessments.' },
@@ -178,7 +178,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t10', title: 'Compliance monitoring and ownership by level',
+    id: 'compliance-01-t10', title: 'Compliance monitoring and responsibility centre mapping /allocation',
     key: 'Monitoring is the most essential mechanism of the framework, meaning oversight of operations against laws and policies; it must be periodic, not one-off, because business changes; ownership is mapped across top management, legal cell, senior management/functional heads and compliance officer/staff.',
     body: [
       { type: 'p', text: 'Compliance monitoring is the most essential mechanism of the corporate compliance framework, because it shows whether the framework has actually been implemented, and whether it is practicable, responsive and suitable for the company. In short, monitoring means "oversight" of the company\'s operations and activities against local and binding cross-border regulations and the company\'s own local and global policies, procedures and ethical rules.' },
@@ -210,7 +210,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t12', title: 'Compliance reporting system and MIS',
+    id: 'compliance-01-t12', title: 'Creation of compliance reporting system',
     key: 'Functional heads report on laws they own, consolidate unit inputs with an affirmation, and send reports to the CS/MD; the CS briefs the MD, who presents a consolidated compliance report under his signature to the Board; the whole process depends on a legal MIS, run at least quarterly.',
     body: [
       { type: 'p', text: 'Compliances and non-compliances must reach the right person so that corrective action is taken and compliance risk falls; automated escalation emails and pop-ups for due dates are typical tools. The exact process varies with the number of units and scale of operations, but the standard flow (a descriptive-question favourite) is:' },
@@ -227,7 +227,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t13', title: 'Compliance risk review and assessment methodology',
+    id: 'compliance-01-t13', title: 'Compliance risk - review and updation',
     key: 'The monitoring plan is documented and reviewed at least annually; it covers critical/high risks, key mitigation, linked transactions and delegated obligations, and must specify first-line tracking, second-line monitoring and third-line assurance; assessment runs from risk/cultural assessment to ongoing self-assessment.',
     body: [
       { type: 'p', text: 'Compliance risk monitoring lets the business test whether mitigation activities work and identify new or changed risks. The monitoring plan must be documented, reviewed and, if necessary, updated annually, or more often based on other framework activities and monitoring results. The review asks: is the plan still necessary and accurate; should it be combined with another plan or rescinded; is it up to date with current laws; and do changes need to be made for effectiveness or clarity?' },
@@ -272,7 +272,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t15', title: 'Compliance audit and benefits of compliance management',
+    id: 'compliance-01-t15', title: 'Compliance audit',
     key: 'Per CAG Auditing Standards, a compliance audit is an independent assessment of whether a subject matter complies with applicable authorities (criteria); it is distinct from financial and performance audit and covers regularity and propriety; compliance management brings cost savings, reputation, creditworthiness and protection from penalties.',
     body: [
       { type: 'p', text: 'Compliance audits may be planned, performed and reported separately to the Board, senior management or regulators. A compliance audit is completely different from an audit of financial statements and from a performance audit; it can be run regularly as a distinct audit on a specific subject matter.' },
@@ -295,7 +295,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t16', title: 'Secretarial audit and the role of the CS',
+    id: 'compliance-01-t16', title: 'Secretarial audit and compliance management system',
     key: 'A company\'s compliance system depends on seven factors (business nature, geography, size, jurisdictions, listed status, regulators, company type); secretarial audit of the system is not fault-finding but a way to scale it up; the CS is the company\'s Compliance Manager and adviser.',
     body: [
       { type: 'h', text: 'Factors shaping the compliance system' },
@@ -315,7 +315,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t17', title: 'Directors\' Responsibility Statement (s.134(5))',
+    id: 'compliance-01-t17', title: 'Directors responsibility statement',
     key: 'Section 134(5) makes directors state that standards were followed, prudent policies applied, records maintained, accounts prepared on a going-concern basis, IFC laid down (listed companies) and a proper system devised to ensure compliance with all applicable laws.',
     body: [
       { type: 'p', text: 'Section 134(5) of the Companies Act, 2013 casts responsibility on every director to apply judgment in preparing the annual accounts, and to devise a proper system to ensure compliance with all applicable laws. This is the statutory hook that makes a compliance framework a Board duty rather than a nice-to-have.' },
@@ -325,7 +325,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t18', title: 'Key Companies Act filings and disclosures',
+    id: 'compliance-01-t18', title: 'Certain important compliance requirements under companies act, 2013',
     key: 'MBP-1 each FY and on change; s.164(2) bars directors for 5 years after 3 years\' non-filing or a 1-year deposit default; MGT-7 within 60 days and AOC-4 within 30 days of the AGM; MGT-8 for listed, ₹10 cr capital or ₹50 cr turnover.',
     body: [
       { type: 'p', text: '1. Disclosure of interest · Form MBP-1. Every director discloses his concern or interest in any entity, including shareholding, at the first Board meeting he participates in as director, then at the first Board meeting of every financial year, and whenever there is a change, at the first Board meeting after the change.' },
@@ -366,7 +366,7 @@ LEARN.compliance['compliance-01'] = [
     ]
   },
   {
-    id: 'compliance-01-t20', title: 'Compliance management tools',
+    id: 'compliance-01-t20', title: 'Compliance management tool',
     key: 'Compliance management tools are software that automate compliance workflows on one digital platform, replacing error-prone spreadsheets; they come in three kinds: all-purpose platforms, industry-specific tools and GRC software, and deliver digitisation, automation and compliance.',
     body: [
       { type: 'p', text: 'Large organisations with many risks need a compliance management tool, but today smaller companies need one too. A manual approach drives up cost and is error-prone. These tools are software products that automate or facilitate the processes a business must have to comply with industry, legal, security and regulatory requirements, bundling the key workflows on one digital platform so the business can scale without increasing its risk of non-compliance.' },
@@ -406,7 +406,7 @@ LEARN.compliance['compliance-01'].cases = {
 /* ───────────── Chapter 2 · Documentation & Maintenance of Records ───────────── */
 LEARN.compliance['compliance-02'] = [
   {
-    id: 'compliance-02-t01', title: 'Document, record and the CS’s role',
+    id: 'compliance-02-t01', title: 'Introduction',
     key: 'A document is written, printed or electronic matter carrying information; a record is evidence about the past (many documents become records once used as evidence, but not every record is a document). The CS prepares, maintains, stores, retrieves, certifies and explains the company’s records.',
     body: [
       { type: 'p', text: 'A document is any written, printed or electronic matter that provides information, in a structured or unstructured format. Documents are usually changed and revised as needed: emails, reports and even shopping lists are documents.' },
@@ -444,7 +444,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t03', title: 'Guiding principles: the 10 Cs',
+    id: 'compliance-02-t03', title: 'Guiding Principles of Good Documentation',
     key: 'Good documentation is Clear, Concise, Complete, Contemporary, Consecutive, Correct, Comprehensive, Collaborative, Client-centric and Confidential; it promotes governance, raises the compliance level and improves communication across stakeholders.',
     body: [
       { type: 'p', text: 'Good documentation promotes good corporate governance practices and the compliance level of the company, and improves communication and dissemination of information between and across stakeholders. The guiding principles support professionals, employers, policy makers and managers in assessment, planning, execution and evaluation, and demonstrate the professional obligation, accountability and legal requirement to record client information and good secretarial practice.' },
@@ -458,7 +458,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t04', title: 'Good and poor documentation practices',
+    id: 'compliance-02-t04', title: 'Examples of Poor Documentation Practices',
     key: 'Poor practice means uncorrected errors, unsigned or undated corrections, write-overs and white-out, out-of-sequence entries and unrecorded delegation; good practice records at the time of the activity, keeps superseded versions for a set period and is concise, legible, accurate and traceable.',
     body: [
       { type: 'h', text: 'Poor documentation practices' },
@@ -491,7 +491,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t05', title: 'Electronic repository and the Document Management System',
+    id: 'compliance-02-t05', title: 'Electronic repository of documents',
     key: 'A Document Management System (DMS) is software that stores, manages and tracks electronic documents and scanned images; it covers capture, workflow, repositories, output and retrieval, and offers check-in/check-out tracking, locking, simultaneous editing, version control, roll-back, audit trail and annotation.',
     body: [
       { type: 'p', text: 'Document management is the process of managing and tracking documents and records through an electronic or physical source. In an electronic repository, a DMS uses a computer system and software to store, manage and track electronic documents and electronic images of paper captured with a scanner.' },
@@ -512,7 +512,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t06', title: 'Advantages of electronic records',
+    id: 'compliance-02-t06', title: 'Advantages of the Electronic Records',
     key: 'Electronic records are cost-effective, easy to use, save labour, are searchable (via OCR), portable and make version tracking simple.',
     body: [
       { type: 'list', items: [
@@ -528,7 +528,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t07', title: 'Disadvantages of electronic records',
+    id: 'compliance-02-t07', title: 'Disadvantage of Electronic records',
     key: 'Electronic records carry software risk (vendor or system unsupported), format risk (format becomes unreadable), lower reliability than paper (keep paper copies of vital documents off-site) and the dark side of portability: easy to lose, delete, copy or steal.',
     body: [
       { type: 'list', items: [
@@ -542,7 +542,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t08', title: 'Electronic records under s.120 and Rule 27',
+    id: 'compliance-02-t08', title: 'Maintenance and inspection of documents in electronic form under companies act, 2013',
     key: 'Section 120 with Rules 27–28 of the Companies (Management and Administration) Rules, 2014 lets any document, register or minutes be kept, inspected and copied in electronic form; Rule 27 applies to every listed company and every company with at least 1,000 shareholders, debenture holders and other security holders.',
     body: [
       { type: 'section', text: 'Section 120, Companies Act, 2013: any document, record, register, minutes, etc. that a company must keep, or allow to be inspected, or give copies of, may be kept, inspected or copied in electronic form, in the manner prescribed.' },
@@ -561,7 +561,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t09', title: 'Rule 28: security of electronic records',
+    id: 'compliance-02-t09', title: 'Security of Records Maintained in Electronic Form- Rule 28',
     key: 'The MD, CS or another director or officer chosen by the Board is responsible for maintenance and security of electronic records; duties include protection against tampering, non-rewriteable formats like PDF, at least one authenticated, dated backup at intervals not exceeding one day, and access limited to Board-authorised persons.',
     body: [
       { type: 'section', text: 'Rule 28(1), Companies (Management and Administration) Rules, 2014: the Managing Director, Company Secretary or any other director or officer of the company as the Board may decide shall be responsible for the maintenance and security of electronic records.' },
@@ -585,7 +585,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t10', title: 'Physical repository and virtual vs physical data room',
+    id: 'compliance-02-t10', title: 'Physical repository',
     key: 'A physical repository is a central place where data is stored; a virtual data room beats a physical one on security (log-ins, firewalls), set-up time (about 48 hours), cost, convenience and searchability, and lets many bidders review at once with access tracking.',
     body: [
       { type: 'p', text: 'A physical repository is a central place where data is stored and maintained. It may host several databases or files distributed over a network, or be directly accessible to the user without crossing a network. In due diligence and M&A, documents are shown to bidders in a data room, which can be physical or virtual.' },
@@ -608,7 +608,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t11', title: 'Coding and nomenclature of files',
+    id: 'compliance-02-t11', title: 'Coding and nomenclature',
     key: 'File names are descriptive (good for small, well-defined projects but prone to typos) or non-descriptive (system-generated IDs, good for large digitisation, fewer duplicates); best practice is unique, persistent, 25–35 characters, underscores or hyphens instead of spaces, leading zeros and YYYY-MM-DD dates.',
     body: [
       { type: 'p', text: 'Good naming conventions make files work across operating systems. Names are either self-descriptive or non-descriptive.' },
@@ -653,7 +653,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t13', title: 'Circulation, safety and retrieval of records',
+    id: 'compliance-02-t13', title: 'Circulation of documents',
     key: 'Issue of documents and their changes must be reviewed and approved by authorised personnel (changes by the same authority); records should show operating logs, review results, inspections, work monitoring and information analyses; records care rests on keeping together, the life cycle and preservation.',
     body: [
       { type: 'p', text: 'Circulation of documents: a company controls the issue of documents (instructions, procedures, drawings) and changes to them. Documents and changes are reviewed for adequacy and approved for release by authorised personnel, and distributed to where the activity is performed. Changes are reviewed and approved by the same authority that did the original review, unless another responsible authority is designated.' },
@@ -675,7 +675,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t14', title: 'Preservation of records: LODR Regulations 9 and 30(8)',
+    id: 'compliance-02-t14', title: 'Preservation of records',
     key: 'Reg 9 LODR requires a Board-approved preservation policy with at least two classes (permanent, and not less than eight years after the transaction), keepable electronically; Reg 30(8) requires disclosures to stock exchanges to stay on the website for at least five years, then per the archival policy.',
     body: [
       { type: 'p', text: 'Preservation means strategies that prolong the useable life of records and archives, covering storage and handling. Responsibility lies with the creating office during the active and semi-active phases; other offices ensure short- and medium-term access. Where records will become archives, storage standards should aim at the long term.' },
@@ -694,7 +694,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t15', title: 'Model policy on preservation and web archival',
+    id: 'compliance-02-t15', title: 'Model Policy',
     key: 'The model policy classifies documents as permanent (property records, incorporation certificate, seal, minutes, register of members), at least eight years (books of account, statutory filings, payroll, CSR) and at least three years (tenders, leases, legal files, insurance, emails, SS proofs of sending).',
     body: [
       { type: 'p', text: 'The ICSI model policy, framed under Regulations 9 and 30(8), covers systematic identification, categorisation, maintenance, review, retention and destruction of documents. Its clauses are:' },
@@ -716,7 +716,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t16', title: 'Setting up a record room',
+    id: 'compliance-02-t16', title: 'Setting up of a record room',
     key: 'A record room should be conveniently located, separate from other units, large, secure and strongly built; keep humidity steady at 30–40%, temperature low but comfortable, and light controlled with UV-filter curtains, plus fire extinguishers and security checks.',
     body: [
       { type: 'p', text: 'The record room must be conveniently located for access to records, kept separate from other administrative units and large enough for the files. It must be secure, well maintained and strongly built to bear the weight of records. Basements and attics, where documents often end up, are the worst places to preserve them. The best conditions are a neat, dust-free environment with controlled light, humidity and temperature.' },
@@ -730,7 +730,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t17', title: 'Privacy of records: what is confidential',
+    id: 'compliance-02-t17', title: 'Privacy of record and its control',
     key: 'Three classes of records need complete privacy: customers’ and employees’ information (Aadhaar, mobile, address, card numbers, HR matters), office plans, IDs and internal procedure manuals, and contracts, commercial documents and trade secrets.',
     body: [
       { type: 'p', text: 'Most communication is electronic, yet plenty of physical data (documents, thumb drives, hard disks, log books) still circulates between offices. Like digital data behind firewalls and passwords, it needs processes to keep it secure, especially if it holds personal or confidential information. The first step is to identify what is confidential.' },
@@ -743,7 +743,7 @@ LEARN.compliance['compliance-02'] = [
     ]
   },
   {
-    id: 'compliance-02-t18', title: 'Steps to protect confidential information',
+    id: 'compliance-02-t18', title: 'Suggestive steps for protecting confidential information',
     key: 'Have a written confidentiality policy; lock confidential files, protect electronic data with firewalls, encryption and passwords, keep desks and screens clear, mark documents “confidential”, shred before disposal, limit collection to need-to-know, and wipe or destroy old hard drives.',
     body: [
       { type: 'p', text: 'Every organisation should have a written confidentiality policy describing what is confidential and the procedures employees must follow. Suggested steps:' },
@@ -778,7 +778,7 @@ LEARN.compliance['compliance-02'].cases = {
 /* ───────────── Chapter 3 · Signing and Certification ───────────── */
 LEARN.compliance['compliance-03'] = [
   {
-    id: 'compliance-03-t01', title: 'Certification and pre-certification: meaning',
+    id: 'compliance-03-t01', title: 'Pre-certification',
     key: 'Certification is authentication of a document by an independent professional; pre-certification is certification of the correctness of a document by a professional (including a PCS) before it is filed with the Registrar under the Companies Act, 2013. A pre-certified e-form is taken on record by the Registrar, and a false certificate or knowing omission attracts punishment under the Act plus professional or other misconduct.',
     body: [
       { type: 'p', text: 'The Companies Act, 2013 requires companies to file many e-forms, some event-based and some annual. Every e-form must be authenticated by the company’s authorised signatories using digital signatures. MCA has entrusted practising professionals, such as members of the Institute of Company Secretaries of India (ICSI), with certifying compliances, ensuring the reliability of documents filed with MCA in electronic mode and ensuring proper due diligence for them.' },
@@ -800,7 +800,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t02', title: 'Authentication under Rule 8 and the certifying declaration',
+    id: 'compliance-03-t02', title: 'Authentication of Documents',
     key: 'Rule 8 of the Companies (Registration Offices and Fees) Rules, 2014 requires e-forms to be authenticated with digital signatures by the MD, a director, the CS or other KMP; scanned attachments must be of original signed documents (Rule 8(6)) and the signer and certifying professional must ensure all attachments are complete and legible (Rule 8(7)).',
     body: [
       { type: 'p', text: 'Rule 8 (Authentication of Documents) of the Companies (Registration Offices and Fees) Rules, 2014 sets out the responsibility of professionals certifying forms. The professional must verify that all requirements of the Act and Rules have been complied with and that all attachments are duly signed or authenticated, scanned and attached completely and legibly in PDF format.' },
@@ -833,7 +833,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t04', title: 'Historical background of pre-certification',
+    id: 'compliance-03-t04', title: 'Historical background',
     key: 'DCA Circular No. 14/90 (5-9-1990) asked ROCs to take charge documents certified by a CA/Cost Accountant/CS in practice on record within about ten days, and Circular No. 5/91 (26-2-1991) extended this to all documents; after the 64th Standing Committee Report (2000), the Naresh Chandra Committee (2002), s.383C of the 2003 Bill and the 2004 Concept Paper, Rule 8(12) was inserted by G.S.R. 297(E) dated 28 April 2014.',
     body: [
       { type: 'p', text: 'Pre-certification was introduced after detailed deliberations and refined over time. It initially aimed at avoiding delays in registration of charges and other documents, and its scope later expanded to authentication and verification of documents filed with MCA because of the benefits it brought.' },
@@ -854,7 +854,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t05', title: 'E-forms requiring pre-certification under the Companies Act',
+    id: 'compliance-03-t05', title: 'Forms & returns which required pre-certification under the companies act',
     key: 'The module lists 25 forms needing pre-certification, including INC-20A, INC-22, INC-28, PAS-3, SH-7, CHG-1, CHG-4, CHG-9, MGT-14, DIR-6, DIR-12, MR-1, MR-2, MSC-1/3/4, GNL-1, GNL-3, ADT-1, NDH-1/2/3, MGT-7, AOC-4 and DIR-3 KYC.',
     body: [
       { type: 'p', text: 'A Company Secretary in Practice certifies documents under three broad heads: the Companies Act, 2013, SEBI Regulations and other Acts. Under the Companies Act, the following forms and returns require pre-certification:' },
@@ -906,7 +906,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t07', title: 'Certifications under SEBI regulations',
+    id: 'compliance-03-t07', title: 'Pre-certification under SEBI regulations',
     key: 'Under SEBI rules a PCS gives the Reg 40(9) LODR certificate (within 30 days of year-end, certifying share certificates issued within 30 days of lodgement), the Reg 24A secretarial audit report and the quarterly Reconciliation of Share Capital Audit Report (Reg 76, SEBI (D&P) Regulations, 2018), plus certificates such as the Schedule V corporate governance certificate and the director non-disqualification certificate.',
     body: [
       { type: 'h', text: 'Pre-certification under SEBI regulations' },
@@ -935,7 +935,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t08', title: 'LLP forms, other services and preparations before pre-certification',
+    id: 'compliance-03-t08', title: 'Pre-certification under limited liability partnership act, 2008',
     key: 'Under the LLP Act, 2008, Forms 3 (LLP agreement and changes), 4 (change in designated partners or partners), 11 (annual return) and 15 (shifting of registered office) need pre-certification; before certifying, the PCS must study the law and practice, obtain an engagement letter or Board resolution, keep copies of documents verified, verify from original records and check the form is signed by the authorised person.',
     body: [
       { type: 'h', text: 'Pre-certification under the Limited Liability Partnership Act, 2008' },
@@ -962,7 +962,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t09', title: 'E-filing errors, considerations and the register of certification',
+    id: 'compliance-03-t09', title: 'Common errors noticed in e-filing',
     key: 'Common e-filing errors: unregistered or expired DSC, challan unpaid before expiry, duplicate payments, oversized forms, forms not verified, incorrect particulars and old Adobe/Java versions. DIN and a registered DSC are mandatory, no revision or cancellation is possible once a form is taken on record, and every PCS keeps a register of certification covering MGT-7 signing, MGT-8, MR-3 and more.',
     body: [
       { type: 'h', text: 'Common errors noticed in e-filing' },
@@ -1011,7 +1011,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t10', title: 'Annual return: Form MGT-7, MGT-7A and MGT-8 threshold',
+    id: 'compliance-03-t10', title: 'Certification of annual return',
     key: 'Under s.92(2) read with Rule 11(1), every company files its annual return in Form MGT-7, except OPCs and small companies, which use MGT-7A from FY 2020-21; under Rule 11(2) the return of a listed company, or one with paid-up capital of ₹10 crore or more or turnover of ₹50 crore or more, must be certified by a company secretary in whole-time practice in Form MGT-8.',
     body: [
       { type: 'p', text: 'The Companies Act, 2013 opened a new and significant area of practice for Company Secretaries and cast immense responsibility on them. Since they certify critical documents like the Annual Return, they must exercise adequate diligence and care. Any failure or lapse may attract penalty under both the Companies Act, 2013 and the Company Secretaries Act, 1980 for professional or other misconduct.' },
@@ -1059,7 +1059,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t12', title: 'Signing of the annual return under s.92(1)',
+    id: 'compliance-03-t12', title: 'Signing of the annual return - section 92 (1)',
     key: 'The annual return is signed by a director and the Company Secretary, or where there is no CS, by a Company Secretary in Practice; for an OPC, a small company and a start-up private company it is signed by the CS or, where there is none, by a director. Signatories certify the facts as at the close of the year and compliance with the Act, and for private companies no public invitation and the 200-member limit.',
     body: [
       { type: 'section', text: 'Section 92(1): the annual return shall be signed by a director and the company secretary, or where there is no company secretary, by a company secretary in practice. Proviso: the annual return of a One Person Company, a Small Company and a private company (if it is a start-up) shall be signed by the company secretary, or where there is no company secretary, by the director of the company.' },
@@ -1083,7 +1083,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t13', title: 'Appointing the PCS, scope of work and documents to verify',
+    id: 'compliance-03-t13', title: 'Scope and extent of work for PCS',
     key: 'The PCS should be appointed by the Board at the beginning of the financial year; he scrutinises and cross-verifies primary source documents (MoA/AoA, ROC filings, statutory registers, minutes, RTA certificates, indebtedness certificate, depository confirmations) and may rely on certified copies and management certificates. A different professional should review the return (maker and checker), but where a company has a CS, s.92(1) signing is by the employed CS only.',
     body: [
       { type: 'h', text: 'Time and mode of appointment' },
@@ -1117,7 +1117,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t14', title: 'Filing time limit and consequences for directors',
+    id: 'compliance-03-t14', title: 'Time limit for filing Annual Return',
     key: 'Under s.92(4) the annual return is filed within 60 days of the AGM (or of the date it should have been held, with reasons); default under s.92(5) costs ₹10,000 plus ₹100 a day, capped at ₹2 lakh for the company and ₹50,000 per officer. Non-filing for three continuous years disqualifies directors for five years under s.164(2), misstatement is punishable under s.448, and class actions lie under s.245.',
     body: [
       { type: 'section', text: 'Section 92(4): every company shall file with the Registrar a copy of the annual return within 60 days from the date of the annual general meeting, or where no AGM is held in a year, within 60 days from the date on which the AGM should have been held, together with a statement of the reasons for not holding it, with such fees or additional fees as may be prescribed.' },
@@ -1134,7 +1134,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t15', title: 'Consequences for the company and compounding',
+    id: 'compliance-03-t15', title: 'Consequences of not filing Annual Return',
     key: 'For the company: s.92 penalty (₹10,000 plus ₹100 a day, cap ₹2 lakh), winding up by the Tribunal for default in annual returns for the preceding five financial years (s.271), “inactive company” status for non-filing for two years (s.455(1)) and entry in the Register of Dormant Companies (s.455(4)); default in filing the annual return is compoundable under s.441.',
     body: [
       { type: 'h', text: 'Consequences for the company' },
@@ -1152,7 +1152,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t16', title: 'Wrong certification, action against professionals and AGM not held',
+    id: 'compliance-03-t16', title: 'Consequences of Wrong Certification of Annual Return',
     key: 'A PCS who certifies the annual return otherwise than in conformity with s.92 or the Rules is liable to a penalty of ₹2,00,000 (s.92(6)), plus ICSI disciplinary action and ss.447–449; under MCA Circular 10/2014 (07.05.2014) the RD/ROC act under ss.448–449 and MCA may debar the professional. If no AGM is held, the return is still due within 60 days of the last day it should have been held, with additional fee under s.403 of not less than ₹100 per day.',
     body: [
       { type: 'h', text: 'Consequences of wrong certification' },
@@ -1167,7 +1167,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t17', title: 'Detailed scrutiny of the annual return and qualified certification',
+    id: 'compliance-03-t17', title: 'Detailed Scrutiny of Annual Return',
     key: 'A PCS is not expected to check 100% of records; he applies sampling and test checks guided by internal controls, materiality and risk assessment, and documents his procedures and conclusions to guard against a charge of negligence. He may certify with reservations, qualifications, observations or adverse remarks in an annexure only where facts are not stated correctly and completely or the company has not complied with the Act.',
     body: [
       { type: 'p', text: 'The PCS must exercise due caution and care because he is bound by his certification. The key question is how much detailed verification is needed.' },
@@ -1186,7 +1186,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t18', title: 'Corporate governance certificate: basis, reports and exemptions',
+    id: 'compliance-03-t18', title: 'Corporate governance certification by practicing company secretary',
     key: 'The certificate on compliance with corporate governance conditions under Regulations 17–27, Reg 46(2)(b)–(i) and paras C and D of Schedule V of SEBI (LODR) is issued by the statutory auditors or a PCS and annexed to the directors’ report (Schedule V Clause E); quarterly compliance reports go to stock exchanges (Reg 27(2): within 21 days), in Annex I–IV formats. The provisions do not apply to entities with paid-up equity ≤ ₹10 crore and net worth ≤ ₹25 crore, or listed on the SME Exchange.',
     body: [
       { type: 'p', text: 'The certificate on compliance with the conditions of corporate governance is issued under Regulations 17 to 27, clauses (b) to (i) of Regulation 46(2) and paras C and D of Schedule V of the SEBI (LODR) Regulations, 2015. It may be issued either by the statutory auditors or by a PCS and is annexed to the directors’ report.' },
@@ -1211,7 +1211,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t19', title: 'Issuing the CGCC: key points, procedure, types and penalties',
+    id: 'compliance-03-t19', title: 'Important points relating to corporate governance compliance certificate (CGCC)',
     key: 'For a Corporate Governance Compliance Certificate (CGCC) the company gives the PCS access to all records; the PCS informs any predecessor PCS by registered post, attends the AGM, obtains the draft governance report, examines records and certifies to the Board. Certificates are unqualified or qualified (qualifications in bold or italics); a false CGCC attracts misconduct, s.448/447, s.449 (3–7 years, fine up to ₹10 lakh) and SCRA ss.23H (up to ₹1 crore) and 23M (up to 10 years or ₹25 crore).',
     body: [
       { type: 'h', text: 'Important points' },
@@ -1246,7 +1246,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t20', title: 'Corporate governance principles under Regulation 4 (a)–(e)',
+    id: 'compliance-03-t20', title: 'Corporate governance principles under listing regulations',
     key: 'Regulation 4 of SEBI (LODR) sets six broad governance principles: rights of shareholders, timely information, equitable treatment, role of stakeholders, disclosure and transparency, and responsibilities of the board; key points include protecting minorities from abusive controlling shareholders, equal treatment within a class, a vigil mechanism, and minutes recording dissent.',
     body: [
       { type: 'p', text: 'A listed entity that has listed its specified securities must comply with corporate governance principles under the broad headings in Regulation 4: rights of shareholders, timely information, equitable treatment, role of stakeholders, disclosure and transparency, and responsibilities of the board of directors (covered in the next topic).' },
@@ -1292,7 +1292,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t21', title: 'Responsibilities of the board under Regulation 4(f)',
+    id: 'compliance-03-t21', title: 'Responsibilities of the board of directors',
     key: 'Under Reg 4(f) directors and KMP disclose material interests to the board; the board’s key functions include guiding strategy, monitoring governance, selecting and replacing KMP, aligning pay with long-term interests, a transparent and diverse nomination process, managing conflicts, ensuring integrity of financial reporting, overseeing disclosure and reviewing the board evaluation framework.',
     body: [
       { type: 'h', text: '(i) Disclosure of information' },
@@ -1333,7 +1333,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t22', title: 'Signing, adoption and circulation of financial statements',
+    id: 'compliance-03-t22', title: 'Signing of financial statements',
     key: 'Financial statements (s.2(40): balance sheet, P&L or income and expenditure account, cash flow statement, statement of changes in equity and notes) are prepared under s.129 and Schedule III, approved by the Board and signed under s.134(1) by the chairperson if authorised, or two directors including the MD, and the CEO, CS and CFO where appointed; an OPC’s are signed by one director. They are circulated with notes, auditor’s report and Board’s report (s.134(7)); default under s.134 costs the company ₹3 lakh and each officer ₹50,000.',
     body: [
       { type: 'p', text: 'Financial statements are prepared under section 129 and Schedule III of the Companies Act, 2013 and laid before shareholders at the AGM.' },
@@ -1371,7 +1371,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t24', title: 'Obligations and penalties: company, authorised person and professional',
+    id: 'compliance-03-t24', title: 'Obligation & penal provisions',
     key: 'A wrong signing or pre-certification exposes the company to fines, penalties and even compulsory winding up, the authorised person to ss.447–449, and the PCS to loss of reputation and practice and to misconduct under the Second Schedule to the Company Secretaries Act, 1980 (clauses 2 and 5–8), punishable under s.21B(3) by reprimand, removal from the register, or fine up to ₹5 lakh.',
     body: [
       { type: 'p', text: 'A wrong signing or pre-certification threatens the company, its authorised person and the certifying professional.' },
@@ -1399,7 +1399,7 @@ LEARN.compliance['compliance-03'] = [
     ]
   },
   {
-    id: 'compliance-03-t25', title: 'Liability under the Companies Act and action by the regulator',
+    id: 'compliance-03-t25', title: 'Action by Regulator',
     key: 'The ROC may scrutinise forms at random; under Rule 8(9) false or misleading filings attract ss.448–449, with s.447 punishing fraud by 6 months–10 years (at least 3 years where public interest is involved) and a fine of 1–3 times the amount; under Rule 8(10) the DSC is deactivated pending a final decision, and under MCA Circular 10/2014 the RD/ROC gives 15 days’ notice, reports to the E-Governance cell within 15 days, and MCA may refer the case to the Institute and debar the professional.',
     body: [
       { type: 'h', text: 'Under the Companies Act, 2013' },
@@ -1439,7 +1439,7 @@ LEARN.compliance['compliance-03'].cases = {
 /* ───────────── Chapter 4 · Legal Framework Governing Company Secretaries ───────────── */
 LEARN.compliance['compliance-04'] = [
   {
-    id: 'compliance-04-t01', title: 'Origins and recognition of the CS profession',
+    id: 'compliance-04-t01', title: 'Recognition of Company Secretary profession – a fascinating journey',
     key: 'The profession began with a non-statutory Advisory Board and the Government Diploma in Company Secretaryship (GDCS); ICSI was registered on 4 October 1968 under s.25 of the Companies Act, 1956, took over the exams from 1 January 1969, and became a statutory body through the Company Secretaries Act, 1980. Courts moved from “a mere servant” (Barnett Hoares, 1887) to “an officer with extensive duties” (Panorama, 1971).',
     body: [
       { type: 'p', text: 'The need for a profession of Company Secretaries was first felt in the early 1950s, when the changing business environment called for a professional who could bring corporate discipline. The Government set up an Advisory Board on a non-statutory basis to help standardise the basic qualifications for the position of Company Secretary and to hold the qualifying examination.' },
@@ -1459,7 +1459,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t02', title: 'Functions and duties of the Company Secretary (s.205)',
+    id: 'compliance-04-t02', title: 'Functions and Duties of Company Secretaries',
     key: 'Section 205 of the Companies Act, 2013 read with Rule 10 of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014 lists the CS’s duties: reporting compliance to the Board, ensuring compliance with Secretarial Standards, guiding directors, facilitating and minuting meetings, obtaining approvals, representing before regulators, and assisting the Board on governance.',
     body: [
       { type: 'p', text: 'Company Secretaries are increasingly called “governance professionals”. The expectations now extend to Corporate Social Responsibility (CSR), Business Responsibility and Sustainability Reporting (BRSR) and Environment Social Governance (ESG), which together put the focus on sustainability, where the CS has infinite opportunities to excel as a preferred professional.' },
@@ -1489,7 +1489,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t03', title: 'CS as compliance officer and senior management under LODR',
+    id: 'compliance-04-t03', title: 'Company Secretary as a part of Senior Management',
     key: 'Regulation 6(2) of SEBI (LODR) Regulations, 2015 requires a listed company to appoint a qualified company secretary as compliance officer; Regulation 16(d) defines senior management to specifically include the Company Secretary and the CFO. The CS also handles compliance under the PIT Regulations, 2015 and SAST Regulations, 2011.',
     body: [
       { type: 'section', text: 'Regulation 6(2), SEBI (LODR) Regulations, 2015: a listed company shall appoint a qualified company secretary as the compliance officer.' },
@@ -1512,7 +1512,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t04', title: 'Key definitions: Company Secretary, Register, PCS and KMP',
+    id: 'compliance-04-t04', title: 'Some Legal Terminologies and Interpretation',
     key: 'Under s.2(1)(c) of the CS Act, 1980 a “Company Secretary” is a member of ICSI; s.2(1)(j) “Register” means the Register of members (s.19) or Register of firms (s.20B). Under the Companies Act, 2013: s.2(24) Company Secretary, s.2(25) Company Secretary in Practice (deemed in practice under s.2(2) of the CS Act) and s.2(51) KMP, which includes the company secretary.',
     body: [
       { type: 'h', text: 'Company Secretaries Act, 1980' },
@@ -1527,7 +1527,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t05', title: 'Associate and Fellow members',
+    id: 'compliance-04-t05', title: 'Associates and fellows',
     key: 'Members are Associates (A.C.S.) or Fellows. Under s.5 and Reg 4(2), an Associate becomes a Fellow after at least five years of continuous practice in India, or five continuous years as an Associate with qualifications or experience prescribed by the Council; a member found guilty of misconduct (name removed or fined under s.21A(3)/21B(3)) in the preceding five years, or short of Professional Development Credit Hours, cannot be admitted as Fellow.',
     body: [
       { type: 'p', text: 'The members of the Institute are divided into two classes: Associates and Fellows.' },
@@ -1553,7 +1553,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t06', title: 'Certificate of practice and “deemed to be in practice”',
+    id: 'compliance-04-t06', title: 'Certificate of practice',
     key: 'Reg 2(d) defines certificate of practice as one entitling the holder to practise as a CS; a member may practise in India or elsewhere only after obtaining it. Under s.2(2) of the CS Act a member is deemed to be in practice when, for remuneration, he practises the profession, performs incorporation/amalgamation/winding-up services, acts in roles like secretarial auditor or share transfer agent, holds himself out as a PCS, or renders services the Council specifies.',
     body: [
       { type: 'section', text: 'Regulation 2(d), Company Secretaries Regulations, 1982: “certificate of practice” means a certificate granted under these or earlier regulations entitling the holder to practise as a Company Secretary.' },
@@ -1572,7 +1572,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t07', title: 'Register of members and removal from it',
+    id: 'compliance-04-t07', title: 'Register of members',
     key: 'Regulation 3 requires ICSI to keep a Register of Members (Schedule ‘A’ proforma, manually, electronically or otherwise) with name, date of birth, addresses, membership number, qualifications, CoP status and contact details; members must report changes within thirty days. Under s.20 the Council may remove a member who is dead, requests removal, has not paid fees or is under a s.8 disability, and shall remove one ordered removed under the Act.',
     body: [
       { type: 'section', text: 'Regulation 3, Company Secretaries Regulations, 1982: the Institute shall maintain a Register of Members in the proforma in Schedule ‘A’, manually or electronically or in any other mode determined by the Council.' },
@@ -1598,7 +1598,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t08', title: 'Disciplinary mechanism and the Disciplinary Directorate',
+    id: 'compliance-04-t08', title: 'Disciplinary Mechanism',
     key: 'Members are subject to Chapter V (Misconduct) of the CS Act, 1980; the three bodies are the Disciplinary Directorate (s.21, headed by the Director (Discipline)), the Board of Discipline (s.21A) and the Disciplinary Committee (s.21B). The Director forms a prima facie opinion: First Schedule cases go to the Board of Discipline; Second Schedule or both-Schedule cases go to the Disciplinary Committee.',
     body: [
       { type: 'p', text: 'Every member of the Institute is subject to the disciplinary mechanism in Chapter V (Misconduct) of the Company Secretaries Act, 1980. The procedure is set out in the Company Secretaries (Procedure of Investigations of Professional and Other Misconduct and Conduct of Cases) Rules, 2007.' },
@@ -1626,7 +1626,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t09', title: 'Board of Discipline, Disciplinary Committee and civil court powers',
+    id: 'compliance-04-t09', title: 'Board of Discipline',
     key: 'Board of Discipline (s.21A) follows summary disposal and for First Schedule misconduct may reprimand, remove the name for up to three months, and/or fine up to ₹1 lakh. Disciplinary Committee (s.21B: President or Vice-President as Presiding Officer, two elected Council members, two Central Government nominees) handles Second Schedule or both-Schedule cases and may reprimand, remove permanently or for any period, and/or fine up to ₹5 lakh. Section 21C gives civil court powers.',
     body: [
       { type: 'h', text: 'Board of Discipline (section 21A)' },
@@ -1650,7 +1650,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t10', title: 'Appeal to the Appellate Authority (s.22A)',
+    id: 'compliance-04-t10', title: 'Appeal to authority',
     key: 'Under s.22A, the Appellate Authority under s.22A(1) of the Chartered Accountants Act, 1949 is the Appellate Authority for the CS Act; a member penalised under s.21A(3) or s.21B(3), or the Director (Discipline) if authorised by the Council, may appeal within ninety days of communication of the order, with condonation for sufficient cause.',
     body: [
       { type: 'section', text: 'Section 22A, Company Secretaries Act, 1980: the Appellate Authority constituted under sub-section (1) of section 22A of the Chartered Accountants Act, 1949 is deemed to be the Appellate Authority for the purposes of this Act, subject to certain modifications.' },
@@ -1673,7 +1673,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t11', title: 'Meaning of misconduct, the Schedules and “other misconduct”',
+    id: 'compliance-04-t11', title: 'Certain provisions relating to misconduct under the company secretaries act, 1980',
     key: 'Section 22 deems “professional or other misconduct” to include any act or omission in the Schedules, without limiting the Director (Discipline)’s power under s.21(1). Misconduct is structured into Parts I–IV of the First Schedule and Parts I–III of the Second Schedule; per B. Mukherjee (SC) the Council can inquire into conduct outside the Schedules, and per Dastane “misconduct” excludes mere negligence or carelessness.',
     body: [
       { type: 'section', text: 'Section 22, Company Secretaries Act, 1980: “professional or other misconduct” is deemed to include any act or omission provided in any of the Schedules, but nothing in the section limits or abridges the power or duty of the Director (Discipline) under section 21(1) to inquire into the conduct of any member under any other circumstances.' },
@@ -1706,7 +1706,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t12', title: 'First Schedule Part I, clauses 1–4: practice in name, fee sharing and partnership',
+    id: 'compliance-04-t12', title: 'Professional misconduct in relation to Company Secretaries in practice (Part I of the First Schedule to the Act)',
     key: 'Part I of the First Schedule has eleven clauses. Cl.1: no one may practise in a PCS’s name unless also a PCS and his partner or employee. Cl.2: fees may be shared only with members (in practice), partners, retired partners, legal representatives of deceased partners, or members of prescribed professional bodies. Cl.3 is its converse. Cl.4: partnership only with a PCS or member of a prescribed professional body (Regs 168A, 168B).',
     body: [
       { type: 'p', text: 'Part I of the First Schedule deals with professional misconduct of Company Secretaries in practice and contains eleven clauses in all. These matters go to the Board of Discipline.' },
@@ -1835,7 +1835,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t17', title: 'First Schedule Part II: members in service',
+    id: 'compliance-04-t17', title: 'Professional misconduct in relation to members of the Institute in service (Part II of the First Schedule)',
     key: 'Part II covers members (other than in practice) employed by a company, firm or person: cl.1 bars sharing the emoluments of employment with anyone, even a member; cl.2 bars accepting any part of fees, profits or gains from a lawyer, CS, broker, agent or customer of the employer by way of commission or gratification. Employment means a contract of service, marked by four indicia.',
     body: [
       { type: 'p', text: 'Part II of the First Schedule deals with professional misconduct of a member of the Institute (other than a member in practice) who is an employee of any company, firm or person. It recognises that members in employment must also observe a code of conduct.' },
@@ -1860,7 +1860,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t18', title: 'First Schedule Parts III and IV: members generally',
+    id: 'compliance-04-t18', title: 'Professional misconduct in relation to members of the Institute generally (Part III of the First Schedule to the Act)',
     key: 'Part III (any member): cl.1 acting as a Fellow when not one; cl.2 not supplying information or complying with requirements of the Institute, Council, its Committees, Director (Discipline), BOD, DC, Quality Review Board or Appellate Authority; cl.3 knowingly giving false information while seeking work, tendering or advertising. Part IV (other misconduct): cl.1 guilty of an offence punishable with imprisonment not exceeding six months; cl.2 bringing disrepute to the profession or Institute.',
     body: [
       { type: 'h', text: 'Part III: professional misconduct of members generally' },
@@ -1891,7 +1891,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t19', title: 'Second Schedule Part I, clauses 1–5: confidentiality, certification and disclosure',
+    id: 'compliance-04-t19', title: 'Part I of the Second Schedule to the Act',
     key: 'Part I of the Second Schedule has ten clauses for PCS, dealt with by the Disciplinary Committee. Cl.1: disclosing client information without consent or legal requirement; cl.2: certifying a report unless the examination was made by him, his partner, his employee or another PCS (trainees are not employees); cl.3: vouching for forecasts; cl.4: opining on an enterprise where he, his firm or partner has substantial interest (25%); cl.5: failing to disclose a known material fact.',
     body: [
       { type: 'p', text: 'Part I of the Second Schedule lists ten instances of professional misconduct by members in practice that require action by the Disciplinary Committee (s.21(3), s.21B(3) and s.22).' },
@@ -1937,7 +1937,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t21', title: 'Second Schedule Parts II and III: members generally',
+    id: 'compliance-04-t21', title: 'Professional misconduct in relation to members of the Institute generally (Part II of the Second Schedule to the Act)',
     key: 'Part II (any member): cl.1 contravening the Act, Regulations or Council guidelines; cl.2 an employee disclosing confidential information except as required by law or permitted by the employer; cl.3 knowingly including false particulars in submissions to the Institute or its bodies; cl.4 defalcating or embezzling money received in professional capacity. Part III: being held guilty of an offence punishable with imprisonment exceeding six months, attracted only after the final appeal, moral turpitude or not.',
     body: [
       { type: 'h', text: 'Part II: professional misconduct of members generally (four clauses)' },
@@ -1957,7 +1957,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t22', title: 'Old procedure (Regs 15, 18, 19) and multi-disciplinary firms',
+    id: 'compliance-04-t22', title: 'Procedure in enquiry before the Disciplinary Committee – Regulation 18 of the Company Secretaries Regulations, 1982',
     key: 'For complaints, enquiries, references or appeals pending before 17.11.2006, Reg 15 governs complaints (₹50 deposit, forfeitable if frivolous or mala fide; notice to the member ordinarily within sixty days; defence within fourteen days), Reg 18 the Disciplinary Committee enquiry (de novo demand within fifteen days) and Reg 19 the Council hearing. Reg 165A (2020) lets a PCS form a multi-disciplinary firm with members of bodies under Regs 168A and 168B.',
     body: [
       { type: 'h', text: 'Regulation 15: complaints and enquiries (pre-17.11.2006 matters)' },
@@ -1986,7 +1986,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t23', title: 'UDIN and eCSIN',
+    id: 'compliance-04-t23', title: 'UDIN',
     key: 'UDIN is a 17-digit system-generated number verifying documents certified by a PCS, generated at signing or up to seven days in advance and quoted with the CoP number; eCSIN is an 18-digit random alphanumeric number generated by an employed CS on appointment and on cessation. Both Guidelines became mandatory from 1 October 2019.',
     body: [
       { type: 'h', text: 'Unique Document Identification Number (UDIN)' },
@@ -2046,7 +2046,7 @@ LEARN.compliance['compliance-04'] = [
     ]
   },
   {
-    id: 'compliance-04-t25', title: 'Professional liabilities: statutory and contractual',
+    id: 'compliance-04-t25', title: 'Professional liabilities',
     key: 'A CS is liable as an “officer in default” for non-compliance with laws entrusted to him. For example, late filing of the annual return (due within sixty days of the AGM) attracts ₹10,000 plus ₹100 per day, capped at ₹2 lakh for the company and ₹50,000 for an officer; a PCS certifying it improperly faces ₹2 lakh. Liabilities are statutory (records, meetings, certificates, minutes) or contractual (authority, secrecy, fraud, contract terms, company interest).',
     body: [
       { type: 'p', text: 'Though a Company Secretary has rights and powers under the Companies Act, the position carries liabilities. Professional liability means the CS is liable as the officer in default for non-compliance with the statutes entrusted to him or her.' },
@@ -2089,7 +2089,7 @@ LEARN.compliance['compliance-04'].cases = {
 /* ───────────── Chapter 5 · Values, Ethics and Professional Conduct ───────────── */
 LEARN.compliance['compliance-05'] = [
   {
-    id: 'compliance-05-t01', title: 'Introduction: meaning and roots of ethics',
+    id: 'compliance-05-t01', title: 'Introduction',
     key: '“Ethics” comes from the Greek “ethos” (character, customs or accepted behaviours); the Oxford Dictionary defines it as “the moral principle that governs a person’s behaviour or how an activity is conducted”. The philosophy “the ends justify the means” has depleted character, ethics and good governance.',
     body: [
       { type: 'p', text: 'India has deep roots of culture, principles and ethics handed down across generations. The Shrimad Bhagavad Gita helps answer complex situations and ethical dilemmas; the Ramayana throws light on values and character; Nitishatak by the scholar Bhartruhari and the teachings of Arya Chanakya (Chanakya Neeti) cannot be ignored when talking of character, ethical practices, values and good governance. Aesop’s Fables, Panchatantra and Hitopadesh are fictional sources of moral codes.' },
@@ -2107,7 +2107,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t02', title: 'Types or branches of ethics',
+    id: 'compliance-05-t02', title: 'Types/branches of ethics',
     key: 'The four branches are descriptive (comparative: what do people think is right?), normative (prescriptive: how should people act?), meta-ethics (analytical: what does “right” even mean?) and applied ethics (putting moral knowledge into practice), which has six domains including business ethics.',
     body: [
       { type: 'p', text: 'The four main branches of ethics are descriptive ethics, normative ethics, meta-ethics and applied ethics.' },
@@ -2132,7 +2132,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t03', title: 'Ethics versus values',
+    id: 'compliance-05-t03', title: 'Key differences between ethics and values',
     key: 'Ethics are guidelines for conduct addressing morality, consistent and the same for all, and compel a course of action; values are individual principles and ideals that judge what is more important, differ from person to person, influence emotions, act as motivators and set life priorities.',
     body: [
       { type: 'h', text: 'Key differences' },
@@ -2169,7 +2169,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t04', title: 'Ethical practices and principles',
+    id: 'compliance-05-t04', title: 'Ethical practices',
     key: 'Beneficence (do what is right and good; linked to utility, the largest ratio of good over evil), least harm (when no choice is beneficial), utilitarian (right and wrong judged solely by outcome), autonomy (people control their own lives) and justice (fair to all, consistent). Schedule IV requires independent directors to uphold integrity and probity.',
     body: [
       { type: 'list', items: [
@@ -2233,7 +2233,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t07', title: 'Golden rules of professionalism for Company Secretaries',
+    id: 'compliance-05-t07', title: 'Model ethical principles for company secretaries',
     key: 'Professionalism is the virtue, conduct, aim, value or quality that marks a profession and implies quality of workmanship or service. The golden rules: strive for excellence, be trustworthy, accountable, courteous and respectful, honest and transparent, competent and improving, ethical, of high integrity, respectful of confidentiality, and set good examples.',
     body: [
       { type: 'p', text: 'Professionalism is the virtue, conduct, aim, value or quality that characterises or marks a profession or a professional person; it implies quality of workmanship or service. A reputation for excellence and professionalism in all circumstances opens doors at work and in personal ambition. The module recommends these Golden Rules of Ethics for Professionals for a reputable, professional and prosperous career:' },
@@ -2311,7 +2311,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t10', title: 'Recent disciplinary case studies',
+    id: 'compliance-05-t10', title: 'Recent disciplinary case studies on values, ethics and professional conduct',
     key: 'SEBI barred a CS for three years (2021, false documents); SEBI fined compliance officer B. Renganathan ₹5 lakh for not closing the trading window (SAT, 2020); ICSI DC fined a CS ₹10,000 and reprimanded him under clause (7) of Part II of the Second Schedule (Jan 2022); ICSI suspended CSs for three months (2018, 2020); SEBI fined a CS ₹10 lakh for late disclosure (2021).',
     body: [
       { type: 'p', text: 'These cases show the importance of upholding ethical values and professional conduct and the consequences of failing to do so. Company Secretaries play a crucial role in ensuring legal and regulatory compliance and in upholding the integrity and reputation of their clients and the profession.' },
@@ -2325,7 +2325,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t11', title: 'Ethical decision worksheet',
+    id: 'compliance-05-t11', title: 'Ethical Decision Worksheet',
     key: 'Eight steps: analyse the situation (is there an ethical question?), understand the facts, understand the options, understand consequences, test the option, explain the option (justify and keep records), act on it, and reflect on the outcome.',
     body: [
       { type: 'p', text: 'The ethical decision worksheet assists in making ethically responsible decisions. The flow runs: Start, is there an ethical question?, understand the facts, check other options available, understand the consequence, test your option, explain your option, take the action, reflect on outcome.' },
@@ -2343,7 +2343,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t12', title: 'ICSI Code of Conduct and fair dealing',
+    id: 'compliance-05-t12', title: 'ICSI code of conduct',
     key: 'The ICSI Code lays down ground rules to promote ethical conduct, deter wrong-doing and enhance community; its fundamental duties begin with fair dealing (no unfair advantage through manipulation, concealment, abuse of privileged information or misrepresentation), not exploiting professional opportunity, and not exploiting the mistakes of another professional.',
     body: [
       { type: 'p', text: 'The purpose of the Code of Conduct is to lay down ground rules to promote ethical conduct and good practices, deter wrong-doing, make relationships mutually pleasant and productive, and enhance a sense of community with common values and mission. It is a step towards ethical decision making, where strategic decisions result from due deliberation and objective analysis of facts, distanced from personal biases, leanings, subjectivity or emotion. It matters to the Institute, its members and students, and stakeholders such as Government, regulators, trade and industry and other users of CS services.' },
@@ -2369,7 +2369,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t13', title: 'Confidentiality and inadvertent disclosure',
+    id: 'compliance-05-t13', title: 'Inadvertent Disclosure',
     key: 'Client confidential information may go only to the firm’s partners, promoters, directors, employees or engaged persons, except where the client authorises, the law permits or compels, advice on the professional’s own obligations, avoiding a serious crime, preventing imminent serious physical harm, or disclosure to the insurer; a professional who reads confidential material received in error must notify at once and stop reading.',
     body: [
       { type: 'h', text: '(iv) Confidentiality' },
@@ -2394,7 +2394,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t14', title: 'Conflicts and undertakings',
+    id: 'compliance-05-t14', title: 'Conflicts',
     key: 'A conflict of interest exists where another person’s interests conflict with the client’s; it must be promptly disclosed and avoided, no undue influence beyond fair remuneration, and commissions only with disclosure and the client’s informed consent. Undertakings must be honoured unless released by the recipient or a competent court.',
     body: [
       { type: 'h', text: '(vi) Conflicts' },
@@ -2413,7 +2413,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t15', title: 'Integrity of evidence, client documents and dealing with other persons',
+    id: 'compliance-05-t15', title: 'Dealing with other persons',
     key: 'Never advise false evidence or coach a witness (general admonitions to tell the truth and testing evidence are allowed); return client documents on request at the end of an engagement unless there is a lien, and destroy them only after 7 years absent contrary instructions or law; never mislead, intimidate, threaten criminal proceedings to enforce civil liability, or harass vulnerable persons.',
     body: [
       { type: 'h', text: '(viii) Integrity of evidence' },
@@ -2440,7 +2440,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t16', title: 'Anti-discrimination, media and public confidence',
+    id: 'compliance-05-t16', title: 'Dealing with the Media',
     key: 'A professional must not engage in discrimination, sexual harassment or workplace bullying (“bully by proxy”), must not publish material on current proceedings that may prejudice a fair trial, and must follow practice promotion and advertising rules, avoid conflicts and maintain public confidence in the profession.',
     body: [
       { type: 'h', text: '(xi) Anti-discrimination and harassment' },
@@ -2462,7 +2462,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t17', title: 'Ethical dilemma: meaning and examples',
+    id: 'compliance-05-t17', title: 'Ethical dilemma',
     key: 'An ethical (moral) dilemma, or ethical paradox, is a choice between two moral imperatives, neither unambiguously acceptable, where obeying one transgresses the other; an “absolute” or “pure” dilemma arises only when two or more ethical standards apply and conflict. The Narayana Murthy Committee said ethical dilemmas arise from conflicting interests of the parties.',
     body: [
       { type: 'p', text: 'A dilemma is a situation in which a difficult choice has to be made between two courses of action, either of which contravenes a moral principle. An ethical dilemma or ethical paradox is a decision-making problem between two possible moral imperatives, neither of which is unambiguously acceptable or preferable. The complexity arises from situational conflict in which obeying one would transgress the other.' },
@@ -2480,7 +2480,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t18', title: 'Common causes of loss of ethics and values',
+    id: 'compliance-05-t18', title: 'Common Causes of Loss of Ethics and Values',
     key: 'Nine causes: unclear policies, conflict between organisational and individual goals, cultural values and background, the situation of a managerial decision, dynamic human nature, ambition and discrimination, pressure from management (“the end justifies the means”), negotiation pressure and conflicting values.',
     body: [
       { type: 'list', items: [
@@ -2522,7 +2522,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t20', title: 'Resolving ethical dilemmas and strategies against the evils',
+    id: 'compliance-05-t20', title: 'How to resolve ethical dilemma',
     key: 'Kidder resolves right-versus-right dilemmas by finding the highest “right” through three approaches: ends-based (most good for most people), rule-based (act as if creating a universal standard) and care-based (choose as if you were most affected). Strategies against the evils: satisfaction, ends not justifying means, ethical leadership and character.',
     body: [
       { type: 'h', text: 'Kidder’s three ways' },
@@ -2544,7 +2544,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t21', title: 'Case: Punjab National Bank fraud',
+    id: 'compliance-05-t21', title: 'Punjab National Bank Case',
     key: 'The ₹11,300 crore PNB scam ran for six years from 2011 through illegal Letters of Undertaking issued to Nirav Modi without sanctioned limits or collateral; CBI and ED (PMLA) acted, Nirav Modi was arrested in London and declared a fugitive offender, and RBI discontinued LOUs/FLCs for import trade credit.',
     body: [
       { type: 'p', text: 'Punjab National Bank, one of India’s largest public sector banks, suffered a scam of ₹11,300 crore. The irregularities and forgery began in 2011 and continued for six years with the knowledge of a few PNB officials. Nirav Modi obtained Letters of Undertaking (LOUs) from PNB without a sanctioned credit limit or collateral; the dispute arose from these illegal LOUs.' },
@@ -2558,7 +2558,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t22', title: 'Case: YES Bank crisis',
+    id: 'compliance-05-t22', title: 'Yes Bank Crisis',
     key: 'Founded in 2004 by Rana Kapoor and Ashok Kapoor, YES Bank collapsed through centralised decision making, aggressive lending, under-reported NPAs (₹3,277 crore in 2018-19), gross NPAs doubling to ₹17,134 crore, 11.5% exposure to IL&FS and DHFL, and deposit flight; RBI took over management, imposed a moratorium and proposed SBI acquire 49%.',
     body: [
       { type: 'p', text: 'YES Bank was once India’s fifth-largest private lender by market capitalisation. Founded by Rana Kapoor and Ashok Kapoor in 2004, it had a differentiated model (technology, branch network, retail loans) and was ranked number 1 in the Business Today-KPMG Best Banks Annual Survey 2008. Fraud led to its sudden fall.' },
@@ -2579,7 +2579,7 @@ LEARN.compliance['compliance-05'] = [
     ]
   },
   {
-    id: 'compliance-05-t23', title: 'Case: IL&FS',
+    id: 'compliance-05-t23', title: 'Infrastructure Leasing & Financial Services Limited (IL&FS) Case',
     key: 'IL&FS, a systemically important Core Investment Company with over ₹91,000 crore debt, defaulted from 2018; the Centre moved NCLT under ss.241–242, NCLT suspended the board and allowed reopening of five years’ accounts under s.130, SFIO charged 30 parties including two audit firms, and MCA moved against the auditors under s.140(5).',
     body: [
       { type: 'p', text: 'IL&FS is a systemically important Core Investment Company registered with RBI, lending to and investing in its group companies across energy, transportation and financial services. With over ₹91,000 crore of debt, it faced a severe liquidity crisis.' },
@@ -2635,7 +2635,7 @@ LEARN.compliance['compliance-05'].cases = {
 /* ───────────── Chapter 6 · Non-Compliances, Penalties and Adjudications ───────────── */
 LEARN.compliance['compliance-06'] = [
   {
-    id: 'compliance-06-t01', title: 'Civil v. criminal law; fine v. penalty',
+    id: 'compliance-06-t01', title: 'Introduction',
     key: 'The Companies Act, 2013 mixes civil and criminal provisions: “liable to penalty” denotes a civil default, “punishable with fine and/or imprisonment” a criminal offence. A fine is imposed only by a court as a punitive measure for a criminal offence; a penalty can be imposed even by an administrative officer as a compensatory measure for a civil breach.',
     body: [
       { type: 'p', text: 'A statute is only as effective as the readiness with which it is enforced by punishing those who break it. Non-compliance hurts the economy, particularly under economic legislation such as company law, FEMA and the Income-tax Act, so penal provisions are an integral part of every statute and are administered by courts and tribunals. The more serious offences are criminal: on conviction they lead to imprisonment for a definite term, or fine, or both. Prosecuting such offenders needs skill and preparation, or they go scot free.' },
@@ -2658,7 +2658,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t02', title: 'Non-cognizable offences (s.439) and cognizable, non-bailable fraud (s.212(6))',
+    id: 'compliance-06-t02', title: 'Offences to be Non-cognizable [Section 439]',
     key: 'All offences under the Act are non-cognizable (s.439) except fraud under s.447, which s.212(6) makes cognizable with twin bail conditions; courts take cognizance only on a written complaint of the Registrar, a shareholder or member, or a person authorised by the Central Government (SEBI-authorised persons for securities issue/transfer and non-payment of dividend), and the Special Court takes cognizance of fraud only on complaint of the Director, SFIO or an authorised Central Government officer.',
     body: [
       { type: 'p', text: '“Offence” is not defined in the Companies Act. The Macmillan Dictionary calls it “a crime or illegal activity for which there is a punishment”. Section 2(n) of the CrPC, 1973 defines it as any act or omission made punishable by any law for the time being in force, including any act for which a complaint may be made under s.20 of the Cattle Trespass Act, 1871. In a company, an offence may be committed by connivance (officers aware of the unlawful act) or by inadvertence (accidentally or unknowingly).' },
@@ -2679,7 +2679,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t03', title: 'Classification of offences, decriminalisation and Chapter XXIX',
+    id: 'compliance-06-t03', title: 'Decriminalisation of Offences under the Companies Act, 2013- Reduction in Penalties',
     key: 'Offences are punishable with fine only, fine or imprisonment, fine or imprisonment or both, imprisonment only, or fine and imprisonment; they are fraud (s.447) or other offences, and compoundable or non-compoundable (s.441(6): imprisonment only, or imprisonment and fine). The Injeti Srinivas committee (MCA order 13.07.2018) led to the Amendment Act, 2019; the Company Law Committee (September 2019) led to the Amendment Act, 2020, which decriminalised minor defaults.',
     body: [
       { type: 'p', text: 'Apart from fraud, acts or omissions under the Act are offences punishable with (a) fine only, (b) fine or imprisonment, (c) fine or imprisonment or both, (d) imprisonment only, or (e) fine and imprisonment, as each section prescribes. Where a section is silent on the punishment, s.450 applies: ₹10,000, plus ₹1,000 a day for a continuing contravention, up to ₹2 lakh for a company and ₹50,000 for an officer in default or any other person.' },
@@ -2706,7 +2706,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t04', title: 'Section 447: punishment for fraud',
+    id: 'compliance-06-t04', title: 'Section 447-Punishment for Fraud',
     key: 'Fraud of at least ₹10 lakh or 1% of turnover (whichever is lower): imprisonment 6 months to 10 years and fine from the amount involved up to three times it; at least 3 years’ imprisonment if public interest is involved. Smaller fraud not involving public interest: up to 5 years, or fine up to ₹50 lakh, or both.',
     body: [
       { type: 'section', text: '“Fraud”, in relation to the affairs of a company or any body corporate, includes any act, omission, concealment of any fact or abuse of position committed by any person or any other person with the connivance in any manner, with intent to deceive, to gain undue advantage from, or to injure the interests of, the company or its shareholders or its creditors or any other person, whether or not there is any wrongful gain or wrongful loss.' },
@@ -2754,7 +2754,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t06', title: 'Sections 448 and 449: false statement and false evidence',
+    id: 'compliance-06-t06', title: 'Section 448-Punishment for False Statement',
     key: 'A knowingly false material statement, or knowing omission of a material fact, in any return, report, certificate, financial statement, prospectus or other document under the Act is punished as fraud under s.447 (s.448); intentionally false evidence on oath or in an affidavit under the Act brings imprisonment of 3 to 7 years and fine up to ₹10 lakh (s.449).',
     body: [
       { type: 'section', text: 'Section 448: if in any return, report, certificate, financial statement, prospectus, statement or other document required by, or for the purposes of, the Act or rules, any person makes a statement (a) which is false in any material particulars, knowing it to be false; or (b) which omits any material fact, knowing it to be material, he shall be liable under section 447.' },
@@ -2766,7 +2766,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t07', title: 'Sections 450–453: residual penalty, repeated default, withholding property, misuse of “Limited”',
+    id: 'compliance-06-t07', title: 'Section 450-Punishment Where No Specific Penalty or Punishment is Provided',
     key: 's.450: ₹10,000 plus ₹1,000 a day, capped at ₹2 lakh (company) and ₹50,000 (officer/other person); s.451: repeat offence within three years means twice the fine plus any imprisonment; s.452: wrongful withholding of property, fine ₹1 lakh to ₹5 lakh and up to 2 years if not returned; s.453: “Limited” misuse, fine ₹500 to ₹2,000 a day.',
     body: [
       { type: 'section', text: 'Section 450: if a company, any officer or any other person contravenes any provision of the Act or rules, or any condition, limitation or restriction subject to which any approval, sanction, consent, confirmation, recognition, direction or exemption was granted, and no penalty or punishment is provided elsewhere in the Act, the company, every officer in default or such other person shall be liable to a penalty of ₹10,000, and for a continuing contravention a further penalty of ₹1,000 for each day after the first, subject to a maximum of ₹2 lakh for a company and ₹50,000 for an officer in default or any other person.' },
@@ -2785,7 +2785,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t08', title: 'Penalties under the Act I: incorporation, capital, charges and registers (ss.4–90)',
+    id: 'compliance-06-t08', title: 'Comprehensive list of Penalties under the Companies Act, 2013',
     key: 'Key figures: name reservation up to ₹1 lakh; s.10A ₹50,000 plus ₹1,000 a day (max ₹1 lakh) per officer; registered office ₹1,000 a day (max ₹1 lakh); s.42(10) up to the amount raised or ₹2 crore (whichever lower) with refund in 30 days; charges ₹5 lakh/₹50,000; register of members ₹3 lakh/₹50,000.',
     body: [
       { type: 'p', text: 'After the 2019 and 2020 amendments most procedural defaults carry civil penalties adjudicated under s.454. The table below covers the first group of sections. “Company/officer” means the company and every officer in default.' },
@@ -2874,7 +2874,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t11', title: 'Special Courts (ss.435–438)',
+    id: 'compliance-06-t11', title: 'Establishment of special courts',
     key: 'The Central Government establishes or designates Special Courts for speedy trial of offences (except s.452), notified 18 May 2016: a Sessions/Additional Sessions Judge for offences punishable with 2 years or more, otherwise a Metropolitan Magistrate or JMFC, appointed with the High Court Chief Justice’s concurrence; summary trial for offences up to 3 years with no sentence over 1 year.',
     body: [
       { type: 'p', text: 'Special Courts are provided in Chapter XXVIII. Sections 435 to 438 and 440 were not notified until 2016. The Company Law Committee chaired by Shri Tapan Ray, in its report of 1 February 2016, noted that Special Courts would speed up prosecution of defaulting companies and recommended their early establishment, also suggesting subordinate-level Special Courts in addition to Sessions Judges. The MCA notified ss.435–438 and 440 on 18 May 2016.' },
@@ -2893,7 +2893,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t12', title: 'Adjudication: meaning, genesis and appointment of adjudicating officer',
+    id: 'compliance-06-t12', title: 'Adjudication of offences',
     key: 'Section 454 with the Companies (Adjudication of Penalties) Rules, 2014 (framed under ss.454 and 469) lets the Central Government appoint officers not below the rank of Registrar as adjudicating officers; the idea came from clause 23 of the J.J. Irani Committee Report to replace cumbersome prosecution with an in-house, natural-justice-based penalty mechanism.',
     body: [
       { type: 'p', text: '“Adjudication” is the legal process by which an arbiter or judge reviews evidence and argument, including legal reasoning set out by opposing parties, to reach a decision determining their rights and obligations. Ramanathan’s Law Lexicon describes it as the determination of matters in dispute by a competent court, or by arbitrators whose decision may not be binding until confirmed by a higher court or assented to by the parties.' },
@@ -2907,7 +2907,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t13', title: 'Adjudication procedure: show-cause notice, hearing and order',
+    id: 'compliance-06-t13', title: 'Adjudication Process under the Companies Act, 2013',
     key: 'Rule 3: show-cause notice giving 15–30 days (extendable by 15 days), reply in electronic mode; if physical appearance is needed, hearing notice within 10 working days of the reply; order within 30 days of the reply period where no appearance, or within 90 days of the notice where a person appeared (a late order stays valid, with reasons recorded); notices and replies run through the MCA21 Compliance Monitoring System (MCACMS).',
     body: [
       { type: 'h', text: 'Step I: show-cause notice (Rule 3(2))' },
@@ -2934,7 +2934,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t14', title: 'Powers of the adjudicating officer and rules on penalty',
+    id: 'compliance-06-t14', title: 'Penalty imposed by adjudicating officer',
     key: 'The adjudicating officer can summon persons and order evidence, impose penalty and direct rectification, and decide ex parte if a person fails to reply or appear; he weighs seven factors (size, nature of business, public-interest injury, nature and repetition of default, disproportionate gain, loss to investors/creditors), cannot go below a statutory minimum, must impose a fixed sum where fixed, and penalties are paid on the MCA portal into the Consolidated Fund of India.',
     body: [
       { type: 'list', items: [
@@ -2964,7 +2964,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t15', title: 'Appeal to the Regional Director and non-compliance with orders',
+    id: 'compliance-06-t15', title: 'Appeal against the order of adjudicating officer (Rule 4 of the Companies (Adjudication of Penalties) Rules, 2014)',
     key: 'Appeal against an adjudication order lies to the Regional Director within 60 days of receipt, in Form ADJ with a certified copy (Rule 4); defects get at least 14 days plus 14 more, refusal is communicated within 7 days; the adjudicating officer replies within 21 days (plus 21), and hearing is not earlier than 30 days after notice. Not complying within 90 days: company fine ₹25,000–₹5 lakh; officer up to 6 months or fine ₹25,000–₹1 lakh or both.',
     body: [
       { type: 'h', text: 'Filing the appeal (Rule 4)' },
@@ -2996,7 +2996,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t16', title: 'Adjudication orders in practice',
+    id: 'compliance-06-t16', title: 'Some recent Orders of adjudicating authority',
     key: 'Kodagu Heritage (INC-22 filed late, delay of 621 days) and Joy Ice Cream (no INC-22, nobody appeared) each drew ₹1 lakh on the company and every director under s.12(8); Narangs International Hotels (273 days between Board meetings) drew ₹25,000 on each director under s.173(4); Sunshakti Solar’s late PAS-3 was penalised under s.39(5) for breach of s.39(4).',
     body: [
       { type: 'p', text: 'These orders under s.454 read with Rule 3 show how the adjudicating authority applies the penalty table: identify the provision, compute the period of default, apply the per-day rate and the cap, and direct payment on the MCA portal.' },
@@ -3008,7 +3008,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t17', title: 'SEBI’s enforcement framework, SAT and s.11B',
+    id: 'compliance-06-t17', title: 'Penalties and adjudication under SEBI act, 1992',
     key: 'SEBI levies penalties under Chapter VIA after adjudication and issues directions under s.11B, including disgorgement of wrongful gains or losses averted; appeals go to the Securities Appellate Tribunal (s.15K), which also hears PFRDA and IRDAI appeals; SEBI’s Enforcement Department has a SAT Litigation Division, a Prosecution Division and a Settlement Division.',
     body: [
       { type: 'p', text: 'SEBI assesses the facts, decides whether an offence has been committed and levies the penalty stipulated in Chapter VIA of the SEBI Act, 1992. Adjudication should not merely establish facts but weigh the gravity of the offence and impose a proportionate penalty; the module notes that SEBI has at times imposed penalties at a flat rate in a mechanical, “automatic” manner.' },
@@ -3051,7 +3051,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t19', title: 'SEBI adjudication: s.15-I and the 1995 Inquiry Rules',
+    id: 'compliance-06-t19', title: 'Power to adjudicate (Section 15 I)',
     key: 'Under s.15-I SEBI appoints an officer not below the rank of Division Chief as adjudicating officer; SEBI may enhance an erroneous penalty after hearing, but not after three months from the order or disposal of the s.15T appeal, whichever is earlier. The 1995 Rules require a show-cause notice of at least 14 days, a hearing (waivable on request), and freedom from the Evidence Act.',
     body: [
       { type: 'section', text: 'Section 15-I(1): for adjudging under ss.15A, 15B, 15C, 15D, 15E, 15EA, 15EB, 15F, 15G, 15H, 15HA and 15HB, the Board may appoint any officer not below the rank of a Division Chief as adjudicating officer to hold an inquiry in the prescribed manner after giving the person a reasonable opportunity of being heard.' },
@@ -3075,7 +3075,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t20', title: 'SEBI: factors for penalty, crediting, settlement and decided matters',
+    id: 'compliance-06-t20', title: 'Factors to be taken into account while adjudging quantum of penalty (Section 15 J)',
     key: 's.15J factors: disproportionate gain, loss to investors and repetitive nature; penalties go to the Consolidated Fund of India (15JA); s.15JB lets a person seek settlement of proceedings under ss.11, 11B, 11D, 12(3) or 15-I, with no appeal under s.15T against a settlement order and settlement amounts (except disgorgement and legal costs) credited to the CFI.',
     body: [
       { type: 'section', text: 'Section 15J: while adjudging quantum of penalty under s.15-I, s.11 or s.11B, the Board or adjudicating officer shall have due regard to (a) the amount of disproportionate gain or unfair advantage, wherever quantifiable, made as a result of the default; (b) the amount of loss caused to an investor or group of investors; and (c) the repetitive nature of the default. The power to adjudge penalty under ss.15A to 15E, clauses (b) and (c) of 15F, 15G, 15H and 15HA is deemed always to have been exercised under this section.' },
@@ -3092,7 +3092,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t21', title: 'SCRA, 1956: offences under s.23 and penalties under ss.23A–23H',
+    id: 'compliance-06-t21', title: 'Penalties under securities contracts(regulation) act, 1956',
     key: 'The SCRA regulates stock exchanges and securities dealings to prevent undesirable speculation; s.23 offences carry up to 10 years or fine up to ₹25 crore or both, without prejudice to adjudicated penalties. Penalties: 23A/23B/23C ₹1 lakh plus ₹1 lakh a day to ₹1 crore; 23D ₹1 lakh–₹1 crore; 23E/23F/23G ₹5 lakh–₹25 crore; 23GA ₹5 crore–₹25 crore or 3x gains; 23H ₹1 lakh–₹1 crore.',
     body: [
       { type: 'p', text: 'The Securities Contracts (Regulation) Act, 1956 provides for regulation of stock exchanges and of transactions in securities dealt on them, to prevent undesirable speculation, and regulates buying and selling of securities outside stock exchanges through licensing of dealers.' },
@@ -3124,7 +3124,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t22', title: 'SCRA adjudication: s.23-I, s.23J and the 2005 Procedure Rules',
+    id: 'compliance-06-t22', title: 'Power to Adjudicate [Section 23I]',
     key: 'SEBI appoints an officer not below Division Chief as adjudicating officer (s.23-I, Rule 3); enhancement by SEBI is barred after three months from the order or s.23L appeal disposal; factors under s.23J are gain, loss and repetition; the 2005 Rules require at least 14 days’ show-cause notice, allow rectification of errors within 15 days, and prescribe service by post, email, affixation before two witnesses, or publication in two newspapers.',
     body: [
       { type: 'section', text: 'Section 23-I: for adjudging under ss.23A to 23H, SEBI may appoint any officer not below the rank of Division Chief as adjudicating officer to hold an inquiry after giving a reasonable opportunity of being heard. He may summon persons and require documents, and impose penalty within those sections. SEBI may call for the records and enhance an erroneous penalty after hearing the person, but not after three months from the order or disposal of the appeal under s.23L, whichever is earlier.' },
@@ -3143,7 +3143,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t23', title: 'SCRA: recovery, legal representatives, appeal, offences, compounding and immunity',
+    id: 'compliance-06-t23', title: 'Recovery of amounts [Section 23JB]',
     key: 'Recovery Officers recover unpaid penalties, disgorgement or fees by attachment, arrest or receiver (s.23JB); legal representatives are liable to the extent of the estate, and for penalties only if imposed before death (s.23JC); appeal to SAT within 45 days, disposal in 6 months (s.23L); non-payment of penalty is punishable with 1 month to 10 years or fine up to ₹25 crore (s.23M); SAT or court may compound offences not punishable with imprisonment only (s.23N); immunity by the Central Government (s.23-O).',
     body: [
       { type: 'h', text: 'Recovery of amounts (s.23JB)' },
@@ -3165,7 +3165,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t24', title: 'FEMA: penalties (s.13) and enforcement (ss.14, 14A)',
+    id: 'compliance-06-t24', title: 'Contravention and penalties, adjudication and appeal under foreign exchange management act (FEMA), 1999',
     key: 'FEMA contraventions attract, on adjudication, up to thrice the sum involved (if quantifiable) or up to ₹2 lakh, plus up to ₹5,000 a day for continuing contraventions; overseas assets above the s.37A threshold bring up to 3x plus confiscation and up to 5 years’ imprisonment. Unpaid penalty after 90 days leads to civil imprisonment (up to 3 years if over ₹1 crore, otherwise 6 months) or recovery by an officer not below Assistant Director.',
     body: [
       { type: 'section', text: 'Section 13(1): any person who contravenes the Act, any rule, regulation, notification, direction or order under it, or any condition of an RBI authorisation, is liable on adjudication to a penalty up to thrice the sum involved where quantifiable, or up to ₹2 lakh where not quantifiable, and for a continuing contravention a further penalty up to ₹5,000 for every day after the first.' },
@@ -3187,7 +3187,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t25', title: 'FEMA adjudication: s.16 and the 2000 Rules',
+    id: 'compliance-06-t25', title: 'Appointment of Adjudicating Authority (Section 16)',
     key: 'The Central Government appoints Adjudicating Authorities by Gazette order (s.16, Rule 3); inquiry only on a written complaint by an authorised officer; the person may appear through a legal practitioner or chartered accountant; endeavour to dispose within one year; the show-cause notice gives at least 10 days; the order copy is free, other copies ₹2 per page.',
     body: [
       { type: 'section', text: 'Section 16: for adjudication under s.13, the Central Government may, by order in the Official Gazette, appoint officers of the Central Government as Adjudicating Authorities, specifying their jurisdictions, to hold inquiries after giving the person a reasonable opportunity of being heard. If the person is likely to abscond or evade payment, the authority may direct a bond or guarantee.' },
@@ -3211,7 +3211,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t26', title: 'FEMA appeals: Special Director (Appeals), Appellate Tribunal and High Court',
+    id: 'compliance-06-t26', title: 'Appeal to Special Director (Appeals) (Section 17)',
     key: 'Orders of an Assistant or Deputy Director of Enforcement go to the Special Director (Appeals) within 45 days (Form I, fee ₹5,000); other Adjudicating Authority and SD(A) orders go to the Appellate Tribunal (the SAFEMA tribunal) within 45 days (Form II, fee ₹10,000) with pre-deposit of penalty (waivable for undue hardship), disposal targeted in 180 days; further appeal to the High Court within 60 days (plus 60) on a question of law; civil courts are barred (s.34).',
     body: [
       { type: 'list', items: [
@@ -3234,7 +3234,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t27', title: 'Section 454A and compounding (s.441) v. adjudication (s.454)',
+    id: 'compliance-06-t27', title: 'Penalty for repeated default (Section 454A)',
     key: 'A repeat default within three years of a penalty order attracts twice the penalty (s.454A). Compounding under s.441 (RD or authorised officer up to ₹25 lakh, NCLT above) is consensual and generally not appealable; adjudication under s.454 has no monetary limit, is imposed after hearing and is appealable to the RD. The two run independently: “fine” sections go to compounding, “penalty” sections to adjudication.',
     body: [
       { type: 'section', text: 'Section 454A: where a company, officer or other person already penalised for a default again commits the same default within three years from the date of the penalty order by the adjudicating officer or Regional Director, it or he is liable, for the second or subsequent default, to twice the penalty provided for that default.' },
@@ -3255,7 +3255,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t28', title: 'Serious Fraud Investigation Office: set-up and investigation',
+    id: 'compliance-06-t28', title: 'Complaint by registrar and serious fraud investigation office',
     key: 'SFIO is a multi-disciplinary MCA body established under s.211 (notification dated 21.07.2015; earlier by resolution of 2 July 2003), headed by a Director not below Joint Secretary, HQ New Delhi with five regional offices; s.212(1) lets the Central Government assign investigations on an ROC/inspector report under s.208, a company’s special resolution, public interest, or a government department’s request; once assigned, no other agency may investigate the Companies Act offence (s.212(2)).',
     body: [
       { type: 'p', text: 'SFIO was established by notification S.O.2005(E) dated 21.07.2015, in exercise of powers under s.211(1). It had earlier been set up by Government of India Resolution dated 2 July 2003. It is a multi-disciplinary organisation under the MCA with experts in accountancy, forensic auditing, banking, law, information technology, investigation, company law, capital markets and taxation, to detect and prosecute or recommend prosecution of white-collar crimes and frauds.' },
@@ -3283,7 +3283,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t29', title: 'SFIO: arrest, reports and information sharing',
+    id: 'compliance-06-t29', title: 'Power to arrest',
     key: 'An SFIO officer not below Additional Director may arrest a person believed guilty under s.447, forward the arrest order and material in a sealed envelope, and produce the person before the court within 24 hours (s.212(8)–(10)); under the 2017 Arrest Rules, the Director is the competent authority, Government or foreign company arrests need prior Central Government approval, and records are kept for five years. Reports under s.212(11)–(12) can lead to prosecution (s.212(14)), disgorgement before the Tribunal (s.212(14A)) and are deemed police reports (s.212(15)).',
     body: [
       { type: 'h', text: 'Power to arrest' },
@@ -3314,7 +3314,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t30', title: 'NCLT and NCLAT: constitution, qualifications, selection and tenure',
+    id: 'compliance-06-t30', title: 'Tribunals',
     key: 'NCLT (s.408) and NCLAT (s.410) were set up on 1 June 2016 on the Justice Eradi Committee’s recommendation. NCLT President: a High Court judge for five years; technical members need 15 years’ experience; NCLAT chairperson: a Supreme Court judge or High Court Chief Justice, technical member 25 years; the President, chairperson and NCLAT judicial members are appointed after consulting the CJI, others via a selection committee chaired by the CJI or nominee; terms are five years, renewable once, with retirement at 67/65 (NCLT) and 70/67 (NCLAT), minimum age 50.',
     body: [
       { type: 'p', text: 'Section 2(90) defines “Tribunal” as the NCLT constituted under s.408. It was based on the Justice Eradi Committee, set up to re-model winding-up law and cut delays. The NCLT and NCLAT, quasi-judicial bodies, were established on 1st June, 2016 under ss.408 and 410 to resolve corporate disputes faster and improve ease of doing business.' },
@@ -3342,7 +3342,7 @@ LEARN.compliance['compliance-06'] = [
     ]
   },
   {
-    id: 'compliance-06-t31', title: 'Tribunal powers, procedure, orders and appeals; SAT',
+    id: 'compliance-06-t31', title: 'Powers of the Tribunal under the Act',
     key: 'Civil courts are barred from matters within NCLT/NCLAT (s.430); the Tribunals follow natural justice, not the CPC, with civil-court powers (s.424); the NCLT can amend orders for mistakes within two years (s.420); appeal to NCLAT within 45 days plus 45 (none from consent orders) (s.421) and to the Supreme Court within 60 days plus 60 on a question of law (s.423).',
     body: [
       { type: 'section', text: 'Section 430: no civil court has jurisdiction over any matter the Tribunal or Appellate Tribunal is empowered to determine under the Act or any other law, and no court or authority may grant an injunction against action taken under those powers.' },
@@ -3394,7 +3394,7 @@ LEARN.compliance['compliance-06'].cases = {
 /* ───────────── Chapter 7 · Relief and Remedies ───────────── */
 LEARN.compliance['compliance-07'] = [
   {
-    id: 'compliance-07-t01', title: 'Compounding: meaning and origin',
+    id: 'compliance-07-t01', title: 'What is Compounding?',
     key: 'Compounding entered company law in 1988, when s.621A was inserted in the Companies Act, 1956 on the Sachar Committee’s recommendation; it means voluntarily admitting the contravention and paying money in lieu of prosecution, and has three constituents: consciousness of offence, agreement not to prosecute and receipt of penalty.',
     body: [
       { type: 'p', text: 'The term “compounding of offences” found its way into the Companies Act in 1988, when the Companies Act, 1956 was amended by the Companies (Amendment) Act, 1988 to insert a new Section 621A, on the recommendation of the Sachar Committee. That amendment provided, for the first time, for composition of certain offences under the Act. Earlier, every offence under the Act had to be tried by the Court (Section 622) on a complaint filed by the Registrar, by a shareholder of the company, or by a person authorised by the Central Government (Section 621).' },
@@ -3415,7 +3415,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t02', title: 'Offence, section 441 and who may apply',
+    id: 'compliance-07-t02', title: 'What is an Offence?',
     key: 'An “offence” (s.3(38), General Clauses Act, 1897) is any act or omission punishable by law; s.441 of the Companies Act, 2013 opens “Notwithstanding anything contained in the Code of Criminal Procedure, 1973”, and the company (through a Board-authorised director) and officers in default under s.2(60) may apply for compounding.',
     body: [
       { type: 'p', text: 'The term “offence” comes from section 3(38) of the General Clauses Act, 1897: any act or omission made punishable by any law for the time being in force. Corporate offences are classified into civil and criminal offences, and an offence may be “compoundable” or “non-compoundable”.' },
@@ -3441,7 +3441,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t03', title: 'Benefits, compoundable offences, investigation and timing',
+    id: 'compliance-07-t03', title: 'Benefits of Compounding of Offences',
     key: 'Only offences punishable with fine only, or with fine or imprisonment (or both), are compoundable; there is no compounding for offences punishable with imprisonment only or imprisonment and fine, where an investigation is initiated or pending, or for a similar offence within three years of an earlier compounding. Compounding may be done before or after prosecution is instituted.',
     body: [
       { type: 'h', text: 'Benefits of compounding' },
@@ -3476,7 +3476,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t04', title: 'Compounding authorities: Regional Director and NCLT',
+    id: 'compliance-07-t04', title: 'Who are the Compounding Authorities/who can Compound the Offence?',
     key: 'Where the maximum fine for the offence does not exceed ₹25 lakh, the Regional Director or any officer authorised by the Central Government compounds it; the National Company Law Tribunal compounds all other cases, i.e. where the maximum fine exceeds ₹25 lakh.',
     body: [
       { type: 'p', text: 'Under the Companies Act, 2013 there are two compounding authorities, and which one hears a case depends on the maximum amount of fine that may be imposed for the offence:' },
@@ -3492,7 +3492,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t05', title: 'Lists of compoundable and non-compoundable offences',
+    id: 'compliance-07-t05', title: 'List of offences compoundable in nature (powers vested with regional director)',
     key: 'RD-compoundable offences include ss.26(9), 46(5), 68(11), 99, 128(6), 129(7), 147(1), 166(7), 167(2), 185(4), 206(7), 453 and 454(8); Tribunal-compoundable include ss.8(11), 40(5), 74(3), 221(2), 222(2) and 242(8); non-compoundable include ss.118(12) tampering with minutes, 147(2), 182(4), 186(13), 447 fraud and 449 false evidence.',
     body: [
       { type: 'p', text: 'The module gives three tables. The tables were flattened in the source, so only the section, the nature of offence and the punishment where clearly legible are given below.' },
@@ -3544,7 +3544,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t07', title: 'Repeated offences: section 441(2) and section 451',
+    id: 'compliance-07-t07', title: 'Compounding of repeated offences',
     key: 'A similar offence committed by a company or officer within three years from the date the earlier offence was compounded cannot be compounded (one committed after three years is deemed a first offence); and s.451 makes the company and every officer in default liable to twice the fine, in addition to any imprisonment, for a repeat within three years.',
     body: [
       { type: 'section', text: 'Section 441(2): an offence committed by a company or its officer within a period of three years from the date on which a similar offence committed by it or him was compounded under this section shall not be compounded. Explanation: (a) any second or subsequent offence committed after the expiry of three years from the date on which the offence was previously compounded is deemed to be a first offence; (b) “Regional Director” means a person appointed by the Central Government as a Regional Director for the purposes of this Act.' },
@@ -3556,7 +3556,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t08', title: 'Application through the ROC and effect on prosecution (s.441(3)–(4))',
+    id: 'compliance-07-t08', title: 'Application to Registrar of Companies - section 441(3)',
     key: 'The application is made to the ROC, who forwards it with comments to the Tribunal, RD or authorised officer; the company must intimate the ROC within seven days of compounding; compounding before prosecution bars any prosecution, and after prosecution the ROC notifies the court in writing and the offender is discharged; s.441(4) lets the authority direct filing of overdue documents with fee and additional fee under s.403.',
     body: [
       { type: 'section', text: 'Section 441(3): (a) the application for compounding shall be made to the Registrar, who shall forward it, with his comments, to the Tribunal or the Regional Director or any officer authorised by the Central Government, as the case may be. (b) Where an offence is compounded, before or after the institution of any prosecution, the company shall give intimation to the Registrar within seven days from the date of compounding. (c) Where an offence is compounded before institution of prosecution, no prosecution shall be instituted for it by the Registrar, any shareholder or any person authorised by the Central Government against the offender. (d) Where compounding is made after institution of prosecution, the Registrar shall bring it in writing to the notice of the court where the prosecution is pending, and on such notice the company or officer shall be discharged.' },
@@ -3588,7 +3588,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t10', title: 'Procedure for compounding under the Companies Act',
+    id: 'compliance-07-t10', title: 'Procedure for Compounding of Offence under the Companies Act, 2013',
     key: 'Check that the offence is compoundable, make the default good, pass a Board resolution (e-Form MGT-14 for a public company), file e-Form GNL-1 with the ROC with a ₹1,000 fee under the NCLT Rules, 2016 and a detailed application in triplicate, attend the personal hearing, pay the fee in time, and intimate the order to the ROC within 7 days (INC-28).',
     body: [
       { type: 'p', text: 'Process flow: the compounding application is filed with the ROC, which forwards it with its comments to the NCLT (fine more than ₹25 lakh) or the RD or Central Government authorised officer (fine up to ₹25 lakh). Once compounded: if prosecution was not initiated, no prosecution can be instituted; if prosecution is pending, the ROC brings the compounding to the court’s notice in writing and the company or officer is discharged. The company intimates the ROC within 7 days.' },
@@ -3618,7 +3618,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t11', title: 'Rejection, review, compounding fee and non-compliance',
+    id: 'compliance-07-t11', title: 'Other provisions of compounding of offences under section 441 of the companies act, 2013',
     key: 'Neither the NCLT nor the RD may reject a compounding application without due consideration (Amadhi Investments); the NCLT has no inherent power of review but can rectify mistakes apparent from the record under s.420(2) (APC Credit Rating); the sum is paid to the Central Government, cannot exceed the maximum fine and must allow for additional fee under s.403; non-compliance with a compounding order doubles the maximum fine (s.441(5)).',
     body: [
       { type: 'caselaw', ref: 'cl-14', text: 'In Re Amadhi Investments Ltd: neither the NCLT nor the RD has discretionary power to reject a compounding application without due consideration.' },
@@ -3639,7 +3639,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t12', title: 'Compounding under the SEBI Act, SCRA, Depositories Act and Competition Act',
+    id: 'compliance-07-t12', title: 'Compounding provisions under the securities and exchange board of india act, 1992 (“SEBI act”), securities contracts (regulation) act, 1956 (SCRA) & depositories act, 1996',
     key: 'Section 24A of the SEBI Act, s.23N of the SCRA and s.22A of the Depositories Act let SAT or the court where proceedings are pending compound offences not punishable with imprisonment only or imprisonment and fine, before or after proceedings; s.59A of the Competition Act, inserted by the Competition (Amendment) Act, 2023 and effective 18 May 2023, does the same for the Appellate Tribunal or a court.',
     body: [
       { type: 'p', text: 'The SEBI Act, 1992, the Securities Contracts (Regulation) Act, 1956 and the Depositories Act, 1996 (together “SEBI Laws”) contain penalty provisions for contraventions. Each also provides for composition of certain offences.' },
@@ -3680,7 +3680,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t14', title: 'Consent orders and settlement of administrative and civil proceedings (s.15JB)',
+    id: 'compliance-07-t14', title: 'Settlement proceedings / consent orders under SEBI laws-applicable for composition of offence',
     key: 'A consent (settlement) order settles administrative or civil proceedings between SEBI and a person who prima facie violated securities laws, may or may not include a finding of violation and is not a waiver of SEBI’s powers; under s.15JB SEBI may settle proceedings under ss.11, 11B, 11D, 12(3) or 15-I, no appeal lies under s.15T, and settlement amounts (excluding disgorgement and legal costs) go to the Consolidated Fund of India.',
     body: [
       { type: 'p', text: 'Under SEBI Laws, settlement or consent orders must be understood together with composition of offences.' },
@@ -3698,7 +3698,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t15', title: 'Settlement Regulations, 2018: application, limitation and scope (Regs 3–5)',
+    id: 'compliance-07-t15', title: 'Securities and exchange board of india (settlement proceedings) regulations',
     key: 'The SEBI (Settlement Proceedings) Regulations, 2018 (notified 30 November 2018) require one application per cause of action in Schedule-I Part-A with a non-refundable fee and undertakings and waivers; an application on a pending SEBI proceeding is not considered after 60 days from the show-cause notice; and settlement is barred where an earlier application was rejected, the investigation is incomplete or monies are under recovery.',
     body: [
       { type: 'p', text: 'SEBI made these regulations under s.15JB of the SEBI Act, s.23JA of the SCRA and s.19-IA of the Depositories Act, read with s.30 SEBI Act, s.31 SCRA and s.25 Depositories Act, by notification dated 30 November 2018.' },
@@ -3726,7 +3726,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t16', title: 'Rejection, withdrawal, pending applications and settlement terms (Regs 6–10)',
+    id: 'compliance-07-t16', title: 'Rejection of application (Regulation 6)',
     key: 'An application may be rejected for non-response, delay, non-appearance before the Internal Committee more than once, breach of undertakings or non-payment; a withdrawn application can be refiled only on HPAC recommendation with at least 50% more; filing keeps the final order in abeyance; settlement terms may be monetary and/or non-monetary; the settlement amount goes to the Consolidated Fund of India, fees and legal costs to the SEBI General Fund and disgorgement to the IPEF.',
     body: [
       { type: 'h', text: 'Rejection (Regulation 6)' },
@@ -3755,7 +3755,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t17', title: 'HPAC, Internal Committee and settlement procedure (Regs 11–15)',
+    id: 'compliance-07-t17', title: 'High Powered Advisory Committee (Regulation 11)',
     key: 'The High Powered Advisory Committee has a judicial member (former SC or HC judge) and three external experts, a three-year term extendable by two years and a quorum of three; the Internal Committee is headed by an officer not below Chief General Manager; after the Panel of Whole Time Members accepts the HPAC recommendation, a demand notice issues within seven working days and the amount must be paid within thirty calendar days.',
     body: [
       { type: 'h', text: 'High Powered Advisory Committee (Regulation 11)' },
@@ -3789,7 +3789,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t18', title: 'Summary settlement and settlement with confidentiality (Regs 16–22)',
+    id: 'compliance-07-t18', title: 'Summary settlement procedure',
     key: 'Before initiating proceedings for delayed or non-format disclosures and delayed compliance, SEBI may issue a summary settlement notice, to be acted on within thirty calendar days (extendable by fifteen); an applicant who admits for settlement and gives substantial assistance in an investigation against others can seek confidentiality, and his identity and information stay confidential unless law requires disclosure, he consents in writing or he has publicly disclosed it.',
     body: [
       { type: 'h', text: 'Summary settlement (Regulation 16)' },
@@ -3813,7 +3813,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t19', title: 'Settlement orders, effect and revocation (Regs 23–29)',
+    id: 'compliance-07-t19', title: 'Settlement orders',
     key: 'Settlement orders are passed by the WTM, Adjudicating Officer or competent officer, published on SEBI’s website (without the identity of confidentiality applicants), are not admissible as evidence in other proceedings and do not affect third-party rights; if the applicant breaches the order or its disclosures prove untrue, the order is revoked, proceedings restored and nothing is refunded.',
     body: [
       { type: 'list', items: [
@@ -3830,7 +3830,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t20', title: 'FEMA: penalties, section 15 and compounding authorities',
+    id: 'compliance-07-t20', title: 'Compounding provisions under the foreign exchange management act, 1999 (FEMA)',
     key: 'Section 13 of FEMA imposes penalties up to three times the sum involved (or up to ₹2 lakh where not quantifiable) plus up to ₹5,000 a day; s.15 lets the RBI (officers not below Assistant General Manager) or the ED (not below Deputy Director) compound within 180 days; the ED handles s.3(a) hawala contraventions; a similar contravention within 3 years, or one under appeal under s.17 or s.19, cannot be compounded.',
     body: [
       { type: 'section', text: 'Section 13, FEMA, 1999: penalties for contravening any provision of FEMA or any rule, regulation, notification, direction or order under it, including any condition of an RBI authorisation. The penalty may extend to three times the sum involved where quantifiable, or up to ₹2 lakh where not directly quantifiable, plus up to ₹5,000 for every day after the first for a continuing contravention.' },
@@ -3861,7 +3861,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t21', title: 'FEMA compounding procedure, orders and cases',
+    id: 'compliance-07-t21', title: 'Procedure for Compounding',
     key: 'The application (suo motu or on advice) goes in the prescribed form with a ₹5,000 fee by demand draft; the order must be passed within 180 days after a hearing; serious cases (money laundering, terror financing, sovereignty) are remitted for adjudication; the sum is paid within 15 days by DD, failing which the application is deemed never made.',
     body: [
       { type: 'h', text: 'Procedure' },
@@ -3887,7 +3887,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t22', title: 'Late Submission Fee: an alternative to compounding under FEMA',
+    id: 'compliance-07-t22', title: 'Late Submission Fee (LSF) -An alternative to Compounding under FEMA',
     key: 'RBI introduced the Late Submission Fee by Notification FEMA 20(R)/2017-RB of 7 November 2017 for FI reporting, extended it to ECB (16 January 2019) and OI (22 August 2022), and unified it by circular of 30 September 2022: ₹7,500 for non-flow returns and ₹7,500 + (0.025% × A × n) for flow returns, capped at 100% of A, payable within 30 days and available up to three years from the due date.',
     body: [
       { type: 'p', text: 'The LSF mechanism lets a reporting person regularise delays in reporting Foreign Investment (FI), External Commercial Borrowing (ECB) and Overseas Investment (OI) transactions by paying a prescribed late fee. Before LSF, the only route was a cumbersome compounding application, with the penalty paid after the order, which could take up to 180 days.' },
@@ -3918,7 +3918,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t23', title: 'Mediation and conciliation: concept, history and differences',
+    id: 'compliance-07-t23', title: 'Mediation & conciliation',
     key: 'Mediation (Latin “mediare”) is a voluntary, party-centred, structured negotiation where a neutral third party helps parties settle while they keep control of the outcome; conciliation settles disputes without litigation, with the conciliator suggesting terms. Conciliation came in through the Industrial Disputes Act, 1947 and the Arbitration and Conciliation Act, 1996; mediation was recognised in the 1999 CPC amendments (s.89).',
     body: [
       { type: 'p', text: 'Pendency in Indian courts is the first problem that comes to mind about the judiciary. ADR mechanisms such as arbitration, conciliation and mediation reduce the number of cases entering the formal justice system by providing redress outside it.' },
@@ -3945,7 +3945,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t24', title: 'Section 442 and the Mediation and Conciliation Panel',
+    id: 'compliance-07-t24', title: 'Mediation & conciliation under the companies act, 2013 (section 442)',
     key: 'Section 442 requires the Central Government to keep a Mediation and Conciliation Panel for proceedings before it, the Tribunal or the Appellate Tribunal; under the 2016 Rules the RD prepares the panel (applications in Form MDC-1, invited each February, panel effective 1 April), a party seeks reference in Form MDC-2 with ₹1,000, and qualifications include 15 years’ practice as CA, CMA or CS or 10 years as a legal practitioner.',
     body: [
       { type: 'section', text: 'Section 442(1), Companies Act, 2013: the Central Government shall maintain a panel of experts called the Mediation and Conciliation Panel, of such number of experts with such qualifications as prescribed, for mediation between parties during the pendency of any proceedings before the Central Government, the Tribunal or the Appellate Tribunal under the Act. Parties may resort to it at any stage of the proceedings, as an alternative to time-consuming litigation.' },
@@ -3985,7 +3985,7 @@ LEARN.compliance['compliance-07'] = [
     ]
   },
   {
-    id: 'compliance-07-t25', title: 'Mediation procedure, settlement and excluded matters (Rules 11–30)',
+    id: 'compliance-07-t25', title: 'Procedure for disposal of matters (Rule 11)',
     key: 'The Panel must dispose of a reference within three months (Tribunal may extend by up to three more); parties file a memorandum 10 days before the session, two consecutive wilful absences mean failure, there is no recording, settlement agreements are signed and forwarded, a hearing follows within fourteen days, costs are shared equally, and fraud, investigation, compounding, non-compoundable and public-interest matters cannot be referred (Rule 30).',
     body: [
       { type: 'p', text: 'Section 442(5): the Panel follows the prescribed procedure, disposes of the matter within three months from reference and forwards its recommendations to the Central Government, Tribunal or Appellate Tribunal. An aggrieved party may file objections to that authority.' },
@@ -4053,7 +4053,7 @@ LEARN.compliance['compliance-07'].cases = {
 /* ───────────── Chapter 8 · Concepts of Various Audits ───────────── */
 LEARN.compliance['compliance-08'] = [
   {
-    id: 'compliance-08-t01', title: 'Audit: meaning, statutory basis and classification',
+    id: 'compliance-08-t01', title: 'Introduction',
     key: 'Audit (from the Latin “audire”, to hear) is an independent, systematic examination of records to judge whether financial and non-financial disclosures give a true and fair view; the Companies Act, 2013 provides for statutory audit (ss.139–147), cost audit (s.148), internal audit (s.138) and secretarial audit (s.204). Audits divide into Financial (statutory, cost, internal) and Compliance (secretarial, CSR, CG, takeover, insider trading, labour, cyber, systems, social, forensic).',
     body: [
       { type: 'p', text: 'Audit is an independent and systematic examination of the statutory records, books of account, documents and vouchers of an organisation. It is carried out to find out how far the financial statements and the non-financial disclosures present a true and fair view of the concern. Audit gives significant assurance to management and other stakeholders on the affairs of the company. The auditor collects evidence, forms an opinion on the basis of his judgment and communicates it through the audit report.' },
@@ -4077,7 +4077,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t02', title: 'Corporate Governance Audit: meaning, need and scope',
+    id: 'compliance-08-t02', title: 'Corporate governance audit',
     key: 'Corporate governance is about transparency, integrity and accountability; the CG audit assures stakeholders that governance activities were done and flags norms not met. It works mainly through the Audit Committee and the auditor, and its compliance certificate (by a PCS or auditor, annexed to the directors’ report) is given under Clause E of Schedule V of the LODR Regulations.',
     body: [
       { type: 'p', text: 'Corporate governance is a strategic activity that ensures all the processes needed for directing and controlling a business enterprise are implemented effectively. It is about ethical conduct in business: running a company’s affairs with fairness to all stakeholders so that its actions benefit the greatest number of them. It is about transparency, integrity and accountability.' },
@@ -4124,7 +4124,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t04', title: 'Role of the Audit Committee under LODR',
+    id: 'compliance-08-t04', title: 'Role of Audit Committee',
     key: 'The Audit Committee oversees financial reporting, recommends auditor appointment and pay, reviews annual and quarterly results, monitors auditor independence, approves related party transactions, scrutinises inter-corporate loans, evaluates internal financial controls, reviews the whistle-blower mechanism, approves the CFO’s appointment and reviews holding-company loans/investments in a subsidiary above ₹100 crore or 10% of its asset size, whichever is lower.',
     body: [
       { type: 'p', text: 'The LODR Regulations define the role of the Audit Committee with respect to corporate governance in 22 items:' },
@@ -4156,7 +4156,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t05', title: 'Checklist for auditing the corporate governance system',
+    id: 'compliance-08-t05', title: 'Illustrative Checklist for Auditing Corporate Governance System in a Company',
     key: 'The illustrative CG audit checklist is grouped under five heads: Accountability, Fairness, Transparency, Responsibility and Shareholder Interests.',
     body: [
       { type: 'h', text: 'Accountability' },
@@ -4201,7 +4201,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t06', title: 'Corporate governance due diligence: coverage',
+    id: 'compliance-08-t06', title: 'Corporate governance due diligence – coverage',
     key: 'CG due diligence (a non-exhaustive list) checks board independence (50% IDs if executive chair or promoter-linked non-executive chair, else one-third; at least one woman director; independent woman director in top 1,000; at least six directors in top 2,000), board systems, committees, transparency and disclosure, shareholder value, other stakeholders and CSR.',
     body: [
       { type: 'p', text: 'The following aspects are analysed in corporate governance due diligence. The list is not exhaustive.' },
@@ -4245,7 +4245,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t07', title: 'Secretarial Audit: meaning and purpose',
+    id: 'compliance-08-t07', title: 'Secretarial audit',
     key: 'Secretarial Audit is an independent verification by a Company Secretary of records, books and documents to check compliance with applicable laws and the existence of adequate systems and processes; it covers non-financial aspects, comforts investors, management and regulators, detects non-compliance early and mitigates business and reputation risk.',
     body: [
       { type: 'p', text: 'Companies in India must comply with the Companies Act, securities laws, FEMA, industry-specific laws and general laws such as labour, competition and environment and pollution laws, alongside their internal regulatory framework, and should pursue good governance practices.' },
@@ -4267,7 +4267,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t08', title: 'Secretarial Audit: applicability, Form MR-3 and Regulation 24A',
+    id: 'compliance-08-t08', title: 'Applicability of Secretarial Audit',
     key: 'Section 204 with Rule 9 requires a secretarial audit report in Form MR-3 from a PCS, annexed to the Board’s report, for every listed company, public companies with paid-up capital ≥ ₹50 crore or turnover ≥ ₹250 crore, and any company with bank/PFI borrowings ≥ ₹100 crore; penalty ₹2,00,000. Reg 24A LODR extends it to material unlisted Indian subsidiaries, and the annual secretarial compliance report goes to stock exchanges within 60 days of year-end.',
     body: [
       { type: 'section', text: 'Section 204, Companies Act, 2013 read with Rule 9 of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014: (1) every listed company and other prescribed classes shall annex to the Board’s report under s.134(3) a secretarial audit report by a company secretary in practice in Form No. MR-3; (2) the company shall give all assistance and facilities to the PCS for auditing its secretarial and related records; (3) the Board, in its report under s.134(3), shall explain in full any qualification, observation or other remark of the PCS; (4) on contravention, the company, every officer in default or the PCS shall be liable to a penalty of ₹2,00,000.' },
@@ -4290,7 +4290,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t09', title: 'Internal Audit: definition, scope and contribution',
+    id: 'compliance-08-t09', title: 'Internal audit',
     key: 'The IIA’s IPPF defines internal auditing as an independent, objective assurance and consulting activity designed to add value and improve operations through a systematic, disciplined approach to risk management, control and governance; “functions and activities” in s.138(1) give internal audit a scope far wider than financial or operations audit.',
     body: [
       { type: 'p', text: 'Internal audit is the process of evaluating an organisation’s internal controls, risk management procedures and governance practices. Its goal is to help organisations achieve their objectives by providing independent, objective assurance and consulting services. Internal auditors assess the effectiveness and efficiency of operations, the reliability of financial reporting and compliance with laws and regulations, identify areas of potential risk and recommend improvements to controls and processes.' },
@@ -4326,7 +4326,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t11', title: 'CSR Audit: applicability, objective, purpose and methodology',
+    id: 'compliance-08-t11', title: 'Corporate social responsibility (CSR) audit',
     key: 'Section 135 applies to companies with net worth ≥ ₹500 crore, turnover ≥ ₹1,000 crore or net profit ≥ ₹5 crore in the immediately preceding FY: a CSR Committee of 3+ directors with at least one ID (2+ directors if no ID is required under s.149(4)), a CSR Policy, and spending at least 2% of average net profits of the three immediately preceding FYs. A CSR audit measures actual social performance against the company’s social objectives.',
     body: [
       { type: 'p', text: 'Corporate Social Responsibility covers how a company treats and proactively contributes to its community, promotes fair working conditions and a non-discriminatory environment, gives transparent and honest accounting reports, and earns a reputation for trust and integrity. CSR became mandatory for many companies with the Companies Act, 2013; stricter monitoring and reporting require companies to be more accountable, disciplined and strategic.' },
@@ -4353,7 +4353,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t12', title: 'CSR Audit: Schedule VII activities, checklist and measures',
+    id: 'compliance-08-t12', title: 'Coverage of CSR Audit',
     key: 'Schedule VII lists permitted CSR activities: hunger and health (incl. Swachh Bharat Kosh), education, gender equality, environment (incl. Clean Ganga Fund), heritage, armed forces veterans, sports, PM’s National Relief Fund/PM CARES, science and technology R&D, rural development, slum area development and disaster management. The checklist checks the committee, policy, Schedule VII projects, reasons for unspent 2%, net profit under s.198 and the 5% cap on capacity-building overheads.',
     body: [
       { type: 'p', text: 'A CSR audit covers activities on human rights, freedom of association and collective bargaining, non-discrimination, forced and child labour, health and safety, career development and training, environment, and community development and social well-being. Schedule VII of the Companies Act, 2013 lists the activities a company may take up as CSR:' },
@@ -4388,7 +4388,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t13', title: 'Takeover Audit',
+    id: 'compliance-08-t13', title: 'Takeover audit',
     key: 'A takeover audit checks disclosures (event-based and continuous), pricing, open offer and every stage of the takeover under the Companies Act, 2013 and SEBI (SAST) Regulations, 2011; it may be pre-acquisition or post-acquisition. Violations can lead SEBI to direct divestment, transfer of proceeds to the Investor Protection and Education Fund, freezing of voting rights, debarment, an open offer at a SEBI-determined price with interest, and so on, following natural justice.',
     body: [
       { type: 'p', text: 'The takeover audit covers compliance with disclosure requirements (event-based and continuous), pricing, open offer and verification of each stage of the takeover process under the Companies Act, 2013 and the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011. It primarily includes:' },
@@ -4421,7 +4421,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t14', title: 'Insider Trading Audit',
+    id: 'compliance-08-t14', title: 'Insider trading audit',
     key: 'The insider trading audit checks compliance under the SEBI (PIT) Regulations, 2015: compliance officer, structured digital database (kept at least 8 years), codes of fair disclosure (Schedule A) and conduct (Schedule B), initial disclosures within 7 working days, continual disclosures within 2 trading days where trades exceed ₹10 lakh in a calendar quarter, trading window, pre-clearance, contra trades (at least 6 months) and records kept 5 years.',
     body: [
       { type: 'p', text: 'The insider trading audit covers event-based and continuous compliance under the SEBI (Prohibition of Insider Trading) Regulations, 2015: initial disclosures (by promoters, KMP and directors, internally); continual disclosures by every promoter, employee or director whose trades exceed ₹10 lakh in a calendar quarter, with the company notifying stock exchanges within 2 trading days; trading plans; appointment of compliance officer; pre-clearance; codes of fair disclosure and conduct; role of designated persons; and handling of UPSI (unpublished price sensitive information).' },
@@ -4449,7 +4449,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t15', title: 'Industrial and Labour Law Audit: concept, scope, Factories Act and ID Act',
+    id: 'compliance-08-t15', title: 'Industrial and labour law audit',
     key: 'Labour law audit is a systematic scrutiny, by a professional like a CS, of records under labour laws, reporting compliance and conditions of labour; unlike other audits it rests on human values and workmen’s rights. Factories Act checks include 15 days’ prior notice to the Chief Inspector (s.7) and half-yearly returns by 15 July/15 January; ID Act checks include a Works Committee for 100+ workmen (s.3), Grievance Redressal Committee for 20+ (s.9C) and 21 days’ notice of change in Form E (s.9A).',
     body: [
       { type: 'p', text: 'Industrial and labour law audit is an effective compliance-management tool for labour, employment and industrial laws. It detects non-compliance and enables corrective action to avoid unwarranted action by regulators against the business and its management. It promotes cordial employer-employee relations and leads to better governance and value creation.' },
@@ -4477,7 +4477,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t16', title: 'Labour audit checklists: wages, social security, bonus and gratuity',
+    id: 'compliance-08-t16', title: 'The Payment of Wages Act, 1936',
     key: 'Wages must be paid before the 7th day of the following month where fewer than 1,000 are employed (10th day if more), with records kept 3 years; bonus is paid within eight months of the close of the accounting year (or one month of an award/settlement) and Form D return filed within 30 days; gratuity applies after 5 years’ continuous service and is paid within 30 days, with insurance under s.4A.',
     body: [
       { type: 'h', text: 'Payment of Wages Act, 1936' },
@@ -4520,7 +4520,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t17', title: 'Labour audit checklists: contract labour, maternity, child labour and other laws',
+    id: 'compliance-08-t17', title: 'The Contract Labour (Regulation and Abolition) Act, 1970',
     key: 'CLRA checks: registration of the principal employer, contractors’ licences, wage slips one day before payment, return to the Inspector within fifteen days of each contract, overtime at double rate, annual return by 15 February. Maternity: no work for six weeks after delivery. Standing Orders apply at 100+ workmen (five copies of draft to the Certifying Officer). EC Act: notice book under s.10(3), statements in Forms A/AA/D.',
     body: [
       { type: 'h', text: 'Contract Labour (Regulation and Abolition) Act, 1970' },
@@ -4564,7 +4564,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t18', title: 'Cyber Audit',
+    id: 'compliance-08-t18', title: 'Cyber audit',
     key: 'Cyber security minimises the risk of financial loss, disruption or reputational damage from IT failure; a cyber audit assesses for the board the operating effectiveness of cyber security policies across identify, protect, detect, respond and recover. Its dimensions are Management (owns risk decisions), Risk Management and Internal Audit (often with a dotted-line reporting to the audit committee).',
     body: [
       { type: 'p', text: 'Cyber security is an attempt to minimise the risk of financial loss, disruption or damage to an organisation’s reputation arising from failure of its information technology systems. The objective of a cyber audit is to give the board an assessment of the operating effectiveness of cyber security policies and procedures and of the identify, protect, detect, respond and recover processes. The programme generally covers asset management, awareness training, data security, resource planning, recovery planning and communications, to find internal control and regulatory deficiencies.' },
@@ -4600,7 +4600,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t19', title: 'Environmental Audit: meaning, objectives and compliance audit',
+    id: 'compliance-08-t19', title: 'Environmental audit',
     key: 'Under s.2(a) of the Environment (Protection) Act, 1986, “environment” includes water, air and land and their inter-relationship with human beings, other living creatures, plants, micro-organisms and property. Environmental audits are of two types: compliance audits (limited, legislatively defined scope covering air, water, radiation, pesticide and miscellaneous laws) and management systems audits.',
     body: [
       { type: 'section', text: 'Section 2(a), Environment (Protection) Act, 1986: “environment” includes water, air and land and the inter-relationship which exists among and between (i) water, air and land, and (ii) human beings, other living creatures, plants, micro-organisms and property.' },
@@ -4620,7 +4620,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t20', title: 'Environmental Management Systems audit (ISO 14001), process and checklist',
+    id: 'compliance-08-t20', title: 'Process of Environment Audit',
     key: 'ISO 14001 is a voluntary international standard for environmental management systems (EMS), usable in a plan-do-check-act cycle; ISO 14001:2015 covers context, leadership, planning, support, operation, performance evaluation and improvement. The environment audit process runs: pre-audit/planning, on-site field audit, assessing impact and post-audit, and follow-up.',
     body: [
       { type: 'p', text: 'ISO 14001 is a voluntary international standard for environmental management systems (“EMS”). An EMS meeting ISO 14001:2015 lets an organisation of any size or type: (1) identify and control the environmental impact of its activities, products or services; (2) improve its environmental performance continually; and (3) implement a systematic approach to setting environmental objectives and targets, achieving them and demonstrating that they have been achieved.' },
@@ -4643,7 +4643,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t21', title: 'Information Systems Audit and SEBI-mandated system audits',
+    id: 'compliance-08-t21', title: 'Information systems audit',
     key: 'Systems audit evaluates controls and evidence to decide whether a computer system safeguards assets, maintains data integrity, achieves goals effectively and uses resources efficiently; it serves attest objectives (external auditor) and management objectives (internal auditor). Its checklist covers management, operational, organisational and application controls; SEBI mandates annual system audits for exchanges (BCP/DR), commodity brokers, mutual funds/AMCs and MIIs.',
     body: [
       { type: 'p', text: 'Information systems auditing (systems audit) is an ongoing process of evaluating controls and collecting and evaluating evidence to determine whether a computer system safeguards assets, maintains data integrity, allows organisational goals to be achieved effectively and uses resources efficiently. It supports attest objectives (those of the external auditor: asset safeguarding and data integrity) and management objectives (those of the internal auditor: attest objectives plus effectiveness and efficiency).' },
@@ -4682,7 +4682,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t22', title: 'Forensic Audit: concept, phases, areas and types of fraud',
+    id: 'compliance-08-t22', title: 'Forensic audit',
     key: '“Forensic” means suitable for use in a court of law; forensic audit examines financial records to derive court-usable evidence and combats corruption, financial crime and fraud. It runs in two phases, investigation services and litigation services, and targets three fraud types: corruption (conflicts of interest, bribery, extortion), asset misappropriation (most common) and financial statement fraud.',
     body: [
       { type: 'p', text: 'Forensic audit is a dynamic and strategic tool for combating corruption, financial crimes and frauds through investigations and for resolving allegations of fraud and embezzlement. It may also determine negligence. Forensic science is science applied to legal, especially criminal, matters.' },
@@ -4705,7 +4705,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t23', title: 'Forensic Audit: procedure, fraud triangle and report',
+    id: 'compliance-08-t23', title: 'Forensic audit report',
     key: 'The forensic investigation runs in five steps: accepting the investigation, planning (the key step), gathering evidence, reporting and court proceedings. The fraud triangle is pressure (motive), opportunity and rationalisation; evidence-gathering techniques are analytical procedures, interviews, substantive techniques and forensic data analysis, with a clear chain of custody.',
     body: [
       { type: 'list', items: [
@@ -4749,7 +4749,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t24', title: 'Social Audit: meaning, objectives and implementation',
+    id: 'compliance-08-t24', title: 'Social audit',
     key: 'A social audit measures, understands, reports and improves an organisation’s social and ethical performance, narrowing gaps between vision and reality; it values the voice of marginalised stakeholders and strengthens accountability in local bodies. Reg 91E LODR mandates social audit of Social Enterprises in activities under Reg 292E(2)(a) ICDR; the 73rd Constitutional Amendment empowered the Gram Sabha to conduct social audit.',
     body: [
       { type: 'p', text: 'A social audit is a way of measuring, understanding, reporting and ultimately improving an organisation’s social and ethical performance. It narrows gaps between vision/goal and reality, and between efficiency and effectiveness. It is also a process of reviewing official records to see whether reported state expenditure reflects money actually spent on the ground, and a formal review of a company’s social responsibility efforts.' },
@@ -4793,7 +4793,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t25', title: 'ICSI Social Audit Standards and the Social Stock Exchange',
+    id: 'compliance-08-t25', title: 'ICSI social audit standards',
     key: 'ICSI approved 16 Social Audit Standards (ICSI SAS-01 to SAS-16) matching the 16 activities in Reg 292E(2)(a) of the SEBI (ICDR) Regulations, 2018 for Social Enterprises on the Social Stock Exchange; they bind social auditors empanelled with the ICSI Institute of Social Auditors (IISA), who keep records for at least eight years from the Social Impact Assessment Report.',
     body: [
       { type: 'p', text: 'ICSI has approved Social Audit Standards covering all sixteen areas of activity listed by the regulators in which a Social Enterprise can operate to be eligible to register on the Social Stock Exchange. They guide the social audit of Social Enterprises engaged in activities under Regulation 292E(2)(a) of the SEBI (ICDR) Regulations, 2018.' },
@@ -4850,7 +4850,7 @@ LEARN.compliance['compliance-08'] = [
     ]
   },
   {
-    id: 'compliance-08-t26', title: 'ICSI Auditing Standards (CSAS-1 to CSAS-4)',
+    id: 'compliance-08-t26', title: 'ICSI auditing standards – an overview',
     key: 'ICSI’s Auditing Standards Board issued CSAS-1 (Audit Engagement), CSAS-2 (Audit Process and Documentation), CSAS-3 (Forming of Opinion) and CSAS-4 (Secretarial Audit); recommendatory for engagements accepted on or after 1 July 2019 and mandatory on or after 1 April 2021 (deferred due to Covid-19).',
     body: [
       { type: 'p', text: 'The Companies Act, 2013 introduced Secretarial Audit for bigger companies to give third-party professional assurance on governance, compliance and disclosures. A Practising Company Secretary holding a Certificate of Practice (CoP) has the exclusive responsibility for this audit. Company Secretaries were authorised for the first time to perform an auditing function under the Companies Act, giving the Secretarial Audit Report in Form MR-3 under s.204(1) and Rule 9 to the members of the company.' },
@@ -4874,7 +4874,7 @@ LEARN.compliance['compliance-08'].cases = {};
 /* ───────────── Chapter 9 · Audit Engagement ───────────── */
 LEARN.compliance['compliance-09'] = [
   {
-    id: 'compliance-09-t01', title: 'Meaning of audit engagement and CSAS-1',
+    id: 'compliance-09-t01', title: 'Meaning of audit engagement',
     key: 'An audit engagement is a contractual arrangement, made through the audit engagement letter, under which the auditor audits the auditee’s transactions; CSAS-1 (Auditing Standard on Audit Engagement), mandatory from 1 April 2021, defines it as the detailed terms of reference of appointment including scope of audit, remuneration and limiting conditions, if any.',
     body: [
       { type: 'p', text: 'An audit engagement is an arrangement in which an auditor performs an audit of the transactions of the auditee, having been engaged by the auditee to do so. It is a contractual arrangement between the auditee and the auditor, and the contract is recorded in the audit engagement letter.' },
@@ -4888,7 +4888,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t02', title: 'Offer and acceptance of the audit engagement',
+    id: 'compliance-09-t02', title: 'Offer and acceptance of the Audit Engagement',
     key: 'The offer may come from the auditee or the auditor, but the engagement must be accepted by the auditor, who must meet the eligibility criteria of the applicable law (e.g. s.141 for statutory audit); appointment happens either through one-to-one communication with management or through a tendering process.',
     body: [
       { type: 'p', text: 'The offer for an audit engagement may be initiated either by the auditee or by the auditor. Whoever starts it, the engagement must be accepted by the auditor, and the auditor must fulfil the criteria for acting as auditor prescribed in the applicable laws.' },
@@ -4904,7 +4904,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t03', title: 'Appointment on a one-to-one basis: the four steps',
+    id: 'compliance-09-t03', title: 'In case the auditor is to be appointed by the management on one to one basis',
     key: 'For a one-to-one appointment the auditor (1) screens the prospective auditee for client-acceptance, performance, engagement-contract and reputation risk and commercials, (2) communicates willingness, (3) holds a pre-engagement meeting (disclosing any conflict of interest, under a confidentiality obligation), and (4) signs the engagement letter and issues the eligibility certificate.',
     body: [
       { type: 'p', text: 'Where the auditor is appointed by the management on a one-to-one basis, the auditor should take care of the following steps.' },
@@ -4927,7 +4927,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t04', title: 'Appointment through tendering and the eligibility certificate',
+    id: 'compliance-09-t04', title: 'In case where the appointment of auditor is through a tendering process by the management',
     key: 'In a tender the steps are pre-bid meeting, technical bid, engagement letter and certificate; the certificate to the Appointing Authority confirms (a) audits are within the ICSI ceiling (para 2 of CSAS-1), (b) no substantial conflict of interest (para 3), (c) no restriction under ICSI Guidelines and (d) the auditor is not debarred under any law or ICSI’s disciplinary mechanism.',
     body: [
       { type: 'p', text: 'Where the auditor is appointed through a tendering process by the management, the steps are:' },
@@ -4944,7 +4944,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t05', title: 'Preconditions, scope limitations and declining an engagement',
+    id: 'compliance-09-t05', title: 'Preconditions of accepting/continuing any professional engagement',
     key: 'Before accepting, the auditor checks that the reporting framework is acceptable and that management acknowledges responsibility for preparing the statements, internal controls and providing access; a scope limitation that would lead to a disclaimer of opinion means the engagement must not be accepted unless law requires it.',
     body: [
       { type: 'h', text: 'Preconditions of accepting or continuing an engagement' },
@@ -4968,7 +4968,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t06', title: 'Appointing Authority: meaning',
+    id: 'compliance-09-t06', title: 'Appointing authority',
     key: 'The Appointing Authority is any person having authority to appoint the auditor (CSAS-1); for a company it is the Board or the members, for other entities those entrusted with governance and compliance, and it may also be a Court, Tribunal, Regulator or any officer thereof. “Auditee” means a person subject to audit.',
     body: [
       { type: 'p', text: 'The appointing authority is the person who appoints the auditors. The auditee under a statute may be a company or any other form of entity, and the appointing authority depends on the type of auditee.' },
@@ -5010,7 +5010,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t08', title: 'Terms and conditions of the audit engagement',
+    id: 'compliance-09-t08', title: 'Terms and Conditions of Audit engagement',
     key: 'The objective and scope of every audit depend on the “four corners” of the agreed terms, which must address the objective, the auditor’s responsibilities, management’s responsibilities, audit risk, audit limitation and the audit plan, documented in the engagement letter; requests to change terms are considered on merit and documented.',
     body: [
       { type: 'p', text: 'The objective and scope of every audit depend on the four corners of the terms and conditions, including the scope of audit agreed between the auditee and the auditors. Both sides must pay specific attention to:' },
@@ -5028,7 +5028,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t09', title: 'Audit fee and expenses',
+    id: 'compliance-09-t09', title: 'Audit fee & expenses',
     key: 'Fees depend on size, nature of business, internal controls and technology, scope and frequency, and must fairly reflect the work; no contingent fees (except fixed by a court or public authority), no percentage fees unless authorised by statute or accepted practice, no lowballing; statutory auditor’s remuneration is fixed in general meeting (s.142), secretarial and internal audit fees by the audit committee or Board.',
     body: [
       { type: 'p', text: 'The audit fee depends on several factors, including:' },
@@ -5053,7 +5053,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t10', title: 'Applicability of CSAS-1 and audits a CS may undertake',
+    id: 'compliance-09-t10', title: 'Auditing standard on audit engagement (CSAS-1)',
     key: 'CSAS-1 applies to PCS undertaking audits under the Companies Act, 2013, the SEBI Act, 1992 or any other law; not to voluntary audits (though adherence is recommended); and to Court/Tribunal/Regulator appointments only to the extent possible. Audits include secretarial audit (s.204, Reg 24A), internal audit (s.138) and audits of DPs, stock brokers, investment advisers, portfolio managers, CRAs and research analysts.',
     body: [
       { type: 'p', text: 'The Auditing Standard on Audit Engagement (CSAS-1) applies to Practising Company Secretaries (PCS), as defined in the Company Secretaries Act, 1980, who undertake audit assignments envisaged under the Companies Act, 2013, the Securities and Exchange Board of India Act, 1992 or any other law prevailing in India.' },
@@ -5083,7 +5083,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t11', title: 'CSAS-1 definitions: Auditor, Management, KMP, Senior Management, Predecessor Auditor',
+    id: 'compliance-09-t11', title: 'Definitions',
     key: '“Auditor” is an ICSI member holding a valid CoP under s.2(2) of the CS Act (including ICSI-registered firms/LLPs); “Management” includes the Board and those entrusted with governance and compliance (KMP under s.2(51) and senior management); a “Predecessor or Previous Auditor” did the most recent audit or was engaged but did not complete it.',
     body: [
       { type: 'section', text: 'CSAS-1: “Auditor” means a member of the ICSI who holds a valid Certificate of Practice under Section 2(2) of the Company Secretaries Act, 1980. It includes a firm or Limited Liability Partnership (LLP) registered with ICSI whose partners are members of the ICSI.' },
@@ -5096,7 +5096,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t12', title: 'Pre-engagement meeting and appointment under CSAS-1',
+    id: 'compliance-09-t12', title: 'Pre-Engagement Meeting',
     key: 'Before accepting, the auditor holds a pre-engagement meeting (disclosing any conflict, bound by confidentiality); appointment follows the applicable law or, failing that, the Appointing Authority’s chosen manner; internal and secretarial auditors must be appointed by Board resolution at a meeting under s.179(3)(k) read with Rule 8(4), never by circulation or by KMP.',
     body: [
       { type: 'h', text: 'Pre-engagement meeting' },
@@ -5111,7 +5111,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t13', title: 'The audit engagement letter',
+    id: 'compliance-09-t13', title: 'Audit engagement letter',
     key: 'The engagement letter, obtained before the audit starts, documents scope, responsibilities, remuneration and limiting conditions; it must include (a) objective and scope, (b) responsibilities of auditor and auditee, (c) management representations and predecessor auditor details, (d) reporting period and milestones, (e) fees and out-of-pocket expenses and (f) limitations; it is reviewed yearly but reissued only when terms change.',
     body: [
       { type: 'p', text: 'The engagement letter gives the opportunity to detail the scope of the audit engagement and to define the responsibilities of the auditor and the auditee. It is in the interest of both management and auditor that the auditor gets the letter before the audit begins, to avoid misunderstandings about the terms.' },
@@ -5136,7 +5136,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t14', title: 'Responsibilities of the auditor and the auditee',
+    id: 'compliance-09-t14', title: 'The responsibilities of auditor',
     key: 'The auditor must audit per the terms, depute staff with knowledge of the relevant laws under his supervision, ensure the highest ethics, maintain confidentiality and not trade on UPSI (all extending to his team and advisers); the auditee must give access to premises and timely records, depute a responsible official, give written management representations and give predecessor auditor details.',
     body: [
       { type: 'h', text: 'Responsibilities of the auditor' },
@@ -5184,7 +5184,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t16', title: 'Communication to the previous auditor',
+    id: 'compliance-09-t16', title: 'Communication to Previous Auditor',
     key: 'Before accepting, the auditor must communicate in writing with the predecessor or previous auditor in a way that keeps positive evidence of delivery (RAD, courier or hand against acknowledgement, or email) and wait 7 days before accepting; no NOC is needed (Ssay & Associates); information received is confidential.',
     body: [
       { type: 'p', text: 'As a matter of professional etiquette, an auditor taking up any audit engagement intimates the previous auditor of his engagement. The predecessor or previous auditor is the auditor who conducted the most recent audit assignment of the auditee of the same nature and submitted a report before the incumbent, or was engaged but did not complete the assignment due to resignation, termination or otherwise.' },
@@ -5228,7 +5228,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t18', title: 'Limits on audit engagements and peer review',
+    id: 'compliance-09-t18', title: 'Limits on Audit Engagements',
     key: 'A PCS may issue 10 secretarial audit reports per partner/PCS plus 5 more if peer reviewed (235th Council meeting, 11 Feb 2016; applies from FY 2016-17) and 5 Annual Secretarial Compliance Reports plus 5 more if peer reviewed from 1 April 2020; secretarial audit/ASCR only by peer reviewed units for top 100 (2020), top 500 (2021), all listed (2022) and all companies (2023).',
     body: [
       { type: 'p', text: 'An auditor shall not accept audit engagements beyond the limits on the number of audits, if any, specified under applicable laws or by any other body governing the profession. Violating the limits may attract disciplinary action against the auditor.' },
@@ -5249,7 +5249,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t19', title: 'Conflict of interest under CSAS-1: disclose or decline',
+    id: 'compliance-09-t19', title: 'Conflict of interest',
     key: 'The auditor must not have any substantial conflict of interest with the auditee; any other conflict must be disclosed in writing before accepting or as soon as the auditor becomes aware of it. Substantial conflict arises from ownership (more than 2% or ₹50,000 nominal, whichever lower, or more than 2% voting), indebtedness above ₹5 lakh, or employment within the last 2 years.',
     body: [
       { type: 'section', text: 'CSAS-1 (effective 1 April 2021), Conflict of Interest: The Auditor shall not have any substantial conflict of interest with the Auditee. Any conflict of interest, other than substantial conflict of interest, must be disclosed by the Auditor before accepting the Audit Engagement or as soon as the Auditor becomes aware of the same, as the case may be.' },
@@ -5321,7 +5321,7 @@ LEARN.compliance['compliance-09'] = [
     ]
   },
   {
-    id: 'compliance-09-t23', title: 'Effect of substantial interest and conflict of interest situations',
+    id: 'compliance-09-t23', title: 'Effect of Substantial Interest',
     key: 'Clause 4 of Part I of the Second Schedule to the CS Act makes it misconduct to express an opinion on a report of a business in which the CS, his firm or a partner has a substantial interest unless disclosed in the report; conflicts threaten objectivity and must be met with safeguards, failing which the auditor declines, terminates relationships or disposes of interests.',
     body: [
       { type: 'section', text: 'Company Secretaries Act, 1980, Second Schedule, Part I, paragraph 4: it is misconduct for a Company Secretary to express an opinion on any report or statement of a business or enterprise in which he, his firm or a partner of his firm has a substantial interest, unless he discloses the interest in his report.' },
@@ -5448,7 +5448,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t02', title: 'Principles: integrity, independence, objectivity and confidentiality',
+    id: 'compliance-10-t02', title: 'Fundamental principles governing an audit',
     key: 'Nine fundamental principles govern an audit; the first is Integrity, Independence and Objectivity (honest, unbiased, no interest in the auditee) and the second is Confidentiality (no disclosure of client data to outsiders unless required by law).',
     body: [
       { type: 'p', text: 'There are nine essential rules that govern the method of auditing. They set out the roles and obligations of the auditor and the accepted code of conduct while conducting an audit or review.' },
@@ -5535,7 +5535,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t06', title: 'Preliminary preparation for an audit',
+    id: 'compliance-10-t06', title: 'Preliminary preparation',
     key: 'Preliminary preparation has seven steps: understand the entity, assess risk (including the materiality threshold), develop the audit plan, assign team members, communicate with the entity (including a representation letter), develop audit programmes and establish an audit file.',
     body: [
       { type: 'p', text: 'Preliminary preparation is an essential step in the audit process. It involves planning and preparing for the audit so that it is conducted effectively and efficiently. Auditors typically undertake these activities:' },
@@ -5554,7 +5554,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t07', title: 'Internal control questionnaire',
+    id: 'compliance-10-t07', title: 'Questionnaire',
     key: 'A questionnaire is a comprehensive series of questions on internal control and the most widely used form for collecting information on its existence, operation and efficiency; ‘Yes’ denotes a satisfactory position, ‘No’ a weakness, and it is issued annually to the client.',
     body: [
       { type: 'p', text: 'A questionnaire is a comprehensive series of questions concerning internal control. It is the most widely used form for collecting information about the existence, operation and efficiency of internal control in an organisation.' },
@@ -5601,7 +5601,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t09', title: 'Audit programme and audit plan',
+    id: 'compliance-10-t09', title: 'Audit programme',
     key: 'An audit programme is a step-by-step list of audit procedures for team members, prepared from the audit plan by the auditor signing the report, documented in the working papers and revisable; the audit plan lays down the audit strategy (knowledge of systems, reliance on controls, nature-timing-extent of procedures, co-ordination).',
     body: [
       { type: 'p', text: 'Most audits are conducted by a team. Without instructions and a work profile, two members might audit the same area while other areas are left completely unaudited. To ensure efficient and effective conduct of the assignment, audit programmes are used.' },
@@ -5689,7 +5689,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t12', title: 'Working papers: meaning, purpose and contents',
+    id: 'compliance-10-t12', title: 'Working Papers',
     key: 'Working papers are documents prepared or obtained and retained by the auditor; they link the assignment, fieldwork and final report and show the audit was properly planned, carried out, supervised and reviewed, and that evidence supports the opinion.',
     body: [
       { type: 'p', text: 'The working paper file contains the documents relating to the work performed by the auditor. Working papers are the connecting link between the audit assignment, the auditor’s fieldwork and the final report. They contain records of planning and preliminary surveys, the audit program, audit procedures, fieldwork, fact findings and other audit documents. They should record the auditor’s conclusions and the reasons for them, and the disposition of each audit finding with its corrective action.' },
@@ -5722,7 +5722,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t13', title: 'Scanned documents, tick marks and cross referencing',
+    id: 'compliance-10-t13', title: 'Scanned Documents as working papers',
     key: 'Scanned documents need a reference to source and purpose (unless given elsewhere); tick marks need not be standard across the set but must be consistent within a paper, with a legend; only the primary work paper is cross-referred to the audit procedures, and only a single copy is kept for conciseness.',
     body: [
       { type: 'h', text: 'Scanned documents as working papers' },
@@ -5738,7 +5738,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t14', title: 'Standard working papers; ownership and confidentiality',
+    id: 'compliance-10-t14', title: 'Standard Working papers',
     key: 'A standard set has a General File (planning, reporting, draft and final reports, responses, “Comments for next audit”), a Work paper File (detailed procedures) and Future Audit Considerations; working papers are the auditor’s property, the client cannot demand custody, and disclosure may be professional misconduct.',
     body: [
       { type: 'p', text: 'A standard set of working papers will include at least:' },
@@ -5759,7 +5759,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t15', title: 'Permanent file and current audit file',
+    id: 'compliance-10-t15', title: 'Types of Working Papers',
     key: 'The permanent file holds matters of continuing importance needed for more than one audit (MoA, AoA, incorporation certificate, engagement letter, organisation chart, internal control notes, advisors); the current audit file holds information for the period under audit (appointment letter, audit plan, representations, review points).',
     body: [
       { type: 'p', text: 'The auditor’s working papers are divided into two parts: the Permanent File and the Current Audit File.' },
@@ -5796,7 +5796,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t16', title: 'Working paper review, protection and retention',
+    id: 'compliance-10-t16', title: 'Working paper Review',
     key: 'The auditor reviews all working papers for relevance, evidence of work and support for findings: compliance with guidelines, review of audit program and procedures, conclusions, discussion of findings with management and documenting review notes; papers are confidential, the auditor’s property and retained as required by law.',
     body: [
       { type: 'p', text: 'The auditor should review all working papers to see whether they are relevant and have a useful purpose, evidence the audit work performed and sufficiently support the audit findings. He should ensure the conclusions were reasonable and valid, that office working paper standards were followed, and that all audit review notes have been resolved within the working papers. Documentation obtained but not relevant to the audit should be returned or destroyed when the audit is completed.' },
@@ -5816,7 +5816,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t17', title: 'Identification of events and corporate actions',
+    id: 'compliance-10-t17', title: 'Identification of the event and corporate actions',
     key: 'At the planning stage the auditor studies filings with statutory bodies and specifically verifies compliance for 27 listed events, e.g. acquisitions and schemes of arrangement, issue or buyback of securities, rating revisions, board outcomes, fraud or arrest of KMP or promoter, change of KMP or auditor, CDR, OTS, reference to IBC, 2016 and MoA/AoA amendments.',
     body: [
       { type: 'p', text: 'During audit planning the auditor should go through the company’s filings with statutory bodies to understand its affairs. The following events or information call for specific verification of compliance under applicable laws.' },
@@ -5853,7 +5853,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t18', title: 'The five testing methods used during audit procedures',
+    id: 'compliance-10-t18', title: 'Testing methods used during audit procedures',
     key: 'The five core testing methods are Inquiry (weakest evidence), Observation (used where a control has no documentation), Examination or Inspection of evidence, Re-performance (least used but strongest test of operating effectiveness) and CAAT (scripts over large volumes of data).',
     body: [
       { type: 'p', text: 'There are five core testing methods auditors use to confirm the facts and answers a business wants during an audit, ranging from asking probing questions to inspecting documents and re-performing calculations. Each helps the auditor issue a well-informed, evidence-based opinion and reach qualified conclusions on whether the business operates optimally and manages risks properly.' },
@@ -5921,7 +5921,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t21', title: 'Substantive testing: meaning, who does it and assertions',
+    id: 'compliance-10-t21', title: 'Substantive testing',
     key: 'Substantive testing checks for errors or material misstatements in accounts, financial statements or supporting documents; internal auditors test at intervals through the year, external auditors usually once at year end; it starts from five assertions: occurrence/existence, disclosure and presentation, obligations and rights, accuracy/valuation and completeness.',
     body: [
       { type: 'p', text: 'Substantive testing is an auditing technique that checks for errors or material misstatements in a company’s accounts, financial statements or supporting documents. When a company claims its records are accurate, complete and valid, substantive testing supports that claim as evidence that there are no errors. This traditional method also helps the auditor form an overall opinion on the financial statements, and includes a wide variety of procedures chosen to suit the situation.' },
@@ -5940,7 +5940,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t22', title: 'Substantive testing: plan, results, errors and examples',
+    id: 'compliance-10-t22', title: 'How do substantive tests work?',
     key: 'The auditor plans tests based on the assertions (analytical procedures, inquiry and confirmation, inspection, observation, recalculation), shares results in a report and, on errors, a management letter to the company and audit committee; errors survive through detection risk, control risk or undetected initial errors.',
     body: [
       { type: 'h', text: 'Step 2: the auditor creates a plan' },
@@ -5976,7 +5976,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t23', title: 'Audit trails and the MCA rule',
+    id: 'compliance-10-t23', title: 'Audit trails',
     key: 'By MCA notification of 24 March 2021, Rule 3 of the Companies (Accounts) Rules, 2014 requires every company using accounting software, for financial years commencing on or after 1 April 2023, to use only software that records an audit trail of every transaction with an edit log and dates, which cannot be disabled; proprietorships, partnerships and LLPs are outside it.',
     body: [
       { type: 'p', text: 'An audit can be done internally by the company to check the books were maintained correctly, by an external auditor brought in to find anything amiss (usually with a report giving analysis and suggestions), or by the government, which may examine records for mismanagement of funds or tax evasion. This is why an audit trail helps: it traces every event from the entry of a transaction in the books to every later change, such as alteration or deletion.' },
@@ -5988,7 +5988,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t24', title: 'How an audit trail works, its purpose and benefits',
+    id: 'compliance-10-t24', title: 'How does audit trail work?',
     key: 'An audit trail tracks every access and edit with the person and time, including deletions (changes, person, transaction time, edit time); it leaves no blind spots and is mandatory for notified companies; benefits are transparency, accuracy, accountability, regulatory compliance and a foolproof record that boosts valuation.',
     body: [
       { type: 'p', text: 'Audit trails need a few key details to give comprehensive information about a transaction, and an audit trail framework must be set up at enterprise level. Every access to the company’s accounts and records should be tracked; every edit recorded with the name of the person and the time; and any deletion recorded too.' },
@@ -6016,7 +6016,7 @@ LEARN.compliance['compliance-10'] = [
     ]
   },
   {
-    id: 'compliance-10-t25', title: 'Analysis of audit findings and plan of action',
+    id: 'compliance-10-t25', title: 'Analysis of audit findings',
     key: 'An audit finding is a written summary of all non-conformances with requisite provisions and areas of concern that, in the Consultant Auditor’s judgement, merit further review; the department head signs the final report accepting responsibility, corrective action is taken and verified for root cause, and a rejected action needs a new root cause analysis and action plan.',
     body: [
       { type: 'p', text: 'Audit finding means a written summary of all instances of non-conformance with the requisite provisions, and all areas of concern identified during the audit that, in the Consultant Auditor’s judgement, merit further review or evaluation.' },
@@ -6054,7 +6054,7 @@ LEARN.compliance['compliance-10'].cases = {
 /* ───────────── Chapter 11 · Audit Process and Documentation ───────────── */
 LEARN.compliance['compliance-11'] = [
   {
-    id: 'compliance-11-t01', title: 'Introduction: sufficient and appropriate audit evidence',
+    id: 'compliance-11-t01', title: 'Introduction',
     key: 'The Auditor must obtain sufficient and appropriate audit evidence for a reasonable basis for his opinion: sufficiency measures quantity (rises with risk, falls as quality rises) and appropriateness measures quality (relevance and reliability); more poor-quality evidence cannot make up for sufficiency.',
     body: [
       { type: 'p', text: 'The Auditor must plan and perform audit procedures to obtain sufficient and appropriate audit evidence so that there is a reasonable basis for the Auditor’s opinion. The two words carry distinct meanings and are a favourite exam point.' },
@@ -6072,7 +6072,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t02', title: 'CSAS-2: scope, objective, dates and definitions',
+    id: 'compliance-11-t02', title: 'Auditing Standard on Audit Process and Documentation (CSAS-2)',
     key: 'CSAS-2 (Auditing Standard on Audit Process and Documentation) applies to an Auditor undertaking audit under any statute; it was recommendatory for engagements accepted on or after 1 July 2019 and mandatory on or after 1 April 2021. “Audit Documents” are working papers prepared or records obtained by the Auditor; “Audit Evidence” is information gathered to reach the conclusion behind the opinion.',
     body: [
       { type: 'p', text: 'The Auditing Standard on Audit Process and Documentation (CSAS-2), issued by ICSI, applies to the Auditor undertaking audit under any statute. It deals with the responsibilities and duties of the Auditor regarding the audit process in conducting audit and maintaining proper audit documents.' },
@@ -6092,7 +6092,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t03', title: 'Overview of the audit process: planning, executing, reporting',
+    id: 'compliance-11-t03', title: 'Overview of the audit process',
     key: 'The audit process has three phases: planning (understand the company, set objectives and scope, determine materiality, assess risk, prepare audit plan and detailed programme), execution (sampling, controls testing, analytical procedures, substantive tests, review of working papers, management discussion on draft report) and reporting (evaluate results, conclude, form opinion, issue report).',
     body: [
       { type: 'p', text: 'The audit process can be broadly grouped in three phases: Planning, Executing and Reporting.' },
@@ -6128,7 +6128,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t04', title: 'Audit planning and the audit plan',
+    id: 'compliance-11-t04', title: 'Audit planning',
     key: '“The Auditor shall make audit plan to conduct audit as per the terms of Audit Engagement.” The plan is dynamic, answers what, where, who, when and how, includes procedures, timing, sample sizes and basis of selection, must be documented as a working paper and is used to determine materiality.',
     body: [
       { type: 'p', text: 'The audit plan describes the processes and activities to be carried out for a particular audit and for improving audit quality. An auditor should plan so the audit is performed effectively within the defined scope; planning should also include the overall audit strategy.' },
@@ -6172,7 +6172,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t06', title: 'Essentials of audit planning',
+    id: 'compliance-11-t06', title: 'Essentials of Audit Planning',
     key: 'A successful plan ensures audit quality, is documented with working papers, clubs inter-related steps, is finalised to the auditee’s type of audit, is independently reviewed by an experienced auditor not on the assignment, is flexible (changes approved by the team leader), reaches reliable conclusions, and trains and briefs audit staff.',
     body: [
       { type: 'p', text: 'Audit planning helps develop an approach that gathers sufficient appropriate evidence to support the opinion in the most cost-effective manner. For a successful audit plan the auditor should consider:' },
@@ -6212,7 +6212,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t08', title: 'Developing the audit plan, modification and professional scepticism',
+    id: 'compliance-11-t08', title: 'Developing the Audit Plan',
     key: 'The overall audit strategy sets scope, timing and direction; the detailed plan covers introduction, audit field, objectives, coverage, materiality (value, nature, context), risks, approach and organisation. The Auditor adheres to the plan but may modify it (documenting changes and reasons) and plans with professional scepticism.',
     body: [
       { type: 'p', text: 'The Auditor establishes the overall audit strategy, which sets out the scope, timing and direction of the audit and guides the more detailed audit plan. The detailed plan should include:' },
@@ -6254,7 +6254,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t10', title: 'Risk assessment under CSAS-2',
+    id: 'compliance-11-t10', title: 'Risk assessment',
     key: 'Risk is a threat or possibility that an action or event will adversely or beneficially affect the ability to achieve objectives; under CSAS-2 para 2 risk assessment considers the industrial and business environment, organisational structure and compliance requirements, and high-risk areas include internal controls, transparency, prudence and probity, and changes or attrition in the compliance team.',
     body: [
       { type: 'list', items: [
@@ -6278,7 +6278,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t11', title: 'Case study: materiality and risk assessment (M/s ABC & Associates)',
+    id: 'compliance-11-t11', title: 'Materiality & Risk Assessment',
     key: 'A medium-sized PCS firm with mostly processed-food clients applies a strict Client Acceptance Policy (Managing Partner approval; engagements rated High, Moderate or Low Risk); approached by XYZ Ltd to replace its secretarial auditor, it must communicate with the predecessor auditor under CSAS-1 and determine materiality in five steps.',
     body: [
       { type: 'casestudy', ref: 'cs-03', text: 'M/s ABC & Associates, a medium-sized PCS firm serving mostly processed-food clients, classifies every prospective engagement as High, Moderate or Low Risk, needs its Managing Partner’s approval, and is asked by XYZ Ltd’s audit committee chairman in March 2023 to replace the current secretarial auditor.' },
@@ -6345,7 +6345,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t14', title: 'Information about the Auditee',
+    id: 'compliance-11-t14', title: 'Information about the auditee',
     key: 'Under CSAS-2 para 3 the Auditor shall obtain sufficient information about the Auditee relevant to conducting the audit and forming and expressing an opinion: nature of business, sector and regulatory policy, size and locations, Directors and KMPs, group structure, applicable laws, registrations, court and regulatory orders, and media reports.',
     body: [
       { type: 'section', text: 'CSAS-2 para 3: the Auditor shall obtain sufficient information about the Auditee that is relevant for conduct of audit and forming an opinion and its expression.' },
@@ -6366,7 +6366,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t15', title: 'Audit checklists and classification of findings',
+    id: 'compliance-11-t15', title: 'Audit check-lists',
     key: 'The Auditor shall use systematic and comprehensive audit checklists, compiled and validated from information about the Auditee and scope, so no compliance point is missed; they promote planning, consistency, avoid duplication, keep to scope and act as a memory aid. Findings are classified as major non-conformity, minor non-conformity or opportunity for improvement.',
     body: [
       { type: 'section', text: 'CSAS-2 para 4 (printed in the module as “CSAS-4 para 4”): the Auditor shall use systematic and comprehensive audit checklists for carrying out the audit and to verify the compliance requirements.' },
@@ -6390,7 +6390,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t16', title: 'Collection and verification of audit evidence',
+    id: 'compliance-11-t16', title: 'Collection and verification of audit evidence (CSAS-2 para 5)',
     key: 'Under CSAS-2 para 5 the Auditor verifies compliance and records deviations, obtaining complete, relevant and necessary evidence through documents/records scrutiny (the predominant mode, with sampling), testing, interviews and analysis, questionnaires, third-party confirmation and analytical procedures, continuing until evidence is sufficient and appropriate.',
     body: [
       { type: 'section', text: 'CSAS-2 para 5: the Auditor shall verify compliance with applicable laws, act, rules, regulations and standards. Deviation, if any, shall be recorded.' },
@@ -6407,7 +6407,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t17', title: 'Third-party confirmation',
+    id: 'compliance-11-t17', title: 'Third party confirmation',
     key: 'The Auditor shall obtain confirmations from third parties wherever required for information relating to them, by a written request; an external confirmation is a direct written response to the Auditor (paper, electronic or other medium), useful for significant unusual transactions and related party transactions, with alternative procedures planned if responses are hard to get.',
     body: [
       { type: 'section', text: 'CSAS-2: the Auditor shall obtain confirmations from third party(ies), wherever required, with respect to information which is related to such party(ies).' },
@@ -6423,7 +6423,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t18', title: 'Analysis of audit evidence and conflicting evidence',
+    id: 'compliance-11-t18', title: 'Analysis of audit evidence',
     key: 'The Auditor evaluates evidence to reach a conclusion, highlighting deviations; gathering and evaluation is simultaneous, systematic and interactive (gather, evaluate sufficiency and appropriateness, re-assess risk); with conflicting evidence he assesses its extent and credibility and collects more evidence or applies alternate procedures.',
     body: [
       { type: 'p', text: 'The Auditor shall evaluate the audit evidence to arrive at the conclusion, verify compliance with applicable laws, rules and regulations, and highlight deviations. He must obtain competent, relevant and reasonable evidence to support his judgment and conclusions.' },
@@ -6441,7 +6441,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t19', title: 'Audit documentation: meaning and importance',
+    id: 'compliance-11-t19', title: 'Documentation',
     key: 'The Auditor shall adequately document audit evidence in working papers, including the basis and extent of planning, work performed and findings; documentation confirms the opinion, raises efficiency, evidences compliance with standards and must let an Auditor with no previous connection understand the significant findings and conclusions. It takes place throughout the audit, properly indexed and referenced.',
     body: [
       { type: 'section', text: 'CSAS-2: the Auditor shall adequately document the Audit Evidence in working papers, including the basis and extent of planning, work performed and the findings of audit.' },
@@ -6503,7 +6503,7 @@ LEARN.compliance['compliance-11'] = [
     ]
   },
   {
-    id: 'compliance-11-t21', title: 'Record keeping and retention of audit documents',
+    id: 'compliance-11-t21', title: 'Record keeping and retention',
     key: 'The Auditor shall establish policies for retention of audit documents; they must be collated within 45 days from the date of signing the Auditor’s Report and retained, physically or electronically, for 8 years from that date, safe, secure and retrievable.',
     body: [
       { type: 'p', text: 'The Auditor shall establish policies and procedures for retention of audit documents. Well-established policies and procedures should be in place. Audit documentation is essential:' },
@@ -6533,7 +6533,7 @@ LEARN.compliance['compliance-11'].cases = {
 /* ───────────── Chapter 12 · Forming an Opinion & Reporting ───────────── */
 LEARN.compliance['compliance-12'] = [
   {
-    id: 'compliance-12-t01', title: 'Introduction: why and how an auditor forms an opinion',
+    id: 'compliance-12-t01', title: 'Introduction to process of forming an opinion',
     key: 'Forming an opinion is the critical part of an audit: the independent auditor’s view must rest on facts, records and verification, must say clearly whether it is unmodified or modified (and if modified, whether adverse or a disclaimer), and is formed after obtaining reasonable assurance that the affairs within the scope are free from material misstatement.',
     body: [
       { type: 'p', text: 'An audit is performed by an auditor who is independent of the company being audited. Its critical part is forming the opinion, that is, the auditor’s views, which must be based on the facts, records and verifications made during the audit. The auditor therefore needs both knowledge of the basic principles of forming an audit opinion and expertise in applying them.' },
@@ -6554,7 +6554,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t02', title: 'CSAS-3: Auditing Standard on Forming of Opinion',
+    id: 'compliance-12-t02', title: 'Auditing Standard on Forming of opinion (CSAS-3)',
     key: 'CSAS-3, formulated by the ICSI Auditing Standards Board and issued by the Council, was recommendatory from 1 July 2019 and mandatory from 1 April 2021; it applies to audits under any statute, deals with the basis and manner of forming and expressing the opinion, and evaluates conclusions, whereas CSAS-2 evaluates audit evidence to reach conclusions.',
     body: [
       { type: 'p', text: 'The Auditing Standard on Forming of Opinion (CSAS-3) was formulated by the Auditing Standards Board (ASB) of the Institute of Company Secretaries of India and issued by the Council of the ICSI. It became effective on 1 July 2019 on a recommendatory basis and mandatory with effect from 1 April 2021.' },
@@ -6571,7 +6571,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t03', title: 'Unqualified (unmodified) opinion and the meaning of “Records”',
+    id: 'compliance-12-t03', title: 'Unqualified / Unmodified Opinion',
     key: 'An unqualified or “clean” opinion has no reservations; under para 4.1 of CSAS-3 it is expressed when audit evidence shows (a) due compliance with applicable laws in terms of timelines and process and (b) the records verified, as a whole, are free from misstatement and maintained per law. “Records” cover constitutional documents, minutes, registers, books, agreements, other documents and correspondence.',
     body: [
       { type: 'p', text: 'The auditor reports an unqualified opinion if the affairs of the company are found free from material misstatement. An unqualified opinion is also given on the existence and effectiveness of internal controls if management has claimed responsibility for establishing and maintaining them and the auditor has performed fieldwork to test their effectiveness.' },
@@ -6592,7 +6592,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t04', title: 'Misstatement: meaning, causes and examples',
+    id: 'compliance-12-t04', title: 'Misstatement',
     key: '“Misstatement” means any information or statement that is false, incorrect, incomplete, misleading or misrepresents, omits or suppresses a material fact; causes are inaccurate data gathering or processing, omitted disclosure, incorrect or clear misinterpretation of facts, and management judgments the auditor considers unreasonable.',
     body: [
       { type: 'section', text: 'CSAS-3: “Misstatement” means any information or statement which is false, incorrect, incomplete, misleading or misrepresents, omits or suppresses a material fact.' },
@@ -6627,7 +6627,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t06', title: 'When a modified opinion is required',
+    id: 'compliance-12-t06', title: 'Modified Opinion',
     key: 'The auditor expresses a modified opinion when evidence shows (a) non-compliance with applicable laws in timelines or process, or (b) records as a whole are not free from misstatement or not maintained per law, or when he is unable to obtain sufficient appropriate evidence to conclude on (c) compliance or (d) the records.',
     body: [
       { type: 'p', text: 'The auditor should express a modified opinion when he concludes that:' },
@@ -6714,7 +6714,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t11', title: 'Principles of completeness and objectivity',
+    id: 'compliance-12-t11', title: 'Process for forming of opinion',
     key: 'Completeness: consider all relevant audit evidence, gather sufficient appropriate evidence and never select only evidence that supports one’s surmises; objectivity (“independence of mind”): apply professional judgement and professional skepticism, the cornerstone of good auditing, so reports are factually correct and findings are presented relevantly.',
     body: [
       { type: 'p', text: 'Forming an opinion is how the outcome of the audit is presented to intended users in the audit report. Audit involves reporting compliance with, or deviations from, the applicable laws. The auditor considers materiality and adheres to four principles: completeness, objectivity, timeliness and contradictory process. The first two are covered here.' },
@@ -6729,7 +6729,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t12', title: 'Threats to objectivity and safeguards',
+    id: 'compliance-12-t12', title: 'Threats to objectivity',
     key: 'The five threats are self-interest (financial interest, fear of losing work or unpaid fees), self-review (re-evaluating one’s own earlier work), advocacy (acting for or against the auditee), familiarity or trust (too close to or too trusting of management) and intimidation (pressure from a dominant client); they can arise through connected persons and are countered by integrity, peer pressure and strong internal procedures.',
     body: [
       { type: 'p', text: 'Threats to objectivity can arise in many ways, some general and some specific to an assignment. The auditor should identify them in the light of his working environment and consider safeguards that help withstand them. The easiest way to avoid threats is to decline to act wherever the slightest threat to objectivity exists.' },
@@ -6770,7 +6770,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t14', title: 'Judgements, clarifications, interpretations, precedence and practices',
+    id: 'compliance-12-t14', title: 'Judgement, Clarification and Conflicting Interpretation',
     key: 'In forming the opinion the auditor may refer to decided case laws (e.g. Dr. Fredie Ardeshir Mehta v. UOI on “indirectly” and “loan” for s.185), clarifications from MCA, ICSI, CBDT or other bodies, and opinions in similar audits; conflicting interpretations are resolved by the same sources; he also evaluates against established precedence and practices.',
     body: [
       { type: 'h', text: '1. Judgement, clarification and conflicting interpretation' },
@@ -6786,7 +6786,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t15', title: 'Limitation on scope after accepting the engagement',
+    id: 'compliance-12-t15', title: 'Limitation',
     key: 'If after acceptance the Appointing Authority imposes a scope limitation likely to cause a modified or disclaimed opinion, the auditor asks for its removal; if refused, he informs management/those charged with governance and tries alternative procedures; if evidence still cannot be obtained, he modifies the opinion where effects are material but not pervasive (module: non-material) and disclaims where effects are material and pervasive.',
     body: [
       { type: 'p', text: 'If, after accepting the engagement, the Appointing Authority imposes a limitation on the scope of the audit that the auditor thinks is likely to require a modified opinion or a disclaimer, the auditor shall request the Appointing Authority to remove it.' },
@@ -6857,7 +6857,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t18', title: 'Opinion obtained by management and the exit conference',
+    id: 'compliance-12-t18', title: 'Opinion obtained by Management',
     key: 'Management may answer qualifications with a third-party opinion; the auditor relies on it only on professional judgement and the company may explain the qualification in the Directors’ Report; information produced by the company is tested for accuracy and completeness and for precision and detail; an exit conference with management shares observations before the report is finalised.',
     body: [
       { type: 'h', text: 'Opinion obtained by management' },
@@ -6873,7 +6873,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t19', title: 'Evaluation of audit evidence: reliability',
+    id: 'compliance-12-t19', title: 'Evaluation of audit evidence and forming opinion',
     key: 'Evidence must be competent, relevant and reasonable; reliability depends on nature, source and method: direct personal knowledge is most reliable, documentary beats oral, independent external beats internal, visual proves existence not ownership or value, analytical review alone is less reliable, oral is least reliable, photocopies are less reliable than originals, and consistency across sources increases assurance.',
     body: [
       { type: 'p', text: 'Audit evidence plays a significant role in forming the opinion. The auditor should obtain competent, relevant and reasonable evidence to support his judgements and conclusions.' },
@@ -6898,7 +6898,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t20', title: 'Executive summary and sharing the draft report',
+    id: 'compliance-12-t20', title: 'Sharing draft report with management with category of risk involved with each remark and qualification',
     key: 'After the exit meeting the auditor prepares an executive summary of findings (13 contents, ending with a conclusion on the form of audit certificate), records management replies in the audit file, gives full rationale for any opinion other than unmodified, and moves through four stages: preliminary draft, exit meeting, formal draft and final report to the appointing authority.',
     body: [
       { type: 'p', text: 'After the exit meeting and completion of audit procedures, the auditor prepares an executive summary of audit findings explaining the key audit issues, the category of risk, their resolution and agreed adjustments. After it is discussed, the audit certificate is signed by the auditor and by management or a person authorised by management.' },
@@ -6930,7 +6930,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t21', title: 'Auditor’s Responsibility section of the report',
+    id: 'compliance-12-t21', title: 'Auditor’s responsibility',
     key: 'The report must carry a section headed “Auditor’s Responsibility” stating that the auditor’s responsibility is to express an opinion on compliance and maintenance of records based on the audit, that the audit followed the applicable Standards requiring reasonable assurance, and that inherent limitations create an unavoidable risk that some misstatements or material non-compliances may not be detected.',
     body: [
       { type: 'p', text: 'The auditor’s report shall include a section headed “Auditor’s Responsibility”. It shall state that the auditor’s responsibility is to express an opinion on compliance with the applicable laws and maintenance of records, based on the audit.' },
@@ -6948,7 +6948,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t22', title: 'Format of the report and prerequisites of a good report',
+    id: 'compliance-12-t22', title: 'Format of report',
     key: 'The report is addressed to the Appointing Authority unless the engagement letter or law says otherwise, follows prescribed formats (e.g. MR-3), uses annexures where needed, and carries a signature block with firm name, auditor’s name, CoP number, ACS/FCS membership number, date and place, plus the Peer Review Certificate number for secretarial audit reports and ASCRs; a report must be accurate, objective, clear, concise, constructive, complete and timely.',
     body: [
       { type: 'p', text: 'The report is addressed to the Appointing Authority unless otherwise specified in the audit engagement letter or the applicable law. It must be detailed enough to serve its purpose. Where a specific format is prescribed, such as MR-3 for the secretarial audit report, it must be followed. Information that cannot conveniently fit in the paragraphs is given in annexures.' },
@@ -6975,7 +6975,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t23', title: 'Submission and signing of the audit report',
+    id: 'compliance-12-t23', title: 'Submission of Audit Report',
     key: 'After considering management’s replies, the auditor prepares the report in the prescribed format with or without qualifications (sometimes addressed to members but submitted to the Board); the secretarial audit report is signed by the auditor or the partner who conducted or supervised the audit, with ACS/FCS and CoP numbers, never by an employee of the PCS firm even if he holds a CoP.',
     body: [
       { type: 'h', text: 'Submission of the audit report' },
@@ -6991,7 +6991,7 @@ LEARN.compliance['compliance-12'] = [
     ]
   },
   {
-    id: 'compliance-12-t24', title: 'Reporting with qualification',
+    id: 'compliance-12-t24', title: 'Reporting with Qualification',
     key: 'Qualifications, reservations or adverse remarks are stated at the relevant places in bold or italics; if unable to express an opinion on a matter, the auditor says so with reasons; restrictions (company-imposed or circumstantial) are indicated; if so material that no opinion is possible, he states he cannot report on those areas; the Board explains every remark in full in its s.134(3) report.',
     body: [
       { type: 'p', text: 'The module sets out the manner of reporting qualifications in the secretarial audit report:' },
@@ -7020,7 +7020,7 @@ LEARN.compliance['compliance-12'].cases = {
 /* ───────────── Chapter 13 · Secretarial Audit ───────────── */
 LEARN.compliance['compliance-13'] = [
   {
-    id: 'compliance-13-t01', title: 'Secretarial audit: meaning and the Company Secretary in Practice',
+    id: 'compliance-13-t01', title: 'Secretarial audit & company secretary in practice (PCS)',
     key: 'Secretarial audit is an independent, objective verification of a company’s records, books, papers and documents by a Company Secretary to check compliance with all applicable laws and the existence of adequate compliance systems; under s.204(1) only an ICSI member holding a certificate of practice (PCS) can conduct it and issue the report.',
     body: [
       { type: 'p', text: 'The term “Secretarial Audit” refers to the mechanism connected with the audit of the non-financial aspects of a company. It gives comfort to investors, management, regulators and other stakeholders that the company has complied with all applicable laws, and it certifies that adequate systems and processes exist in the company to ensure compliance of laws.' },
@@ -7056,7 +7056,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t03', title: 'Section 204, Rule 9 and subsidiaries of public companies',
+    id: 'compliance-13-t03', title: 'The companies act, 2013',
     key: 'Section 204(1) with Rule 9 of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014 requires every listed company, every public company with paid-up capital of ₹50 crore or more or turnover of ₹250 crore or more, and every company with bank/PFI borrowings of ₹100 crore or more to annex an MR-3 report to its Board’s report; s.204(4) penalty is ₹2 lakh, and a private subsidiary of a public company is covered as a deemed public company.',
     body: [
       { type: 'section', text: 'Section 204(1), Companies Act, 2013 read with Rule 9 of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014: (a) every listed company; (b) every public company having a paid-up share capital of ₹50 crore or more; (c) every public company having a turnover of ₹250 crore or more; and (d) every company having outstanding loans or borrowings from banks or public financial institutions of ₹100 crore or more, shall annex with its Board’s report made under s.134(3) a Secretarial Audit Report given by a Practising Company Secretary in Form MR-3.' },
@@ -7075,7 +7075,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t04', title: 'Regulation 24A of LODR, the Annual Secretarial Compliance Report and exemptions',
+    id: 'compliance-13-t04', title: 'Secretarial audit and secretarial compliance report under the SEBI (listing obligations and disclosure requirements) regulations, 2015',
     key: 'On the Kotak Committee’s recommendation (5 October 2017), SEBI’s circular of 8 February 2019 inserted Reg 24A: every listed entity and its material unlisted Indian subsidiaries must undertake secretarial audit and annex the PCS report to the annual report, and every listed entity must file a secretarial compliance report with the stock exchanges within 60 days of the financial year-end; Reg 15(2) exempts entities with paid-up equity ≤ ₹10 crore and net worth ≤ ₹25 crore, and SME-listed entities.',
     body: [
       { type: 'p', text: 'Because secretarial functions are critical to the efficient functioning of the Board, the Kotak Committee on Corporate Governance, in its report dated 5 October 2017, recommended that (a) secretarial audit be made compulsory for all listed entities under the LODR Regulations, in line with the Companies Act, 2013; and (b) secretarial audit be extended to all material unlisted Indian subsidiaries, to strengthen group oversight and improve compliance at group level.' },
@@ -7095,7 +7095,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t05', title: 'Auditing Standard on Secretarial Audit (CSAS-4)',
+    id: 'compliance-13-t05', title: 'Auditing standard on secretarial audit (CSAS-4)',
     key: 'CSAS-4, formulated by ICSI’s Auditing Standards Board and issued by the ICSI Council, was recommendatory from 1 July 2019 and mandatory from 1 April 2021; it applies to secretarial audit under s.204 and Reg 24A, is not mandatory for the ASCR or voluntary audits, does not apply to audits mandated by a third party or regulator, and must be read with CSAS-1 to CSAS-3.',
     body: [
       { type: 'p', text: 'The Auditing Standard on Secretarial Audit (CSAS-4) was formulated by the Auditing Standards Board (ASB) of the Institute of Company Secretaries of India and issued by the Council of ICSI. It became effective on 1 July 2019 on a recommendatory basis and mandatory with effect from 1 April 2021.' },
@@ -7118,7 +7118,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t06', title: 'Concept, periodicity and the risks of non-compliance',
+    id: 'compliance-13-t06', title: 'Concept',
     key: 'Secretarial audit is a multi-pronged tool of risk mitigation that assures regulators, shareholders, creditors and FIs; it is advisably done periodically (quarterly, half-yearly or annually) with adverse findings reported to the Board on an interim basis, and the report must be submitted before the Board’s report is prepared; the PCS acts as an extended arm of the regulators.',
     body: [
       { type: 'p', text: 'Secretarial audit can be an effective multi-pronged weapon: it assures regulators, generates confidence among shareholders, creditors and other stakeholders, assures FIIs, FIs, SFCs, SIDCs and banks, and instils self-regulation and professional discipline in companies. It is a tool of risk mitigation that allows companies to address compliance risk effectively.' },
@@ -7139,7 +7139,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t07', title: 'Advantages of secretarial audit and the audit audience',
+    id: 'compliance-13-t07', title: 'Advantages',
     key: 'Secretarial audit gives a formal compliance management programme with results such as fewer frauds and prosecutions, protection of directors from unintended non-compliance, assurance to independent and nominee directors, self-regulation, lighter regulator workload and immediate investor alerts through qualifications; its audience is promoters, non-executive/independent directors, regulators, investors and other stakeholders.',
     body: [
       { type: 'p', text: 'Secretarial audit provides an effective mechanism to ensure that the Companies Act, SEBI law, Secretarial Standards and other corporate and economic laws applicable to the company have been diligently complied with, giving comfort to investors, management, regulators and other stakeholders. Periodic audits detect non-compliance and let corrective measures be taken in time to avoid further risk.' },
@@ -7166,7 +7166,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t08', title: 'Risk of the secretarial auditor: penalties and misconduct',
+    id: 'compliance-13-t08', title: 'Risk of secretarial auditor',
     key: 'The PCS faces a ₹2 lakh penalty under s.204(4), ₹5 lakh (listed) or ₹1 lakh (other) for failing s.143 fraud-reporting duties, fraud liability under s.447 (6 months to 10 years; 3 years minimum if public interest) via s.448 for false statements, double fine for repeat offences within 3 years (s.451), and disciplinary action under s.21C of the CS Act, 1980 (reprimand, removal, fine up to ₹5 lakh).',
     body: [
       { type: 'section', text: 'Section 204(4): if a company, an officer or the company secretary in practice contravenes s.204, the company, every officer in default or the PCS is liable to a penalty of ₹2 lakh.' },
@@ -7240,7 +7240,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t11', title: 'Secretarial audit: the process',
+    id: 'compliance-13-t11', title: 'Secretarial audit – the process',
     key: 'The process runs: appointment by Board resolution (Rule 8, Meetings of Board Rules read with s.179), written communication to the earlier incumbent (mandatory since the ICSI Council decision of 16 March 2019 under clause (8), Part I, First Schedule, CS Act), written acceptance, preliminary discussions and meeting, audit plan and staff briefing, testing and interviews, working papers, audit summary for discussion, and the MR-3 report addressed to members but submitted to the Board.',
     body: [
       { type: 'p', text: 'Secretarial audit checks compliance with all applicable laws, rules, regulations and procedures, and adherence to good governance in seeking Board and shareholder approvals, carrying on activities lawfully and maintaining minutes and records of approvals, decisions and implementation. The auditor is also expected to express an opinion, after satisfying himself, that adequate systems and processes exist commensurate with the size and operations of the company to monitor and ensure compliance.' },
@@ -7297,7 +7297,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t13', title: 'Verification of corporate conduct: events, corporate actions and checklists',
+    id: 'compliance-13-t13', title: 'Verification of corporate conduct and compliance of laws',
     key: 'The auditor identifies events and corporate actions of the audit period (charter changes, capital changes, management changes, licensing, casual vacancies, borrowing beyond s.180 limits) from financial statements, agenda, minutes, filings, annual report, websites and third parties, then verifies all event-based and calendar-based compliances using systematic, regularly updated checklists.',
     body: [
       { type: 'h', text: 'Identification of events and corporate actions' },
@@ -7332,7 +7332,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t14', title: 'Board composition: strength, special Acts and the Companies Act',
+    id: 'compliance-13-t14', title: 'Board compositions',
     key: 'The auditor verifies the Board’s minimum and maximum strength and optimum combination under the Companies Act, LODR, special Acts (Banking Regulation Act 1949, Insurance Act 1938, Electricity Act 2003, SBI Act 1955), articles and lender agreements; s.149(2) needs one director resident 182 days, s.149(3) one-third independent directors on listed public company Boards, and Rule 3 needs a woman director in listed companies and public companies with paid-up capital ≥ ₹100 crore or turnover ≥ ₹300 crore.',
     body: [
       { type: 'p', text: 'The Auditor verifies compliance with the Companies Act, 2013, LODR Regulations, agreements with lenders or investors, the articles, industry-specific Acts, rules and regulations, government guidelines and policies for promoting particular or location-specific industries, and Board and shareholder decisions, with regard to the following four matters.' },
@@ -7417,7 +7417,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t17', title: 'Systems and processes',
+    id: 'compliance-13-t17', title: 'System and process',
     key: 'Systems and processes are the framework of legal and procedural compliance (internal regulations, controls, guidance, governance); the auditor assesses their adequacy and efficacy, commensurate with size and operations, by reviewing records, understanding responsibility centres and escalation, assessing the compliance mechanism and SOPs, and analysing show-cause notices, prosecutions, penalties and adverse remarks.',
     body: [
       { type: 'p', text: 'System and process broadly refer to the framework of legal and procedural compliances of the auditee, including internal regulations, control, guidance and governance.' },
@@ -7440,7 +7440,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t18', title: 'Detection of fraud: scepticism, judgment and suspicion',
+    id: 'compliance-13-t18', title: 'Detection of fraud',
     key: 'The auditor applies professional judgment and maintains professional scepticism (a questioning mind, alertness to error or fraud, critical assessment of evidence) to detect and report fraud under s.143(12) read with the Companies (Audit and Auditors) Rules, 2014; suspicion is more definite than speculation but short of evidence-based knowledge, and the auditor must collect enough evidence to have reason to believe fraud exists.',
     body: [
       { type: 'p', text: 'The Auditor exercises professional judgment and maintains professional scepticism throughout planning and performing the audit, to detect and report fraud envisaged under section 143(12) of the Companies Act, 2013 read with the Companies (Audit and Auditors) Rules, 2014. A fraud may affect the organisation adversely in monetary or other terms, and the auditor must report a fraud he observes during the audit.' },
@@ -7466,7 +7466,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t19', title: 'Transactions that may involve fraud',
+    id: 'compliance-13-t19', title: 'Transaction which may involve the fraud',
     key: 'Frauds have historically appeared in related-party transactions (Poly Pack, Lehman Brothers, Satyam), excessive managerial remuneration (Tyco, Global Crossing), insider trading (Enron, Galleon), inter-company transactions, mergers, demergers and acquisitions, and IPO frauds; other means include inadequate disclosures, false information, theft of assets, false expenses, corruption and fraudulent billing.',
     body: [
       { type: 'p', text: 'In past scams, fraud has been noticed in certain kinds of transactions. The secretarial auditor should pay particular attention to them. The list is not exhaustive; the examples guide fraud detection.' },
@@ -7487,7 +7487,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t20', title: 'Reporting of fraud under section 143(12)',
+    id: 'compliance-13-t20', title: 'Reporting of fraud',
     key: 'If an auditor, including the secretarial auditor, has reason to believe a fraud of ₹1 crore or above is being or has been committed against the company by its officers or employees, he reports to the Central Government; below ₹1 crore, to the Audit Committee or Board within 2 days, and the Board’s report discloses it; failure attracts ₹5 lakh (listed) or ₹1 lakh (other) under s.143(15), and good-faith reporting is protected by s.143(13).',
     body: [
       { type: 'p', text: 'A very significant duty is cast on the PCS by section 143(12): if, in the course of his duties as auditor, he has reason to believe that an offence involving fraud is being or has been committed against the company by its officers or employees, he must report it.' },
@@ -7516,7 +7516,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t21', title: 'Procedure for reporting fraud (Rule 13) and estimating the amount',
+    id: 'compliance-13-t21', title: 'Procedure for reporting of fraud',
     key: 'Under Rule 13 of the Companies (Audit and Auditors) Rules, 2014, for fraud of ₹1 crore or above the auditor reports to the Board/Audit Committee within 2 days seeking a reply within 45 days, then forwards his report, the reply and his comments to the Central Government within 15 days (or without a reply after 45 days), all within 60 days of knowledge, to the Secretary, MCA in a sealed cover in Form ADT-4; if a revised estimate crosses ₹1 crore, he reports within 45 days of that determination.',
     body: [
       { type: 'h', text: '(i) Fraud of ₹1 crore or above' },
@@ -7537,7 +7537,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t22', title: 'Looking beyond compliance: fraud vs non-compliance',
+    id: 'compliance-13-t22', title: 'Fraud V/S non-compliance',
     key: 'Globe Motors Ltd v. Mehta Teja Singh & Co (Delhi HC) held that formal statutory compliance does not settle a director’s conduct, which is tested against fiduciary duty, so a PCS must look beyond compliance for fraud; fraud is intentional deception to gain advantage, make another part with value or inflict injury, while non-compliance is failure to meet requirements, and fraud can occur even in a compliant company.',
     body: [
       { type: 'caselaw', ref: 'cl-03', text: 'Globe Motors Ltd v. Mehta Teja Singh & Co (Delhi HC): an interested-director agreement that complied with the Act was valid, but compliance is only the formal aspect; the real test is whether the director’s conduct meets his fiduciary duty of utmost good faith. So a PCS must look beyond compliance and ensure transactions in the audit period contain no fraud element.' },
@@ -7558,7 +7558,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t23', title: 'Events and actions having a major bearing on the auditee’s affairs',
+    id: 'compliance-13-t23', title: 'Identification and reporting of the events/actions having major bearing on auditee’s affairs',
     key: 'The auditor must identify and report material events having a major bearing on the company’s affairs, judged by consideration as a percentage of consolidated turnover, net worth or profit, whether in the ordinary course, any significant shift in strategy, and likely market reaction if omitted; indicative events include merger plans, rating revisions, fraud or default by promoters or KMP, binding non-ordinary agreements and corporate debt restructuring, plus the LODR list for non-convertible securities.',
     body: [
       { type: 'p', text: 'It is the secretarial auditor’s duty to identify and report all events and actions having a major bearing on the company’s affairs and governance under the applicable laws, rules, regulations, guidelines and standards.' },
@@ -7601,7 +7601,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t24', title: 'Impact of the audit report and Form MR-3',
+    id: 'compliance-13-t24', title: 'Impact of audit report',
     key: 'The report is prepared under the ICSI Auditing Standards and signed by the engaged PCS (or, for a firm, the partner under whose supervision it was done); Form MR-3 (s.204(1) and Rule 9) is addressed to the members, lists the laws examined, Secretarial Standards and listing agreements, reports observations para-wise, and carries further reporting on Board constitution, notice seven days in advance, dissent, systems and processes, and specific events.',
     body: [
       { type: 'h', text: 'Impact of the audit report' },
@@ -7631,7 +7631,7 @@ LEARN.compliance['compliance-13'] = [
     ]
   },
   {
-    id: 'compliance-13-t25', title: 'Format of the Annual Secretarial Compliance Report',
+    id: 'compliance-13-t25', title: 'Format of Annual Secretarial Audit Compliance Report - ICSI',
     key: 'The ASCR (Annexure B) is a PCS review, not an audit or opinion, of compliance with the SEBI Act, SCRA and SEBI regulations and circulars, based on documents, stock exchange filings and the website; it tabulates deviations and actions taken, follow-up of previous observations, statutory-auditor resignation compliance under the circular of 18 October 2019, and twelve affirmations, and ends with assumptions and limitations, UDIN and PR number.',
     body: [
       { type: 'p', text: 'The Secretarial Compliance Report of a listed entity is a review of compliance with applicable statutory provisions and adherence to good corporate practices, conducted in a manner that gives a reasonable basis for evaluating corporate conduct and statutory compliance and providing observations.' },
@@ -7696,7 +7696,7 @@ LEARN.compliance['compliance-13'].cases = {
 /* ───────────── Chapter 14 · Internal Audit & Performance Audit ───────────── */
 LEARN.compliance['compliance-14'] = [
   {
-    id: 'compliance-14-t01', title: 'Introduction and definition of internal audit',
+    id: 'compliance-14-t01', title: 'Introduction',
     key: 'The IIA defines internal auditing as an independent, objective assurance and consulting activity designed to add value and improve operations by a systematic, disciplined approach to evaluating risk management, control and governance processes; it evaluates risk exposures for (1) effectiveness and efficiency of operations, (2) reliability and integrity of information, (3) safeguarding of assets and (4) compliance with laws, regulations and contracts.',
     body: [
       { type: 'p', text: 'Historically, internal auditing was confined to ensuring that accounting and allied records were properly maintained, that the organisation’s assets were properly safeguarded, and that policies and procedures laid down by management were complied with.' },
@@ -7718,7 +7718,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t02', title: 'Nature of internal audit',
+    id: 'compliance-14-t02', title: 'Nature of Internal Audit',
     key: 'Internal audit is (1) a management tool, reporting generally to the board and audit committee, (2) a continuous exercise, (3) a control system that examines other controls, and (4) a risk management tool that also covers business continuity planning and information security and privacy.',
     body: [
       { type: 'list', items: [
@@ -7732,7 +7732,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t03', title: 'Mandatory internal audit: section 138 and Rule 13',
+    id: 'compliance-14-t03', title: 'Internal audit under the companies act, 2013',
     key: 'Section 138 makes internal audit mandatory for companies prescribed by Rule 13 of the Companies (Accounts) Rules, 2014: every listed company; every unlisted public company with paid-up capital ≥ ₹50 crore, turnover ≥ ₹200 crore, bank/PFI loans > ₹100 crore or deposits ≥ ₹25 crore; every private company with turnover ≥ ₹200 crore or bank/PFI loans > ₹100 crore (all tested on the preceding financial year).',
     body: [
       { type: 'p', text: 'Internal audit has been recognised as a statutory exercise under section 138 of the Companies Act, 2013 and made mandatory. Under Rule 13 of the Companies (Accounts) Rules, 2014, the following classes of companies must appoint an internal auditor, which may be an individual, a partnership firm or a body corporate.' },
@@ -7768,7 +7768,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t05', title: 'Penalty for not appointing an internal auditor',
+    id: 'compliance-14-t05', title: 'Penal Provisions for default/non-compliance',
     key: 'No specific penalty is provided in s.138, so the general penalty in s.450 applies: ₹10,000, plus ₹1,000 per day of continuing default after the first, subject to a maximum of ₹2,00,000 for the company and ₹50,000 for an officer in default or other person. In Indu Nissan Oxo Chemical Industries (ROC Gujarat, 2023) a seven-year default led to a ₹1.4 lakh penalty under s.454.',
     body: [
       { type: 'section', text: 'Section 450, Companies Act, 2013: if a company or any officer of a company or any other person contravenes any provision of the Act or the rules, or any condition, limitation or restriction subject to which any approval, sanction, consent, confirmation, recognition, direction or exemption has been granted, and no penalty or punishment is provided elsewhere in the Act, the company and every officer in default or such other person shall be liable to a penalty of ten thousand rupees, and for a continuing contravention a further penalty of one thousand rupees for each day after the first during which it continues, subject to a maximum of two lakh rupees for a company and fifty thousand rupees for an officer in default or any other person.' },
@@ -7784,7 +7784,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t06', title: 'Role of Company Secretary as internal auditor',
+    id: 'compliance-14-t06', title: 'Role of company secretary as an internal auditor',
     key: 'A CS acting as internal auditor ensures accounting standards are followed, financial statements and books are audited, compliance is timely and financial risk truly represented, meeting records are safely kept; advises on finance use and corporate litigation; and handles capital, debt and tax planning, cost structures and efficiency indicators, and audit methodology.',
     body: [
       { type: 'p', text: 'Because s.138 allows “such other professional as may be decided by the Board”, a Company Secretary can be appointed internal auditor. A Company Secretary acting as internal auditor is expected to:' },
@@ -7826,7 +7826,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t08', title: 'Terms of reference (audit manual)',
+    id: 'compliance-14-t08', title: 'Terms of reference',
     key: 'The overall scope of internal audit is formalised in terms of reference, often called the audit manual, approved by the board normally through the audit committee and communicated to functional heads; it covers strategy and objectives, role, scope, accountability to the audit committee, reporting lines, access to board/audit committee and unfettered access to information, people and records.',
     body: [
       { type: 'p', text: 'The overall scope of internal audit should be formalised in terms of reference. These are often referred to as an audit manual and are approved by the board, normally through the audit committee. They should then be communicated to the functional heads within the organisation.' },
@@ -7845,7 +7845,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t09', title: 'Internal auditor’s skills',
+    id: 'compliance-14-t09', title: 'Internal Auditor’s Skills',
     key: 'Internal auditors need professional skepticism, objectivity, communication, integrity, due diligence and curiosity; general skills are technical standards, positive attitude and interpersonal skills, IT, interviewing, audit documentation and reporting; specific (senior-level) skills are planning audit engagements, team building, managing engagements, professional presentations and knowledge management.',
     body: [
       { type: 'p', text: 'Internal auditors should develop and maintain a healthy level of professional skepticism and objectivity to help evaluate information and make judgments. They need exceptional verbal and written communication skills and must be good at negotiating and reasoning with departments over which internal audit may have no formal authority. Personal integrity, professional due diligence and curiosity are important traits.' },
@@ -7898,7 +7898,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t11', title: 'Scope of internal audit (I): controls, information and resources',
+    id: 'compliance-14-t11', title: 'Scope of internal audit',
     key: 'The IIA defines the scope of internal auditing as “the examination and evaluation of the adequacy and effectiveness of the organization’s system of internal control and the quality of actual performance”; the first three areas are review of internal control systems, reliability and integrity of financial and operating information, and economical and efficient use of resources.',
     body: [
       { type: 'p', text: 'The IIA defines scope as “the examination and evaluation of the adequacy and effectiveness of organization’s system of internal control and the quality of actual performance”. Internal audit therefore evaluates both internal control and the quality of actual performance. The IIA lists seven areas; the first three are below.' },
@@ -7959,7 +7959,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t14', title: 'Controls to prevent and detect fraud',
+    id: 'compliance-14-t14', title: 'Recommended controls to prevent and detect fraud and educate to improve the organization’s fraud awareness',
     key: 'Recommended anti-fraud controls: segregation of duties (maker, checker, approver), rotation of duties, mandatory vacation, treating employees well, regular audits, background checks, whistleblower hotline, technology and data analytics, fraud awareness training, code of conduct, management oversight and tone at the top, reinforced accountability and document retention.',
     body: [
       { type: 'p', text: 'An organisation can implement several controls to prevent and detect fraud, and education is a crucial part of improving fraud awareness. The module recommends:' },
@@ -7983,7 +7983,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t15', title: 'Independence and objectivity of the internal auditor',
+    id: 'compliance-14-t15', title: 'Independence of internal auditor',
     key: 'Independence is freedom from conditions that threaten unbiased performance of internal audit; objectivity is an unbiased mental attitude under which auditors do not subordinate their judgment to others. Internal audit cannot have the external auditor’s degree of independence, so the internal auditor reports directly to the board through the audit committee; an outsider (CA, CS or their firms) is likely to be more independent than an employee.',
     body: [
       { type: 'p', text: 'Independence: “the freedom from conditions that threaten the ability of the internal audit activity to carry out internal audit responsibilities in an unbiased manner”.' },
@@ -8018,7 +8018,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t17', title: 'Internal audit techniques and the step-wise process',
+    id: 'compliance-14-t17', title: 'Internal audit techniques',
     key: 'Techniques: review of operating environment, review of controls (using GAAS), test of controls, and tests of account details (substantive tests, used when controls are inadequate). Process: (1) set and communicate scope and objectives, (2) understand the area, (3) describe key risks, (4) identify controls, (5) risk-based sampling and testing, (6) report and agree action plans, (7) follow up using a follow-up database.',
     body: [
       { type: 'p', text: 'Internal audit techniques help ensure that controls, processes and policies are adequate and effective and adhere to industry practices and regulatory mandates. The commonly used techniques are:' },
@@ -8043,7 +8043,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t18', title: 'Evaluation of the internal audit function by an auditor',
+    id: 'compliance-14-t18', title: 'Evaluation of internal audit function by an auditor',
     key: 'A secretarial auditor, reporting on adequacy of systems and processes, decides how far to rely on internal audit and documents his evaluation, looking at organisational status, scope of the function, technical competence, due professional care (audit manuals, programmes, working papers), and the function’s roles in monitoring controls, examining information, reviewing operations, compliance, risk management and governance.',
     body: [
       { type: 'p', text: 'During a secretarial audit, the secretarial auditor must also report on the adequacy of systems and processes in the company. The internal audit function greatly helps him decide how far he can rely on the internal auditor’s work. He should document his evaluation and conclusions. The important aspects are:' },
@@ -8063,7 +8063,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t19', title: 'Report writing: communicating engagement results',
+    id: 'compliance-14-t19', title: 'Report writing – communicating engagement results',
     key: 'Internal audit reports share significant findings with the auditee, let management take corrective action, improve performance and control, and support follow-up reported to senior management and the audit committee; an internal audit report is a four-step process: What is wrong? Why is it wrong (root cause)? How to correct it (recommendations)? What will be done (auditee’s views)?',
     body: [
       { type: 'p', text: 'An essential part of internal audit is disseminating its results and reporting the findings to management and those charged with governance. The internal audit report throws light on any non-compliance with regulations and highlights aspects that need improvement.' },
@@ -8086,7 +8086,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t20', title: 'Internal control: meaning, objectives and evaluation',
+    id: 'compliance-14-t20', title: 'Role of internal audit in organization control mechanism',
     key: 'Internal control is the process designed, implemented and maintained by those charged with governance, management and other personnel to give reasonable assurance on reliable financial reporting, effective and efficient operations, safeguarding of assets and legal compliance; s.134 defines “internal financial controls”, COSO and ICAEW give their own definitions; a control’s design is evaluated before its implementation.',
     body: [
       { type: 'p', text: 'Internal control may be defined as “the process designed, implemented and maintained by those charged with governance, management and other personnel to provide reasonable assurance about the achievement of an entity’s objectives with regard to reliability of financial reporting, effectiveness and efficiency of operations, safeguarding of assets, and compliance with applicable laws and regulations”. “Controls” refers to any aspect of one or more components of internal control.' },
@@ -8106,7 +8106,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t21', title: 'Internal control mechanism: audit committee and statutory provisions',
+    id: 'compliance-14-t21', title: 'Internal Control Mechanism',
     key: 'Management has primary responsibility for internal controls; internal audit evaluates and recommends. The Companies Act requires the audit committee to evaluate IFC and risk systems (s.177(4)(vii)) and call for auditors’ comments (s.177(5)), the auditor to report on IFC adequacy and operating effectiveness (s.143(3)(i)) and directors of listed companies to state responsibility for IFC (s.134(5)); IFC entered the Directors’ Responsibility Statement from 31 March 2015 and the auditor’s report from 31 March 2016.',
     body: [
       { type: 'p', text: 'Internal audit is a vital part of the internal control mechanism. An audit committee assists the board in its oversight responsibility to shareholders over: (a) integrity of financial statements and the financial reporting process; (b) internal controls; (c) qualifications, independence, remuneration and performance of the independent auditors; (d) staffing, focus, scope, performance and effectiveness of internal audit; (e) risk management; and (f) compliance with legal, regulatory and corporate governance requirements.' },
@@ -8194,7 +8194,7 @@ LEARN.compliance['compliance-14'] = [
     ]
   },
   {
-    id: 'compliance-14-t25', title: 'Performance assessment of the internal audit function',
+    id: 'compliance-14-t25', title: 'Performance assessment',
     key: 'Assessment starts by reviewing management’s expectations and achievements, with remediation reported to the board/audit committee; benchmarks are effectiveness in covering key areas, feedback during audit, duration and timeliness, accuracy of findings, value of recommendations and value added by internal audit.',
     body: [
       { type: 'p', text: 'The first step in assessing the internal audit function is reviewing management’s expectations and achievements. It may include remediation measures for better results, and should be reported to the board/audit committee.' },
@@ -8240,7 +8240,7 @@ LEARN.compliance['compliance-14'].cases = {
 /* ───────────── Chapter 15 · Peer Review and Quality Review ───────────── */
 LEARN.compliance['compliance-15'] = [
   {
-    id: 'compliance-15-t01', title: 'Introduction: ICSI and the meaning of Peer Review',
+    id: 'compliance-15-t01', title: 'Introduction',
     key: 'The ICSI Council, in its 202nd meeting (25–26 August 2011), introduced Peer Review for PCS; ICSI Guideline No. 1 of 2011 was notified in the Gazette on 18 October 2011, effective 1 October 2011, and revised in 2015, 2018 and 2022. Peer Review is mainly a self-improvement process: evaluation of a person’s work by people in the same profession.',
     body: [
       { type: 'p', text: 'The Institute of Company Secretaries of India (ICSI) is the only recognised professional body in India to develop and regulate the profession of Company Secretaries. It is a premier national professional body set up under an Act of Parliament, the Company Secretaries Act, 1980, and functions under the jurisdiction of the Ministry of Corporate Affairs, Government of India. ICSI conducts examinations and also prescribes standards for adherence by its members.' },
@@ -8266,7 +8266,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t02', title: 'Peer Review for Company Secretaries and its objectives',
+    id: 'compliance-15-t02', title: 'Peer review for company secretaries',
     key: 'Peer Review examines the systems and approach of a Practice Unit (PU) by another ICSI member to find where it needs guidance; it checks whether the PU has adequate policies and procedures (including documentation) to comply with ICSI Auditing Standards, Guidance Notes, Manuals, Referencers and advisories. Objectives: confirmation of compliance, corrective actions, enhanced quality, client trust and credibility.',
     body: [
       { type: 'p', text: 'Peer Review for Company Secretaries mainly considers examination of the systems and approach of a Practice Unit (PU) by another member of the Institute. The objective is to identify areas where the member may need guidance to improve the quality of his performance and adherence to the various technical standards.' },
@@ -8280,7 +8280,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t03', title: 'Benefits of Peer Review',
+    id: 'compliance-15-t03', title: 'Benefits of peer review',
     key: 'Benefits: comfort of compliance, chance to correct deficiencies, credibility from a Peer Review Certificate, a Chinese Wall between Peer Review and disciplinary proceedings, client confidence from periodic ICSI review, and eligibility for assignments reserved for Peer Reviewed Units.',
     body: [
       { type: 'p', text: 'The module’s chart summarises the benefits as: enhancing credibility and providing competitive advantage; enhancing the quality of attestation and audit services; and providing a forum for guidance and knowledge sharing. The detailed benefits a Practice Unit gets from undergoing Peer Review are:' },
@@ -8297,7 +8297,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t04', title: 'Assignments reserved for Peer Reviewed Practice Units',
+    id: 'compliance-15-t04', title: 'Guidelines for mandatory peer review for certification and audit services',
     key: 'Only Peer Reviewed PUs may issue the Secretarial Audit Report (s.204(1)/Reg 24A(1)), Annual Secretarial Compliance Report (Reg 24A(2)), Annual Return certification (s.92(2)), CG Compliance Certificate (Sch V Clause E), Reg 40(9) certificate and Reg 76 reconciliation certificate (listed companies from 1 April 2022, all companies from 1 April 2023), plus DP internal audit (1 April 2020), bank diligence report (1 July 2020) and delisting due diligence (10 June 2021); the PR Certificate number must be quoted.',
     body: [
       { type: 'p', text: 'The Council has issued Guidelines for Mandatory Peer Review for certification and audit services. Only Peer Reviewed Practice Units are permitted to undertake the following assignments:' },
@@ -8321,7 +8321,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t05', title: 'Authority to administer Peer Review and applicability of the Guidelines',
+    id: 'compliance-15-t05', title: 'Authority to administrate peer review',
     key: 'The Council, under s.15(1) of the Company Secretaries Act, 1980, issued the Peer Review guidelines; they apply when Peer Review is mandated by Government/regulators, requested voluntarily, done on random selection, or recommended by the disciplinary bodies, QRB or Council. A PU with branches is reviewed as a whole.',
     body: [
       { type: 'p', text: 'The Council of the ICSI is constituted under the Company Secretaries Act, 1980 to discharge the functions assigned to the Institute under the Act.' },
@@ -8346,7 +8346,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t06', title: 'Scope of Peer Review',
+    id: 'compliance-15-t06', title: 'Scope of peer review',
     key: 'Nineteen attestation and audit services are within Peer Review, from MGT-8 certification (s.92(2)) and Secretarial Audit (s.204) to the scrutiniser’s report (s.108) and every report or certificate for which UDIN is mandatory under the ICSI UDIN Guidelines, 2019; the Council and Peer Review Committee may add services.',
     body: [
       { type: 'p', text: 'At present the following attestation and audit services are covered by Peer Review:' },
@@ -8376,7 +8376,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t07', title: 'Peer Review Board: composition, powers and duties',
+    id: 'compliance-15-t07', title: 'Powers of the peer review board',
     key: 'The Peer Review Board (not less than seven members appointed by the Council, at least four from the Council) keeps the panel of Reviewers, sends the PU a panel of at least 5 Reviewers (a second panel of 5 if none is chosen), considers Reviewers’ reports, issues recommendations, orders further review and issues the Peer Review Certificate in physical or digital mode.',
     body: [
       { type: 'p', text: 'The Council of ICSI has issued guidelines on Peer Review which lay down the framework for conduct of Peer Reviews by setting up the Peer Review Board. The Peer Review Board means the Board constituted by the Council from time to time; it consists of not less than seven members appointed by the Council, of whom at least four are Members of the Council of ICSI. The Board exercises the powers given in the guidelines to discharge its duties.' },
@@ -8402,7 +8402,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t08', title: 'Qualifications, empanelment, training and validity of Peer Reviewers',
+    id: 'compliance-15-t08', title: 'Qualifications for a peer reviewer',
     key: 'A Peer Reviewer needs at least 10 years’ post-qualification experience as CS (including a continuous 5 years in practice), a current Certificate of Practice and the Training and Certification Programme; no disciplinary proceedings pending in the past 3 years, no misconduct finding ever, no moral-turpitude conviction. Empanelment is valid for five years.',
     body: [
       { type: 'h', text: 'Positive qualifications' },
@@ -8427,7 +8427,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t09', title: 'Reviewer’s approach, pre-requisites and refusal of assignments',
+    id: 'compliance-15-t09', title: 'The reviewer’s approach for peer review',
     key: 'The Reviewer must be courteous, professional, appreciative of good practice, collaborative and value-adding (not a tick-box approach); on subjective issues he verifies the PU’s process of judgment, not substitutes his own. He may refuse an assignment for a valid reason such as conflict of interest, ill health or pre-occupation.',
     body: [
       { type: 'h', text: 'The Reviewer’s approach' },
@@ -8457,7 +8457,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t10', title: 'Statement of Confidentiality',
+    id: 'compliance-15-t10', title: 'Statement of confidentiality',
     key: 'Before accepting an assignment, the Reviewer and Qualified Assistant(s) sign the Statement of Confidentiality and send it to the Peer Review Board; Reviewers, assistants, Board and Council members and their helpers must preserve secrecy, and breach is professional misconduct under s.22 of the Company Secretaries Act, 1980.',
     body: [
       { type: 'p', text: 'Peer Review demands a high level of integrity from the Peer Reviewer and any Qualified Assistant(s) who help him. The Board has therefore prescribed a Statement of Confidentiality. Before accepting a Peer Review assignment, the Reviewer and Qualified Assistant(s) must sign it and send it to the Peer Review Board.' },
@@ -8475,7 +8475,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t11', title: 'Methodology of review and obligations of the Practice Unit',
+    id: 'compliance-15-t11', title: 'Methodology to be followed by reviewer',
     key: 'The Reviewer works offsite (studying the PU’s Questionnaire) and onsite (verification, test checks, staff interaction, calling for client records). The PU must give access to any record, explanations and assistance, legible reproductions with English translation if asked, access across all offices; the Reviewer must never seek client names or copy client files.',
     body: [
       { type: 'h', text: 'Methodology to be followed by the Reviewer' },
@@ -8500,7 +8500,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t12', title: 'Validity of Peer Review Certificate, review framework and reporting essentials',
+    id: 'compliance-15-t12', title: 'Validity of peer review certificate',
     key: 'The Peer Review Certificate is valid for five years from issue (two years if the PU is reviewed within two years of its formation); the Board may start a fresh review earlier, suo motu or at the PU’s request. The Reviewer weighs materiality, frequency and overall impact of non-compliance and may qualify the report.',
     body: [
       { type: 'section', text: 'Validity of Peer Review Certificate: five years from the date of issue. The Board may, suo motu or at the request of the Practice Unit, initiate the Peer Review process even before the certificate expires. If the PU is reviewed within two years of its formation, the certificate is valid for two years.' },
@@ -8530,7 +8530,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t13', title: 'Questionnaire for the Practice Unit and cost of Peer Review',
+    id: 'compliance-15-t13', title: 'Questionnaire for practice unit',
     key: 'The PU answers a Questionnaire designed by the Committee, which the Reviewer relies on heavily to plan the review and keeps strictly confidential. The PU pays the Reviewer ₹10,000 (inclusive of GST, TA/DA and out-of-pocket expenses) per branch/office within 30 days of the invoice.',
     body: [
       { type: 'h', text: 'Questionnaire for Practice Unit' },
@@ -8548,7 +8548,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t14', title: 'Review process I: focus, preparation and planning',
+    id: 'compliance-15-t14', title: 'Review process',
     key: 'Engagement records of the immediately preceding financial year are reviewed. The PU returns the Questionnaire within 7 days, picks a Reviewer from a panel of at least 5, and the Reviewer samples not less than 10% of assignments or 5 per category, whichever is more, with 2 weeks’ notice; the review must conclude within 21 days of the Reviewer’s appointment.',
     body: [
       { type: 'p', text: 'Once a PU is selected, its engagement records for the immediately preceding financial year are subject to review. The review focuses on:' },
@@ -8577,7 +8577,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t15', title: 'Review process II: execution, initial meeting and general controls',
+    id: 'compliance-15-t15', title: 'Execution',
     key: 'The on-site review at the PU’s head office takes one or two full days and must not extend beyond three working days; an initial meeting confirms the Questionnaire; the five General Controls are Independence, Maintenance of Professional Skills and Standards, Outside Consultation, Staff Supervision and Development, and Office Administration.',
     body: [
       { type: 'h', text: '(a) On-site review' },
@@ -8604,7 +8604,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t16', title: 'Review of records: compliance and substantive approach',
+    id: 'compliance-15-t16', title: 'Review of records',
     key: 'The Reviewer may use a compliance approach (are proper control procedures in place?), a substantive approach (review of working papers against Technical Standards), or both; for small or medium PUs, or where general controls are not relied on, the substantive approach is used.',
     body: [
       { type: 'p', text: 'In reviewing attestation services engagement records, the Reviewer may adopt a compliance approach, a substantive approach, or a combination of both.' },
@@ -8620,7 +8620,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t17', title: 'Reporting: preliminary report, final report and the Board’s decision',
+    id: 'compliance-15-t17', title: 'Reporting',
     key: 'If deficiencies are found, the Reviewer gives the PU a preliminary report, to which the PU responds in writing within 7 days; the final report goes to the Board with a copy to the PU. The Board may issue the Peer Review Certificate, make recommendations, or order a further review (not starting earlier than six months after the instruction); a follow-up review is needed where deficiencies may materially affect quality.',
     body: [
       { type: 'h', text: '(i) Preliminary report' },
@@ -8644,7 +8644,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t18', title: 'Office systems, Qualified Assistant and staff training',
+    id: 'compliance-15-t18', title: 'Office system and process',
     key: 'The Reviewer checks for a document management system (filing, storage, retrieval) and whether assignments match staff capability and are verified by the proprietor, partner or a qualified assistant before authentication; he also checks trainees’ training diaries, induction, capacity building, a library and office décor. A Qualified Assistant is an ICSI member, never held guilty of misconduct, and a partner or associate of the Reviewer.',
     body: [
       { type: 'p', text: 'Peer Review examines the PU’s office systems and procedures for compliance in professional services. The Reviewer verifies whether adequate office systems and procedures exist, though their extent and scale vary with the size and scale of practice. Besides forming his own judgment, he particularly examines:' },
@@ -8684,7 +8684,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t20', title: 'Quality Review Board under the Company Secretaries Act',
+    id: 'compliance-15-t20', title: 'Quality review board',
     key: 'The QRB is constituted by the Central Government under s.29A of the Company Secretaries Act, 1980 (inserted with ss.29A–29D by the 2006 amendment), notified by MCA S.O. 68(E) dated 6 February 2012; it has a Chairperson and four members (two nominated by the Council, two by the Government), and its expenditure is borne by the Council.',
     body: [
       { type: 'p', text: 'The Quality Review Board (QRB) is constituted by the Government of India under section 29A of the Company Secretaries Act, 1980, read with rules 8, 9 and 10 of the Company Secretaries (Procedures of Meetings of Quality Review Board, and Terms and Conditions of Service and Allowances of the Chairperson and Members of the Board) Rules, 2006.' },
@@ -8702,7 +8702,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t21', title: 'Quality Management System: Quality Assurance and Quality Control',
+    id: 'compliance-15-t21', title: 'Quality management system',
     key: 'Quality Assurance is proactive: planning, documenting and agreeing guidelines (e.g. e-form instruction kits) to prevent defects entering the system, and a tool of risk mitigation; Quality Control is detection: examining output and completed work on time, resubmissions, deficiencies, cost, manpower and expertise against customer requirements.',
     body: [
       { type: 'p', text: 'Quality Assurance (QA) and Quality Control (QC) are both integral parts of a quality management system, and effective operation requires understanding the difference. Effective Quality Management Systems (QMS) contribute enormously to a PU’s success; when poorly understood, a QMS is weak, fails to ensure timely delivery and does not satisfy customers’ requirements.' },
@@ -8720,7 +8720,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t22', title: 'Quality Review: Quality Reviewers, selection and communication with the PU',
+    id: 'compliance-15-t22', title: 'Guide to Conduct Quality Review',
     key: 'Quality Review lets the QRB assess compliance with statutory requirements, the member’s quality control framework and the quality of reporting. A Quality Reviewer is a Fellow in practice with 15 years’ post-membership experience, or a Peer Reviewer with at least 5 Peer Review assignments, not found guilty in the previous 5 years; the preliminary report is due within three weeks of assignment.',
     body: [
       { type: 'p', text: 'Quality Review focuses on evaluating the quality of services rendered by members and their adherence to statutory and regulatory requirements. It assesses the member’s work so that the QRB can assess: (a) compliance with statutory and regulatory requirements; (b) the quality control framework adopted by the member; and (c) the quality of reporting.' },
@@ -8746,7 +8746,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t23', title: 'Quality control in Quality Review, Part A: expectations from the Practice Unit',
+    id: 'compliance-15-t23', title: 'Quality control in quality review',
     key: 'A PU should have a system of quality control: leadership responsibility (a partner or team leader owns each assignment’s quality), ethical requirements (independence, guarding against familiarity threat, integrity, objectivity, competence and due care, confidentiality, professional conduct, technical standards), human resources, performance evaluation and ongoing monitoring.',
     body: [
       { type: 'p', text: 'Quality control in Quality Review has two parts: Part A sets out expectations from the Practice Unit; Part B explains the major responsibilities of Quality Reviewers. Regulators repose growing faith in professionals, who must maintain that recognition; so a PU is expected to have a system of quality control.' },
@@ -8779,7 +8779,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t24', title: 'Part B: Quality Reviewer’s responsibility, planning and conducting the review',
+    id: 'compliance-15-t24', title: 'Conducting the quality review',
     key: 'Review quality depends on the Reviewer’s knowledge and experience, time devotion, team composition, understanding of scope and supervision; the Reviewer plans the review strategy and the on-site visit, studies the Quality Review Questionnaire and the PU’s profile in advance, and concludes that nothing has come to notice showing non-compliance with ICSI Guidelines and laws.',
     body: [
       { type: 'p', text: 'A quality review must be carried out so that the work of the Quality Reviewer and team meets ICSI’s professional standards; shortcomings would defeat the purpose of the QRB’s process. Quality of a review is directly affected by:' },
@@ -8809,7 +8809,7 @@ LEARN.compliance['compliance-15'] = [
     ]
   },
   {
-    id: 'compliance-15-t25', title: 'Evaluating findings, reporting and cost of Quality Review',
+    id: 'compliance-15-t25', title: 'Evaluating the Findings of Quality Review',
     key: 'Material deficiency is indicated by senior-management non-compliance, past non-compliance, undetected material current non-compliance, or ineffective senior oversight; the preliminary report goes to the PU within three weeks and the final report to the QRB within three months of assignment; the QRB pays ₹25,000 per review, with travel reimbursed beyond 50 km.',
     body: [
       { type: 'h', text: 'Evaluating findings' },
@@ -8854,7 +8854,7 @@ LEARN.compliance['compliance-15'].cases = {
 /* ───────────── Chapter 16 · Due Diligence ───────────── */
 LEARN.compliance['compliance-16'] = [
   {
-    id: 'compliance-16-t01', title: 'Concept of due diligence and its key features',
+    id: 'compliance-16-t01', title: 'Overview and introduction: due diligence',
     key: 'Due diligence is an investigation into the affairs of an entity before its acquisition, restructuring, fund raising or similar transaction: an analysis and risk assessment of an impending transaction that not only checks facts but evaluates, interprets and communicates them so investors decide on an informed basis. It is an interactive process of inquiring, analysing and interpreting financial and operational data and assessing risks and opportunities.',
     body: [
       { type: 'p', text: 'Due diligence refers to investigation into the affairs of an entity prior to its acquisition, restructuring, fund raising or other similar transaction. It is not restricted to checking the facts: it also evaluates, interprets and communicates them, so that prospective investors make an informed investment decision. It is the process of gathering information about the target company, its business and the environment in which it operates.' },
@@ -8885,7 +8885,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t02', title: 'Objectives of due diligence, the information hurdle and transactions needing it',
+    id: 'compliance-16-t02', title: 'Objectives of due diligence',
     key: 'The objective is to verify the strategic identification or attractiveness of the target, its valuation and risks: identify significant matters, discover threats and weaknesses, support a good investment decision, ensure security, build shareholder confidence and collect material information. The main stumbling block is availability of information; the buyer usually signs a conditional agreement with a due diligence clause and a confidentiality agreement.',
     body: [
       { type: 'p', text: 'The objective of due diligence is to verify the strategic identification or attractiveness of the target company, its valuation, the risks associated, and so on. The objective may be:' },
@@ -8992,7 +8992,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t06', title: 'Factors to keep in mind and challenges in due diligence',
+    id: 'compliance-16-t06', title: 'Factors to be kept in mind while conducting due diligence',
     key: 'Seven factors: objective and purpose, planning the schedule, negotiation for time, risk minimisation, information from external sources, limiting the report to material facts, and structure of information. Challenges: non-availability or incompleteness of information, lack of time and non-cooperation by employees.',
     body: [
       { type: 'h', text: '1. Objectives and purpose' },
@@ -9018,7 +9018,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t07', title: 'Stages of due diligence and the pre-diligence step',
+    id: 'compliance-16-t07', title: 'Process and stages of due diligence',
     key: 'Three stages: pre diligence, diligence and post diligence. Pre diligence is management of paper, files and people: sign the Letter of Intent or term sheet (scope, final work product, timelines), execute the NDA or engagement letter, receive documents against the checklist, identify issues, organise papers and create a data room.',
     body: [
       { type: 'p', text: 'A due diligence process can be divided into three stages: (i) pre diligence, (ii) diligence and (iii) post diligence.' },
@@ -9055,7 +9055,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t08', title: 'Getting ready: components of the deliberative overview',
+    id: 'compliance-16-t08', title: 'Getting Ready Components of the Deliberative Overview',
     key: 'Before diligence the parties consider transaction structure, transaction funding, regulatory issues, international aspects and timelines, confidentiality agreements, exclusivity or lock-in, data room guidelines, overall due diligence strategy and checklist, and specialised sector issues.',
     body: [
       { type: 'p', text: 'Getting ready for a diligence means agreeing an overview of the transaction. The module lists these components:' },
@@ -9075,7 +9075,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t09', title: 'The due diligence report',
+    id: 'compliance-16-t09', title: 'Step 2: Diligence Report',
     key: 'The due diligence report (summary or detailed) has three sections: Executive Summary (concerns and deal breakers first), Main Body (follows the terms of reference or checklist) and Appendices (data sheets and documents on critical issues); a good report also suggests solutions and states its purpose, sources, documents reviewed, assumptions, risk analysis and a confidentiality clause.',
     body: [
       { type: 'p', text: 'After the diligence is conducted, the professionals submit a report, in common parlance the due diligence report. It may be a summary report, a detailed report or the like, and its findings can be very significant for the deal.' },
@@ -9102,7 +9102,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t10', title: 'Outcomes of DD reports, shareholders’ agreement and post diligence',
+    id: 'compliance-16-t10', title: 'Outcomes of due diligence reports',
     key: 'Findings are classed as deal breakers (glaring non-compliance, criminal proceedings, known liabilities), deal diluters (quantifiable penalties that cut value), deal cautioners (rectifiable non-compliance, no financial impact) and deal makers (a rare “clean report”). The shareholders’ agreement, the most important document, is executed only after reporting and rectifications.',
     body: [
       { type: 'h', text: 'Four outcomes' },
@@ -9153,7 +9153,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t12', title: 'Types of due diligence and legal due diligence',
+    id: 'compliance-16-t12', title: 'Types of due diligence',
     key: 'Main types: legal, financial, bank, ethical, strategic, operational, human resource and IT due diligence. Legal DD assesses all legal risks in the target’s structure, assets, contracts, securities and IP, covers intra- and inter-corporate transactions, and checks compliance under company law, income tax, labour, RERA, SEBI, insurance, RBI, FEMA and IP laws.',
     body: [
       { type: 'p', text: 'The due diligence process varies for different types of companies. Areas of concern may include the financial, legal, bank, labour, tax, environment and market/commercial situation, plus intellectual property, real and personal property, insurance and liability coverage, debt instruments, employee benefits and labour matters, immigration and international transactions. Business due diligence looks at the quality of the parties, business prospects and quality of investment.' },
@@ -9177,7 +9177,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t13', title: 'Due diligence for merger and amalgamation',
+    id: 'compliance-16-t13', title: 'Due diligence for merger & amalgamation',
     key: 'In M&A, due diligence assesses financial, legal and regulatory exposure plus structure, operations, culture, HR, supplier and customer relationships, competitive position and outlook, flags deal-killers/shapers and eases integration. Buyer and seller each act through preparation, pre-diligence, due diligence and post-diligence stages.',
     body: [
       { type: 'p', text: 'In mergers and amalgamations, due diligence is a critical process that neither management nor shareholders can overlook when consenting to the amalgamation. It requires assessment of financial, legal and regulatory exposures and also insight into the target’s structure, operations, culture, human resources, supplier and customer relationships, competitive positioning and future outlook.' },
@@ -9206,7 +9206,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t15', title: 'Due diligence for issue of securities and intellectual property',
+    id: 'compliance-16-t15', title: 'Due diligence for issue of securities',
     key: 'Issue-of-securities DD tests compliance with Part I (prospectus) and Part II (private placement) of Chapter III of the Companies Act, 2013 and, for listed companies, SEBI ICDR and LODR; liability arises for misstatements or omissions in the prospectus. IP DD ascertains the nature and scope of the target’s IP rights, their validity and absence of infringement claims.',
     body: [
       { type: 'h', text: 'Issue of securities' },
@@ -9228,7 +9228,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t16', title: 'Environmental and labour law due diligence',
+    id: 'compliance-16-t16', title: 'Environment law',
     key: 'Environmental DD assesses historic, current and future environmental risks of the target’s sites and operations (permits, hazardous substances, correspondence, litigation, contingent liabilities) under laws such as the NGT Act, 2010, Air Act, 1981, Water Act, 1974 and Environment Protection Act, 1986. Labour DD reviews compliance with labour laws to find gaps before an authority audit and is important in M&A, takeovers, IPOs, JVs and winding up.',
     body: [
       { type: 'h', text: 'Important environmental statutes' },
@@ -9249,7 +9249,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t17', title: 'Competition law due diligence',
+    id: 'compliance-16-t17', title: 'Competition law',
     key: 'Competition law DD examines actual operations and practices to test compliance, identify risks and assess the compliance policy and training; it is done under three heads: agreements (existing and proposed), dominance and its likely abuse (existing), and combinations (effect of proposed M&A).',
     body: [
       { type: 'p', text: 'Due diligence on competition law is an examination of the actual operations and practices of an enterprise to determine the extent of its compliance with competition law, identify potential risks and liabilities, and assess the adherence to and effectiveness of the company’s competition law compliance policy and training programme.' },
@@ -9278,7 +9278,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t18', title: 'FEMA, FCRA and other business laws due diligence',
+    id: 'compliance-16-t18', title: 'FEMA due diligence',
     key: 'FEMA DD covers all cross-border transactions (capital and current account, currency, RBI directions, FDI policy, LO/BO/PO, WOS, JVs). FCRA DD checks NGOs under the Foreign Contribution (Regulation) Act, 2010 (replacing the 1976 Act) and Rules, 2011: no foreign funds without registration or prior approval, and annual returns to the MHA within nine months of the close of the financial year.',
     body: [
       { type: 'h', text: 'FEMA due diligence' },
@@ -9300,7 +9300,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t19', title: 'Financial due diligence and tax due diligence',
+    id: 'compliance-16-t19', title: 'Financial due diligence',
     key: 'Financial DD checks whether the financials in the Information Memorandum are correct: audited statements for the last three years, recent unaudited statements, accounting policies, internal audit, quality of earnings and cash flow, assets, liabilities and tax implications. It extends to tax DD: tax compliance, contingencies and aggressive positions, transfer pricing, risk areas and tax planning.',
     body: [
       { type: 'p', text: 'Financial due diligence is one of the most important types, as it checks whether the financials showcased in the Information Memorandum are correct. It gives a deep understanding of the company’s financials, including but not restricted to: audited financial statements for the last three years; recent unaudited statements with comparable statements of last year; review of accounting policies; review of internal audit procedures, quality and sustainability of earnings and cash flow, condition and value of assets, potential liabilities, tax implications of deal structures; and examination of information systems and internal controls to establish reliability of financial information.' },
@@ -9344,7 +9344,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t21', title: 'Bank due diligence and the PCS diligence report',
+    id: 'compliance-16-t21', title: 'Bank due diligence',
     key: 'Banks conduct DD before lending; a Practising Company Secretary certifies compliance under RBI Circular DBOD No. BP.BC.46/08.12.001/2008-09 dated 19 September 2008, in the Annex III format, on a half-yearly basis. A PCS is disqualified if a body corporate, officer or employee, their partner or employee, indebted or a guarantor beyond ₹1,000, or holding voting securities.',
     body: [
       { type: 'p', text: 'A bank conducts due diligence whenever a company intends to borrow from it. Its main objectives are: verification of details of directors/promoters; statutory and procedural compliances by the company; examining existing or previous charges created for loans and their satisfaction; and knowing the defaulting status of the directors, etc.' },
@@ -9367,7 +9367,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t22', title: 'Format of the Diligence Report for banks (Annex III)',
+    id: 'compliance-16-t22', title: 'Format of Diligence Report (annexure 3 to RBI circular)',
     key: 'The PCS addresses the report to the bank’s Manager for the half year, examining records under the Companies Act, MoA/AoA, statutes and listing agreement, and reports on 25 matters including Board constitution, shareholding, MoA/AoA alterations, related-party and director loans (s.185), inter-corporate loans (s.186), borrowing limits (s.180), charges, insurance, dividends, RBI defaulters’ list, ECGC list, statutory dues, end-use of funds, IEPF and PF deposits.',
     body: [
       { type: 'p', text: 'The report is addressed to “The Manager, (Name of the Bank)”. The PCS states that he has examined the registers, records, books and papers required under the Companies Act, 1956/2013 and rules (per RBI Notification DBOD. No. BP.BC. 110/08.12.001/2008-09 dated February 10, 2009 read with UBD.PCB.No. 49/13.05.000/2008-09 dated February 12, 2009), the MoA and AoA, applicable statutes and the Listing Agreement, for the half year ended on a stated date, and reports in his opinion as follows.' },
@@ -9402,7 +9402,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t23', title: 'Ethical, strategic and operational due diligence',
+    id: 'compliance-16-t23', title: 'Ethical Due Diligence',
     key: 'Ethical DD measures the company’s ethical character and non-financial ethical risks (reputation, governance, values); strategic DD tests the strategic rationale and whether “a business plan can hold up to the market realities”; operational DD diagnoses historical and current operational performance, cost structure and synergies, including fixed assets, leases and the last three years’ capital equipment purchases and sales.',
     body: [
       { type: 'h', text: 'Ethical due diligence' },
@@ -9420,7 +9420,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t24', title: 'Human resource due diligence',
+    id: 'compliance-16-t24', title: 'Human Resource Due Diligence',
     key: 'HR due diligence evaluates organisational structure, HR practices and policies, collective agreements, compensation, labour turnover and demographics; key elements include employee lists and salaries, contracts with non-disclosure, non-solicitation and non-compete terms, disputes, salaries and bonuses for three years, benefits, leave policies, ESOPs and cross-border cultural issues.',
     body: [
       { type: 'p', text: 'Human resource due diligence evaluates the company’s organisational structure, HR practices and policies, collective agreements, compensation programmes, labour turnover ratios and demographic analysis. It is aimed at people and related issues. Key managers and scarce talent can leave unexpectedly, and valuable operating synergies get disturbed when cultural differences are not understood or are ignored, so cultural and employee issues must be considered upfront for any venture to succeed.' },
@@ -9467,7 +9467,7 @@ LEARN.compliance['compliance-16'] = [
     ]
   },
   {
-    id: 'compliance-16-t26', title: 'Non-Disclosure Agreement',
+    id: 'compliance-16-t26', title: 'Non disclosure agreement',
     key: 'An NDA is a legally enforceable contract creating a confidential relationship between a holder of a trade secret and the person to whom it is disclosed; it protects sensitive information, helps preserve patent rights and classifies what is confidential. Its content: definitions and exclusions of confidential information, obligations of the parties, and time periods.',
     body: [
       { type: 'p', text: 'A non-disclosure agreement is a legally enforceable contract that creates a confidential relationship between a person who holds some kind of trade secret and a person to whom the secret will be disclosed.' },

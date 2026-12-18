@@ -1,0 +1,212 @@
+# Topic titles from ICSI headings
+
+19 Dec 2026. Every Learn topic title in `content/learn/` was checked against the bold headings of its ICSI module chapter (all 120 chapters, 1957 topics). **1566 titles now read as the module heading**; 391 were left as they were. Only `title` strings changed: ids, key points, bodies and cases are untouched. Title Case is still applied at load by `titleCase()` in js/learn.js, so headings are stored in plain sentence wording.
+
+## How a heading was chosen
+
+- Each topic was matched to the heading whose section its text covers. Where a topic merges several headings, it takes the heading of its main or first part, or the parent heading when it covers a whole group.
+- Upper-case module headings were turned into normal wording; acronyms (SEBI, NCLT, CIRP, IFSCA …) kept.
+- No two topics in a chapter share a title.
+
+## Left unchanged, and why
+
+- **Already the module heading** (73): the title already matched.
+- **Our own additions** (29): the open-book answering-strategy topics (IFSCA Ch 1, IBC Ch 1) and every “Open-book kit: Chapter N”.
+- **Draft topics** (2): specimen drafts with no module heading of their own.
+- **No matching module heading** (287): the topic gathers material from several places, sits under a generic heading (Introduction, Case laws, Case study, S.No, bare “Clause (n)”), covers a later amendment or judgment the module lacks, or is a comparison/summary we wrote. These keep their descriptive title:
+
+- CMADD Ch 1: 06 Key functions of a well-designed framework; 11 Escalation and compliance reporting; 19 Meetings, auditor, CS appointment and registers
+- CMADD Ch 2: 12 Ten rules for folder and file naming
+- CMADD Ch 3: 06 Other declarations and certifications under the Companies Act; 11 What the PCS certifies in Form MGT-8
+- CMADD Ch 4: 13 Clauses 5 and 6: securing and soliciting professional work; 14 Clause 7: advertising attainments and using designations; 15 Clause 8: communicating with the previous incumbent; 16 Clauses 9–11: contingent fees, other occupations and signing on behalf; 20 Second Schedule Part I, clauses 6–10: due diligence, opinions and client money
+- CMADD Ch 5: 06 Corporate ethics parameters and illustrations of professional ethics; 08 ICSA (UK) Code: four core principles; 09 Singapore ICSA code of professional conduct; 19 OECD disclosure principle and organisation transparency checklist; 24 Cases: DHFL, Hero MotoCorp, Volkswagen and VALIC
+- CMADD Ch 6: 05 Sections that punish fraudulent conduct under s.447; 09 Penalties under the Act II: returns, meetings, accounts, CSR and audit (ss.91–143); 10 Penalties under the Act III: directors, KMP, secretarial audit and others (ss.157–454A); 18 SEBI Act penalties: ss.15A to 15HB
+- CMADD Ch 7: 06 Pahuja Takii Seed: joint applications and the ₹25 lakh limit; 09 Worked illustrations: compoundability, repeat defaults and appeals; 13 Prakash Gupta v. SEBI: is SEBI’s consent needed under s.24A?
+- CMADD Ch 8: 03 Audit Committee: who must have one and its composition; 10 Internal Audit: who must appoint an internal auditor (s.138, Rule 13)
+- CMADD Ch 9: 07 Appointing authority for different audits; 15 Audit remuneration under CSAS-1 and the CS Act misconduct clauses; 17 Assignments needing communication under Clause 8 and its format; 20 Substantial conflict: ownership interest; 21 Substantial conflict: financial interest (indebtedness); 22 Substantial conflict: employment interest; 26 Specimen eligibility certificate and engagement letter (Annexures A and B)
+- CMADD Ch 10: 03 Principles: skill, work of others, documentation and planning; 04 Principles: evidence, internal controls, conclusions; illustrative cases; 19 Audit sampling
+- CMADD Ch 11: 05 Planning activities, audit approach and materiality; 07 Case study: Sun Moon Ltd, engagement and audit planning; 09 Case study: audit plan and process at Case Western Reserve; 12 Audit risk: inherent, control and detection risk; 13 Risk assessment process and sample questionnaire; 20 Characteristics and categories of audit documentation
+- CMADD Ch 12: 05 Compliance in terms of timelines and process; 07 Discussing with management and the Board’s explanation; 08 Qualified, adverse and disclaimer of opinion; 13 Timeliness, contradictory process and evaluating conclusions
+- CMADD Ch 13: 02 Genesis: the secretarial audit journey; 12 Identification and segregation of applicable laws; 15 Regulation 17, NSE Prime, eligibility, committees and proxy-advisor views
+- CMADD Ch 14: 04 Who can be internal auditor; scope and periodicity; 12 Scope of internal audit (II): compliance, structure, goals and assets; 16 Factors impairing independence; the Toshiba failure; 22 Role of internal audit in risk management; 23 Role of internal audit in corporate governance; Satyam and Olympus
+- DPA Ch 2: 12 Components of a deed (2): recitals, testatum, consideration, receipt, operative clause; 13 Components of a deed (3): property, parcels, exceptions, habendum, reddendum, covenants; 14 Components of a deed (4): testimonium, signature and attestation, supplemental deed, schedules; 16 Agreement to sell: points needing special attention
+- DPA Ch 3: 07 Fraud, misrepresentation, mistake and their effect
+- DPA Ch 4: 12 Drafting a leave and licence agreement; 21 Reference to arbitration and model arbitration clauses; 22 Conciliation and mediation clauses; the mediation agreement; 27 Model Standing Orders: classes of workers and working conditions; 28 Model Standing Orders: leave, wages, service record, retirement and transfer; 32 Replying to a section 138 notice
+- DPA Ch 5: 06 Specimen LLP agreement: formation, capital and partners’ rights; 07 Specimen LLP agreement: duties, meetings and exit; 14 Specimen joint development agreement; 16 Specimen manager’s employment agreement and renewal; 19 Specimen distributorship agreement: the key clauses
+- DPA Ch 6: 09 Anomalous mortgage and the deed of reconveyance; 11 Form SH-12: describing the issue, the charge and the trustee; 12 Form SH-12: events of default, company’s obligations and miscellaneous; 15 Specimen share purchase agreement: structure and key clauses; 25 CSR resolutions I: registration, policy, agencies and action plan; 26 CSR resolutions II: unspent amounts and impact assessment; 28 Related party transactions: member approval and omnibus approval
+- DPA Ch 7: 06 Introduction, framing the questions and definitions; 08 Certificates and documentary assumptions; 09 Research: statutes and case law; 12 Where givers and recipients disagree; 18 Case study: why factories resist a brand-funded “living wage allowance”
+- DPA Ch 8: 05 Negotiating with vendors: tactics and relationship
+- DPA Ch 9: 01 Delegated legislation; 08 Consumer commissions, MACT, CAT and NGT; 10 Stay of suit and res judicata; 11 Plaint and summons; 12 Appearance, adjournments and ex parte decrees; 13 Interim relief, written statement, examination of parties and documents; 14 Issues, witnesses, affidavits, arguments, judgment and decree; 16 Summons cases and summary trials; 17 Appellate forums; 20 The High Court’s revisional powers (section 401); 23 Revision under the Code of Civil Procedure (section 115)
+- DPA Ch 10: 12 Body, relief and verification of the plaint; 24 Appeals to the Supreme Court, additional evidence and the appellate judgment; 27 Drafting a writ petition
+- DPA Ch 12: 07 Filing the transfer or rectification petition (r.70); 15 Oppression in practice: common patterns; 16 Powers of the Tribunal in oppression cases (ss.242, 243); 17 Drafting the oppression petition
+- DPA Ch 14: 05 Registrar of Companies, Regional Director and SFIO
+- ESG Ch 1: 04 Theories of corporate governance; 06 Global ESG milestones, 1972–2004; 07 Global ESG milestones, 2005 onwards; 09 Theories of business ethics; 11 Indian corporate governance: 2010 to the present
+- ESG Ch 2: 04 Regulation 4(2)(f): responsibilities of the board; 06 Duties of directors (section 166); 12 Board committees of insurers; 13 Insurers: management, actuary, audit, disclosure and compliance
+- ESG Ch 3: 05 Independence under the LODR and in practice; 21 Code of conduct and checking board effectiveness
+- ESG Ch 4: 04 Notice of a board meeting; 05 Agenda, notes on agenda and prior intimation to exchanges; 11 Minutes: recording, finalisation, signing and inspection
+- ESG Ch 5: 07 Stakeholders relationship committee; 09 Risk management committee; 10 Vigil mechanism and whistle-blowing
+- ESG Ch 7: 01 Family businesses: what they are and why governance decides their survival; 03 Companies Act safeguards that shape promoter-driven companies; 06 Family governance institutions: constitution, council, assembly and family office; 10 Succession, continuity, sustainability and conflict management in the six companies
+- ESG Ch 8: 03 Schedule V (A) and (B): related party disclosures and management discussion and analysis; 04 The corporate governance report (1): philosophy, board and committees; 05 The corporate governance report (2): remuneration, meetings, shareholder information and other disclosures; 09 Section 134(3) (e)–(l): policies, audit qualifications, loans, related parties, state of affairs, reserves, dividend and material changes; 10 Section 134(3) (m)–(p): energy and technology, risk, CSR and board evaluation; 11 Other matters under Rule 8(5) and the abridged report for OPCs and small companies
+- ESG Ch 11: 06 Ethical dilemmas in practice: lessons from Indian thought and the workplace; 08 Code of ethics: meaning, values and how to build one; 12 Ethics in supply chains and choices: Apple, Cadbury, Arctic drilling and green consumers; 18 Lokpal: inquiry, investigation, powers and safeguards; 20 BRSR Principle 1 in practice: Tata Steel, ACC and NTPC
+- ESG Ch 13: 01 The environment and why conserving it matters; 03 Environmental policies and laws in India; 04 India’s climate commitments: NDCs, Panchamrit and net zero 2070; 08 Cutting impacts in heavy and resource-intensive sectors: UltraTech, Mindtree and Welspun, and the environmental policy; 10 India’s energy scenario; 13 Behavioural insights, nudges and crisis campaigns
+- ESG Ch 14: 09 Activities that do not count as CSR; 11 CSR reporting and disclosure
+- ESG Ch 15: 01 Why green initiatives: the climate backdrop; 04 Single-use plastics, wetlands, the green budget and sovereign green bonds; 06 Resource efficiency in business; 08 Government schemes for renewable energy; 13 E-waste management
+- ESG Ch 18: 15 Enterprise risk management in practice
+- ESG Ch 19: 07 BRSR Core and assurance of ESG disclosures; 10 ESG rating providers
+- ESG Ch 20: 03 Fundamental concepts: value creation, the capitals and the business model; 13 BRSR key disclosures and the BRSR Core approach
+- SMCF Ch 2: 02 Characteristics and components of business environment; 05 External macro environment: technological, global, socio-cultural, demographic, natural and ecological
+- SMCF Ch 3: 15 Digital marketing strategy: lessons from case studies
+- SMCF Ch 4: 05 PERT versus CPM: advantages and limitations
+- SMCF Ch 5: 05 Distinctive features of the generic strategies
+- SMCF Ch 6: 09 Design for Six Sigma, belts and BPR versus Six Sigma; 12 Strategic mindset cases: functional strategy, aims and objectives
+- SMCF Ch 9: 10 Valuation and distribution policy
+- SMCF Ch 10: 11 Distribution policy and borrowing
+- SMCF Ch 11: 03 Types of fund defined in the Regulations; 12 Angel funds
+- SMCF Ch 12: 10 Rights of employees: non-transferability, death, exit and transfer
+- SMCF Ch 15: 08 ADB equity, guarantees and blended finance
+- SMCF Ch 16: 17 Foreign currency exchangeable bonds
+- SMCF Ch 17: 04 Risk profiling, suitability and disclosure
+- SMCF Ch 18: 08 Technical feasibility: inputs, utilities, manpower and environment; 09 Means of finance and the debt-equity pattern; 10 Profitability estimates, projected balance sheet and cash flows; 11 Financial risk: ratios and DSCR; 12 Break-even, sensitivity, payback, IRR and SWOT; 19 DPR for infrastructure projects
+- CRVI Ch 1: 08 Types of merger; 09 Reverse merger
+- CRVI Ch 2: 04 Purchase of minority shareholding: section 236 and Rule 26A; 06 Key definitions: acquirer, persons acting in concert, target, shares
+- CRVI Ch 3: 13 Tata Sons v Cyrus Mistry; 18 Sections 231 to 234: enforcement, merger, fast track, cross-border; 19 Sections 235 to 240 and the Central Government’s merger power; 21 The rule in Foss v Harbottle and its exceptions
+- CRVI Ch 4: 09 Takeover offer through a scheme (Rule 3(5) and (6)); 12 Section 232: mergers and demergers
+- CRVI Ch 5: 05 Structure of a scheme of amalgamation; 06 Definitions: appointed date, effective date and undertaking; 07 Transfer and vesting of the undertaking; 08 Liabilities, encumbrances and inter-company balances; 09 Contracts, legal proceedings and concluded transactions; 10 Employees and their funds; 11 Conduct of business before the effective date; 12 Consideration: share exchange and cross-holdings; 13 Authorised capital and alteration of the memorandum; 14 Accounting treatment clause; 15 Tax clauses; 16 Conditions, modifications, failure and costs; 17 Formal requirements for NCLT applications
+- CRVI Ch 7: 04 Capital gains: shareholders of the amalgamating company; 06 Conditions under s.72A and their breach; 07 Banks, insurers and other carried-over benefits; 09 Taxing a slump sale (s.50B); 10 Slump sale in the courts
+- CRVI Ch 8: 04 The deal-value threshold; 10 Green channel; 16 Gun-jumping and penalties
+- CRVI Ch 9: 07 RBI rules for private bank and NBFC mergers; 13 Other sectoral and foreign-investment approvals
+- CRVI Ch 10: 01 Why a fast track; 06 Declaration of solvency; 07 Members’ approval: 90% of total shares; 08 Creditors’ approval: nine-tenths in value; 10 Confirmation by the Regional Director; 12 Fast track compared with the NCLT route
+- CRVI Ch 11: 05 FEMA Cross Border Merger Regulations: deemed RBI approval; 13 Reverse flipping
+- CRVI Ch 12: 15 The three approaches
+- CRVI Ch 13: 15 Start-up valuation and economic value added
+- CRVI Ch 14: 01 Insolvency, bankruptcy and liquidation; 07 Who cannot apply, and the timeline; 08 Priority of payments in liquidation; 13 Financial creditors and financial debt; 14 Operational creditors, operational debt and dispute
+- CRVI Ch 15: 12 Limits of the moratorium and the NCLT’s jurisdiction; 14 Checklist: CS’s role on a CIRP application
+- CRVI Ch 16: 05 Public announcement and claims; 07 Duties of the IRP (s.18); 10 Actions needing CoC approval (s.28); 11 Authorised representative of a class of creditors; 13 Case law on the role of the RP
+- CRVI Ch 17: 04 Change of control through acquisition; 05 Merger, demerger and sale within a plan; 06 Business and operational restructuring; 08 Compromise or arrangement during liquidation; 09 Choosing a strategy
+- CRVI Ch 18: 02 Who attends CoC meetings; 08 Extension of the CIRP period; 11 Duties and limits of the CoC
+- CRVI Ch 19: 05 Mandatory contents of a plan (s.30(2), reg 38); 08 Clean slate and the binding effect; 10 Implementation and failure; 11 Key judgments on resolution plans; 12 Draft: Form G invitation for expression of interest
+- CRVI Ch 20: 01 What a pre-pack is; 02 Who can use a pre-pack (s.54A); 03 Approvals needed before filing; 10 Pre-pack versus CIRP; 11 Draft: special resolution approving a PPIRP application
+- CRVI Ch 21: 01 What cross-border insolvency is; 07 Later UNCITRAL instruments and the EU; 10 Group insolvency; 11 Jet Airways: India’s first cross-border protocol
+- CRVI Ch 22: 01 When liquidation is ordered (s.33); 10 Timelines and sale of assets
+- CRVI Ch 23: 07 Timeline; 09 Voluntary liquidation versus other exits
+- CRVI Ch 24: 04 Enforcement measures under s.13(4); 06 Sale of secured assets; 12 Choosing between SARFAESI, DRT and IBC
+- CRVI Ch 25: 08 Overriding and preferential payments (ss.326–327)
+- CRVI Ch 26: 04 When a company cannot apply (s.249); 09 Practical points for a CS
+- IFSCA Ch 2: 03 Term, removal and meetings of the Authority
+- IFSCA Ch 3: 04 Principal officer and key managerial personnel; 05 Constituting a scheme: fiduciaries; 09 Special Situation Funds; 13 Scheme life cycle: custody, reports, audit and winding up
+- IFSCA Ch 4: 09 SPAC business combination, redemption and warrants; 16 Periodic filings, governance and shareholder rights
+- IFSCA Ch 5: 08 People, records, reporting and shareholding changes
+- IFSCA Ch 9: 06 Types of sandbox
+- IBC Ch 1: 13 Operational debt, operational creditors and “dispute”; 14 Other corporate definitions in s.5; 15 Leading cases on the purpose and supremacy of the Code
+- IBC Ch 2: 03 Admission or rejection of a s.7 application
+- IBC Ch 3: 03 Internal restructuring: operational and financial; 06 SEBI relaxations for acquisitions under a plan; 08 Mode of sale: auction, private sale and the Swiss challenge; 09 Compromise or arrangement during liquidation
+- IBC Ch 4: 03 Initiation and procedure (ss.57–58); 08 Sanjay Kumar Ruia v Catholic Syrian Bank: fast track cannot be borrowed
+- IBC Ch 6: 02 Conditions for a company: declaration, resolution, creditors (s.59(3)); 04 The liquidator: eligibility, independence, fee and duties (regs 5–8)
+- IBC Ch 7: 03 Limitation and the moratorium (s.60(6); s.238A)
+- IBC Ch 9: 10 SARFAESI, DRT and the Code: which prevails?
+- IBC Ch 10: 11 Winding up and the Code side by side: the cases
+- IBC Ch 11: 02 Personal guarantors: Lalit Kumar Jain and Dilip B. Jiwrajka
+- IBC Ch 12: 01 When bankruptcy can be sought (s.121)
+- IBC Ch 15: 06 Duties in practice: what the courts expect of the IRP/RP; 07 Inspection, discipline and penalties (ss.208, 217–220)
+- IBC Ch 16: 05 How Indian tribunals handled groups: the cases
+- IBC Ch 17: 04 Jet Airways: India’s first cross-border insolvency
+
+## Headings adjusted rather than copied
+
+Where the module heading had a misprint, was cut off, or ran to a full rule citation, the title keeps the module wording with the slip fixed or the citation shortened:
+
+- `compliance-01-t11` Escalation and compliance reporting
+- `compliance-02-t16` Setting up of a record room
+- `compliance-02-t17` Privacy of record and its control
+- `compliance-03-t01` Pre-certification
+- `compliance-04-t01` Recognition of Company Secretary profession – a fascinating journey
+- `compliance-04-t12` Professional misconduct in relation to Company Secretaries in practice (Part I of the First Schedule to the Act)
+- `compliance-04-t17` Professional misconduct in relation to members of the Institute in service (Part II of the First Schedule)
+- `compliance-04-t18` Professional misconduct in relation to members of the Institute generally (Part III of the First Schedule to the Act)
+- `compliance-04-t19` Part I of the Second Schedule to the Act
+- `compliance-04-t21` Professional misconduct in relation to members of the Institute generally (Part II of the Second Schedule to the Act)
+- `compliance-04-t22` Procedure in enquiry before the Disciplinary Committee – Regulation 18 of the Company Secretaries Regulations, 1982
+- `compliance-06-t15` Appeal against the order of adjudicating officer (Rule 4 of the Companies (Adjudication of Penalties) Rules, 2014)
+- `compliance-09-t03` In case the auditor is to be appointed by the management on one to one basis
+- `compliance-09-t14` The responsibilities of auditor
+- `compliance-15-t08` Qualifications for a peer reviewer
+- `drafting-01-t13` Bye Laws
+- `drafting-03-t20` Gift
+- `drafting-05-t05` Provisions regarding matters relating to mutual rights and duties of partners and limited liability partnership and its partners applicable in the absence of any agreement on such matters
+- `drafting-07-t17` Case studies on opinion writing
+- `drafting-08-t14` Build and maintain relationship with vendors, clients
+- `drafting-08-t15` Control over any charges for services out of the scope of the contract
+- `drafting-08-t16` Action in case of breach of contract
+- `drafting-09-t17` Appellate forums
+- `drafting-12-t05` Appearances – some do’s and don’ts
+- `drafting-13-t05` Power to adjudicate under SEBI Act, 1992 (Section 15I)
+- `drafting-13-t06` Procedure for holding of inquiry [Rule 4 of SEBI (Procedure for Holding Inquiry and Imposing Penalties) Rules, 1995]
+- `drafting-13-t07` Factors to be taken into account while adjudging quantum of penalty (Section 15J of SEBI Act)
+- `drafting-13-t08` Order of the Board or the adjudicating officer [Rule 5 of SEBI (Procedure for Holding Inquiry and Imposing Penalties) Rules, 1995]
+- `drafting-13-t11` Settlement of administrative and civil proceedings (Section 15JB of SEBI Act)
+- `drafting-13-t15` Appeal to the Securities Appellate Tribunal (Section 15T of SEBI Act)
+- `esg-01-t13` Development of corporate governance in United Kingdom (UK)
+- `esg-02-t09` Master Direction – Reserve Bank of India (‘Fit and Proper’ Criteria for Elected Directors on the Boards of PSBs) Directions, 2019
+- `esg-03-t19` Related Party Transactions – Regulation 23 of the SEBI (LODR) Regulations, 2015
+- `esg-03-t20` Role of directors in prevention of insider trading
+- `esg-07-t07` Family businesses in Germany and Japan which are known for its longevity
+- `esg-07-t08` Governance of promoter driven vs professionally managed companies
+- `esg-11-t17` Lokpal and Lokayuktas Act, 2013 (LLA)
+- `esg-12-t04` ESG integration – using ESMS – role of the board – understanding through IFC ESMS Implementation Handbook
+- `esg-13-t07` Exemplary approach of Indian companies in creating positive environmental impacts
+- `esg-13-t16` Way forward – India’s environmental improvement scenario
+- `esg-16-t01` ICSI’s motto, vision and mission statement
+- `esg-17-t05` Evolving role of company secretary in 21st century – international perspective
+- `esg-17-t06` Role of company secretary in board governance
+- `esg-19-t08` List of SGX’s core ESG metrics
+- `smcf-03-t09` Strategic financial management
+- `smcf-04-t02` SWOT/TOWS analysis
+- `smcf-04-t10` Ansoff growth matrix – four ways to grow a business
+- `smcf-04-t13` Glueck & Jauch generic strategic alternative
+- `smcf-06-t10` Case studies from the Indian context to establish a strategic mindset
+- `smcf-06-t11` SWOT analysis of a renowned dairy business – Amul
+- `smcf-06-t13` Ashwamedha Rudrapeeth Limited
+- `smcf-07-t01` Sources of corporate funding
+- `smcf-08-t13` Exit opportunity to dissenting shareholders [Schedule XX]
+- `smcf-08-t15` Documentation for IPO/FPO
+- `smcf-09-t14` Participation by strategic investor(s) in REITs
+- `smcf-11-t14` Compliance test report (CTR)
+- `smcf-12-t15` Provisions pertaining to Sweat Equity Shares under the Companies Act, 2013
+- `smcf-15-t05` IFC’s strategic alignment with the SDGs
+- `smcf-16-t04` All-in-cost ceiling
+- `smcf-16-t12` Sponsored ADR/GDR issue
+- `smcf-16-t17` Foreign currency exchangeable bonds
+- `smcf-17-t12` Role of a company secretary
+- `smcf-18-t13` Role of a company secretary
+- `crvi-06-t08` Business and business combination as per Ind AS 103
+- `crvi-06-t18` Difference between Ind AS 103 and AS 14
+- `crvi-17-t07` Acquisition of corporate debtor under liquidation through sale of assets as a going concern
+- `crvi-18-t06` Role and responsibilities of authorised representatives (AR)
+- `crvi-19-t03` Invitation for expression of interest (EoI) (Regulation 36A)
+- `crvi-21-t04` Recognition of a foreign proceeding and relief
+- `crvi-21-t05` Relief that may be granted upon recognition of a foreign proceeding (Article 21)
+- `crvi-25-t04` Powers of tribunal
+- `crvi-26-t05` Liabilities of directors, managers, officers and members to be continued
+- `crvi-26-t07` Striking off the name of the limited liability partnership (LLP) from the register of limited liability partnerships
+- `ifsca-04-t17` Direct listing of equity shares of companies incorporated in India on international exchanges scheme
+- `ifsca-06-t02` Setting up of a banking unit at IFSC
+- `ifsca-06-t12` Aircraft leasing as a finance company
+- `ifsca-07-t02` Setting up of a BATF service provider, registration process, exception
+- `ifsca-07-t04` Appointment of principal officer (PO) and compliance officer (CO)
+- `ifsca-07-t05` IFSCA TechFin and ancillary services (TAS) regulations, 2025
+- `ifsca-07-t07` Framework for Trust and Company Services Providers (TCSPs)
+- `ifsca-09-t01` Legal structure and pre-requisites for FinTech in GIFT IFSC
+- `ifsca-09-t02` FinTech/TechFin entities — who can apply
+- `ifsca-09-t03` Permissible activities for FinTech entities under FE framework
+- `ifsca-09-t04` Sandbox process – general conditions
+- `ifsca-09-t07` IFSCA FinTech incentive scheme, 2022
+- `ifsca-10-t05` General obligations and responsibilities [Chapter III]
+- `ibc-03-t07` Acquisition of corporate debtor under liquidation through sale of assets as a going concern
+- `ibc-04-t06` Meetings of the committee (Regulation 18)
+- `ibc-07-t09` The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016
+- `ibc-13-t03` After-acquired property of bankrupt (Section 159)
+- `ibc-13-t05` Obligations under contracts (Section 168)
+- `ibc-14-t02` Filing of applications for fresh start process and its effect thereof
+- `ibc-14-t04` Admission or rejection of application by adjudicating authority and its effect
+- `ibc-16-t03` Report of the Working Group on Group Insolvency
+- `ibc-16-t04` Report of Cross Border Insolvency Rules/Regulations Committee (CBIRC) on group insolvency (December 2021)
