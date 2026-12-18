@@ -3,7 +3,7 @@
    sessions, attempts and review are keyed by id so two devices can be merged later. */
 (function () {
   const KEY = 'sd.state';
-  const VERSION = 6;
+  const VERSION = 7;
 
   const pad = n => String(n).padStart(2, '0');
   const dstr = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
@@ -29,6 +29,7 @@
         theme: 'auto',
         sky: { atmosphere: 'golden', season: 'auto', weather: 'clear' },
         practice: { feedback: 'each' },  // 'each' | 'end'
+        draftsOn: { drafting: true },    // draft drills per subject (Settings → Advanced); only DPA to begin with
         study: {}                    // Study page: cover (data URL), coverY, quote, perf (picture)
       },
       // per day: { target, reduced, performance: true|false (unset = default rule), mcq, mcqIds[] }
@@ -66,7 +67,9 @@
     // v4 → v5: Orange accent and the Performance Day theme removed (Akash, 17 Dec 2026)
     [4, o => { const s = o.settings || {}; delete s.accent; delete s.perfTheme; o.v = 5; return o; }],
     // v5 → v6: draft drills keep their attempts (18 Dec 2026)
-    [5, o => { o.drafts = o.drafts || {}; o.v = 6; return o; }]
+    [5, o => { o.drafts = o.drafts || {}; o.v = 6; return o; }],
+    // v6 → v7: draft drills only for DPA unless switched on in Settings → Advanced (Akash, 18 Dec 2026)
+    [6, o => { o.settings = o.settings || {}; o.settings.draftsOn = o.settings.draftsOn || { drafting: true }; o.v = 7; return o; }]
   ];
 
   function load() {

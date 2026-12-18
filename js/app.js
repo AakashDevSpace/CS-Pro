@@ -320,6 +320,9 @@
       <section class="card"><h2>You</h2>
         ${row('Name', 'Used in the greeting on Today.', `<form class="row" id="nameForm" style="flex-wrap:nowrap"><input type="text" id="nm" value="${esc(S.profile.name)}" style="width:200px" autocomplete="off"><button class="btn quiet small" type="submit">Save</button></form>`)}
       </section>
+      <section class="card"><h2>Advanced</h2><p class="muted">Draft drills in Practice → Drafts, subject by subject. Only DPA is on to begin with; switched-off subjects keep their attempts.</p>
+        ${SYLLABUS.courses.filter(c => !window.Drafts || Drafts.index().some(d => d.course.id === c.id)).map(c => row(`Draft drills: ${esc(c.short)}`, `${esc(c.name)} · ${window.Drafts ? Drafts.index().filter(d => d.course.id === c.id).length : 0} drafts`, seg(`settings.draftsOn.${c.id}`, String((s.draftsOn || { drafting: true })[c.id] === true), [['true', 'On'], ['false', 'Off']]))).join('')}
+      </section>
       <section class="card startover"><h2>Start over</h2><p class="muted">Deletes every session, test, streak, review and achievement. Subjects, content and settings stay. Requires the master password.</p>
         <form class="so-row" id="wipeForm" autocomplete="off"><label class="pw"><input type="password" id="mpw" placeholder="Master password" aria-label="Master password" autocomplete="new-password">
           <button type="button" class="pw-eye" data-act="pw-eye" aria-label="Show password" title="Show password">${icon('eyeoff')}</button></label>

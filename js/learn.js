@@ -111,7 +111,7 @@
     return `<p${cls ? ` class="${cls}"` : ''}>${inline(t, n) || '&nbsp;'}</p>`;
   }
   // open this draft in Practice → Drafts, with the three recall levels
-  const drillBtn = (key, chId) => { const [ti, bi] = key.split('.').map(Number), t = topicsOf(chId)[ti]; return t ? `<button class="btn quiet small" data-go="practice" data-arg="d:${t.id}~${bi}">Drill it</button>` : ''; };
+  const drillBtn = (key, chId) => { const [ti, bi] = key.split('.').map(Number), t = topicsOf(chId)[ti]; return t && window.Drafts && Drafts.isOn(courseOf(chId)) ? `<button class="btn quiet small" data-go="practice" data-arg="d:${t.id}~${bi}">Drill it</button>` : ''; };
   function draftBox(b, key, chId) {
     const n = { i: 0 }; let doc = '', rows = [];
     const flush = () => {
@@ -424,7 +424,9 @@
     if (d.classList.contains('writing')) return;
     d.classList.add('writing', 'unmasked'); d.querySelectorAll('.dcmp').forEach(x => x.remove());
     d.querySelectorAll('.dfocus').forEach(f => { f.innerHTML = ''; f.contentEditable = 'plaintext-only'; f.spellcheck = false; f.setAttribute('role', 'textbox'); f.setAttribute('aria-label', 'Write this part'); });
-    d.querySelector('.draft-ctl').innerHTML = `<button class="btn small" data-act="d-compare">Compare with the model</button><button class="btn ghost small" data-act="d-reset">Show the model</button><span class="draft-score muted small">Names, addresses, dates and signatures are not compared.</span>`;
+    // names, dates, places: written too (Akash, 18 Dec 2026), checked only for being filled in
+    d.querySelectorAll('.draft-doc .dfield').forEach(f => { f.className = 'dfill'; f.textContent = ''; f.contentEditable = 'plaintext-only'; f.spellcheck = false; f.setAttribute('role', 'textbox'); f.setAttribute('aria-label', 'Write the particulars'); });
+    d.querySelector('.draft-ctl').innerHTML = `<button class="btn small" data-act="d-compare">Compare with the model</button><button class="btn ghost small" data-act="d-reset">Show the model</button><span class="draft-score muted small">Write names, dates and places too: they are checked for being filled in, not word by word.</span>`;
     const f = d.querySelector(`.dfocus[data-n="${at || 0}"]`); f && f.focus();
   }
   App.ACT['d-write'] = a => startWriting(draftEl(a), 0);
@@ -445,9 +447,11 @@
       const shown = esc(m).replace(/[A-Za-z0-9₹%]+/g, w => { const g = Grade.words(w)[0]; return g && !IGNORE.has(g) && !tw.some(t => Grade.sim(g, t) >= .8) ? `<mark>${w}</mark>` : w; });
       f.insertAdjacentHTML('afterend', `<span class="dcmp"><b>${pc}% match.</b> Model: ${shown}</span>`);
     });
+    const fills = [...d.querySelectorAll('.dfill')], filled = fills.filter(f => f.textContent.trim()).length;
+    if (fills.length) { got += filled; total += fills.length; parts.push({ n: fills.length, hit: filled, cov: filled / fills.length }); }
     const pc = total ? Math.round(got / total * 100) : 0, sc = d.querySelector('.draft-score');
     sc.className = `draft-score ${pc >= 80 ? 'good' : pc >= 50 ? 'mid' : 'low'}`;
-    sc.textContent = `${pc}% of the model’s key words · missed words highlighted`;
+    sc.textContent = `${pc}% of the model’s key words${fills.length ? `, ${filled} of ${fills.length} particulars filled` : ''} · missed words highlighted`;
     // saved as a level-1 attempt in Practice → Drafts (js/drafts.js); a second Compare updates the same attempt
     if (window.Drafts) { const [ti, bi] = d.dataset.draft.split('.').map(Number), t = topicsOf(d.dataset.ch)[ti]; if (t) d.dataset.at = Drafts.fromLearn(t.id, bi, parts, +d.dataset.at || 0); }
   };

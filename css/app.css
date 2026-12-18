@@ -1173,3 +1173,7 @@ html[data-motion=off] .topic.panel.opening, html[data-motion=off] .topic.panel.o
   .dck-m { margin-left: 0; }
   .dblank { min-height: 320px; }
 }
+/* names, dates and places to write in drafts (Learn rewrite mode and drills): a short ruled blank, no label */
+.draft.writing .dfill, .dr-doc .dfill { display: inline-block; vertical-align: baseline; min-width: 9ch; min-height: 1.5em; padding: 0 4px; margin: 0 2px; border-bottom: 1.5px solid var(--line-2); color: var(--ink); outline: none; cursor: text; line-height: 1.5; }
+.draft.writing .dfill:focus, .dr-doc .dfill:focus { border-bottom-color: var(--accent); background: color-mix(in srgb, var(--accent) 5%, transparent); }
+.dtable .dfill { min-width: 6ch; }

@@ -9,7 +9,10 @@
    Score = half the share of elements ticked + half the share of the model's key words found. {{fields}} are never compared.
    Attempts: S.drafts[id].tries[] = { at, lv, pct, el, kw }. The return date is worked out from the tries:
    a score under 70% brings the draft back tomorrow; each pass moves it on to 3, 7, 14 and then 30 days (Mastered after four passes).
-   Drafts do not count toward bubble 2 for now (Akash: decision delayed). */
+   Drafts do not count toward bubble 2 for now (Akash: decision delayed).
+   Names, dates, places and other {{fields}} are written too (Akash, 18 Dec 2026: the exam needs them): they are blanks,
+   checked for being filled in (Particulars element), never compared word by word.
+   Only DPA is on by default; Settings → Advanced switches each subject (S.settings.draftsOn[courseId]). */
 (function () {
   const { $, esc, icon, fmt, toast } = App.h;
   const { today, addDays } = Store;
@@ -27,6 +30,8 @@
     return INDEX;
   }
   const byId = id => index().find(d => d.id === id);
+  const isOn = courseId => ((S.settings.draftsOn || { drafting: true })[courseId]) === true;
+  const live = () => index().filter(d => isOn(d.course.id));
   const idFor = (topicId, bi) => `${topicId}~${bi}`;
 
   /* ---------- parsing a draft into lines, grey parts and body runs ---------- */
@@ -39,7 +44,8 @@
       const grey = []; t.replace(/\[\[(.+?)\]\]/g, (_, g) => grey.push(g));
       // a "set" line stays visible in the skeleton: no grey part and short (headings, salutations, place/date, signature lines)
       const set = !grey.length && (wordsOf(t) <= 6 || !NOFIELD(t).replace(/[|:.,()\s]/g, '').length);
-      return { i, raw, align, t, table, grey, set };
+      const fields = (t.replace(/\[\[.+?\]\]/g, '').match(/\{\{.+?\}\}/g) || []).length;
+      return { i, raw, align, t, table, grey, set, fields };
     });
     // grey parts in order, each with a label from the nearest heading and the text in front of it on its line
     const parts = []; let head = '';
@@ -86,7 +92,7 @@
     Store.save();
     return t.at;
   }
-  const dueList = () => index().filter(d => sched(d.id).status === 'due');
+  const dueList = () => live().filter(d => sched(d.id).status === 'due');
 
   /* ---------- marking ---------- */
   const modelWords = m => Grade.words(NOFIELD(m));
@@ -115,25 +121,30 @@
   /* ---------- rendering a level ---------- */
   const inl = s => esc(s).replace(/\{\{(.+?)\}\}/g, (_, f) => `<span class="dfield">${f}</span>`);
   const cls = a => ({ '^': 'c', '>': 'r', '~': 'i' }[a] || '');
-  function lineHTML(l, greyFn) {
+  // greyFn renders a [[grey part]]; fieldFn (writing levels) turns a {{field}} outside grey parts into a blank to write in
+  function lineHTML(l, greyFn, fieldFn) {
     let pi = 0;
-    const body = s => inl(s).replace(/\[\[(.+?)\]\]/g, () => greyFn(pi++));
+    const body = s => {
+      const parts = s.split(/(\[\[.+?\]\])/);
+      return parts.map(x => x.startsWith('[[') ? greyFn(pi++) : fieldFn ? esc(x).replace(/\{\{(.+?)\}\}/g, () => fieldFn()) : inl(x)).join('');
+    };
     if (l.table) return `<p class="dtrow">${l.t.slice(1).split('|').map(c => body(c.trim())).join('<i> · </i>')}</p>`;
     const c = cls(l.align);
     return `<p${c ? ` class="${c}"` : ''}>${body(l.t) || '&nbsp;'}</p>`;
   }
+  const fill = k => `<span class="dfill" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-label="Write the particulars" data-dk="${k}">${esc(D.texts[k] || '')}</span>`;
   function docL1(d) {
-    const p = P(d); let n = 0;
+    const p = P(d); let n = 0, f = 0;
     const doc = p.lines.map(l => {
       const start = n; n += l.grey.length;
-      return lineHTML(l, j => { const k = 'p' + (start + j); return `<span class="dfocus" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-label="Write this part" data-dk="${k}">${esc(D.texts[k] || '')}</span>`; });
+      return lineHTML(l, j => { const k = 'p' + (start + j); return `<span class="dfocus" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-label="Write this part" data-dk="${k}">${esc(D.texts[k] || '')}</span>`; }, () => fill('f' + f++));
     }).join('');
     return `<div class="bx draft writing unmasked dr-doc"><div class="draft-doc">${doc}</div></div>`;
   }
   function docL2(d) {
-    const p = P(d), seen = new Set();
+    const p = P(d), seen = new Set(); let f = 0;
     const doc = p.lines.map(l => {
-      if (l.set) return lineHTML(l, () => '');
+      if (l.set) return lineHTML(l, () => '', () => fill('f' + f++));
       if (seen.has(l.run)) return '';
       seen.add(l.run); const r = p.runs.find(x => x.k === l.run), rows = Math.max(2, Math.min(14, Math.ceil(wordsOf(r.model) / 12) + r.lines.length - 1));
       return `<textarea class="drun" data-dk="${r.k}" rows="${rows}" spellcheck="false" aria-label="Write: ${esc(r.label)}" placeholder="${r.lines.length} line${r.lines.length > 1 ? 's' : ''} here">${esc(D.texts[r.k] || '')}</textarea>`;
@@ -142,7 +153,7 @@
   }
   function docL3(d) {
     return `<div class="bx draft writing dr-doc"><div class="draft-head"><span class="bx-l">Draft · blank page</span><h5>${esc(d.b.title)}</h5></div>
-      <p class="muted small">Write the whole draft: heading, parties, recitals, operative part, prayer or closing, and the execution block. Assume facts; names, dates and addresses are not marked.</p>
+      <p class="muted small">Write the whole draft: heading, parties, recitals, operative part, prayer or closing, and the execution block, with names, dates, places and signature lines as you would in the exam (assume facts).</p>
       <textarea class="dblank" data-dk="all" rows="22" spellcheck="false" aria-label="Write the whole draft">${esc(D.texts.all || '')}</textarea></div>`;
   }
   // the model with grey parts shown (lineHTML drops them, so rebuild with the text in)
@@ -155,14 +166,28 @@
   /* ---------- compare ---------- */
   function elements(d, lv) {
     const p = P(d);
-    if (lv === 2 && p.runs.length) return p.runs.map(r => ({ k: r.k, label: r.label, model: r.model, typed: D.texts[r.k] || '' }));
-    const list = p.parts.length ? p.parts : p.runs;
-    return list.map(e => ({ k: e.k, label: e.label || 'Part', model: e.model, typed: lv === 3 ? (D.texts.all || '') : (D.texts[e.k] || '') }));
+    const list = lv === 2 && p.runs.length ? p.runs : p.parts.length ? p.parts : p.runs;
+    const els = list.map(e => Object.assign({ k: e.k, label: e.label || 'Part', model: e.model, typed: lv === 3 ? (D.texts.all || '') : (D.texts[e.k] || '') }, markEl(e.model, lv === 3 ? (D.texts.all || '') : (D.texts[e.k] || ''))));
+    const part = particulars(p, lv); if (part) els.push(part);
+    return els;
+  }
+  // names, dates, places, numbering and signature lines: blanks at levels 1–2 (filled or not), signs of them at level 3
+  function particulars(p, lv) {
+    const label = 'Particulars: names, dates, places, signature';
+    if (lv === 3) {
+      const t = D.texts.all || '', signs = [/\b\d{1,2}(st|nd|rd|th)?[\s./-]+(\d{1,2}|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[\s./-]+\d{2,4}\b|\b(19|20)\d{2}\b/i, /\bplace\b/i, /\b(signature|signed|sd\/?-?|deponent|authorised signatory|advocate|for and on behalf)\b/i];
+      const hit = signs.filter(r => r.test(t)).length;
+      return { k: 'fx', label, model: 'Date and place of execution, names and addresses of the parties, signature block', typed: t, n: signs.length, hit, cov: hit / signs.length, fields: true };
+    }
+    const total = p.lines.filter(l => lv === 1 || l.set).reduce((a, l) => a + l.fields, 0);
+    if (!total) return null;
+    const filled = Object.keys(D.texts).filter(k => /^f\d+$/.test(k) && +k.slice(1) < total && D.texts[k].trim()).length;
+    return { k: 'fx', label, model: `${filled} of ${total} blanks for names, dates, places and numbering filled in`, typed: '', n: total, hit: filled, cov: filled / total, fields: true };
   }
   function compare() {
     const d = byId(D.id); if (!d) return;
     const fresh = !D.els;
-    D.els = elements(d, D.lv).map(e => Object.assign(e, markEl(e.model, e.typed)));
+    D.els = elements(d, D.lv);
     if (fresh || D.ticks.length !== D.els.length) D.ticks = D.els.map(e => e.cov >= TICK);
     const res = score(D.els, D.ticks);
     D.at = record(D.id, D.lv, res, D.at);
@@ -178,8 +203,8 @@
         <p class="muted">Elements ${D.ticks.filter(Boolean).length} of ${D.els.length} (${r.el}%) · key words ${r.kw}%. ${next ? `This draft comes back ${next}.` : ''}</p>
         <p class="muted small">Tick what your draft really covers, as an examiner would. Changing a tick updates this attempt.</p></div>
       <ol class="dck-list">${D.els.map((e, i) => `<li class="dck ${D.ticks[i] ? 'on' : ''}">
-        <label><input type="checkbox" data-act="dr-tick" data-i="${i}" ${D.ticks[i] ? 'checked' : ''}><span class="dck-l"><b>${esc(e.label || 'Part ' + (i + 1))}</b><small>${Math.round(e.cov * 100)}% of its key words</small></span></label>
-        <p class="dck-m">${marked(e.model, e.typed)}</p></li>`).join('')}</ol>
+        <label><input type="checkbox" data-act="dr-tick" data-i="${i}" ${D.ticks[i] ? 'checked' : ''}><span class="dck-l"><b>${esc(e.label || 'Part ' + (i + 1))}</b><small>${e.fields ? `${e.hit} of ${e.n} ${D.lv === 3 ? 'signs found (a date, a place, a signature line)' : 'filled in'}` : `${Math.round(e.cov * 100)}% of its key words`}</small></span></label>
+        <p class="dck-m">${e.fields ? esc(e.model) : marked(e.model, e.typed)}</p></li>`).join('')}</ol>
     </section>`;
   }
 
@@ -189,7 +214,7 @@
   const statusPill = s => s.status === 'new' ? '<span class="pill2 skip">New</span>' : s.status === 'due' ? '<span class="pill2 bad">Due</span>'
     : s.status === 'mastered' ? '<span class="pill2 ok">Mastered</span>' : `<span class="pill2 today">Next ${Store.parse(s.due).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}</span>`;
   function listView() {
-    const p = prefs(), all = index(), courses = SYLLABUS.courses.filter(c => all.some(d => d.course.id === c.id));
+    const p = prefs(), all = live(), courses = SYLLABUS.courses.filter(c => all.some(d => d.course.id === c.id));
     if (!courses.find(c => c.id === p.course)) p.course = courses[0] ? courses[0].id : null;
     const inCourse = all.filter(d => d.course.id === p.course), st = d => sched(d.id);
     const counts = { all: inCourse.length, due: 0, new: 0, learning: 0, mastered: 0 }; inCourse.forEach(d => counts[st(d).status]++);
@@ -217,6 +242,8 @@
 
   function drillView(id) {
     const d = byId(id);
+    if (d && !isOn(d.course.id)) return `<header class="page-head"><button class="back" data-go="practice" data-arg="drafts">${icon('back')}All drafts</button><h1>${esc(d.b.title)}</h1></header>
+      <section class="card empty"><b>Draft drills are off for ${esc(d.course.short)}</b><p class="muted">Switch them on in Settings → Advanced.</p><button class="btn" data-go="settings">Open Settings</button></section>`;
     if (!d) return `<header class="page-head"><button class="back" data-go="practice" data-arg="drafts">${icon('back')}All drafts</button><h1>Draft not found</h1></header>`;
     open(id);
     const s = sched(id), pp = P(d);
@@ -271,5 +298,5 @@
     return record(idFor(topicId, bi), 1, res, at);
   }
 
-  window.Drafts = { index, byId, idFor, sched, dueList, record, fromLearn, parse };
+  window.Drafts = { index, live, isOn, byId, idFor, sched, dueList, record, fromLearn, parse };
 })();
