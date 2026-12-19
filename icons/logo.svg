@@ -4,11 +4,14 @@
        Every layer strokes the same paths, so nothing paints outside the letters. -->
   <defs>
     <linearGradient id="flow" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
-      <stop offset="0" stop-color="#4c1d95"/>
-      <stop offset=".25" stop-color="#7c3aed"/>
-      <stop offset=".5" stop-color="#c4b5fd"/>
-      <stop offset=".72" stop-color="#e9a8f5"/>
-      <stop offset="1" stop-color="#4c1d95"/>
+      <stop offset="0" stop-color="#0B2C73"/>
+      <stop offset=".18" stop-color="#16519F"/>
+      <stop offset=".36" stop-color="#37A0D9"/>
+      <stop offset=".5" stop-color="#A9EEE9"/>
+      <stop offset=".62" stop-color="#63D0F7"/>
+      <stop offset=".78" stop-color="#1CB2C0"/>
+      <stop offset=".9" stop-color="#16519F"/>
+      <stop offset="1" stop-color="#0B2C73"/>
       <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="320 0" dur="7s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="glint" x1="0" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">

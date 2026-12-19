@@ -53,7 +53,7 @@
   const THEMES = ['auto', 'light', 'paper', 'dark'], TNAME = { auto: 'Auto', light: 'Light', paper: 'Sepia', dark: 'Dark' }, TIC = { auto: 'auto', light: 'sun', paper: 'paper', dark: 'moon' };
   const themeBtn = () => `<button class="iconbtn" data-act="theme" aria-label="Theme: ${TNAME[S.settings.theme] || 'Auto'}. Switch theme" title="Theme: ${TNAME[S.settings.theme] || 'Auto'}">${icon(TIC[S.settings.theme] || 'auto')}</button>`;
 
-  /* ---------- hearts: the logo's animated purple gradient; a heart lost to a blank day turns red, one lost to a half day is an outline ---------- */
+  /* ---------- hearts: the logo's animated blue-to-aqua gradient (19 Dec 2026); red hearts flow in red; a heart lost to a blank day turns red, one lost to a half day is an outline ---------- */
   const HEART = 'M12 20.6s-7.6-4.7-7.6-10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.6 2.8c0 5.7-7.6 10.4-7.6 10.4Z';
   const GRAD = (id, stops) => `<linearGradient id="${id}" x1="0" y1="0" x2="20" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">${stops.map((c, i) => `<stop offset="${[0, .25, .5, .72, 1][i]}" stop-color="${c}"/>`).join('')}<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="20 0" dur="7s" repeatCount="indefinite"/></linearGradient>`;
   function heartsHTML() {
@@ -64,8 +64,8 @@
     const warn = h.red === R.RED_MAX - 1 ? 'One more red heart deletes all progress.' : h.left === 1 ? 'Losing this heart deletes all progress.' : '';
     return `<div class="hearts-box">
       <div class="hearts" role="img" aria-label="${h.left} of ${R.HEARTS} hearts left this month">
-        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${GRAD('hg', ['#4c1d95', '#7c3aed', '#c4b5fd', '#e9a8f5', '#4c1d95']) + GRAD('hr', ['#7f1d1d', '#dc2626', '#fca5a5', '#fb7185', '#7f1d1d'])}</defs></svg>${hs}</div>
-      <span class="hearts-note"><span class="hn-i" title="Purple hearts lost this month to half days and to weeks without a Performance Day">${Math.min(h.lostPurple, R.HEARTS)} of ${R.HEARTS} <span class="bub half"></span></span><span class="hn-sep">·</span>
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${GRAD('hg', ['#0B2C73', '#16519F', '#37A0D9', '#63D0F7', '#0B2C73']) + GRAD('hr', ['#9B0000', '#EF0000', '#FF6B5B', '#FF2D2D', '#9B0000'])}</defs></svg>${hs}</div>
+      <span class="hearts-note"><span class="hn-i" title="Hearts lost this month to half days and to weeks without a Performance Day">${Math.min(h.lostPurple, R.HEARTS)} of ${R.HEARTS} <span class="bub half"></span></span><span class="hn-sep">·</span>
         <span class="hn-i" title="Red hearts lost this month to blank days; 3 red deletes all progress">${Math.min(h.red, R.RED_MAX)} of ${R.RED_MAX} <span class="bub"></span></span></span>
       ${warn ? `<span class="heart-warn" role="alert">${warn}</span>` : ''}</div>`;
   }

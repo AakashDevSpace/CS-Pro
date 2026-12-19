@@ -178,7 +178,7 @@
     }
     const tools = `<div class="sx-tools"><input class="sx-find" type="search" placeholder="${k.find}" aria-label="Find">
       <button class="btn small ghost" data-act="sx-all">${open ? 'Collapse all' : 'Expand all'}</button></div>`;
-    return head + tools + `<div class="sx-list">${html}</div>`;
+    return head + tools + `<div class="sx-list k-${k.id}">${html}</div>`;
   }
 
   App.ACT['sx-all'] = a => {

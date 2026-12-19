@@ -291,8 +291,8 @@
   /* the chapter's (or subject's) lists as buttons under the heading (Akash, 19 Dec 2026) */
   function listPills(id, cs) {
     const S_ = window.Sections, kinds = S_ ? S_.kinds() : [];
-    const pill = (arg, ic, label, n, unit) => `<button class="btn small ghost list-pill" data-go="learn" data-arg="${arg}">${icon(ic)}${label} · ${n} ${unit}</button>`;
-    const out = kinds.map(k => { const n = S_.count(id, k.id); return n ? pill(`${k.route}:${id}`, k.icon, k.list, n, n === 1 ? k.one : k.many) : ''; });
+    const pill = (arg, ic, label, n, unit, cls = '') => `<button class="btn small ghost list-pill ${cls}" data-go="learn" data-arg="${arg}">${icon(ic)}${label} · ${n} ${unit}</button>`;
+    const out = kinds.map(k => { const n = S_.count(id, k.id); return n ? pill(`${k.route}:${id}`, k.icon, k.list, n, n === 1 ? k.one : k.many, 'lp-' + k.id) : ''; });
     if (cs) {
       const nc = Object.keys(cs).length; if (nc) out.push(pill(`cases:${id}`, 'scales', 'Case Study', nc, nc === 1 ? 'Case' : 'Cases'));
       const nf = refBlocks(id).filter(x => x.b.type !== 'regulation').length; if (nf) out.push(pill(`refs:${id}`, 'doc', 'Forms and Notifications', nf, ''));
